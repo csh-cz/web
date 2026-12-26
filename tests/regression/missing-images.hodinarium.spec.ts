@@ -50,8 +50,11 @@ const KNOWN_REGRESSIONS: Array<{ url: string; img: string }> = [
 for (const c of KNOWN_REGRESSIONS) {
   test(`regrese: ${c.url} — img ${c.img} (DOM + R2 200)`, async ({ page, request }) => {
     await page.goto(c.url);
-    // Img src je absolutní R2 URL po rehype-picture; matchujeme přes suffix
-    await expect(page.locator(`img[src$="${c.img}"]`).first()).toBeVisible();
+    // Img src je absolutní R2 URL po rehype-picture; matchujeme přes suffix,
+    // volitelně s cache-bust parametrem `?v=<hash>` (image-hashes.json).
+    await expect(
+      page.locator(`img[src$="${c.img}"], img[src*="${c.img}?v="]`).first(),
+    ).toBeVisible();
 
     const { url, status } = await headR2(request, c.img);
     expect(status, `${url} musí servírovat 200`).toBe(200);
