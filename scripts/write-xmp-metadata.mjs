@@ -169,6 +169,8 @@ function licenseFields(credit) {
   } else if (credit.permission || sourceExternal) {
     // (3) se svolením / externí bez CC → all rights reserved (NEclaimovat CC)
     kind = 'se-svolením';
+    // Soubor mohl dřív nést default CC BY 4.0 → odstranit, jinak by si odporoval.
+    args.push('-XMP-cc:All=', '-XMP-xmpRights:WebStatement=', '-IPTC:Credit=');
     push('XMP-dc:Creator', author);
     push('IPTC:By-line', author);
     push('XMP-xmpRights:Marked', 'True');
@@ -282,11 +284,12 @@ function parseCreditString(creditStr, sourceHint) {
   const permission = PERMISSION_RE.test(s);
   const urlM = s.match(/https?:\/\/[^\s)"'<>]+/);
   const sourceUrl = (sourceHint || (urlM ? urlM[0] : '')).replace(/[.,;]+$/, '');
-  // Best-effort autor (sekundární — license type je to hlavní):
+  // Best-effort autor (sekundární — license type je to hlavní).
+  // Úvodní iniciály patří ke jménu: „Foto M. Vavřička, 2014.“ → „M. Vavřička“.
   let author = '';
   let m;
-  if ((m = s.match(/^Foto:?\s*([^(.,/]{2,50}?)(?:\s*[(,./]|$)/i))) author = m[1].trim();
-  else if ((m = s.match(/^©\s*([^(.,/]{2,50}?)(?:\s*[(,./]|$)/))) author = m[1].trim();
+  if ((m = s.match(/^Foto:?\s*((?:\p{L}\.\s*)*[^(.,/]{2,50}?)(?:\s*[(,./]|$)/iu))) author = m[1].trim();
+  else if ((m = s.match(/^©\s*((?:\p{L}\.\s*)*[^(.,/]{2,50}?)(?:\s*[(,./]|$)/u))) author = m[1].trim();
   else if (/autor anonymní|anonymous|AnonymousUnknown|autor nezn/i.test(s)) author = 'autor neznámý';
   else if ((m = s.match(/^([A-ZÁ-Ž][^,(.]{2,48}?),\s/))) author = m[1].trim(); // „Jan Vilímek, Public domain"
   else if (!publicDomain && /^[A-ZÁ-Ž][\p{L}.\s]{2,40}$/u.test(s)) author = s; // plné jméno („Petr Skála", „S. Marušák")
