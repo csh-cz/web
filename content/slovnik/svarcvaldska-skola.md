@@ -10,7 +10,7 @@ prekladyFr:
   - term: école de la Forêt-Noire
 varianty:
   - švarcvaldská škola
-  - "černoleské hodiny** (Špatný"
+  - "černoleské hodiny (Špatný)"
 definice: "Hodinářská tradice **Schwarzwaldu** (Černolesí, jihozápadní Německo, kraj Bádensko-Württembersko) — od 17. století zaměřená na **lidové domácí hodiny**: dřevěné ozubená kola, švarcvaldky, **lakované číselníky** (Lackschilduhren), **kukačkové hodiny** (Kuckucksuhren). Od 1840 přechod na mosazné stroje, masová průmyslová výroba."
 pribuzne:
   - hodinar
@@ -58,8 +58,8 @@ desítkami exemplářů (různá období, různé typy).
 
 ## Příbuzné termíny
 
-[hodinář](#hodinář), [vídeňská škola](#vídeňská-škola),
-[bicí stroj](#bicí-stroj), [kukačkové hodiny] (TODO)
+[hodinář](/slovnik/hodinar), [vídeňská škola](/slovnik/videnska-skola),
+[bicí stroj](/slovnik/bici-stroj), [kukačkové hodiny] (TODO)
 
 ## Reference
 

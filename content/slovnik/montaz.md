@@ -63,7 +63,7 @@ references:
 4. **Olejování** — minimální množství kvalitního hodinářského oleje (Möbius 9010 pro hodinky, vyšší viskozita pro věžní stroje) na třecí plochy
 5. **Konečná montáž** — nasazení závaží nebo pera, spuštění stroje
 6. **Zkušební chod** — typicky 14 dnů na stabilním podstavci (verandě, dílně)
-7. **[Regulace](/slovnik/regulace)** — doladění tempa chodu
+7. **Regulace** — doladění tempa chodu
 
 ### Pravidla montáže historických strojů
 
@@ -90,4 +90,4 @@ Pouze pokud stroj během 14 dnů funguje spolehlivě, je předán zpět zákazn�
 
 ## Příbuzné termíny
 
-[demontáž](/slovnik/demontaz) · [restaurování](/slovnik/restaurovani) · [regulace](/slovnik/regulace)
+[demontáž](/slovnik/demontaz) · [restaurování](/slovnik/restaurovani) · regulace

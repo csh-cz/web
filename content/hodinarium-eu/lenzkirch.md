@@ -82,7 +82,7 @@ Zpodkladů v odkazech přebíráme tabulku výrobních čísel, která by měla 
 1,038,867
 1,233,242
 2,321,642
-2,399.392**
+2,399.392
 
 **Krbové hodiny LENZKIRCH AGUL R4 1 Million** **N0 927375**
 

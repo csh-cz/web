@@ -68,9 +68,9 @@ zvonů.
 
 ## Příbuzné termíny
 
-[čtvrťové bití](#čtvrťové-bití),
-[bicí stroj](#bicí-stroj), [cymbál](#cymbál),
-[grande sonnerie](#grande-sonnerie)
+[čtvrťové bití](/slovnik/ctvrtove-biti),
+[bicí stroj](/slovnik/bici-stroj), [cymbál](/slovnik/cymbal),
+[grande sonnerie](/slovnik/ctvrtove-biti)
 
 ## Reference
 

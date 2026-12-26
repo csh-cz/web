@@ -23,8 +23,8 @@ Když jsem uvažoval o těchto stránkách věnovaných květinovým hodinám v 
 
 Asi by nikoho nenapadlo zbourat chrám sv. Víta, postavit místo něj kulturák nebo sídlo někoho, kdo na to má a nadále nové stavbě říkat chrám sv. Víta. A to bez ohledu na to, že nová stavba může být architektura velmi hodnotná. Tak i v případě květinových hodin. Touha postavit nové hodiny měla vyústit v jejich postavení někde jinde. Mohla tak vzniknout nová tradice. Staré hodiny jistě bylo možné restaurovat a udržet v chodu obdobně jako hodiny na zámku či na kostele v Poděbradech.
 
-Moje výtky se netýkají tvůrců nových "Primek", ale zadavatelů a projektantů této "rekonstrukce". Je skoro podivné, že v profilu projekční firmy se uvádí:**
-INOVACE S ODVAHOU A ROZVAHOU. TRADICE S ÚCTOU A RADOSTÍ.**
+Moje výtky se netýkají tvůrců nových "Primek", ale zadavatelů a projektantů této "rekonstrukce". Je skoro podivné, že v profilu projekční firmy se uvádí:
+**INOVACE S ODVAHOU A ROZVAHOU. TRADICE S ÚCTOU A RADOSTÍ.**
 Zda změny místu prospěly, posoudíte sami.
 
 - **[Z historie](/virtualni-muzeum/podebrady1)**

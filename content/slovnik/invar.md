@@ -43,7 +43,7 @@ Pro vlásky se proto vyvinuly speciální slitiny (Elinvar, později Nivarox, mo
 
 ## Příbuzné termíny
 
-[kyvadlo](#kyvadlo), [setrvačka](#setrvačka), [vlásek](#vlásek), [kompenzace teplotní](#kompenzace-teplotní), [chronometr](#chronometr), Elinvar, Nivarox
+[kyvadlo](/slovnik/kyvadlo), [setrvačka](/slovnik/setrvacka), [vlásek](/slovnik/vlasek), [kompenzace teplotní](/slovnik/kompenzace-teplotni), [chronometr](/slovnik/chronometr), Elinvar, Nivarox
 
 ## Reference
 

@@ -70,7 +70,7 @@ references:
 1. **Pohon** — [lanový buben](/slovnik/lanovy-buben) se závažím nebo [perovník](/slovnik/perovnik) s pérem.
 2. **Soukolí** — kaskáda ozubených kol a [pastorků](/slovnik/pastorek), která mění velký moment a pomalou rychlost pohonu na malý moment a rychlou rychlost krokového kola.
 3. **[Krokové kolo](/slovnik/krokove-kolo)** — poslední kolo soukolí, regulované [krokem](/slovnik/krok) (kotvou s paletami) a oscilátorem (kyvadlo nebo setrvačka).
-4. **Indikace** — z hřídele některého z kol se odbočují převody na [ručky](/slovnik/ruka) (minutová, hodinová), případně dalším převodem na sekundovou.
+4. **Indikace** — z hřídele některého z kol se odbočují převody na ručky (minutová, hodinová), případně dalším převodem na sekundovou.
 
 ### Vztah k bicímu a zvonicímu soukolí
 

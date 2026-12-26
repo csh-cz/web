@@ -18,8 +18,8 @@ Elektrické hodiny **ATO** jsou nádhernou etapou vývoje elektrických hodin. J
 
 Pod obchodním jménem **"ATO**" roku 1923 pan Leon Hatot vyráběl elektrické hodiny s velkým obchodním úspěchem. Přesto, nebo právě proto výrobu zavedly i jiné firmy. Kromě firmy **ETABLISSEMENT LEON HATOT**, také firmy **HALLER & BENZING, JUNGHANS, HAU, ..** V šedesátých letech minulého století bylo mechanické spínání nahrazeno trantistorovým a hodiny se znovu začaly vyrábět. (Například hodiny **Kundo**)
 
-Následuje namlsávací koláž složená z hodin z galerie na **[www.lothar-frerking.de](http://www.lothar-frerking.de/)
-**Tyto stránky nevynechejte. Najdete zde i vysvětlení principu a velmi bohatou galerii.
+Následuje namlsávací koláž složená z hodin z galerie na **[www.lothar-frerking.de](http://www.lothar-frerking.de/)**
+Tyto stránky nevynechejte. Najdete zde i vysvětlení principu a velmi bohatou galerii.
 
 !
 

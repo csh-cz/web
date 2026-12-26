@@ -35,7 +35,7 @@ Funkce posůvky **při bití**: kolo s posůvkou se otáčí synchronně s úder
 
 ## Příbuzné termíny
 
-[bicí stroj](#bicí-stroj), [početník](#početník), [srdcovka](#srdcovka), [stupnice](#stupnice), [kolíček zastavovací]
+[bicí stroj](/slovnik/bici-stroj), [početník](/slovnik/pocetnik), [srdcovka](/slovnik/srdcovka), [stupnice](/slovnik/stupnice), [kolíček zastavovací]
 
 ## Reference
 

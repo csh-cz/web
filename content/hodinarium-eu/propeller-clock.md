@@ -10,8 +10,8 @@ sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:46.948Z"
 tldr: 'Konstrukce s rotujícím LED ukazatelem, kde mikroprocesor synchronizuje záblesky polohou pohybu — od Blickova projektu z roku 1997 přes komerční stroboskopické varianty po patent US 6856303.'
 ---
-Občas si myslím, že všechno tady již bylo. Pak se náhle objeví nová myšlenka. A je to tu. Jsou tu magické virtuální vrtulové hodiny. Tato myšlenka se poprvé objevila +- v roce 1996. Jsme velmi rádi, že na stránkách tohoto našeho virtuálního muzea kuriózních hodin můžeme představit hodiny s rotačním displejem, **reálné hodiny s virtuálním ukazatelem času.
-***V tomto případě by bylo na místě místo o virtuálním hovořit o vrtuálním ukazateli času (od slova vrtule). Hodinám takto vytvořeným budeme proto říkat **vrtuálky.***
+Občas si myslím, že všechno tady již bylo. Pak se náhle objeví nová myšlenka. A je to tu. Jsou tu magické virtuální vrtulové hodiny. Tato myšlenka se poprvé objevila +- v roce 1996. Jsme velmi rádi, že na stránkách tohoto našeho virtuálního muzea kuriózních hodin můžeme představit hodiny s rotačním displejem, **reálné hodiny s virtuálním ukazatelem času.**
+*V tomto případě by bylo na místě místo o virtuálním hovořit o vrtuálním ukazateli času (od slova vrtule). Hodinám takto vytvořeným budeme proto říkat **vrtuálky.***
 
 Hodiny mají ukazatel času umístněný na točící se "vrtuli". Ukazatel je tvořen zdroji světla (nejčastěji svítícími diodami - LED, ale třeba i digitrony). Rozsvěcování je ovládáno obvykle programem běžícím na 8 bitovém mikroprocesoru tak, aby v prostoru vznikl zdánlivý obraz ručiček hodin, číselného vyjádření času, případně jakékoliv další informace. Co bude zobrazováno určuje obslužný program. Zobrazovaná informace se může plynule měnit. Program běžící na mikroprocesoru je při zobrazování limitován pouze "rozlišením" rotačního displeje, které je dáno především počtem použitých diod a stabilitou otáček.
 

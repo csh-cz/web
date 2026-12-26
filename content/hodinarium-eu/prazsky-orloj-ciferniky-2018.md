@@ -15,7 +15,7 @@ scrapedAt: "2026-05-30T22:00:00.000Z"
 lastModified: "Fri, 30 May 2026 22:00:00 GMT"
 ---
 
-Práce akademického sochaře **[Petra Skály](/hodinari/petr-skala)** z **13. března 2018** (*Hodinové ciferníky věže Staroměstské radnice*, rukopis) dokumentuje **boční hodinové ciferníky** na věži [Staroměstské radnice](https://cs.wikipedia.org/wiki/Starom%C4%9Bstsk%C3%A1_radnice) — ty se nacházejí **nad astronomickým ciferníkem Pražského orloje** a jsou součástí samostatného hodinového stroje (ne orloje). Tato studie navazuje na komplexní [restaurování stroje Pražského orloje 2017–2018](/hodinarium-eu/prazsky-orloj-restaurovani-2018) a doplňuje pohled na **vizibilní rozhraní mezi mechanikou a veřejností**.
+Práce akademického sochaře **[Petra Skály](/hodinari/petr-skala)** z **13. března 2018** (*Hodinové ciferníky věže Staroměstské radnice*, rukopis) dokumentuje **boční hodinové ciferníky** na věži [Staroměstské radnice](https://cs.wikipedia.org/wiki/Starom%C4%9Bstsk%C3%A1_radnice) — ty se nacházejí **nad astronomickým ciferníkem Pražského orloje** a jsou součástí samostatného hodinového stroje (ne orloje). Tato studie navazuje na komplexní [restaurování stroje Pražského orloje 2017–2018](/zajimavosti/prazsky-orloj-restaurovani-2018) a doplňuje pohled na **vizibilní rozhraní mezi mechanikou a veřejností**.
 
 ## Stručný vývoj ciferníků věžních hodin (Skálova systematika)
 
@@ -143,7 +143,7 @@ Konec 19. století původní Londenspergerovy ciferníky **zanikají** a jsou na
 
 ### 1948 — poválečné moderní ciferníky
 
-Po požáru 5. května 1945 (Pražský povstání) byly ciferníky obnoveny **v roce 1948** v rámci [poválečné rekonstrukce](/hodinarium-eu/prazsky-orloj-restaurovani-2018). Tyto ciferníky byly na věži **do 13. června 2017**, kdy byly demontovány při Skálově restaurátorském zásahu.
+Po požáru 5. května 1945 (Pražský povstání) byly ciferníky obnoveny **v roce 1948** v rámci [poválečné rekonstrukce](/zajimavosti/prazsky-orloj-restaurovani-2018). Tyto ciferníky byly na věži **do 13. června 2017**, kdy byly demontovány při Skálově restaurátorském zásahu.
 
 ### 2017–2018 — Skálova rekonstrukce do podoby 1787
 
@@ -171,7 +171,7 @@ Tvar ručiček odpovídá i nejasnému zobrazení na fotografiích a Morstadtov�
 
 ## Související prameny + cross-linky
 
-- **[Pražský orloj — restaurování stroje 2018](/hodinarium-eu/prazsky-orloj-restaurovani-2018)** — komplexní restaurátorský zásah Skály na hlavním stroji orloje (souběžný s rekonstrukcí ciferníků)
+- **[Pražský orloj — restaurování stroje 2018](/zajimavosti/prazsky-orloj-restaurovani-2018)** — komplexní restaurátorský zásah Skály na hlavním stroji orloje (souběžný s rekonstrukcí ciferníků)
 - **[Ferdinand Landesberger](/hodinari/ferdinand-landesberger)** — medailon hodináře, autora ciferníků 1787
 - **[Dobříš 1791 Landesberger](/soupis-veznich-hodin/1791-dobris-landesberger-f)** — Skála použil dochované ručky jako vzor pro rekonstrukci
 - **[Číselník](/slovnik/ciselnik)** — slovníkové heslo o věžních cifernících

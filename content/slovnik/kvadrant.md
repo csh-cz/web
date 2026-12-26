@@ -12,9 +12,9 @@ prekladyFr:
   - term: quadrant
 varianty:
   - kvadrant
-  - "kruho-čtvrť** (Špatný 1882)"
-  - "čtvrtikruh** (Špatný)"
-  - "čtverník** (Špatný)"
+  - "kruho-čtvrť (Špatný 1882)"
+  - "čtvrtikruh (Špatný)"
+  - "čtverník (Špatný)"
 definice: "Astronomický nebo geodetický přístroj ve tvaru **čtvrtkruhu** (90°) s úhlovou stupnicí, používaný k měření výšek nebeských těles nad horizontem. V hodinářství souvisí se **sestavováním slunečních hodin** a v širším smyslu i s ručním zaměřováním zenitu pro nastavení **polární výšky**."
 pribuzne:
   - slunecni-hodiny
@@ -40,7 +40,7 @@ V moderní hodinářské praxi je „kvadrant" často součástí **astrolabií*
 
 ## Příbuzné termíny
 
-[sluneční hodiny](#sluneční-hodiny), [astroláb], polární výška, [setrvačka], [chronometr](#chronometr) (k zeměpisné délce na moři)
+[sluneční hodiny](/slovnik/slunecni-hodiny), [astroláb], polární výška, [setrvačka], [chronometr](/slovnik/chronometr) (k zeměpisné délce na moři)
 
 ## Reference
 

@@ -40,6 +40,8 @@ const matching = all.filter(
     e.data.podsekce === 'karta' &&
     (e.data.tags ?? []).some((t) => tileTags.includes(t))
 );
+// Stránka /tagy/<tag> existuje jen pro tagy, které nějaký článek používá.
+const pouziteTagy = new Set(all.flatMap((e) => e.data.tags ?? []));
 const slugs = new Set(matching.map((e) => e.data.slug));
 
 // catalog.json poskytuje thumbnail / excerpt / imageCount / vyrobce.
@@ -74,7 +76,7 @@ const exponatuWord = pocet === 1 ? 'exponát' : pocet < 5 ? 'exponáty' : 'expon
     <nav class="view-toggle mt-6" aria-label="Další zobrazení">
       <a href="/sbirka" class="view-toggle-btn">← Rozcestník sbírky</a>
       <a href="/sbirka/katalog" class="view-toggle-btn">Celý katalog</a>
-      {tileTags.map((tg) => (
+      {tileTags.filter((tg) => pouziteTagy.has(tg)).map((tg) => (
         <a href={`/tagy/${tg}`} class="view-toggle-btn">Tag „{tg}" napříč webem →</a>
       ))}
     </nav>

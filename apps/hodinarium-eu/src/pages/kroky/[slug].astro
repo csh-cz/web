@@ -1,4 +1,5 @@
 ---
+import { inlineMarkdown } from '../../utils/tinyMarkdown';
 import { getEntry, getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '@csh/ui/components/Breadcrumbs.astro';
@@ -106,8 +107,8 @@ const wipStatus = detailVisible && showsWipBanner(detail.data.workflow) ? detail
 
     <div class="prose-content">
       {perex
-        ? <p class="lead">{perex}</p>
-        : <p class="lead">{krok.shrnuti}</p>
+        ? <p class="lead" set:html={inlineMarkdown(perex)} />
+        : <p class="lead" set:html={inlineMarkdown(krok.shrnuti)} />
       }
 
       {wipStatus && (

@@ -13,9 +13,9 @@ prekladyFr:
     genus: f
 varianty:
   - časová rovnice
-  - "aequační kotouč** (Sladkovský 1947"
+  - "aequační kotouč (Sladkovský 1947)"
   - mechanizovaná podoba)
-  - "rovnice časová** (Sladkovský)"
+  - "rovnice časová (Sladkovský)"
 definice: "Rozdíl mezi **pravým slunečním časem** (skutečnou polohou Slunce nad poledníkem) a **středním slunečním časem** (rovnoměrnou „strojovou\" hodinou). Hodnota časové rovnice se v průběhu roku mění od cca **−14 min** (kolem 12. února) do **+16 min** (kolem 3. listopadu)."
 pribuzne:
   - slunecni-hodiny
@@ -41,7 +41,7 @@ Tabulka časové rovnice se vydává každoročně hvězdárnami (Sladkovský p�
 
 ## Příbuzné termíny
 
-[sluneční hodiny](#sluneční-hodiny), [gnómon](#gnómon), pravý sluneční čas, střední sluneční čas, hvězdný čas, [analemma]
+[sluneční hodiny](/slovnik/slunecni-hodiny), [gnómon](/slovnik/gnomon), pravý sluneční čas, střední sluneční čas, hvězdný čas, [analemma]
 
 ## Reference
 

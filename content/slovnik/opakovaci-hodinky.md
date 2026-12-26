@@ -12,7 +12,7 @@ prekladyFr:
   - term: montre à répétition
 varianty:
   - opakovací hodinky
-  - "opakovačky** (Špatný 1882)"
+  - "opakovačky (Špatný 1882)"
 definice: "Hodinky s **bicí mechanismem ovládaným tlačítkem** nebo přitahovací **šňůrkou**: stisknutí spustí sekvenci úderů, která zazvoní **aktuální čas** (počet hodin + případně počet čtvrtí + počet minut). Vyvinuto pro **noční četbu času** (před elektrickým osvětlením) a jako prestižní komplikace luxury kapesních hodinek."
 pribuzne:
   - bici-stroj
@@ -54,8 +54,8 @@ Trojí typ podle granularity:
 
 ## Příbuzné termíny
 
-[bicí stroj](#bicí-stroj), [kladívko](#kladívko),
-[stupnice](#stupnice), [chronograf](#chronograf), [chronometr](#chronometr)
+[bicí stroj](/slovnik/bici-stroj), [kladívko](/slovnik/kladivko),
+[stupnice](/slovnik/stupnice), [chronograf](/slovnik/chronograf), [chronometr](/slovnik/chronometr)
 
 ## Reference
 

@@ -19,7 +19,7 @@ scrapedAt: "2026-04-27T17:36:37.648Z"
 
 - **1675 - 1677 Předělávány hodiny z českého na německý čas a značně přestavěny nejprve hodinářem Václavem Partlem a později Němcem Janem Möltzerem, hodinářem z Jindřichova Hradce.** Stroj čtvrťového bití možná doplněn v tomto roce nebo až v roce 1707 ??.
 
-- **1707 - Další zásadní přestavba. Hodiny již měly [kyvadlo](/slovnik/kyvadlo) místo [lihýře](/slovnik/lihyr).** Není známo jaký byl použit krok. Není nalezen záznam o práci hodináře Johana Hönerem z Kraslic. **Hřídel krokového kola je však tímto hodinářem signována v roce 1743.**Je tedy pravděpodobné, že k přestavbě na kotvový krok došlo až v tomto roce.
+- **1707 - Další zásadní přestavba. Hodiny již měly [kyvadlo](/slovnik/kyvadlo) místo [lihýře](/slovnik/lihyr).** Není známo jaký byl použit krok. Není nalezen záznam o práci hodináře Johana Hönerem z Kraslic. **Hřídel krokového kola je však tímto hodinářem signována v roce 1743.** Je tedy pravděpodobné, že k přestavbě na kotvový krok došlo až v tomto roce.
 
 - Během své existence byly hodiny mnohokrát opravovány. Naposled roku 1957.
 

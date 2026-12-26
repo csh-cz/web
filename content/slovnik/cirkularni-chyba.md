@@ -95,4 +95,4 @@ Martínek-Řehoř 1964 zavádějí pojem **bodu rovnodobosti** (obr. 12) — amp
 
 ## Příbuzné termíny
 
-[kyvadlo](/slovnik/kyvadlo) · [amplituda](/slovnik/amplituda) · [doba kyvu](/slovnik/doba-kyvu) · [regulace](/slovnik/regulace) · [remontoir](/slovnik/remontoir) (stabilizace hnací síly → stabilizace amplitudy)
+[kyvadlo](/slovnik/kyvadlo) · [amplituda](/slovnik/amplituda) · [doba kyvu](/slovnik/doba-kyvu) · regulace · [remontoir](/slovnik/remontoir) (stabilizace hnací síly → stabilizace amplitudy)

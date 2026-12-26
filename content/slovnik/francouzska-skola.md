@@ -65,8 +65,8 @@ Besançon = **francouzský protějšek Glashütte / La Chaux-de-Fonds**:
 
 ## Příbuzné termíny
 
-[hodinář](#hodinář), [švýcarská škola](#švýcarská-škola),
-[chronometr](#chronometr), [vlásková křivka](#vlásková-křivka)
+[hodinář](/slovnik/hodinar), [švýcarská škola](/slovnik/svycarska-skola),
+[chronometr](/slovnik/chronometr), [vlásková křivka](/slovnik/vlaskova-krivka)
 
 ## Reference
 

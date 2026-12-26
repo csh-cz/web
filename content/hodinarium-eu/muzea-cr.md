@@ -17,20 +17,20 @@ tldr: 'Rozcestník institucionálních sbírek (NTM, UPM, TM Brno, Šternberk, P
 
 **Vybrané sbírky:**
 
-- www.ntm.cz**NTM Praha
-    **V expozici Měření času jsou vystaveny vedle elementárních časoměrných přístrojů, jako jsou sluneční, vodní, ohňové a přesýpací hodiny, a mechanických kolečkových hodin, kterým je v expozici dán velký prostor, také přístroje sestavené za využití elektřiny, elektroniky a nakonec též aplikace kvantových fyzikálních jevů při konstrukci hodin. Expozice zachycuje rozvoj domácího hodinářství, jehož počátky jsou doloženy již za vlády Lucemburků. V průběhu 19. století došlo k úspěšným snahám o vyrovnání se s nejnovějším pokrokem v daném oboru. Také tyto snahy, spojené zejména s osobnostmi Josefa Božka a Josefa Kosska, jsou v expozici prezentovány. Nezanedbatelný prostor je věnován technologické stránce výroby hodin. Návštěvník si může prohlédnout ukázky z bohaté kolekce ručního hodinářského nářadí, přípravků a pomůcek. Součástí expozice je prostorová audiovizuální projekce, která návštěvníkům emocionální formou přibližuje fenomén času v širokých souvislostech.
+- [www.ntm.cz](http://www.ntm.cz/) **NTM Praha**
+    V expozici Měření času jsou vystaveny vedle elementárních časoměrných přístrojů, jako jsou sluneční, vodní, ohňové a přesýpací hodiny, a mechanických kolečkových hodin, kterým je v expozici dán velký prostor, také přístroje sestavené za využití elektřiny, elektroniky a nakonec též aplikace kvantových fyzikálních jevů při konstrukci hodin. Expozice zachycuje rozvoj domácího hodinářství, jehož počátky jsou doloženy již za vlády Lucemburků. V průběhu 19. století došlo k úspěšným snahám o vyrovnání se s nejnovějším pokrokem v daném oboru. Také tyto snahy, spojené zejména s osobnostmi Josefa Božka a Josefa Kosska, jsou v expozici prezentovány. Nezanedbatelný prostor je věnován technologické stránce výroby hodin. Návštěvník si může prohlédnout ukázky z bohaté kolekce ručního hodinářského nářadí, přípravků a pomůcek. Součástí expozice je prostorová audiovizuální projekce, která návštěvníkům emocionální formou přibližuje fenomén času v širokých souvislostech.
 
 - [www.upm.cz](http://www.upm.cz/index.php?language=cz&page=197)**UPM Praha**
     Stálá expozice Uměleckoprůmyslového musea v Praze - STROJE ČASU.
     Expozice hodin, hodinek a měřících přístrojů ukazuje proměny měření času především z hlediska uměleckého ztvárnění hodinových schránek a zároveň dokumentuje i vývoj mechaniky hodinového stroje Nově otevřený sál stálé expozice věnovaný sbírce hodin a hodinek je pro veřejnost zpřístupněn od 1. prosince 2005. Sbírky hodin a hodinek Uměleckoprůmyslového musea v Praze patří k nejvýznamnějším, nejcennějším, ale bohužel k nejméně vystavovaným sbírkám této instituce.
     V roce 2015 je muzeum uzavřeno a opravuje se. Podstatnou část hodinářské expozice najdete na zámku [Světlá nad Sázavou](http://www.zameksvetla.cz/).
 
-- www.technicalmuseum.cz**Technické muzeum v Brně**
+- [www.technicalmuseum.cz](http://www.technicalmuseum.cz/) **Technické muzeum v Brně**
     Jedném z oborů, kterým se muzeum zabývá jsou "**hodiny a věžní hodinové stroje**". Sbírkotvorná činnost se nyní hlavně zaměřuje na doplnění výstavních exponátů pro rozptýlenou exposici věžních hodinových strojů a pracovní depozitář v nových prostorách areálu TMB. Mimo jiné Technické muzeum v Brně nabízí pro rok 2008 - 2009 **putovní výstavu "časoměrná zařízení"**. Přímý odkaz zde.
 
 - [www.expozicecasu.cz](http://www.expozicecasu.cz/)**Expozice času Šternberk**
     Prohlídková trasa Expozice času v sobě zahrnuje 10 místností, které jsou vybaveny především hodinářskými exponáty ze sbírek Vlastivědného muzea v Olomouci, Národního technického muzea v Praze, Židovského muzea v Praze a Obuvnického muzea Zlín. Charakter Expozice času má široký záběr od vesmírného času k atomovým hodinám a nejmodernějším metodám měření času. Návštěvníkům tato ojedinělá expozice osvětlí mj. proces vzniku vesmíru a času, představí rozdílnost kalendářů a času v různých kulturách různých dob a popíše vývoj nejstarších hodin a principy měření času.
-- www.muzeum-polna.cz** **Městské muzeum Polná**
+- [www.muzeum-polna.cz](http://www.muzeum-polna.cz/) **Městské muzeum Polná**
     Muzeum již od konce 90. let nabízí návštěvníkům shlédnutí expozice hodin, kde je vystaveno na 200 kusů historických hodin. Expozice se v průběhu času doplňuje a v roce 2013 se chystá vydání katalogu a při té příležitosti bude v letních měsících instalována v dalším sále výstava hodin "Jak fungují hodinové stroje".
 
 - tourism.olomouc.eu/tourism/information-centre/exhibitions-at-the-town-hall
@@ -51,7 +51,7 @@ tldr: 'Rozcestník institucionálních sbírek (NTM, UPM, TM Brno, Šternberk, P
 
 Musíme přiznat, že vedle našeho **[Hodinária Děčín](/kronika/decin-aktual0)** existují i jiné a větší aktivity:
 
-- www.muzeumhodin.eu/cs/**Dům hodin Karlštejn** \- Stálá expozice historických hodin, hodinek a časoměrných přístrojů.
+- [www.muzeumhodin.eu/cs/](http://www.muzeumhodin.eu/cs/) **Dům hodin Karlštejn** \- Stálá expozice historických hodin, hodinek a časoměrných přístrojů.
     **Hodiny od renesance po secesi** - to je přehlídka u nás v současné době nejbohatší sbírky hodinářské krásy, vynalézavosti a přesnosti od 16. století po novověk. ***Dům hodin v Karlštejně*** je soukromým muzeem obsahujícím výsledky sběratelské činnosti zejména jednoho člověka. Mezi cca 1000 exponáty jsou časoměrné stroje od kapesních a náramkových přes stolní, nástěnné a podlahové až po věžní stroje. Další informace také v [článku Radio Praha](http://www.radio.cz/cz/clanek/50301). Muzeum určitě nevynechat virtuálně ani reálně. Na návštěvu je třeba se objednat.
 
 - [www.muzeumhodin-kno.cz](http://www.muzeumhodin-kno.cz/)**Muzeum hodin Klášterec nad Ohří**. Muzeum starožitných hodin zřízené v historické části Klášterce nad Ohří založil v červenci 2014 Václav Šimonovský spolu se svým synem Václavem. Václav Šimonovský hodiny sbíral 50 let, junior 20 let. Tato vášeň nacházet, opravovat a posléze vystavovat starožitné hodiny, které objevovali, nakupovali v Čechách i v celé Evropě je přiměla k tomu, podělit se se svými poklady široké veřejnosti. Dodnes neustále rozšiřují svou sbírku hodin. Celkem je zde vystaveno v dobových vitrinách na 250 kusů starožitných hodin vyrobených do roku 1900. Jsou zde hodiny caplové, špindlové, [regulátory](/slovnik/regulator), hodiny porcelánové, stojánky na pánské kapesní hodinky a spousty dalších.

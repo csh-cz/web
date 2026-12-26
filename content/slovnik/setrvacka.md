@@ -91,7 +91,7 @@ jako vrcholnou formu kompenzační setrvačky 19. století. Po roce 1900
 
 **1. Invar / Elinvar setrvačky** (od 1900):
 
-Z [invaru](#invar) (Guillaume 1896) — slitiny niklocele s velmi
+Z [invaru](/slovnik/invar) (Guillaume 1896) — slitiny niklocele s velmi
 nízkou roztažitelností. **Elinvar** (1912, Guillaume) je odvozená
 slitina s **konstantním modulem pružnosti** v provozním rozsahu
 teplot — primárně pro vlásek, ale i pro setrvačku eliminuje potřebu

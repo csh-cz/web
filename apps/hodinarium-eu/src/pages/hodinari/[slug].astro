@@ -7,7 +7,7 @@ import JsonLd from '@csh/ui/components/JsonLd.astro';
 import { hodinari, hasType } from '../../data/hodinari';
 import catalog from '../../data/catalog.json';
 import { clanekHref } from '../../data/url-helpers';
-import { tinyMarkdown } from '../../utils/tinyMarkdown';
+import { tinyMarkdown, inlineMarkdown } from '../../utils/tinyMarkdown';
 import { cdnUrl } from '../../utils/cdnImage';
 import imageSizes from '../../data/image-sizes.json';
 import { formatAuthor } from '../../utils/formatAuthor';
@@ -367,8 +367,9 @@ const personJsonLd = hasType(hodinar, 'osoba')
               if (formatted) {
                 return (
                   <li id={refId} class={`reference reference-${r.type ?? 'odkaz'}`}>
+                    {r.bibKey && !r.key && <span id={`ref-${r.bibKey}`}></span>}
                     <span class="ref-cite" set:html={formatted} />
-                    {r.note && <span class="ref-note"> — {r.note}</span>}
+                    {r.note && <span class="ref-note" set:html={` — ${inlineMarkdown(r.note)}`} />}
                   </li>
                 );
               }
@@ -384,12 +385,13 @@ const personJsonLd = hasType(hodinar, 'osoba')
                 || (url ? url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/.*$/, '') : 'odkaz');
               return (
                 <li id={refId} class={`reference reference-${r.type ?? 'odkaz'}`}>
+                  {r.bibKey && !r.key && <span id={`ref-${r.bibKey}`}></span>}
                   {r.author && <span class="ref-author">{r.author}:</span>}
                   {url
                     ? <a href={url} {...deadLinkAttrs(url)} rel="noopener" target="_blank">{title}</a>
                     : <span class="ref-title">{title}</span>}
                   {r.year !== undefined && <span class="ref-year">({r.year})</span>}
-                  {r.note && <span class="ref-note"> — {r.note}</span>}
+                  {r.note && <span class="ref-note" set:html={` — ${inlineMarkdown(r.note)}`} />}
                 </li>
               );
             })}

@@ -43,7 +43,7 @@ pribuzne:
 
 ## Příbuzné termíny
 
-[vlásek](#vlásek), [setrvačka](#setrvačka), [isochronismus](#isochronismus), [chronometr](#chronometr)
+[vlásek](/slovnik/vlasek), [setrvačka](/slovnik/setrvacka), [isochronismus](/slovnik/isochronismus), [chronometr](/slovnik/chronometr)
 
 ## Reference
 

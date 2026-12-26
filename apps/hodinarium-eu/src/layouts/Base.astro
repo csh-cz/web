@@ -1,4 +1,5 @@
 ---
+import { stripMarkdown } from '../utils/tinyMarkdown';
 import "../styles/global.css";
 import SearchModal from "../components/SearchModal.astro";
 import TowerClockIcon from "../components/TowerClockIcon.astro";
@@ -112,7 +113,7 @@ const citationData = {
   inventarniCislo: citation?.inventarniCislo,
 };
 const fullTitle = title === "Hodinárium" ? title : `${title} — Hodinárium`;
-const desc = description ?? "Český spolek horologický — sbírka, expozice, projekty.";
+const desc = stripMarkdown(description) || "Český spolek horologický — sbírka, expozice, projekty.";
 // Cloudflare Web Analytics token — set in CF Pages env as PUBLIC_CF_ANALYTICS_TOKEN.
 // Bez tokenu beacon tag se nevyrenderuje (no-op v dev/preview).
 // Setup viz docs/setup-cloudflare-web-analytics.md.
@@ -249,7 +250,7 @@ const orgJsonLd = isHome ? {
         tagy a místo toho použijeme Dublin Core (DC.*) → Zotero spadne
         do Web Page detekce, což je správně pro sbírkové karty a profily. */}
     <meta name="citation_title" content={citationData.title} />
-    {citationData.author.map((a: string) => (
+    {citationData.author.map(stripMarkdown).map((a: string) => (
       <meta name="citation_author" content={a} />
     ))}
     {citationData.date && <meta name="citation_publication_date" content={citationData.date} />}
@@ -270,7 +271,7 @@ const orgJsonLd = isHome ? {
     {citationData.issue && <meta name="citation_issue" content={citationData.issue} />}
     {citationData.pdfUrl && <meta name="citation_pdf_url" content={citationData.pdfUrl} />}
     {citationData.keywords && citationData.keywords.length > 0 && (
-      <meta name="citation_keywords" content={citationData.keywords.join('; ')} />
+      <meta name="citation_keywords" content={citationData.keywords.map(stripMarkdown).join('; ')} />
     )}
 
     {/* Dublin Core meta — primárně pro itemType='webpage' / 'document'.
@@ -279,7 +280,7 @@ const orgJsonLd = isHome ? {
     {isWebpage && (
       <>
         <meta name="DC.title" content={citationData.title} />
-        {citationData.author.map((a: string) => (
+        {citationData.author.map(stripMarkdown).map((a: string) => (
           <meta name="DC.creator" content={a} />
         ))}
         <meta name="DC.publisher" content={citationData.publisher} />
@@ -290,7 +291,7 @@ const orgJsonLd = isHome ? {
         )}
         <meta name="DC.identifier" content={canonical} />
         <meta name="DC.type" content={itemType === 'document' ? 'Document' : 'InteractiveResource'} />
-        {citationData.keywords && citationData.keywords.length > 0 && citationData.keywords.map((kw: string) => (
+        {citationData.keywords && citationData.keywords.length > 0 && citationData.keywords.map(stripMarkdown).map((kw: string) => (
           <meta name="DC.subject" content={kw} />
         ))}
       </>
@@ -350,19 +351,20 @@ const orgJsonLd = isHome ? {
           <TowerClockIcon class="brand-mark" />Hodinárium
         </a>
 
-        <ul class="hidden md:flex gap-5 text-sm items-center" style="letter-spacing: 0.05em;">
+        <ul class="hidden lg:flex gap-3 xl:gap-4 text-sm items-center whitespace-nowrap" style="letter-spacing: 0.05em;">
           <li><a href="/pro-navstevniky" class="nav-link">Návštěva</a></li>
-          <li><a href="/o-hodinariu" class="nav-link">O Hodináriu</a></li>
+          {/* `nav-wide` = jen od 1600 px; užší desktop je najde v patičce. */}
+          <li class="nav-wide"><a href="/o-hodinariu" class="nav-link">O Hodináriu</a></li>
           <li><a href="/sbirka" class="nav-link">Sbírka</a></li>
           <li><a href="/projekty" class="nav-link">Projekty</a></li>
-          <li><a href="/konstrukce" class="nav-link">Konstrukce</a></li>
+          <li class="nav-wide"><a href="/konstrukce" class="nav-link">Konstrukce</a></li>
           <li><a href="/hodinari" class="nav-link">Hodináři</a></li>
           <li><a href="/soupis-veznich-hodin" class="nav-link">Soupis věžních hodin</a></li>
           <li><a href="/slovnik" class="nav-link">Slovník</a></li>
           <li><a href="/mapa-horologie" class="nav-link">Mapa horologie</a></li>
           <li><a href="/vice" class="nav-link">Více</a></li>
-          <li><a href={SISTER_SPOLEK} target="_blank" rel="noopener" class="nav-sister nav-link" aria-label={`Spolek na ${SISTER_SPOLEK_LABEL} (otevře se v novém okně)`}>Spolek</a></li>
-          <li><a href="https://orloj.eu" target="_blank" rel="noopener" class="nav-sister nav-link" aria-label="Orloj.eu — encyklopedie Pražského orloje (otevře se v novém okně)">Orloj.eu</a></li>
+          <li class="nav-wide"><a href={SISTER_SPOLEK} target="_blank" rel="noopener" class="nav-sister nav-link" aria-label={`Spolek na ${SISTER_SPOLEK_LABEL} (otevře se v novém okně)`}>Spolek</a></li>
+          <li class="nav-wide"><a href="https://orloj.eu" target="_blank" rel="noopener" class="nav-sister nav-link" aria-label="Orloj.eu — encyklopedie Pražského orloje (otevře se v novém okně)">Orloj.eu</a></li>
           <li><a href="/en" class="nav-en nav-link" aria-label="English summary" hreflang="en" lang="en">EN</a></li>
           <li>
             <button data-search-trigger class="nav-search-btn" aria-label="Vyhledávat (Cmd+K)" title="Vyhledávat (⌘K)">
@@ -415,7 +417,7 @@ const orgJsonLd = isHome ? {
         </ul>
 
         <!-- Mobilní pravý cluster: search (standalone) + hamburger -->
-        <div class="md:hidden flex items-center gap-2">
+        <div class="lg:hidden flex items-center gap-2">
           <!-- Search button standalone na mobile — bez něj uživatel
                nemá jak otevřít vyhledávání (desktop ⌘K + nav-search-btn
                jsou na mobilu nedostupné). Bug 2026-05-31. -->
@@ -433,6 +435,7 @@ const orgJsonLd = isHome ? {
                    v headeru — v menu se neopakuje, aby nezahlcovalo seznam. -->
               <li class="mobile-section-label">Hodinárium</li>
               <li><a href="/pro-navstevniky" class="nav-link">Návštěva</a></li>
+              <li><a href="/o-hodinariu" class="nav-link">O Hodináriu</a></li>
               <li><a href="/sbirka" class="nav-link">Sbírka</a></li>
               <li><a href="/projekty" class="nav-link">Projekty</a></li>
               <li><a href="/konstrukce" class="nav-link">Konstrukce</a></li>

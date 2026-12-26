@@ -191,7 +191,7 @@ Hartman v roce 1987 nicméně střízlivě uzavírá:
 
 Z dochovaných pramenů víme, **kolik exemplářů Kinšner vyrobil**, spíše rámcově než přesně — Hartman zmiňuje, že ve výrobě pomáhal hodinářský pomocník Josef Klusák (\*1862, rodem z Prahy) plus *„řada dalších pomocníků, mezi které patřil i jeho nejstarší syn Oldřich”*, a že komerčně se výroba nikdy nerozvinula do plného rozsahu. **Přesný počet vyrobených kusů, jejich osudy ani aktuální polohu** dochovaných exemplářů zatím nezná žádný známý sekundární pramen.
 
-Výzva čtenářům: pokud jste se s Kinšnerovým astronomickým orlojem setkali — v soukromé sbírce, na výstavě, v aukčním katalogu nebo v dokumentaci muzea — [napište nám](/kontakt). Stopa po vídeňském exempláři po roce 1918 (rozpadu Rakouska-Uherska a změnách v Reichstagu) zatím nikde není.
+Výzva čtenářům: pokud jste se s Kinšnerovým astronomickým orlojem setkali — v soukromé sbírce, na výstavě, v aukčním katalogu nebo v dokumentaci muzea — [napište nám](https://horologie-cz.pages.dev/kontakt). Stopa po vídeňském exempláři po roce 1918 (rozpadu Rakouska-Uherska a změnách v Reichstagu) zatím nikde není.
 
 ## Související
 

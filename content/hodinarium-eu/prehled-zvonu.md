@@ -19,8 +19,8 @@ Soběslavská věž v první podobě vznikla někdy na přelomu 12. a 13.stolet�
 - **Cerazský** (později zvaný **Poledník**, případně Jan Evangelista) – vysvěcený v roce 1490, 486 kg
 - **Marie** - vysvěcený v roce 1492, 252 kg
     (zvon prask r. 1811 a byl přelit pražským zvonařem Karlem Bellmannem v roce 1852. Nesl ornamentální výzdobu a nápis (volně přeloženo) !PŘELITÝ ZA ČASŮ PRVNÍHO CONSTITUČNÍHO PURKMISTRA JOSEFA PALETY A RADNÍCH AUGUSTINA BUZKA, MUDr. BRAULIKA A ANTONÍNA BÍLKA". )
-- **Velký (později zvaný [Petr Pavel](/zvony/zvon-petr-pavel)) – vysvěcený v roce 1492, 1440 kg
-    **(v roce 1663 po poškození bleskem nově přelit)
+- **Velký (později zvaný [Petr Pavel](/zvony/zvon-petr-pavel)) – vysvěcený v roce 1492, 1440 kg**
+    (v roce 1663 po poškození bleskem nově přelit)
 
 V roce 1716 byl nově vyroben zvon Umíráček.
 

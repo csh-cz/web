@@ -654,7 +654,7 @@
     "title": "Celodeňky - 12 verzus 24",
     "category": "zajimavosti",
     "thumbnail": "/img/vezni/litomysl/litomysl1907.jpg",
-    "excerpt": "Den má 24 hodin, proto by se zdálo logické, že i číselníky hodin budou dělené na 24 částí. Nějak se však v minulosti stalo, že vyhrál orloj poloviční ![Orloj Litomyšl stav 1907](/img/vezni/litomysl1907v.jpg) (půlorloj…",
+    "excerpt": "Den má 24 hodin, proto by se zdálo logické, že i číselníky hodin budou dělené na 24 částí. Nějak se však v minulosti stalo, že vyhrál orloj poloviční (půlorloj či půlový orloj či číselník německý). Vznikla tím určitá …",
     "year": 1907,
     "lastModified": "2020-11-28T21:01:00.000Z",
     "imageCount": 5,
@@ -907,7 +907,7 @@
     "title": "DCF 77 — rádiem řízené hodiny",
     "category": "projekty",
     "thumbnail": "/img/dcf_analog.jpg",
-    "excerpt": "Hodiny se synchronizovaly již v dávné minulosti. Zvukem (výstřel z děla), světlem (mávnutí praporem), později vysíláním časového signálu v rádiu či v televizi. !Náramkové digitální DCF hodinky Automatizovaně se synchr…",
+    "excerpt": "Hodiny se synchronizovaly již v dávné minulosti. Zvukem (výstřel z děla), světlem (mávnutí praporem), později vysíláním časového signálu v rádiu či v televizi. Automatizovaně se synchronizovaly hodiny pomocí speciální…",
     "year": null,
     "lastModified": "2025-08-16T15:13:00.000Z",
     "imageCount": 8,
@@ -943,7 +943,7 @@
     "year": 1793,
     "lastModified": "2021-01-13T10:56:00.000Z",
     "imageCount": 1,
-    "wordCount": 1004,
+    "wordCount": 1002,
     "tags": [
       "decimalka",
       "kuriozita",
@@ -1114,7 +1114,7 @@
     "year": 1771,
     "lastModified": "2017-04-26T21:09:00.000Z",
     "imageCount": 5,
-    "wordCount": 260,
+    "wordCount": 258,
     "tags": [
       "mechanicke",
       "1700s"
@@ -1713,7 +1713,7 @@
     "year": 2000,
     "lastModified": "2021-01-01T23:44:00.000Z",
     "imageCount": 0,
-    "wordCount": 1327,
+    "wordCount": 1330,
     "tags": [
       "cesko"
     ]
@@ -2596,11 +2596,11 @@
     "title": "Hodně ujeté a asi šokující hodiny pana Tima Hunkina",
     "category": "virtualni-muzeum",
     "thumbnail": null,
-    "excerpt": "Pozoruhodné jsou tyto vodní hodiny na molu Southwold . Označeny jsou Hunkin and Jackson horological urologists 1998. Hodiny mají bohatou figurální výzdobu a jejich chod je doprovázen mnoha efekty. Figury koupající se …",
+    "excerpt": "Pozoruhodné jsou tyto vodní hodiny na molu Southwold. Označeny jsou Hunkin and Jackson horological urologists 1998. Hodiny mají bohatou figurální výzdobu a jejich chod je doprovázen mnoha efekty. Figury koupající se v…",
     "year": 1998,
     "lastModified": "2017-05-14T09:44:00.000Z",
     "imageCount": 0,
-    "wordCount": 114,
+    "wordCount": 113,
     "tags": [
       "kuriozita"
     ]
@@ -2805,7 +2805,7 @@
     "year": 1839,
     "lastModified": "2022-05-12T22:56:00.000Z",
     "imageCount": 0,
-    "wordCount": 697,
+    "wordCount": 698,
     "tags": [
       "synchronni",
       "jednotny-cas",
@@ -3020,7 +3020,7 @@
     "title": "KLÍČOVÁ OTÁZKA - natahovátko L. Hainz",
     "category": "zajimavosti",
     "thumbnail": "/img/hainz/predni_n.jpg",
-    "excerpt": "Klíčové otázky dneška jsou aktuální a oblíbená témata různých oborů a lidských činností. Proč by se tedy klíčovou otázkou nemohli zabývat i milovníci hodin, tím spíš, ![LOUIS HAINZ přední pohled](/img/hainz/predni.jpg…",
+    "excerpt": "Klíčové otázky dneška jsou aktuální a oblíbená témata různých oborů a lidských činností. Proč by se tedy klíčovou otázkou nemohli zabývat i milovníci hodin, tím spíš, že je k tomu okolnosti přímo nutí. Sběratel totiž …",
     "year": null,
     "lastModified": "2017-04-26T16:29:00.000Z",
     "imageCount": 4,
@@ -4295,7 +4295,7 @@
     "title": "O věžních hodinách na ZŠ Šumava v Jablonci nad Nisou",
     "category": "virtualni-muzeum",
     "thumbnail": "/img/vezni/Jablonec/ZSSumVezP.gif",
-    "excerpt": "!věž JablonecNerad pokračuji v seriálu o zmizelých hodinách. Život to tak ale chce. Narazil jsem na web hodináře z Jablonce nad Nisou, pana Miloše Zikmunda, a přečetl si kauzu opravy hodin na ZŠ Šumava. S jeho dovolen…",
+    "excerpt": "Nerad pokračuji v seriálu o zmizelých hodinách. Život to tak ale chce. Narazil jsem na web hodináře z Jablonce nad Nisou, pana Miloše Zikmunda, a přečetl si kauzu opravy hodin na ZŠ Šumava. S jeho dovolením ji zde pře…",
     "year": 2004,
     "lastModified": "2017-04-26T16:21:00.000Z",
     "imageCount": 2,
@@ -4443,7 +4443,7 @@
     "year": null,
     "lastModified": "2017-04-26T13:59:00.000Z",
     "imageCount": 0,
-    "wordCount": 65,
+    "wordCount": 66,
     "tags": [
       "kuriozita"
     ]
@@ -5732,7 +5732,7 @@
     "year": 2004,
     "lastModified": "2025-02-12T10:53:00.000Z",
     "imageCount": 0,
-    "wordCount": 70
+    "wordCount": 72
   },
   {
     "slug": "inv-A267-rychlomer-hasler",
@@ -5802,7 +5802,7 @@
     "title": "Římské digitálky",
     "category": "projekty",
     "thumbnail": "/img/digitalky_naramkove1_i.jpg",
-    "excerpt": "Digitálky se sedmisegmentovým LCD ukazatelem zná každý. I na digitrony si mnozí vzpomenou. V nádražních halách dodnes někde fungují elektromechanické digitálky ukazující čas překlápěním lístků z číslicemi![Toto nejsou…",
+    "excerpt": "Digitálky se sedmisegmentovým LCD ukazatelem zná každý. I na digitrony si mnozí vzpomenou. V nádražních halách dodnes někde fungují elektromechanické digitálky ukazující čas překlápěním lístků z číslicemi. Z ukazatele…",
     "year": null,
     "lastModified": "2021-11-01T09:15:00.000Z",
     "imageCount": 2,
@@ -6954,8 +6954,8 @@
     "excerpt": "Švarcvaldek se vyrobilo neuvěřitelně mnoho,odhaduje se, že více než milión kusů. Typické bylo použití nejdostupnějšího materiálu - dřeva. Přestože se jednalo mnohdy o lidovou výrobu v malých dílnách, základní součásti…",
     "year": null,
     "lastModified": "2017-04-26T16:31:00.000Z",
-    "imageCount": 9,
-    "wordCount": 965,
+    "imageCount": 10,
+    "wordCount": 964,
     "tags": [
       "mechanicke"
     ]
@@ -7025,17 +7025,6 @@
     "tags": [
       "volne-vedlejsi"
     ]
-  },
-  {
-    "slug": "_test-draft-article",
-    "title": "Testovací článek s WIP bannerem",
-    "category": "zajimavosti",
-    "thumbnail": null,
-    "excerpt": "Toto je testovací článek se statusem in-progress + publicDuringEdit: false. Veřejnost ho má vidět se WIP bannerem nahoře.",
-    "year": null,
-    "lastModified": null,
-    "imageCount": 0,
-    "wordCount": 30
   },
   {
     "slug": "vodni-b-gitton",
@@ -7219,11 +7208,11 @@
     "title": "Ukazatele času u \"normálních\" hodin",
     "category": "konstrukce",
     "thumbnail": "/img/rucicky1.gif",
-    "excerpt": "!Hodinky opravdu s ručičkamaJe otázkou, jak nejlépe mají normální hodiny a hodinky ukazovat čas. Oznámení přesného času může vypadat následovně: \"Je osmnáct hodin nula nula\". nebo \"Je šest hodin odpoledne\" případně\"Je…",
+    "excerpt": "Je otázkou, jak nejlépe mají normální hodiny a hodinky ukazovat čas. Oznámení přesného času může vypadat následovně: \"Je osmnáct hodin nula nula\". nebo \"Je šest hodin odpoledne\" případně \"Je tolik hodin, že malá ručič…",
     "year": null,
     "lastModified": "2017-04-26T16:00:00.000Z",
     "imageCount": 15,
-    "wordCount": 387,
+    "wordCount": 388,
     "tags": [
       "kuriozita"
     ]
@@ -7948,7 +7937,7 @@
     "lastModified": null,
     "imageCount": 2,
     "wordCount": 105,
-    "vyrobce": "Rudolf Thöndel (firma [Thöndel](/hodinari/thondel), Uničov)",
+    "vyrobce": "Rudolf Thöndel (firma Thöndel, Uničov)",
     "tags": [
       "hlavni-sal",
       "vezni",
@@ -7968,7 +7957,7 @@
     "lastModified": null,
     "imageCount": 1,
     "wordCount": 153,
-    "vyrobce": "[Thöndel](/hodinari/thondel) (Uničov / Mährisch Neustadt)",
+    "vyrobce": "Thöndel (Uničov / Mährisch Neustadt)",
     "tags": [
       "hlavni-sal",
       "vezni",
@@ -8231,7 +8220,7 @@
     "title": "Vyšívané květinové hodiny - hodiny jedna báseň ??",
     "category": "virtualni-muzeum",
     "thumbnail": "/img/ujete/gobelin.jpg",
-    "excerpt": "\\\\Trpaslík a jeho rýč- prý že je to leda kýč, jak ale odpovědět na otázku - co jsou hodiny vyšívané na zakázku ?\\\\",
+    "excerpt": "Trpaslík a jeho rýč- prý že je to leda kýč, jak ale odpovědět na otázku - co jsou hodiny vyšívané na zakázku ?",
     "year": null,
     "lastModified": "2017-04-26T14:07:00.000Z",
     "imageCount": 7,
@@ -8455,11 +8444,11 @@
     "title": "zvon Velký později zvaný Petr Pavel",
     "category": "zvony",
     "thumbnail": "/img/vez/zvony/f/petrpavel1.jpg",
-    "excerpt": "Hlavní zvon soběslavské věže. Vysvěcený v roce 1492, přelit v roce 1663.  SPODNÍ PRŮMĚR 144 CM HMOTNOST cca 1800 KG (původní uváděná hmotnost 1440 kg) HMOTNOST SRDCE cca 100 KG",
+    "excerpt": "Hlavní zvon soběslavské věže. Vysvěcený v roce 1492, přelit v roce 1663. SPODNÍ PRŮMĚR 144 CM HMOTNOST cca 1800 KG (původní uváděná hmotnost 1440 kg) HMOTNOST SRDCE cca 100 KG",
     "year": 1663,
     "lastModified": "2017-04-23T20:02:00.000Z",
     "imageCount": 2,
-    "wordCount": 184,
+    "wordCount": 183,
     "tags": [
       "sobeslav"
     ]

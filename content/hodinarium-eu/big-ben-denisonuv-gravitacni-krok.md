@@ -141,7 +141,7 @@ Romuald Božek navrhl a sám sestrojil věžní hodiny s **modifikovaným Deniso
 
 Tato dílenská kombinace **Božek → Holub → Daněk** se ukázala jako velmi produktivní — během 60. let 19. století Karlínská strojírna postavila několik dalších věžních hodin s gravitačním krokem (mj. opravy a doplňky [Staroměstského orloje](/zajimavosti/prazsky-orloj-restaurovani-2018) 1864–66 — kde Holub opravoval hodinový stroj).
 
-Detail Božkovy modifikace Denisonova kroku popisuje **[Heisler (2007)](/clanky/heisler-rekonstrukce-prazskeho-orloje-2007)** v *Rekonstrukce Pražského orloje v 19. století* — Božek pravděpodobně **prostřední pár ramen** ze čtyř (jak u Denisona) **redukoval na jediný pár**, čímž si zachoval funkci, ale zjednodušil výrobu (jen tři, ne šest ramen). Tato úprava je doložena v Božkově korespondenci s pražskými mechaniky doby a v jeho dochovaných stavebních denících (Inventář NTM, fond Josef a Romuald Božek, [ZK5ARYU9](https://www.zotero.org/)).
+Detail Božkovy modifikace Denisonova kroku popisuje **Heisler (2007)** v *Rekonstrukce Pražského orloje v 19. století* — Božek pravděpodobně **prostřední pár ramen** ze čtyř (jak u Denisona) **redukoval na jediný pár**, čímž si zachoval funkci, ale zjednodušil výrobu (jen tři, ne šest ramen). Tato úprava je doložena v Božkově korespondenci s pražskými mechaniky doby a v jeho dochovaných stavebních denících (Inventář NTM, fond Josef a Romuald Božek, [ZK5ARYU9](https://www.zotero.org/)).
 
 ## Terminologie „Big Ben" — co znamená co
 

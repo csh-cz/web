@@ -8,9 +8,26 @@
  */
 import { test, expect } from 'playwright/test';
 
-// Desktop nav je `hidden md:flex` — na mobilu se nezobrazuje (jen hamburger).
+// Desktop nav je `hidden lg:flex` — na mobilu se nezobrazuje (jen hamburger).
 // Tento test pokrývá desktop nav specifically, mobile menu má vlastní CSS.
 test.skip(({ viewport }) => (viewport?.width ?? 1280) < 768, 'desktop nav only');
+
+// Celé menu se ukazuje až od 1600 px, pod tím jsou položky `.nav-wide`
+// (O Hodináriu, Konstrukce, Spolek, Orloj.eu) skryté.
+test.beforeEach(async ({ page }) => {
+  await page.setViewportSize({ width: 1600, height: 900 });
+});
+
+for (const width of [768, 1024, 1280, 1440, 1600]) {
+  test(`nav: hlavička nepřetéká při šířce ${width} px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto('/pro-navstevniky');
+    const overflow = await page.evaluate(
+      () => document.documentElement.scrollWidth - window.innerWidth,
+    );
+    expect(overflow).toBeLessThanOrEqual(0);
+  });
+}
 
 // Top nav po M5/M6 cleanup (2026-05): top-level zaměřeno na primární
 // CTA (Návštěva, O Hodináriu) + content browsing roots (Sbírka, Projekty,

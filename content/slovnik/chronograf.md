@@ -58,11 +58,11 @@ Sladkovský 1947 dokumentuje historii vynálezu:
 **Pozor na rozdíl chronograf × chronometr:**
 - **Chronograf** = funkce (měření intervalů)
 - **Chronometr** = certifikát přesnosti (COSC test, nezávisle na
- chronografové funkci) — viz [chronometr](#chronometr).
+ chronografové funkci) — viz [chronometr](/slovnik/chronometr).
 
 ## Příbuzné termíny
 
-[chronometr](#chronometr), [opakovací hodinky](#opakovací-hodinky), [setrvačka](#setrvačka), [kalibr](#kalibr)
+[chronometr](/slovnik/chronometr), [opakovací hodinky](/slovnik/opakovaci-hodinky), [setrvačka](/slovnik/setrvacka), [kalibr](/slovnik/kalibr)
 
 ## Reference
 

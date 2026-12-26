@@ -18,8 +18,8 @@ Druhou skupinou mechanických elektrifikovaných hodin jsou hodiny s impulzem do
 
 Kyvadlovým elektricky postrkovaným hodinám se budeme věnovat na samostatné stránce, zatím si můžete stáhnout [**katalog BULLE hodin z r 1925**](/download/elektrika/bulle_catalogue_1925.pdf) (6.6 MB)
 
-**Hodiny ELCHRON Polná
-**cca padesátá léta minulého století.
+**Hodiny ELCHRON Polná**
+cca padesátá léta minulého století.
 
 **Hodiny s impulzem do setrvačky, mechanicky spínané,** **s jednostranným postrčením hodinového stroje.**![elektrické hodiny Elchron Polná (po roce 1947) — celkový pohled na hodiny s impulzem do setrvačky, mechanicky spínané, jednostranné postrčení hodinového stroje](/img/elektrika/elchron1.jpg)
 

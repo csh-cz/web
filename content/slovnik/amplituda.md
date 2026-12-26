@@ -114,4 +114,4 @@ Boukal 1958 explicitně uvádí synonymie: **rozkyv = rozkmit = amplituda** u se
 
 ## Příbuzné termíny
 
-[kyvadlo](/slovnik/kyvadlo) · [setrvačka](/slovnik/setrvacka) · [cirkulární chyba](/slovnik/cirkularni-chyba) · [doba kyvu](/slovnik/doba-kyvu) · [regulace](/slovnik/regulace)
+[kyvadlo](/slovnik/kyvadlo) · [setrvačka](/slovnik/setrvacka) · [cirkulární chyba](/slovnik/cirkularni-chyba) · [doba kyvu](/slovnik/doba-kyvu) · regulace

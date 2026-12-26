@@ -66,7 +66,7 @@ V síti **jednotného času** (sekundární hodiny řízené centrálním master
 
 ## Související
 
-- [jednotný čas](/slovnik/jednotny-cas) — síťová synchronizace hodin
-- [krystal](/slovnik/krystal) — alternativní oscilátor 30. let dále
+- jednotný čas — síťová synchronizace hodin
+- krystal — alternativní oscilátor 30. let dále
 - [Pragotron](/hodinari/pragotron) — český výrobce síťových hodin
-- [elektrické hodiny](/slovnik/elektricke-hodiny) — širší pojem
+- elektrické hodiny — širší pojem

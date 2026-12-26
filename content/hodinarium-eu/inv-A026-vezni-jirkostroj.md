@@ -29,7 +29,7 @@ karta:
 
 ::photo{src="/img/vezni/026a-jirkostroj.jpg" alt="věžní stroj sestavený ze zachráněných kol — soukolí jicího stroje od Johanna Lissnera (Mikulášovice / Nixdorf, 1881) namontované do nově zhotovené konstrukce rámu, Grahamův krok, pohon závažím" author="Miroslav Baudisch"}
 
-::photo{src="/img/vezni/026b-jirkostroj.jpg" alt="věžní Jirkostroj — detail rámu se zachovaným německým štítkem („Gestiftet v. F H Richter Kaufman in Frankfurt a. Main. Bestellt durch Viltler Oberlehler in Hilgersdorf. Gearbeitet v. Joh. Lissner Uhrmacher in Nixdorf 1881")" author="Miroslav Baudisch"}
+::photo{src="/img/vezni/026b-jirkostroj.jpg" alt="věžní Jirkostroj — detail rámu se zachovaným německým štítkem („Gestiftet v. F H Richter Kaufman in Frankfurt a. Main. Bestellt durch Viltler Oberlehler in Hilgersdorf. Gearbeitet v. Joh. Lissner Uhrmacher in Nixdorf 1881“)" author="Miroslav Baudisch"}
 
 ::photo{src="/img/vezni/026c-jirkostroj.jpg" alt="věžní Jirkostroj A026 — soukolí Lissnerova jicího stroje (Mikulášovice 1881) na archivních snímcích z 1898, celkový pohled" author="Stanislav Marušák"}
 

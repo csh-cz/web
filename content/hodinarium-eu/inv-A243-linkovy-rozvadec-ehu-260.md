@@ -17,7 +17,7 @@ karta:
   umisteni: "Volně (Sál elektro)"
 ---
 
-**Linkový rozváděč EHU 260** rozšiřuje kapacitu hodinové ústředny [**EHU 0660**](/sbirka/inv-A242-ustredna-ehu-0660), kterým se zvýší počet řízených linek o dalších **16**.
+**Linkový rozváděč EHU 260** rozšiřuje kapacitu hodinové ústředny [**EHU 0660**](/sbirka/karta/inv-A242-ustredna-ehu-0660), kterým se zvýší počet řízených linek o dalších **16**.
 
 *Text karty vychází z dokumentu **Popisy strojů 1** (položka 242, 243), Český spolek horologický.*
 

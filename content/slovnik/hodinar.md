@@ -49,8 +49,8 @@ hodinářských **odborných škol**:
 
 ## Příbuzné termíny
 
-[pouzdrář](#pouzdrář), [pražská škola](#pražská-škola),
-[švýcarská škola](#švýcarská-škola), [švarcvaldská škola](#švarcvaldská-škola)
+[pouzdrář](/slovnik/pouzdrar), [pražská škola](/slovnik/prazska-skola),
+[švýcarská škola](/slovnik/svycarska-skola), [švarcvaldská škola](/slovnik/svarcvaldska-skola)
 
 ## Reference
 

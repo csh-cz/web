@@ -23,8 +23,7 @@ U hodin švarcvaldského typu se budicí mechanismus vyskytuje celkem často a t
 
 Objevuje se ale i odlišná technická varianta budicího mechanismu u tohoto typu hodin. Je pro ně typický kulatý skleněný číselník s vyobrazením šipky, třetí mosazná ručka a nad skříňkou stroje velký zvonek věžního tvaru.
 
-**
-D**oba buzení se zde nastavuje mosaznou ručkou, kterou se otáčí ve směru šipky na číselníku. Ručka je upevněna na mosazné trubičce, která je volně nasazena na hodinovém kole. Na trubce je v drážce nasazeno rameno a na jejím spodním obvodě je výřez. Celá trubička je potom pružinou přitlačována proti čepu, který je na hodinovém kole.
+Doba buzení se zde nastavuje mosaznou ručkou, kterou se otáčí ve směru šipky na číselníku. Ručka je upevněna na mosazné trubičce, která je volně nasazena na hodinovém kole. Na trubce je v drážce nasazeno rameno a na jejím spodním obvodě je výřez. Celá trubička je potom pružinou přitlačována proti čepu, který je na hodinovém kole.
 
 ![švarcvaldský budík bez kroku — vnitřek mechanismu, hnací soukolí přetváří točivý pohyb na kmitavý pomocí vačky, kladívko rozeznívá zvonek věžního tvaru nad skříňkou](/img/budiky1/budik_schw3.jpg)Ke spuštění buzení dochází v okamžiku, kdy čep zapadne do výřezu a tím se trubička přitlačována pružinou posune směrem dozadu. Dojde tak i k pohybu ramene, které odblokuje hnací [soukolí](/slovnik/soukoli).
 

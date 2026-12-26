@@ -69,8 +69,8 @@ Po 1800 anglické hodinářství **úpadá**:
 
 ## Příbuzné termíny
 
-[hodinář](#hodinář), [chronometr](#chronometr),
-[krok](#krok), [vlásek](#vlásek), [kompenzace teplotní](#kompenzace-teplotní)
+[hodinář](/slovnik/hodinar), [chronometr](/slovnik/chronometr),
+[krok](/slovnik/krok), [vlásek](/slovnik/vlasek), [kompenzace teplotní](/slovnik/kompenzace-teplotni)
 
 ## Reference
 

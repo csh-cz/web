@@ -35,7 +35,7 @@ pro čtvrťové stroje:
 |---|---|---|
 | **Viertelhammer** | kladívko čtvrťové | úderná páka pro čtvrti |
 | **Viertelhammerauflage** | opírka kladívka čtvrťového | klidová poloha |
-| **Viertelpočetník** | početník čtvrťový | viz [početník](#početník) |
+| **Viertelpočetník** | početník čtvrťový | viz [početník](/slovnik/pocetnik) |
 | **Viertelrohr** | čtvrťová trubička | převodní hřídel |
 | **Viertelschelle** | cimbál čtvrťový | menší zvonek |
 | **Viertelschnabel** | zobáček čtvrťový | aktivační zobáček |
@@ -68,9 +68,9 @@ Sladkovský 1947 popisuje **čtvrťový bicí stroj** v tělese sekce
 
 ## Příbuzné termíny
 
-[bicí stroj](#bicí-stroj), [kladívko](#kladívko),
-[cymbál](#cymbál), [westminster chime](#westminster-chime),
-[grande sonnerie](#grande-sonnerie), [opakovací hodinky](#opakovací-hodinky)
+[bicí stroj](/slovnik/bici-stroj), [kladívko](/slovnik/kladivko),
+[cymbál](/slovnik/cymbal), [westminster chime](/slovnik/westminster-chime),
+grande sonnerie, [opakovací hodinky](/slovnik/opakovaci-hodinky)
 
 ## Reference
 

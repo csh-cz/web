@@ -61,8 +61,8 @@ tradice + středoevropské obchodní pozice.
 
 ## Příbuzné termíny
 
-[hodinář](#hodinář), [švýcarská škola](#švýcarská-škola),
-[časová rovnice](#časová-rovnice)
+[hodinář](/slovnik/hodinar), [švýcarská škola](/slovnik/svycarska-skola),
+[časová rovnice](/slovnik/casova-rovnice)
 
 ## Reference
 

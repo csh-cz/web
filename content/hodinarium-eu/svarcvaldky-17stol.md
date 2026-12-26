@@ -33,7 +33,7 @@ Pokusím se z fotografií a kusých informací prodejce sestavit částečný po
 
 Pozornosti nemůže uniknout ani číselníková deska velmi netradičních proporcí.. Ušoidní, případně kaktusový tvar jí propůjčuje fakt, že ve střední části štítu chybí centrální prvek. (Usuzujeme tak zejména pro kolmé okraje "otvoru".) Číselník má hodiny značeny římskými číslicemi a minuty číslicemi arabskými v pětiminutovém členění. Ručičky bohužel chybí.
 
-Pro ty, kteří vládnou polštinou, uvádím původní text popisu aukce:**
-klasztorny szwardzwald 1650r**
+Pro ty, kteří vládnou polštinou, uvádím původní text popisu aukce:
+**klasztorny szwardzwald 1650r**
 
 *sprzedaje jednnego z pierwszych szwardzwaldow oceniam go na ,,okolo 1650 rok praktycznie caly jest z drewna KWADRANSOWY KURANT NA DZWONKI naciag rzedowy nie stety zachowal sie tylko jeden dzwonek ale jest wzor, jest trzy wagowy na jelita baranie niestety kamieni nie mam bo z tego co slyszalem za wagi sluzyly kamienie, wszystkie kola drewniane kompletny poza drobiazgami tak jak jelita wskazowki,,, posiada wychwyt kolebnikowy wys.50 szer, 22cm*

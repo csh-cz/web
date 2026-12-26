@@ -73,7 +73,7 @@ V opravářské praxi se podle Bureše ve vratných krocích setkáme s pěti ty
 
 ## Příbuzné termíny
 
-[kotva](#kotva), [krokové kolo], [paleta], [vidlička kotvy], [vřetenový krok], [kotvový krok], [Grahamův krok]
+[kotva](/slovnik/kotva), [krokové kolo], [paleta], [vidlička kotvy], [vřetenový krok], [kotvový krok], [Grahamův krok]
 
 ## Reference
 

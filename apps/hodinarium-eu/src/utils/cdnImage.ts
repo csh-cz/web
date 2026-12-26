@@ -33,6 +33,8 @@ export function cdnCacheBust(src: string | undefined | null): string {
 /** Přepíše `/img/...` URL na R2 CDN; externí URL nechá netknutou. */
 export function cdnUrl(src: string | undefined | null): string {
   if (!src) return '';
+  // SVG se na R2 nenahrávají (sync bere jen rastry) — servíruje je Pages.
+  if (/\.svg$/i.test(src)) return src;
   return src.startsWith('/img/') ? `${CDN_BASE}${src}${cdnCacheBust(src)}` : src;
 }
 

@@ -35,7 +35,7 @@ Sušický cituje vzácně doložené **cymbálové orloje** (například původn
 
 ## Příbuzné termíny
 
-[bicí stroj](#bicí-stroj), [kladívko](#kladívko), zvonkostroj, [stupnice]
+[bicí stroj](/slovnik/bici-stroj), [kladívko](/slovnik/kladivko), zvonkostroj, [stupnice]
 
 ## Reference
 

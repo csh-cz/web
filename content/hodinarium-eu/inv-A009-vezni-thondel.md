@@ -19,7 +19,7 @@ tags:
 karta:
   inventarniCislo: "A009"
   umisteni: "Sál věžních hodin"
-  vyrobce: "Rudolf Thöndel (firma [Thöndel](/hodinari/thondel), Uničov)"
+  vyrobce: "Rudolf Thöndel (firma Thöndel, Uničov)"
   signatura: "Thöndel Rud. 191? Mähr. Neustat."
   rokVyroby: "kolem 1910"
   datace: "počátek 20. století"

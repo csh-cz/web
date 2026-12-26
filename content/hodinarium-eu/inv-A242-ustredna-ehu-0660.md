@@ -37,6 +37,6 @@ karta:
 
 ## Rozšíření kapacity
 
-Kapacita hodinové ústředny je rozšířena připojením [**linkového rozváděče EHU 260**](/sbirka/inv-A243-linkovy-rozvadec-ehu-260), kterým se zvýší počet řízených linek o dalších **16**.
+Kapacita hodinové ústředny je rozšířena připojením [**linkového rozváděče EHU 260**](/sbirka/karta/inv-A243-linkovy-rozvadec-ehu-260), kterým se zvýší počet řízených linek o dalších **16**.
 
 *Text karty vychází z dokumentu **Popisy strojů 1** (položka 242, 243), Český spolek horologický.*

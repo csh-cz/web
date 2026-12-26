@@ -64,17 +64,17 @@ hugenotská perzekuce ve Francii.
 **Vrcholní hodináři:**
 
 - **Abraham-Louis Bréguet** (1747–1825, narozen v Neuchâtelu, dílna
- Paříž — viz [francouzská škola](#francouzská-škola))
+ Paříž — viz [francouzská škola](/slovnik/francouzska-skola))
 - **Adolphe Nicole** (1862, švýcarský původ, dílna Londýn — viz
- [chronograf](#chronograf))
+ [chronograf](/slovnik/chronograf))
 - **Henri Piguet** (Vallée de Joux, chronograf 1862)
-- **Henri Golay** (Brusel 1859 — Grande sonnerie, viz [opakovací hodinky](#opakovací-hodinky))
+- **Henri Golay** (Brusel 1859 — Grande sonnerie, viz [opakovací hodinky](/slovnik/opakovaci-hodinky))
 
 ## Příbuzné termíny
 
-[hodinář](#hodinář), [pouzdrář](#pouzdrář),
-[francouzská škola](#francouzská-škola), [chronograf](#chronograf),
-[chronometr](#chronometr), [opakovací hodinky](#opakovací-hodinky)
+[hodinář](/slovnik/hodinar), [pouzdrář](/slovnik/pouzdrar),
+[francouzská škola](/slovnik/francouzska-skola), [chronograf](/slovnik/chronograf),
+[chronometr](/slovnik/chronometr), [opakovací hodinky](/slovnik/opakovaci-hodinky)
 
 ## Reference
 

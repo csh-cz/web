@@ -13,7 +13,7 @@ prekladyFr:
     genus: f
 varianty:
   - kompenzace teplotní
-  - "kompensace** (starší pravopis Sušický/Sladkovský)"
+  - "kompensace (starší pravopis Sušický/Sladkovský)"
   - vyrovnání teplotní
 definice: "Konstrukční opatření v kyvadlu nebo setrvačce, které **vyrovnává změnu účinné délky** (resp. setrvačného momentu) způsobenou teplotní roztažitelností kovů, takže perioda oscilace zůstává nezávislá na okolní teplotě."
 pribuzne:
@@ -49,7 +49,7 @@ Klíčové vynálezy:
 
 ## Příbuzné termíny
 
-[kyvadlo](#kyvadlo) (rtuťové, roštové), [setrvačka](#setrvačka) (kompensační), [chronometr](#chronometr), [invar](#invar), bimetalový proužek
+[kyvadlo](/slovnik/kyvadlo) (rtuťové, roštové), [setrvačka](/slovnik/setrvacka) (kompensační), [chronometr](/slovnik/chronometr), [invar](/slovnik/invar), bimetalový proužek
 
 ## Reference
 

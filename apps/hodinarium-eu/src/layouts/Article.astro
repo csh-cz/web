@@ -11,7 +11,7 @@ import SkupinaClenove from "../components/SkupinaClenove.astro";
 import { pramenTooltip, extractWikiTitle } from "../utils/referenceTypes";
 import { formatCite, getRef } from "../utils/cite";
 import catalog from "../data/catalog.json";
-import { tinyMarkdown } from "../utils/tinyMarkdown";
+import { tinyMarkdown, inlineMarkdown } from '../utils/tinyMarkdown';
 import { hodinariProClanek } from "../data/hodinari";
 import { krokyProClanek } from "../data/kroky";
 import { clanekHref } from "../data/url-helpers";
@@ -296,7 +296,7 @@ const articleJsonLd = {
               return (
                 <li id={`ref-${r.key ?? i + 1}`} class="reference reference-wiki" title={pramenTooltip('wiki')}>
                   {wUrl ? <a href={wUrl} {...deadAttrs(wUrl)} rel="noopener" target="_blank">{wTitle}</a> : <span class="ref-title">{wTitle}</span>}
-                  {r.note && <span class="ref-note"> — {r.note}</span>}
+                  {r.note && <span class="ref-note" set:html={` — ${inlineMarkdown(r.note)}`} />}
                 </li>
               );
             }
@@ -316,7 +316,7 @@ const articleJsonLd = {
                     {r.year !== undefined && <span class="ref-year">({r.year})</span>}
                   </>
                 )}
-                {r.note && <span class="ref-note"> — {r.note}</span>}
+                {r.note && <span class="ref-note" set:html={` — ${inlineMarkdown(r.note)}`} />}
               </li>
             );
           })}

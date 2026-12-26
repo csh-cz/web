@@ -61,7 +61,7 @@ U **opakovacích hodinek** (Taschen­repetiruhren) bývá **opěrák kladívka**
 
 ## Příbuzné termíny
 
-[bicí stroj](#bicí-stroj), [cymbál](#cymbál), [kolíček zdvihací], [zpruha kladívka], [raménko kladívka]
+[bicí stroj](/slovnik/bici-stroj), [cymbál](/slovnik/cymbal), [kolíček zdvihací], [zpruha kladívka], [raménko kladívka]
 
 ## Reference
 

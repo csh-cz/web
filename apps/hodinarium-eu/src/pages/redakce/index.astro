@@ -1,4 +1,5 @@
 ---
+import { inlineMarkdown } from '../../utils/tinyMarkdown';
 import Base from '../../layouts/Base.astro';
 import RedakceReportsPanel from '../../components/RedakceReportsPanel.astro';
 import review from '../../data/_review.json';
@@ -341,7 +342,7 @@ const hodinariTotal = (r.summary.hodinariTotal as number) ?? 40;
             }</span>
             <span class="redakce-section-count">{items.length}</span>
           </header>
-          <p class="redakce-section-desc">{s.description}</p>
+          <p class="redakce-section-desc" set:html={inlineMarkdown(s.description)} />
           <details class="redakce-list-wrapper">
             <summary class="redakce-list-summary">Zobrazit seznam ({items.length})</summary>
             <ul class="redakce-list">

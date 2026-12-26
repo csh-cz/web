@@ -98,7 +98,7 @@ V sériové výrobě Prim Nové Město nad Metují se používaly **automatické
 
 ### Související technologie
 
-- **[Frézování](/slovnik/frezovani)** — pro nerotační součásti (mostky, plotny)
+- **Frézování** — pro nerotační součásti (mostky, plotny)
 - **[Pájení](/slovnik/pajeni)** — pro spojování součástí po obrábění
 - **[Kalení](/slovnik/kaleni)** + **[Popouštění](/slovnik/popousteni)** — finální tepelná úprava
 

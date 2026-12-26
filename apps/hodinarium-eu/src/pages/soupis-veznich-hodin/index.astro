@@ -1,4 +1,5 @@
 ---
+import { stripMarkdown } from '../../utils/tinyMarkdown';
 import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '@csh/ui/components/Breadcrumbs.astro';
 import { getCollection } from 'astro:content';
@@ -326,7 +327,7 @@ function placeMeta(p: { obec: string; cast?: string; kraj?: string; zeme?: strin
               data-kraj={h.data.puvodniMisto.kraj || ''}
               data-stat={h.data.puvodniMisto.zeme || ''}
               data-krok={krokKw}
-              data-krok-full={h.data.krok || ''}
+              data-krok-full={stripMarkdown(h.data.krok)}
               data-stav={h.data.stav}
             >
               <td class="soupis-col-thumb col-thumb">
@@ -356,7 +357,7 @@ function placeMeta(p: { obec: string; cast?: string; kraj?: string; zeme?: strin
                 )}
               </td>
               <td class="col-stav"><span class={`stav-badge ${stavTone[h.data.stav]}`} title={stavTooltip[h.data.stav]}>{stavLabel[h.data.stav]}</span></td>
-              <td class="col-krok"><span class="muted">{h.data.krok || '—'}</span></td>
+              <td class="col-krok"><span class="muted">{stripMarkdown(h.data.krok) || '—'}</span></td>
             </tr>
           );
         })}

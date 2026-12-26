@@ -43,8 +43,8 @@ Journe, Roger W. Smith) jsou vyvíjené in-house od desky.
 
 ## Příbuzné termíny
 
-[werk](#werk), [pouzdro](#pouzdro),
-[soukolí](#soukolí), [setrvačka](#setrvačka), [korunka](#korunka)
+[werk](/slovnik/werk), [pouzdro](/slovnik/pouzdro),
+[soukolí](/slovnik/soukoli), [setrvačka](/slovnik/setrvacka), [korunka](/slovnik/korunka)
 
 ## Reference
 

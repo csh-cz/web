@@ -35,7 +35,7 @@ Pro **bicí stroj typu I (závěrkový)** Sladkovský pro stejnou funkci použí
 
 ## Příbuzné termíny
 
-[bicí stroj](#bicí-stroj), [posůvka], [raménko zapadací], [kolíček zástavný], [početník](#početník)
+[bicí stroj](/slovnik/bici-stroj), [posůvka], [raménko zapadací], [kolíček zástavný], [početník](/slovnik/pocetnik)
 
 ## Reference
 

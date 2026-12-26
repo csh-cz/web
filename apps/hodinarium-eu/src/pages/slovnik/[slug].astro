@@ -89,7 +89,7 @@ const kategorieLabel = KATEGORIE_LABEL[data.kategorie] ?? 'Slovník';
             const tooltip = [note, dolozeno && `Doloženo: ${dolozeno}`]
               .filter(Boolean).join(' — ');
             return (
-              <span class="varianta" title={tooltip || undefined}>
+              <span class="varianta" title={stripMarkdown(tooltip) || undefined}>
                 {term}
                 {status && (
                   <span class={`varianta-badge varianta-status-${status}`}>{status}</span>
@@ -279,6 +279,7 @@ const kategorieLabel = KATEGORIE_LABEL[data.kategorie] ?? 'Slovník';
               const formatted = formatCite(r.bibKey, r.pages ? { pages: r.pages } : undefined) ?? r.bibKey;
               return (
                 <li id={anchorId}>
+                  <span id={`ref-${r.bibKey}`}></span>
                   <span set:html={formatted} />
                   {r.citace && (
                     <blockquote class="slovnik-ref-citace">{r.citace}</blockquote>

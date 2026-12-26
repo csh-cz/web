@@ -8,7 +8,7 @@ import Lightbox from '../../components/Lightbox.astro';
 import { CSH_CONTENT_COMPONENTS } from '../../utils/content-components';
 import { getCollection, render } from 'astro:content';
 import { hodinari } from '../../data/hodinari';
-import { tinyMarkdown } from '../../utils/tinyMarkdown';
+import { tinyMarkdown, inlineMarkdown } from '../../utils/tinyMarkdown';
 import { formatAuthor } from '../../utils/formatAuthor';
 import { pramenTooltip, extractWikiTitle } from '../../utils/referenceTypes';
 import { formatCite, getRef } from '../../utils/cite';
@@ -158,7 +158,7 @@ const pageTitle = `${d.puvodniMisto.obec} ${d.rok} — ${hodinarDisplay || d.hod
   <section class="karta">
     <dl>
       {d.signatura && (<><dt>Signatura</dt><dd><code>{d.signatura}</code></dd></>)}
-      {d.krok && (<><dt>Krok</dt><dd>{d.krok}</dd></>)}
+      {d.krok && (<><dt>Krok</dt><dd set:html={inlineMarkdown(d.krok)} /></>)}
       {d.pohon && (<><dt>Pohon</dt><dd>{d.pohon}</dd></>)}
       {d.pocetCifernik && (<><dt>Počet ciferníků</dt><dd>{d.pocetCifernik}</dd></>)}
       {d.rozmery && (<><dt>Rozměry</dt><dd>{d.rozmery}</dd></>)}
@@ -172,7 +172,7 @@ const pageTitle = `${d.puvodniMisto.obec} ${d.rok} — ${hodinarDisplay || d.hod
           <dd>
             do <strong>{d.prenos.do}</strong>
             {d.prenos.rok && <span> ({d.prenos.rok})</span>}
-            {d.prenos.poznamka && <p class="poznamka">{d.prenos.poznamka}</p>}
+            {d.prenos.poznamka && <p class="poznamka" set:html={inlineMarkdown(d.prenos.poznamka)} />}
           </dd>
         </>
       )}
@@ -292,8 +292,9 @@ const pageTitle = `${d.puvodniMisto.obec} ${d.rok} — ${hodinarDisplay || d.hod
               || 'Wikipedie';
             return (
               <li id={refId} class="reference reference-wiki" title={pramenTooltip('wiki')}>
+                {p.bibKey && !p.key && <span id={`ref-${p.bibKey}`}></span>}
                 {wUrl ? <a href={wUrl} {...deadLinkAttrs(wUrl)} target="_blank" rel="noopener">{wTitle}</a> : <span class="ref-title">{wTitle}</span>}
-                {p.poznamka && <span class="ref-note"> — {p.poznamka}</span>}
+                {p.poznamka && <span class="ref-note" set:html={` — ${inlineMarkdown(p.poznamka)}`} />}
               </li>
             );
           }
@@ -303,8 +304,9 @@ const pageTitle = `${d.puvodniMisto.obec} ${d.rok} — ${hodinarDisplay || d.hod
           if (formatted) {
             return (
               <li id={refId} class={`reference reference-${type}`} title={pramenTooltip(type)}>
+                {p.bibKey && !p.key && <span id={`ref-${p.bibKey}`}></span>}
                 <span class="ref-cite" set:html={formatted} />
-                {p.poznamka && <span class="ref-note"> — {p.poznamka}</span>}
+                {p.poznamka && <span class="ref-note" set:html={` — ${inlineMarkdown(p.poznamka)}`} />}
               </li>
             );
           }
@@ -317,6 +319,7 @@ const pageTitle = `${d.puvodniMisto.obec} ${d.rok} — ${hodinarDisplay || d.hod
           const linkHtml = tinyMarkdown(linkText).replace(/^<p>|<\/p>$/g, '').replace(/<\/p><p>/g, ' ');
           return (
             <li id={refId} class={`reference reference-${type}`} title={pramenTooltip(type)}>
+              {p.bibKey && !p.key && <span id={`ref-${p.bibKey}`}></span>}
               {p.autor && <span class="ref-author">{p.autor}:</span>}{' '}
               {p.url
                 ? <a href={p.url} {...deadLinkAttrs(p.url)} target="_blank" rel="noopener" set:html={linkHtml}></a>

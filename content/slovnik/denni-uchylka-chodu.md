@@ -130,4 +130,4 @@ Cílem **regulace hodin** je dosáhnout přijatelné denní úchylky chodu. Post
 
 ## Příbuzné termíny
 
-[amplituda](/slovnik/amplituda) · [cirkulární chyba](/slovnik/cirkularni-chyba) · [regulace](/slovnik/regulace) · [chronometr](/slovnik/chronometr) · [isochronismus](/slovnik/isochronismus)
+[amplituda](/slovnik/amplituda) · [cirkulární chyba](/slovnik/cirkularni-chyba) · regulace · [chronometr](/slovnik/chronometr) · [isochronismus](/slovnik/isochronismus)

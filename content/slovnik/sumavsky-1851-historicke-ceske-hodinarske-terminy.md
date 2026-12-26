@@ -126,7 +126,7 @@ Většina hesel slovníku má cross-link na
 Šumavského ekvivalent v sekci „Reference".
 
 **Kompletní inventář (36 termínů):**
-[`~/.claude/skills/horologicka-terminologie/reference/glosar.yaml`](/Users/dknespl/.claude/skills/horologicka-terminologie/reference/glosar.yaml)
+`~/.claude/skills/horologicka-terminologie/reference/glosar.yaml`
 — pro každý termín strukturovaný YAML záznam s cs, de, en, fr,
 poznámkami a referencemi.
 

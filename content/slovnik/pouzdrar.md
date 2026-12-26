@@ -51,7 +51,7 @@ Sladkovský 1947 dokumentuje **švýcarský přechod ke specializaci**:
 
 ## Příbuzné termíny
 
-[hodinář](#hodinář), [pouzdro](#pouzdro), [signatura](#signatura)
+[hodinář](/slovnik/hodinar), [pouzdro](/slovnik/pouzdro), [signatura](/slovnik/signatura)
 
 ## Reference
 

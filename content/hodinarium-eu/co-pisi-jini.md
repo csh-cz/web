@@ -48,8 +48,8 @@ Takový popis ovšem působí poněkud nudně. Oč lépe zní "hodiny na pérov�
 
 !
 
-Telefon: **603 502 735
-**email: **kurator** (kyselá ryba) **muzeumhodin. info**
+Telefon: **603 502 735**
+email: **kurator** (kyselá ryba) **muzeumhodin. info**
 
 !
 

@@ -38,9 +38,10 @@ export interface TinyMarkdownOptions {
 export function stripMarkdown(s: string | undefined | null): string {
   if (!s) return '';
   return s
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
     .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
-    .replace(/\*\*([^*\n]+)\*\*/g, '$1')
-    .replace(/(^|[\s(])\*([^*\n]+)\*/g, '$1$2')
+    .replace(/\*\*((?:(?!\n\s*\n)[^*])+)\*\*/g, '$1')
+    .replace(/(^|[\s(])\*(?!\s)((?:(?!\n\s*\n)[^*])+)\*/g, '$1$2')
     .replace(/(^|[\s(])_([^_\n]+)_/g, '$1$2')
     .replace(/`([^`]+)`/g, '$1')
     .replace(/\s*\n\s*/g, ' ')
@@ -62,11 +63,11 @@ export function tinyMarkdown(
   } else {
     html = html.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2">$1</a>');
   }
-  // Bold **text** (ne přes řádek)
-  html = html.replace(/\*\*([^*\n]+)\*\*/g, '<strong>$1</strong>');
+  // Bold **text** — i přes zalomený řádek (YAML blok `|`), ne přes odstavec
+  html = html.replace(/\*\*((?:(?!\n\s*\n)[^*])+)\*\*/g, '<strong>$1</strong>');
   // Italic *text* — po bold (aby se nezasáhly stars uvnitř bold)
   // Vyžaduje boundary před `*` (začátek řádku, mezera, nebo závorka)
-  html = html.replace(/(^|[\s(])\*([^*\n]+)\*/g, '$1<em>$2</em>');
+  html = html.replace(/(^|[\s(])\*(?!\s)((?:(?!\n\s*\n)[^*])+)\*/g, '$1<em>$2</em>');
   // Paragraphs (double newline → </p><p>)
   html = html
     .split(/\n\n+/)
@@ -75,4 +76,17 @@ export function tinyMarkdown(
   // Remove wrapping <p> if it's a single paragraph and only contains inline content
   // (caller can decide; default keep <p>)
   return html;
+}
+
+/**
+ * Inline varianta — bez obalujícího `<p>`, pro vložení do existujícího
+ * `<p>` / `<span>`. Více odstavců oddělí `<br><br>`.
+ */
+export function inlineMarkdown(
+  s: string | undefined | null,
+  options: TinyMarkdownOptions = {}
+): string {
+  return tinyMarkdown(s, options)
+    .replace(/^<p>|<\/p>$/g, '')
+    .replace(/<\/p><p>/g, '<br><br>');
 }

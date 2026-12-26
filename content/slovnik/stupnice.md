@@ -11,7 +11,7 @@ prekladyFr:
   - term: limaçon
 varianty:
   - stupnice (specificky bicí stroj)
-  - "schody** (regionálně)"
+  - "schody (regionálně)"
 definice: "V bicím stroji s početníkem **kotouč ve tvaru schodů** (nebo spirálovité šnečí formy) o 12 výškách, spojený přímo s hodinovou ručkou. Hloubka, do níž **početník** vypadne, závisí na výšce schůdku, který je v daném okamžiku pod ramenem početníku."
 pribuzne:
   - bici-stroj
@@ -34,7 +34,7 @@ Pozor na terminologickou vícenásobnost: **stupnice obecně** = jakákoliv kali
 
 ## Příbuzné termíny
 
-[bicí stroj](#bicí-stroj), [početník](#početník), [posůvka](#posůvka), [kolíček výpustný], [aequační kotouč]
+[bicí stroj](/slovnik/bici-stroj), [početník](/slovnik/pocetnik), [posůvka](/slovnik/posuvka), [kolíček výpustný], [aequační kotouč]
 
 ## Reference
 

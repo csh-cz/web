@@ -106,7 +106,7 @@ const firmyByEra = groupByEra(firmy, true);   // sort podle celého názvu firmy
                 {h.obdobi && h.mesto && <span class="hodinar-sep" aria-hidden="true">·</span>}
                 {h.mesto && <span>{h.mesto}</span>}
               </p>
-              <p class="hodinar-summary" set:html={tinyMarkdown(h.shrnuti).replace(/^<p>|<\/p>$/g, '')}></p>
+              <p class="hodinar-summary" set:html={tinyMarkdown(h.shrnuti, { stripLinks: true }).replace(/^<p>|<\/p>$/g, '')}></p>
               <p class="hodinar-count">
                 {h.relatedSlugs.length > 0
                   ? `${h.relatedSlugs.length} ${h.relatedSlugs.length === 1 ? 'článek' : h.relatedSlugs.length < 5 ? 'články' : 'článků'}`
@@ -136,7 +136,7 @@ const firmyByEra = groupByEra(firmy, true);   // sort podle celého názvu firmy
                 {h.obdobi && h.mesto && <span class="hodinar-sep" aria-hidden="true">·</span>}
                 {h.mesto && <span>{h.mesto}</span>}
               </p>
-              <p class="hodinar-summary" set:html={tinyMarkdown(h.shrnuti).replace(/^<p>|<\/p>$/g, '')}></p>
+              <p class="hodinar-summary" set:html={tinyMarkdown(h.shrnuti, { stripLinks: true }).replace(/^<p>|<\/p>$/g, '')}></p>
               <p class="hodinar-count">
                 {h.relatedSlugs.length > 0
                   ? `${h.relatedSlugs.length} ${h.relatedSlugs.length === 1 ? 'článek' : h.relatedSlugs.length < 5 ? 'články' : 'článků'}`

@@ -117,8 +117,7 @@ Poměrně s jistotou lze tvrdit, že nalezený stroj jsou hodiny, které v roce 
 
 **Karl Kraszl 1806**
 
-!**
-Joseph Kotrbeletz**
+**Joseph Kotrbeletz**
 
 ### Malý stroj (čtvrtek)
 

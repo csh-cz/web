@@ -12,7 +12,7 @@ prekladyFr:
   - term: râteau
 varianty:
   - početník (moderní)
-  - "počítadlo** (méně častá varianta)"
+  - "počítadlo (méně častá varianta)"
 definice: "Ozubený segment v bicím stroji typu „s početníkem a stupnicí\" (Sladkovský 1947 typ II), který svým **vypadnutím** předem započte počet úderů, jež má bicí stroj odbít."
 pribuzne:
   - bici-stroj
@@ -41,7 +41,7 @@ Sladkovský přidává: **početník čtvrťový** má jen 6–7 zubů (bije nej
 
 ## Příbuzné termíny
 
-[bicí stroj](#bicí-stroj), [stupnice], [srdcovka](#srdcovka), [posůvka], [západka početníková], [kolo závěrkové](#kolo-závěrkové)
+[bicí stroj](/slovnik/bici-stroj), [stupnice], [srdcovka](/slovnik/srdcovka), [posůvka], [západka početníková], [kolo závěrkové](/slovnik/kolo-zaverkove)
 
 ## Reference
 

@@ -40,7 +40,7 @@ Tedy u dvourežimového bicího stroje (kombinace závěrkového kola + srdcovky
 
 ## Příbuzné termíny
 
-[bicí stroj](#bicí-stroj), [kolo závěrkové](#kolo-závěrkové), [srdcovka](#srdcovka), [kolíček zdvihací], [kolo náběžné], [kladívko](#kladívko)
+[bicí stroj](/slovnik/bici-stroj), [kolo závěrkové](/slovnik/kolo-zaverkove), [srdcovka](/slovnik/srdcovka), [kolíček zdvihací], [kolo náběžné], [kladívko](/slovnik/kladivko)
 
 ## Reference
 

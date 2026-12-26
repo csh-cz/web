@@ -37,7 +37,7 @@ Funkce: za normálního chodu drží **západka** kolíček v kole náběžném.
 
 ## Příbuzné termíny
 
-[bicí stroj](#bicí-stroj), [raménko zapadací](#raménko-zapadací-výpustné), [kolíček zdvihací], [stupnice](#stupnice), [opakovací stroj]
+[bicí stroj](/slovnik/bici-stroj), [raménko zapadací](/slovnik/ramenko), [kolíček zdvihací], [stupnice](/slovnik/stupnice), [opakovací stroj]
 
 ## Reference
 

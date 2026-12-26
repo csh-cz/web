@@ -944,7 +944,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Česko',
     zeme: 'CZ',
     shrnuti:
-      'Český programátor a popularizátor slunečních hodin, autor webu [vlastafiller.wz.cz](http://vlastafiller.wz.cz/). Vyvinul kalkulační program pro digitální simulaci slunečních hodin (zejména hodin na jižní stěně Hospodářského dvora pražského Klementina). Program byl s jeho souhlasem přepsán do moderního JavaScriptu pro [zobrazení v Hodináriu](/zajimavosti/slunecni_filler).',
+      'Český programátor a popularizátor slunečních hodin, autor webu [vlastafiller.wz.cz](http://vlastafiller.wz.cz/). Vyvinul kalkulační program pro digitální simulaci slunečních hodin (zejména hodin na jižní stěně Hospodářského dvora pražského Klementina). Program byl s jeho souhlasem přepsán do moderního JavaScriptu pro [zobrazení v Hodináriu](/virtualni-muzeum/slunecni-filler).',
     relatedSlugs: ['slunecni-filler', 'slunecni'],
     era: 'soucasnost',
   },
@@ -2283,7 +2283,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Praha',
     zeme: 'CZ',
     shrnuti:
-      'Pražská hodinářská firma druhé poloviny 19. století — dvorní dodavatelé. Doloženi katalogem [Zemské jubilejní výstavy 1891](/clanky/jubilejni-vystava-zemska-1891-hodinari): měsíční opakovací hodiny v gotickém slohu, roční hodiny.',
+      'Pražská hodinářská firma druhé poloviny 19. století — dvorní dodavatelé. Doloženi katalogem [Zemské jubilejní výstavy 1891](/zajimavosti/jubilejni-vystava-zemska-1891-hodinari): měsíční opakovací hodiny v gotickém slohu, roční hodiny.',
     relatedSlugs: ['jubilejni-vystava-zemska-1891-hodinari'],
     era: '19stol',
   },
@@ -2296,7 +2296,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Kolín',
     zeme: 'CZ',
     shrnuti:
-      'Kolínský hodinář konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/clanky/jubilejni-vystava-zemska-1891-hodinari): velké astronomické hodiny s vyrovnávacím (kompenzovaným) kyvadlem.',
+      'Kolínský hodinář konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/zajimavosti/jubilejni-vystava-zemska-1891-hodinari): velké astronomické hodiny s vyrovnávacím (kompenzovaným) kyvadlem.',
     relatedSlugs: ['jubilejni-vystava-zemska-1891-hodinari'],
     era: '19stol',
   },
@@ -2309,7 +2309,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Plzeň',
     zeme: 'CZ',
     shrnuti:
-      'Plzeňský hodinář konce 19. století. Pokrokový sortiment doložený [katalogem 1891](/clanky/jubilejni-vystava-zemska-1891-hodinari): elektrické hodiny, sokolské nástěnné, pendlovky se 7měsíčním nátahem a kalendářními funkcemi. Křestní jméno z iniciály „V." neznámé.',
+      'Plzeňský hodinář konce 19. století. Pokrokový sortiment doložený [katalogem 1891](/zajimavosti/jubilejni-vystava-zemska-1891-hodinari): elektrické hodiny, sokolské nástěnné, pendlovky se 7měsíčním nátahem a kalendářními funkcemi. Křestní jméno z iniciály „V." neznámé.',
     relatedSlugs: ['jubilejni-vystava-zemska-1891-hodinari'],
     era: '19stol',
   },
@@ -2322,7 +2322,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Praha',
     zeme: 'CZ',
     shrnuti:
-      'Pražský hodinář konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/clanky/jubilejni-vystava-zemska-1891-hodinari): měsíční čtvrťové opakovačky bijící na zvonky.',
+      'Pražský hodinář konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/zajimavosti/jubilejni-vystava-zemska-1891-hodinari): měsíční čtvrťové opakovačky bijící na zvonky.',
     relatedSlugs: ['jubilejni-vystava-zemska-1891-hodinari'],
     era: '19stol',
   },
@@ -2387,7 +2387,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Nymburk',
     zeme: 'CZ',
     shrnuti:
-      'Nymburský hodinář konce 19. století (polabská skupina). Doložen [Zemskou jubilejní výstavou 1891](/clanky/jubilejni-vystava-zemska-1891-hodinari): velké hodiny ve slohu renesančním a barokním (period-revival design).',
+      'Nymburský hodinář konce 19. století (polabská skupina). Doložen [Zemskou jubilejní výstavou 1891](/zajimavosti/jubilejni-vystava-zemska-1891-hodinari): velké hodiny ve slohu renesančním a barokním (period-revival design).',
     relatedSlugs: ['jubilejni-vystava-zemska-1891-hodinari'],
     era: '19stol',
   },
@@ -2400,7 +2400,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Mšec',
     zeme: 'CZ',
     shrnuti:
-      'Hodinář ze Mšece (okres Rakovník) konce 19. století. Doložen [katalogem 1891](/clanky/jubilejni-vystava-zemska-1891-hodinari): kyvadlové hodiny s mimořádným **2letým nátahovým intervalem** + kalendářní funkce.',
+      'Hodinář ze Mšece (okres Rakovník) konce 19. století. Doložen [katalogem 1891](/zajimavosti/jubilejni-vystava-zemska-1891-hodinari): kyvadlové hodiny s mimořádným **2letým nátahovým intervalem** + kalendářní funkce.',
     relatedSlugs: ['jubilejni-vystava-zemska-1891-hodinari'],
     era: '19stol',
   },
@@ -2413,7 +2413,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Praha',
     zeme: 'CZ',
     shrnuti:
-      'Pražský hodinář konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/clanky/jubilejni-vystava-zemska-1891-hodinari): posunovací (jumping-hour) hodiny, hodiny s globem, dekorační hodiny.',
+      'Pražský hodinář konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/zajimavosti/jubilejni-vystava-zemska-1891-hodinari): posunovací (jumping-hour) hodiny, hodiny s globem, dekorační hodiny.',
     relatedSlugs: ['jubilejni-vystava-zemska-1891-hodinari'],
     era: '19stol',
   },
@@ -2426,7 +2426,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Jičín',
     zeme: 'CZ',
     shrnuti:
-      'Jičínská spolupráce hodináře Petra Hajného a truhláře Josefa Patery. Doloženi [katalogem 1891](/clanky/jubilejni-vystava-zemska-1891-hodinari): společný výrobek úhledných kyvadlových hodin s ročním nátahem.',
+      'Jičínská spolupráce hodináře Petra Hajného a truhláře Josefa Patery. Doloženi [katalogem 1891](/zajimavosti/jubilejni-vystava-zemska-1891-hodinari): společný výrobek úhledných kyvadlových hodin s ročním nátahem.',
     relatedSlugs: ['jubilejni-vystava-zemska-1891-hodinari'],
     era: '19stol',
   },
@@ -2439,7 +2439,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Kolín',
     zeme: 'CZ',
     shrnuti:
-      'Kolínský hodinář konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/clanky/jubilejni-vystava-zemska-1891-hodinari): roční hodiny (long-duration regulátor).',
+      'Kolínský hodinář konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/zajimavosti/jubilejni-vystava-zemska-1891-hodinari): roční hodiny (long-duration regulátor).',
     relatedSlugs: ['jubilejni-vystava-zemska-1891-hodinari'],
     era: '19stol',
   },
@@ -2452,7 +2452,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Broumov',
     zeme: 'CZ',
     shrnuti:
-      'Broumovský továrník budíků konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/clanky/jubilejni-vystava-zemska-1891-hodinari). Atribuce nejistá — možná pobočka německé firmy Gustav Becker (Świebodzice), možná samostatný česko-německý hodinář.',
+      'Broumovský továrník budíků konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/zajimavosti/jubilejni-vystava-zemska-1891-hodinari). Atribuce nejistá — možná pobočka německé firmy Gustav Becker (Świebodzice), možná samostatný česko-německý hodinář.',
     relatedSlugs: ['jubilejni-vystava-zemska-1891-hodinari'],
     era: '19stol',
   },
@@ -2465,7 +2465,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Chomutov',
     zeme: 'CZ',
     shrnuti:
-      'Chomutovský hodinářský technik konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/clanky/jubilejni-vystava-zemska-1891-hodinari): chronometr (vzácný v cs produkci té doby).',
+      'Chomutovský hodinářský technik konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/zajimavosti/jubilejni-vystava-zemska-1891-hodinari): chronometr (vzácný v cs produkci té doby).',
     relatedSlugs: ['jubilejni-vystava-zemska-1891-hodinari'],
     era: '19stol',
   },
@@ -2478,7 +2478,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Praha-Žižkov',
     zeme: 'CZ',
     shrnuti:
-      'Hodinář ze Žižkova (samostatná obec do 1922) konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/clanky/jubilejni-vystava-zemska-1891-hodinari): vkusné pendlovky.',
+      'Hodinář ze Žižkova (samostatná obec do 1922) konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/zajimavosti/jubilejni-vystava-zemska-1891-hodinari): vkusné pendlovky.',
     relatedSlugs: ['jubilejni-vystava-zemska-1891-hodinari'],
     era: '19stol',
   },
@@ -2491,7 +2491,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Zásmuky',
     zeme: 'CZ',
     shrnuti:
-      'Hodinář ze Zásmuk (okres Kolín) konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/clanky/jubilejni-vystava-zemska-1891-hodinari): hodiny se „zvláštním ukazováním hodin a minut" — patrně nestandardní indikační systém.',
+      'Hodinář ze Zásmuk (okres Kolín) konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/zajimavosti/jubilejni-vystava-zemska-1891-hodinari): hodiny se „zvláštním ukazováním hodin a minut" — patrně nestandardní indikační systém.',
     relatedSlugs: ['jubilejni-vystava-zemska-1891-hodinari'],
     era: '19stol',
   },
@@ -2504,7 +2504,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Praha',
     zeme: 'CZ',
     shrnuti:
-      'Pražský pouzdrář hodinek konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/clanky/jubilejni-vystava-zemska-1891-hodinari): vkusná pouzdra na hodinky. Vztah k hodináři [Otakaru Šťastnému](/hodinari/otakar-stastny) z téhož katalogu nepotvrzen.',
+      'Pražský pouzdrář hodinek konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/zajimavosti/jubilejni-vystava-zemska-1891-hodinari): vkusná pouzdra na hodinky. Vztah k hodináři [Otakaru Šťastnému](/hodinari/otakar-stastny) z téhož katalogu nepotvrzen.',
     relatedSlugs: ['jubilejni-vystava-zemska-1891-hodinari'],
     era: '19stol',
   },
@@ -2517,7 +2517,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Nová Paka',
     zeme: 'CZ',
     shrnuti:
-      'Hodinář z Nové Paky (Podkrkonoší) konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/clanky/jubilejni-vystava-zemska-1891-hodinari): funkční model Pražského orloje v malém měřítku — řemeslná kuriozita.',
+      'Hodinář z Nové Paky (Podkrkonoší) konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/zajimavosti/jubilejni-vystava-zemska-1891-hodinari): funkční model Pražského orloje v malém měřítku — řemeslná kuriozita.',
     relatedSlugs: ['jubilejni-vystava-zemska-1891-hodinari'],
     era: '19stol',
   },

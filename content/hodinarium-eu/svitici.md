@@ -76,8 +76,8 @@ Hodiny jsou velmi dekorativní, neobvyklé a na první pohled zaujmou. Majitel �
 
 **Další způsoby osvětlení**
 
-- **Svítící ručičky a číslice - neonové hodiny a pod.
-    **Povívejte se třeba na do digitálního archívu ateliéru Šechtl Voseček. Vybrali jsme například snímky
+- **Svítící ručičky a číslice - neonové hodiny a pod.**
+    Povívejte se třeba na do digitálního archívu ateliéru Šechtl Voseček. Vybrali jsme například snímky
     - **[Spořitelna Tábor](http://sechtl-vosecek.ucw.cz/cml/desky/deska1031.html)**
     - **[Grand hotel Tábor](http://sechtl-vosecek.ucw.cz/cml/desky/deska1023.html)**
 - Ostatní - pasivně světélkující budíky a hodinky, ...
@@ -99,7 +99,9 @@ Hodiny jsou velmi dekorativní, neobvyklé a na první pohled zaujmou. Majitel �
 - *Podobné jsou i "Nejnovější **kapličkové hodiny** as 80 cm vysoké, **s červenou lampičkou**, v nádherně provedené dřevěné schráně, s Kristem na kříži, dobře jdoucím hodinovým strojem aneb se strojkem hrajícím svaté písně ...K12.*
 - *Se strojem hodinovým a hracím ...K 15."*
 
-- ***Noční hodiny*** *s dvojzvonkovým budíčkem a **patentovanou nepáchnoucí petrolejovou lampu**, 32 cm vysoké....K 12.- Lampa se naplní petrolejem a kvůli bezpečí uzavře se kovovým kloboučkem. Rozžehne-li s lampa, je tím číselník z mléčného skla osvětlen tou měrou, že lze pohodlně viděti, kolik je hodin. Zároveň je okolí slabě osvětleno. Výdaj za svítivo činí týdně 8 haléřů."**![dětské svítící noční hodiny — moderní příjemnější varianta určená do dětských pokojíčků](/img/elektrika/svitici/detske1.jpg)*
+- ***Noční hodiny*** *s dvojzvonkovým budíčkem a **patentovanou nepáchnoucí petrolejovou lampu**, 32 cm vysoké....K 12.- Lampa se naplní petrolejem a kvůli bezpečí uzavře se kovovým kloboučkem. Rozžehne-li s lampa, je tím číselník z mléčného skla osvětlen tou měrou, že lze pohodlně viděti, kolik je hodin. Zároveň je okolí slabě osvětleno. Výdaj za svítivo činí týdně 8 haléřů."*
+
+![dětské svítící noční hodiny — moderní příjemnější varianta určená do dětských pokojíčků](/img/elektrika/svitici/detske1.jpg)
 
 **Noční hodiny**
 

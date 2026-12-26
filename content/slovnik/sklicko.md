@@ -46,7 +46,7 @@ Pro montáž do pouzdra:
 
 ## Příbuzné termíny
 
-[pouzdro](#pouzdro), [rubínový kámen](#rubínový-kámen)
+[pouzdro](/slovnik/pouzdro), [rubínový kámen](/slovnik/rubinovy-kamen)
 (safír stejný materiál — Al₂O₃)
 
 ## Reference

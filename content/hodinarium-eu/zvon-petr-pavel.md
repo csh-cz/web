@@ -19,8 +19,7 @@ tldr: 'Hlavní zvon soběslavské věže o průměru 144 cm a hmotnosti přibli�
 
 **Hlavní zvon soběslavské věže.
 Vysvěcený v roce 1492, přelit v roce 1663.**
-**
-SPODNÍ PRŮMĚR 144 CM**
+**SPODNÍ PRŮMĚR 144 CM**
 **HMOTNOST cca 1800 KG** (původní uváděná hmotnost 1440 kg)
 **HMOTNOST SRDCE** **cca 100 KG**
 

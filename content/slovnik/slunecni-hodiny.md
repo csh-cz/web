@@ -19,7 +19,7 @@ pribuzne:
 
 ## Výklad
 
-Sluneční hodiny ukazují **pravý sluneční čas** (čas vázaný na okamžitou polohu Slunce na obloze), který se v průběhu roku liší od **středního slunečního času** (rovnoměrně rozděleného) až o ±16 minut — viz [časová rovnice](#časová-rovnice).
+Sluneční hodiny ukazují **pravý sluneční čas** (čas vázaný na okamžitou polohu Slunce na obloze), který se v průběhu roku liší od **středního slunečního času** (rovnoměrně rozděleného) až o ±16 minut — viz [časová rovnice](/slovnik/casova-rovnice).
 
 Sušický 1900 popisuje **základní typy**:
 - **Stěnné** (vertikální, na fasádě budovy)
@@ -38,7 +38,7 @@ Veškerý dnešní mechanismus hodin (analogový i digitální) je pouze **simul
 
 ## Příbuzné termíny
 
-[gnómon](#gnómon), [časová rovnice](#časová-rovnice), [kvadrant](#kvadrant), pravý sluneční čas, střední sluneční čas, [analemma], polární výška
+[gnómon](/slovnik/gnomon), [časová rovnice](/slovnik/casova-rovnice), [kvadrant](/slovnik/kvadrant), pravý sluneční čas, střední sluneční čas, [analemma], polární výška
 
 ## Reference
 

@@ -46,8 +46,7 @@ chronologický výpis z archivních dokumentů a hypotézy vzniku
 
 - **1545 – smlouva s hodinářským mistrem Michalem z Českých Budějovic na postavení nových hodin a udělání sféry (číselníku).** **Na nový stroj koupeno 96 liber železa** za 2 kopy 16 gr. **Později přikoupeno od soběslavského kováře Kocourka ještě železo za 1 kopu 4 gr 2 d.** Mistr Michal pracoval na hodinách v dílně kováře Vaňka a jedl a pil u Bartoše Kuželky za celkovou sumu 45 gr 1d. Mezitím se ve věži připravovala komora. Práce za ½ kopy provedl truhlář Mikuláš. Novou sféru namaloval malíř Hons za 5 kop. Celková cena zaplacená mistru Michalovi není známa. Prokazatelně obdržel 6 kop, stravu a naturálie.
 
-    **Hodiny byly českého typu, které ukazovaly 24 hodin. První hodina začínala odpoledne o nynější 16. hodině. Začátek se ale měnil podle roční doby. Jan zámečník dělal k hodinám zámek a panty. Jíra Mohayl dělal za 4 gr. válce k hodinám. Mikuláš truhlář vyrobil rám s okenicí ke sféře za 6 gr.
-    **
+    Hodiny byly českého typu, které ukazovaly 24 hodin. První hodina začínala odpoledne o nynější 16. hodině. Začátek se ale měnil podle roční doby. Jan zámečník dělal k hodinám zámek a panty. Jíra Mohayl dělal za 4 gr. válce k hodinám. Mikuláš truhlář vyrobil rám s okenicí ke sféře za 6 gr.
 
 - 1574 - za Jana Maška zaplaceno Klaudovi za hodiny 30 gr. (stejně tak za Jana Rozoumka a Mikuláše Čapka) (II L)
 
@@ -79,8 +78,8 @@ chronologický výpis z archivních dokumentů a hypotézy vzniku
 - **1677** – 4. ledna - soběslavští žádají rychtáře z Jindřichova Hradce, aby zadržel tamního hodináře ohledně výroby hodin, jak se před ¼ rokem zavázal (kopiář).
     V únoru byly hodiny do Soběslavi konečně převezeny.
 
-    - **Účet za hodiny:
-        **Jakubovi Tuzvaldovi za obnovení číselníku 3 zl. 4 kr.
+    - **Účet za hodiny:**
+        Jakubovi Tuzvaldovi za obnovení číselníku 3 zl. 4 kr.
         za 4 knihy zlata pro cifry po 3 zl., učiní 12 zl.
         za 30 žejdlíků oleje lněného po 6 kr., učiní 3 zl.
         malíři od pozlacení cifer a co za potřebí bylo 12 zl. 45 kr.
@@ -118,8 +117,8 @@ chronologický výpis z archivních dokumentů a hypotézy vzniku
 
 - 1730 – zámečník Václav Bažant při hodinách na věži ke čtvrtím pro vytahování váh nový kolo z obecního železa udělal, dráty potrhaný zase novým vyvázal u cimbálu kladiva, aby lépe bily přirychtoval a pera pod ně udělal, větrník též při čtvrtech spravil, na čepy dvě zdířky udělal, dáno mu 5 zl.
 
-- **1743 – na hřídeli krokového kola signovaná oprava Johan Höner Kraslice
-    ***(Johan Höner z Bechyně byl známý stavitel věžních hodin 18. století. )*
+- **1743 – na hřídeli krokového kola signovaná oprava Johan Höner Kraslice**
+    *(Johan Höner z Bechyně byl známý stavitel věžních hodin 18. století. )*
 
 - **1791 - na stroji signovaná oprava Wasmon 1791** (srovnej 1794)
 

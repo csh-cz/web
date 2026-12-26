@@ -67,8 +67,8 @@ průmyslovou výrobu. Vídenské dílny ekonomicky nemohly konkurovat
 
 ## Příbuzné termíny
 
-[hodinář](#hodinář), [švarcvaldská škola](#švarcvaldská-škola),
-[regulátor](#regulátor), [kyvadlo](#kyvadlo)
+[hodinář](/slovnik/hodinar), [švarcvaldská škola](/slovnik/svarcvaldska-skola),
+[regulátor](/slovnik/regulator), [kyvadlo](/slovnik/kyvadlo)
 
 ## Reference
 

@@ -26,7 +26,7 @@ Vynálezem grande sonnerie v náramkové formě:
 > „Grande sonnerie vynalezl v roce 1859 Henri Golay v Bruselu. Jest
 > to bicí stroj, který samočinně bije hodiny a čtvrtě, stisknutím
 > spouště opakovací bije pak hodiny, čtvrtě a minuty."
-> *(Sladkovský 1947 — viz též heslo [bicí stroj](#bicí-stroj))*
+> *(Sladkovský 1947 — viz též heslo [bicí stroj](/slovnik/bici-stroj))*
 
 **Klíčové rozdíly v provozu:**
 
@@ -71,9 +71,9 @@ Grande Sonnerie.
 
 ## Příbuzné termíny
 
-[bicí stroj](#bicí-stroj), [opakovací hodinky](#opakovací-hodinky),
-[čtvrťové bití](#čtvrťové-bití), [westminster chime](#westminster-chime),
-[perovník](#perovník)
+[bicí stroj](/slovnik/bici-stroj), [opakovací hodinky](/slovnik/opakovaci-hodinky),
+[čtvrťové bití](/slovnik/ctvrtove-biti), [westminster chime](/slovnik/westminster-chime),
+[perovník](/slovnik/perovnik)
 
 ## Reference
 

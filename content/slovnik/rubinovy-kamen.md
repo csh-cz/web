@@ -15,8 +15,8 @@ prekladyFr:
 varianty:
   - rubínový kámen
   - kámen ložiskový
-  - "ložisko** (s drahokamem)"
-  - "rubín** (zkrátka)"
+  - "ložisko (s drahokamem)"
+  - "rubín (zkrátka)"
 definice: "Drobné válcovité ložisko z **uměle pěstovaného rubínu** (korund, Al₂O₃ s příměsí Cr) zaražené do desky nebo můstku, které **snižuje tření** čepu otáčejícího se kola. V současnosti standardní řešení u všech kvalitních mechanických hodin."
 pribuzne:
   - setrvacka
@@ -58,7 +58,7 @@ V opěrném kotouči setrvačky se rubín objevuje jako **kotoučový kámen** (
 
 ## Příbuzné termíny
 
-[setrvačka](#setrvačka), [paleta](#paleta), [krok](#krok), [chronometr](#chronometr), čep, ložisko
+[setrvačka](/slovnik/setrvacka), [paleta](/slovnik/paleta), [krok](/slovnik/krok), [chronometr](/slovnik/chronometr), čep, ložisko
 
 ## Reference
 

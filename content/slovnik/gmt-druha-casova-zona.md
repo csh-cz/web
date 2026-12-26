@@ -62,8 +62,8 @@ nomenklatuře zůstává **„GMT"** (značkový tag, Rolex GMT-Master 1955).
 
 ## Příbuzné termíny
 
-[časová rovnice](#časová-rovnice),
-[chronometr](#chronometr), [korunka](#korunka)
+[časová rovnice](/slovnik/casova-rovnice),
+[chronometr](/slovnik/chronometr), [korunka](/slovnik/korunka)
 
 ## Reference
 

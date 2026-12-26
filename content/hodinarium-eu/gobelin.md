@@ -18,11 +18,11 @@ Jsou to hodiny jedna báseň ??
 
 ![Kulaté vyšívané nástěnné hodiny s květinovým brokátovým podkladem (růžové růže, zlaté listy), zelené skleněné cabochony místo číslic, jediná černá ručka v pozlaceném dřevěném rámu](/img/ujete/gobelin.jpg)
 
-\*\*Trpaslík a jeho rýč-
+Trpaslík a jeho rýč-
 prý že je to leda kýč,
 jak ale odpovědět na otázku -
 co jsou
-hodiny vyšívané na zakázku ?\*\*
+hodiny vyšívané na zakázku ?
 
 ![Čtvercové vyšívané hodiny s mariánským motivem — Madona s dítětem na trůnu na červeném pozadí, římské číslice a zlaté ornamenty v rozích](/img/ujete/vysivka4.jpg)
 

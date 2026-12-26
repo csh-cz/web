@@ -18,7 +18,7 @@ tags:
 karta:
   inventarniCislo: "A036"
   umisteni: "Sál věžních hodin"
-  vyrobce: "[Thöndel](/hodinari/thondel) (Uničov / Mährisch Neustadt)"
+  vyrobce: "Thöndel (Uničov / Mährisch Neustadt)"
   pridanoDoSbirky: "2025"
   majitel: "zápůjčka"
   vztahKeSbirce: "zápůjčka"

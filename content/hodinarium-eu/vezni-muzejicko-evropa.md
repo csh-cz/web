@@ -110,4 +110,4 @@ Sbírka převážně věžních hodin, kterou shromáždil a muzeum provozuje In
 Muzejíčko mělo za sebou pouhé tři roky existence. Následně byla expozice přesunuta na zámek v Děčíně, zejména pro vstřícnější přístup oficiálních míst a zásadně byla rozšířena. Z věžního muzejíčka Soběslav se stalo půdní "muzeum" s názvem Hodinárium Děčín. V Soběslavi zůstal starý soběslavský stroj. Takových v republice mnoho není. Věž stále stojí za návštěvu.
 
 **Na stránkách** [https://f-k-turmuhren.de/museen](https://f-k-turmuhren.de/museen)
-najdete mnohem širší přehled muzeí zabývajících se věžními hodinami.**
+najdete mnohem širší přehled muzeí zabývajících se věžními hodinami.

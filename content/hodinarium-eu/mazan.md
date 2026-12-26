@@ -25,7 +25,7 @@ Dejme již slovo autorovi:
 
 *"Vychádzajúc z určitých logických požiadaviek, zaužívaným princípom u časomerných zariadení ako aj podobnostiam s prírodnými fenoménmi (pochopiteľné aj pre deti až "cudzie" civilizácie) ma napadla určitá zostava, ktorú som si potom (tak trochu zo žartu) prihlásil k registrácii."*
 
-***Ondrej M a z a n
+***Ondrej M a z a n***
 
 Pan Ondrej Mazan navrhl časovou symboliku, která kombinuje analogové a digitální zobrazení času s dalšímu údaji. "Oko" pana Mazana ukazuje dobu východu a západu Slunce a tedy podíl noci a dne v různé zeměpisné poloze a v různé části roku. V konkrétní prezentaci se zobrazuje ještě datum, den v týdnu, čas východu a západu Slunce a celosvětově jednotný [internetový čas](/zajimavosti/decimalky#internet).
 

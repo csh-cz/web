@@ -1,4 +1,5 @@
 ---
+import { inlineMarkdown } from '../utils/tinyMarkdown';
 /**
  * Renderer pro frontmatter `editorNotes[]` field.
  *
@@ -49,7 +50,7 @@ const iconByLevel = {
       <span class="editor-note-meta" aria-hidden="true">viditelné jen přihlášenému editorovi</span>
     </header>
     <div class="editor-note-body">
-      <p>{n.text}</p>
+      <p set:html={inlineMarkdown(n.text)} />
       <button type="button" class="editor-note-resolve" data-action="resolve-editor-note">
         <i class="fa-solid fa-check" aria-hidden="true"></i> Vyřízeno (smazat tuto poznámku z MDX)
       </button>

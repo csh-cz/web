@@ -12,9 +12,9 @@ prekladyFr:
     genus: m
 varianty:
   - isochronismus
-  - "isochronický** (adj.)"
-  - "rovnodobý** (Sladkovský 1947)"
-  - "stejnodobý** (Sušický 1900)"
+  - "isochronický (adj.)"
+  - "rovnodobý (Sladkovský 1947)"
+  - "stejnodobý (Sušický 1900)"
 definice: "Vlastnost oscilátoru — kyvadla nebo setrvačky — že **délka jednoho kyvu nezávisí na rozkyvu** (amplitudě). Klíčová podmínka přesnosti hodin: čím lépe je oscilátor isochronní, tím méně kolísavá je jeho doba kyvu při změnách hnací síly nebo polohy."
 pribuzne:
   - kyvadlo
@@ -47,7 +47,7 @@ Tedy isochronismus setrvačky **závisí především na geometrii vlásku**. Te
 
 ## Příbuzné termíny
 
-[kyvadlo](#kyvadlo), [setrvačka](#setrvačka), [vlásek](#vlásek), [chronometr](#chronometr), [krok](#krok), Phillipsova křivka, Breguetova křivka
+[kyvadlo](/slovnik/kyvadlo), [setrvačka](/slovnik/setrvacka), [vlásek](/slovnik/vlasek), [chronometr](/slovnik/chronometr), [krok](/slovnik/krok), Phillipsova křivka, Breguetova křivka
 
 ## Reference
 

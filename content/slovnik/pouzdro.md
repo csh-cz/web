@@ -13,7 +13,7 @@ prekladyFr:
     genus: m
 varianty:
   - pouzdro
-  - "skříně** (archaicky"
+  - "skříně (archaicky)"
   - Špatný)
   - kapsel
 definice: "Vnější schránka hodinek — drží stroj uvnitř, chrání ho před prachem, vodou, nárazy a magnetickým polem. Skládá se z **obroučku** (carrure / middle), **dna** (back / fond) a **rámku se sklíčkem** (lunette / bezel)."
@@ -53,8 +53,8 @@ Sladkovský 1947 dokumentuje **chronologii materiálů**:
 
 ## Příbuzné termíny
 
-[sklíčko](#sklíčko), [korunka](#korunka),
-[kalibr](#kalibr), [werk](#werk)
+[sklíčko](/slovnik/sklicko), [korunka](/slovnik/korunka),
+[kalibr](/slovnik/kalibr), [werk](/slovnik/werk)
 
 ## Reference
 

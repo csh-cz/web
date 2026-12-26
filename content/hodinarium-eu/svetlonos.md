@@ -15,7 +15,7 @@ tldr: 'Čtyřmetrová socha v Sezimově Ústí coby horizontální sluneční ho
 ---
 ![Socha Strážce času v Sezimově Ústí jako horizontální sluneční hodiny — stín ukazuje 10:50 (snímek 12. 3. 2007 v 11:03), nachází se před čárou rovníku, odpovídá místnímu pravému slunečnímu času](/img/slunecni/svetlonos.jpg)
 
-Sluneční hodiny symbolizují sepětí člověka s přírodou. Proto jsem rád, že například i v Sezimově Ústí byla postavena nová čtyřmetrová **socha Strážce času - artefakt s funkcí [slunečních hodin](/slovnik/slunecni-hodiny)**. (Web autora [**zde**](http://www.gibbus.cz/)). Podrobnější informace hodinářské najdete i v [**katalogu**](http://astro.mff.cuni.cz/mira/sh/sh.php?rec=18315) slunečních hodin**.** Jsem rád že hodiny byly postaveny i přes rozporuplné reakce, které to vyvolalo.
+Sluneční hodiny symbolizují sepětí člověka s přírodou. Proto jsem rád, že například i v Sezimově Ústí byla postavena nová čtyřmetrová **socha Strážce času - artefakt s funkcí [slunečních hodin](/slovnik/slunecni-hodiny)**. (Web autora [**zde**](http://www.gibbus.cz/)). Podrobnější informace hodinářské najdete i v [**katalogu**](http://astro.mff.cuni.cz/mira/sh/sh.php?rec=18315) slunečních hodin. Jsem rád že hodiny byly postaveny i přes rozporuplné reakce, které to vyvolalo.
 
 Kupodivu polemika o vhodnosti této sochy probírá také otázku, jaký čas vlastně [sluneční hodiny](/slovnik/slunecni-hodiny) mají ukazovat. Fotografie Strážce času byla pořízena 12.3.2007 v 11:03. Stín ukazuje přibliž 10:50 a nachází se před čárou rovníku. Údaj odpovídá místnímu slunečnímu času.
 

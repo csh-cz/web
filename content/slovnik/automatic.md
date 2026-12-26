@@ -17,7 +17,7 @@ prekladyFr:
     genus: m
 varianty:
   - automatic
-  - "samonatahovací** (preferovaný cs ekvivalent)"
+  - "samonatahovací (preferovaný cs ekvivalent)"
 definice: "Hodinky, které **získávají energii z pohybu zápěstí** nositele — výkyvný **rotor** uvnitř pouzdra reaguje na zrychlení a přes rotor reverser napíná **tažné péro** v perovníku. Typicky drží „rezervu chodu\" 38–80 hodin (luxury kalibry až 8 dní)."
 pribuzne:
   - korunka
@@ -69,8 +69,8 @@ přidaný odpor.
 
 ## Příbuzné termíny
 
-[korunka](#korunka), [perovník](#perovník),
-[pero (tažné péro)](#pero-tažné-péro), [kalibr](#kalibr)
+[korunka](/slovnik/korunka), [perovník](/slovnik/perovnik),
+[pero (tažné péro)](/slovnik/pero), [kalibr](/slovnik/kalibr)
 
 ## Reference
 

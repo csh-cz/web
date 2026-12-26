@@ -13,6 +13,7 @@ import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse as yamlParse } from 'yaml';
+import { isPubliclyBuildable, type WorkflowMeta } from '../apps/hodinarium-eu/src/utils/workflow-visibility';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -145,7 +146,12 @@ function extractExcerpt(body: string): string {
   if (buf.length) paras.push(buf.join(' '));
   const first = paras.find((p) => p.length > 50) ?? paras[0] ?? '';
   // Strip Markdown odkazy [text](url) → text
-  const stripped = first.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[*_`]/g, '');
+  const stripped = first
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, '')   // inline obrázky
+    .replace(/\[([^\]]*)\]\([^)]+\)/g, '$1')
+    .replace(/[*_`]/g, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
   return stripped.length > 220 ? stripped.slice(0, 217) + '…' : stripped;
 }
 
@@ -220,6 +226,9 @@ async function main() {
     // /tagy, /kronika, related-karty list, search corpus). Editor přístup k draftům
     // jde přes /redakce/drafts (server-side listing přes getCollection).
     if (fm.draft === true) continue;
+    // Rozpracované články bez `publicDuringEdit` se nevygenerují (404), takže
+    // nepatří ani do výpisů. Stejné pravidlo jako utils/workflow-visibility.ts.
+    if (!isPubliclyBuildable(fm.workflow as WorkflowMeta | undefined)) continue;
 
     const podsekce = typeof fm.podsekce === 'string' ? fm.podsekce : undefined;
 

@@ -34,7 +34,7 @@ Symbióza technického a výtvarného pohledu na hodiny je sice zde vychýlena n
 
 Nehodláme hledat dělící čáru mezi kinetickým artefaktem a designovými hodinami. Jsme rádi, že oba jsou.
 
-Některé "hodiny" jsme ukázali, jiné pro inspiraci na dalších odkazech..**
+Některé "hodiny" jsme ukázali, jiné pro inspiraci na dalších odkazech..
 
 - **[Clayton Boyer Clock Designs](http://www.lisaboyer.com/Claytonsite/Claytonsite1.htm)**
 

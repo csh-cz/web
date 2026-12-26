@@ -33,7 +33,7 @@ thumbnail: '/img/vezni/023a-jilove.jpg'
 
 ::photo{src="/img/vezni/023a-jilove.jpg" alt="věžní hodiny z kostela Nejsvětější Trojice v Jílovém u Děčína (1859) — rozměrný stroj (šířka 160 cm) s rámem ze železných kovaných pásů spojených železnými maticemi, vratný kotvový krok připomínající dílnu Ferdinanda Londenspergera, tři funkční celky (jicí + čtvrťové bití + celé hodiny)" author="Miroslav Baudisch"}
 
-::photo{src="/img/vezni/023b-jilove.jpg" alt="věžní hodiny Jílové — detail soukolí a kotvy s charakteristickým tvarem podobným Londenspergerovým strojům, vyražená značka „H" na jednom kovaném dílu" author="Miroslav Baudisch"}
+::photo{src="/img/vezni/023b-jilove.jpg" alt="věžní hodiny Jílové — detail soukolí a kotvy s charakteristickým tvarem podobným Londenspergerovým strojům, vyražená značka „H“ na jednom kovaném dílu" author="Miroslav Baudisch"}
 
 ::photo{src="/img/vezni/023c-jilove.jpg" alt="věžní hodiny Jílové — boční pohled na lanové bubny ze dřeva, na nichž se navíjela závěsná lana s těžkými závažími z upravených pískovcových sloupců" author="Miroslav Baudisch"}
 

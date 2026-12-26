@@ -1921,3 +1921,8 @@ body[data-editor-mode] article[data-draft="true"] > .draft-banner code {
     margin: 1.25rem auto !important;
   }
 }
+
+/* Méně důležité položky horní navigace — pod 1600 px by se menu nevešlo. */
+@media (max-width: 1599.98px) {
+  .site-header .nav-wide { display: none; }
+}

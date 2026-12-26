@@ -12,7 +12,7 @@ prekladyFr:
     genus: m
 varianty:
   - werk (germanism v žargonu)
-  - "stroj** (Špatný 1882"
+  - "stroj (Špatný 1882)"
 definice: "Vlastní **mechanický stroj** hodin — soukolí, krok, oscilátor, perovník, krokové kolo a ručky — bez pouzdra a číselníku. V kapesních / náramkových hodinkách obvykle synonymum s **kalibrem** v konkrétní instanci (kalibr je typ, werk je kus)."
 pribuzne:
   - kalibr
@@ -39,8 +39,8 @@ literatuře (Sušický, Sladkovský, Bureš) výhradně **„stroj"**.
 
 ## Příbuzné termíny
 
-[kalibr](#kalibr), [soukolí](#soukolí),
-[bicí stroj](#bicí-stroj), [pouzdro](#pouzdro)
+[kalibr](/slovnik/kalibr), [soukolí](/slovnik/soukoli),
+[bicí stroj](/slovnik/bici-stroj), [pouzdro](/slovnik/pouzdro)
 
 ## Reference
 

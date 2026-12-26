@@ -57,8 +57,8 @@ databází (např. Sotheby's archív, *Patek Philippe Provenance*).
 
 ## Příbuzné termíny
 
-[pouzdro](#pouzdro), [kalibr](#kalibr),
-[werk](#werk)
+[pouzdro](/slovnik/pouzdro), [kalibr](/slovnik/kalibr),
+[werk](/slovnik/werk)
 
 ## Reference
 

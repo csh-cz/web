@@ -55,8 +55,8 @@ vodotěsnost — uživatel ji musí odšroubovat než vytáhne.
 
 ## Příbuzné termíny
 
-[kalibr](#kalibr), [pouzdro](#pouzdro),
-[perovník](#perovník), [pero (tažné péro)](#pero-tažné-péro)
+[kalibr](/slovnik/kalibr), [pouzdro](/slovnik/pouzdro),
+[perovník](/slovnik/perovnik), [pero (tažné péro)](/slovnik/pero)
 
 ## Reference
 

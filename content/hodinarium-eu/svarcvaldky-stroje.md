@@ -45,9 +45,7 @@ Polodřevěné hodiny, stroje uspořádány vedle sebe.
 Tento stroj je doplněn kukačkou, ze které zde ovšem téměř nic není vidět.
 \>>>>>>>>
 
-[!
-
-](/img/svarcvald/sw_d3.jpg)
+![polodřevěný švarcvaldský stroj v dřevěném rámu, pohled ze strany](/img/svarcvald/sw_d3.jpg)
 
 Rám s výškou 135 mm
 Jiná délka kyvadla znamená jiné převodové poměry ozubených kol.
@@ -85,7 +83,7 @@ Možná KIENZLE, 30. léta 20. století ?
 
 ![vzácné pérové švarcvaldky se stroji stranově obrácenými — při pohledu od číselníku jicí stroj vpravo, bicí vlevo](/img/svarcvald/sw_d6.jpg)
 
-Poměrně vzácné **pérové švarcvaldky se stroji stranově obrácenými.**Při pohledu od číselníku je jicí stroj vpravo, bicí vlevo.
+Poměrně vzácné **pérové švarcvaldky se stroji stranově obrácenými.** Při pohledu od číselníku je jicí stroj vpravo, bicí vlevo.
 \>>>>>>>>
 
 Pérové stroje nejsou příliš časté. O to víc překvapí drobné variace v provedení. První padne do oka například potřeba různých natahovacích klíčků. Některé natahovací trny jsou 3 mm, jiné 4,5 mm. Všimněte si, že jicí stroj je uložen na pravé straně a má jedno vložené kolo navíc. Prohození strojů není příliš používané. U jiných pérových strojů je uspořádání, řekněme klasické. Pozoruhodné je i to, že osa pérovníku musela být zúžena, aby se vložené kolo vešlo. !
