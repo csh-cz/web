@@ -718,11 +718,6 @@
     }
   },
   "karty": {
-    "inv-A029-vezni-benesov": {
-      "soupis": [
-        "1640-benesov-nad-ploucnici-dum"
-      ]
-    },
     "inv-A005-vezni-18-stol-spindl": {
       "soupis": [
         "1754-budislav-kostel-nanebevzeti"
@@ -786,6 +781,11 @@
       ],
       "hodinari": [
         "l-hainz"
+      ]
+    },
+    "inv-A029-vezni-benesov": {
+      "soupis": [
+        "nedatovano-benesov-nad-ploucnici-dum"
       ]
     },
     "inv-A034-vezni-benesov-radnice": {

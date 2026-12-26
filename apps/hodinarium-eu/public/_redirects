@@ -13,6 +13,10 @@
 /zajimavosti/teicher-1735-popis-orloje /edice/teicher-1735-popis-orloje 301
 /zajimavosti/teicher-1735-popis-orloje/ /edice/teicher-1735-popis-orloje/ 301
 
+# 2026-12-26: datace 1640 byla omyl (M. Baudisch), položka je nedatovaná
+/soupis-veznich-hodin/1640-benesov-nad-ploucnici-dum /soupis-veznich-hodin/nedatovano-benesov-nad-ploucnici-dum 301
+/soupis-veznich-hodin/1640-benesov-nad-ploucnici-dum/ /soupis-veznich-hodin/nedatovano-benesov-nad-ploucnici-dum/ 301
+
 # Renamed karta slugs (přímá karta cesta):
 /sbirka/karta/inv-53-model-prazskeho-orloje /sbirka/karta/inv-53-orloj-hvezdarna-petrin 301
 /sbirka/karta/inv-53-model-prazskeho-orloje/ /sbirka/karta/inv-53-orloj-hvezdarna-petrin/ 301

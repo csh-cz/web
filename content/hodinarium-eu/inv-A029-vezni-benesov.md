@@ -27,10 +27,9 @@ karta:
     typObjektu: dům
     obec: Benešov nad Ploučnicí
     detail: ''
-  rokVyroby: "1640"
 ---
 
-::photo{src="/img/vezni/029a-benesov-1.jpg" alt="malé věžní hodiny z fasády měšťanského domu v Benešově nad Ploučnicí (datace 1640) — kompaktní stroj s chodovým soukolím rozšířeným o další kolo pro prodloužení doby chodu, Amantův krok, litinové závaží s vestavěnou kladkou" author="Miroslav Baudisch"}
+::photo{src="/img/vezni/029a-benesov-1.jpg" alt="malé věžní hodiny z fasády měšťanského domu v Benešově nad Ploučnicí — kompaktní stroj s chodovým soukolím rozšířeným o další kolo pro prodloužení doby chodu, Amantův krok, litinové závaží s vestavěnou kladkou" author="Miroslav Baudisch"}
 
 ::photo{src="/img/vezni/029b-benesov-1.jpg" alt="věžní hodiny Benešov — detail Amantova kroku a kola s prodlouženým převodem (rozšířená konstrukce umožňuje delší chod na jedno natažení)" author="Miroslav Baudisch"}
 

@@ -2330,6 +2330,22 @@
     ]
   },
   {
+    "slug": "inv-A266-hodiny-psane",
+    "title": "Hodiny psané",
+    "category": "sbirka",
+    "podsekce": "karta",
+    "thumbnail": "/img/sbirka/A266-hodiny-psane.jpg",
+    "excerpt": "Pohledově atraktivní hodiny, které po stisknutí tlačítka napíšou aktuální čas na tabulku.",
+    "year": 2026,
+    "lastModified": null,
+    "imageCount": 1,
+    "wordCount": 82,
+    "tags": [
+      "elektricke",
+      "kuriozita"
+    ]
+  },
+  {
     "slug": "inv-A222-hodiny-rocky",
     "title": "Hodiny ročky",
     "category": "sbirka",
@@ -7429,10 +7445,10 @@
     "podsekce": "karta",
     "thumbnail": "/img/vezni/029a-benesov-1.jpg",
     "excerpt": "Věžní hodinový stroj od neznámého výrobce původně řídil ručky hodin na fasádě městského domu (Benešov n. Pl.), čemuž odpovídají jeho poměrně malé rozměry. Stroj má jen chodové soukolí, které je oproti běžně používané …",
-    "year": 1640,
+    "year": null,
     "lastModified": null,
     "imageCount": 2,
-    "wordCount": 120,
+    "wordCount": 118,
     "tags": [
       "hlavni-sal",
       "vezni",

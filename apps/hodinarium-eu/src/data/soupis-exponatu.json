@@ -5072,6 +5072,22 @@
     "mistnost": "vedlejsi"
   },
   {
+    "invCislo": "A266",
+    "invCisloNumeric": null,
+    "popis": "Hodiny psané",
+    "typ": "",
+    "vyrobce": "",
+    "rok": "",
+    "majitel": "",
+    "stav": "",
+    "vztah": "",
+    "poznamka": "",
+    "lokace": "neurceno",
+    "lokaceHuman": "Umístění zatím neuvedeno",
+    "sekceCislo": null,
+    "mistnost": ""
+  },
+  {
     "invCislo": "A267",
     "invCisloNumeric": null,
     "popis": "Rychloměr Hasler",

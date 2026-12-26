@@ -245,6 +245,12 @@ async function main() {
 
   // Renamed karta slugs — přímá /sbirka/karta/<old> cesta (/clanky/<old> = route).
   lines.push('', '# === PRIORITA 1: rename overrides (SEO kritické) ===');
+  lines.push(
+    '# 2026-12-26: datace 1640 byla omyl (M. Baudisch), položka je nedatovaná',
+    '/soupis-veznich-hodin/1640-benesov-nad-ploucnici-dum /soupis-veznich-hodin/nedatovano-benesov-nad-ploucnici-dum 301',
+    '/soupis-veznich-hodin/1640-benesov-nad-ploucnici-dum/ /soupis-veznich-hodin/nedatovano-benesov-nad-ploucnici-dum/ 301',
+    '',
+  );
   lines.push('# Renamed karta slugs (přímá karta cesta):');
   for (const [oldSlug, newSlug] of Object.entries(KARTY_SLUG_RENAMES)) {
     lines.push(`/sbirka/karta/${oldSlug} /sbirka/karta/${newSlug} 301`);
