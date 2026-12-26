@@ -790,6 +790,40 @@
     ]
   },
   {
+    "slug": "inv-A270-casovy-strojek-modelarsky",
+    "title": "Časový strojek modelářský",
+    "category": "sbirka",
+    "podsekce": "karta",
+    "thumbnail": "/img/sbirka/A270-casovy-strojek-modelarsky.jpg",
+    "excerpt": "Časový strojek používaný v leteckém modelářství. Po uplynutí nastaveného času se překlopí výškovky tak, aby letadlo přistálo.",
+    "year": 2026,
+    "lastModified": null,
+    "imageCount": 1,
+    "wordCount": 52,
+    "vyrobce": "PRIM",
+    "tags": [
+      "rohova-vitrina-vedlejsi",
+      "mechanicke"
+    ]
+  },
+  {
+    "slug": "inv-A268-casovy-strojek-trezorovy",
+    "title": "Časový strojek trezorový — Sargent & Greenleaf",
+    "category": "sbirka",
+    "podsekce": "karta",
+    "thumbnail": "/img/sbirka/A268-casovy-strojek-trezorovy.jpg",
+    "excerpt": "Starší provedení časového strojku do trezorového zámku, jaký rovněž ve vitríně 2 představuje exponát A92. Časový zámek po nastavenou dobu zabraňuje otevření trezoru.",
+    "year": 2026,
+    "lastModified": null,
+    "imageCount": 1,
+    "wordCount": 107,
+    "vyrobce": "Sargent & Greenleaf",
+    "tags": [
+      "vitrina-2-hlavni",
+      "mechanicke"
+    ]
+  },
+  {
     "slug": "inv-A92-casovy-strojek-trezorovy",
     "title": "Časový strojek trezorový — Thomas Fox",
     "category": "sbirka",
@@ -2153,6 +2187,21 @@
     ]
   },
   {
+    "slug": "inv-A271-hodiny-k-fotokulometu",
+    "title": "Hodiny k fotokulometu",
+    "category": "sbirka",
+    "podsekce": "karta",
+    "thumbnail": "/img/sbirka/A271-hodiny-k-fotokulometu.jpg",
+    "excerpt": "Hodiny k fotokulometu se spustí při činnosti palubního kulometu, aby se na filmový pás zaznamenal čas a účinnost palby.",
+    "year": 2026,
+    "lastModified": null,
+    "imageCount": 1,
+    "wordCount": 55,
+    "tags": [
+      "rohova-vitrina-vedlejsi"
+    ]
+  },
+  {
     "slug": "jezdecke",
     "title": "Hodiny k ocenění vítěze - ZEMSKÉ JEZDECKÉ ZÁVODY PRAHA 1934",
     "category": "virtualni-muzeum",
@@ -2843,7 +2892,7 @@
     "year": 1878,
     "lastModified": null,
     "imageCount": 2,
-    "wordCount": 875,
+    "wordCount": 970,
     "tags": [
       "vezni",
       "elektricke",
@@ -3704,6 +3753,24 @@
     "vyrobce": "Elekon",
     "tags": [
       "panel-5"
+    ]
+  },
+  {
+    "slug": "inv-A269-mluvici-budik",
+    "title": "Mluvící budík",
+    "category": "sbirka",
+    "podsekce": "karta",
+    "thumbnail": "/img/sbirka/A269-mluvici-budik.jpg",
+    "excerpt": "Digitální budík, který po stisknutí tlačítka oznámí německy zobrazený čas.",
+    "year": 2026,
+    "lastModified": null,
+    "imageCount": 1,
+    "wordCount": 46,
+    "tags": [
+      "vitrina-3-vedlejsi",
+      "budik",
+      "digi",
+      "elektricke"
     ]
   },
   {
@@ -5649,6 +5716,23 @@
     "lastModified": "2025-02-12T10:53:00.000Z",
     "imageCount": 0,
     "wordCount": 70
+  },
+  {
+    "slug": "inv-A267-rychlomer-hasler",
+    "title": "Rychloměr Hasler",
+    "category": "sbirka",
+    "podsekce": "karta",
+    "thumbnail": "/img/sbirka/A267-rychlomer-hasler.jpg",
+    "excerpt": "Mechanický rychloměr (tachometr) Hasler se používal na kolejových vozidlech, například na motorových vozech řady 810.",
+    "year": 2026,
+    "lastModified": null,
+    "imageCount": 2,
+    "wordCount": 171,
+    "vyrobce": "Hasler / Sécheron",
+    "tags": [
+      "volne-vedlejsi",
+      "mechanicke"
+    ]
   },
   {
     "slug": "inv-P307-retezove",
