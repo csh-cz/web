@@ -10,10 +10,12 @@ scrapedAt: "2026-12-26T00:00:00.000Z"
 manualEdit: true
 author: "Český spolek horologický"
 tags:
+  - vitrina-4-vedlejsi
   - elektricke
   - kuriozita
 karta:
   inventarniCislo: "A266"
+  umisteni: "Vitrína 4 (Sál elektro)"
 ---
 
 ::photo{src="/img/sbirka/A266-hodiny-psane.jpg" alt="Hodiny psané ze sbírky Hodinária Děčín — černá skříňka se světlou psací tabulkou a pákovým mechanismem z několika černých ramen" class="img-standalone img-skip-hero" author="Mirek Baudisch"}
@@ -22,4 +24,4 @@ karta:
 
 Seřizují se z telefonu: hodiny se připojí USB kabelem a v aplikaci pro sériovou komunikaci (Serial USB Terminal) se po navázání spojení zadá cokoliv. Hodiny pak pošlou nápovědu, v jakém tvaru čas zadat.
 
-*Text karty vychází z popisu Mirka Baudische (Český spolek horologický, červenec 2026).*
+*Text karty vychází z popisu Mirka Baudische (Český spolek horologický, červenec a prosinec 2026).*

@@ -4032,6 +4032,22 @@
     "mistnost": "vedlejsi"
   },
   {
+    "invCislo": "A266",
+    "invCisloNumeric": null,
+    "popis": "Hodiny psané",
+    "typ": "",
+    "vyrobce": "",
+    "rok": "",
+    "majitel": "",
+    "stav": "",
+    "vztah": "",
+    "poznamka": "",
+    "lokace": "vitrina-4-vedlejsi",
+    "lokaceHuman": "Vitrína 4 (Sál elektro)",
+    "sekceCislo": null,
+    "mistnost": "vedlejsi"
+  },
+  {
     "invCislo": "A196",
     "invCisloNumeric": 196,
     "popis": "Stopky Pragotron",
@@ -5070,22 +5086,6 @@
     "lokaceHuman": "Volně (Sál elektro)",
     "sekceCislo": null,
     "mistnost": "vedlejsi"
-  },
-  {
-    "invCislo": "A266",
-    "invCisloNumeric": null,
-    "popis": "Hodiny psané",
-    "typ": "",
-    "vyrobce": "",
-    "rok": "",
-    "majitel": "",
-    "stav": "",
-    "vztah": "",
-    "poznamka": "",
-    "lokace": "neurceno",
-    "lokaceHuman": "Umístění zatím neuvedeno",
-    "sekceCislo": null,
-    "mistnost": ""
   },
   {
     "invCislo": "A267",

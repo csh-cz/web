@@ -24,7 +24,7 @@ karta:
 
 ::photo{src="/img/sbirka/A267-rychlomer-hasler.jpg" alt="Rychloměr Hasler ze sbírky Hodinária Děčín — šedá kovová skříň s kruhovou stupnicí do 150 km/h, černou ručkou a nápisem Hasler" class="img-standalone img-skip-hero" author="Mirek Baudisch"}
 
-Mechanický **rychloměr (tachometr) Hasler** se používal na kolejových vozidlech, například na motorových vozech řady 810.
+Mechanický **rychloměr (tachometr) Hasler** se používal na různých motorových jednotkách a lokomotivách, například řad 810 a 729.
 
 Otáčky nápravy vozidla se převodem přenášely na měřicí mechanismus. Ten neodvozoval rychlost plynule, ale pomocí rychle tikajícího strojku, který v pravidelných intervalech porovnával otáčky vstupního hřídele s pohybem přesně seřízeného hodinového mechanismu.
 

@@ -119,7 +119,6 @@ const lokaceOrder = [
   'vitrina-4-vedlejsi', 'vitrina-5-vedlejsi',
   'rohova-vitrina-vedlejsi',
   'volne-vedlejsi',
-  'neurceno',
 ];
 const byLokace = new Map<string, Exponat[]>();
 for (const code of lokaceOrder) byLokace.set(code, []);
@@ -153,7 +152,6 @@ const lokaceLabels: Record<string, string> = {
   'vitrina-5-vedlejsi': 'Vitrína 5 — Sál elektro',
   'rohova-vitrina-vedlejsi': 'Rohová vitrína — Sál elektro',
   'volne-vedlejsi': 'Volně — Sál elektro',
-  'neurceno': 'Umístění zatím neuvedeno',
 };
 
 const total = items.length;
