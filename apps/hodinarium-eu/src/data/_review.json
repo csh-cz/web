@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-06-07T05:30:13.881Z",
+  "generatedAt": "2026-12-26T20:42:17.826Z",
   "summary": {
-    "kartyTotal": 318,
-    "kartyNoTyp": 244,
-    "kartyNoThumb": 267,
-    "kartyNoVyrobce": 282,
-    "kartyNoUmisteni": 265,
+    "kartyTotal": 323,
+    "kartyNoTyp": 238,
+    "kartyNoThumb": 245,
+    "kartyNoVyrobce": 284,
+    "kartyNoUmisteni": 246,
     "kartyPlaceholderTitle": 0,
     "clankyNoTldr": 2,
     "clankyShort": 57,
-    "clankyLegacyLinks": 1,
-    "hodinariTotal": 174,
+    "clankyLegacyLinks": 0,
+    "hodinariTotal": 177,
     "hodinariShort": 124,
-    "hodinariNoPortret": 154,
+    "hodinariNoPortret": 157,
     "soupisTotal": 443,
     "stubsKarty": 0,
     "stubsClanky": 0,
@@ -80,6 +80,11 @@
         "editUrl": "/admin/#/collections/karty/entries/inv-A046-nouzove-zastaveni-casu"
       },
       {
+        "slug": "inv-A048-podlahove-hodiny-barokni",
+        "title": "Podlahové hodiny barokní",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A048-podlahove-hodiny-barokni"
+      },
+      {
         "slug": "inv-A052-soustava-rozvodu-s-rafijemi",
         "title": "Soustava rozvodů s ručkami",
         "editUrl": "/admin/#/collections/karty/entries/inv-A052-soustava-rozvodu-s-rafijemi"
@@ -123,16 +128,6 @@
         "slug": "inv-A066-cimbal-s-odbijenim",
         "title": "Cimbál s odbíjením",
         "editUrl": "/admin/#/collections/karty/entries/inv-A066-cimbal-s-odbijenim"
-      },
-      {
-        "slug": "inv-A074-model-astrolabu",
-        "title": "Model astrolábu",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A074-model-astrolabu"
-      },
-      {
-        "slug": "inv-A092-casovy-zamek",
-        "title": "Časový zámek",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A092-casovy-zamek"
       },
       {
         "slug": "inv-A100-svarcvaldsky-stroj-3-ks",
@@ -216,7 +211,7 @@
       },
       {
         "slug": "inv-A117-synchronni-laplace-stroj",
-        "title": "Synchronní Laplace - stroj",
+        "title": "Stroj hodin Laplace",
         "editUrl": "/admin/#/collections/karty/entries/inv-A117-synchronni-laplace-stroj"
       },
       {
@@ -520,9 +515,9 @@
         "editUrl": "/admin/#/collections/karty/entries/inv-A178-budik-elektronika-2"
       },
       {
-        "slug": "inv-A179-budik-cernyhodiny-ferraris",
-        "title": "Budík černýHodiny Ferraris",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A179-budik-cernyhodiny-ferraris"
+        "slug": "inv-A179-budik-cerny",
+        "title": "Budík černý",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A179-budik-cerny"
       },
       {
         "slug": "inv-A180-regulator-term-52",
@@ -578,11 +573,6 @@
         "slug": "inv-A190-sekvencni-hodiny",
         "title": "Sekvenční hodiny",
         "editUrl": "/admin/#/collections/karty/entries/inv-A190-sekvencni-hodiny"
-      },
-      {
-        "slug": "inv-A191-magicke-hodiny",
-        "title": "Magické hodiny",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A191-magicke-hodiny"
       },
       {
         "slug": "inv-A192-slunecni-hodiny-digitalni",
@@ -905,19 +895,39 @@
         "editUrl": "/admin/#/collections/karty/entries/inv-A262-hodiny-pragotron-velke"
       },
       {
+        "slug": "inv-A265-hodiny-ferraris",
+        "title": "Hodiny Ferraris",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A265-hodiny-ferraris"
+      },
+      {
+        "slug": "inv-A266-hodiny-psane",
+        "title": "Hodiny psané",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A266-hodiny-psane"
+      },
+      {
+        "slug": "inv-A267-rychlomer-hasler",
+        "title": "Rychloměr Hasler",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A267-rychlomer-hasler"
+      },
+      {
+        "slug": "inv-A268-casovy-strojek-trezorovy",
+        "title": "Časový strojek trezorový — Sargent & Greenleaf",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A268-casovy-strojek-trezorovy"
+      },
+      {
+        "slug": "inv-A270-casovy-strojek-modelarsky",
+        "title": "Časový strojek modelářský",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A270-casovy-strojek-modelarsky"
+      },
+      {
+        "slug": "inv-A271-hodiny-k-fotokulometu",
+        "title": "Hodiny k fotokulometu",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A271-hodiny-k-fotokulometu"
+      },
+      {
         "slug": "inv-A68-slunecni-hodiny-horizontalni",
         "title": "Sluneční hodiny horizontální",
         "editUrl": "/admin/#/collections/karty/entries/inv-A68-slunecni-hodiny-horizontalni"
-      },
-      {
-        "slug": "inv-A69-slunecni-hodiny-polarni-plechove",
-        "title": "Sluneční hodiny polární plechové",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A69-slunecni-hodiny-polarni-plechove"
-      },
-      {
-        "slug": "inv-A70-slunecni-hodiny-polarni-mosazne",
-        "title": "Sluneční hodiny polární mosazné",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A70-slunecni-hodiny-polarni-mosazne"
       },
       {
         "slug": "inv-A71-slunecni-hodiny-polarni-plechove",
@@ -925,29 +935,9 @@
         "editUrl": "/admin/#/collections/karty/entries/inv-A71-slunecni-hodiny-polarni-plechove"
       },
       {
-        "slug": "inv-A72-slunecni-hodiny-prenosne-1",
-        "title": "Sluneční hodiny přenosné 1",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A72-slunecni-hodiny-prenosne-1"
-      },
-      {
-        "slug": "inv-A73-slunecni-hodiny-prenosne-2",
-        "title": "Sluneční hodiny přenosné 2",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A73-slunecni-hodiny-prenosne-2"
-      },
-      {
         "slug": "inv-A74-astrolab-dreveny",
-        "title": "Astroláb dřevěný",
+        "title": "Model astrolábu",
         "editUrl": "/admin/#/collections/karty/entries/inv-A74-astrolab-dreveny"
-      },
-      {
-        "slug": "inv-A75-heliochronometr",
-        "title": "Heliochronometr",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A75-heliochronometr"
-      },
-      {
-        "slug": "inv-A76-slunecni-hodiny-diptychove",
-        "title": "Sluneční hodiny diptychové",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A76-slunecni-hodiny-diptychove"
       },
       {
         "slug": "inv-A77-slunecni-hodiny-drevene",
@@ -963,11 +953,6 @@
         "slug": "inv-A79-nocturnal-mosazny",
         "title": "Nocturnal mosazný",
         "editUrl": "/admin/#/collections/karty/entries/inv-A79-nocturnal-mosazny"
-      },
-      {
-        "slug": "inv-A80-slunecni-hodiny-kapesni-zdobene",
-        "title": "Sluneční hodiny kapesní zdobené",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A80-slunecni-hodiny-kapesni-zdobene"
       },
       {
         "slug": "inv-A81-naramkove-solarni-hodinky",
@@ -990,29 +975,14 @@
         "editUrl": "/admin/#/collections/karty/entries/inv-A84-slunecni-hodiny-prstencove"
       },
       {
-        "slug": "inv-A85-slunecni-hodiny-kubicke",
-        "title": "Sluneční hodiny kubické",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A85-slunecni-hodiny-kubicke"
-      },
-      {
         "slug": "inv-A86-slunecni-hodiny-s-analemou-velke",
         "title": "Sluneční hodiny s analémou velké",
         "editUrl": "/admin/#/collections/karty/entries/inv-A86-slunecni-hodiny-s-analemou-velke"
       },
       {
-        "slug": "inv-A87-slunecni-hodiny-s-analemou-male",
-        "title": "Sluneční hodiny s analémou malé",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A87-slunecni-hodiny-s-analemou-male"
-      },
-      {
         "slug": "inv-A88-slunecni-hodiny-stolni-engelbrecht",
         "title": "Sluneční hodiny stolní Engelbrecht",
         "editUrl": "/admin/#/collections/karty/entries/inv-A88-slunecni-hodiny-stolni-engelbrecht"
-      },
-      {
-        "slug": "inv-A89-slunecni-hodiny-stolni-barokni",
-        "title": "Sluneční hodiny stolní barokní",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A89-slunecni-hodiny-stolni-barokni"
       },
       {
         "slug": "inv-A90-holubarske-hodiny-1",
@@ -1267,49 +1237,14 @@
     ],
     "kartyNoThumb": [
       {
-        "slug": "inv-A010-vezni",
-        "title": "Věžní hodiny",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A010-vezni"
-      },
-      {
         "slug": "inv-A011-vezni-torzo",
         "title": "Věžní hodiny torzo Lissner (Hilgersdorf / Severní, 1881)",
         "editUrl": "/admin/#/collections/karty/entries/inv-A011-vezni-torzo"
       },
       {
-        "slug": "inv-A018-vezni-barokni-kovane",
-        "title": "Věžní hodiny barokní kované",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A018-vezni-barokni-kovane"
-      },
-      {
-        "slug": "inv-A031-vezni-francie",
-        "title": "Věžní hodiny Francie",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A031-vezni-francie"
-      },
-      {
-        "slug": "inv-A032-vezni-skalice",
-        "title": "Věžní hodiny Skalice",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A032-vezni-skalice"
-      },
-      {
         "slug": "inv-A033-vezni-lexa",
         "title": "Věžní hodiny Lexa",
         "editUrl": "/admin/#/collections/karty/entries/inv-A033-vezni-lexa"
-      },
-      {
-        "slug": "inv-A035-vezni-mikulasovice",
-        "title": "Věžní hodiny Mikulášovice",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A035-vezni-mikulasovice"
-      },
-      {
-        "slug": "inv-A036-vezni-thondel-2",
-        "title": "Věžní hodiny Thöndel 2",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A036-vezni-thondel-2"
-      },
-      {
-        "slug": "inv-A038-soucast-veznich-hodin",
-        "title": "součást věžních hodin",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A038-soucast-veznich-hodin"
       },
       {
         "slug": "inv-A039-die-turmuhren",
@@ -1332,11 +1267,6 @@
         "editUrl": "/admin/#/collections/karty/entries/inv-A043-kovane-hodiny-legner"
       },
       {
-        "slug": "inv-A044-lihyrove-hodiny",
-        "title": "lihýřové hodiny",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A044-lihyrove-hodiny"
-      },
-      {
         "slug": "inv-A045-maticni-hodiny-t-n",
         "title": "matiční hodiny T&N",
         "editUrl": "/admin/#/collections/karty/entries/inv-A045-maticni-hodiny-t-n"
@@ -1347,11 +1277,6 @@
         "editUrl": "/admin/#/collections/karty/entries/inv-A046-nouzove-zastaveni-casu"
       },
       {
-        "slug": "inv-A048-podlahove-hodiny-barokni",
-        "title": "podlahové hodiny barokní",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A048-podlahove-hodiny-barokni"
-      },
-      {
         "slug": "inv-A049-podlahove-hodiny-comtoise",
         "title": "podlahové hodiny Comtoise",
         "editUrl": "/admin/#/collections/karty/entries/inv-A049-podlahove-hodiny-comtoise"
@@ -1360,26 +1285,6 @@
         "slug": "inv-A052-soustava-rozvodu-s-rafijemi",
         "title": "Soustava rozvodů s ručkami",
         "editUrl": "/admin/#/collections/karty/entries/inv-A052-soustava-rozvodu-s-rafijemi"
-      },
-      {
-        "slug": "inv-A053-orloj-hvezdarna-petrin",
-        "title": "Orloj Hvězdárna Petřín",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A053-orloj-hvezdarna-petrin"
-      },
-      {
-        "slug": "inv-A054-skeletove-hodiny-kavalir",
-        "title": "skeletové hodiny Kavalír",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A054-skeletove-hodiny-kavalir"
-      },
-      {
-        "slug": "inv-A055-hodiny-comtoise",
-        "title": "Hodiny Comtoise",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A055-hodiny-comtoise"
-      },
-      {
-        "slug": "inv-A056-hodiny-comtoise",
-        "title": "Hodiny Comtoise",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A056-hodiny-comtoise"
       },
       {
         "slug": "inv-A059-podlahove-anglicke",
@@ -1407,34 +1312,9 @@
         "editUrl": "/admin/#/collections/karty/entries/inv-A063-pendlovky"
       },
       {
-        "slug": "inv-A064-mysteriozni-natahovani",
-        "title": "Mysteriózní natahování",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A064-mysteriozni-natahovani"
-      },
-      {
-        "slug": "inv-A065-orloj-kavalir",
-        "title": "Orloj Kavalír",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A065-orloj-kavalir"
-      },
-      {
         "slug": "inv-A066-cimbal-s-odbijenim",
         "title": "Cimbál s odbíjením",
         "editUrl": "/admin/#/collections/karty/entries/inv-A066-cimbal-s-odbijenim"
-      },
-      {
-        "slug": "inv-A067-vezni-lissner",
-        "title": "Věžní hodiny Lissner (Mikulášovice — škola)",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A067-vezni-lissner"
-      },
-      {
-        "slug": "inv-A074-model-astrolabu",
-        "title": "Model astrolábu",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A074-model-astrolabu"
-      },
-      {
-        "slug": "inv-A092-casovy-zamek",
-        "title": "Časový zámek",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A092-casovy-zamek"
       },
       {
         "slug": "inv-A100-svarcvaldsky-stroj-3-ks",
@@ -1518,7 +1398,7 @@
       },
       {
         "slug": "inv-A117-synchronni-laplace-stroj",
-        "title": "Synchronní Laplace - stroj",
+        "title": "Stroj hodin Laplace",
         "editUrl": "/admin/#/collections/karty/entries/inv-A117-synchronni-laplace-stroj"
       },
       {
@@ -1827,9 +1707,9 @@
         "editUrl": "/admin/#/collections/karty/entries/inv-A178-budik-elektronika-2"
       },
       {
-        "slug": "inv-A179-budik-cernyhodiny-ferraris",
-        "title": "Budík černýHodiny Ferraris",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A179-budik-cernyhodiny-ferraris"
+        "slug": "inv-A179-budik-cerny",
+        "title": "Budík černý",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A179-budik-cerny"
       },
       {
         "slug": "inv-A180-regulator-term-52",
@@ -2202,19 +2082,44 @@
         "editUrl": "/admin/#/collections/karty/entries/inv-A262-hodiny-pragotron-velke"
       },
       {
+        "slug": "inv-A265-hodiny-ferraris",
+        "title": "Hodiny Ferraris",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A265-hodiny-ferraris"
+      },
+      {
+        "slug": "inv-A266-hodiny-psane",
+        "title": "Hodiny psané",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A266-hodiny-psane"
+      },
+      {
+        "slug": "inv-A267-rychlomer-hasler",
+        "title": "Rychloměr Hasler",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A267-rychlomer-hasler"
+      },
+      {
+        "slug": "inv-A268-casovy-strojek-trezorovy",
+        "title": "Časový strojek trezorový — Sargent & Greenleaf",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A268-casovy-strojek-trezorovy"
+      },
+      {
+        "slug": "inv-A269-mluvici-budik",
+        "title": "Mluvící budík",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A269-mluvici-budik"
+      },
+      {
+        "slug": "inv-A270-casovy-strojek-modelarsky",
+        "title": "Časový strojek modelářský",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A270-casovy-strojek-modelarsky"
+      },
+      {
+        "slug": "inv-A271-hodiny-k-fotokulometu",
+        "title": "Hodiny k fotokulometu",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A271-hodiny-k-fotokulometu"
+      },
+      {
         "slug": "inv-A68-slunecni-hodiny-horizontalni",
         "title": "Sluneční hodiny horizontální",
         "editUrl": "/admin/#/collections/karty/entries/inv-A68-slunecni-hodiny-horizontalni"
-      },
-      {
-        "slug": "inv-A69-slunecni-hodiny-polarni-plechove",
-        "title": "Sluneční hodiny polární plechové",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A69-slunecni-hodiny-polarni-plechove"
-      },
-      {
-        "slug": "inv-A70-slunecni-hodiny-polarni-mosazne",
-        "title": "Sluneční hodiny polární mosazné",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A70-slunecni-hodiny-polarni-mosazne"
       },
       {
         "slug": "inv-A71-slunecni-hodiny-polarni-plechove",
@@ -2222,29 +2127,9 @@
         "editUrl": "/admin/#/collections/karty/entries/inv-A71-slunecni-hodiny-polarni-plechove"
       },
       {
-        "slug": "inv-A72-slunecni-hodiny-prenosne-1",
-        "title": "Sluneční hodiny přenosné 1",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A72-slunecni-hodiny-prenosne-1"
-      },
-      {
-        "slug": "inv-A73-slunecni-hodiny-prenosne-2",
-        "title": "Sluneční hodiny přenosné 2",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A73-slunecni-hodiny-prenosne-2"
-      },
-      {
         "slug": "inv-A74-astrolab-dreveny",
-        "title": "Astroláb dřevěný",
+        "title": "Model astrolábu",
         "editUrl": "/admin/#/collections/karty/entries/inv-A74-astrolab-dreveny"
-      },
-      {
-        "slug": "inv-A75-heliochronometr",
-        "title": "Heliochronometr",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A75-heliochronometr"
-      },
-      {
-        "slug": "inv-A76-slunecni-hodiny-diptychove",
-        "title": "Sluneční hodiny diptychové",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A76-slunecni-hodiny-diptychove"
       },
       {
         "slug": "inv-A77-slunecni-hodiny-drevene",
@@ -2260,11 +2145,6 @@
         "slug": "inv-A79-nocturnal-mosazny",
         "title": "Nocturnal mosazný",
         "editUrl": "/admin/#/collections/karty/entries/inv-A79-nocturnal-mosazny"
-      },
-      {
-        "slug": "inv-A80-slunecni-hodiny-kapesni-zdobene",
-        "title": "Sluneční hodiny kapesní zdobené",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A80-slunecni-hodiny-kapesni-zdobene"
       },
       {
         "slug": "inv-A81-naramkove-solarni-hodinky",
@@ -2287,29 +2167,9 @@
         "editUrl": "/admin/#/collections/karty/entries/inv-A84-slunecni-hodiny-prstencove"
       },
       {
-        "slug": "inv-A85-slunecni-hodiny-kubicke",
-        "title": "Sluneční hodiny kubické",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A85-slunecni-hodiny-kubicke"
-      },
-      {
         "slug": "inv-A86-slunecni-hodiny-s-analemou-velke",
         "title": "Sluneční hodiny s analémou velké",
         "editUrl": "/admin/#/collections/karty/entries/inv-A86-slunecni-hodiny-s-analemou-velke"
-      },
-      {
-        "slug": "inv-A87-slunecni-hodiny-s-analemou-male",
-        "title": "Sluneční hodiny s analémou malé",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A87-slunecni-hodiny-s-analemou-male"
-      },
-      {
-        "slug": "inv-A88-slunecni-hodiny-stolni-engelbrecht",
-        "title": "Sluneční hodiny stolní Engelbrecht",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A88-slunecni-hodiny-stolni-engelbrecht"
-      },
-      {
-        "slug": "inv-A89-slunecni-hodiny-stolni-barokni",
-        "title": "Sluneční hodiny stolní barokní",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A89-slunecni-hodiny-stolni-barokni"
       },
       {
         "slug": "inv-A90-holubarske-hodiny-1",
@@ -2729,11 +2589,6 @@
         "editUrl": "/admin/#/collections/karty/entries/inv-A035-vezni-mikulasovice"
       },
       {
-        "slug": "inv-A036-vezni-thondel-2",
-        "title": "Věžní hodiny Thöndel 2",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A036-vezni-thondel-2"
-      },
-      {
         "slug": "inv-A038-soucast-veznich-hodin",
         "title": "součást věžních hodin",
         "editUrl": "/admin/#/collections/karty/entries/inv-A038-soucast-veznich-hodin"
@@ -2770,7 +2625,7 @@
       },
       {
         "slug": "inv-A048-podlahove-hodiny-barokni",
-        "title": "podlahové hodiny barokní",
+        "title": "Podlahové hodiny barokní",
         "editUrl": "/admin/#/collections/karty/entries/inv-A048-podlahove-hodiny-barokni"
       },
       {
@@ -2787,11 +2642,6 @@
         "slug": "inv-A053-orloj-hvezdarna-petrin",
         "title": "Orloj Hvězdárna Petřín",
         "editUrl": "/admin/#/collections/karty/entries/inv-A053-orloj-hvezdarna-petrin"
-      },
-      {
-        "slug": "inv-A054-skeletove-hodiny-kavalir",
-        "title": "skeletové hodiny Kavalír",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A054-skeletove-hodiny-kavalir"
       },
       {
         "slug": "inv-A055-hodiny-comtoise",
@@ -2834,24 +2684,9 @@
         "editUrl": "/admin/#/collections/karty/entries/inv-A064-mysteriozni-natahovani"
       },
       {
-        "slug": "inv-A065-orloj-kavalir",
-        "title": "Orloj Kavalír",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A065-orloj-kavalir"
-      },
-      {
         "slug": "inv-A066-cimbal-s-odbijenim",
         "title": "Cimbál s odbíjením",
         "editUrl": "/admin/#/collections/karty/entries/inv-A066-cimbal-s-odbijenim"
-      },
-      {
-        "slug": "inv-A074-model-astrolabu",
-        "title": "Model astrolábu",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A074-model-astrolabu"
-      },
-      {
-        "slug": "inv-A092-casovy-zamek",
-        "title": "Časový zámek",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A092-casovy-zamek"
       },
       {
         "slug": "inv-A100-svarcvaldsky-stroj-3-ks",
@@ -2935,7 +2770,7 @@
       },
       {
         "slug": "inv-A117-synchronni-laplace-stroj",
-        "title": "Synchronní Laplace - stroj",
+        "title": "Stroj hodin Laplace",
         "editUrl": "/admin/#/collections/karty/entries/inv-A117-synchronni-laplace-stroj"
       },
       {
@@ -3244,9 +3079,9 @@
         "editUrl": "/admin/#/collections/karty/entries/inv-A178-budik-elektronika-2"
       },
       {
-        "slug": "inv-A179-budik-cernyhodiny-ferraris",
-        "title": "Budík černýHodiny Ferraris",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A179-budik-cernyhodiny-ferraris"
+        "slug": "inv-A179-budik-cerny",
+        "title": "Budík černý",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A179-budik-cerny"
       },
       {
         "slug": "inv-A180-regulator-term-52",
@@ -3614,6 +3449,41 @@
         "editUrl": "/admin/#/collections/karty/entries/inv-A262-hodiny-pragotron-velke"
       },
       {
+        "slug": "inv-A265-hodiny-ferraris",
+        "title": "Hodiny Ferraris",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A265-hodiny-ferraris"
+      },
+      {
+        "slug": "inv-A266-hodiny-psane",
+        "title": "Hodiny psané",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A266-hodiny-psane"
+      },
+      {
+        "slug": "inv-A267-rychlomer-hasler",
+        "title": "Rychloměr Hasler",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A267-rychlomer-hasler"
+      },
+      {
+        "slug": "inv-A268-casovy-strojek-trezorovy",
+        "title": "Časový strojek trezorový — Sargent & Greenleaf",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A268-casovy-strojek-trezorovy"
+      },
+      {
+        "slug": "inv-A269-mluvici-budik",
+        "title": "Mluvící budík",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A269-mluvici-budik"
+      },
+      {
+        "slug": "inv-A270-casovy-strojek-modelarsky",
+        "title": "Časový strojek modelářský",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A270-casovy-strojek-modelarsky"
+      },
+      {
+        "slug": "inv-A271-hodiny-k-fotokulometu",
+        "title": "Hodiny k fotokulometu",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A271-hodiny-k-fotokulometu"
+      },
+      {
         "slug": "inv-A68-slunecni-hodiny-horizontalni",
         "title": "Sluneční hodiny horizontální",
         "editUrl": "/admin/#/collections/karty/entries/inv-A68-slunecni-hodiny-horizontalni"
@@ -3645,7 +3515,7 @@
       },
       {
         "slug": "inv-A74-astrolab-dreveny",
-        "title": "Astroláb dřevěný",
+        "title": "Model astrolábu",
         "editUrl": "/admin/#/collections/karty/entries/inv-A74-astrolab-dreveny"
       },
       {
@@ -4037,11 +3907,6 @@
         "editUrl": "/admin/#/collections/karty/entries/inv-A007-vezni-f-x-beitel"
       },
       {
-        "slug": "inv-A010-vezni",
-        "title": "Věžní hodiny",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A010-vezni"
-      },
-      {
         "slug": "inv-A012-vezni-rochlitz",
         "title": "Věžní hodiny Rochlitz",
         "editUrl": "/admin/#/collections/karty/entries/inv-A012-vezni-rochlitz"
@@ -4055,11 +3920,6 @@
         "slug": "inv-A016-vezni-kladno",
         "title": "Věžní hodiny Kladno",
         "editUrl": "/admin/#/collections/karty/entries/inv-A016-vezni-kladno"
-      },
-      {
-        "slug": "inv-A018-vezni-barokni-kovane",
-        "title": "Věžní hodiny barokní kované",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A018-vezni-barokni-kovane"
       },
       {
         "slug": "inv-A021-vezni-drevene",
@@ -4102,16 +3962,6 @@
         "editUrl": "/admin/#/collections/karty/entries/inv-A029-vezni-benesov"
       },
       {
-        "slug": "inv-A031-vezni-francie",
-        "title": "Věžní hodiny Francie",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A031-vezni-francie"
-      },
-      {
-        "slug": "inv-A032-vezni-skalice",
-        "title": "Věžní hodiny Skalice",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A032-vezni-skalice"
-      },
-      {
         "slug": "inv-A033-vezni-lexa",
         "title": "Věžní hodiny Lexa",
         "editUrl": "/admin/#/collections/karty/entries/inv-A033-vezni-lexa"
@@ -4122,69 +3972,14 @@
         "editUrl": "/admin/#/collections/karty/entries/inv-A034-vezni-benesov-radnice"
       },
       {
-        "slug": "inv-A035-vezni-mikulasovice",
-        "title": "Věžní hodiny Mikulášovice",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A035-vezni-mikulasovice"
-      },
-      {
-        "slug": "inv-A036-vezni-thondel-2",
-        "title": "Věžní hodiny Thöndel 2",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A036-vezni-thondel-2"
-      },
-      {
-        "slug": "inv-A038-soucast-veznich-hodin",
-        "title": "součást věžních hodin",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A038-soucast-veznich-hodin"
-      },
-      {
         "slug": "inv-A043-kovane-hodiny-legner",
         "title": "kované hodiny Legner",
         "editUrl": "/admin/#/collections/karty/entries/inv-A043-kovane-hodiny-legner"
       },
       {
-        "slug": "inv-A044-lihyrove-hodiny",
-        "title": "lihýřové hodiny",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A044-lihyrove-hodiny"
-      },
-      {
-        "slug": "inv-A054-skeletove-hodiny-kavalir",
-        "title": "skeletové hodiny Kavalír",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A054-skeletove-hodiny-kavalir"
-      },
-      {
-        "slug": "inv-A055-hodiny-comtoise",
-        "title": "Hodiny Comtoise",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A055-hodiny-comtoise"
-      },
-      {
-        "slug": "inv-A056-hodiny-comtoise",
-        "title": "Hodiny Comtoise",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A056-hodiny-comtoise"
-      },
-      {
-        "slug": "inv-A064-mysteriozni-natahovani",
-        "title": "Mysteriózní natahování",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A064-mysteriozni-natahovani"
-      },
-      {
-        "slug": "inv-A065-orloj-kavalir",
-        "title": "Orloj Kavalír",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A065-orloj-kavalir"
-      },
-      {
         "slug": "inv-A066-cimbal-s-odbijenim",
         "title": "Cimbál s odbíjením",
         "editUrl": "/admin/#/collections/karty/entries/inv-A066-cimbal-s-odbijenim"
-      },
-      {
-        "slug": "inv-A074-model-astrolabu",
-        "title": "Model astrolábu",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A074-model-astrolabu"
-      },
-      {
-        "slug": "inv-A092-casovy-zamek",
-        "title": "Časový zámek",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A092-casovy-zamek"
       },
       {
         "slug": "inv-A100-svarcvaldsky-stroj-3-ks",
@@ -4268,7 +4063,7 @@
       },
       {
         "slug": "inv-A117-synchronni-laplace-stroj",
-        "title": "Synchronní Laplace - stroj",
+        "title": "Stroj hodin Laplace",
         "editUrl": "/admin/#/collections/karty/entries/inv-A117-synchronni-laplace-stroj"
       },
       {
@@ -4577,9 +4372,9 @@
         "editUrl": "/admin/#/collections/karty/entries/inv-A178-budik-elektronika-2"
       },
       {
-        "slug": "inv-A179-budik-cernyhodiny-ferraris",
-        "title": "Budík černýHodiny Ferraris",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A179-budik-cernyhodiny-ferraris"
+        "slug": "inv-A179-budik-cerny",
+        "title": "Budík černý",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A179-budik-cerny"
       },
       {
         "slug": "inv-A180-regulator-term-52",
@@ -4947,19 +4742,44 @@
         "editUrl": "/admin/#/collections/karty/entries/inv-A262-hodiny-pragotron-velke"
       },
       {
+        "slug": "inv-A265-hodiny-ferraris",
+        "title": "Hodiny Ferraris",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A265-hodiny-ferraris"
+      },
+      {
+        "slug": "inv-A266-hodiny-psane",
+        "title": "Hodiny psané",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A266-hodiny-psane"
+      },
+      {
+        "slug": "inv-A267-rychlomer-hasler",
+        "title": "Rychloměr Hasler",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A267-rychlomer-hasler"
+      },
+      {
+        "slug": "inv-A268-casovy-strojek-trezorovy",
+        "title": "Časový strojek trezorový — Sargent & Greenleaf",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A268-casovy-strojek-trezorovy"
+      },
+      {
+        "slug": "inv-A269-mluvici-budik",
+        "title": "Mluvící budík",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A269-mluvici-budik"
+      },
+      {
+        "slug": "inv-A270-casovy-strojek-modelarsky",
+        "title": "Časový strojek modelářský",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A270-casovy-strojek-modelarsky"
+      },
+      {
+        "slug": "inv-A271-hodiny-k-fotokulometu",
+        "title": "Hodiny k fotokulometu",
+        "editUrl": "/admin/#/collections/karty/entries/inv-A271-hodiny-k-fotokulometu"
+      },
+      {
         "slug": "inv-A68-slunecni-hodiny-horizontalni",
         "title": "Sluneční hodiny horizontální",
         "editUrl": "/admin/#/collections/karty/entries/inv-A68-slunecni-hodiny-horizontalni"
-      },
-      {
-        "slug": "inv-A69-slunecni-hodiny-polarni-plechove",
-        "title": "Sluneční hodiny polární plechové",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A69-slunecni-hodiny-polarni-plechove"
-      },
-      {
-        "slug": "inv-A70-slunecni-hodiny-polarni-mosazne",
-        "title": "Sluneční hodiny polární mosazné",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A70-slunecni-hodiny-polarni-mosazne"
       },
       {
         "slug": "inv-A71-slunecni-hodiny-polarni-plechove",
@@ -4967,29 +4787,9 @@
         "editUrl": "/admin/#/collections/karty/entries/inv-A71-slunecni-hodiny-polarni-plechove"
       },
       {
-        "slug": "inv-A72-slunecni-hodiny-prenosne-1",
-        "title": "Sluneční hodiny přenosné 1",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A72-slunecni-hodiny-prenosne-1"
-      },
-      {
-        "slug": "inv-A73-slunecni-hodiny-prenosne-2",
-        "title": "Sluneční hodiny přenosné 2",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A73-slunecni-hodiny-prenosne-2"
-      },
-      {
         "slug": "inv-A74-astrolab-dreveny",
-        "title": "Astroláb dřevěný",
+        "title": "Model astrolábu",
         "editUrl": "/admin/#/collections/karty/entries/inv-A74-astrolab-dreveny"
-      },
-      {
-        "slug": "inv-A75-heliochronometr",
-        "title": "Heliochronometr",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A75-heliochronometr"
-      },
-      {
-        "slug": "inv-A76-slunecni-hodiny-diptychove",
-        "title": "Sluneční hodiny diptychové",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A76-slunecni-hodiny-diptychove"
       },
       {
         "slug": "inv-A77-slunecni-hodiny-drevene",
@@ -5005,11 +4805,6 @@
         "slug": "inv-A79-nocturnal-mosazny",
         "title": "Nocturnal mosazný",
         "editUrl": "/admin/#/collections/karty/entries/inv-A79-nocturnal-mosazny"
-      },
-      {
-        "slug": "inv-A80-slunecni-hodiny-kapesni-zdobene",
-        "title": "Sluneční hodiny kapesní zdobené",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A80-slunecni-hodiny-kapesni-zdobene"
       },
       {
         "slug": "inv-A81-naramkove-solarni-hodinky",
@@ -5032,29 +4827,9 @@
         "editUrl": "/admin/#/collections/karty/entries/inv-A84-slunecni-hodiny-prstencove"
       },
       {
-        "slug": "inv-A85-slunecni-hodiny-kubicke",
-        "title": "Sluneční hodiny kubické",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A85-slunecni-hodiny-kubicke"
-      },
-      {
         "slug": "inv-A86-slunecni-hodiny-s-analemou-velke",
         "title": "Sluneční hodiny s analémou velké",
         "editUrl": "/admin/#/collections/karty/entries/inv-A86-slunecni-hodiny-s-analemou-velke"
-      },
-      {
-        "slug": "inv-A87-slunecni-hodiny-s-analemou-male",
-        "title": "Sluneční hodiny s analémou malé",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A87-slunecni-hodiny-s-analemou-male"
-      },
-      {
-        "slug": "inv-A88-slunecni-hodiny-stolni-engelbrecht",
-        "title": "Sluneční hodiny stolní Engelbrecht",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A88-slunecni-hodiny-stolni-engelbrecht"
-      },
-      {
-        "slug": "inv-A89-slunecni-hodiny-stolni-barokni",
-        "title": "Sluneční hodiny stolní barokní",
-        "editUrl": "/admin/#/collections/karty/entries/inv-A89-slunecni-hodiny-stolni-barokni"
       },
       {
         "slug": "inv-A90-holubarske-hodiny-1",
@@ -5369,7 +5144,7 @@
         "title": "Pan Marce Betrisey - hodiny kuličkové, pneumatické a jiné",
         "category": "virtualni-muzeum",
         "editUrl": "/admin/#/collections/clanky/entries/betrisey",
-        "wordCount": 65
+        "wordCount": 66
       },
       {
         "slug": "carokodky",
@@ -5677,7 +5452,7 @@
         "title": "Různé o čase, hodinách a hodinkách",
         "category": "zajimavosti",
         "editUrl": "/admin/#/collections/clanky/entries/ruzne",
-        "wordCount": 70
+        "wordCount": 72
       },
       {
         "slug": "segmentovky-s-prekladem",
@@ -5719,7 +5494,7 @@
         "title": "Hodně ujeté a asi šokující hodiny pana Tima Hunkina",
         "category": "virtualni-muzeum",
         "editUrl": "/admin/#/collections/clanky/entries/tim-hunkin",
-        "wordCount": 114
+        "wordCount": 113
       },
       {
         "slug": "vodni-budik",
@@ -5754,18 +5529,10 @@
         "title": "zvon Velký později zvaný Petr Pavel",
         "category": "zvony",
         "editUrl": "/admin/#/collections/clanky/entries/zvon-petr-pavel",
-        "wordCount": 188
+        "wordCount": 187
       }
     ],
-    "clankyLegacyLinks": [
-      {
-        "slug": "big-ben-denisonuv-gravitacni-krok",
-        "title": "Big Ben a Denisonův gravitační krok",
-        "category": "zajimavosti",
-        "editUrl": "/admin/#/collections/clanky/entries/big-ben-denisonuv-gravitacni-krok",
-        "legacyCount": 1
-      }
-    ],
+    "clankyLegacyLinks": [],
     "hodinariShort": [
       {
         "slug": "abraham-louis-breguet",
@@ -6639,6 +6406,11 @@
         "editUrl": "/admin/#/collections/hodinari/entries/engelbert-seige"
       },
       {
+        "slug": "engelbrechtove-beroun",
+        "title": "Engelbrechtové z Berouna (dílna 1773–1831)",
+        "editUrl": "/admin/#/collections/hodinari/entries/engelbrechtove-beroun"
+      },
+      {
         "slug": "ericsson",
         "title": "Ericsson",
         "editUrl": "/admin/#/collections/hodinari/entries/ericsson"
@@ -6879,6 +6651,11 @@
         "editUrl": "/admin/#/collections/hodinari/entries/johann-hieff"
       },
       {
+        "slug": "johann-klein",
+        "title": "Johann Klein (1684–1762)",
+        "editUrl": "/admin/#/collections/hodinari/entries/johann-klein"
+      },
+      {
         "slug": "johann-lissner",
         "title": "Johann Lissner",
         "editUrl": "/admin/#/collections/hodinari/entries/johann-lissner"
@@ -7052,6 +6829,11 @@
         "slug": "papouch",
         "title": "Papouch (firma)",
         "editUrl": "/admin/#/collections/hodinari/entries/papouch"
+      },
+      {
+        "slug": "patrik-parizek",
+        "title": "Patrik Pařízek",
+        "editUrl": "/admin/#/collections/hodinari/entries/patrik-parizek"
       },
       {
         "slug": "paul-zieux",

@@ -61,6 +61,15 @@ function parseEntry(file) {
 
   // draft check
   if (/^draft:\s*true\s*$/m.test(fm)) return { slug: null, draft: true };
+  // Rozpracované články bez `publicDuringEdit` se nestaví ani nejsou v katalogu
+  // (viz apps/hodinarium-eu/src/utils/workflow-visibility.ts) → OG nepotřebují.
+  const workflow = fm.match(/^workflow:[ \t]*\n((?:[ \t]+.*(?:\n|$))+)/m)?.[1] ?? '';
+  if (
+    /^\s+status:\s*["']?(?:todo|in-progress|review)\b/m.test(workflow) &&
+    !/^\s+publicDuringEdit:\s*true\b/m.test(workflow)
+  ) {
+    return { slug: null, draft: true };
+  }
 
   // stub check — isStub: true znamená neúplný obsah, nepotřebuje OG image
   // (typicky slovníkové stuby čekající na rozšíření Petrem)

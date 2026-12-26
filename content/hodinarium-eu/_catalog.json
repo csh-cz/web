@@ -128,21 +128,6 @@
     ]
   },
   {
-    "slug": "inv-A74-astrolab-dreveny",
-    "title": "Astroláb dřevěný",
-    "category": "sbirka",
-    "podsekce": "karta",
-    "thumbnail": null,
-    "excerpt": "Karta vygenerovaná ze Soupisu exponátů 260519. Doplňte ručně.",
-    "year": null,
-    "lastModified": null,
-    "imageCount": 0,
-    "wordCount": 11,
-    "tags": [
-      "vitrina-1-hlavni"
-    ]
-  },
-  {
     "slug": "klein-astronomicke-geograficke-hodiny",
     "title": "Astronomické a geografické hodiny Johanna Kleina (1738–1754)",
     "category": "zajimavosti",
@@ -408,8 +393,8 @@
     ]
   },
   {
-    "slug": "inv-A179-budik-cernyhodiny-ferraris",
-    "title": "Budík černýHodiny Ferraris",
+    "slug": "inv-A179-budik-cerny",
+    "title": "Budík černý",
     "category": "sbirka",
     "podsekce": "karta",
     "thumbnail": null,
@@ -838,22 +823,6 @@
     "tags": [
       "vitrina-2-hlavni",
       "funkcni"
-    ]
-  },
-  {
-    "slug": "inv-A092-casovy-zamek",
-    "title": "Časový zámek",
-    "category": "sbirka",
-    "podsekce": "karta",
-    "thumbnail": null,
-    "excerpt": "Časový zámek je zabezpečovací zařízení, které po nastavenou dobu zabraňuje otevření trezoru. U nás jeho použití nebylo běžné, proto se ke sběratelům dostanou jen výjimečně zámky anglických či amerických výrobců. První…",
-    "year": 1874,
-    "lastModified": null,
-    "imageCount": 0,
-    "wordCount": 140,
-    "vyrobce": "Thomas Fox (Safe and Vault Company Ltd.)",
-    "tags": [
-      "vitrina-2-hlavni"
     ]
   },
   {
@@ -1824,7 +1793,7 @@
     "year": null,
     "lastModified": "2017-04-26T13:46:00.000Z",
     "imageCount": 17,
-    "wordCount": 243,
+    "wordCount": 242,
     "tags": [
       "budik",
       "nastenne",
@@ -3808,7 +3777,7 @@
     ]
   },
   {
-    "slug": "inv-A074-model-astrolabu",
+    "slug": "inv-A74-astrolab-dreveny",
     "title": "Model astrolábu",
     "category": "sbirka",
     "podsekce": "karta",

@@ -34,7 +34,7 @@ Doplnit zbývající termíny ze série, kterou jsem začal 2026-05-13 (5 hesel:
 Současný stav: slovník hesla referencují primární prameny, ale chybí `crossRefs.soupis` / `crossRefs.clanky` / `crossRefs.hodinari` na konkrétní výskyty na webu.
 
 **Příklad:** heslo `kolickovy-krok` by mělo linkovat:
-- `crossRefs.soupis: [1788-markvartice-prokes, ...]` (objekty s tímto krokem)
+- `crossRefs.soupis: [1850-markvartice-prokes, ...]` (objekty s tímto krokem)
 - `crossRefs.hodinari: [jan-prokes, ...]`
 - `crossRefs.kroky: [robertuv-krok]`
 

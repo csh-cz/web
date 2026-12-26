@@ -1,6 +1,6 @@
 ---
-title: "Budík černýHodiny Ferraris"
-slug: "inv-A179-budik-cernyhodiny-ferraris"
+title: "Budík černý"
+slug: "inv-A179-budik-cerny"
 category: "sbirka"
 podsekce: "karta"
 originalUrl: "https://hodinarium-eu.pages.dev/sbirka/katalog"

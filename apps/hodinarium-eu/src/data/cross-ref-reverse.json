@@ -2,7 +2,7 @@
   "kroky": {
     "robertuv-krok": {
       "soupis": [
-        "1788-markvartice-prokes"
+        "1850-markvartice-prokes"
       ],
       "slovnik": [
         "robertuv-krok"
@@ -226,10 +226,65 @@
         "nedatovano-chlumec-nad-cidlinou-landesberger-f"
       ]
     },
+    "engelbert-seige": {
+      "soupis": [
+        "1791-praha-ntm-seige-astronomicke-hodiny"
+      ]
+    },
+    "josef-bozek": {
+      "soupis": [
+        "1810-komarov-bozek",
+        "1810-praha-polytechnika-bozek",
+        "1810-vienna-imperial-collection-bozek",
+        "1817-krivoklat-bozek",
+        "1829-hradec-kralove-bila-vez-bozek"
+      ],
+      "hodinari": [
+        "frantisek-bozek",
+        "romuald-bozek"
+      ]
+    },
+    "videnska-polytechnika": {
+      "soupis": [
+        "1829-lvov-radnice-videnska-polytechnika"
+      ]
+    },
+    "frantisek-summerecker": {
+      "soupis": [
+        "1830-luzec-summerecker",
+        "1846-horni-brusnice-summerecker",
+        "1847-praha-klarov-summerecker",
+        "1848-chomutov-summerecker",
+        "1848-marianske-lazne-summerecker",
+        "1850-brezno-u-chomutova-summerecker",
+        "1852-nimerice-summerecker",
+        "1859-praha-staromestska-vodarna-summerecker",
+        "1861-bystritz-summerecker",
+        "1866-trutnov-summerecker",
+        "1871-praha-loreta-summerecker-oprava",
+        "berezany-summerecker",
+        "bezno-summerecker",
+        "nedatovano-loucen-summerecker",
+        "ostrov-u-jachymova-summerecker",
+        "totmegyer-palarikovo-summerecker"
+      ]
+    },
+    "heinrich-alexander-luz": {
+      "soupis": [
+        "1834-brno-stara-radnice-luz",
+        "1834-brno-tovarna-luz",
+        "1834-vanovice-luz"
+      ]
+    },
+    "frantisek-wollmann": {
+      "soupis": [
+        "1836-blovice-radnice-wollmann"
+      ]
+    },
     "jan-prokes": {
       "soupis": [
-        "1788-markvartice-prokes",
         "1848-loukov-prokes",
+        "1850-markvartice-prokes",
         "1853-liban-prokes",
         "1855-katusice-prokes",
         "1857-skalsko-prokes",
@@ -284,61 +339,6 @@
       ],
       "slovnik": [
         "ciselnik"
-      ]
-    },
-    "engelbert-seige": {
-      "soupis": [
-        "1791-praha-ntm-seige-astronomicke-hodiny"
-      ]
-    },
-    "josef-bozek": {
-      "soupis": [
-        "1810-komarov-bozek",
-        "1810-praha-polytechnika-bozek",
-        "1810-vienna-imperial-collection-bozek",
-        "1817-krivoklat-bozek",
-        "1829-hradec-kralove-bila-vez-bozek"
-      ],
-      "hodinari": [
-        "frantisek-bozek",
-        "romuald-bozek"
-      ]
-    },
-    "videnska-polytechnika": {
-      "soupis": [
-        "1829-lvov-radnice-videnska-polytechnika"
-      ]
-    },
-    "frantisek-summerecker": {
-      "soupis": [
-        "1830-luzec-summerecker",
-        "1846-horni-brusnice-summerecker",
-        "1847-praha-klarov-summerecker",
-        "1848-chomutov-summerecker",
-        "1848-marianske-lazne-summerecker",
-        "1850-brezno-u-chomutova-summerecker",
-        "1852-nimerice-summerecker",
-        "1859-praha-staromestska-vodarna-summerecker",
-        "1861-bystritz-summerecker",
-        "1866-trutnov-summerecker",
-        "1871-praha-loreta-summerecker-oprava",
-        "berezany-summerecker",
-        "bezno-summerecker",
-        "nedatovano-loucen-summerecker",
-        "ostrov-u-jachymova-summerecker",
-        "totmegyer-palarikovo-summerecker"
-      ]
-    },
-    "heinrich-alexander-luz": {
-      "soupis": [
-        "1834-brno-stara-radnice-luz",
-        "1834-brno-tovarna-luz",
-        "1834-vanovice-luz"
-      ]
-    },
-    "frantisek-wollmann": {
-      "soupis": [
-        "1836-blovice-radnice-wollmann"
       ]
     },
     "mannhardt": {
@@ -469,25 +469,25 @@
         "1884-prerov-krecmer",
         "1886-nezname-krecmer",
         "1886-teplice-krecmer",
-        "1886-unhost-krecmer",
+        "1887-unhost-krecmer",
         "1887-v-soukr-sbirce-krecmer",
-        "1887-vrchotovy-janovice-krecmer",
         "1888-ostrava-krecmer",
-        "1889-praha-krecmer",
-        "1892-praha-krecmer",
+        "1889-vrchotovy-janovice-krecmer",
+        "1893-praha-krecmer",
         "1893-trutnov-krecmer",
-        "1894-votice-krecmer",
+        "1894-praha-krecmer",
         "1895-kralupy-nad-vltavou-krecmer",
-        "1895-libusin-krecmer",
+        "1895-votice-krecmer",
         "1896-nezname-krecmer",
-        "1898-hradesice-krecmer",
+        "1898-libusin-krecmer",
         "1898-paichl-krecmer",
+        "1899-hradesice-krecmer",
         "1899-netvorice-krecmer",
-        "1899-zdar-u-svijan-krecmer",
         "1900-praha-krecmer",
-        "1904-prerov-nad-labem-krecmer",
+        "1904-zdar-u-svijan-krecmer",
         "1905-jablonec-krecmer",
         "1905-praha-krecmer",
+        "1905-prerov-nad-labem-krecmer",
         "1906-budetice-krecmer",
         "1907-rabi-krecmer",
         "1908-nezname-krecmer",
