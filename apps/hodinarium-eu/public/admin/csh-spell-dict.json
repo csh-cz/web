@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T21:19:13.833Z",
+  "generatedAt": "2026-12-26T21:35:03.729Z",
   "description": "Custom slovník pro CSH spell-checker. Kanonické cs formy + jména hodinářů + aliasy (de/en variant). Mergne se s base cs_CZ Hunspell dict v browseru.",
   "sources": {
     "slovnik": 246,
@@ -8,7 +8,7 @@
     "hodinariTs": 177,
     "soupis": 443
   },
-  "count": 1917,
+  "count": 1916,
   "words": [
     "Abraham",
     "Accutron",
@@ -240,7 +240,6 @@
     "černoleský",
     "Černovic",
     "Černý",
-    "Černými",
     "Červeného",
     "Červený",
     "česká",
@@ -841,7 +840,6 @@
     "Leowill",
     "LEPZIK",
     "lermo",
-    "lesy",
     "Lhota",
     "Libáň",
     "Liberec",
@@ -1770,6 +1768,7 @@
     "violentus",
     "Víta",
     "Vítězná",
+    "Vitice",
     "Vladimír",
     "vlasek",
     "vlásek",
