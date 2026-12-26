@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T21:47:16.684Z",
+  "generatedAt": "2026-12-26T21:54:54.011Z",
   "description": "Custom slovník pro CSH spell-checker. Kanonické cs formy + jména hodinářů + aliasy (de/en variant). Mergne se s base cs_CZ Hunspell dict v browseru.",
   "sources": {
     "slovnik": 246,
@@ -8,7 +8,7 @@
     "hodinariTs": 177,
     "soupis": 443
   },
-  "count": 1916,
+  "count": 1912,
   "words": [
     "Abraham",
     "Accutron",
@@ -1008,7 +1008,6 @@
     "Mohelkou",
     "montaz",
     "montáž",
-    "Mor",
     "Moravě",
     "Moravicí",
     "moravská",
@@ -1551,7 +1550,6 @@
     "strúna",
     "Stružnice",
     "strych",
-    "Stř",
     "středním",
     "Středočeský",
     "Střevač",
@@ -1696,7 +1694,6 @@
     "Úmyslovice",
     "Unhošť",
     "Uničov",
-    "upřesnit",
     "usedlost",
     "ústav",
     "Ústecký",
@@ -1883,7 +1880,6 @@
     "Zbiroh",
     "Zdeněk",
     "Zdětín",
-    "Zdětínů",
     "zdvihu",
     "zdvizne",
     "zdvižné",
