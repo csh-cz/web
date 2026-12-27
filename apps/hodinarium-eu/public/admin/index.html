@@ -35,7 +35,10 @@
       Auth flow je řešen přes backend.base_url v config.yml + Worker /auth.
       User klikne ručně "Sign in with GitHub" → popup → Worker → token.
     -->
-    <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
+    <!-- Verze je zafixovaná: nejnovější vydání se dřív načítalo samo a změna
+         v kontrole configu administraci zablokovala. Novou verzi nejdřív
+         vyzkoušet s naším config.yml, pak přepsat číslo. -->
+    <script src="https://unpkg.com/@sveltia/cms@5.25.0/dist/sveltia-cms.js"></script>
 
     <!-- CSH editor helpers (settings panel + spell-checker + AI našeptávač).
          Vše opt-in v UI panelu „[gear] Pomocníci" (vlevo dole). Default OFF —

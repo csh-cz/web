@@ -129,6 +129,8 @@ collections:
       pattern: '^(?!karta$).*$'
     fields:
       - { name: title, label: 'Nadpis', widget: string, required: true }
+      # Pole z `filter` výše musí být v kolekci definované, jinak Sveltia odmítne config.
+      - { name: podsekce, label: 'Podsekce', widget: hidden, default: clanek }
       - { name: slug, label: 'Slug (URL část)', widget: string, required: true, hint: 'lowercase, bez diakritiky, oddělovač pomlčka' }
       - name: category
         label: 'Kategorie'
