@@ -1,4 +1,5 @@
 ---
+import { jePrepnuto } from '../../../../packages/web-adresy/index.mjs';
 import { canonicalUrl } from '../utils/canonicalUrl';
 import { stripMarkdown } from '../utils/tinyMarkdown';
 import "../styles/global.css";
@@ -123,8 +124,8 @@ const cfAnalyticsToken = import.meta.env.PUBLIC_CF_ANALYTICS_TOKEN as string | u
 // GitHub repo pro CMS commit pipeline. Override přes PUBLIC_GITHUB_REPO env
 // var (např. když fork/staging používá jiný repo). Default `csh-cz/web`.
 const githubRepo = (import.meta.env.PUBLIC_GITHUB_REPO as string | undefined) ?? 'csh-cz/web';
-// Dočasně canonical na pages.dev — ostrá doména hodinarium.eu zatím neběží
-// (po DNS switch změnit zpět na "https://hodinarium.eu" a aktualizovat astro.config).
+const indexovat = jePrepnuto('hodinarium');
+// Adresu webu přepíná web-adresy.json.
 const site = Astro.site ?? new URL("https://hodinarium-eu.pages.dev");
 const canonical = canonicalUrl(Astro.url.pathname, site);
 
@@ -205,15 +206,12 @@ const orgJsonLd = isHome ? {
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#14100c" />
     <meta name="description" content={desc} />
-    {/* DEV STATE: dokud běžíme na pages.dev, blokujeme indexaci.
-        Po DNS switch na hodinarium.eu odstranit oba následující meta tagy.
-        Pro `noindex` prop (např. draft articles) emit noindex i po DNS switch — řádek níž. */}
-    <meta name="robots" content="noindex, nofollow" />
-    <meta name="googlebot" content="noindex, nofollow" />
-    {noindex && (
+    {/* Dokud web běží na dočasné adrese, neindexuje se nic (web-adresy.json).
+        Stránky s `noindex` (rozpracované, redakční) se neindexují nikdy. */}
+    {(noindex || !indexovat) && (
       <>
-        {/* Per-page noindex (draft, gated content) — zůstává po DNS switch. */}
-        <meta name="robots" content="noindex, nofollow" data-draft-noindex />
+        <meta name="robots" content="noindex, nofollow" />
+        <meta name="googlebot" content="noindex, nofollow" />
       </>
     )}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />

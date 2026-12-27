@@ -1,5 +1,6 @@
 ---
 import { canonicalUrl } from '../utils/canonicalUrl';
+import { jePrepnuto } from '../../../../packages/web-adresy/index.mjs';
 import "../styles/global.css";
 import { SISTER_HODINARIUM } from "../data/sites";
 import BrandLogo from "../components/BrandLogo.astro";
@@ -17,8 +18,8 @@ const desc = description ?? "Český spolek horologický z. s. — sdružení ob
 // Bez tokenu beacon tag se nevyrenderuje (no-op v dev/preview).
 // Setup viz docs/setup-cloudflare-web-analytics.md.
 const cfAnalyticsToken = import.meta.env.PUBLIC_CF_ANALYTICS_TOKEN as string | undefined;
-// Dočasně canonical na pages.dev — ostrá doména horologie.cz zatím neběží
-// (po DNS switch změnit zpět a aktualizovat astro.config).
+const indexovat = jePrepnuto('horologie');
+// Adresu webu přepíná web-adresy.json.
 const site = Astro.site ?? new URL("https://horologie-cz.pages.dev");
 const canonical = canonicalUrl(Astro.url.pathname, site);
 
@@ -71,10 +72,13 @@ const orgJsonLd = isHome ? {
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#14110c" />
     <meta name="description" content={desc} />
-    <!-- DEV STATE: dokud běžíme na pages.dev, blokujeme indexaci. -->
-    <!-- Po DNS switch na horologie.cz odstranit oba následující meta tagy. -->
-    <meta name="robots" content="noindex, nofollow" />
-    <meta name="googlebot" content="noindex, nofollow" />
+    {/* Dokud web běží na dočasné adrese, neindexuje se nic (web-adresy.json). */}
+    {!indexovat && (
+      <>
+        <meta name="robots" content="noindex, nofollow" />
+        <meta name="googlebot" content="noindex, nofollow" />
+      </>
+    )}
 
     <!-- Favicon a homescreen ikony (vygenerované scripts/build-favicon.ts) -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />

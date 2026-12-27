@@ -1137,7 +1137,10 @@ Všechny issues z auditu 2026-05-19 (18, 21, 24, 25, 26, 27, 33, 34, 36) closed.
 > sekce zůstává jako check-list pro budoucí přepnutí, ale není
 > aktivní backlog. Nepouštět dokud David explicitně neoznámí DNS switch.
 
-Až se přepne DNS (viz B.3), Claude provede:
+**2026-12: připraveno.** Seznam níže nahrazuje přepínač `web-adresy.json`,
+postup je v [docs/prepnuti-adresy.md](docs/prepnuti-adresy.md).
+
+Původní seznam:
 
 - [ ] `apps/hodinarium-eu/src/layouts/Base.astro` → smazat
       `<meta name="robots/googlebot">` bloky (DEV STATE komentáře jsou

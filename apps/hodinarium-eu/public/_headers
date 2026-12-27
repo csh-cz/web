@@ -27,3 +27,10 @@
 /admin/*
   X-Robots-Tag: noindex, nofollow, noarchive
   Cache-Control: no-store, must-revalidate
+
+# Dočasná adresa a adresy jednotlivých nasazení se nikdy neindexují,
+# ani po přepnutí na ostrou doménu (web-adresy.json).
+https://hodinarium-eu.pages.dev/*
+  X-Robots-Tag: noindex, nofollow
+https://:nasazeni.hodinarium-eu.pages.dev/*
+  X-Robots-Tag: noindex, nofollow

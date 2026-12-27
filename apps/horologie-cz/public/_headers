@@ -1,0 +1,7 @@
+# Cloudflare Pages headers
+# Dočasná adresa a adresy jednotlivých nasazení se nikdy neindexují,
+# ani po přepnutí na ostrou doménu (web-adresy.json).
+https://horologie-cz.pages.dev/*
+  X-Robots-Tag: noindex, nofollow
+https://:nasazeni.horologie-cz.pages.dev/*
+  X-Robots-Tag: noindex, nofollow

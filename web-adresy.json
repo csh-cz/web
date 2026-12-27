@@ -1,0 +1,18 @@
+{
+  "_popis": "Jediné místo, kde se přepíná adresa webů a fotek. Postup: docs/prepnuti-adresy.md",
+  "hodinarium": {
+    "docasna": "hodinarium-eu.pages.dev",
+    "ostra": "hodinarium.eu",
+    "prepnuto": false
+  },
+  "horologie": {
+    "docasna": "horologie-cz.pages.dev",
+    "ostra": "horologie.cz",
+    "prepnuto": false
+  },
+  "fotky": {
+    "docasna": "pub-e96bd8c658664b38af73a48cb8872b60.r2.dev",
+    "ostra": "foto.hodinarium.eu",
+    "prepnuto": false
+  }
+}
