@@ -647,9 +647,9 @@ function placeMeta(p: { obec: string; cast?: string; kraj?: string; zeme?: strin
   }
   .stat-num { font-family: var(--font-serif); font-size: 1.6rem; color: var(--color-brass-bright); line-height: 1; }
   .stat-label { font-size: 0.85rem; color: var(--color-text-soft); margin-top: 0.4rem; }
-  .stat-card.tone-ok { border-left-color: #4caf50; }
-  .stat-card.tone-info { border-left-color: #5b9dd9; }
-  .stat-card.tone-warn { border-left-color: #d9a05b; }
+  .stat-card.tone-ok { border-left-color: var(--color-stav-ok); }
+  .stat-card.tone-info { border-left-color: var(--color-stav-info); }
+  .stat-card.tone-warn { border-left-color: var(--color-stav-warn); }
   .stat-card.tone-bad { border-left-color: #b04848; }
   .stat-card.tone-mute { border-left-color: #777; }
 
@@ -825,7 +825,7 @@ function placeMeta(p: { obec: string; cast?: string; kraj?: string; zeme?: strin
     margin-bottom: 3rem;
   }
   .soupis-table th, .soupis-table td {
-    padding: 0.65rem 0.85rem;
+    padding: 0.65rem 0.6rem;
     text-align: left;
     border-bottom: 1px solid color-mix(in srgb, var(--color-brass) 15%, transparent);
     vertical-align: top;
@@ -848,6 +848,7 @@ function placeMeta(p: { obec: string; cast?: string; kraj?: string; zeme?: strin
      Pokud karta nemá foto, prázdná buňka. */
   .soupis-col-thumb {
     width: 60px;
+    min-width: 68px;
     padding: 0.3rem 0.5rem !important;
   }
   .soupis-thumb-link {
@@ -856,6 +857,7 @@ function placeMeta(p: { obec: string; cast?: string; kraj?: string; zeme?: strin
   }
   .soupis-col-thumb img {
     width: 50px;
+    max-width: none;
     height: 50px;
     object-fit: cover;
     border-radius: 2px;
@@ -865,6 +867,7 @@ function placeMeta(p: { obec: string; cast?: string; kraj?: string; zeme?: strin
   @media (max-width: 640px) {
     .soupis-col-thumb {
       width: 44px;
+      min-width: 56px;
     }
     .soupis-col-thumb img {
       width: 38px;
@@ -876,11 +879,13 @@ function placeMeta(p: { obec: string; cast?: string; kraj?: string; zeme?: strin
      se nevejde (FU3 P1, 2026-05-09). Postupně schováváme méně důležité
      sloupce: krok, kraj, budova. Vždy zachovat: rok, hodinář, místo,
      stav. Thumb skryjeme úplně až na <480 px (na 640+ je úzký a hezký). */
+  @media (max-width: 1200px) {
+    .soupis-table { display: block; overflow-x: auto; }
+  }
   @media (max-width: 760px) {
     .soupis-table .col-krok { display: none; }
   }
   @media (max-width: 600px) {
-    .soupis-table { display: block; overflow-x: auto; }
     .soupis-table .col-kraj { display: none; }
   }
   @media (max-width: 480px) {
@@ -890,7 +895,7 @@ function placeMeta(p: { obec: string; cast?: string; kraj?: string; zeme?: strin
     .soupis-table th { font-size: 0.78rem; }
   }
 
-  .muted { color: var(--color-text-soft); opacity: 0.7; }
+  .muted { color: var(--color-text-muted); }
   .cell-region { font-size: 0.88rem; }
   .region-kraj { color: var(--color-text-soft); }
   .region-stat {
@@ -934,14 +939,14 @@ function placeMeta(p: { obec: string; cast?: string; kraj?: string; zeme?: strin
     background: color-mix(in srgb, var(--color-bg-elevated) 80%, transparent);
     border: 1px solid color-mix(in srgb, var(--color-brass) 25%, transparent);
   }
-  .stav-badge.tone-ok, .stav-badge.stav-mini-tone-ok { border-color: #4caf50; color: #4caf50; }
-  .stav-badge.tone-info, .stav-badge.stav-mini-tone-info { border-color: #5b9dd9; color: #5b9dd9; }
-  .stav-badge.tone-warn, .stav-badge.stav-mini-tone-warn { border-color: #d9a05b; color: #d9a05b; }
+  .stav-badge.tone-ok, .stav-badge.stav-mini-tone-ok { border-color: var(--color-stav-ok); color: var(--color-stav-ok); }
+  .stav-badge.tone-info, .stav-badge.stav-mini-tone-info { border-color: var(--color-stav-info); color: var(--color-stav-info); }
+  .stav-badge.tone-warn, .stav-badge.stav-mini-tone-warn { border-color: var(--color-stav-warn); color: var(--color-stav-warn); }
   /* Audit C2 (a11y axe-a11y test 2026-05-09): #b04848 = 3.28:1 (FAIL AA)
      na bg-elevated. Posunuto na #d97070 (≈ 5.4:1 ✅), shodné se stejným
      fixem v hodinari/[slug].astro:680. Border-color zůstává sytější
      #b04848 — okraj nemá WCAG požadavek na text contrast. */
-  .stav-badge.tone-bad, .stav-badge.stav-mini-tone-bad { border-color: #b04848; color: #d97070; }
+  .stav-badge.tone-bad, .stav-badge.stav-mini-tone-bad { border-color: var(--color-stav-bad); color: var(--color-stav-bad); }
   /* Audit (2026-05-24): #aaa = ~2.3:1 (FAIL AA) na bg-elevated → theme-aware
      var(--color-text-muted). Border #888 ponechán (okraj bez WCAG požadavku). */
   .stav-badge.tone-mute, .stav-badge.stav-mini-tone-mute { border-color: #888; color: var(--color-text-muted); }

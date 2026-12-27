@@ -1,4 +1,5 @@
 ---
+import { tagLabel } from '../../data/tag-labels';
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '@csh/ui/components/Breadcrumbs.astro';
@@ -46,19 +47,19 @@ const dimLabels: Record<string, string> = {
 };
 ---
 <Base
-  title={`Tag: ${tag}`}
-  description={`${catEntries.length} článků s tagem "${tag}" v hodinárium-eu.`}
+  title={`Tag: ${tagLabel(tag)}`}
+  description={`${catEntries.length} článků s tagem „${tagLabel(tag)}“ na webu Hodinárium.`}
 >
   <Breadcrumbs trail={[
     { href: '/', label: 'Hodinárium' },
     { href: '/tagy', label: 'Tagy' },
     ...(dim ? [{ label: dimLabels[dim] ?? dim, soft: true, dim: true }] : []),
-    { label: tag },
+    { label: tagLabel(tag) },
   ]} />
 
   <header class="tag-header">
     <p class="eyebrow mb-3">Tag</p>
-    <h1 class="tag-title">{tag}</h1>
+    <h1 class="tag-title">{tagLabel(tag)}</h1>
     <p class="tag-lede">
       {catEntries.length} {catEntries.length === 1 ? 'článek' : catEntries.length < 5 ? 'články' : 'článků'}
       {dim && <> · dimenze <strong>{dimLabels[dim] ?? dim}</strong></>}

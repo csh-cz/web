@@ -1,4 +1,5 @@
 ---
+import { tagLabel } from '../../data/tag-labels';
 import Base from '../../layouts/Base.astro';
 import soupis from '../../data/soupis-exponatu.json';
 import { readdirSync, readFileSync } from 'node:fs';
@@ -265,7 +266,7 @@ const vyrobceOpts = Object.entries(vyrobceCounts)
             <label class="filter-chip">
               <input type="checkbox" data-filter-typ={t} />
               <span class="chip-dot" aria-hidden="true"></span>
-              <span class="chip-label">{t}</span>
+              <span class="chip-label">{tagLabel(t)}</span>
               <span class="chip-count">{n}</span>
             </label>
           ))}

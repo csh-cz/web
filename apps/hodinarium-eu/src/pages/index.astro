@@ -240,13 +240,6 @@ const withImages = entries.filter((e) => e.thumbnail).length;
      Hodinarium-specific tweaky (border-bottom none !important — kvůli
      global a underline, box-shadow inset highlight) jsou v package; pokud
      budou potřeba site-specific overrides, přidat sem. */
-  .btn-primary,
-  .btn-secondary,
-  .btn-text {
-    /* Override global `a` underline (border-bottom: 1px solid …) — buttony
-       nepatří mezi inline links. */
-    border-bottom: none !important;
-  }
   .btn-primary {
     /* Subtle inset highlight pro plný brass background (museum-dark theme
        tone — Horologie paper-light to nepotřebuje). */
@@ -311,7 +304,7 @@ const withImages = entries.filter((e) => e.thumbnail).length;
   /* Featured grid */
   .featured-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
     gap: 1.5rem;
   }
 

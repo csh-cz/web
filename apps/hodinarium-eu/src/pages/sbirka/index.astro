@@ -6,6 +6,7 @@ import catalog from '../../data/catalog.json';
 import { kategorie as catMeta } from '../../data/kategorie';
 import { clanekHref } from '../../data/url-helpers';
 import { typTiles, groupLabels, type TypTile } from '../../data/sbirka-typy';
+import { sklonuj } from '../../utils/sklonuj';
 import TowerClockIcon from '../../components/TowerClockIcon.astro';
 import HodinkyIcon from '../../components/HodinkyIcon.astro';
 import DecimalkaIcon from '../../components/DecimalkaIcon.astro';
@@ -108,7 +109,7 @@ const groupedTiles: Record<TypTile['group'], typeof typTilesWithCount> = {
                 <div class="typ-tile-icon" aria-hidden="true">{t.tag === 'vezni' ? <TowerClockIcon /> : t.tag === 'hodinky' ? <HodinkyIcon /> : t.tag === 'decimalka' ? <DecimalkaIcon /> : <i class={t.icon} />}</div>
                 <h4 class="typ-tile-label">{t.label}</h4>
                 <p class="typ-tile-popis">{t.popis}</p>
-                <p class="typ-tile-count"><strong>{t.count}</strong> exponátů</p>
+                <p class="typ-tile-count"><strong>{t.count}</strong> {sklonuj(t.count, 'exponát', 'exponáty', 'exponátů')}</p>
               </a>
             ) : (
               <div class="typ-tile typ-tile-empty" aria-disabled="true">
@@ -182,6 +183,11 @@ const groupedTiles: Record<TypTile['group'], typeof typTilesWithCount> = {
 </Base>
 
 <style>
+  .featured-grid-cat {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.5rem;
+  }
   /* (Přepínač .view-toggle je v global.css — používá ho i /sbirka/katalog) */
 
   /* Skupiny typů (mech/el/spec) */

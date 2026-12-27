@@ -184,6 +184,26 @@ import imageSizes from '../data/image-sizes.json';
   }
   .prose-content .clearfix { clear: both; }
 
+  /* Další obtékaný obrázek začíná až pod předchozím — dva proti sobě by
+     mezi sebou nechaly jen nečitelně úzký sloupec textu. */
+  .prose-content :is(img, figure.photo):is(.img-float-left, .img-float-right) { clear: both; }
+
+  /* Fotky hned za sebou (bez textu mezi nimi) — řada místo obtékání. */
+  .prose-content .img-rada {
+    clear: both;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-block: 1.5rem;
+  }
+  .prose-content .img-rada img,
+  .prose-content .img-rada figure.photo {
+    float: none !important;
+    margin: 0 !important;
+  }
+
   .prose-content p:has(> img:only-child),
   .prose-content p:has(> picture:only-child) {
     display: contents;
@@ -730,9 +750,32 @@ import imageSizes from '../data/image-sizes.json';
     const baseFontSize = parseFloat(proseStyle.fontSize) || 17;
     const lineHeight = parseFloat(proseStyle.lineHeight) || baseFontSize * 1.65;
 
-    const floatable = Array.from(
+    // Obrázky v mřížce (víc obrázků v jednom odstavci, viz global.css) neobtékat
+    let floatable = Array.from(
       article.querySelectorAll('img.img-small, img.img-medium, img.img-tall')
-    );
+    ).filter((img) => !img.closest('p')?.querySelector('picture + picture'));
+
+    // Bloky s jediným obrázkem hned za sebou → jedna řada vedle sebe
+    const blokObrazku = (img) => {
+      const blok = img.closest('figure.photo, p');
+      if (!blok || blok.parentElement !== article) return null;
+      if (blok.tagName === 'P' && blok.textContent.trim() !== '') return null;
+      return blok;
+    };
+    const bloky = new Set(floatable.map(blokObrazku).filter(Boolean));
+    for (const blok of bloky) {
+      if (bloky.has(blok.previousElementSibling) || !bloky.has(blok.nextElementSibling)) continue;
+      const rada = document.createElement('div');
+      rada.className = 'img-rada';
+      blok.before(rada);
+      let dalsi = blok;
+      while (dalsi && bloky.has(dalsi)) {
+        const nasledujici = dalsi.nextElementSibling;
+        rada.appendChild(dalsi);
+        dalsi = nasledujici;
+      }
+    }
+    floatable = floatable.filter((img) => !img.closest('.img-rada'));
 
     function snapToLineHeight(img) {
       const natW = img.naturalWidth;

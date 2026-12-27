@@ -168,7 +168,7 @@ function pramenCislo(m: Milnik): number | null {
             const pramenNum = pramenCislo(m);
             return (
               <li
-                class={`osa-udalost ob-${m.oblast} kat-${m.kategorie}`}
+                class={`osa-udalost ob-${m.oblast} kat-${m.kategorie}${String(m.rokText ?? m.rok).length > 12 ? ' rok-dlouhy' : ''}`}
                 id={`milnik-${m.id}`}
                 data-oblast={m.oblast}
               >
@@ -538,6 +538,8 @@ function pramenCislo(m: Milnik): number | null {
       left: calc(50% - 8px);
       top: 1.9rem;
     }
+    /* dvouřádkový letopočet — bod až pod ním */
+    .osa[data-filtr='vse'] .osa-udalost.rok-dlouhy::after { top: 3.6rem; }
     .osa[data-filtr='vse'] .osa-rok {
       grid-column: 2;
       grid-row: 1;

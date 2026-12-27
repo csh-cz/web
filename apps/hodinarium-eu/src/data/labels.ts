@@ -28,6 +28,8 @@ export type CategoryKey =
   | 'virtualni-muzeum'
   | 'muzea'
   | 'zajimavosti'
+  | 'edice'
+  | 'zvony'
   // deprecated
   | 'decin'
   | 'vezni-hodiny'
@@ -42,6 +44,8 @@ const CATEGORY_LABELS_SHORT: Record<CategoryKey, string> = {
   'virtualni-muzeum': 'Virt. muzeum',
   muzea: 'Muzeum',
   zajimavosti: 'Zajímavost',
+  edice: 'Edice',
+  zvony: 'Zvony',
   // deprecated
   decin: 'Děčín',
   'vezni-hodiny': 'Věžní',
@@ -57,6 +61,8 @@ const CATEGORY_LABELS_LONG: Record<CategoryKey, string> = {
   'virtualni-muzeum': 'Virtuální muzeum',
   muzea: 'Muzea',
   zajimavosti: 'Zajímavosti',
+  edice: 'Edice',
+  zvony: 'Zvony',
   // deprecated
   decin: 'Hodinárium Děčín',
   'vezni-hodiny': 'Věžní hodiny',

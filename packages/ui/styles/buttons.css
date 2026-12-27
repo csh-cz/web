@@ -44,7 +44,8 @@
 .btn-primary {
   padding: 0.75rem 1.5rem;
   background: var(--color-brass);
-  color: var(--color-ink);
+  /* --color-on-brass si app nastaví, když je mosaz v daném režimu tmavá */
+  color: var(--color-on-brass, var(--color-ink));
   border: 1px solid var(--color-brass-bright);
   border-radius: 2px;
 }

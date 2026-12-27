@@ -16,6 +16,7 @@ interface Props {
 const { href, title, excerpt, thumbnail, category, lastModified, imageCount, external, vyrobce } = Astro.props;
 
 import { categoryLabel } from '../data/labels';
+import { sklonuj } from '../utils/sklonuj';
 import { findHodinarFromVyrobce } from '../utils/findHodinarFromVyrobce';
 import { cdnUrl } from '../utils/cdnImage';
 
@@ -40,8 +41,8 @@ const lastModifiedShort = lastModified
       </div>
     )}
     {imageCount && imageCount > 1 && (
-      <span class="atlas-card-badge" aria-label={`${imageCount} fotografií`}>
-        {imageCount}&nbsp;fotek
+      <span class="atlas-card-badge" aria-label={`${imageCount} ${sklonuj(imageCount, 'fotografie', 'fotografie', 'fotografií')}`}>
+        {imageCount}&nbsp;{sklonuj(imageCount, 'fotka', 'fotky', 'fotek')}
       </span>
     )}
   </div>
@@ -132,7 +133,7 @@ const lastModifiedShort = lastModified
     bottom: 8px;
     right: 8px;
     background: rgba(20, 16, 12, 0.85);
-    color: var(--color-brass-bright);
+    color: #d9b274;
     padding: 0.15rem 0.5rem;
     font-size: 0.75rem;
     border: 1px solid color-mix(in srgb, var(--color-brass) 30%, transparent);
@@ -151,6 +152,7 @@ const lastModifiedShort = lastModified
 
   .atlas-card-meta {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: baseline;
     gap: 0.5rem;
@@ -179,7 +181,7 @@ const lastModifiedShort = lastModified
     -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
-    min-height: 3em;       /* rezervovat 2 řádky i pro krátké tituly */
+    min-height: 2.5em;       /* rezervovat 2 řádky i pro krátké tituly */
   }
 
   .atlas-card-vyrobce {

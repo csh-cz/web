@@ -188,7 +188,7 @@ const { cmsEditUrl } = Astro.props as Props;
     padding: 0.6rem 0.85rem;
     font-size: 0.8rem;
     color: var(--color-text-muted);
-    background: color-mix(in srgb, var(--color-bg-deep) 90%, var(--color-brass));
+    background: var(--color-panel-brass);
     border-left: 2px solid color-mix(in srgb, var(--color-brass) 40%, transparent);
     line-height: 1.5;
   }
@@ -270,7 +270,7 @@ const { cmsEditUrl } = Astro.props as Props;
   .report-status:empty { display: none; }
   .report-status.is-success {
     padding: 0.7rem 0.9rem;
-    background: color-mix(in srgb, var(--color-bg-deep) 80%, var(--color-brass));
+    background: var(--color-panel-brass);
     border-left: 3px solid var(--color-brass);
     color: var(--color-brass-bright);
     font-size: 0.9rem;
@@ -278,7 +278,7 @@ const { cmsEditUrl } = Astro.props as Props;
   }
   .report-status.is-error {
     padding: 0.7rem 0.9rem;
-    background: color-mix(in srgb, var(--color-bg-deep) 80%, var(--color-copper));
+    background: var(--color-panel-copper);
     border-left: 3px solid var(--color-copper);
     color: var(--color-copper);
     font-size: 0.9rem;

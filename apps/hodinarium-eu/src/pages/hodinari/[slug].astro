@@ -298,7 +298,7 @@ const personJsonLd = hasType(hodinar, 'osoba')
                   {kartySbirky.map((k) => (
                     <tr>
                       <td class="stroje-col-thumb">
-                        {k.thumb && <a href={`/sbirka/karta/${k.slug}/`} class="stroje-thumb-link"><img src={cdnUrl(k.thumb)} alt="" loading="lazy" decoding="async" /></a>}
+                        {k.thumb && <a href={`/sbirka/karta/${k.slug}/`} class="stroje-thumb-link" aria-label={k.title}><img src={cdnUrl(k.thumb)} alt="" loading="lazy" decoding="async" /></a>}
                       </td>
                       <td class="stroje-col-inv">{k.inv && <span class="stroje-inv">inv. {k.inv}</span>}</td>
                       <td class="stroje-col-datace">{k.datace}</td>
@@ -536,7 +536,7 @@ const personJsonLd = hasType(hodinar, 'osoba')
   }
 
   .hodinar-stub-note {
-    background: color-mix(in srgb, var(--color-bg-deep) 85%, var(--color-copper));
+    background: var(--color-panel-copper);
     border: 1px solid color-mix(in srgb, var(--color-copper) 40%, transparent);
     border-left: 3px solid var(--color-copper);
     padding: 1rem 1.25rem;
@@ -762,12 +762,12 @@ const personJsonLd = hasType(hodinar, 'osoba')
     font-style: italic;
     color: var(--color-text-muted);
   }
-  .stav-mini.stav-in_situ { color: #4caf50; }
-  .stav-mini.stav-preneseno { color: #5b9dd9; }
-  .stav-mini.stav-ztracene { color: #d9a05b; }
+  .stav-mini.stav-in_situ { color: var(--color-stav-ok); }
+  .stav-mini.stav-preneseno { color: var(--color-stav-info); }
+  .stav-mini.stav-ztracene { color: var(--color-stav-warn); }
   /* Audit C2: #b04848 = 3.27:1 (FAIL AA) na bg-elevated #1f1814.
      Posunuto na #d97070 (≈ 5.4:1 ✅), shodné s .editor-note-todo. */
-  .stav-mini.stav-znicene { color: #d97070; }
+  .stav-mini.stav-znicene { color: var(--color-stav-bad); }
   .stav-mini.stav-neznamy { color: var(--color-text-muted); }
 
   /* Soupis list je často dlouhý — 2 sloupce na desktopu */

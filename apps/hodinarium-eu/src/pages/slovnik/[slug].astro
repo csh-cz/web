@@ -46,6 +46,11 @@ const KATEGORIE_LABEL: Record<string, string> = {
   jine: 'Slovník',
 };
 const kategorieLabel = KATEGORIE_LABEL[data.kategorie] ?? 'Slovník';
+
+const STATUS_CS: Record<string, string> = {
+  preferred: 'preferovaný', admitted: 'přípustný', archaic: 'zastaralý',
+  historical: 'historický', erroneous: 'chybný', 'ocr-variant': 'varianta z OCR',
+};
 ---
 <Base
   title={`${data.title} — hodinářský slovník`}
@@ -92,7 +97,7 @@ const kategorieLabel = KATEGORIE_LABEL[data.kategorie] ?? 'Slovník';
               <span class="varianta" title={stripMarkdown(tooltip) || undefined}>
                 {term}
                 {status && (
-                  <span class={`varianta-badge varianta-status-${status}`}>{status}</span>
+                  <span class={`varianta-badge varianta-status-${status}`}>{STATUS_CS[status] ?? status}</span>
                 )}
                 {i < data.varianty!.length - 1 ? ',' : ''}
               </span>
@@ -442,19 +447,19 @@ const kategorieLabel = KATEGORIE_LABEL[data.kategorie] ?? 'Slovník';
     border: 1px solid;
   }
   .varianta-status-preferred {
-    color: #4caf50;
-    border-color: #4caf50;
-    background: color-mix(in srgb, #4caf50 8%, transparent);
+    color: var(--color-stav-ok);
+    border-color: var(--color-stav-ok);
+    background: color-mix(in srgb, var(--color-stav-ok) 8%, transparent);
   }
   .varianta-status-admitted {
-    color: #5b9dd9;
-    border-color: #5b9dd9;
-    background: color-mix(in srgb, #5b9dd9 8%, transparent);
+    color: var(--color-stav-info);
+    border-color: var(--color-stav-info);
+    background: color-mix(in srgb, var(--color-stav-info) 8%, transparent);
   }
   .varianta-status-archaic {
-    color: #d9a05b;
-    border-color: #d9a05b;
-    background: color-mix(in srgb, #d9a05b 8%, transparent);
+    color: var(--color-stav-warn);
+    border-color: var(--color-stav-warn);
+    background: color-mix(in srgb, var(--color-stav-warn) 8%, transparent);
   }
   .varianta-status-historical {
     color: var(--color-text-soft);
@@ -462,8 +467,8 @@ const kategorieLabel = KATEGORIE_LABEL[data.kategorie] ?? 'Slovník';
     background: color-mix(in srgb, var(--color-brass) 5%, transparent);
   }
   .varianta-status-erroneous {
-    color: #d97070;
-    border-color: #b04848;
+    color: var(--color-stav-bad);
+    border-color: var(--color-stav-bad);
     background: color-mix(in srgb, #b04848 8%, transparent);
   }
   .varianta-status-ocr-variant {
@@ -665,7 +670,8 @@ const kategorieLabel = KATEGORIE_LABEL[data.kategorie] ?? 'Slovník';
   .lang-flag {
     display: inline-block;
     padding: 0.1rem 0.4rem;
-    background: color-mix(in srgb, var(--color-brass) 18%, transparent);
+    background: var(--color-panel-brass);
+    border: 1px solid color-mix(in srgb, var(--color-brass) 30%, transparent);
     color: var(--color-brass-bright);
     border-radius: 2px;
     font-size: 0.65rem;
