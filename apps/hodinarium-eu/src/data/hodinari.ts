@@ -172,7 +172,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Osek',
     zeme: 'CZ',
     shrnuti:
-      'Cisterciánský mnich a převor kláštera v Oseku, matematik, astronom a hodinář samouk. Autor monumentálních **astronomických hodin z roku 1791**, dnes národní kulturní památky v expozici [Národního technického muzea](https://www.ntm.cz/) v Praze.',
+      'Cisterciácký mnich a převor kláštera v Oseku, matematik, astronom a hodinář samouk. Autor monumentálních **astronomických hodin z roku 1791**, dnes národní kulturní památky v expozici [Národního technického muzea](https://www.ntm.cz/) v Praze.',
     relatedSlugs: ['1791-praha-ntm-seige-astronomicke-hodiny'],
     era: 'baroko',
   },
