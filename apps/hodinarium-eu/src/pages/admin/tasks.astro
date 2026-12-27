@@ -15,6 +15,7 @@
  * která commitne workflow.* update do GitHubu a CF Pages během ~90 s
  * rebuildje. Stránka po success reloadne — refresh ukáže updatovaný stav.
  */
+import { cmsOdkazClanku } from '../../utils/cms-odkaz';
 import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 
@@ -79,7 +80,11 @@ for (const cfg of collectionConfigs) {
       publicDuringEdit: w.publicDuringEdit,
       notes: w.notes,
       draft: (entry.data as { draft?: boolean }).draft,
-      editUrl: `/admin/#/collections/${cfg.name === 'clanky' && (entry.data as { podsekce?: string }).podsekce === 'karta' ? 'karty' : cfg.name}/entries/${entry.id}`,
+      // Kroky nemají v redakci kolekci (obsahují animace), upravují se na GitHubu
+      editUrl:
+        cfg.name === 'clanky' ? cmsOdkazClanku(entry)
+        : cfg.name === ('kroky' as string) ? `https://github.com/csh-cz/web/edit/main/content/kroky/${entry.id}.mdx`
+        : `/admin/#/collections/${cfg.name}/entries/${entry.id}`,
       publicUrl,
     });
   }

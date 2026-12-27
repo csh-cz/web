@@ -1,4 +1,6 @@
 ---
+import { getCollection } from 'astro:content';
+import { cmsOdkazClanku } from '../utils/cms-odkaz';
 import { canonicalUrl } from '../utils/canonicalUrl';
 import Base from "./Base.astro";
 import Breadcrumbs from '@csh/ui/components/Breadcrumbs.astro';
@@ -85,11 +87,10 @@ interface Props {
 const { title, description, lastModified, tldr, category, slug, ogImageOverride, author, photoAuthor, acknowledgments, references, referenceStyle = 'bullet', karta, editorNotes, draft, crossRefs, skupinaKod } = Astro.props;
 
 // CMS edit URL — Sveltia routy: /admin/#/collections/<col>/entries/<file_id>.
-// Karty (podsekce: 'karta') jdou do collection 'karty', zbytek do 'clanky'.
-// File ID = slug (bez .md extension). Pro karty je to 'inv-NNN-<slug>'.
-const cmsEditUrl = slug
-  ? `/admin/#/collections/${karta ? 'karty' : 'clanky'}/entries/${slug}`
+const zaznam = slug
+  ? (await getCollection('clanky')).find((e) => e.data.slug === slug || e.id === slug)
   : undefined;
+const cmsEditUrl = zaznam ? cmsOdkazClanku(zaznam) : undefined;
 
 import { formatAuthor } from "../utils/formatAuthor";
 const authorFormatted = author ? formatAuthor(author) : null;

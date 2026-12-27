@@ -64,6 +64,9 @@ function sveltiaCleanNulls(value: unknown): unknown {
  *
  * Use pro KAŽDOU collection co je editovatelná přes Sveltia CMS — tj. vše,
  * co je v `public/admin/config.yml`.
+ * Přípona souboru rozhoduje o kolekci v redakci (.mdx článků → `clanky-mdx`).
+ * Po přejmenování .mdx souborů změň i tento soubor: zneplatní mezipaměť
+ * obsahu, která jinak shodí build na starém názvu.
  */
 function sveltiaSafe<T extends z.ZodTypeAny>(schema: T) {
   return z.preprocess(sveltiaCleanNulls, schema);

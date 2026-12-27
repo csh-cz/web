@@ -27,6 +27,7 @@
 
   const COLLECTIONS = {
     clanky: { folder: 'content/hodinarium-eu', extensions: ['.md', '.mdx'] },
+    'clanky-mdx': { folder: 'content/hodinarium-eu', extensions: ['.mdx', '.md'] },
     karty: { folder: 'content/hodinarium-eu', extensions: ['.md', '.mdx'] }, // Sveltia rozdělila clanky/karty
     hodinari: { folder: 'content/hodinari', extensions: ['.mdx', '.md'] },
     kroky: { folder: 'content/kroky', extensions: ['.mdx', '.md'] },

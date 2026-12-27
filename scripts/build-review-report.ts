@@ -141,7 +141,7 @@ for (const f of listFiles(CONTENT_HE, ['.md', '.mdx'])) {
 
   const item: Item = {
     slug, title, category: cat,
-    editUrl: `/admin/#/collections/clanky/entries/${slug}`,
+    editUrl: `/admin/#/collections/${f.endsWith('.mdx') ? 'clanky-mdx' : 'clanky'}/entries/${slug}`,
   };
 
   if (!/^tldr:/m.test(fm)) clanky_no_tldr.push(item);

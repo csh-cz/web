@@ -53,6 +53,7 @@ interface CollectionConfig {
 
 const COLLECTIONS: Record<string, CollectionConfig> = {
   clanky: { folder: 'content/hodinarium-eu', extensions: ['.md', '.mdx'] },
+  'clanky-mdx': { folder: 'content/hodinarium-eu', extensions: ['.mdx', '.md'] },
   hodinari: { folder: 'content/hodinari', extensions: ['.mdx', '.md'] },
   kroky: { folder: 'content/kroky', extensions: ['.mdx', '.md'] },
   slovnik: { folder: 'content/slovnik', extensions: ['.md', '.mdx'] },

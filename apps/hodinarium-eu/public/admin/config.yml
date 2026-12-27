@@ -116,7 +116,8 @@ _slovnik_reference_fields: &slovnik_reference_fields
 
 collections:
   # ── 1) Články (sbirka/konstrukce/projekty/virtualni-muzeum/muzea/zajimavosti) ──
-  - name: clanky
+  - &clanky_collection
+    name: clanky
     label: 'Články'
     label_singular: 'Článek'
     folder: 'content/hodinarium-eu'
@@ -191,6 +192,16 @@ collections:
       - { name: sourceCharset, label: 'Source charset', widget: hidden, default: 'utf-8' }
       - { name: scrapedAt, label: 'Scraped at', widget: hidden }
       - { name: body, label: 'Tělo článku', widget: markdown }
+
+  # ── 1b) Články .mdx (s živými ukázkami) ──
+  # Kolekce umí jen jednu příponu, proto mají stejná složka a stejná pole
+  # druhou kolekci. Odkaz „Upravit" volí mezi nimi `utils/cms-odkaz.ts`.
+  - <<: *clanky_collection
+    name: clanky-mdx
+    label: 'Články s živými ukázkami'
+    extension: mdx
+    create: false  # nové články se zakládají v „Články"
+    delete: false
 
   # ── 2) Evidenční karty sbírky (podsekce: karta) ──
   - name: karty

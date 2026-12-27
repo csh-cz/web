@@ -56,6 +56,7 @@
     karty: { dir: 'content/sbirka/karta', ext: '.md' },
     sbirka: { dir: 'content/sbirka/karta', ext: '.md' },
     clanky: { dir: 'content/hodinarium-eu', ext: '.md' },
+    'clanky-mdx': { dir: 'content/hodinarium-eu', ext: '.mdx' },
     'hodinarium-eu': { dir: 'content/hodinarium-eu', ext: '.md' },
     kronika: { dir: 'content/kronika', ext: '.md' },
     kroky: { dir: 'content/kroky', ext: '.mdx' },
