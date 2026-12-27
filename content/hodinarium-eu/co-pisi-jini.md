@@ -1,5 +1,5 @@
 ---
-title: ""
+title: "Co píší jiní"
 author: "Petr Král"
 slug: "co-pisi-jini"
 category: "zajimavosti"
@@ -11,19 +11,6 @@ sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:40.353Z"
 tldr: 'Polemika nad způsobem, jakým laická publicistika zaměňuje pohon, krok a oscilátor; doplněná zamyšlením nad správným členěním mechanických hodin podle energetického zdroje.'
 ---
-!
-
-!
-
-!
-
-**Virtuální muzeum hodin**
-
-!
-
-!
-
-**Co píší jiní**
 
 **O** hodinách lze psát různě. Parafrázujeme-li známou větu ze hry "Jak se chodí za holkama", můžeme tvrdit, že o hodinách se píše dobře (když je čas) i špatně (když je nečas). Hodiny jsou zajímavé po technické i umělecké stránce, a proto vyžadují od autorů určitou míru dvojjedinosti. Je normální, že jinak vidí hodiny technik, jinak výtvarník či historik. Neměl by se ale dopouštět v druhém oboru zásadních nepřesností a plést si třeba pohon hodin a oscilátor. Nebo si plést art deco s něčím jiným, s čím si to možná pletu já.
 
@@ -42,15 +29,8 @@ Text je dostatečně zmatený. Autorka si patrně plete pohon hodin s oscilátor
 
 Takový popis ovšem působí poněkud nudně. Oč lépe zní "hodiny na pérový pohon, tzv. nepokoj". Také to, že na výstavě hodin nalezne návštěvník hodiny funkční je jistě věc neobvyklá a působí mu vééélikéééé překvapení. Navíc je návštěvník rád, že bicí hodiny nezacílili svou činnost směrem k autorce textu.
 
-!
-
 *přímá adresa stránky je:*
-
-!
 
 Telefon: **603 502 735**
 email: **kurator** (kyselá ryba) **muzeumhodin. info**
 
-!
-
-!

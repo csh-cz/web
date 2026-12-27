@@ -432,7 +432,7 @@ export const akce: Akce[] = [
       + '<li><a href="https://www.tmbrno.cz" target="_blank" '
       + 'rel="noopener">tmbrno.cz</a> — Technické muzeum v Brně</li>'
       + '<li>Pro typologii schwarzwaldských hodin viz též článek '
-      + '<a href="https://hodinarium-eu.pages.dev/clanky/svarcvaldky_18stol" '
+      + '<a href="https://hodinarium-eu.pages.dev/konstrukce/svarcvaldky-18stol" '
       + 'target="_blank" rel="noopener">„Doba dřevěná — švarcvaldky '
       + 'v 18. století"</a> v Hodináriu.</li>'
       + '</ul>'

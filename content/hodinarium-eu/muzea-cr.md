@@ -35,7 +35,7 @@ tldr: 'Rozcestník institucionálních sbírek (NTM, UPM, TM Brno, Šternberk, P
 
 - tourism.olomouc.eu/tourism/information-centre/exhibitions-at-the-town-hall
     **Expozice Olomouckého orloje**
-- [www.muzeum-teplice.cz](http://www.muzeum-teplice.cz/historicke-hodiny/) **Regionálního muzeum v Teplicích**
+- [www.muzeum-teplice.cz](https://web.archive.org/web/20250625041821/https://www.muzeum-teplice.cz/historicke-hodiny/) **Regionálního muzeum v Teplicích**
     V předsálí rokokového sálu je umístěna expozice historických hodin ze sbírkového fondu Regionálního muzea v Teplicích. Vystavená kolekce obsahuje barokní skříňkové hodiny z 2. poloviny 18. století, pozdně klasicistní a empírové hodiny z přírodního mořeného nebo lakovaného dřeva se štíhlými alabastrovými sloupky, bohatě zlacené rámové hodiny, jež se objevují ve 40. letech 19. století. Velkou skupinu tvoří hodiny zhotovené ve 2. polovině 19. století, kdy nastupují styly napodobující renesanci, baroko, rokoko, gotiku a klasicismus. Závěr 19. století přinesl do hodinářství secesní prvky. Zvláštní skupinu tvoří lidové hodiny, vyráběné v dílnách venkovských hodinářů již od 80. let 19. stol. podle vzoru tradičních německých "Schwarzwaldek", svérázných celodřevěných hodin s [lihýřem](/slovnik/lihyr) a vřetenovým krokem, vyráběných již od konce 17. století.
 
 - www.muzeumct.cz

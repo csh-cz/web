@@ -31,7 +31,7 @@ Pro oba systémy platí, že klasické mechanické [kyvadlo](/slovnik/kyvadlo) p
 
 - Virtuální galerie **ART-DECO ATO CLOCK**
 
-- Virtuální galerie [**Elektrické hodiny**](http://www.faszination.ch/e_einz_e.htm)
+- Virtuální galerie [**Elektrické hodiny**](https://web.archive.org/web/20120627194446/http://www.faszination.ch/e_einz_e.htm)
 
 - Virtuální galerie **Electrical horology** - [**nástěnné**](http://www.mridout.force9.co.uk/ecw/ato.htm)UTILIA, [**stolní**](http://www.mridout.force9.co.uk/ecw/atoqtrsec.htm)
 

@@ -10,7 +10,7 @@ scrapedAt: "2026-04-27T17:36:08.667Z"
 ---
 392 01 Soběslav, nábřeží Otakara Ostrčila 273/III
 
-[![nic](/img/vez/A-foto_018.jpg)](img/vez/f/A-foto_018.jpg)
+![nic](/img/vez/A-foto_018.jpg)
 
 **Telefon: 603 502 735,
 email: info (kyselá ryba) orloj. eu**
@@ -19,11 +19,11 @@ email: info (kyselá ryba) orloj. eu**
 
 **Kontakty:** na některé členy spolku a spolupracovníky:
 
-- Předseda Ing. [Petr Král](/hodinari/petr-kral) Telefon: 603 502 735, email: info (kyselá ryba) orloj.eu
-- člen výboru Ing. [Miroslav Baudisch](/hodinari/miroslav-baudisch),
+- Předseda Ing. [Petr Král](https://hodinarium-eu.pages.dev/hodinari/petr-kral) Telefon: 603 502 735, email: info (kyselá ryba) orloj.eu
+- člen výboru Ing. [Miroslav Baudisch](https://hodinarium-eu.pages.dev/hodinari/miroslav-baudisch),
     email miroslav.baudisch (kyselá ryba) seznam.cz
 - člen výboru Ing. David Knespl
 
-- [![logo Skála](/img/logo_skala.gif)](http://www.veznihodiny.cz/)[Pra](http://www.veznihodiny.cz/)[žsk](http://www.veznihodiny.cz/)[ý orlojník](http://www.veznihodiny.cz/) [Petr Skála](/hodinari/petr-skala) orlojnik (kyselá ryba) orloj.eu
+- [![logo Skála](/img/logo_skala.gif)](http://www.veznihodiny.cz/)[Pra](http://www.veznihodiny.cz/)[žsk](http://www.veznihodiny.cz/)[ý orlojník](http://www.veznihodiny.cz/) [Petr Skála](https://hodinarium-eu.pages.dev/hodinari/petr-skala) orlojnik (kyselá ryba) orloj.eu
 - [![logo Marušák](/img/AFM_2.gif)](http://foto-marusak.webnode.cz/)[Atelier technické fotografie](http://foto-marusak.webnode.cz/) - Stan. Marušák, email:fotomarusak (kyselá ryba) seznam.cz
 - [![logo Votruba](/img/logo_zvon.png)](http://www.zvonarstvi-votruba.cz/kontakt.html)[Zvonařství Votruba](http://www.zvonarstvi-votruba.cz/kontakt.html) Michal Votruba

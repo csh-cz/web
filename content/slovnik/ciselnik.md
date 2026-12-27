@@ -536,7 +536,7 @@ Plné rozpracování všech zdrojů viz **[čitelnost číselníku](/slovnik/cit
 > *Fondation de la Haute Horlogerie* — encyklopedické heslo *Roman
 > numeral IIII on dials*. Diskutuje původ aditivní formy IIII, vizuální
 > vyvážení 12hodinového číselníku, řemeslné a typografické důvody.
-> URL: <https://www.hautehorlogerie.org/zh/watches-and-culture/watchmaking-knowledge/encyclopedia/roman-numeral-iiii-on-dials>
+> URL: <https://www.hautehorlogerie.org/en/watches-and-culture/watchmaking-knowledge/encyclopedia/roman-numeral-iiii-on-dials>
 
 > SEIKO MUSEUM — kapitola o číselnících mechanických věžních hodin
 > před 17. stoletím, dokumentující kontinuální užití IIII v hodinářské

@@ -18,8 +18,8 @@ Na členské schůzi 5.6.2015 byla mimo jiné schválena změna názvu, stanovy 
 
 ## Výbor spolku od 5.6.2016:
 
-- předseda: Ing. [Petr Král](/hodinari/petr-kral)
-- pokladník: Ing. [Miroslav Baudisch](/hodinari/miroslav-baudisch)
+- předseda: Ing. [Petr Král](https://hodinarium-eu.pages.dev/hodinari/petr-kral)
+- pokladník: Ing. [Miroslav Baudisch](https://hodinarium-eu.pages.dev/hodinari/miroslav-baudisch)
 - člen: Ing David Knespl
 
 Spolek navenek zastupují členové výboru, každý samostatně nebo další členové spolku pověření výborem pro konkrétní záležitost.

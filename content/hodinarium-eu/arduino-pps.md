@@ -34,7 +34,7 @@ Arduino nedisponuje hodinami reálného času, nemá tedy možnost udržovat ča
 2. určení okamžiku, kdy je právě tento čas platný a
 3. vlastní počítání zlomků sekund.
 
-K tomu účelu musíme přidat další modul. Modul příjmu časové informace ze sítě GPS s výstupem PPS. Externí GPS přijímač pracuje nezávisle na Arduinu, nezatěžuje tedy jeho procesor, pokud s ním nechceme komunikovat. Nejprve tedy získáme komunikací po sériové lince aktuální čas v sekundách a potom budeme zpracovávat signál PPS (pulz za sekundu) a to tak, že budeme čas od od tohoto pulzu počítat desítky mikrosekund.
+K tomu účelu musíme přidat další modul. Modul příjmu časové informace ze sítě GPS s výstupem PPS. Externí GPS přijímač pracuje nezávisle na Arduinu, nezatěžuje tedy jeho procesor, pokud s ním nechceme komunikovat. Nejprve tedy získáme komunikací po sériové lince aktuální čas v sekundách a potom budeme zpracovávat signál PPS (pulz za sekundu) a to tak, že budeme čas od tohoto pulzu počítat desítky mikrosekund.
 
 ## Čas a PPS z GPS
 

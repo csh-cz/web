@@ -19,7 +19,7 @@ references:
     url: "https://cs.wikipedia.org/wiki/Glob%C3%A1ln%C3%AD_dru%C5%BEicov%C3%BD_polohov%C3%BD_syst%C3%A9m"
     type: wiki
 ---
-V roce 2020 jsme do Hodinária dostali prototyp hodin řízených signálem z družice. Jde o hodiny popsané na [webu sakul.cz](https://www.sakul.cz/gps-hodiny-v2-pe2-2015/n/) včetně podrobné dokumentace pro vlastní stavbu. Rozšířila se tak část expozice věnovaná systémům [synchronizace hodin](/konstrukce/synchronizace-hodin).
+V roce 2020 jsme do Hodinária dostali prototyp hodin řízených signálem z družice. Jde o hodiny popsané na [webu sakul.cz](https://web.archive.org/web/20241105000907/https://www.sakul.cz/gps-hodiny-v2-pe2-2015/n/) včetně podrobné dokumentace pro vlastní stavbu. Rozšířila se tak část expozice věnovaná systémům [synchronizace hodin](/konstrukce/synchronizace-hodin).
 
 ![prototyp GPS hodin v2 (autor Sakul) — celkový pohled na digitální hodiny řízené signálem z družice s GPS modulem Quectel L80 a procesorem ATMEGA328P](/img/decin/GPS_Sakul/f/GPS_Sakul1.jpg)Autorovi děkujeme.
 
@@ -35,7 +35,7 @@ Jsme však v jiné situaci. Pro občanské využití s rozlišením maximálně 
 
 ![GPS hodiny v2 (Sakul) — detail desky s GPS modulem Quectel L80 (s vlastními RTC hodinami) a vysokokapacitním kondenzátorem C15 0,22F/5,5V pro zálohu konfigurace při výpadku napájení](/img/decin/GPS_Sakul/f/GPS_Sakul2.jpg)
 
-Popis je čerpán z [webu autora](https://www.sakul.cz/gps-hodiny-v2-pe2-2015/n/).
+Popis je čerpán z [webu autora](https://web.archive.org/web/20241105000907/https://www.sakul.cz/gps-hodiny-v2-pe2-2015/n/).
 
 Autor pro základ hodin použil GPS modul Quectel L80. Jeho výhodou je, že obsahuje vlastní hodiny reálného času (RTC = Real-time clock), které se synchronizují s časem satelitů. Údaj času je tak dostupný i v momentě, kdy GPS přijímač nepřijímá data ze žádného satelitu. Právě proto stačí, aby se jednou za čas podařilo GPS přijímači synchronizovat čas a není tak nutné, aby byl signál ze satelitů nepřetržitý.
 
@@ -45,9 +45,9 @@ U první verze autorových GPS hodin byl použit Bluetooth(BT) GPS modul. To mě
 
 ### Odkazy
 
-- podrobný popis [gps-hodiny-v2-pe2-2015/n/](https://www.sakul.cz/gps-hodiny-v2-pe2-2015/n/)
+- podrobný popis [gps-hodiny-v2-pe2-2015/n/](https://web.archive.org/web/20241105000907/https://www.sakul.cz/gps-hodiny-v2-pe2-2015/n/)
 - Komponenty [forum.sakul.cz/viewtopic.php?p=1512#p1512](https://forum.sakul.cz/viewtopic.php?p=1512#p1512)
-- Jiné konstrukce autora - například [stopky nejen pro hasiče](https://www.sakul.cz/stopky-pro-hasice-smd/n)
+- Jiné konstrukce autora - například [stopky nejen pro hasiče](https://web.archive.org/web/20240814131304/https://www.sakul.cz/stopky-pro-hasice-smd/n)
 
 - *GNSS — Wikipedie:* viz sekce **Reference** pod článkem
 - [L80\_GPS\_Protocol\_Specification\_V1.1.pdf](/download/GPS_Sakul/L80_GPS_Protocol_Specification_V1.1.pdf)

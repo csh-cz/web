@@ -1,0 +1,38 @@
+---
+import Base from '../layouts/Base.astro';
+import { SISTER_HODINARIUM } from '../data/sites';
+---
+<Base title="Stránka nenalezena (404)" description="Hledaná stránka neexistuje.">
+  <div class="not-found">
+    <p class="eyebrow mb-4">Chyba 404</p>
+    <h1 class="not-found-title">Stránka nenalezena</h1>
+    <p class="not-found-lede">Tato stránka na webu spolku není. Možná byla přesunuta.</p>
+
+    <div class="not-found-options">
+      <h2>Zkuste pokračovat zde</h2>
+      <ul class="not-found-list">
+        <li><a href="/">Úvodní stránka spolku</a></li>
+        <li><a href="/akce">Akce</a></li>
+        <li><a href="/dokumenty">Dokumenty</a></li>
+        <li><a href="/kontakt">Kontakt</a></li>
+        <li><a href={SISTER_HODINARIUM}>Hodinárium: články o hodinách a sbírka</a></li>
+      </ul>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .not-found { max-width: 640px; margin: 0 auto; padding: 2rem 0 4rem; text-align: center; }
+  .not-found-title {
+    font-family: var(--font-serif);
+    font-size: clamp(2.5rem, 8vw, 4.5rem);
+    font-weight: 500;
+    line-height: 1;
+    color: var(--color-brass-bright);
+    margin: 0 0 1rem;
+  }
+  .not-found-lede { font-size: 1.2rem; line-height: 1.55; color: var(--color-text); margin-bottom: 2.5rem; }
+  .not-found-options { max-width: 480px; margin: 0 auto; text-align: left; }
+  .not-found-options h2 { font-size: 1.25rem; margin: 0 0 1rem; }
+  .not-found-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; }
+</style>

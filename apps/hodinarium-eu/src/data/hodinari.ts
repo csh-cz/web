@@ -168,11 +168,11 @@ export const hodinari: Hodinar[] = [
     jmeno: 'Engelbert Seige',
     aliasy: ['Seige', 'E. Seige', 'Engelbert Seyge'],
     typ: 'osoba',
-    obdobi: '1737–1810',
-    mesto: 'Vídeň',
-    zeme: 'AT',
+    obdobi: '1737–1811',
+    mesto: 'Osek',
+    zeme: 'CZ',
     shrnuti:
-      'Vídeňský dvorní hodinář druhé poloviny 18. století. Autor monumentálních **astronomických hodin z roku 1791**, dnes národní kulturní památky v expozici [Národního technického muzea](https://www.ntm.cz/) v Praze-Holešovicích (NPÚ ID 1725889992). Stub medailon — biografická data a další atribuce zatím chybí, vyžadují archivní výzkum (NTM, Vídeňský dvorní archiv).',
+      'Cisterciánský mnich a převor kláštera v Oseku, matematik, astronom a hodinář samouk. Autor monumentálních **astronomických hodin z roku 1791**, dnes národní kulturní památky v expozici [Národního technického muzea](https://www.ntm.cz/) v Praze.',
     relatedSlugs: ['1791-praha-ntm-seige-astronomicke-hodiny'],
     era: 'baroko',
   },
@@ -800,7 +800,7 @@ export const hodinari: Hodinar[] = [
     jmeno: 'Mannhardt (firma)',
     aliasy: ['Mannhardt', 'Mannhardt München'],
     typ: 'firma',
-    obdobi: '1841–dosud',
+    obdobi: '1841–1928',
     mesto: 'Mnichov',
     zeme: 'DE',
     shrnuti:
@@ -1607,7 +1607,7 @@ export const hodinari: Hodinar[] = [
     jmeno: 'Vavřinec Frejlich',
     aliasy: ['Vavřinec Frejlich', 'Vavřinec syn Pavla Frejlicha', 'Lorenz Freylich'],
     typ: 'osoba',
-    obdobi: 'doloženo 1591',
+    obdobi: 'činný 1585–1593',
     mesto: 'Litomyšl / Hradec Králové',
     zeme: 'CZ',
     shrnuti:
