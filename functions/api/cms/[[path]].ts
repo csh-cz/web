@@ -19,7 +19,7 @@
  *     └─ Sveltia CMS UI (statický /admin/index.html)
  *           ↓ requesty na /api/cms/* (= base_url + api_root v config.yml)
  *   Pages Function (tady)
- *     ├─ čte editora z `Cf-Access-Authenticated-User-Email`
+ *     ├─ ověří editora z podepsaného Access tokenu (functions/_shared/access.ts)
  *     ├─ /api/cms/auth → postMessage HTML pro Sveltia popup
  *     ├─ /api/cms/api/v3/* → REST proxy na api.github.com s bot PAT
  *     ├─ /api/cms/api/graphql → GraphQL proxy
@@ -28,7 +28,9 @@
  * Secret: GITHUB_BOT_PAT (přes `wrangler pages secret put`).
  */
 
-interface Env {
+import { getEditorEmail, isSameOrigin, type AccessEnv } from '../../_shared/access';
+
+interface Env extends AccessEnv {
   GITHUB_BOT_PAT: string;
   GITHUB_REPO?: string;
   GITHUB_DEFAULT_BRANCH?: string;
@@ -39,14 +41,6 @@ interface Env {
 const GITHUB_API = 'https://api.github.com';
 const DEFAULT_BOT_NAME = 'cshbot';
 const DEFAULT_BOT_EMAIL = 'cshbot@users.noreply.github.com';
-
-function getEditorEmail(req: Request): string | null {
-  return (
-    req.headers.get('Cf-Access-Authenticated-User-Email') ??
-    req.headers.get('cf-access-authenticated-user-email') ??
-    null
-  );
-}
 
 /**
  * UTF-8 safe base64 encode/decode (CF Workers má atob/btoa, ne Buffer).
@@ -225,6 +219,7 @@ export const onRequest: PagesFunction<Env> = async ({ request, env }) => {
   const url = new URL(request.url);
 
   // Strip /api/cms prefix → vnitřní path (např. /auth, /api/v3/repos/...)
+  const editorEmail = await getEditorEmail(request, env);
   const internalPath = url.pathname.replace(/^\/api\/cms/, '') || '/';
 
   // ── Auth flow (Sveltia popup target) ──
@@ -242,20 +237,19 @@ export const onRequest: PagesFunction<Env> = async ({ request, env }) => {
     internalPath === '/oauth/redirect/';
 
   if (isAuthPath || isCallbackPath) {
-    const editorEmail = getEditorEmail(request);
     if (!editorEmail) {
       return new Response(
         '<!doctype html><meta charset="utf-8"><title>Auth chyba</title>' +
         '<body style="font-family:sans-serif;padding:2rem">' +
         '<h1>Přihlášení selhalo</h1>' +
-        '<p>Pages Function nedostala <code>Cf-Access-Authenticated-User-Email</code> header. ' +
+        '<p>Chybí platné přihlášení přes Cloudflare Access. ' +
         'Cloudflare Access Application možná nepokrývá <code>/api/cms/*</code>, ' +
         'nebo session vypršela.</p></body>',
         { status: 401, headers: { 'Content-Type': 'text/html; charset=utf-8' } },
       );
     }
 
-    const provider = url.searchParams.get('provider') ?? 'github';
+    const provider = 'github';  // ne z adresy: hodnota se vkládá do skriptu níž
     const content = {
       provider,
       token: `cf-access:${editorEmail}`,
@@ -301,7 +295,6 @@ export const onRequest: PagesFunction<Env> = async ({ request, env }) => {
   // Tím se po loginu vrátíme přesně tam, kde editor byl, kde se mu
   // následně zhydratuje "Upravit" FAB. Bez `redirect_url=` query gymnastiky.
   if (internalPath === '/login' || internalPath === '/login/') {
-    const editorEmail = getEditorEmail(request);
     if (!editorEmail) {
       // CF Access by nás sem nepustila bez Cf-Access hlavičky. Pojistka
       // pro případ že policy z /api/cms/login chybí.
@@ -320,7 +313,6 @@ export const onRequest: PagesFunction<Env> = async ({ request, env }) => {
 
   // ── User identity endpoint ──
   if (internalPath === '/api/auth/user' || internalPath === '/auth/user') {
-    const editorEmail = getEditorEmail(request);
     return new Response(
       JSON.stringify({
         email: editorEmail,
@@ -336,7 +328,7 @@ export const onRequest: PagesFunction<Env> = async ({ request, env }) => {
     return new Response(JSON.stringify({
       ok: true,
       repo: env.GITHUB_REPO ?? '(unset)',
-      editor: getEditorEmail(request),
+      editor: editorEmail,
       runtime: 'pages-function',
     }), { headers: { 'Content-Type': 'application/json' } });
   }
@@ -345,53 +337,22 @@ export const onRequest: PagesFunction<Env> = async ({ request, env }) => {
   // Sveltia s api_root='https://hodinarium-eu.pages.dev/api/cms' volá:
   //   /api/cms/api/v3/repos/...      → strip /api/cms → /api/v3/repos/... → /repos/...
   //   /api/cms/api/graphql           → strip /api/cms → /api/graphql → /graphql
-  const editorEmail = getEditorEmail(request);
 
-  // Hard-fail guard: pokud by se Cloudflare Access policy z této cesty
-  // (nedopatřením) odstranila, header `Cf-Access-Authenticated-User-Email`
-  // by chyběl a commit by prošel jako [editor: anonymous] přes bot PAT.
-  // Tichá privilege escalation — proxy by za nepřihlášeného umožnila
-  // libovolný GitHub call. Mutating metody bez identity = 401.
-  const isMutating =
-    request.method !== 'GET' && request.method !== 'HEAD' && request.method !== 'OPTIONS';
-  if (isMutating && !editorEmail) {
-    return new Response(
-      JSON.stringify({
-        error: 'Unauthenticated request',
-        message:
-          'Cf-Access-Authenticated-User-Email header missing on a mutating request. ' +
-          'Cloudflare Access policy must protect /api/cms/* — refusing to forward to GitHub.',
-      }),
-      { status: 401, headers: { 'Content-Type': 'application/json' } },
-    );
+  // Bez ověřené identity nic: GET by přes bot PAT četl GitHub cizím jménem,
+  // zápis by commitoval do main.
+  if (!editorEmail) {
+    return new Response(JSON.stringify({ error: 'Unauthenticated request' }), {
+      status: 401,
+      headers: { 'Content-Type': 'application/json' },
+    });
   }
 
-  // CSRF defense in depth: na mutace zkontroluj Origin / Referer header
-  // proti same-origin allowlist. Browser cross-site fetch posílá Origin na
-  // POST/PUT/DELETE → pokud nesouhlasí s naším host, zamítáme. SameSite=Lax
-  // cookie chrání CSRF v běžných scenářích, tohle je defense in depth pro
-  // případ preview-deploy sourozenců na *.pages.dev nebo Production-Domain
-  // sdílení.
-  if (isMutating) {
-    const origin = request.headers.get('Origin');
-    const referer = request.headers.get('Referer');
-    const ourHost = url.host;
-    const allowed = (h: string | null) => {
-      if (!h) return false;
-      try { return new URL(h).host === ourHost; } catch { return false; }
-    };
-    const sameOrigin = allowed(origin) || allowed(referer);
-    if (!sameOrigin) {
-      return new Response(
-        JSON.stringify({
-          error: 'Cross-origin mutation blocked',
-          message:
-            'Mutating /api/cms/* requests musí mít Origin/Referer == ' + ourHost + '. ' +
-            'Browser cross-site fetch posílá Origin → CSRF defense in depth.',
-        }),
-        { status: 403, headers: { 'Content-Type': 'application/json' } },
-      );
-    }
+  const isMutating = !['GET', 'HEAD', 'OPTIONS'].includes(request.method);
+  if (isMutating && !isSameOrigin(request)) {
+    return new Response(JSON.stringify({ error: 'Cross-origin mutation blocked' }), {
+      status: 403,
+      headers: { 'Content-Type': 'application/json' },
+    });
   }
 
   const target = new URL(GITHUB_API);
@@ -407,6 +368,7 @@ export const onRequest: PagesFunction<Env> = async ({ request, env }) => {
   headers.set('Accept', headers.get('Accept') ?? 'application/vnd.github+json');
   headers.delete('Host');
   headers.delete('Cookie');  // bot PAT je v Authorization, cookies zbytečné
+  headers.delete('Cf-Access-Jwt-Assertion');  // přihlášení editora na GitHub nepatří
 
   let body: BodyInit | null | undefined = undefined;
   if (request.method !== 'GET' && request.method !== 'HEAD') {

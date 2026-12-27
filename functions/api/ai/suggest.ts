@@ -12,8 +12,7 @@
  * Response: { suggestion: string, model: string, took_ms: number }
  *           Status 503 + { error, reason } pokud AI quota / binding fail.
  *
- * Auth: Cloudflare Access — admin/* je už chráněný (OTP email allow-list).
- *       Stejný Access policy pokrývá /api/ai/* (pages projekt level).
+ * Auth: podepsaný Access token editora, viz functions/_shared/access.ts.
  *
  * Backend detection (priorita):
  *   1. **Ollama** — pokud `env.OLLAMA_URL` set (typicky lokální dev,
@@ -37,7 +36,9 @@
  *        bez. AI Gateway prompt cache by mohl pomoci.
  */
 
-interface Env {
+import { getEditorEmail, isSameOrigin, type AccessEnv } from '../../_shared/access';
+
+interface Env extends AccessEnv {
   AI: {
     run(model: string, input: unknown): Promise<{ response?: string; result?: { response?: string } }>;
   };
@@ -172,6 +173,13 @@ async function generateSuggestion(env: Env, text: string, limit: number): Promis
 }
 
 export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
+  if (!(await getEditorEmail(request, env)) || !isSameOrigin(request)) {
+    return new Response(JSON.stringify({ error: 'Vyžaduje přihlášení editora.' }), {
+      status: 401,
+      headers: { 'content-type': 'application/json; charset=utf-8' },
+    });
+  }
+
   const t0 = Date.now();
   let body: SuggestRequest;
   try {

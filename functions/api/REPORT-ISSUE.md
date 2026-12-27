@@ -22,7 +22,7 @@ issue automaticky.
    ↓ form submit → POST /api/report-issue
    ↓ JSON { url, pageTitle, problemType, description, _url (honeypot) }
 [functions/api/report-issue.ts]
-   ├─ čte editora z `Cf-Access-Authenticated-User-Email` (CF Access guard)
+   ├─ ověří editora z podepsaného Access tokenu (functions/_shared/access.ts)
    ├─ honeypot `_url` empty? rate-limit? validate?
    ├─ POST https://api.github.com/repos/{owner}/{repo}/issues
    │   Authorization: Bearer ${GITHUB_TOKEN || GITHUB_BOT_PAT}
@@ -33,18 +33,13 @@ issue automaticky.
 
 ### 1. Cloudflare Access policy
 
-**Není povinné**, ale doporučené pro lepší výkon. Endpoint má dvojí auth:
+Identitu ověřuje `functions/_shared/access.ts` z podepsaného Access tokenu
+(hlavička `Cf-Access-Jwt-Assertion` nebo cookie `CF_Authorization`), takže
+endpoint nemusí být v Access policy. Hlavičce s e-mailem se nevěří.
 
-1. **Fast path** — pokud `/api/report-issue` je v CF Access policy
-   coverage, CF doručí `Cf-Access-Authenticated-User-Email` header přímo.
-2. **Fallback** — když header chybí, endpoint server-side proxy fetchne
-   `/api/cms/auth/user` (který v Access coverage je) s forward-nutými
-   cookies a získá email z odpovědi. +1 HTTP roundtrip (~50 ms).
-
-Pro fast path: dash → Zero Trust → Access → Applications → ČSH editor
-app → Application path: přidej rule pokrývající
-`hodinarium-eu.pages.dev/api/report-issue`. Bez toho fallback funguje
-bez změny — uživatel pozná jen mírně delší odezvu.
+**Nová doména:** Access aplikace musí pokrývat `/admin/*` a `/api/cms/*`
+na nové doméně a její AUD je potřeba přidat do proměnné `ACCESS_AUD`
+(čárkami oddělený seznam; výchozí je aplikace pro `hodinarium-eu.pages.dev`).
 
 ### 2. GitHub PAT (pokud ještě není)
 
@@ -132,10 +127,11 @@ cd apps/hodinarium-eu
 GITHUB_BOT_PAT=ghp_xxx \
   pnpm wrangler pages dev dist --binding GITHUB_BOT_PAT="$GITHUB_BOT_PAT"
 
-# 3. Curl test (CF Access header musíš přimulovat lokálně)
+# 3. Curl test s vlastním Access tokenem (cookie CF_Authorization z přihlášeného prohlížeče)
 curl -X POST http://localhost:8788/api/report-issue \
   -H 'Content-Type: application/json' \
-  -H 'Cf-Access-Authenticated-User-Email: test@example.com' \
+  -H 'Origin: http://localhost:8788' \
+  -H "Cookie: CF_Authorization=$CF_TOKEN" \
   -d '{
     "url": "http://localhost:8788/test",
     "pageTitle": "Test stránka",
@@ -144,5 +140,5 @@ curl -X POST http://localhost:8788/api/report-issue \
   }'
 ```
 
-Lokálně bez CF Access guardu jednoduše header naset rukou.
-V produkci CF Access ho doplní automaticky.
+Bez platného tokenu vrací 401. Automatické testy: `pnpm test:unit`
+(`scripts/__tests__/access-auth.test.ts`).

@@ -15,7 +15,7 @@
  * Response:
  *   200 { ok: true, status, commit_sha }
  *   400 { error, reason }
- *   401 { error: 'not authenticated' }   — žádný CF Access header
+ *   401 { error: 'not authenticated' }   — chybí platné přihlášení
  *   404 { error: 'file not found' }
  *   500 { error, reason }
  *
@@ -30,8 +30,9 @@
  *   5. Vrátí new commit sha
  */
 import { parse as yamlParse, stringify as yamlStringify } from 'yaml';
+import { getEditorEmail, isSameOrigin, type AccessEnv } from '../../_shared/access';
 
-interface Env {
+interface Env extends AccessEnv {
   GITHUB_BOT_PAT: string;
   GITHUB_REPO?: string;
   GITHUB_DEFAULT_BRANCH?: string;
@@ -69,14 +70,6 @@ interface WorkflowFields {
   reviewedBy?: string[];
   publicDuringEdit?: boolean;
   notes?: string;
-}
-
-function getEditorEmail(req: Request): string | null {
-  return (
-    req.headers.get('Cf-Access-Authenticated-User-Email') ??
-    req.headers.get('cf-access-authenticated-user-email') ??
-    null
-  );
 }
 
 function decodeBase64Utf8(b64: string): string {
@@ -187,7 +180,6 @@ async function ghFetch(env: Env, path: string, init?: RequestInit): Promise<Resp
 }
 
 export const onRequest: PagesFunction<Env> = async ({ request, env }) => {
-  // Stejné Access policy jako /admin/* — Cloudflare už vrátil JWT before us.
   if (request.method !== 'POST') {
     return new Response(JSON.stringify({ error: 'method not allowed' }), {
       status: 405,
@@ -195,10 +187,17 @@ export const onRequest: PagesFunction<Env> = async ({ request, env }) => {
     });
   }
 
-  const editor = getEditorEmail(request);
+  const editor = await getEditorEmail(request, env);
   if (!editor) {
     return new Response(JSON.stringify({ error: 'not authenticated' }), {
       status: 401,
+      headers: { 'Content-Type': 'application/json' },
+    });
+  }
+
+  if (!isSameOrigin(request)) {
+    return new Response(JSON.stringify({ error: 'cross-origin request blocked' }), {
+      status: 403,
       headers: { 'Content-Type': 'application/json' },
     });
   }

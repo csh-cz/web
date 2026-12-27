@@ -6,9 +6,7 @@
  * `/redakce/` dashboardu.
  *
  * Authentikace:
- *   - Stejná dvojí strategie jako /api/report-issue:
- *     1. Fast path — `Cf-Access-Authenticated-User-Email` header
- *     2. Fallback — proxy fetch /api/cms/auth/user s forward-nutými cookies
+ *   - podepsaný Access token (hlavička nebo cookie), viz functions/_shared/access.ts
  *   - Anonymní = 401 (nikdy nedostane GitHub data)
  *
  * GitHub volání: GET /repos/{owner}/{repo}/issues?labels=web-bug&state=open
@@ -33,7 +31,9 @@
  *   - Popis problému (volný text)
  */
 
-interface Env {
+import { getEditorEmail, type AccessEnv } from '../../_shared/access';
+
+interface Env extends AccessEnv {
   GITHUB_TOKEN?: string;
   GITHUB_BOT_PAT?: string;
   GITHUB_OWNER?: string;
@@ -74,37 +74,6 @@ interface ReportSummary {
   };
   /** Štítky (kromě web-bug / editor-report). Užitečné pro further triage. */
   extraLabels: Array<{ name: string; color: string }>;
-}
-
-function getEditorEmailFromHeader(req: Request): string | null {
-  return (
-    req.headers.get('Cf-Access-Authenticated-User-Email') ??
-    req.headers.get('cf-access-authenticated-user-email') ??
-    null
-  );
-}
-
-/** Stejná strategie jako v /api/report-issue. */
-async function resolveEditorEmail(req: Request): Promise<string | null> {
-  const direct = getEditorEmailFromHeader(req);
-  if (direct) return direct;
-
-  const cookie = req.headers.get('Cookie');
-  if (!cookie) return null;
-  try {
-    const origin = new URL(req.url).origin;
-    const r = await fetch(`${origin}/api/cms/auth/user`, {
-      headers: { Cookie: cookie, 'User-Agent': 'hodinarium-eu-admin-reports' },
-      redirect: 'manual',
-    });
-    if (r.status !== 200) return null;
-    const ct = r.headers.get('content-type') || '';
-    if (!ct.includes('json')) return null;
-    const data = (await r.json()) as { authenticated?: boolean; email?: string };
-    return data.authenticated && data.email ? data.email : null;
-  } catch {
-    return null;
-  }
 }
 
 function resolveRepo(env: Env): { owner: string; repo: string } {
@@ -167,7 +136,7 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
   const { request, env } = context;
 
   // Auth check
-  const email = await resolveEditorEmail(request);
+  const email = await getEditorEmail(request, env);
   if (!email) {
     return new Response(
       JSON.stringify({ error: 'Vyžaduje přihlášení editora.' }),
