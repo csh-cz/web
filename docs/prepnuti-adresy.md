@@ -32,7 +32,7 @@ WEB_PREPNUTO=hodinarium,horologie,fotky pnpm --filter hodinarium-eu exec astro b
 
 Pořadí je důležité: dokud nefunguje doména, nepřepínat `web-adresy.json`.
 
-1. **Záloha starého webu** (Wedos) včetně `/paichl/` a `/download/`. Po přepnutí
+1. **Záloha starého webu** (Wedos) včetně `/download/`. Po přepnutí
    DNS přestane být na hodinarium.eu dostupný.
 2. **DNS.** Hodinárium je u Wedosu, spolek u Forpsi. Pro doménu bez `www` musí
    zónu spravovat Cloudflare. Před změnou NS přenést všechny záznamy, hlavně **MX**
@@ -55,9 +55,13 @@ Pořadí je důležité: dokud nefunguje doména, nepřepínat `web-adresy.json`
 
 Návrat: `prepnuto: false`, commit, push (DNS se vrací zvlášť u registrátora).
 
+## Rozhodnuto
+
+- **`/paichl/`** (kopie webu J. Paichla) se nepřenáší (David, 2026-12-27). Staré adresy
+  skončí na stránce 404.
+
 ## Co zbývá rozhodnout
 
-- **`/paichl/`** (kopie webu J. Paichla) na novém webu není a nemá přesměrování.
 - **`hmonitor.php`** (monitor expozice s heslem) se přesměruje na www.orloj.eu,
   kde stejná adresa odpovídá.
 - Soubory ze starého webu, které na novém nejsou: `CoJeCas.pdf`, `EMdiplomka.pdf`,
