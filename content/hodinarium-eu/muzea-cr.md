@@ -64,7 +64,6 @@ Musíme přiznat, že vedle našeho **[Hodinária Děčín](/kronika/decin-aktua
 
 - * * *
 
-- Jsou lidé, kteří vyznávají heslo "**Publikuj nebo zhebni**" Pokud tvoří web o hodinách, budiž jim dík - **web pana Paichla zde**. Další motto serveru je: "Laik opraví vše, neb neví, že to nejde."
 
 - Zajímavý web "**Staré texty o hodinách a hodinkách**" autor předznamenává tímto úvodem. Cituji "*Mým záměrem je zde postupně uveřejňovat staré až prastaré stati, týkající se hodinařiny malé i velké tak, jak to dovolí mé skrovné shromážděné zdroje a v neposlední řadě i čas, který tomuto mohu věnovat. Některé články z i více než sto let starých zdrojů se snad mohou z dnešního pohledu zdát kuriózními; berte je však jako svědectví časů dávno minulých, kdy v podmínkách mnohdy skromných a s jednoduchou technologií vznikala dílka vskutku obdivuhodná.*" Mimo jiné zde naleznete (odkaz datování) i autorem zpracovanou "nultou verzi **seznamu hodinářských značek**. Pokrývá Německo, částečně Švýcarsko a Francii.
 
