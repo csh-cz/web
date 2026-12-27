@@ -1,10 +1,9 @@
-# Cloudflare Pages redirects — auto-generated, nereeditovat ručně.
-# Generuje scripts/build-redirects.ts z raw/_index.json + catalog.json.
-# Format: <source> <destination> <status>
+# Přesměrování pro Cloudflare Pages. Upravuje se ručně.
+# Formát: <odkud> <kam> <kód>. Kontrola po sestavení: node scripts/audit-redirects.mjs
 #
-# CF Pages parsuje zhora dolů a ignoruje rules za limitem (~600).
-# Rules jsou **seřazené podle priority** od kritických (SEO,
-# rename overrides) po legacy (HTM z původního PHP webu).
+# Limit: 2 000 pravidel bez hvězdičky + 100 s hvězdičkou nebo :parametrem.
+# Pravidla s hvězdičkou musí být až na konci: od prvního z nich se všechna
+# další počítají do limitu 100 a zbytek se tiše ignoruje.
 
 # === PRIORITA 1: rename overrides (SEO kritické) ===
 # 2026-05-29: nová rubrika /edice/ pro překlady pramenů
@@ -45,10 +44,10 @@
 /soupis-veznich-hodin/1640-benesov-nad-ploucnici-dum/ /soupis-veznich-hodin/nedatovano-benesov-nad-ploucnici-dum/ 301
 
 # Renamed karta slugs (přímá karta cesta):
-/sbirka/karta/inv-53-model-prazskeho-orloje /sbirka/karta/inv-53-orloj-hvezdarna-petrin 301
-/sbirka/karta/inv-53-model-prazskeho-orloje/ /sbirka/karta/inv-53-orloj-hvezdarna-petrin/ 301
-/sbirka/karta/inv-67-orloj-hvezdarna-petrin /sbirka/karta/inv-53-orloj-hvezdarna-petrin 301
-/sbirka/karta/inv-67-orloj-hvezdarna-petrin/ /sbirka/karta/inv-53-orloj-hvezdarna-petrin/ 301
+/sbirka/karta/inv-53-model-prazskeho-orloje /sbirka/karta/inv-A053-orloj-hvezdarna-petrin 301
+/sbirka/karta/inv-53-model-prazskeho-orloje/ /sbirka/karta/inv-A053-orloj-hvezdarna-petrin 301
+/sbirka/karta/inv-67-orloj-hvezdarna-petrin /sbirka/karta/inv-A053-orloj-hvezdarna-petrin 301
+/sbirka/karta/inv-67-orloj-hvezdarna-petrin/ /sbirka/karta/inv-A053-orloj-hvezdarna-petrin 301
 
 # D6 kronika rename: 9 redirects
 /kronika/decin_aktual0 /kronika/decin-aktual0 301
@@ -117,19 +116,11 @@
 
 # === PRIORITA 2: root pages ===
 # Specifické přesměrovky (root pages legacy hodinarium.eu)
-/index.htm / 301
-/mapa.htm /mapa 301
-/spolek.htm https://horologie-cz.pages.dev/ 301
-/kontakt.htm https://horologie-cz.pages.dev/kontakt 301
 /spolek https://horologie-cz.pages.dev/ 301
 /atlas /sbirka 301
 /clanky /sbirka 301
-/hledej.htm /sbirka 301
-/novinky.htm / 301
-/decin_zamek.htm /expozice 301
 /sbirka/decin_koncepce /o-hodinariu 301
 /sbirka/o-hodinariu /o-hodinariu 301
-/decin_koncepce.htm /o-hodinariu 301
 
 # === Sloučené sbírkové články → karty (2026-05) ===
 /sbirka/decin-chronulator /sbirka/karta/inv-A176-retrogradni-hodiny-kavalir 301
@@ -182,7 +173,7 @@
 /sbirka/karta/inv-198-podruzny-stroj-pragotron-maly /sbirka/karta/inv-A198-podruzny-stroj-pragotron-maly 301
 /sbirka/karta/inv-2-vezni-prokes-1868-soubor /sbirka/karta/inv-A002-vezni-prokes-1868-soubor 301
 /sbirka/karta/inv-20-vezni-hodiny-krecmer /sbirka/karta/inv-A020-vezni-hodiny-krecmer 301
-/sbirka/karta/inv-202-retrogradni-kavalir /sbirka/karta/inv-A202-retrogradni-kavalir 301
+/sbirka/karta/inv-202-retrogradni-kavalir /sbirka/katalog 301
 /sbirka/karta/inv-21-vezni-drevene /sbirka/karta/inv-A021-vezni-drevene 301
 /sbirka/karta/inv-22-vezni-holandan /sbirka/karta/inv-A022-vezni-holandan 301
 /sbirka/karta/inv-23-vezni-jilove /sbirka/karta/inv-A023-vezni-jilove 301
@@ -238,6 +229,242 @@
 /sbirka/karta/inv-8-vezni-r-liebing /sbirka/karta/inv-A008-vezni-r-liebing 301
 /sbirka/karta/inv-9-vezni-thondel /sbirka/karta/inv-A009-vezni-thondel 301
 
-# === Legacy *.htm → 404 (pre-launch, žádná SEO kontinuita) ===
-/*.htm /404 404
 /sbirka/vez-budislav /sbirka/karta/inv-A005-vezni-18-stol-spindl 301
+
+# === Staré stránky hodinarium.eu (stav 2026-12, 1 : 1 na nové adresy) ===
+/12_24.htm /zajimavosti/hodinky-12-24-ciferniku/ 301
+/4ruce.htm /projekty/4ruce/ 301
+/60Hz.php /projekty/generator-60hz/ 301
+/ATO.htm /konstrukce/ato/ 301
+/Arduino.htm /projekty/arduino/ 301
+/Arduino_IBM.htm /projekty/arduino-ibm/ 301
+/Arduino_Solari.htm /projekty/arduino-solari/ 301
+/ESV3.htm /projekty/esv3/ 301
+/GPS_Sakul.htm /projekty/gps-sakul/ 301
+/Kappa.htm /projekty/kappa/ 301
+/Lantime_M100.htm /projekty/lantime-m100/ 301
+/NTPH.htm /projekty/ntph/ 301
+/NTPH_st.htm /projekty/ntph/ 301
+/PFN_spinac.htm /konstrukce/pfn-spinac/ 301
+/PRS10.htm /projekty/prs10/ 301
+/PRS2.php /projekty/prs10/ 301
+/RickStanley.htm /projekty/rick-stanley/ 301
+/Staiger.htm /projekty/staiger/ 301
+/TimHunkin.htm /virtualni-muzeum/tim-hunkin/ 301
+/TimeSlider.htm /projekty/time-slider/ 301
+/Timometer.htm /projekty/timometer/ 301
+/alzbeta.htm /projekty/alzbeta/ 301
+/arduino_PPS.htm /projekty/arduino-pps/ 301
+/astro2_NTP.htm /projekty/astro2-ntp/ 301
+/astronomicke_Sauter.htm /konstrukce/astronomicke-sauter/ 301
+/atomove_kapesni.htm /projekty/atomove-kapesni/ 301
+/betrisey.htm /virtualni-muzeum/betrisey/ 301
+/brillie.htm /sbirka/karta/inv-P104-brillie/ 301
+/budiky1.htm /konstrukce/budiky1/ 301
+/budiky2.htm /konstrukce/budiky2/ 301
+/bulle.htm /konstrukce/bulle/ 301
+/bychory_cimbaly.htm /sbirka/karta/inv-A002-vezni-prokes-1868-soubor/ 301
+/bychory_dalsi_kola.htm /sbirka/karta/inv-A002-vezni-prokes-1868-soubor/ 301
+/bychory_prokes1.htm /sbirka/karta/inv-A002-vezni-prokes-1868-soubor/ 301
+/bychory_restaurovani_napis.htm /sbirka/karta/inv-A002-vezni-prokes-1868-soubor/ 301
+/bychory_zvonici_stroj.htm /sbirka/karta/inv-A002-vezni-prokes-1868-soubor/ 301
+/carokodky.htm /zajimavosti/carokodky/ 301
+/cas_internet1.htm /projekty/cas-internet1/ 301
+/cas_internet2.htm /projekty/cas-internet2/ 301
+/casova_pasma.htm /zajimavosti/casova-pasma/ 301
+/casovy_zamek.htm /konstrukce/casovy-zamek/ 301
+/co_pisi_jini.htm /zajimavosti/co-pisi-jini/ 301
+/ctwagner.htm /projekty/ctwagner/ 301
+/datumatik.htm /konstrukce/datumatik/ 301
+/dcf77.htm /projekty/dcf77/ 301
+/decimalky.htm /zajimavosti/decimalky/ 301
+/decin_2015_08_04.htm /kronika/ 301
+/decin_2015_09_04.htm /kronika/ 301
+/decin_NTP.htm /konstrukce/decin-ntp/ 301
+/decin_Wenzel_Mellner.htm /sbirka/karta/inv-A013-vezni-wenzel-mellner/ 301
+/decin_aktual0.htm /kronika/decin-aktual0/ 301
+/decin_bici_stroje.htm /sbirka/karta/inv-A037-bici-stroj-brillie/ 301
+/decin_chronulator.htm /sbirka/karta/inv-A176-retrogradni-hodiny-kavalir/ 301
+/decin_dalsi_stroje.htm /kronika/akvizice-2015-2025/ 301
+/decin_elektrifikace.htm /konstrukce/decin-elektrifikace/ 301
+/decin_flatbed.htm /sbirka/karta/inv-A014-vezni-hodiny-paul-zieux/ 301
+/decin_fotobrezen2017.htm /kronika/decin-fotobrezen2017/ 301
+/decin_fotolistopad2018.htm /kronika/decin-fotolistopad2018/ 301
+/decin_fotovernisaz2017.htm /kronika/ 301
+/decin_galerie.htm /sbirka/decin-galerie/ 301
+/decin_jednotny_cas.htm /konstrukce/podruzne-hodiny/ 301
+/decin_koncepce.htm /o-hodinariu/ 301
+/decin_patek.htm /virtualni-muzeum/decin-patek/ 301
+/decin_regulaceIBM.htm /konstrukce/tridratovy-rozvod-ibm/ 301
+/decin_stroje2019.htm /kronika/akvizice-2015-2025/ 301
+/decin_stroje2020.htm /kronika/akvizice-2015-2025/ 301
+/decin_toulava_kamera2016.htm /kronika/decin-toulava-kamera2016/ 301
+/decin_velika_ves.htm /sbirka/karta/inv-A027-vezni-velka-ves/ 301
+/decin_vypousteny.htm /konstrukce/decin-vypousteny/ 301
+/decin_zamek.htm /muzea/decin-zamek/ 301
+/dernisaz2013.htm /kronika/dernisaz2013/ 301
+/download.htm /zajimavosti/download/ 301
+/download/STANOVY_spolek.pdf https://horologie-cz.pages.dev/dokumenty/STANOVY_spolek.pdf 301
+/download/Zapis20200110.pdf https://horologie-cz.pages.dev/dokumenty/Zapis20200110.pdf 301
+/edgecombe.htm /konstrukce/edgecombe/ 301
+/elektricke1.htm /konstrukce/elektricke1/ 301
+/elektricke2.htm /konstrukce/elektricke2/ 301
+/elektromagneticke_segmenty.htm /projekty/elektromagneticke-segmenty/ 301
+/eureka.htm /konstrukce/eureka/ 301
+/fake_atomove_hodiny.htm /projekty/fake-atomove-hodiny/ 301
+/faust.htm /kronika/faust/ 301
+/ferramo.htm /konstrukce/ferramo/ 301
+/flying_pendulum.htm /konstrukce/flying-pendulum/ 301
+/fotokulomet.htm /konstrukce/fotokulomet/ 301
+/gobelin.htm /virtualni-muzeum/gobelin/ 301
+/hainz_natahovani.htm /zajimavosti/hainz-natahovani/ 301
+/hinspirace.htm /virtualni-muzeum/hinspirace/ 301
+/hledej.htm /sbirka/ 301
+/hmonitor.php https://www.orloj.eu/hmonitor.php 302
+/img/60Hz/60HzFull.ino /download/elektrika/60HzFull.ino 301
+/index.htm / 301
+/janovice.htm /virtualni-muzeum/janovice/ 301
+/jednotnycas.htm /konstrukce/jednotnycas/ 301
+/jezdecke.htm /virtualni-muzeum/jezdecke/ 301
+/kalendar_rimsky.htm /zajimavosti/kalendar-rimsky/ 301
+/kapesni_orloj.htm /virtualni-muzeum/kapesni-orloj/ 301
+/kardasova_recice.htm /virtualni-muzeum/kardasova-recice/ 301
+/kavalir.htm /sbirka/karta/inv-A054-skeletove-hodiny-kavalir/ 301
+/kniha_vez.htm /kronika/vezni-muzejicko/ 301
+/kontakt.htm https://horologie-cz.pages.dev/kontakt/ 301
+/kostky.htm /virtualni-muzeum/kostky/ 301
+/kulicky.htm /konstrukce/kulicky/ 301
+/kuriozity1.htm /zajimavosti/kuriozity1/ 301
+/kvetinove.htm /virtualni-muzeum/kvetinove/ 301
+/kvetinovehodiny_Chomutov.htm /virtualni-muzeum/kvetinovehodiny-chomutov/ 301
+/kvetinovehodiny_NMnM.htm /virtualni-muzeum/kvetinovehodiny-nove-mesto-nad-metuji/ 301
+/lahvace.htm /virtualni-muzeum/lahvace/ 301
+/laplace.htm /zajimavosti/laplace/ 301
+/lenzkirch.htm /virtualni-muzeum/lenzkirch/ 301
+/line_kyvadlo.htm /konstrukce/line-kyvadlo/ 301
+/listkove_kohler.htm /virtualni-muzeum/listkove-kohler/ 301
+/literatura.htm /zajimavosti/literatura/ 301
+/mapa.htm /mapa/ 301
+/maregraf.htm /konstrukce/maregraf/ 301
+/matematicke.htm /projekty/matematicke/ 301
+/mazan.htm /zajimavosti/mazan/ 301
+/mereni_casu.htm /zajimavosti/mereni-casu/ 301
+/merkur.htm /zajimavosti/merkur/ 301
+/mindelheim.htm /muzea/mindelheim/ 301
+/mluvici1895.htm /konstrukce/mluvici1895/ 301
+/mobatime.htm /sbirka/karta/inv-P502-podruzne-hodiny-mobatime/ 301
+/mobil.htm /projekty/mobil/ 301
+/motorky.htm /virtualni-muzeum/motorky/ 301
+/muzea_cr.htm /muzea/muzea-cr/ 301
+/mystery.htm /konstrukce/mystery/ 301
+/mystery_prg.htm /konstrukce/mystery/ 301
+/nocturnal.htm /konstrukce/nocturnal/ 301
+/nonsens2015.htm /kronika/nonsens2015/ 301
+/normalni.htm /zajimavosti/normalni/ 301
+/normalni_prg.htm /zajimavosti/normalni/ 301
+/novinky.htm https://horologie-cz.pages.dev/clanky/novinky/ 301
+/novinky.php https://horologie-cz.pages.dev/clanky/novinky/ 301
+/novinky2.htm https://horologie-cz.pages.dev/clanky/novinky2/ 301
+/ohlednuti2011.htm /kronika/ohlednuti2011/ 301
+/orient.htm /projekty/orient/ 301
+/papir.htm /virtualni-muzeum/papir/ 301
+/perpetum_mobile.htm /konstrukce/perpetum-mobile/ 301
+/pichacky.htm /konstrukce/pichacky/ 301
+/pilovky.htm /konstrukce/pilovky/ 301
+/pneumatika.htm /konstrukce/pneumatika/ 301
+/pneumatika2.htm /konstrukce/pneumatika2/ 301
+/podebrady.htm /virtualni-muzeum/podebrady/ 301
+/podebrady1.htm /virtualni-muzeum/podebrady1/ 301
+/podebrady1b.htm /virtualni-muzeum/podebrady1b/ 301
+/podebrady2.htm /virtualni-muzeum/podebrady2/ 301
+/podebrady3.htm /virtualni-muzeum/podebrady3/ 301
+/podebrady4.htm /virtualni-muzeum/podebrady4/ 301
+/podruzne_sekundove.htm /sbirka/karta/inv-A206-podruzne-hodiny-s-vterinovkou/ 301
+/pragotron1.htm /virtualni-muzeum/pragotron1/ 301
+/prehled_zvonu.htm /zvony/prehled-zvonu/ 301
+/prestavby.htm /zajimavosti/prestavby/ 301
+/propeller_clock.htm /projekty/propeller-clock/ 301
+/pulsynetic.htm /konstrukce/pulsynetic/ 301
+/radiotelegraficke_signaly.htm /projekty/radiotelegraficke-signaly/ 301
+/razitka.htm /zajimavosti/razitka/ 301
+/rimskedigi.htm /projekty/rimskedigi/ 301
+/rimskedigi2.htm /projekty/rimskedigi2/ 301
+/rizeni_kyvadla.htm /konstrukce/rizeni-kyvadla/ 301
+/rozmberk1.htm /kronika/rozmberk1/ 301
+/rozmberk2.htm /kronika/rozmberk2/ 301
+/ruzne.htm /zajimavosti/ruzne/ 301
+/schaffhausen.htm /virtualni-muzeum/schaffhausen/ 301
+/search.htm /sbirka/ 301
+/segmentovky_prg.htm /projekty/segmentovky-s-prekladem/ 301
+/segmentovky_s_prekladem.htm /projekty/segmentovky-s-prekladem/ 301
+/sestka.htm /virtualni-muzeum/sestka/ 301
+/settopbox.htm /projekty/settopbox/ 301
+/sezona2012.htm /kronika/sezona2012/ 301
+/sezona2012_foto_marusak.htm /kronika/sezona2012-foto-marusak/ 301
+/sezona2013.htm /kronika/sezona2013/ 301
+/sitovky.htm /konstrukce/sitovky/ 301
+/skymaster_ghost.htm /projekty/skymaster-ghost/ 301
+/slunecni.htm /zajimavosti/slunecni/ 301
+/slunecni2.htm /virtualni-muzeum/slunecni-filler/ 301
+/slunecni_digi.htm /zajimavosti/slunecni-digi/ 301
+/slunecni_filler.htm /virtualni-muzeum/slunecni-filler/ 301
+/slunecni_polarizacni.htm /konstrukce/slunecni-polarizacni/ 301
+/sobeslav2.htm /kronika/sobeslav2/ 301
+/sobeslav2b.htm /kronika/sobeslav2b/ 301
+/sobeslav2c.htm /kronika/sobeslav2c/ 301
+/sobeslav3.htm /kronika/sobeslav3/ 301
+/spinka.htm /virtualni-muzeum/spinka/ 301
+/spolek.htm https://horologie-cz.pages.dev/ 301
+/sponsor.htm https://horologie-cz.pages.dev/sponzoring/ 301
+/stanovy.htm https://horologie-cz.pages.dev/clanky/stanovy/ 301
+/steampunk.htm /kronika/steampunk/ 301
+/svarcvaldky.htm /konstrukce/svarcvaldky/ 301
+/svarcvaldky_17stol.htm /konstrukce/svarcvaldky-17stol/ 301
+/svarcvaldky_18stol.htm /konstrukce/svarcvaldky-18stol/ 301
+/svarcvaldky_hraci.htm /konstrukce/svarcvaldky-hraci/ 301
+/svarcvaldky_stroje.htm /konstrukce/svarcvaldky-stroje/ 301
+/svarcvaldky_stroje2.htm /konstrukce/svarcvaldky-stroje2/ 301
+/svarcvaldky_stroje_polodrev.htm /konstrukce/svarcvaldky-stroje-polodrev/ 301
+/svarcvaldky_surrerwerk.htm /konstrukce/svarcvaldky-surrerwerk/ 301
+/svetlonos.htm /virtualni-muzeum/svetlonos/ 301
+/svitici.htm /zajimavosti/svitici/ 301
+/synchron_bici.htm /projekty/synchron-bici/ 301
+/synchronizace_hodin.htm /konstrukce/synchronizace-hodin/ 301
+/tabor.htm /virtualni-muzeum/tabor/ 301
+/tabor/tab.php /virtualni-muzeum/tabor/ 301
+/ukazatele.htm /konstrukce/ukazatele/ 301
+/usneseni_o_zapisu_spolku.htm https://horologie-cz.pages.dev/clanky/usneseni_o_zapisu_spolku/ 301
+/uspirku.htm /virtualni-muzeum/uspirku/ 301
+/vez1.htm /kronika/vez1/ 301
+/vez_Budislav.htm /sbirka/karta/inv-A005-vezni-18-stol-spindl/ 301
+/vez_Kli.htm /sbirka/karta/inv-A004-vezni-18-stol/ 301
+/vez_Prysk.htm /sbirka/karta/inv-A006-vezni-michael-christ/ 301
+/vez_Zlate_Hory.htm /sbirka/karta/inv-A003-barokni-ministroj-18-stol/ 301
+/vez_decin.htm /sbirka/karta/inv-A001-vezni-hiemann-1884/ 301
+/vez_elektrocas1959.htm /virtualni-muzeum/vez-elektrocas1959/ 301
+/vez_instalace1.htm /kronika/vez-instalace1/ 301
+/vez_provoz2011.htm /kronika/vez-provoz2011/ 301
+/vez_signatury.htm /kronika/vez-signatury/ 301
+/vezni2021.htm /kronika/akvizice-2015-2025/ 301
+/vezni_muzejicko.htm /kronika/vezni-muzejicko/ 301
+/vezni_muzejicko_evropa.htm /muzea/vezni-muzejicko-evropa/ 301
+/vezni_zikmund1.htm /virtualni-muzeum/vezni-zikmund1/ 301
+/vlachynsky.htm /virtualni-muzeum/vlachynsky/ 301
+/vodni.htm /zajimavosti/vodni/ 301
+/vodni_B_Gitton.htm /virtualni-muzeum/vodni-b-gitton/ 301
+/vodni_budik.htm /zajimavosti/vodni-budik/ 301
+/vodni_jegorov.htm /virtualni-muzeum/vodni-jegorov/ 301
+/vodni_minutky.htm /zajimavosti/vodni-minutky/ 301
+/vodni_odkazy.htm /zajimavosti/vodni-odkazy/ 301
+/youtube.htm /zajimavosti/youtube/ 301
+/zapekane.htm /virtualni-muzeum/zapekane/ 301
+/zapis20190118.htm https://horologie-cz.pages.dev/clanky/zapis20190118/ 301
+/zapis20200110.htm https://horologie-cz.pages.dev/clanky/zapis20200110/ 301
+/zidovske.htm /virtualni-muzeum/zidovske/ 301
+/zidovske/zid.php /virtualni-muzeum/zidovske/ 301
+/zmizele.htm /virtualni-muzeum/zmizele/ 301
+/zvon_petr_pavel.htm /zvony/zvon-petr-pavel/ 301
+/zvon_petr_vok.htm /zvony/zvon-petr-vok/ 301
+/zvony_uvod.htm /zvony/zvony-uvod/ 301
+/zvony_vyroba.htm /konstrukce/zvony-vyroba/ 301
+/zvuky/zegary.mp3 /download/zvuky/zegary.mp3 301

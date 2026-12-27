@@ -207,6 +207,12 @@ async function loadKronikaSlugs(): Promise<Set<string>> {
 }
 
 async function main() {
+  // `_redirects` se od 2026-05 doplňuje ručně (sloučené karty, staré stránky);
+  // tenhle generátor o těch pravidlech neví a smazal by je.
+  if (!process.argv.includes('--force')) {
+    console.error('_redirects se upravuje ručně. Přegenerování by smazalo ruční pravidla (vynutit: --force).');
+    return;
+  }
   const raw = await readFile(INDEX_PATH, 'utf-8');
   const index: Index = JSON.parse(raw);
   const catalog: CatalogEntry[] = JSON.parse(await readFile(CATALOG_PATH, 'utf-8'));
