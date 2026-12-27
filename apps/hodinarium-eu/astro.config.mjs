@@ -97,6 +97,8 @@ export default defineConfig({
       ],
     }),
     sitemap({
+      // Skutečné adresy mají koncové lomítko (viz src/utils/canonicalUrl.ts).
+      serialize: (item) => ({ ...item, url: item.url.endsWith('/') ? item.url : `${item.url}/` }),
       filter: (page) => {
         // /redakce a /redakce/* je gated pro editory — z indexace ven.
         // Pozor: `/redakce` (bez trailing) by `/redakce/` includes nezachytil,

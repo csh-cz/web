@@ -1,24 +1,5 @@
 ---
-import catalog from "../data/catalog.json";
-
 import { cdnUrl } from '../utils/cdnImage';
-import type { CatalogEntry as Entry } from '../data/catalog-types';
-
-const entries: Entry[] = catalog as Entry[];
-
-// Lehčí JSON pro client (jen co potřebujeme pro search).
-// `g` (tagy) a `k` (searchKeywords) se v UI nezobrazují, jen Fuse je
-// indexuje — najde tak článek i podle synonyma / cizího termínu.
-const searchData = entries.map((e) => ({
-  s: e.slug,
-  t: e.title,
-  c: e.category,
-  e: e.excerpt.slice(0, 160),
-  y: e.year,
-  th: e.thumbnail ? cdnUrl(e.thumbnail) : e.thumbnail,
-  g: e.tags ?? [],
-  k: e.searchKeywords ?? [],
-}));
 
 // Krátké labely kategorií — jediný zdroj pravdy (data/labels.ts).
 // Předává se browser-side scriptu přes define:vars (řádek dole).
@@ -354,7 +335,7 @@ const categoryLabelsForClient = Object.fromEntries(
   }
 </style>
 
-<script is:inline define:vars={{ cdnBase: cdnUrl('/img/'), searchData, categoryLabels: categoryLabelsForClient }}>
+<script is:inline define:vars={{ cdnBase: cdnUrl('/img/'), categoryLabels: categoryLabelsForClient }}>
   let fuse = null;
   let activeIdx = -1;
   let lastResults = [];
@@ -385,11 +366,14 @@ const categoryLabelsForClient = Object.fromEntries(
   async function ensureFuse() {
     if (fuse) return fuse;
     // Plná ESM URL místo bare specifieru: tenhle <script> je `is:inline`
-    // (kvůli define:vars se searchData), takže Astro/Vite ho NEbundluje a
+    // (kvůli define:vars), takže Astro/Vite ho NEbundluje a
     // `import('fuse.js')` by na produkci selhal ("Failed to resolve module
     // specifier 'fuse.js'"). Verze pinnutá na fuse.js z package.json (7.3.0).
     const Fuse = (await import('https://cdn.jsdelivr.net/npm/fuse.js@7.3.0/dist/fuse.mjs')).default;
-    fuse = new Fuse(searchData, {
+    // Data se stahují až s prvním hledáním (src/pages/search-data.json.ts).
+    const res = await fetch('/search-data.json');
+    if (!res.ok) throw new Error(`search-data.json: ${res.status}`);
+    fuse = new Fuse(await res.json(), {
       keys: [
         { name: 't', weight: 2 },     // title (nejvyšší priorita)
         { name: 'e', weight: 1 },     // excerpt

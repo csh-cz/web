@@ -361,13 +361,15 @@ const personJsonLd = hasType(hodinar, 'osoba')
             {medailon.data.references.map((r, i) => {
               // Stabilní anchor key pro body [Autor Year](#ref-<key>) linky.
               const refId = `ref-${r.key ?? i + 1}`;
+              // Tentýž pramen může být citován víckrát (jiné strany) — kotva jen u prvního.
+              const prvniVyskyt = medailon.data.references!.findIndex((x) => x.bibKey === r.bibKey) === i;
               // bibKey path: render přes citeproc + ISO 690 CSL ze SSOT.
               const cslItem = r.bibKey ? getRef(r.bibKey) : null;
               const formatted = r.bibKey ? formatCite(r.bibKey) : null;
               if (formatted) {
                 return (
                   <li id={refId} class={`reference reference-${r.type ?? 'odkaz'}`}>
-                    {r.bibKey && !r.key && <span id={`ref-${r.bibKey}`}></span>}
+                    {r.bibKey && !r.key && prvniVyskyt && <span id={`ref-${r.bibKey}`}></span>}
                     <span class="ref-cite" set:html={formatted} />
                     {r.note && <span class="ref-note" set:html={` — ${inlineMarkdown(r.note)}`} />}
                   </li>
@@ -385,7 +387,7 @@ const personJsonLd = hasType(hodinar, 'osoba')
                 || (url ? url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/.*$/, '') : 'odkaz');
               return (
                 <li id={refId} class={`reference reference-${r.type ?? 'odkaz'}`}>
-                  {r.bibKey && !r.key && <span id={`ref-${r.bibKey}`}></span>}
+                  {r.bibKey && !r.key && prvniVyskyt && <span id={`ref-${r.bibKey}`}></span>}
                   {r.author && <span class="ref-author">{r.author}:</span>}
                   {url
                     ? <a href={url} {...deadLinkAttrs(url)} rel="noopener" target="_blank">{title}</a>

@@ -1,4 +1,5 @@
 ---
+import { canonicalUrl } from '../utils/canonicalUrl';
 import Base from "./Base.astro";
 import Breadcrumbs from '@csh/ui/components/Breadcrumbs.astro';
 import Card from "../components/Card.astro";
@@ -106,6 +107,8 @@ const me = slug ? all.find((e) => e.slug === slug) : undefined;
  * Pokud autor chce perex, napíše svůj originální abstract do frontmatteru.
  */
 const perexText = tldr;
+/** Popis pro vyhledávače a sdílení: vlastní popis → perex → začátek článku. */
+const metaDescription = description ?? tldr ?? me?.excerpt?.slice(0, 200);
 
 // Related: 4 ze stejné kategorie, ne já, preferovat ty s thumbnailem
 const related = me
@@ -128,7 +131,7 @@ const krokyZmineni = slug ? krokyProClanek(slug) : [];
 // Schema.org Article — pro [kategorie]/[slug] pages.
 // Sbírkové karty (podsekce: 'karta') mají vlastní CreativeWork schema v page.
 const site = Astro.site ?? new URL('https://hodinarium-eu.pages.dev');
-const articleUrl = new URL(Astro.url.pathname, site).toString();
+const articleUrl = canonicalUrl(Astro.url.pathname, site);
 const articleImage = ogImageOverride
   ? new URL(ogImageOverride, site).toString()
   : me?.thumbnail
@@ -139,7 +142,7 @@ const articleJsonLd = {
   '@type': 'Article',
   '@id': articleUrl,
   headline: title,
-  description: description ?? tldr ?? me?.excerpt?.slice(0, 200),
+  description: metaDescription,
   url: articleUrl,
   image: articleImage,
   inLanguage: 'cs',
@@ -165,7 +168,7 @@ const articleJsonLd = {
 ---
 <Base
   title={title}
-  description={description}
+  description={metaDescription}
   ogImageOverride={ogImageOverride}
   cmsEditUrl={cmsEditUrl}
   noindex={draft}

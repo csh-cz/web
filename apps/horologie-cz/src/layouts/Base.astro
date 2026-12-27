@@ -1,4 +1,5 @@
 ---
+import { canonicalUrl } from '../utils/canonicalUrl';
 import "../styles/global.css";
 import { SISTER_HODINARIUM } from "../data/sites";
 import BrandLogo from "../components/BrandLogo.astro";
@@ -19,7 +20,7 @@ const cfAnalyticsToken = import.meta.env.PUBLIC_CF_ANALYTICS_TOKEN as string | u
 // Dočasně canonical na pages.dev — ostrá doména horologie.cz zatím neběží
 // (po DNS switch změnit zpět a aktualizovat astro.config).
 const site = Astro.site ?? new URL("https://horologie-cz.pages.dev");
-const canonical = new URL(Astro.url.pathname, site).toString();
+const canonical = canonicalUrl(Astro.url.pathname, site);
 
 function ogSlugFromPath(path: string): string {
   const p = path.replace(/\/$/, '').replace(/^\//, '');
@@ -35,7 +36,7 @@ const ogImage = new URL(`/og/${slug}.png`, site).toString();
 const isHome = Astro.url.pathname === '/' || Astro.url.pathname === '/index';
 const isEn = Astro.url.pathname === '/en' || Astro.url.pathname === '/en/';
 const csUrl = new URL('/', site).toString();
-const enUrl = new URL('/en', site).toString();
+const enUrl = new URL('/en/', site).toString();
 
 // Organization JSON-LD jen na home
 const orgJsonLd = isHome ? {

@@ -25,7 +25,7 @@ export default defineConfig({
       }],
     ],
   },
-  integrations: [mdx(), sitemap()],
+  integrations: [mdx(), sitemap({ serialize: (item) => ({ ...item, url: item.url.endsWith('/') ? item.url : `${item.url}/` }), })],
   vite: {
     plugins: [tailwindcss()],
   },

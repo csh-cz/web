@@ -1535,11 +1535,10 @@ body[data-editor-mode] .fab-stack {
     --color-bg-elevated: #fffbf2;
     --color-bg-deep: #d8c8a8;
 
-    --color-brass: #8b6d2e;
+    /* Brass a copper: AA (≥ 4,5:1) i na --color-bg-deep #d8c8a8 a jako pozadí tlačítek. */
+    --color-brass: #6b511f;
     --color-brass-bright: #6e4d1d;
-    /* Copper — light mode darker varianta pro AA na cream bg #efe3c8.
-       #a85a3c na bg = 3.87:1 FAIL → #8a4221 ≈ 6.5:1. */
-    --color-copper: #8a4221;
+    --color-copper: #7f3b1d;
     --color-verdigris: #3d6b5a;
 
     --color-text: #2a1f15;

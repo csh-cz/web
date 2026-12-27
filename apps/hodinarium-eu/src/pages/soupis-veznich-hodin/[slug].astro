@@ -117,18 +117,22 @@ const clanekBySlug = new Map(
 );
 const clanekHref = (slug: string) => `/${clanekBySlug.get(slug)?.category ?? 'clanky'}/${slug}/`;
 
-const pageTitle = `${d.puvodniMisto.obec} ${d.rok} — ${hodinarDisplay || d.hodinarText || 'neznámý hodinář'}`;
+// `rok: "?"` / „nedatováno" = datace není známá; otazník do titulku ani popisu nepatří.
+const nedatovano = d.rok === '?' || d.rok === 'nedatováno';
+const rokText = nedatovano ? 'nedatováno' : String(d.rok);
+const hodinarText = d.hodinarText === 'neznámý' ? '' : d.hodinarText;
+const pageTitle = `${d.puvodniMisto.obec}${nedatovano ? ', ' : ' '}${rokText} — ${hodinarDisplay || hodinarText || 'neznámý hodinář'}`;
 ---
 <Base
   title={pageTitle}
-  description={`Věžní hodiny ${d.rok} v lokalitě ${d.puvodniMisto.obec}${d.puvodniMisto.budova ? ` (${d.puvodniMisto.budova})` : ''} — záznam v Soupisu věžních hodin Hodinária.`}
+  description={`${nedatovano ? 'Nedatované věžní hodiny' : `Věžní hodiny ${rokText}`} v lokalitě ${d.puvodniMisto.obec}${d.puvodniMisto.budova ? ` (${d.puvodniMisto.budova})` : ''} — záznam v Soupisu věžních hodin Hodinária.`}
   cmsEditUrl={`/admin/#/collections/soupis-veznich-hodin/entries/${item.id}`}
   citation={{
     /* Záznam o objektu (věžní hodiny) — Web Page, ne journalArticle.
        Datum = rok výroby objektu (~1868), ne datum publikace stránky. */
     itemType: 'webpage',
     title: pageTitle,
-    author: hodinarDisplay || d.hodinarText || undefined,
+    author: hodinarDisplay || hodinarText || undefined,
     date: typeof d.rok === 'number' ? `${d.rok}-01-01` : undefined,
     journalTitle: 'Hodinárium — Soupis věžních hodin',
     keywords: [
@@ -149,7 +153,7 @@ const pageTitle = `${d.puvodniMisto.obec} ${d.rok} — ${hodinarDisplay || d.hod
   ]} />
 
   <header class="detail-header">
-    <p class="eyebrow mb-3">Věžní hodiny · {d.rok}</p>
+    <p class="eyebrow mb-3">Věžní hodiny · {rokText}</p>
     <h1>{d.puvodniMisto.obec}{d.puvodniMisto.budova ? ` — ${d.puvodniMisto.budova}` : ''}</h1>
     {d.hodinar && (
       <p class="meta">
@@ -272,6 +276,8 @@ const pageTitle = `${d.puvodniMisto.obec} ${d.rok} — ${hodinarDisplay || d.hod
       <ul class="references-list">
         {d.prameny.map((p, i) => {
           const refId = `ref-${p.key ?? i + 1}`;
+          // Tentýž pramen může být citován víckrát (jiné strany) — kotva jen u prvního.
+          const prvniVyskyt = d.prameny!.findIndex((x) => x.bibKey === p.bibKey) === i;
           // bibKey path: render přes citeproc + ISO 690 CSL
           const cslItem = p.bibKey ? getRef(p.bibKey) : null;
           const cslType = (cslItem?.type as string) || '';
@@ -298,7 +304,7 @@ const pageTitle = `${d.puvodniMisto.obec} ${d.rok} — ${hodinarDisplay || d.hod
               || 'Wikipedie';
             return (
               <li id={refId} class="reference reference-wiki" title={pramenTooltip('wiki')}>
-                {p.bibKey && !p.key && <span id={`ref-${p.bibKey}`}></span>}
+                {p.bibKey && !p.key && prvniVyskyt && <span id={`ref-${p.bibKey}`}></span>}
                 {wUrl ? <a href={wUrl} {...deadLinkAttrs(wUrl)} target="_blank" rel="noopener">{wTitle}</a> : <span class="ref-title">{wTitle}</span>}
                 {p.poznamka && <span class="ref-note" set:html={` — ${inlineMarkdown(p.poznamka)}`} />}
               </li>
@@ -310,7 +316,7 @@ const pageTitle = `${d.puvodniMisto.obec} ${d.rok} — ${hodinarDisplay || d.hod
           if (formatted) {
             return (
               <li id={refId} class={`reference reference-${type}`} title={pramenTooltip(type)}>
-                {p.bibKey && !p.key && <span id={`ref-${p.bibKey}`}></span>}
+                {p.bibKey && !p.key && prvniVyskyt && <span id={`ref-${p.bibKey}`}></span>}
                 <span class="ref-cite" set:html={formatted} />
                 {p.poznamka && <span class="ref-note" set:html={` — ${inlineMarkdown(p.poznamka)}`} />}
               </li>
@@ -325,7 +331,7 @@ const pageTitle = `${d.puvodniMisto.obec} ${d.rok} — ${hodinarDisplay || d.hod
           const linkHtml = tinyMarkdown(linkText).replace(/^<p>|<\/p>$/g, '').replace(/<\/p><p>/g, ' ');
           return (
             <li id={refId} class={`reference reference-${type}`} title={pramenTooltip(type)}>
-              {p.bibKey && !p.key && <span id={`ref-${p.bibKey}`}></span>}
+              {p.bibKey && !p.key && prvniVyskyt && <span id={`ref-${p.bibKey}`}></span>}
               {p.autor && <span class="ref-author">{p.autor}:</span>}{' '}
               {p.url
                 ? <a href={p.url} {...deadLinkAttrs(p.url)} target="_blank" rel="noopener" set:html={linkHtml}></a>

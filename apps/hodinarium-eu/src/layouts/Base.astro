@@ -1,4 +1,5 @@
 ---
+import { canonicalUrl } from '../utils/canonicalUrl';
 import { stripMarkdown } from '../utils/tinyMarkdown';
 import "../styles/global.css";
 import SearchModal from "../components/SearchModal.astro";
@@ -125,7 +126,7 @@ const githubRepo = (import.meta.env.PUBLIC_GITHUB_REPO as string | undefined) ??
 // Dočasně canonical na pages.dev — ostrá doména hodinarium.eu zatím neběží
 // (po DNS switch změnit zpět na "https://hodinarium.eu" a aktualizovat astro.config).
 const site = Astro.site ?? new URL("https://hodinarium-eu.pages.dev");
-const canonical = new URL(Astro.url.pathname, site).toString();
+const canonical = canonicalUrl(Astro.url.pathname, site);
 
 // Mapa URL → OG slug. Když volající nepředá ogSlug, odvodíme z pathname.
 // Pozn.: /clanky/* a legacy slugy jako /atlas, /decin jsou redirected
@@ -215,6 +216,9 @@ const orgJsonLd = isHome ? {
         <meta name="robots" content="noindex, nofollow" data-draft-noindex />
       </>
     )}
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" sizes="32x32" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="canonical" href={canonical} />
     <link rel="alternate" type="application/rss+xml" title="Hodinárium — Kronika" href="/rss.xml" />
     <link rel="alternate" type="application/rss+xml" title="Hodinárium — Články" href="/clanky/rss.xml" />
