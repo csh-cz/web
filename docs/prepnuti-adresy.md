@@ -20,6 +20,7 @@ a neindexují se. Přepnutí je na rozhodnutí Davida.
 - Dočasná adresa zůstane neindexovaná i potom (`_headers`).
 - Staré adresy `hodinarium.eu/*.htm` a `*.php` mají přesměrování v
   `apps/hodinarium-eu/public/_redirects`.
+  Na horologie.cz žádný starý web není, tam se nic nepřesměrovává.
 
 Zkouška nanečisto (nic nenasazuje):
 
@@ -59,7 +60,6 @@ Návrat: `prepnuto: false`, commit, push (DNS se vrací zvlášť u registrátor
 - **`/paichl/`** (kopie webu J. Paichla) na novém webu není a nemá přesměrování.
 - **`hmonitor.php`** (monitor expozice s heslem) se přesměruje na www.orloj.eu,
   kde stejná adresa odpovídá.
-- **Starý horologie.cz:** projít, zda má podstránky, které potřebují přesměrování.
 - Soubory ze starého webu, které na novém nejsou: `CoJeCas.pdf`, `EMdiplomka.pdf`,
   `TrenkleCatalog.pdf`, `ADHTpopis_zapojeni.doc`, `Rimske_digi-210919a.zip`,
   `MovaviClips_rimskedigi.mp4`, `metronom_v1_0.exe`, `pckukacky_setup.exe`.
