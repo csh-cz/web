@@ -2,11 +2,10 @@
 /**
  * Živý monitor rubidiového oscilátoru PRS10 vystaveného v Hodináriu.
  *
- * Nahrazuje původní iframe (PRS2.php) — fetchuje plain-text endpoint
- * https://www.orloj.eu/PRS10_text.php (CORS *), parsuje semicolon-
- * separated řádek z RS-232 monitoru a renderuje stejné tři tabulky
- * (Kód / Stav / Popis) jako Petrův PRS2.php — Faktory setting, Analog
- * Output Values, PPS Control.
+ * Přepis programu PRS2.php od Petra Krále. Data čte z /api/monitor/prs10
+ * (functions/api/monitor), dekódování je v utils/live-monitors.ts. Když
+ * funkce neodpovídá, čte přímo PRS10_text.php (má CORS *), jen bez času
+ * poslední aktualizace a bez dekódovaných hlášení.
  *
  * Data layout (po split ';'):
  *   idx 0      ID (PRS10_<verze>_SN_<sériové číslo>)
@@ -14,16 +13,12 @@
  *                LO, GA, PH, [??], FC1, FC2, DS)
  *   idx 24..42 Analog Output (AD1–AD19)
  *   idx 43..51 PPS Control (TO, TS, [empty], PS, PL, PF, PI, LM, TT)
- *   idx 52     ST? — 6 stavových bajtů (zatím nerozdekódováno)
+ *   idx 52     ST? — 6 stavových bajtů, viz decodePrs10Status()
  *
- * Polling 5 s (stejně jako <meta refresh> v PRS2.php). Pokud se
- * řádek nezmění >30 s, status zšedne ("stale" — WEMOS asi přestal
- * zapisovat /linka/PRS10.dat).
- *
- * TODO: stav. bajty + threshold-coloring (modrá/červená v PRS2.php).
- *       Vyžaduje vstup od Petra — bit-mapping ST? + per-field rozsahy.
+ * Dokud monitor posílá data, obnovuje se po 5 s, jinak po 5 minutách.
  */
-const ENDPOINT = 'https://www.orloj.eu/PRS10_text.php';
+const API = '/api/monitor/prs10';
+const FALLBACK = 'https://www.orloj.eu/PRS10_text.php';
 
 interface FieldDef {
   code: string;
@@ -91,18 +86,19 @@ const PPS: FieldDef[] = [
   { code: 'TT', idx: 51, popis: 'Poslední odeslání PPS' },
 ];
 
-const STATUS_BYTES_IDX = 52;
 ---
 <figure class="prs10-live" aria-label="Živý monitor rubidiového oscilátoru PRS10">
   <header class="prs10-live-header">
-    <h3 class="prs10-live-title">WiFi monitor PRS10 — živý</h3>
-    <p class="prs10-live-status" data-prs10-status data-state="loading">Načítám…</p>
+    <h3 class="prs10-live-title">WiFi monitor PRS10</h3>
+    <p class="prs10-live-status" data-prs10-status data-state="loading" role="status">Načítám…</p>
   </header>
   <div class="prs10-live-body" data-prs10-body hidden>
     <dl class="prs10-live-id">
       <div><dt>Model</dt><dd data-prs10-model>—</dd></div>
       <div><dt>S/N</dt><dd data-prs10-sn>—</dd></div>
+      <div><dt>Poslední data</dt><dd data-prs10-updated>—</dd></div>
     </dl>
+    <ul class="prs10-flags" data-prs10-flags hidden></ul>
     <details class="prs10-live-details" open>
       <summary>Detail (Kód · Stav · Popis)</summary>
 
@@ -148,17 +144,12 @@ const STATUS_BYTES_IDX = 52;
         </table>
       </section>
 
-      <p class="prs10-status-bytes">
-        <span class="prs10-status-bytes-label">Stavové bajty (ST?):</span>
-        <span data-prs10-status-bytes>—</span>
-        <span class="prs10-status-bytes-note">— dekódování příznaků čeká na vstup od&nbsp;Petra (bit-mapping ST? + per-field rozsahy pro modré/červené hodnoty z&nbsp;PRS2.php)</span>
+      <p class="prs10-legend">
+        <span data-mark="low">Modře</span> jsou hodnoty pod mezí, <span data-mark="high">červeně</span> nad mezí.
       </p>
     </details>
   </div>
-  <p class="prs10-live-source">
-    Zdroj: <a href={ENDPOINT} rel="noopener" target="_blank">www.orloj.eu/PRS10_text.php</a>
-    · polling 5 s · program: Petr Král. Tabulka mirrorována z <a href="https://orloj.eu/PRS2.php" rel="noopener" target="_blank">PRS2.php</a>.
-  </p>
+  <p class="prs10-live-source">Data posílá monitor na bázi WEMOS D1, program: Petr Král.</p>
 </figure>
 
 <style>
@@ -265,11 +256,10 @@ const STATUS_BYTES_IDX = 52;
   }
   .prs10-live-table .prs10-value {
     width: 6em;
-    color: var(--color-brass-bright);
     text-align: right;
     font-variant-numeric: tabular-nums;
   }
-  .prs10-live-table .prs10-value[data-empty="1"] {
+  .prs10-live-table .prs10-value[data-empty] {
     color: var(--color-text-muted);
   }
   .prs10-live-table .prs10-popis {
@@ -285,29 +275,22 @@ const STATUS_BYTES_IDX = 52;
     .prs10-live-table td { padding: 0.25rem 0.4rem; }
   }
 
-  .prs10-status-bytes {
+  .prs10-flags {
+    margin: 0 0 1rem;
+    padding-left: 1.2rem;
+    font-size: 0.95rem;
+  }
+  .prs10-legend {
     margin: 1rem 0 0;
-    padding: 0.6rem 0.8rem;
-    background: var(--color-bg-elevated);
-    border-radius: 2px;
     font-size: 0.85rem;
-    color: var(--color-text);
-    font-family: ui-monospace, "SF Mono", Menlo, monospace;
-  }
-  .prs10-status-bytes-label {
-    color: var(--color-copper);
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    font-size: 0.72rem;
-    margin-right: 0.5rem;
-  }
-  .prs10-status-bytes-note {
-    display: block;
-    margin-top: 0.35rem;
     color: var(--color-text-muted);
-    font-family: var(--font-sans, system-ui, sans-serif);
-    font-size: 0.78rem;
-    font-style: italic;
+  }
+  /* :global — položky seznamu vytváří skript, nemají scope atribut. */
+  .prs10-live :global([data-mark='low']) { color: #7fb0e6; }
+  .prs10-live :global([data-mark='high']) { color: #e08585; }
+  @media (prefers-color-scheme: light) {
+    .prs10-live :global([data-mark='low']) { color: #1f5fa8; }
+    .prs10-live :global([data-mark='high']) { color: #a32626; }
   }
 
   .prs10-live-source {
@@ -315,87 +298,83 @@ const STATUS_BYTES_IDX = 52;
     font-size: 0.8rem;
     color: var(--color-text-muted);
   }
-  .prs10-live-source a { color: var(--color-brass-bright); }
 </style>
 
-<script is:inline define:vars={{ ENDPOINT, STATUS_BYTES_IDX }}>
+<script is:inline define:vars={{ API, FALLBACK }}>
   (function () {
+    /** Monitor posílá data po několika sekundách; po 5 minutách jsou neaktuální. */
+    const STALE_MS = 5 * 60 * 1000;
     const root = document.querySelector('.prs10-live');
     if (!root) return;
-    const el = {
-      status: root.querySelector('[data-prs10-status]'),
-      body: root.querySelector('[data-prs10-body]'),
-      model: root.querySelector('[data-prs10-model]'),
-      sn: root.querySelector('[data-prs10-sn]'),
-      statusBytes: root.querySelector('[data-prs10-status-bytes]'),
-    };
-    const valueCells = new Map();
-    root.querySelectorAll('[data-prs10-cell]').forEach((td) => {
-      valueCells.set(parseInt(td.dataset.prs10Cell, 10), td);
-    });
+    const $ = (name) => root.querySelector('[data-prs10-' + name + ']');
 
-    let lastPayload = '';
-    let lastChange = Date.now();
+    function setStatus(state, text) {
+      const el = $('status');
+      el.dataset.state = state;
+      if (el.textContent !== text) el.textContent = text;
+    }
+
+    async function load() {
+      try {
+        const r = await fetch(API);
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return await r.json();
+      } catch {
+        const r = await fetch(FALLBACK, { cache: 'no-store' });
+        const text = r.ok ? (await r.text()).trim() : '';
+        if (!text.startsWith('PRS10_')) throw new Error('bez dat');
+        return { values: text.split(';'), flags: [], marks: {}, updatedAt: null };
+      }
+    }
+
+    function render(data) {
+      const id = (data.values[0] || '').match(/^(PRS10[_\d.]*)_SN_(\d+)$/);
+      $('model').textContent = id ? id[1].replace(/_/g, ' ') : data.values[0] || '—';
+      $('sn').textContent = id ? id[2] : '—';
+      $('updated').textContent = data.updatedAt
+        ? new Date(data.updatedAt).toLocaleString('cs-CZ', { timeZone: 'Europe/Prague' })
+        : 'neznámý čas';
+
+      root.querySelectorAll('[data-prs10-cell]').forEach((td) => {
+        const idx = td.dataset.prs10Cell;
+        const raw = data.values[idx];
+        const empty = !raw || raw === '??';
+        td.textContent = empty ? '—' : raw;
+        td.toggleAttribute('data-empty', empty);
+        if (data.marks[idx]) td.dataset.mark = data.marks[idx];
+        else delete td.dataset.mark;
+      });
+
+      $('flags').replaceChildren(
+        ...data.flags.map((f) => {
+          const li = document.createElement('li');
+          li.textContent = f.text;
+          if (f.level !== 'info') li.dataset.mark = f.level;
+          return li;
+        }),
+      );
+      $('flags').hidden = data.flags.length === 0;
+      $('body').hidden = false;
+    }
 
     async function poll() {
+      let next = 5 * 60 * 1000;
       try {
-        const r = await fetch(ENDPOINT, { cache: 'no-store' });
-        if (!r.ok) throw new Error('HTTP ' + r.status);
-        const text = (await r.text()).trim();
-        if (text.startsWith('ERROR;')) throw new Error(text);
-
-        if (text !== lastPayload) {
-          lastPayload = text;
-          lastChange = Date.now();
-        }
-        render(text);
-
-        const stableSec = Math.round((Date.now() - lastChange) / 1000);
-        if (stableSec > 30) {
-          el.status.dataset.state = 'stale';
-          el.status.textContent = 'beze změn ' + stableSec + ' s';
+        const data = await load();
+        render(data);
+        if (!data.updatedAt) {
+          setStatus('stale', 'Poslední známý stav');
+        } else if (Date.now() - Date.parse(data.updatedAt) < STALE_MS) {
+          setStatus('ok', 'V provozu');
+          next = 5000;
         } else {
-          el.status.dataset.state = 'ok';
-          el.status.textContent = 'online · čerstvé';
+          setStatus('stale', 'Oscilátor teď neposílá data, poslední známý stav');
         }
-      } catch (err) {
-        el.status.dataset.state = 'error';
-        el.status.textContent = 'chyba: ' + (err && err.message ? err.message : err);
+      } catch {
+        setStatus('error', 'Data teď nejsou dostupná');
       }
+      setTimeout(poll, next);
     }
-
-    function render(text) {
-      const parts = text.split(';');
-      el.body.hidden = false;
-
-      const idMatch = (parts[0] || '').match(/^(PRS10[_\d.]*)_SN_(\d+)$/);
-      if (idMatch) {
-        el.model.textContent = idMatch[1].replace(/_/g, ' ');
-        el.sn.textContent = idMatch[2];
-      } else {
-        el.model.textContent = parts[0] || '—';
-        el.sn.textContent = '—';
-      }
-
-      // Naplň hodnoty do předem vykreslených buněk podle idx.
-      // Hodnota '??' nebo prázdná → muted styl.
-      for (const [idx, td] of valueCells) {
-        const raw = parts[idx];
-        if (raw === undefined || raw === '' || raw === '??') {
-          td.textContent = raw === '??' ? '??' : '—';
-          td.dataset.empty = '1';
-        } else {
-          td.textContent = raw;
-          delete td.dataset.empty;
-        }
-      }
-
-      // Status bajty (ST?) — surová hodnota bez dekódování.
-      const statusRaw = parts[STATUS_BYTES_IDX];
-      el.statusBytes.textContent = statusRaw && statusRaw.length > 0 ? statusRaw : '—';
-    }
-
     poll();
-    setInterval(poll, 5000);
   })();
 </script>

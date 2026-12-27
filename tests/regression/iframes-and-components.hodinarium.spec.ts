@@ -2,8 +2,8 @@
  * Regrese: iframes / Astro komponenty na článcích.
  *
  * Pokrývá:
- *   - Kappa: live monitor iframe na orloj.eu/arduino2_polarizace
- *     (commit b400a26).
+ *   - Kappa, NTP impulzer, PRS10: vlastní monitory nad /api/monitor
+ *     místo iframů na PHP stránky orloj.eu (API je v testu nahrazené).
  *   - slunecni_filler: SlunecniHodinyKlementinum komponent místo
  *     původního iframu (commit a1a2e2c).
  *   - zidovske: ZidovskeHodiny komponent + tabulky vykreslené jako
@@ -17,12 +17,68 @@
  */
 import { test, expect } from 'playwright/test';
 
-test('Kappa: live monitor iframe je přítomný a směřuje na orloj.eu', async ({ page }) => {
+const NTP = {
+  device: 'ntp',
+  name: 'NTPgenMI',
+  timezone: 'SE(L)C',
+  state: 'GO+1',
+  stateText: 'Normální chod, kladný impulz',
+  line: '6:37',
+  dst: false,
+  network: 'Hodinarium',
+  rssi: -56,
+  cycleHours: 24,
+  pulseMs: 800,
+  gapMs: 500,
+};
+
+test('Kappa: monitor je vlastní komponenta, čerstvá data = v provozu', async ({ page }) => {
+  await page.route('**/api/monitor/ntp-kappa', (r) =>
+    r.fulfill({ json: { ...NTP, updatedAt: new Date().toISOString() } }),
+  );
   await page.goto('/projekty/kappa');
-  const iframe = page.locator('iframe.live-monitor');
-  await expect(iframe).toBeVisible();
-  const src = await iframe.getAttribute('src');
-  expect(src).toMatch(/orloj\.eu\/arduino2_polarizace\.php\?MAC=NTPi-/);
+  await expect(page.locator('main iframe[src*=".php"]')).toHaveCount(0);
+  const monitor = page.locator('[data-ntp-monitor="ntp-kappa"]');
+  await expect(monitor.locator('[data-f="status"]')).toHaveText('V provozu');
+  await expect(monitor.locator('[data-f="line"]')).toHaveText('6:37');
+});
+
+test('NTP monitor: stará data a výpadek zdroje se přiznají', async ({ page }) => {
+  await page.route('**/api/monitor/ntp-impulzer', (r) =>
+    r.fulfill({ json: { ...NTP, state: null, stateText: null, updatedAt: '2026-05-26T07:51:01.000Z' } }),
+  );
+  await page.goto('/projekty/arduino');
+  const status = page.locator('[data-ntp-monitor="ntp-impulzer"] [data-f="status"]');
+  await expect(status).toContainText('odpojená');
+  await page.unroute('**/api/monitor/ntp-impulzer');
+  await page.route('**/api/monitor/ntp-impulzer', (r) => r.fulfill({ status: 502, json: { error: 'x' } }));
+  await page.reload();
+  await expect(status).toHaveText('Data teď nejsou dostupná');
+});
+
+test('PRS10: hlášení, meze a stáří dat; bez iframe na PRS2.php', async ({ page }) => {
+  const values = Array(53).fill('1');
+  values[0] = 'PRS10_3.24_SN_27194';
+  values[26] = '1.983';
+  await page.route('**/api/monitor/prs10', (r) =>
+    r.fulfill({
+      json: {
+        device: 'prs10',
+        values,
+        flags: [{ text: 'Žádný vstup PPS', level: 'low' }],
+        marks: { 26: 'low' },
+        updatedAt: '2025-04-22T10:10:59.000Z',
+      },
+    }),
+  );
+  for (const url of ['/projekty/prs10', '/projekty/fake-atomove-hodiny']) {
+    await page.goto(url);
+    await expect(page.locator('main iframe[src*=".php"]')).toHaveCount(0);
+    await expect(page.locator('[data-prs10-status]')).toContainText('neposílá data');
+    await expect(page.locator('[data-prs10-flags] li')).toHaveText('Žádný vstup PPS');
+    await expect(page.locator('[data-prs10-cell="26"]')).toHaveAttribute('data-mark', 'low');
+    await expect(page.locator('[data-prs10-updated]')).toContainText('2025');
+  }
 });
 
 test('slunecni_filler: Klementinum komponent místo iframu', async ({ page }) => {

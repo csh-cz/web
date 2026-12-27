@@ -17,6 +17,7 @@
  *   - Save = commit bez problémů (žádný `import` statement v souboru = žádný crash)
  */
 import PRS10Live from '../components/PRS10Live.astro';
+import NtpMonitor from '../components/NtpMonitor.astro';
 import CasSlovem from '../components/CasSlovem.astro';
 import CasSegmentovky from '../components/CasSegmentovky.astro';
 import SlunecniHodinyKlementinum from '../components/SlunecniHodinyKlementinum.astro';
@@ -28,6 +29,7 @@ import Photo from '../components/Photo.astro';
 
 export const CSH_CONTENT_COMPONENTS = {
   PRS10Live,
+  NtpMonitor,
   CasSlovem,
   CasSegmentovky,
   SlunecniHodinyKlementinum,

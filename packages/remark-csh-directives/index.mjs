@@ -8,6 +8,7 @@
  * Syntax (remark-directive containerDirective / leafDirective):
  *
  *   ::prs10-live                      → <PRS10Live />
+ *   ::ntp-monitor{device="ntp-kappa"}  → <NtpMonitor device="ntp-kappa" />
  *   ::cas-slovem                      → <CasSlovem />
  *   ::cas-segmentovky                 → <CasSegmentovky />
  *   ::slunecni-klementinum            → <SlunecniHodinyKlementinum />
@@ -164,6 +165,10 @@ const DIRECTIVES = {
   'zidovske-hodiny':   { component: 'ZidovskeHodiny' },
 
   // With parameters
+  'ntp-monitor': {
+    component: 'NtpMonitor',
+    parse: (a) => ({ device: a.device, title: a.title }),
+  },
   'youtube': {
     component: 'YouTube',
     parse: (a) => ({

@@ -1,0 +1,108 @@
+---
+/**
+ * Živý monitor NTP impulzeru (řídicí jednotky podružných hodin) v Hodináriu.
+ *
+ * Přepis zobrazení z arduino2_polarizace.php, které se dřív vkládalo přes
+ * iframe. Data čte z /api/monitor/<device> (functions/api/monitor).
+ *
+ * Direktiva: ::ntp-monitor{device="ntp-impulzer" title="…"}
+ */
+interface Props {
+  device: 'ntp-impulzer' | 'ntp-kappa';
+  title?: string;
+}
+const { device, title = 'Monitor NTP impulzeru' } = Astro.props;
+---
+<figure class="ntp-monitor" data-ntp-monitor={device} aria-label={title}>
+  <header>
+    <h3>{title}</h3>
+    <p class="ntp-status" data-f="status" data-state="loading" role="status">Načítám…</p>
+  </header>
+  <dl data-f="body" hidden>
+    <div><dt>Linka</dt><dd class="ntp-line" data-f="line"></dd></div>
+    <div><dt>Stav</dt><dd data-f="state"></dd></div>
+    <div><dt>Síť</dt><dd data-f="network"></dd></div>
+    <div><dt>Pulz a mezera</dt><dd data-f="pulse"></dd></div>
+    <div><dt>Poslední data</dt><dd data-f="updated"></dd></div>
+  </dl>
+  <noscript><p>Monitor potřebuje zapnutý JavaScript.</p></noscript>
+</figure>
+
+<style>
+  .ntp-monitor {
+    margin: 1.5rem auto;
+    max-width: 520px;
+    padding: 1rem 1.25rem;
+    background: var(--color-bg-deep);
+    border: 1px solid color-mix(in srgb, var(--color-brass) 25%, transparent);
+    border-radius: 2px;
+  }
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.25rem 1rem;
+  }
+  h3 {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: var(--color-brass-bright);
+  }
+  .ntp-status { margin: 0; font-size: 0.85rem; color: var(--color-text-muted); }
+  .ntp-status[data-state='ok'] { color: var(--color-verdigris, #6aa78a); }
+  .ntp-status[data-state='stale'],
+  .ntp-status[data-state='error'] { color: var(--color-copper); }
+  dl { margin: 0.75rem 0 0; }
+  dl[hidden] { display: none; }
+  dl div { display: grid; grid-template-columns: 8.5em 1fr; gap: 0.75rem; padding: 0.2rem 0; align-items: baseline; }
+  dt { margin: 0; color: var(--color-copper); font-size: 0.85rem; }
+  dd { margin: 0; color: var(--color-text); font-size: 0.95rem; font-variant-numeric: tabular-nums; }
+  .ntp-line { font-size: 1.6rem; color: var(--color-brass-bright); }
+</style>
+
+<script>
+  import type { NtpReading } from '../utils/live-monitors';
+
+  /** Impulzer posílá data každou minutu; po deseti minutách je bereme za neaktuální. */
+  const STALE_MS = 10 * 60_000;
+
+  document.querySelectorAll<HTMLElement>('[data-ntp-monitor]').forEach((root) => {
+    const field = (name: string) => root.querySelector<HTMLElement>(`[data-f="${name}"]`)!;
+    const setStatus = (state: string, text: string) => {
+      field('status').dataset.state = state;
+      // role="status" čte změny nahlas, proto přepisovat jen při skutečné změně.
+      if (field('status').textContent !== text) field('status').textContent = text;
+    };
+
+    async function poll() {
+      let next = 60_000;
+      try {
+        const res = await fetch(`/api/monitor/${root.dataset.ntpMonitor}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const r = (await res.json()) as NtpReading;
+        const age = r.updatedAt ? Date.now() - Date.parse(r.updatedAt) : Infinity;
+        const live = age < STALE_MS;
+        if (!live) next = 5 * 60_000;
+
+        field('line').textContent = r.line + (r.dst ? ' (letní čas)' : '');
+        field('state').textContent = r.state
+          ? r.state + (r.stateText ? ` – ${r.stateText}` : '')
+          : 'neznámý, jednotka neposílá data';
+        field('network').textContent = [r.network, r.rssi !== null && `signál ${r.rssi} dBm`].filter(Boolean).join(', ') || '—';
+        field('pulse').textContent = `${r.pulseMs ?? '—'} ms, nejméně ${r.gapMs ?? '—'} ms`;
+        field('updated').textContent = r.updatedAt
+          ? new Date(r.updatedAt).toLocaleString('cs-CZ', { timeZone: 'Europe/Prague' })
+          : 'neznámý čas';
+        field('body').hidden = false;
+        setStatus(live ? 'ok' : 'stale', live ? 'V provozu' : 'Jednotka je odpojená, poslední známý stav');
+      } catch {
+        setStatus('error', 'Data teď nejsou dostupná');
+      }
+      setTimeout(poll, next);
+    }
+    poll();
+  });
+</script>

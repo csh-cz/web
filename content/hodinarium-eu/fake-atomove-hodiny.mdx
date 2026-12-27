@@ -19,7 +19,7 @@ tldr: 'Demonstrační exponát postavený kolem staršího rubidiového oscilát
 
 Pro Hodinárium v Děčíně stavíme jako exponát polofunkční model atomových hodin. Základem exponátu bude starší [rubidiový oscilátor PRS10](/projekty/prs10), který poskytuje výstupní frekvenci 10MHz s teoretickou přesností 10\-11. Této přesnosti pro stáří oscilátoru nebude dosaženo. I další použité levné technologie budou spíše jen simulovat skutečné funkce atomových hodin.
 
-K oscilátoru bude připojen vlastní monitor chodu na bázi vývojové platformy WEMOS D1. Modul bude komunikovat s PRS10 prostřednictvím rozhraní RS-232 a stavové informace následně pošle na web, kde mohou být zobrazeny naším programem [PRS2.php](https://www.orloj.eu/PRS2.php). Ze zobrazených chybových stavů je zřejmé, že použitá PRS10 již není schopen nastartovat exitační proces a nebude tedy rubidium disciplined. Frekvence teplotně stabilizovaného oscilátoru bude dostatečná pro výstavní účely.
+K oscilátoru bude připojen vlastní monitor chodu na bázi vývojové platformy WEMOS D1. Modul bude komunikovat s PRS10 prostřednictvím rozhraní RS-232 a stavové informace následně pošle na web, kde mohou být zobrazeny naším programem, viz [monitor](#monitor-a-komunikátor). Ze zobrazených chybových stavů je zřejmé, že použitá PRS10 již není schopen nastartovat exitační proces a nebude tedy rubidium disciplined. Frekvence teplotně stabilizovaného oscilátoru bude dostatečná pro výstavní účely.
 
 Přestože v oscilátoru je použit radioaktivní izotop Rubidia, je jeho použití bezpečné. Radioaktivní záření není principem atomových hodin. Základem je přechodová frekvence 6,834,682,612,8 GHz přeskoku elektronu na nižší oběžnou hladinu. Výrobce uvádí, že radioaktivita jednotky PRS10 je nižší než radioaktivita banánu.
 
@@ -43,7 +43,7 @@ Při nekvalitním GPS signálu je modulem nejprve poskytován odhad času získa
 
 Pro účely lepšího zobrazení před synchronizací, budu tento čas upravovat nějakou konstantou. Empiricky jsem zvolil konstantu -3 sec. Po synchronizaci času program tuto úpravu zruší. Je třeba se ještě vypořádat se situací, kdy dojde k restartu programu aniž bylo přerušeno napájení modulu GPS. V tomto případě program zařadí empirické snížení zobrazeného času, ačkoliv je čas již synchronizován. Zde je možné pouze použít nouzové řešení, kdy po uplynutí stanoveného času (např. 30 minut) a splnění dalších podmínek, jako je dostatečný počet družic a validní poloha, prohlásit čas za synchronizovaný.
 
-### [Monitor](http://orloj.eu/PRS2.php) a komunikátor
+### Monitor a komunikátor
 
 Komunikátor je postaven na vývojové platformě WEMOS D1 R1 s připojeným modulem RS232-TTL v MALE provedení, aby připojovací kabel byl kompatibilní s počítačovým portem COM. Druhým připojeným modulem je GPS NEO-6M, který v tomto případě pouze zajišťuje příjem PPS pro PRS10. Tento modul pouze využívá napájení z desky WEMOS D1 R1.
 
@@ -53,8 +53,3 @@ Komunikátor je postaven na vývojové platformě WEMOS D1 R1 s připojeným mod
 Rubidiový oscilátor PRS10 na rozhraní RS-232 může přijímat řadu povelů a předávat požadované hodnoty. Většina povelů slouží k nastavení parametrů a k výpisu aktuálních stavových a měřených hodnot. Všechny povely jsou popsány v [manuálu](https://www.thinksrs.com/downloads/pdfs/manuals/PRS10m.pdf) s tím, že některé jsou povolené jen pro autorizovanou osobu. Monitor všechny přečtené hodnoty vystavuje na webu s lehkým komentářem. Některé hodnoty označuje modře jako podlimitní a červeně jako nadlimitní.
 
 [Petr Král](/hodinari/petr-kral)
-
-## Vložené komponenty
-
-<iframe src="https://orloj.eu/PRS2.php" width="100" height="1380" loading="lazy" allowfullscreen></iframe>
-

@@ -113,9 +113,11 @@ Dobu čekání lze zkrátit vyvoláním režimu PANIKA bez připojování k WiFi
 
 Pozn. Ke změně voleb dojde až po zpracování v modulu ESP8266. Platné aktivní zatržení je signalizované podbarvením olivovou barvou.
 
-## Extern¨í monitor dostupnýz internetu
+## Externí monitor dostupný z internetu
 
-V levém okně běží reálný externí monitor NTP impulzeru. Zobrazuje kódový stav systému, nastavení linky, případnou existenci letního času a používanou délku pulzu a délku minimální mezery. Vzhledem k tomu, že NTPimpulzer má nastaveno několik možných AP, je zobrazeno jméno sítě, ke které je právě připojen a "síla" signálu. Pro rozlišení je uvedena i MAC adresa konkrétního NTPimpulzeru. V posledním řádku je datum a čas poslední aktualizace dat.
+::ntp-monitor{device="ntp-impulzer" title="NTP impulzer v Hodináriu"}
+
+V okně výše běží reálný externí monitor NTP impulzeru. Zobrazuje kódový stav systému, nastavení linky, případnou existenci letního času a používanou délku pulzu a délku minimální mezery. Vzhledem k tomu, že NTPimpulzer má nastaveno několik možných AP, je zobrazeno jméno sítě, ke které je právě připojen a "síla" signálu. V posledním řádku je datum a čas poslední aktualizace dat.
 
 Údaje monitoru nejsou internetové hodiny. Je to zpožděná informace o nastavení linky. Zpoždění je zejména proto, že na obrazovce vašeho počítače se nová hodnota objeví až nastane Refresch okna. Refresch je prováděn v normálním režimu jednou za minutu tak, aby byl několik sekund po celé minutě. Impulzer posílá tuto informaci až po dokončení pohybu ručiček.
 
