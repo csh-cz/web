@@ -121,12 +121,11 @@ collections:
     identifier_field: title
     summary: '{{title}} ({{category}})'
     # Filter — vyloučit evidenční karty (mají vlastní collection níže).
-    # Sveltia/Decap filter syntax: `pattern` (regex) je dokumentovaná,
-    # `equals: false` je experimentální → použijeme regex negation.
-    # Match: cokoliv KROMĚ "karta" (incl. missing podsekce field = "").
+    # `null` = pole podsekce v souboru chybí; tak je to u naprosté většiny
+    # článků. Regex (`pattern`) by je skryl, chybějící hodnotě nikdy nevyhoví.
     filter:
       field: podsekce
-      pattern: '^(?!karta$).*$'
+      value: [null, clanek]
     fields:
       - { name: title, label: 'Nadpis', widget: string, required: true }
       # Pole z `filter` výše musí být v kolekci definované, jinak Sveltia odmítne config.
