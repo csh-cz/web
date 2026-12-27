@@ -29,7 +29,7 @@ Vlajkovou lodí jsou **počítačové kukačky 1.0 Beta** pana Michala Špačka 
 
 **Zvuky**
 
-- [Polský mix několika zvuků hodin](https://hodinarium.eu/zvuky/zegary.mp3) v mp3 480 kB
+- [Polský mix několika zvuků hodin](/download/zvuky/zegary.mp3) v mp3 480 kB
 
 **Šetřiče obrazovky**
 
