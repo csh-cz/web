@@ -15,7 +15,3 @@ karta:
   inventarniCislo: "A126"
   umisteni: "Vitrína 1 (Sál elektro)"
 ---
-
-## Stub karty
-
-Karta vygenerovaná ze Soupisu exponátů 260519. Doplňte ručně.

@@ -15,7 +15,3 @@ karta:
   inventarniCislo: "A150"
   umisteni: "Vitrína 2 (Sál elektro)"
 ---
-
-## Stub karty
-
-Karta vygenerovaná ze Soupisu exponátů 260519. Doplňte ručně.

@@ -18,7 +18,3 @@ karta:
   stav: "funkční"
   vyrobce: "Spar"
 ---
-
-## Stub karty
-
-Karta vygenerovaná ze Soupisu exponátů 260519. Doplňte ručně.

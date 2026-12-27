@@ -17,7 +17,3 @@ karta:
   extra:
     - { label: "Materiál", value: "cín" }
 ---
-
-## Stub karty
-
-Karta vygenerovaná ze Soupisu exponátů 260519. Doplňte ručně.

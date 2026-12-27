@@ -97,7 +97,7 @@ Tato stránka obsahuje pokus o chronologické sestavení hlavních změn na webu
 - 14.11. 2008 [FLYING PENDULUM CLOCK](https://hodinarium-eu.pages.dev/konstrukce/flying-pendulum) - hodiny, kde "oscilátor" je "létající kulička"
 - Metronom - krok, kdy nejdůležitější je hluk
 - Planičkův salónní orloj - rozporuplnnost sama
-- [Perpetum mobile](https://hodinarium-eu.pages.dev/konstrukce/perpetum-mobile) Hodiny Atmos, fotovoltaika a jiné
+- [Perpetuum mobile](https://hodinarium-eu.pages.dev/konstrukce/perpetum-mobile) Hodiny Atmos, fotovoltaika a jiné
 - [Bez ručiček](https://hodinarium-eu.pages.dev/konstrukce/ukazatele) to také jde
 - Pan Marce [Betrisey](https://hodinarium-eu.pages.dev/virtualni-muzeum/betrisey) - hodiny kuličkové, pneumatické a jiné
 - Vyčistit a namazat - rozjímání nad popisy aukcí

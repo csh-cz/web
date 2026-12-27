@@ -17,7 +17,3 @@ karta:
   stav: "funkční"
   vyrobce: "Pragotron"
 ---
-
-## Stub karty
-
-Karta vygenerovaná ze Soupisu exponátů 260519. Doplňte ručně.

@@ -15,7 +15,3 @@ karta:
   inventarniCislo: "A172"
   umisteni: "Vitrína 3 (Sál elektro)"
 ---
-
-## Stub karty
-
-Karta vygenerovaná ze Soupisu exponátů 260519. Doplňte ručně.

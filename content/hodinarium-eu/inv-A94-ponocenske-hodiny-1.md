@@ -15,7 +15,3 @@ karta:
   inventarniCislo: "A94"
   umisteni: "Vitrína 2 (Sál věžních hodin)"
 ---
-
-## Stub karty
-
-Karta vygenerovaná ze Soupisu exponátů 260519. Doplňte ručně.

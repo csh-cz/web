@@ -15,7 +15,3 @@ karta:
   inventarniCislo: "A81"
   umisteni: "Vitrína 1 (Sál věžních hodin)"
 ---
-
-## Stub karty
-
-Karta vygenerovaná ze Soupisu exponátů 260519. Doplňte ručně.

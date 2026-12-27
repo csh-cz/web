@@ -18,7 +18,3 @@ karta:
   vyrobce: "Perconta"
   stav: "funkční"
 ---
-
-## Stub karty
-
-Karta vygenerovaná ze Soupisu exponátů 260519. Doplňte ručně.

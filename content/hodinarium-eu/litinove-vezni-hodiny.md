@@ -144,7 +144,7 @@ Litinové věžní hodiny jsou **v evropském měřítku vzácností**. Sériov�
 
 1. **Vyspělost české metalurgie** — odlitky tak složitých mechanismů z litiny vyžadovaly extrémně přesnou modelařinu a kontrolu chemického složení
 2. **Roli Pražské polytechniky** v podporování průmyslu a inovace
-3. **Význam mechanika [Josefa Božka](/hodinari/josef-bozek)** v české technické historii — vedle jeho známých realizací (parní vozy, perpetum mobile, astronomický pendul Klementinum) i tato méně známá iniciativa
+3. **Význam mechanika [Josefa Božka](/hodinari/josef-bozek)** v české technické historii — vedle jeho známých realizací (parní vozy, perpetuum mobile, astronomický pendul Klementinum) i tato méně známá iniciativa
 4. **Komerční vizi** — Luz cílil explicitně na masový trh: *„každá obec si bude moci takové hodiny pořídit”*
 
 ## Související

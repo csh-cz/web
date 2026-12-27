@@ -16,7 +16,3 @@ karta:
   umisteni: "Panel 5"
   stav: "nefunkční"
 ---
-
-## Stub karty
-
-Karta vygenerovaná ze Soupisu exponátů 260519. Doplňte ručně.

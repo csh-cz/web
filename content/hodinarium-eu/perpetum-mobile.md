@@ -1,5 +1,5 @@
 ---
-title: "Jako perpetum mobile - věčné hodiny ?"
+title: "Jako perpetuum mobile – věčné hodiny?"
 author: "Petr Král"
 slug: "perpetum-mobile"
 category: "konstrukce"

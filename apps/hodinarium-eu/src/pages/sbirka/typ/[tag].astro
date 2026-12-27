@@ -88,7 +88,7 @@ const exponatuWord = pocet === 1 ? 'exponát' : pocet < 5 ? 'exponáty' : 'expon
         <Card
           href={`/sbirka/karta/${e.slug}/`}
           title={e.title}
-          excerpt={e.excerpt || 'Stub karty — k doplnění z Popisů strojů.'}
+          excerpt={e.excerpt}
           thumbnail={e.thumbnail}
           category="sbirka"
           lastModified={e.lastModified}
