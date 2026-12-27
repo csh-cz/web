@@ -38,7 +38,7 @@ Prokešova **tržní pozice** byla od počátku postavena na **dvojím pilíři*
 
 Tato kombinace **nízké ceny + technologické pokrokovosti** byla v 19. století výjimečná. Velké pražské firmy ([Karlínská strojírna Daněk-Holub](/hodinari/cenek-danek), Hainz, později Krečmer) měly vyšší ceny, ale prestižnější odběratele (Pražský orloj, Klementinum, kostely v hlavním městě). **Prokeš zacílil na trh, který byl pro velké firmy nezajímavý**: rurální Čechy, vesnické kostely, školy, drobné radnice.
 
-Konflikt mezi dvěma trhy se vyhrotil **roku 1864**, kdy se Prokeš pokusil získat zakázku na **rekonstrukci Pražského orloje** — viz [jeho medailon](/hodinari/jan-prokes#snaha-o-prazsky-a-olomoucky-orloj) o detailech sporu s [Romualdem Božkem](/hodinari/romuald-bozek) a [Janem Holubem](/hodinari/jan-holub). Prokešova nabídka **1000 zlatých** byla pražskými radními odmítnuta jako „**za tak nízkou cenu se o kvalitní práci jednat nemůže**"; Holubova realizace nakonec stála **4 000 zlatých**. Tato epizoda velmi ostře ilustruje **strukturální napětí** mezi soboteckým provinciálním modelem a pražským velkoměstským.
+Konflikt mezi dvěma trhy se vyhrotil **roku 1864**, kdy se Prokeš pokusil získat zakázku na **rekonstrukci Pražského orloje** — viz [jeho medailon](/hodinari/jan-prokes#snaha-o-pražský-a-olomoucký-orloj) o detailech sporu s [Romualdem Božkem](/hodinari/romuald-bozek) a [Janem Holubem](/hodinari/jan-holub). Prokešova nabídka **1000 zlatých** byla pražskými radními odmítnuta jako „**za tak nízkou cenu se o kvalitní práci jednat nemůže**"; Holubova realizace nakonec stála **4 000 zlatých**. Tato epizoda velmi ostře ilustruje **strukturální napětí** mezi soboteckým provinciálním modelem a pražským velkoměstským.
 
 ## Adopce Robertova kroku (1868)
 
@@ -74,7 +74,7 @@ Robertův krok byl v Čechách **prakticky unikátem Prokešovy dílny**. Žádn
 
 Geometrická náročnost Robertova kroku **se neprojevila tak, že by Prokešovy hodiny špatně chodily** — ale způsobila, že **každý jednotlivý stroj vyžadoval značné množství manuálního dolaďování** při instalaci. Typickým artefaktem této manuální práce jsou **viditelně zeslabené palety** a **individuálně opilované kolíčky** krokového kola.
 
-Nejlepším dochovaným příkladem této ruční práce je věžní stroj **L. Prokeše z Jičína (1905)** instalovaný na zámku **Milíčeves**. Viz **hero foto** v hesle [Robertův krok](/kroky/robertuv-krok#priklad-l-prokes-jicin-1905-milicevs) — stopy ručního dolaďování jsou dodnes zřetelné. Tato workshop-style práce byla **dílenským know-how**, které soboteckou dílnu nutilo držet kvalifikovaného mistra-finalizátora po celou dobu existence.
+Nejlepším dochovaným příkladem této ruční práce je věžní stroj **L. Prokeše z Jičína (1905)** instalovaný na zámku **Milíčeves**. Viz **hero foto** v hesle [Robertův krok](/kroky/robertuv-krok#příklad-l-prokeš-jičín-1905-milíčeves) — stopy ručního dolaďování jsou dodnes zřetelné. Tato workshop-style práce byla **dílenským know-how**, které soboteckou dílnu nutilo držet kvalifikovaného mistra-finalizátora po celou dobu existence.
 
 ## Generační kontinuita 1839–1905
 
@@ -114,7 +114,7 @@ Aktuální nejstarší dochovaný Prokešův stroj s Robertovým krokem je **Byc
 | **1882** | Česká Skalice (Stará radnice) | viz [karta inv. 32](/sbirka/karta/inv-A032-vezni-skalice/) |
 | 1882 | Jenišovice u Turnova (kostel sv. Jiří) | restaurace J. Marek 2017 |
 | 1887 | Bošín u Nymburka (ev. kostel) | restaurace J. Marek 2020 |
-| **1905** | [Milíčeves (zámek)](#prakticky-dusledek-nutnost-rucniho-doladovani) | **L. Prokeš z Jičína** — typický příklad ručního dolaďování |
+| **1905** | [Milíčeves (zámek)](#praktický-důsledek-nutnost-ručního-dolaďování) | **L. Prokeš z Jičína** — typický příklad ručního dolaďování |
 | nedat. | Klementinum (vstupní chodba astronomické věže) | Praha |
 
 ## Historiografická poznámka

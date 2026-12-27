@@ -83,7 +83,4 @@ Větší a nepříjemné překvapení působí ovšem uchycení stroje do schrá
 
 Přes popsané nedostatky jde o zajímavé hodiny, ať již je způsob jejich vzniku jakkoliv problematický.
 
-## Vložené komponenty
-
-<iframe src="http://muzeumhodin.info/tabor/tab.php" width="350" height="262" loading="lazy" allowfullscreen></iframe>
-
+[Původní vložená ukázka z webu muzeumhodin.info](https://web.archive.org/web/20241213044245/http://muzeumhodin.info/tabor/tab.php) (archivní kopie)

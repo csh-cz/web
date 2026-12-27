@@ -27,7 +27,7 @@ Doba buzení se zde nastavuje mosaznou ručkou, kterou se otáčí ve směru ši
 
 ![švarcvaldský budík bez kroku — vnitřek mechanismu, hnací soukolí přetváří točivý pohyb na kmitavý pomocí vačky, kladívko rozeznívá zvonek věžního tvaru nad skříňkou](/img/budiky1/budik_schw3.jpg)Ke spuštění buzení dochází v okamžiku, kdy čep zapadne do výřezu a tím se trubička přitlačována pružinou posune směrem dozadu. Dojde tak i k pohybu ramene, které odblokuje hnací [soukolí](/slovnik/soukoli).
 
-**Hnací soukolí pomocí vačky přetváří točivý pohyb na pohyb kmitavý a ten pomocí [kladívka](/slovnik/kladivko) rozezní zvonek.** To je dost podstatný rozdíl proti běžným budicím strojům, které používají krokové ústrojí, respektive kotvu a krokové kolo. Systém s krokovým kolem najdeme i u švarcvaldek například [zde.](/konstrukce/budiky1#budik2)
+**Hnací soukolí pomocí vačky přetváří točivý pohyb na pohyb kmitavý a ten pomocí [kladívka](/slovnik/kladivko) rozezní zvonek.** To je dost podstatný rozdíl proti běžným budicím strojům, které používají krokové ústrojí, respektive kotvu a krokové kolo. Systém s krokovým kolem najdeme i u švarcvaldek například [zde.](/konstrukce/budiky1#provedení-u-švarcvaldek)
 
 ## Hodiny menšího průměru s ozdobným závěsem zvonku
 

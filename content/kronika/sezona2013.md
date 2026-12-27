@@ -81,7 +81,5 @@ Chceme se o svou radost s vámi podělit, proto jsme několik textů z návště
 
 [Petr Král](/hodinari/petr-kral)
 
-## Vložené komponenty
-
-<iframe src="kniha_vez.htm" width="450" height="250" loading="lazy" allowfullscreen></iframe>
+[Návštěvní kniha Věžního muzejíčka](https://web.archive.org/web/20260410170359/https://www.hodinarium.eu/kniha_vez.htm) (archivní kopie)
 

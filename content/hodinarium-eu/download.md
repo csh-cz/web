@@ -15,11 +15,11 @@ Virtuální muzeum má tu výhodu, že může některé své exponáty přímo v
 
 Vlajkovou lodí jsou **počítačové kukačky 1.0 Beta** pana Michala Špačka (Giovanni) Program vytvoří v počítači virtuální bicí hodiny, které stejně jako hodiny věžní, dokáží "odbíjet čas". Na výběr je pět různých gongů, cimbálů či zvonů včetně klasického zvuku "kukaček". Nastavit lze [odbíjení](/slovnik/odbijeni) v celou hodinu jednou nebo tolikrát, kolik je hodin. Lze nastavit odbíjení na konkrétní minuty. Dostupný je i **"Big Ben mód"**, který napodobuje chování zvonů Big Ben v Londýně. Viz [www.giovannisoft.cz](http://web.archive.org/web/20170627153127/http://www.giovannisoft.cz/)
 
-[Stáhnout](download/pckukacky_setup.exe) 1.5 MB
+*Instalační soubor už není k dispozici.*
 
 **Z** jiného soudku je freeware program **METRONOM v1.0 (25.7.2002)** od *©[Carrot](mailto:carrot@iol.cz) 2002*. Jak již název napovídá, na vašem počítači se vytváří virtuální metronom. Program umožňuje nastavit tempo, hlasitost, počet úderů s / bez zdůraznění 1. doby. V pokročilém nastavení lze navíc vybrat, případně doplnit zvukové soubory pro první a ostatní doby.
 
-[Stáhnout](download/metronom_v1_0.exe) v1 0.4 MB
+*Instalační soubor už není k dispozici.*
 
 **KATALOGY**
 

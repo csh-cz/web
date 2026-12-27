@@ -887,7 +887,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Praha',
     zeme: 'CZ',
     shrnuti:
-      'Pražská zvonařská rodina aktivní v 19. století. **Karel Bellmann** (zvonař, doložené odlitky z let 1811 a 1852) měl dceru **Annu Bellmannovou**, která provozovala vlastní slévárnu po jeho smrti. Anna patří mezi malý počet českých zvonařek své doby. Ve slévárně Anny Bellmannové byly v roce 1868 odlity dva [cimbály pro věžní komplet Prokeš](/sbirka/karta/inv-A002-vezni-prokes-1868-soubor#cimbaly-bellmannova-slevarna-1868) ze zámku Býchory, dnes vystavené v Hodináriu Děčín.',
+      'Pražská zvonařská rodina aktivní v 19. století. **Karel Bellmann** (zvonař, doložené odlitky z let 1811 a 1852) měl dceru **Annu Bellmannovou**, která provozovala vlastní slévárnu po jeho smrti. Anna patří mezi malý počet českých zvonařek své doby. Ve slévárně Anny Bellmannové byly v roce 1868 odlity dva [cimbály pro věžní komplet Prokeš](/sbirka/karta/inv-A002-vezni-prokes-1868-soubor#cimbály--bellmannova-slévárna-1868) ze zámku Býchory, dnes vystavené v Hodináriu Děčín.',
     relatedSlugs: ['inv-A002-vezni-prokes-1868-soubor', 'prehled-zvonu'],
     era: '19stol',
   },

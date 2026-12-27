@@ -59,7 +59,7 @@ desítkami exemplářů (různá období, různé typy).
 ## Příbuzné termíny
 
 [hodinář](/slovnik/hodinar), [vídeňská škola](/slovnik/videnska-skola),
-[bicí stroj](/slovnik/bici-stroj), [kukačkové hodiny] (TODO)
+[bicí stroj](/slovnik/bici-stroj), kukačkové hodiny
 
 ## Reference
 

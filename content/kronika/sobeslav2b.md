@@ -135,7 +135,7 @@ chronologický výpis z archivních dokumentů a hypotézy vzniku
 
 - 1826 – soběslavský magistrát žádá do Třeboně o opravu číselníku a hodin. Rozpočet zpracoval táborský hodinář Jan Kotrbelec (Třeboň IC 5AS 30)
 
-- **1829 - na čtvrťovém bicím stroji stroji signovaná oprava Joseph Kotrbeletz**
+- **1829 - na čtvrťovém bicím stroji signovaná oprava Joseph Kotrbeletz**
 
 - 1838 – 1848 **hodinář František Jungmann**
 
