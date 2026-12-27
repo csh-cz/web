@@ -6,7 +6,7 @@
  * z hodinari.ts. Sortuje kandidáty podle délky needle desc — preferujeme
  * specifičtější match (např. "L. Hainz" před "Hainz").
  */
-import { hodinari } from '../data/hodinari';
+import { hodinari } from '../data/hodinariWeb';
 
 interface Candidate {
   needle: string;

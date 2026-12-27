@@ -12,8 +12,9 @@
  *   - aliasy: varianty pro fulltextové hledání ve článcích
  *   - relatedSlugs: slugy článků, kde je hodinář zmíněn nebo jím vyrobený stroj
  *   - obdobi: životní data nebo doba aktivity ("1869–1955" / "akt. ~1880–1920")
- *   - shrnuti: záloha pro hodináře bez medailonu. Na webu platí `shrnuti`
- *     z content/hodinari/<slug>.mdx, které se upravuje v administraci.
+ *   - jmeno, typ, obdobi, mesto, zeme, shrnuti: záloha pro hodináře bez
+ *     medailonu. Na webu platí údaje z content/hodinari/<slug>.mdx, které se
+ *     upravují v administraci (spojuje je data/hodinariWeb.ts).
  */
 export type HodinarTyp = 'osoba' | 'firma';
 
@@ -328,10 +329,10 @@ export const hodinari: Hodinar[] = [
     aliasy: ['Bassler', 'F. M. Bassler', 'Friedrich Moritz Bassler'],
     typ: 'osoba',
     obdobi: '1835–~1920',
-    mesto: 'Bad Düben (Sasko)',
+    mesto: 'Lommatzsch (Sasko)',
     zeme: 'DE',
     shrnuti:
-      'Saský zámečník a výrobce věžních hodin. Vyrobil pouze přibližně 17 strojů, což z dochovaných exemplářů činí poměrně vzácné objekty.',
+      'Saský zámečník a výrobce věžních hodin. Podle výrobních čísel vyrobil zřejmě nejméně 130 strojů.',
     relatedSlugs: ['akvizice-2015-2025', 'inv-A024-vezni-bassler'],
     era: '19stol',
   },
@@ -492,7 +493,7 @@ export const hodinari: Hodinar[] = [
     jmeno: 'Thöndel',
     aliasy: ['Thöndel', 'Thondel', 'Thöndel Rud.'],
     typ: 'firma',
-    obdobi: 'akt. 1880–1950',
+    obdobi: '1847 – kolem 1940',
     mesto: 'Mährisch Neustadt (Uničov)',
     zeme: 'CZ',
     shrnuti:
@@ -740,7 +741,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Praha',
     zeme: 'CZ',
     shrnuti:
-      'Pražský hodinář, do roku 1859 vyrobil přes 100 věžních hodin. Bydlel a pracoval na Malé Straně poblíž Chotkova paláce. Mezi jeho díla patří hodiny na věži Staroměstské vodárny (1858), na kostele sv. Mikuláše v Horní Brusnici, na Klárově ústavu pro slepé nebo na kostele sv. Petra a Pavla v Březně u Chomutova. Vstoupil do známého „duelu v tisku" (1857) s Romualdem Božkem o kvalitě jeho návrhů. Jeho dílnu později převzala firma Dvořák a Pštross.',
+      'Pražský hodinář, do roku 1859 vyrobil přes 100 věžních hodin. Bydlel a pracoval na Malé Straně poblíž Chotkova paláce. Mezi jeho díla patří hodiny na věži Staroměstské vodárny (1859), na kostele sv. Mikuláše v Horní Brusnici, na Klárově ústavu pro slepé nebo na kostele sv. Petra a Pavla v Březně u Chomutova. Vstoupil do známého „duelu v tisku" (1858) s Romualdem Božkem o kvalitě jeho návrhů. Jeho dílnu později převzala firma Dvořák a Pštross.',
     relatedSlugs: [],
     era: '19stol',
   },
@@ -1318,11 +1319,11 @@ export const hodinari: Hodinar[] = [
     jmeno: 'Mauthe (firma)',
     aliasy: ['Mauthe', 'Friedrich Mauthe'],
     typ: 'firma',
-    obdobi: '1844–1976',
+    obdobi: '1844–1975',
     mesto: 'Schwenningen (Schwarzwald)',
     zeme: 'DE',
     shrnuti:
-      'Tradiční německá hodinářská firma ze Schwenningenu, **Friedrich Mauthe Schwenningen** založena v roce 1844. V meziválečné době byla jednou z největších evropských výroben spolu s **[Junghansem](/hodinari/junghans)** a **[Kienzlem](/hodinari/kienzle)**. Vyráběla nástěnné hodiny, budíky, kuchyňské mechanické stroje a synchronní hodiny. Firma vstoupila do konkurzu v roce 1976.',
+      'Tradiční německá hodinářská firma ze Schwenningenu, **Friedrich Mauthe Schwenningen** založena v roce 1844. V meziválečné době byla jednou z největších evropských výroben spolu s **[Junghansem](/hodinari/junghans)** a **[Kienzlem](/hodinari/kienzle)**. Vyráběla nástěnné hodiny, budíky, kuchyňské mechanické stroje a synchronní hodiny. Firma vstoupila do konkurzu v roce 1975.',
     relatedSlugs: ['datumatik', 'laplace'],
     era: '20stol',
   },
@@ -1609,7 +1610,7 @@ export const hodinari: Hodinar[] = [
     aliasy: ['Vavřinec Frejlich', 'Vavřinec syn Pavla Frejlicha', 'Lorenz Freylich'],
     typ: 'osoba',
     obdobi: 'činný 1585–1593',
-    mesto: 'Litomyšl / Hradec Králové',
+    mesto: 'Praha (Nové Město pražské)',
     zeme: 'CZ',
     shrnuti:
       'Renesanční hodinář, syn Pavla Frejlicha z Litomyšle. Autor orloje na Bílé věži v Hradci Králové (1591), nahrazeného 1829 strojem Josefa Božka. Tradiční atribuce „Vavřinec z Nového Města pražského" je archivně zúžená — rodinný kontext z Litomyšle prokázal Knespl 2024.',

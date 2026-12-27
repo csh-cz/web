@@ -1,12 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { hodinari, eraLabel, hasType, type Hodinar } from '../../data/hodinari';
+import { hodinari, eraLabel, hasType, type Hodinar } from '../../data/hodinariWeb';
 import Breadcrumbs from '@csh/ui/components/Breadcrumbs.astro';
 import { tinyMarkdown } from '../../utils/tinyMarkdown';
-import { getCollection } from 'astro:content';
-import { hodinarShrnuti } from '../../utils/hodinarShrnuti';
-
-const medailony = new Map((await getCollection('hodinari')).map((m) => [m.id, m]));
 
 // Multi-value typ-aware filtering. Hodinař s typ=['osoba','firma'] se objeví
 // v obou sekcích — typicky rodinné dílny (Moravus, Hainz family).
@@ -110,7 +106,7 @@ const firmyByEra = groupByEra(firmy, true);   // sort podle celého názvu firmy
                 {h.obdobi && h.mesto && <span class="hodinar-sep" aria-hidden="true">·</span>}
                 {h.mesto && <span>{h.mesto}</span>}
               </p>
-              <p class="hodinar-summary" set:html={tinyMarkdown(hodinarShrnuti(h, medailony.get(h.slug)), { stripLinks: true }).replace(/^<p>|<\/p>$/g, '')}></p>
+              <p class="hodinar-summary" set:html={tinyMarkdown(h.shrnuti, { stripLinks: true }).replace(/^<p>|<\/p>$/g, '')}></p>
               <p class="hodinar-count">
                 {h.relatedSlugs.length > 0
                   ? `${h.relatedSlugs.length} ${h.relatedSlugs.length === 1 ? 'článek' : h.relatedSlugs.length < 5 ? 'články' : 'článků'}`
@@ -140,7 +136,7 @@ const firmyByEra = groupByEra(firmy, true);   // sort podle celého názvu firmy
                 {h.obdobi && h.mesto && <span class="hodinar-sep" aria-hidden="true">·</span>}
                 {h.mesto && <span>{h.mesto}</span>}
               </p>
-              <p class="hodinar-summary" set:html={tinyMarkdown(hodinarShrnuti(h, medailony.get(h.slug)), { stripLinks: true }).replace(/^<p>|<\/p>$/g, '')}></p>
+              <p class="hodinar-summary" set:html={tinyMarkdown(h.shrnuti, { stripLinks: true }).replace(/^<p>|<\/p>$/g, '')}></p>
               <p class="hodinar-count">
                 {h.relatedSlugs.length > 0
                   ? `${h.relatedSlugs.length} ${h.relatedSlugs.length === 1 ? 'článek' : h.relatedSlugs.length < 5 ? 'články' : 'článků'}`
