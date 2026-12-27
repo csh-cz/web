@@ -24,6 +24,12 @@ import SlunecniHodinyKlementinum from '../components/SlunecniHodinyKlementinum.a
 import TaborOrloj from '../components/TaborOrloj.astro';
 import ZidovskeHodiny from '../components/ZidovskeHodiny.astro';
 import GrafKyvadla from '../components/GrafKyvadla.astro';
+import DecimalniCas from '../components/DecimalniCas.astro';
+import PrevodDecimalni from '../components/PrevodDecimalni.astro';
+import PrevodInternetovy from '../components/PrevodInternetovy.astro';
+import RimskeDigitalky from '../components/RimskeDigitalky.astro';
+import DevitkoveHodiny from '../components/DevitkoveHodiny.astro';
+import RubidioveStopky from '../components/RubidioveStopky.astro';
 import YouTube from '../components/YouTube.astro';
 import PdfPager from '../components/PdfPager.astro';
 import Photo from '../components/Photo.astro';
@@ -37,6 +43,12 @@ export const CSH_CONTENT_COMPONENTS = {
   TaborOrloj,
   ZidovskeHodiny,
   GrafKyvadla,
+  DecimalniCas,
+  PrevodDecimalni,
+  PrevodInternetovy,
+  RimskeDigitalky,
+  DevitkoveHodiny,
+  RubidioveStopky,
   YouTube,
   PdfPager,
   Photo,

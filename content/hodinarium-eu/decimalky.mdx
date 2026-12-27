@@ -26,24 +26,17 @@ references:
 ---
 Od malička se učíme hodiny v soustavě 24-60-60 a připadá nám to normální, ačkoliv kopy či mandele dnes nepoužíváme a všude jinde počítáme většinou v soustavě desítkové. Tradice je holt tradice. Francouzi se v roce 1793, v době Francouzské revoluce, vzepřeli a zavedli společně s novým kalendářem i **hodiny decimální, hodiny v soustavě 10-100–100**. Den byl rozdělen na **deset hodin**, každá **hodina na 100 minut** a každá **minuta na sto vteřin**. Půlnoc byla v 10 hodin. Polednice chodila v pět. Poledne je obvykle na hodinách dole i když existují i opačně situované číselníky.
 
-Současný čas SEČ na decimálkách by mohl být: **?DECIMÁLKY?** .
+Současný čas SEČ na decimálkách:
+
+::decimalni-cas
+
 Francouzský revoluční čas pro Paříž byl proti GMT trochu posunut (+9 minut 21 sekund). Více **[zde](http://decimaltime.hynes.net/times.html)**.
 
 Zmínky o decimálním dělení času najdeme i jinde (Egypt, Babylón, Čína, ..), ale "pokus" ve Francii, přestože trval jen dva roky, byl asi nejvýznamější pro "běžného občana". Moc se neprosadil, ačkoliv vláda ve Francii nařídila umístit hodiny s novým číselníkem na všech možných místech. Vznikl prý tak neuvěřitelný zmatek, že se v roce 1795 Francie radějii vrátila k 24 denním hodinám.
 
 Nadále proto musíme "bojovat" s převody údajů v soustavě poněkud složitější. V mnoha oborech by desetinné dělení bylo jistě lepší a opravdu se v různých podobách používá zejména v počítačových sítích, ale třeba i v programu EXEL, v astronomii a jinde. Převody dají trochu práce. Pro představu zkuste formulář.
 
-Tradiční vyjádření času
-
-Decimální vyjádření času
-
-hod.
-
-min.
-
-hod.
-
-min.
+::prevod-decimalni
 
 Nebudeme si všímat bouřlivé politické atmosféry a raději si ukážeme, jak se s nařízením vyrovnali hodináři. Patrně nebyl příliš čas konstruhovat nový stroj, tak se to trochu šidilo. Postavily se hodiny, které nařízení plnily alespoň částečně. Za základ se vzaly celodenní hodiny a a namaloval se jinak číselník. Většinou revoluční hodiny ukazovaly čas v obou systémech (alespoň hodinovou ručičkou). Existovaly i hodiny, se samostatnými číselníky pro oba časy.
 
@@ -59,10 +52,11 @@ Hodiny ukazují přibližně 2 hod 73 minut decimálního času a současně 6 h
 
 I u nás se docházelo k přemalování číselníků, jak svědčí [nalezená tabulka.](/img/decimalky/cedule2.jpg)
 
-## Internetový zavináčový čas - ?zavinac? aneb "Jeden svět - jeden čas"
+## Internetový zavináčový čas aneb "Jeden svět - jeden čas"
 
-*(Uvedený internetový čas v titulku článku se odvozuje od hodin vačeho PC. Zatím se předpokl*á*dá , že PC je nastaven na časové pásmo GMT+1 bez letního času.
-Pokud někdo víte, jak v Java Scriptu zjistit nastavení hodin PC, napište.)*
+Právě teď je všude na světě:
+
+::decimalni-cas{typ="internetovy"}
 
 Internetový čas švýcarské hodinářské firmy [**Swatch**](http://web.archive.org/web/20130524065953/http://www.swatch.com:80/xx_en/internettime.html) také používá decimální dělení času. Den je rozdělen na 1000 beats. *(Na jiných serverech se překládá slovo "beat" jako "zavináč". Nechci se hádat, ale překládal bych to spíše jako "tik", tedy den má 1000 tiků. Tik je tedy 1 minuta 26,4 sec).* Číselně hodnota internetového času odpovídá hodnotě na výše uvedených francouzských decimálních hodinách (hodiny x 10 + minuty). Lze tedy říci, že způsob vyjádření internetového času vychází z tradic francouzské revoluce. Srovnej údaj v nadpisu článku s údajem na začátku stránky.
 
@@ -72,14 +66,7 @@ O vhodnosti či nevhodnosti internetového času se vede diskuze. Pro celosvěto
 
 Převod internetového času na místní pásmový čas můžete zkusit pomocí následujícího formuláře. Nastavte zavináčový čas, časové pásmo (pro které chcete převod udělat) a eventuelně i požadavek, aby byl vyjádřen letní čas. Zatím nejsou uvedena časová pásma, kde místní pásmový čas není posunut o celou hodinu. Rovněž nekontrolujeme, zda se v daném místě používá letní čas.
 
-**Internetový čas**
-
-**Pásmový čas +-43 sec**
-
-**@**
-
-GMT Londýn LisabonGMT+1 Praha, Paříž, ŘímGMT+2 Atény Istambul KáhiraGMT+3 Moskva KuvajtGMT+4 Baku Kábul KaráčíGMT+5 TaškentGMT+6 Alma-Ata NovosibirskGMT+7 Bangkok HanojGMT+8 Peking SingapurGMT+9 Tokio SoulGMT+10 Vladivostot SydnyGMT+11 Šalamounovy ostrovyGMT+12 WellingtonGMT-11 SamolaGMT-10 Havajské ostrovyGMT-9 AljaškaGMT-8 Los AngelesGMT-7 DenverGMT-6 ChicagoGMT-5 New YorkGMT-4 CaracasGMT-3 Rio de JaneiroGMT-2 Střední AtlantikGMT-1 Azory Kapverdy
-— letní čas
+::prevod-internetovy
 
 *Externí odkazy najdete v sekci **Reference** pod článkem (Wikipedia o decimálním čase, francouzský republikánský kalendář, archivní stránka Swatch Internet Time).*
 

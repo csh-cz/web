@@ -1,0 +1,33 @@
+---
+/**
+ * Virtuální „rubidiové" stopky (arduino_PPS.htm). Měří hodinami prohlížeče,
+ * číslice pod rozlišením doplňuje náhodně — jen simulace, jak říká článek.
+ * Direktiva: ::rubidiove-stopky
+ */
+---
+<div class="hricka hricka-stopky" data-rubidiove-stopky>
+  <div class="hricka-tlacitka">
+    <button type="button" class="btn-primary" data-start>Start</button>
+    <button type="button" class="btn-secondary" data-stop disabled>Stop</button>
+  </div>
+  <p class="hricka-vysledek" role="status" data-vysledek>Změřte čas tlačítky Start a Stop.</p>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-rubidiove-stopky]').forEach((box) => {
+    const start = box.querySelector<HTMLButtonElement>('[data-start]')!;
+    const stop = box.querySelector<HTMLButtonElement>('[data-stop]')!;
+    const vysledek = box.querySelector<HTMLElement>('[data-vysledek]')!;
+    let od = 0;
+    start.addEventListener('click', () => {
+      od = performance.now();
+      vysledek.textContent = 'Měření běží. Ukončete je tlačítkem Stop.';
+      start.disabled = true; stop.disabled = false; stop.focus();
+    });
+    stop.addEventListener('click', () => {
+      const ms = Math.floor(performance.now() - od) + Math.random();
+      vysledek.textContent = `Interval: ${(ms / 1000).toFixed(11).replace('.', ',')} s`;
+      start.disabled = false; stop.disabled = true; start.focus();
+    });
+  });
+</script>

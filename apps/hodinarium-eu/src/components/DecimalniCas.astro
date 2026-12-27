@@ -1,0 +1,25 @@
+---
+/**
+ * Běžící decimální nebo internetový čas (přepis funkce decimalky() z decimalky.htm).
+ * Počítá se z UTC, takže nezávisí na časovém pásmu návštěvníka.
+ *
+ * Direktiva: ::decimalni-cas  |  ::decimalni-cas{typ="internetovy"}
+ */
+interface Props { typ?: 'decimalni' | 'internetovy' }
+const { typ = 'decimalni' } = Astro.props;
+---
+<p class="hricka hricka-displej" data-decimalni-cas={typ} role="timer" aria-label={typ === 'internetovy' ? 'Aktuální internetový čas' : 'Aktuální decimální čas'}>
+  {typ === 'internetovy' ? '@---' : '-:--:--'}
+</p>
+
+<script>
+  import { decimalniCas, dve, msSec } from '../utils/casove-hricky';
+  const prvky = document.querySelectorAll<HTMLElement>('[data-decimalni-cas]');
+  function tik() {
+    const { h, m, s } = decimalniCas(msSec(Date.now()));
+    prvky.forEach((el) => {
+      el.textContent = el.dataset.decimalniCas === 'internetovy' ? `@${h}${dve(m)}` : `${h}:${dve(m)}:${dve(s)}`;
+    });
+  }
+  if (prvky.length) { tik(); setInterval(tik, 200); }
+</script>

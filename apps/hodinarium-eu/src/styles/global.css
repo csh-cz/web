@@ -36,6 +36,16 @@
   --color-text-muted: #9a8c75;
   --color-ink: #1a120a;
 
+  /* Text na mosazném tlačítku; stavové štítky (dochováno / přeneseno / ztraceno / zničeno) */
+  --color-on-brass: #1a120a;
+  --color-stav-ok: #4caf50;
+  --color-stav-info: #5b9dd9;
+  --color-stav-warn: #d9a05b;
+  --color-stav-bad: #d97070;
+  /* Podklad rámečků pod textem */
+  --color-panel-brass: #241d12;
+  --color-panel-copper: #261811;
+
   /* `--font-serif` přichází z @csh/ui/styles/tokens.css. CSHSymbols
      je lokální alias (font-face definice níže s unicode-range pro
      zodiac glyphy U+2648–U+2653 jako text, ne color emoji). */
@@ -400,7 +410,6 @@ summary::-webkit-details-marker { display: none; }
   align-items: center;
   gap: 0.4rem;
   color: var(--color-text-soft) !important;
-  border-bottom: none !important;
   padding: 0.25rem 0.55rem;
   border: 1px solid color-mix(in srgb, var(--color-brass) 25%, transparent);
   border-radius: 2px;
@@ -445,9 +454,11 @@ summary::-webkit-details-marker { display: none; }
   font-weight: 400;
   letter-spacing: -0.025em;
   font-size: clamp(2.5rem, 7vw, 5.5rem);
-  line-height: 0.95;
+  line-height: 1;
   color: var(--color-brass-bright);
 }
+.hero-title,
+.hero-title-sm { margin-bottom: 1.25rem; }
 
 .hero-title em {
   font-style: italic;
@@ -525,6 +536,7 @@ summary::-webkit-details-marker { display: none; }
    obě varianty: 2 obrázky vedle sebe i 3+ jako grid. */
 .prose-content p:has(picture + picture) {
   display: grid;
+  clear: both;
   grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
   gap: 0.75rem;
   margin-block: 1.5em;
@@ -538,6 +550,16 @@ summary::-webkit-details-marker { display: none; }
 .prose-content p:has(picture + picture) img {
   object-fit: contain;
 }
+/* V mřížce se neobtéká — jinak se sousední obrázky překryjí. */
+.prose-content p:has(picture + picture) img:is(.img-small, .img-medium, .img-tall) {
+  float: none !important;
+  display: block;
+  width: auto;
+  max-width: 100%;
+  margin: 0 auto !important;
+}
+/* Rámečky pod článkem nesmí zajet vedle posledního obtékaného obrázku. */
+.prose-content { display: flow-root; }
 
 .prose-content blockquote {
   border-left: 2px solid var(--color-copper);
@@ -868,7 +890,7 @@ summary::-webkit-details-marker { display: none; }
 }
 
 /* EN pill v navu — drobnější než ostatní položky */
-.nav-en {
+.nav-en.nav-link {
   font-size: 0.78rem;
   letter-spacing: 0.18em;
   padding: 0.2rem 0.5rem;
@@ -876,7 +898,7 @@ summary::-webkit-details-marker { display: none; }
   border-radius: 2px;
   color: var(--color-text-soft) !important;
 }
-.nav-en:hover {
+.nav-en.nav-link:hover {
   border-color: var(--color-brass) !important;
   color: var(--color-brass-bright) !important;
 }
@@ -964,7 +986,6 @@ summary::-webkit-details-marker { display: none; }
   padding: 0.4rem 0.85rem;
   border-radius: 2px;
   text-decoration: none !important;
-  border-bottom: none !important;
   color: var(--color-text);
   background: transparent;
   border: 1px solid transparent;
@@ -972,7 +993,7 @@ summary::-webkit-details-marker { display: none; }
   transition: all 150ms ease;
 }
 .view-toggle-btn:hover {
-  background: color-mix(in srgb, var(--color-bg-deep) 80%, var(--color-brass));
+  background: var(--color-panel-brass);
   color: var(--color-brass-bright);
 }
 .view-toggle-btn-active {
@@ -1025,7 +1046,7 @@ body[data-editor-mode] [data-editor-only] {
   margin-bottom: 0.4rem;
 }
 .editor-note-warn .editor-note-head { color: var(--color-copper); }
-.editor-note-todo .editor-note-head { color: #d97070; }
+.editor-note-todo .editor-note-head { color: var(--color-stav-bad); }
 .editor-note-icon {
   font-size: 1rem;
   text-transform: none;
@@ -1089,7 +1110,7 @@ body[data-editor-mode] [data-editor-only] {
   text-decoration: none !important;
   transition: all 150ms ease;
   cursor: pointer;
-  border-bottom: none !important;  /* override globální `a` styling */
+  border: 0;  /* override globální `a` styling; stavy níže si rámeček doplní */
 }
 
 /* Anon stav — ztlumený, decentní, dává najevo "klikni a přihlaš se" */
@@ -1543,8 +1564,16 @@ body[data-editor-mode] .fab-stack {
 
     --color-text: #2a1f15;
     --color-text-soft: #4a3a28;
-    --color-text-muted: #6f5f48;
+    --color-text-muted: #5c4d38;
     --color-ink: #1a120a;
+
+    --color-on-brass: #fffbf2;
+    --color-stav-ok: #27632b;
+    --color-stav-info: #1f5a8a;
+    --color-stav-warn: #7d4a0c;
+    --color-stav-bad: #9c2f2f;
+    --color-panel-brass: #f7eeda;
+    --color-panel-copper: #f8ebdc;
   }
   html {
     color-scheme: light;
@@ -1941,3 +1970,80 @@ main { overflow-wrap: break-word; }
 @media (max-width: 1599.98px) {
   .site-header .nav-wide { display: none; }
 }
+
+/* Šipka externího odkazu uvnitř tlačítka má barvu textu tlačítka. */
+:is(.btn-primary, .btn-secondary, .navsteva-cta)::after { color: currentColor !important; }
+
+/* === Časové hříčky (decimální čas, římské digitálky, devítkové hodiny, stopky) === */
+.hricka {
+  clear: both;
+  margin: 1.5rem 0;
+  padding: 1rem 1.25rem;
+  background: var(--color-panel-brass);
+  border: 1px solid color-mix(in srgb, var(--color-brass) 30%, transparent);
+  border-radius: 2px;
+}
+.prose-content .hricka p { margin: 0; }
+.prose-content p.hricka { margin: 1.5rem 0; }
+.prose-content .hricka-displej {
+  padding: 1rem 1.25rem;
+  text-align: center;
+  text-indent: 0;
+  font-size: clamp(1.3rem, 5vw, 2rem);
+  line-height: 1.4;
+  color: var(--color-brass-bright);
+  font-variant-numeric: tabular-nums lining-nums;
+  overflow-wrap: anywhere;
+}
+.hricka-prevod {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+}
+.hricka-prevod fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.hricka-prevod legend { padding: 0; margin-bottom: 0.35rem; color: var(--color-copper); }
+.hricka-prevod label { display: inline-flex; align-items: center; gap: 0.4rem; }
+.hricka-prevod :is(input[type='number'], select) {
+  min-height: 44px;
+  max-width: 100%;
+  padding: 0.35rem 0.5rem;
+  font: inherit;
+  font-variant-numeric: lining-nums;
+  color: var(--color-text);
+  background: var(--color-bg-elevated);
+  border: 1px solid color-mix(in srgb, var(--color-brass) 60%, transparent);
+  border-radius: 2px;
+}
+.hricka-prevod input[type='number'] { width: 4.5rem; }
+.hricka-prevod input:invalid { border-color: var(--color-stav-bad); }
+.hricka-sipka { color: var(--color-brass); }
+.hricka-vysledek { font-variant-numeric: tabular-nums lining-nums; }
+.hricka-vysledek output { font-weight: 600; color: var(--color-brass-bright); }
+.hricka-tlacitka { display: flex; gap: 0.75rem; margin-bottom: 0.75rem; }
+.hricka-tlacitka button:disabled { opacity: 0.45; cursor: not-allowed; }
+.hricka-devitky { display: grid; gap: 0.5rem; }
+.hricka-dvojice {
+  display: grid;
+  grid-template-columns: 5rem 1fr 1fr;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+.hricka-popis { color: var(--color-copper); font-size: 0.9rem; }
+.hricka-vyraz {
+  text-align: center;
+  white-space: nowrap;
+  font-size: clamp(1rem, 4.5vw, 1.6rem);
+  color: var(--color-brass-bright);
+  font-variant-numeric: lining-nums;
+}
+
+/* Klikací obrázek šipku externího odkazu nepotřebuje. */
+a[href^="http"]:has(> img, > picture)::after { display: none !important; }

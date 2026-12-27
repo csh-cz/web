@@ -15,6 +15,9 @@
  *   ::tabor-orloj                     → <TaborOrloj />
  *   ::zidovske-hodiny                 → <ZidovskeHodiny />
  *   ::graf-kyvadla                    → <GrafKyvadla /> (jen .mdx)
+ *   ::decimalni-cas{typ="internetovy"} → <DecimalniCas /> (jen .mdx; výchozí typ decimální)
+ *   ::prevod-decimalni, ::prevod-internetovy, ::rimske-digitalky,
+ *   ::devitkove-hodiny, ::rubidiove-stopky   → časové hříčky (jen .mdx)
  *
  *   ::youtube{id="abc" title="X" align="right" ratio="16/9"}
  *                                     → <YouTube id="abc" title="X" align="right" ratio="16/9" />
@@ -165,6 +168,15 @@ const DIRECTIVES = {
   'tabor-orloj':       { component: 'TaborOrloj' },
   'zidovske-hodiny':   { component: 'ZidovskeHodiny' },
   'graf-kyvadla':      { component: 'GrafKyvadla' },
+  'prevod-decimalni':  { component: 'PrevodDecimalni' },
+  'prevod-internetovy': { component: 'PrevodInternetovy' },
+  'rimske-digitalky':  { component: 'RimskeDigitalky' },
+  'devitkove-hodiny':  { component: 'DevitkoveHodiny' },
+  'rubidiove-stopky':  { component: 'RubidioveStopky' },
+  'decimalni-cas': {
+    component: 'DecimalniCas',
+    parse: (a) => ({ typ: a.typ }),
+  },
 
   // With parameters
   'ntp-monitor': {

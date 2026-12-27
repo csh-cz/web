@@ -1,0 +1,11 @@
+---
+/** Běžící datum a čas římskými číslicemi (rimskedigi.htm + rimsky.js). Direktiva: ::rimske-digitalky */
+---
+<p class="hricka hricka-displej" data-rimske-digitalky role="timer" aria-label="Aktuální datum a čas římskými číslicemi">…</p>
+
+<script>
+  import { rimskyDatumCas } from '../utils/casove-hricky';
+  const prvky = document.querySelectorAll<HTMLElement>('[data-rimske-digitalky]');
+  const tik = () => { const t = rimskyDatumCas(new Date()); prvky.forEach((el) => { el.textContent = t; }); };
+  if (prvky.length) { tik(); setInterval(tik, 250); }
+</script>

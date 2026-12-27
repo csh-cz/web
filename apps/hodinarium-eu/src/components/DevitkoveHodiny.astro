@@ -1,0 +1,22 @@
+---
+/** Běžící čas, kde je každá číslice výrazem ze tří devítek (matematicke.htm). Direktiva: ::devitkove-hodiny */
+---
+<div class="hricka hricka-devitky" data-devitkove-hodiny role="timer" aria-label="Aktuální čas vyjádřený třemi devítkami">
+  {['Hodiny', 'Minuty', 'Sekundy'].map((nazev) => (
+    <div class="hricka-dvojice">
+      <span class="hricka-popis">{nazev}</span>
+      <span class="hricka-vyraz" data-c>…</span>
+      <span class="hricka-vyraz" data-c>…</span>
+    </div>
+  ))}
+</div>
+
+<script>
+  import { TRI_DEVITKY, cisliceCasu } from '../utils/casove-hricky';
+  const boxy = document.querySelectorAll<HTMLElement>('[data-devitkove-hodiny]');
+  const tik = () => {
+    const c = cisliceCasu(new Date());
+    boxy.forEach((b) => b.querySelectorAll('[data-c]').forEach((el, i) => { el.textContent = TRI_DEVITKY[c[i]]; }));
+  };
+  if (boxy.length) { tik(); setInterval(tik, 250); }
+</script>

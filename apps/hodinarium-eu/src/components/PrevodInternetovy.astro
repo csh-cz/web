@@ -1,0 +1,43 @@
+---
+/**
+ * Převodník internetového času na pásmový (formulář f2 z decimalky.htm).
+ * Direktiva: ::prevod-internetovy
+ */
+const pasma: [number, string][] = [
+  [0, 'Londýn, Lisabon'], [1, 'Praha, Paříž, Řím'], [2, 'Atény, Káhira'], [3, 'Moskva, Kuvajt'],
+  [4, 'Baku'], [5, 'Taškent, Karáčí'], [6, 'Dháka'], [7, 'Bangkok, Hanoj'],
+  [8, 'Peking, Singapur'], [9, 'Tokio, Soul'], [10, 'Vladivostok, Sydney'], [11, 'Šalamounovy ostrovy'],
+  [12, 'Wellington'], [-11, 'Pago Pago'], [-10, 'Havajské ostrovy'], [-9, 'Aljaška'], [-8, 'Los Angeles'],
+  [-7, 'Denver'], [-6, 'Chicago'], [-5, 'New York'], [-4, 'Caracas'], [-3, 'Rio de Janeiro'],
+  [-2, 'střední Atlantik'], [-1, 'Azory, Kapverdy'],
+];
+---
+<div class="hricka hricka-prevod" data-prevod-internetovy>
+  <label>Internetový čas @ <input type="number" data-p="beat" min="0" max="999" value="0" inputmode="numeric" /></label>
+  <label>Pásmo
+    <select data-p="pasmo">
+      {pasma.map(([posun, mista]) => (
+        <option value={posun} selected={posun === 1}>GMT{posun > 0 ? `+${posun}` : posun < 0 ? `−${-posun}` : ''} {mista}</option>
+      ))}
+    </select>
+  </label>
+  <label class="hricka-check"><input type="checkbox" data-p="leto" /> letní čas</label>
+  <p class="hricka-vysledek">Pásmový čas: <output data-p="vysledek">00:00</output></p>
+</div>
+
+<script>
+  import { dve, zInternetoveho } from '../utils/casove-hricky';
+  document.querySelectorAll<HTMLElement>('[data-prevod-internetovy]').forEach((box) => {
+    const beat = box.querySelector<HTMLInputElement>('[data-p="beat"]')!;
+    const pasmo = box.querySelector<HTMLSelectElement>('[data-p="pasmo"]')!;
+    const leto = box.querySelector<HTMLInputElement>('[data-p="leto"]')!;
+    const vysledek = box.querySelector<HTMLOutputElement>('[data-p="vysledek"]')!;
+    const prepocti = () => {
+      if (beat.value === '' || !beat.checkValidity()) { vysledek.textContent = '--:--'; return; }
+      const { h, m } = zInternetoveho(+beat.value, +pasmo.value, leto.checked);
+      vysledek.textContent = `${dve(h)}:${dve(m)}`;
+    };
+    box.addEventListener('input', prepocti);
+    prepocti();
+  });
+</script>

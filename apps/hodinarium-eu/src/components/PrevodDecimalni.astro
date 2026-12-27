@@ -1,0 +1,40 @@
+---
+/**
+ * Převodník klasický ↔ decimální čas (formulář f1 z decimalky.htm).
+ * Přepočítává hned při psaní. Direktiva: ::prevod-decimalni
+ */
+---
+<div class="hricka hricka-prevod" data-prevod-decimalni>
+  <fieldset>
+    <legend>Klasický čas</legend>
+    <label>hod. <input type="number" data-p="h24" min="0" max="23" value="12" inputmode="numeric" /></label>
+    <label>min. <input type="number" data-p="m60" min="0" max="59" value="0" inputmode="numeric" /></label>
+  </fieldset>
+  <span class="hricka-sipka" aria-hidden="true"><i class="fa-solid fa-right-left"></i></span>
+  <fieldset>
+    <legend>Decimální čas</legend>
+    <label>hod. <input type="number" data-p="h10" min="0" max="9" value="5" inputmode="numeric" /></label>
+    <label>min. <input type="number" data-p="m100" min="0" max="99" value="0" inputmode="numeric" /></label>
+  </fieldset>
+</div>
+
+<script>
+  import { naDecimalni, zDecimalniho } from '../utils/casove-hricky';
+  document.querySelectorAll<HTMLElement>('[data-prevod-decimalni]').forEach((box) => {
+    const p = (k: string) => box.querySelector<HTMLInputElement>(`[data-p="${k}"]`)!;
+    const [h24, m60, h10, m100] = ['h24', 'm60', 'h10', 'm100'].map(p);
+    const platne = (...pole: HTMLInputElement[]) => pole.every((i) => i.value !== '' && i.checkValidity());
+    const tam = () => {
+      const ok = platne(h24, m60);
+      const v = ok ? naDecimalni(+h24.value, +m60.value) : null;
+      h10.value = v ? String(v.h) : ''; m100.value = v ? String(v.m) : '';
+    };
+    const zpet = () => {
+      const ok = platne(h10, m100);
+      const v = ok ? zDecimalniho(+h10.value, +m100.value) : null;
+      h24.value = v ? String(v.h) : ''; m60.value = v ? String(v.m) : '';
+    };
+    h24.addEventListener('input', tam); m60.addEventListener('input', tam);
+    h10.addEventListener('input', zpet); m100.addEventListener('input', zpet);
+  });
+</script>
