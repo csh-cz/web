@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T20:44:17.998Z",
+  "generatedAt": "2026-12-27T20:52:27.808Z",
   "description": "Custom slovník pro CSH spell-checker. Kanonické cs formy + jména hodinářů + aliasy (de/en variant). Mergne se s base cs_CZ Hunspell dict v browseru.",
   "sources": {
     "slovnik": 246,
@@ -8,7 +8,7 @@
     "hodinariTs": 177,
     "soupis": 443
   },
-  "count": 1912,
+  "count": 1907,
   "words": [
     "Abraham",
     "Accutron",
@@ -43,7 +43,6 @@
     "apoštolský",
     "Artistic",
     "aspectus",
-    "Astrarium",
     "astrolab",
     "astroláb",
     "astronomická",
@@ -83,7 +82,6 @@
     "Bedřichov",
     "běh",
     "Bechler",
-    "Bechyni",
     "Beitel",
     "Bělá",
     "Bellmann",
@@ -282,7 +280,6 @@
     "Deutsche",
     "Diepold",
     "dílna",
-    "dílo",
     "dioptr",
     "Divišov",
     "Dlouhý",
@@ -520,7 +517,6 @@
     "hracím",
     "hrad",
     "Hrad",
-    "Hradci",
     "Hradčany",
     "Hradec",
     "Hrádek",
@@ -900,7 +896,6 @@
     "maďarsky",
     "Magdaleny",
     "Magdeburg",
-    "Magdeburku",
     "Mähren",
     "Mährisch",
     "mährische",
