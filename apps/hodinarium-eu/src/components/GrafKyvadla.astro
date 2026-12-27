@@ -1,0 +1,104 @@
+---
+/**
+ * Interaktivní graf ekvivalentní délky složeného kyvadla (dva hmotné body na
+ * nehmotném závěsu): L(l1) = (m1·l1² + m2·l2²) / (m1·l1 + m2·l2).
+ *
+ * Přepis grafu ze stránky line_kyvadlo.htm (Petr Král), kreslí se do SVG.
+ * Direktiva (jen .mdx): ::graf-kyvadla
+ */
+import { bodyKrivky, W, H, OKRAJ } from '../utils/slozeneKyvadlo';
+const start = bodyKrivky(1, 1, 2)!;
+const dilky = Array.from({ length: 6 }, (_, i) => i / 5);
+const cislo = (n: number) => n.toFixed(1).replace('.', ',');
+---
+<figure class="graf-kyvadla" data-graf-kyvadla>
+  <form>
+    <label>m<sub>1</sub> [kg] <input name="m1" type="number" min="0.1" step="0.1" value="1" /></label>
+    <label>m<sub>2</sub> [kg] <input name="m2" type="number" min="0.1" step="0.1" value="1" /></label>
+    <label>l<sub>2</sub> [m] <input name="l2" type="number" min="0.1" step="0.1" value="2" /></label>
+  </form>
+  <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Graf ekvivalentní délky kyvadla v závislosti na poloze horního závaží">
+    <g class="osy">
+      <path d={`M${OKRAJ} ${OKRAJ / 2}V${H - OKRAJ}H${W - OKRAJ / 2}`} />
+      {dilky.map((d) => {
+        const x = OKRAJ + d * (W - 1.5 * OKRAJ);
+        const y = H - OKRAJ - d * (H - 1.5 * OKRAJ);
+        return (
+          <>
+            <path d={`M${x} ${H - OKRAJ}v6M${OKRAJ} ${y}h-6`} />
+            <text x={x} y={H - OKRAJ + 24} text-anchor="middle" data-osa="x" data-dil={d}>{cislo(d * 2)}</text>
+            <text x={OKRAJ - 12} y={y + 5} text-anchor="end" data-osa="y" data-dil={d}>{cislo(d * 2.4)}</text>
+          </>
+        );
+      })}
+      <text x={W - OKRAJ / 2} y={H - 8} text-anchor="end">l₁ [m]</text>
+      <text x={OKRAJ + 10} y={OKRAJ / 2 + 8}>L [m]</text>
+    </g>
+    <path class="krivka" d={start.d} />
+    <circle class="minimum" cx={start.min.x} cy={start.min.y} r="5" />
+  </svg>
+  <figcaption role="status" data-popis>{start.popis}</figcaption>
+</figure>
+
+<style>
+  .graf-kyvadla {
+    margin: 1.5rem 0;
+    padding: 1rem 1.25rem;
+    background: var(--color-bg-elevated);
+    border: 1px solid color-mix(in srgb, var(--color-brass) 25%, transparent);
+    border-radius: 2px;
+  }
+  form { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-bottom: 0.75rem; }
+  label { display: inline-flex; align-items: center; gap: 0.4rem; }
+  input {
+    width: 5rem;
+    min-height: 2.5rem;
+    padding: 0.25rem 0.5rem;
+    font: inherit;
+    color: var(--color-text);
+    background: var(--color-bg);
+    border: 1px solid var(--color-text-muted);
+    border-radius: 2px;
+  }
+  svg { display: block; width: 100%; height: auto; }
+  .osy path { stroke: var(--color-text-muted); fill: none; }
+  text { fill: var(--color-text-soft); font-size: 16px; }
+  .krivka { fill: none; stroke: var(--color-brass-bright); stroke-width: 3; }
+  .minimum { fill: var(--color-copper); }
+  figcaption { margin-top: 0.5rem; font-size: 0.95rem; color: var(--color-text-soft); }
+  @media (max-width: 600px) { text { font-size: 24px; } }
+</style>
+
+<script>
+  import { bodyKrivky } from '../utils/slozeneKyvadlo';
+
+  function nastav() {
+    document.querySelectorAll<HTMLElement>('[data-graf-kyvadla]:not([data-ready])').forEach((el) => {
+      el.dataset.ready = '';
+      const form = el.querySelector('form')!;
+      const hodnota = (n: string) => (form.elements.namedItem(n) as HTMLInputElement).valueAsNumber;
+      const popis = el.querySelector('[data-popis]')!;
+      const kresli = () => {
+        const l2 = hodnota('l2');
+        const g = bodyKrivky(hodnota('m1'), hodnota('m2'), l2);
+        if (!g) {
+          popis.textContent = 'Zadejte kladné hmotnosti a délku.';
+          return;
+        }
+        el.querySelector('.krivka')!.setAttribute('d', g.d);
+        const bod = el.querySelector('.minimum')!;
+        bod.setAttribute('cx', String(g.min.x));
+        bod.setAttribute('cy', String(g.min.y));
+        el.querySelectorAll<SVGTextElement>('[data-osa]').forEach((t) => {
+          const max = t.dataset.osa === 'x' ? l2 : l2 * 1.2;
+          t.textContent = (Number(t.dataset.dil) * max).toLocaleString('cs-CZ', { maximumFractionDigits: 2 });
+        });
+        popis.textContent = g.popis;
+      };
+      form.addEventListener('input', kresli);
+      form.addEventListener('submit', (e) => e.preventDefault());
+    });
+  }
+  nastav();
+  document.addEventListener('astro:page-load', nastav);
+</script>

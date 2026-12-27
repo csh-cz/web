@@ -14,6 +14,7 @@
  *   ::slunecni-klementinum            → <SlunecniHodinyKlementinum />
  *   ::tabor-orloj                     → <TaborOrloj />
  *   ::zidovske-hodiny                 → <ZidovskeHodiny />
+ *   ::graf-kyvadla                    → <GrafKyvadla /> (jen .mdx)
  *
  *   ::youtube{id="abc" title="X" align="right" ratio="16/9"}
  *                                     → <YouTube id="abc" title="X" align="right" ratio="16/9" />
@@ -163,6 +164,7 @@ const DIRECTIVES = {
   'slunecni-klementinum': { component: 'SlunecniHodinyKlementinum' },
   'tabor-orloj':       { component: 'TaborOrloj' },
   'zidovske-hodiny':   { component: 'ZidovskeHodiny' },
+  'graf-kyvadla':      { component: 'GrafKyvadla' },
 
   // With parameters
   'ntp-monitor': {

@@ -700,6 +700,7 @@ collections:
       - { name: category, label: 'Kategorie (volitelná)', widget: string, required: false }
       - { name: manualEdit, label: 'Manual edit flag', widget: boolean, required: false, default: true }
       - { name: imageCredit, label: 'Autor obrázků (výchozí)', widget: string, required: false }
+      - { name: popis, label: 'Popis pro vyhledávače (1 věta)', widget: string, required: false }
       - name: galerie
         label: 'Fotogalerie pod textem'
         widget: object

@@ -7,6 +7,7 @@ originalUrl: "https://hodinarium.eu/kontakt.htm"
 lastModified: "Wed, 23 Apr 2025 12:37:00 GMT"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:08.667Z"
+popis: "Kontakty na Český spolek horologický: adresa, telefon, e-mail a údaje spolku."
 ---
 392 01 Soběslav, nábřeží Otakara Ostrčila 273/III
 

@@ -40,8 +40,7 @@ S montáží pomáhají i duchové. Jak se zdá, není to tak jednoduché. Není
 
 Když nám svitlo, šlo vše již hladce.
 
-[
-](/img/decin0/f/foto_0018.jpg)
+![Instalace vitrín a věžních strojů ve výstavním sále](/img/decin0/f/foto_0018.jpg)
 
 I vitríny se začínají jevit. Světla svítí, stěna v dáli je nabílena, vežáky se řadí, ...
 

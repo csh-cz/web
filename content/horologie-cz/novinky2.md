@@ -6,6 +6,7 @@ originalUrl: "https://hodinarium.eu/novinky2.htm"
 lastModified: "Thu, 20 Apr 2017 11:37:00 GMT"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:20.200Z"
+popis: "Starší novinky webu Českého spolku horologického do přestavby v roce 2017."
 ---
 Tato stránka obsahuje pokus o chronologické sestavení hlavních změn na webu.
 

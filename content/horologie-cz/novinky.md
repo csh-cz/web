@@ -7,6 +7,7 @@ originalUrl: "https://hodinarium.eu/novinky.htm"
 lastModified: "Wed, 22 Apr 2026 11:41:00 GMT"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:08.403Z"
+popis: "Chronologický přehled nových a doplněných stránek o hodinách, orlojích a sbírce Hodinária od roku 2017."
 ---
 ![Píchačky se strojem LAPLACE](/img/elektrika/laplace_pichacky/IMG_0011.JPG)
 
@@ -14,6 +15,9 @@ Tato stránka obsahuje pokus o chronologické sestavení hlavních změn na webu
 
 Stará stránka je zde.
 
+- 22\. 10. 2026 [Kalendářní (astronomický) spínač PFN (Paul Firchow Nachfolger)](https://hodinarium-eu.pages.dev/konstrukce/pfn-spinac)
+- 22\. 10. 2026 [Hodinky do fotokulometu](https://hodinarium-eu.pages.dev/konstrukce/fotokulomet)
+- 20\. 5. 2026 [Sluneční digitálky](https://hodinarium-eu.pages.dev/zajimavosti/slunecni-digi) (aktualizace)
 - 8\. 4. 2026 [Generátor napětí 110 V 60 Hz pro americké hodiny](https://hodinarium-eu.pages.dev/projekty/generator-60hz)
 - 20.11. 2025 NTP server v Hodináriu
 - 12.11. 2025 [Timometer – historické americké časové razítko po roce 1903](https://hodinarium-eu.pages.dev/projekty/timometer)

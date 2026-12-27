@@ -86,6 +86,7 @@ originalUrl: "https://hodinarium.eu/spolek.htm"
 lastModified: "Thu, 23 Apr 2026 09:44:00 GMT"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:08.086Z"
+popis: "Historie a poslání Českého spolku horologického, který vznikl ze sdružení Virtuální muzeum hodin, s fotogalerií z činnosti."
 ---
 ![logo český spolek Horologický](/img/logo_CSH_110.jpg)
 

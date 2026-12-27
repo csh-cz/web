@@ -83,5 +83,3 @@ Velké ručička: s protizávažím 208 cm, vlastní ručička 110 cm.
 
 tak se ukaž
 
-[
-](/img/vezni/sobeslav/fenix/fenix_005.jpg)

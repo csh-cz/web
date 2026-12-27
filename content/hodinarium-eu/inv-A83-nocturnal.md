@@ -18,7 +18,8 @@ tags:
 karta:
   inventarniCislo: "A83"
   umisteni: "Vitrína 1 (Sál věžních hodin)"
-  stav: "model (lepenka)"
+  extra:
+    - { label: "Provedení", value: "model, lepenka" }
 ---
 
 Lepenkový demonstrační model [nokturnálu](/konstrukce/nocturnal) — přístroje k určení nočního času podle natočení referenční hvězdy vůči Polárce. Slouží k názorné ukázce principu, který podrobně popisuje článek [Nocturnal](/konstrukce/nocturnal). Spolek vlastní i dobový [mosazný fragment nokturnálu](/sbirka/karta/inv-A79-nocturnal-mosazny).

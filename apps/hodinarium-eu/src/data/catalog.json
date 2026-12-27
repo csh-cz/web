@@ -1503,12 +1503,12 @@
     "slug": "line-kyvadlo",
     "title": "Fyzikální \"líné\" kyvadlo",
     "category": "konstrukce",
-    "thumbnail": "/img/line_kyvadlo/differentialni_kyvadlo.jpg",
-    "excerpt": "Tato stránka se zaměřuje na to, jak jednoduše reálné kyvadlo zpomalit pro nenáročné aplikace a to jinak než prodloužením jeho délky.",
-    "year": 1901,
+    "thumbnail": "/img/line_kyvadlo/kyvadlo_vahy.jpg",
+    "excerpt": "Všechno, co kývá, je kyvadlo. Prakticky každý, kdo se zajímá o hodiny, zná vzoreček na výpočet doby kyvu $t = \\pi\\sqrt{l/g}$. Mnozí se na základě toho domnívají, že u kyvadla na hmotě nezáleží. Vzorec však platí pouze…",
+    "year": null,
     "lastModified": "2023-06-30T11:40:00.000Z",
     "imageCount": 3,
-    "wordCount": 955,
+    "wordCount": 1401,
     "tags": [
       "kyvadlo",
       "popularizace"
@@ -1640,11 +1640,11 @@
     "title": "Hlavní NTP hodiny na bázi ESP8266 - NTPimpulzer + varianty",
     "category": "projekty",
     "thumbnail": "/img/arduino/NTP_W_E.jpg",
-    "excerpt": "pro třídrátový nepolarizovaný rozvod dle IBM",
+    "excerpt": "Samostatná stránka popisuje variantu pro třídrátový nepolarizovaný rozvod dle IBM.",
     "year": null,
     "lastModified": "2026-03-16T16:42:00.000Z",
     "imageCount": 6,
-    "wordCount": 2339,
+    "wordCount": 2323,
     "tags": [
       "jednotny-cas",
       "ntp-rizeno",
@@ -2181,7 +2181,7 @@
     "year": 2026,
     "lastModified": null,
     "imageCount": 1,
-    "wordCount": 55,
+    "wordCount": 70,
     "tags": [
       "rohova-vitrina-vedlejsi"
     ]
@@ -2886,6 +2886,22 @@
     ]
   },
   {
+    "slug": "pfn-spinac",
+    "title": "Kalendářní časový spínač PFN",
+    "category": "konstrukce",
+    "thumbnail": "/img/elektrika/pfn-spinac/celni-strana.jpg",
+    "excerpt": "Mechanický spínací přístroj německé výroby, pravděpodobně z první poloviny 20. století. Výrobce Paul Firchow Nachfolger (PFN), Berlín, později součást skupiny Landis & Gyr. Hodinový mechanismus ovládá elektrický rotač…",
+    "year": 1898,
+    "lastModified": null,
+    "imageCount": 4,
+    "wordCount": 612,
+    "tags": [
+      "elektricke",
+      "mechanicke",
+      "restaurovane"
+    ]
+  },
+  {
     "slug": "hainz-seznam-1904",
     "title": "Kam všude dodala firma Hainz hodiny — seznam z roku 1904",
     "category": "virtualni-muzeum",
@@ -3384,6 +3400,24 @@
       "kyvadlo",
       "lenzkirch",
       "1800s"
+    ]
+  },
+  {
+    "slug": "fotokulomet",
+    "title": "Letecký pulsoměr (hodinky) z fotokulometu S-13",
+    "category": "konstrukce",
+    "thumbnail": "/img/fotokulomet/cifernik.jpg",
+    "excerpt": "Mezi nejnovější přírůstky sbírky Hodinária patří zapůjčený neobvyklý přístroj z období studené války – „pulsoměr“ používaný ve fotokulometu S-13 proudového stíhacího letounu MiG-15 a dalších letadel. Ve sbírce má inve…",
+    "year": 1957,
+    "lastModified": null,
+    "imageCount": 3,
+    "wordCount": 1585,
+    "tags": [
+      "mechanicke",
+      "pero",
+      "setrvacka",
+      "1900s",
+      "svet"
     ]
   },
   {
@@ -5993,11 +6027,11 @@
     "title": "Sluneční digitálky",
     "category": "zajimavosti",
     "thumbnail": "/img/slunecni/slunecni_profilas1.jpg",
-    "excerpt": "Za sluneční hodiny lze považovat různé konstrukce. Například elektronické digitální hodiny napájené fotovoltaickým článkem. I ty jde také považovat za hraniční typ slunečních hodin. Ze stejné oblasti pochází \"sledovač…",
+    "excerpt": "Za sluneční hodiny lze považovat různé konstrukce. Například elektronické hodiny napájené fotovoltaickým článkem. I ty jde také považovat za hraniční typ slunečních hodin. Ze stejné oblasti pochází i „sledovač Slunce“…",
     "year": null,
     "lastModified": "2017-04-26T16:23:00.000Z",
     "imageCount": 2,
-    "wordCount": 323,
+    "wordCount": 863,
     "tags": [
       "slunecni"
     ]
@@ -6402,7 +6436,7 @@
     "year": 1512,
     "lastModified": "2022-09-24T12:20:00.000Z",
     "imageCount": 3,
-    "wordCount": 717,
+    "wordCount": 761,
     "tags": [
       "vezni",
       "cesko"
@@ -7050,7 +7084,7 @@
     "year": 1899,
     "lastModified": "2025-11-03T17:07:00.000Z",
     "imageCount": 11,
-    "wordCount": 382,
+    "wordCount": 380,
     "tags": [
       "pichacky",
       "mechanicke",

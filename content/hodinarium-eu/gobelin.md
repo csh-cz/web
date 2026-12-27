@@ -3,11 +3,11 @@ title: Vyšívané květinové hodiny - hodiny jedna báseň ??
 slug: gobelin
 category: virtualni-muzeum
 tldr: 'Sbírka vyšívaných nástěnných hodin coby kuriózních dekorativních předmětů, doprovázená čtyřverším o tom, kam zařadit hodiny šité na zakázku.'
-author: JIndřiška Bumerlová
+author: Jindřiška Bumerlová
 tags:
   - vysivane
   - kuriozita
-imageCredit: "JIndřiška Bumerlová"
+imageCredit: "Jindřiška Bumerlová"
 originalUrl: https://hodinarium.eu/gobelin.htm
 lastModified: Wed, 26 Apr 2017 14:07:00 GMT
 sourceCharset: windows-1250

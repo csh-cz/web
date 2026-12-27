@@ -7,6 +7,7 @@ originalUrl: "https://hodinarium.eu/usneseni_o_zapisu_spolku.htm"
 lastModified: "Thu, 20 Apr 2017 09:26:00 GMT"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:18.321Z"
+popis: "Zápis Českého spolku horologického ve spolkovém rejstříku Krajského soudu v Českých Budějovicích."
 ---
 Spolkový rejstřík vedený u Krajského soudu v Českých Budějovicích, oddíl L, vložka číslo 4908.
 

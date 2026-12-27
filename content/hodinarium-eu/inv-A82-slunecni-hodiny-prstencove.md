@@ -14,7 +14,8 @@ tags:
 karta:
   inventarniCislo: "A82"
   umisteni: "Vitrína 1 (Sál věžních hodin)"
-  stav: "model lepenka"
+  extra:
+    - { label: "Provedení", value: "model, lepenka" }
 ---
 
 ## Stub karty

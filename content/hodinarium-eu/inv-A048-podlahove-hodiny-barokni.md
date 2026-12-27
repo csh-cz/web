@@ -24,7 +24,7 @@ karta:
   stav: "funkční"
   pohon: "závaží na řetízku"
   regulator: "kyvadlo"
-  bicí: "bez bicího stroje (pouze chodový)"
+  biciStroje: "bez bicího stroje (pouze chodový)"
 thumbnail: '/img/sbirka/A048-podlahove-barokni.jpg'
 ---
 

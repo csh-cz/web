@@ -53,8 +53,9 @@ Tyto přístroje představují počátky průmyslové evidence pracovní doby a 
 
 ![Bostonský docházkový přístroj Timometer (John C. Wilson, US patenty 1899 a 1903) — fotografie č. 10 z aukčního inzerátu](/img/Timometer/f/foto_0010.jpg)
 
-![Bostonský docházkový přístroj Timometer (John C. Wilson, US patenty 1899 a 1903) — fotografie č. 2 z aukčního inzerátu](/img/Timometer/f/foto_0002.jpg)[
-](/img/Timometer/f/foto_0010.jpg)![Bostonský docházkový přístroj Timometer (John C. Wilson, US patenty 1899 a 1903) — fotografie č. 7 z aukčního inzerátu](/img/Timometer/f/foto_0007.jpg)
+![Bostonský docházkový přístroj Timometer (John C. Wilson, US patenty 1899 a 1903) — fotografie č. 2 z aukčního inzerátu](/img/Timometer/f/foto_0002.jpg)
+
+![Bostonský docházkový přístroj Timometer (John C. Wilson, US patenty 1899 a 1903) — fotografie č. 7 z aukčního inzerátu](/img/Timometer/f/foto_0007.jpg)
 
 ![Bostonský docházkový přístroj Timometer (John C. Wilson, US patenty 1899 a 1903) — fotografie č. 8 z aukčního inzerátu](/img/Timometer/f/foto_0008.jpg)
 

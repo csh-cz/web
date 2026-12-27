@@ -23,6 +23,7 @@ import CasSegmentovky from '../components/CasSegmentovky.astro';
 import SlunecniHodinyKlementinum from '../components/SlunecniHodinyKlementinum.astro';
 import TaborOrloj from '../components/TaborOrloj.astro';
 import ZidovskeHodiny from '../components/ZidovskeHodiny.astro';
+import GrafKyvadla from '../components/GrafKyvadla.astro';
 import YouTube from '../components/YouTube.astro';
 import PdfPager from '../components/PdfPager.astro';
 import Photo from '../components/Photo.astro';
@@ -35,6 +36,7 @@ export const CSH_CONTENT_COMPONENTS = {
   SlunecniHodinyKlementinum,
   TaborOrloj,
   ZidovskeHodiny,
+  GrafKyvadla,
   YouTube,
   PdfPager,
   Photo,

@@ -7,6 +7,7 @@ originalUrl: "https://hodinarium.eu/stanovy.htm"
 lastModified: "Fri, 5 Jun 2015 00:00:00 GMT"
 sourceCharset: "utf-8"
 scrapedAt: "2026-04-27T17:37:18.662Z"
+popis: "Plné znění stanov Českého spolku horologického schválené členskou schůzí."
 ---
 
 > **Plné znění Stanov Českého spolku horologického**, schválené členskou schůzí

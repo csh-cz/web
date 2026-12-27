@@ -14,7 +14,8 @@ tags:
 karta:
   inventarniCislo: "A84"
   umisteni: "Vitrína 1 (Sál věžních hodin)"
-  stav: "cín"
+  extra:
+    - { label: "Materiál", value: "cín" }
 ---
 
 ## Stub karty

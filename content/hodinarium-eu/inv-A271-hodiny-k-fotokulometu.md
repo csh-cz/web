@@ -20,4 +20,6 @@ karta:
 
 **Hodiny k fotokulometu** se spustí při činnosti palubního kulometu, aby se na filmový pás zaznamenal čas a účinnost palby.
 
+Podrobný popis strojku, historii a překlad pasportu najdete v článku [Letecký pulsoměr z fotokulometu S-13](/konstrukce/fotokulomet).
+
 *Text karty vychází z popisu Mirka Baudische (Český spolek horologický, prosinec 2026).*
