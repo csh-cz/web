@@ -22,6 +22,11 @@ backend:
 # PR-based workflow by editory zatahoval do GitHub UI, čemuž se vyhýbáme.
 publish_mode: simple
 
+# Nevyplněná nepovinná pole nezapisovat. Prázdné `url: ''` nebo `null` by
+# neprošlo kontrolou obsahu a web by se přestal sestavovat.
+output:
+  omit_empty_optional_fields: true
+
 # Foto cesty — drag-drop fotky se ukládají do public/img/<collection>/<slug>/
 media_folder: 'apps/hodinarium-eu/public/img'
 public_folder: '/img'
@@ -84,8 +89,11 @@ _workflow_field: &workflow_field
     - { name: publicDuringEdit, label: 'Veřejnost vidí během editace?', widget: boolean, required: false, default: false, hint: 'Default OFF = non-ready článek je 404 pro veřejnost. Zapni jen u článků, které mají být live i během rozpracovanosti.' }
     - { name: notes, label: 'Poznámky k workflow', widget: text, required: false }
 
+# `title` nesmí být povinný: zdroje ze Zotera mají jen `bibKey` a editor by
+# medailon s nimi nedovolil uložit, dokud je člověk nesmaže.
 _reference_fields: &reference_fields
-  - { name: title, label: 'Název', widget: string, required: true }
+  - { name: bibKey, label: 'Zotero bibKey', widget: string, required: false, hint: 'Klíč citace ze Zotera. Když je vyplněný, název, autor ani rok nejsou potřeba.' }
+  - { name: title, label: 'Název (když není bibKey)', widget: string, required: false }
   - { name: url, label: 'URL', widget: string, required: false, hint: 'Volitelný odkaz' }
   - { name: author, label: 'Autor', widget: string, required: false }
   - { name: year, label: 'Rok', widget: string, required: false, hint: 'Číslo nebo text' }
@@ -93,8 +101,7 @@ _reference_fields: &reference_fields
     label: 'Typ'
     widget: select
     required: false
-    default: odkaz
-    options: [kniha, clanek, pdf, odkaz, wiki, mapa]
+    options: [kniha, clanek, pdf, odkaz, wiki, mapa, patent, archiv, zprava]
   - { name: note, label: 'Poznámka', widget: text, required: false }
 
 # Reference field set pro slovník — má strukturu odlišnou od ostatních collections
@@ -317,7 +324,6 @@ collections:
             label: 'Vztah ke sbírce'
             widget: select
             required: false
-            default: spolek
             options:
               - { label: 'Vlastní (spolkový)',                   value: spolek }
               - { label: 'Dar',                                  value: dar }
@@ -337,7 +343,6 @@ collections:
             label: 'Stav exponátu'
             widget: select
             required: false
-            default: funkční
             options:
               - { label: 'Funkční (chodí)',                      value: funkční }
               - { label: 'Nefunkční (nechodí)',                  value: nefunkční }

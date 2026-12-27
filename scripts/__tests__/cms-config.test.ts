@@ -5,7 +5,9 @@ import { expect, it } from 'vitest';
 
 const admin = 'apps/hodinarium-eu/public/admin';
 const config = parse(readFileSync(`${admin}/config.yml`, 'utf8'), { merge: true }) as {
-  collections: { name: string; filter?: { field: string; value?: unknown }; fields?: { name: string }[] }[];
+  output?: { omit_empty_optional_fields?: boolean };
+  _reference_fields: { name: string; required?: boolean }[];
+  collections: { name: string; filter?: { field: string; value?: unknown }; fields?: { name: string; fields?: { name: string; default?: unknown }[] }[] }[];
 };
 
 it('pole použité ve filtru kolekce je v ní definované', () => {
@@ -21,4 +23,17 @@ it('verze Sveltia CMS je zafixovaná', () => {
 
 it('filtr článků propustí i články bez pole podsekce', () => {
   expect(config.collections.find((c) => c.name === 'clanky')?.filter?.value).toEqual([null, 'clanek']);
+});
+
+it('zdroj jen s bibKey jde uložit a prázdná pole se nezapisují', () => {
+  const field = (name: string) => config._reference_fields.find((f) => f.name === name);
+  expect(field('bibKey')?.required).toBe(false);
+  expect(field('title')?.required).toBe(false);
+  expect(config.output?.omit_empty_optional_fields).toBe(true);
+});
+
+it('karta nemá předvyplněné údaje o exponátu', () => {
+  const karta = config.collections.find((c) => c.name === 'karty')?.fields?.find((f) => f.name === 'karta');
+  expect(karta?.fields?.length).toBeGreaterThan(0);
+  expect(karta?.fields?.filter((f) => f.default !== undefined).map((f) => f.name)).toEqual([]);
 });
