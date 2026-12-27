@@ -41,7 +41,6 @@
  *     - Drag divider resize (CSS variable --lb-split)
  *     - Klávesa `x` swap A↔B, `Esc` zpět do single
  */
-import imageSizes from '../data/image-sizes.json';
 ---
 <!-- Lightbox dialog (jeden pro celou stránku) -->
 <dialog id="lightbox" class="lb" aria-label="Lightbox obrázku">
@@ -643,7 +642,7 @@ import imageSizes from '../data/image-sizes.json';
   }
 </style>
 
-<script is:inline define:vars={{ imageSizes }}>
+<script is:inline>
   /**
    * Po načtení článku:
    * 1. Klasifikuj obrázky (img-small/medium/large/tall/hero) podle image-sizes.json
@@ -656,16 +655,17 @@ import imageSizes from '../data/image-sizes.json';
     const article = document.querySelector('.prose-content');
     if (!article) return;
 
-    const sizes = imageSizes;
-
-    // image-sizes.json klíčuje lokální `/img/...` cestou, ale rehype-picture
-    // přepisuje <img src> na R2 CDN URL (https://pub-….r2.dev/img/…). Před
-    // lookupem musíme src normalizovat zpět na `/img/…`, jinak klasifikace
-    // nenajde rozměry a spadne na default 'medium' (rozbije galerie + lightbox).
-    const normalizeSrc = (raw) => {
-      if (!raw) return '';
-      const i = raw.indexOf('/img/');
-      return i >= 0 ? raw.slice(i) : raw;
+    // Rozměry dává k obrázku build z image-sizes.json: rehype-picture jako
+    // width/height, <Photo> jako data-w/data-h. Pravidla stejná jako
+    // classify() v scripts/build-image-index.ts; bez rozměrů = medium.
+    const trida = (img) => {
+      const w = Number(img.dataset.w || img.getAttribute('width'));
+      const h = Number(img.dataset.h || img.getAttribute('height'));
+      if (!w || !h) return 'medium';
+      const max = Math.max(w, h);
+      if (max < 250) return 'small';
+      if (max < 600) return 'medium';
+      return h >= 600 && w < 400 && h / w > 1.8 ? 'tall' : 'large';
     };
 
     // 0. První obrázek → automaticky img-hero (pokud nemá manuální override)
@@ -686,9 +686,7 @@ import imageSizes from '../data/image-sizes.json';
         img.classList.contains('img-full') ||
         img.classList.contains('img-standalone')
       ) continue;
-      const src = normalizeSrc(img.getAttribute('src') || '');
-      const dim = sizes[src];
-      const klass = dim ? dim.size : 'medium';
+      const klass = trida(img);
       img.classList.add(`img-${klass}`);
       const photoFig = img.closest('figure.photo');
       if (photoFig) photoFig.classList.add(`img-${klass}`);
@@ -785,7 +783,8 @@ import imageSizes from '../data/image-sizes.json';
       if (!renderedW) return;
       const aspect = natH / natW;
       const renderedH = renderedW * aspect;
-      const lines = Math.max(2, Math.round(renderedH / lineHeight));
+      // Jen dolů: šířka růst nesmí, zaokrouhlení nahoru by obrázek roztáhlo.
+      const lines = Math.max(2, Math.floor(renderedH / lineHeight));
       const targetH = lines * lineHeight;
       const targetW = targetH / aspect;
       if (Math.abs(targetH - renderedH) / renderedH > 0.2) return;

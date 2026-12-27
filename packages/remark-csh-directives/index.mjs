@@ -113,8 +113,10 @@ function photoHtml(p, imageSizes = {}) {
   const isRaster = src.startsWith('/img/') && RASTER_RE.test(src);
   const variantBase = isRaster ? CDN_BASE + src.replace(RASTER_RE, '') : '';
   const imgClass = p.class ? ` class="${esc(p.class)}"` : '';
+  const dim = imageSizes[src];
+  const rozmery = dim ? ` data-w="${dim.w}" data-h="${dim.h}"` : '';
   const imgTag =
-    `<img src="${esc(cdnSrc)}" alt="${esc(p.alt)}"${imgClass} loading="lazy" decoding="async">`;
+    `<img src="${esc(cdnSrc)}" alt="${esc(p.alt)}"${imgClass} loading="lazy" decoding="async"${rozmery}>`;
   const w = (imageSizes[src] && imageSizes[src].w) || 0;
   const sizesAttr = w >= SRCSET_MIN_SOURCE_WIDTH ? ` sizes="${SRCSET_SIZES}"` : '';
   const media = isRaster

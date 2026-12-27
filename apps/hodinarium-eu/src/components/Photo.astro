@@ -287,14 +287,14 @@ function photoSrcset(fmt: 'avif' | 'webp'): string {
     <picture>
       <source type="image/avif" srcset={photoSrcset('avif')} {...(srcsetEligible ? { sizes: photoSizes } : {})} />
       <source type="image/webp" srcset={photoSrcset('webp')} {...(srcsetEligible ? { sizes: photoSizes } : {})} />
-      <img src={`${cdnSrc}${cbQ}`} alt={alt} class={imgClass} loading="lazy" decoding="async" />
+      <img src={`${cdnSrc}${cbQ}`} alt={alt} class={imgClass} loading="lazy" decoding="async" data-w={sizeInfo?.w} data-h={sizeInfo?.h} />
     </picture>
   ) : isSvg ? (
     <object type="image/svg+xml" data={svgSrc} class={imgClass} aria-label={alt}>
       <img src={svgSrc} alt={alt} class={imgClass} loading="lazy" decoding="async" />
     </object>
   ) : (
-    <img src={cdnSrc} alt={alt} class={imgClass} loading="lazy" decoding="async" />
+    <img src={cdnSrc} alt={alt} class={imgClass} loading="lazy" decoding="async" data-w={sizeInfo?.w} data-h={sizeInfo?.h} />
   )}
   {showCredit && (
     <figcaption class="img-credit">
