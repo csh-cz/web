@@ -699,6 +699,20 @@ collections:
       - { name: slug, label: 'Slug (URL část)', widget: string, required: true }
       - { name: category, label: 'Kategorie (volitelná)', widget: string, required: false }
       - { name: manualEdit, label: 'Manual edit flag', widget: boolean, required: false, default: true }
+      - { name: imageCredit, label: 'Autor obrázků (výchozí)', widget: string, required: false }
+      - name: galerie
+        label: 'Fotogalerie pod textem'
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+          - { name: nadpis, label: 'Nadpis galerie', widget: string }
+          - name: foto
+            label: 'Fotografie'
+            widget: list
+            fields:
+              - { name: src, label: 'Cesta k obrázku (/img/…)', widget: string }
+              - { name: popisek, label: 'Popis fotografie', widget: string }
       # Hidden — pro legacy import compatibility
       - { name: originalUrl, label: 'Original URL', widget: hidden }
       - { name: lastModified, label: 'Last modified', widget: hidden }

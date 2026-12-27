@@ -1,0 +1,70 @@
+---
+/** Mřížka náhledů; na stránce musí být i <Lightbox />. */
+interface Props {
+  nadpis: string;
+  /** `src` už jako výsledná URL (cdnUrl). */
+  foto: { src: string; alt: string; popisek?: string }[];
+}
+const { nadpis, foto } = Astro.props;
+---
+{foto.length > 0 && (
+  <section class="galerie">
+    <h2>{nadpis}</h2>
+    <div class="galerie-grid">
+      {foto.map((f) => (
+        <a href={f.src} class="galerie-item" data-lightbox-link>
+          <img src={f.src} alt={f.alt} loading="lazy" data-lightbox-target />
+          {f.popisek && <span class="popisek">{f.popisek}</span>}
+        </a>
+      ))}
+    </div>
+  </section>
+)}
+
+<style>
+  .galerie {
+    margin-bottom: 3rem;
+  }
+  .galerie h2 {
+    font-family: var(--font-serif);
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  .galerie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1rem;
+  }
+  .galerie-item {
+    display: block;
+    aspect-ratio: 4/3;
+    overflow: hidden;
+    border-radius: 2px;
+    background: var(--color-bg-deep);
+    border: 1px solid color-mix(in srgb, var(--color-brass) 18%, transparent);
+    border-bottom: 1px solid color-mix(in srgb, var(--color-brass) 18%, transparent);
+    position: relative;
+    cursor: zoom-in;
+  }
+  .galerie-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 300ms ease, filter 200ms ease;
+    filter: sepia(0.1);
+  }
+  .galerie-item:hover img {
+    transform: scale(1.04);
+    filter: sepia(0);
+  }
+  .galerie-item .popisek {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 0.5rem 0.7rem;
+    background: linear-gradient(transparent, rgba(20, 16, 12, 0.85));
+    color: var(--color-text);
+    font-size: 0.8rem;
+  }
+</style>

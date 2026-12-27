@@ -1,0 +1,155 @@
+---
+/**
+ * Prohlížečka fotek. Otevírá všechny `img[data-lightbox-target]` na stránce;
+ * na stránku patří jen jednou.
+ */
+---
+<dialog id="lightbox" aria-label="Lightbox fotografie" aria-modal="true">
+  <button class="lightbox-close" aria-label="Zavřít" type="button">×</button>
+  <button class="lightbox-prev" aria-label="Předchozí fotografie" type="button">‹</button>
+  <button class="lightbox-next" aria-label="Další fotografie" type="button">›</button>
+  <img src="" alt="" />
+  <div class="lightbox-caption" id="lightbox-caption"></div>
+</dialog>
+
+<style>
+  /* Lightbox dialog */
+  dialog#lightbox {
+    margin: auto;
+    padding: 0;
+    border: none;
+    background: rgba(20, 16, 12, 0.95);
+    backdrop-filter: blur(8px);
+    max-width: 96vw;
+    max-height: 96vh;
+    width: 96vw;
+    height: 96vh;
+    color: var(--color-text);
+  }
+  dialog#lightbox::backdrop {
+    background: rgba(10, 8, 7, 0.85);
+    backdrop-filter: blur(6px);
+  }
+  dialog#lightbox img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 2px;
+    border: 1px solid color-mix(in srgb, var(--color-brass) 25%, transparent);
+  }
+  .lightbox-close, .lightbox-prev, .lightbox-next {
+    position: absolute;
+    background: rgba(20, 16, 12, 0.7);
+    border: 1px solid color-mix(in srgb, var(--color-brass) 35%, transparent);
+    color: #e0bf7a;
+    font-family: var(--font-serif);
+    font-size: 1.6rem;
+    cursor: pointer;
+    border-radius: 2px;
+    transition: all 150ms ease;
+    z-index: 2;
+    line-height: 1;
+  }
+  .lightbox-close { top: 1rem; right: 1rem; width: 44px; height: 44px; }
+  .lightbox-prev, .lightbox-next {
+    top: 50%;
+    transform: translateY(-50%);
+    width: 44px;
+    height: 64px;
+    font-size: 2rem;
+  }
+  .lightbox-prev { left: 1rem; }
+  .lightbox-next { right: 1rem; }
+  .lightbox-close:hover, .lightbox-prev:hover, .lightbox-next:hover {
+    background: var(--color-brass);
+    color: var(--color-ink);
+  }
+  .lightbox-caption {
+    position: absolute;
+    bottom: 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 0.5rem 1rem;
+    background: rgba(20, 16, 12, 0.85);
+    color: #f3ead6; /* pevně světlá — podklad je tmavý v obou motivech */
+    font-size: 0.9rem;
+    font-style: italic;
+    border-radius: 2px;
+    max-width: 80%;
+    text-align: center;
+  }
+  .lightbox-caption:empty { display: none; }
+</style>
+
+<script>
+  function setupLightbox() {
+    const lb = document.getElementById('lightbox') as HTMLDialogElement | null;
+    if (!lb) return;
+    const lbImg = lb.querySelector('img') as HTMLImageElement | null;
+    const lbCaption = lb.querySelector('#lightbox-caption') as HTMLElement | null;
+    if (!lbImg || !lbCaption) return;
+
+    // All gallery images + hero, in DOM order
+    const targets = Array.from(
+      document.querySelectorAll<HTMLImageElement>('img[data-lightbox-target]')
+    );
+    if (targets.length === 0) return;
+
+    const meta = targets.map((img) => ({
+      src: img.src,
+      alt: img.alt,
+      caption:
+        (img.parentElement?.querySelector('.popisek')?.textContent ??
+         img.parentElement?.parentElement?.querySelector('.foto-popisek')?.textContent ??
+         img.alt) || '',
+    }));
+
+    function open(idx: number) {
+      const m = meta[idx];
+      if (!m) return;
+      lbImg!.src = m.src;
+      lbImg!.alt = m.alt;
+      lbCaption!.textContent = m.caption;
+      lb!.dataset.idx = String(idx);
+      if (!lb!.open) lb!.showModal();
+    }
+
+    function step(delta: number) {
+      const idx = parseInt(lb!.dataset.idx ?? '0', 10);
+      open((idx + delta + meta.length) % meta.length);
+    }
+
+    targets.forEach((img, idx) => {
+      img.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        open(idx);
+      });
+    });
+    document.querySelectorAll<HTMLAnchorElement>('a[data-lightbox-link]').forEach((a) => {
+      // Klávesnice (Enter) aktivuje odkaz, ne obrázek uvnitř.
+      a.addEventListener('click', (e) => {
+        e.preventDefault();
+        const idx = targets.findIndex((img) => a.contains(img));
+        if (idx >= 0) open(idx);
+      });
+    });
+
+    lb.querySelector('.lightbox-close')?.addEventListener('click', () => lb.close());
+    lb.querySelector('.lightbox-prev')?.addEventListener('click', () => step(-1));
+    lb.querySelector('.lightbox-next')?.addEventListener('click', () => step(1));
+    lb.addEventListener('click', (e) => { if (e.target === lb) lb.close(); });
+    document.addEventListener('keydown', (e) => {
+      if (!lb.open) return;
+      if (e.key === 'Escape') lb.close();
+      else if (e.key === 'ArrowLeft') step(-1);
+      else if (e.key === 'ArrowRight') step(1);
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', setupLightbox);
+  } else {
+    setupLightbox();
+  }
+</script>

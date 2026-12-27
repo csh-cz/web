@@ -17,6 +17,11 @@ const clanky = defineCollection({
     manualEdit: z.boolean().optional(),
     /** Výchozí kredit pro markdown `![]()` obrázky v těle stránky (viz hodinarium-eu/content.config.ts). */
     imageCredit: z.string().optional(),
+    /** Fotogalerie pod textem stránky. */
+    galerie: z.object({
+      nadpis: z.string(),
+      foto: z.array(z.object({ src: z.string().startsWith('/img/'), popisek: z.string() })),
+    }).optional(),
   }),
 });
 

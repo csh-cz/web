@@ -2,6 +2,9 @@
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '@csh/ui/components/Breadcrumbs.astro';
+import Fotogalerie from '../../components/Fotogalerie.astro';
+import Lightbox from '../../components/Lightbox.astro';
+import { cdnUrl } from '../../utils/cdnImage';
 
 export async function getStaticPaths() {
   const all = await getCollection('clanky');
@@ -13,6 +16,8 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
+
+const { galerie } = entry.data;
 
 const lastModifiedReadable = (() => {
   if (!entry.data.lastModified) return undefined;
@@ -38,6 +43,16 @@ const lastModifiedReadable = (() => {
     <div class="prose-content">
       <Content />
     </div>
+    {galerie && (
+      <div class="article-galerie">
+        <Fotogalerie
+          nadpis={galerie.nadpis}
+          foto={galerie.foto.map((f) => ({ src: cdnUrl(f.src), alt: f.popisek }))}
+        />
+        {entry.data.imageCredit && <p class="galerie-credit">Foto: {entry.data.imageCredit}</p>}
+        <Lightbox />
+      </div>
+    )}
   </article>
 </Base>
 
@@ -66,6 +81,13 @@ const lastModifiedReadable = (() => {
     color: var(--color-text-muted);
     font-style: italic;
     margin: 0;
+  }
+
+  .article-galerie { margin-top: 3rem; }
+  .galerie-credit {
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+    margin: -2rem 0 0;
   }
 
   .prose-content {
