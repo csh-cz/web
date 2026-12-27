@@ -128,6 +128,14 @@ const TOP_LEVEL_ROUTES = [
   // Sub-route static pages (Base.astro ogSlugFromPath bere poslední segment
   // u kolekcí s per-page OG, takže `/sbirka/katalog` mapuje na slug `katalog`):
   'katalog',
+  'edice', 'hainz-1904', 'nejstarsi-hodiny', 'zvony', 'redakce',
+  // Vitríny (data-driven stránky /sbirka/<vitrina>):
+  'vitrina-1-hlavni', 'vitrina-2-hlavni', 'vitrina-3-hlavni',
+  'vitrina-1-vedlejsi', 'vitrina-2-vedlejsi', 'vitrina-3-vedlejsi',
+  'vitrina-4-vedlejsi', 'vitrina-5-vedlejsi', 'rohova-vitrina-vedlejsi',
+  // Typy hodin (/sbirka/typ/<tag> → slug `typ-<tag>`):
+  ...[...readFileSync(join(ROOT, 'apps/hodinarium-eu/src/data/sbirka-typy.ts'), 'utf-8')
+    .matchAll(/tag:\s*'([^']+)',\s*label:/g)].map((m) => `typ-${m[1]}`),
 ];
 for (const slug of TOP_LEVEL_ROUTES) {
   validSlugs.add(slug);

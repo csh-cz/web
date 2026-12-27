@@ -552,7 +552,27 @@ async function main() {
     { slug: 'clanky', title: 'Všechny články', description: 'Plný archiv článků o hodinařině', siteLabel: 'Hodinárium' },
     { slug: 'licence', title: 'Licence obsahu', description: 'CC BY 4.0 — můžeš sdílet, upravovat, použít komerčně', siteLabel: 'Hodinárium' },
     { slug: 'en', title: 'About Hodinárium', description: 'English summary — Czech Horological Society webová expozice', siteLabel: 'Hodinárium' },
+    { slug: 'edice', title: 'Edice pramenů', description: 'Digitální edice historických hodinářských textů', siteLabel: 'Hodinárium' },
+    { slug: 'hainz-1904', title: 'Hainz 1904', description: 'Mapa věžních hodin firmy L. Hainz podle seznamu z roku 1904', siteLabel: 'Hodinárium' },
+    { slug: 'nejstarsi-hodiny', title: 'Nejstarší hodiny', description: 'Nejstarší doložené věžní hodiny', siteLabel: 'Hodinárium' },
+    { slug: 'zvony', title: 'Zvony', description: 'Zvony a cimbály věžních hodin', siteLabel: 'Hodinárium' },
+    { slug: 'redakce', title: 'Redakce', description: 'Redakční přehled Hodinária', siteLabel: 'Hodinárium' },
+    { slug: 'vitrina-1-hlavni', title: 'Vitrína 1', description: 'Sál věžních hodin — exponáty sbírky Hodinária Děčín', siteLabel: 'Hodinárium' },
+    { slug: 'vitrina-2-hlavni', title: 'Vitrína 2', description: 'Sál věžních hodin — exponáty sbírky Hodinária Děčín', siteLabel: 'Hodinárium' },
+    { slug: 'vitrina-3-hlavni', title: 'Vitrína 3', description: 'Sál věžních hodin — exponáty sbírky Hodinária Děčín', siteLabel: 'Hodinárium' },
+    { slug: 'vitrina-1-vedlejsi', title: 'Vitrína 1', description: 'Sál elektro — exponáty sbírky Hodinária Děčín', siteLabel: 'Hodinárium' },
+    { slug: 'vitrina-2-vedlejsi', title: 'Vitrína 2', description: 'Sál elektro — exponáty sbírky Hodinária Děčín', siteLabel: 'Hodinárium' },
+    { slug: 'vitrina-3-vedlejsi', title: 'Vitrína 3', description: 'Sál elektro — exponáty sbírky Hodinária Děčín', siteLabel: 'Hodinárium' },
+    { slug: 'vitrina-4-vedlejsi', title: 'Vitrína 4', description: 'Sál elektro — exponáty sbírky Hodinária Děčín', siteLabel: 'Hodinárium' },
+    { slug: 'vitrina-5-vedlejsi', title: 'Vitrína 5', description: 'Sál elektro — exponáty sbírky Hodinária Děčín', siteLabel: 'Hodinárium' },
+    { slug: 'rohova-vitrina-vedlejsi', title: 'Rohová vitrína', description: 'Sál elektro — exponáty sbírky Hodinária Děčín', siteLabel: 'Hodinárium' },
   ];
+
+  // /sbirka/typ/<tag> — Base.astro pro ně používá slug `typ-<tag>`
+  const typyTs = await readFile(join(ROOT, 'apps', 'hodinarium-eu', 'src', 'data', 'sbirka-typy.ts'), 'utf-8');
+  for (const [, tag, label, popis] of typyTs.matchAll(/tag:\s*'([^']+)',\s*label:\s*'([^']+)'.*?popis:\s*'([^']+)'/g)) {
+    hodinariumPages.push({ slug: `typ-${tag}`, title: label, description: popis, siteLabel: 'Hodinárium' });
+  }
 
   // Per článek (clanky collection — `content/hodinarium-eu/`)
   for (const entry of catalog) {
