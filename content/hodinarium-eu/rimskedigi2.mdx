@@ -12,9 +12,7 @@ tldr: 'Exponát části Nonsens — WeMos D1 s LCD 1602 zobrazuje NTP-synchroniz
 ---
 Prosakují zprávy, že se uvažuje o vyřazení římských číslic ze školních osnov. Protože s tímto trendem nesouhlasíme, navrhli jsme římské digitálky nejprve jako script pro tento web (viz níže), následně pak jako exponát pro Hodinárium v Děčíně do části Nonsens. Není to míněno příliš vážně, spíše pro seznámení s možnostmi Arduina a procvičení římských číslic.
 
-## script rimskedigi
-
-Váš prohlížeč nepodporuje prvek video – soubor si stáhněte odsud.
+::rimske-digitalky
 
 Pro římské digitálky je použito Arduino ESP WEMOS D1. Čas získávají protokolem NTP z WiFi sítě internetu a zobrazuje ho na displeji IIC I2C Display LCD 1602, tedy dvou řádcích a 16 znacích. SW řešení používá knihovnu ESP8266WiFiMulti, která umožňuje zadat více možných přístupových bodů. Vzhledem k plánovanému použití v Hodináriu není doplněna funkce uživatelského zadání jména a hesla k libovolnému AP. Seznam použitelných AP je zadán již při překladu.
 
