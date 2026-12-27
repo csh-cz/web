@@ -19,32 +19,14 @@ Představujeme intelektuální hodiny pro matematiky. Docela pěkná hříčka. 
 
 Když jsem hodiny poprvé uviděl, trochu jsem bojoval s číslem 7, než jsem konečně pochopil. Také jednička, protože není dobře vidět, dá trochu práce. Na hodinách s ručičkami ovšem pozná i nematematik, kolik je hodin. Znovu se tak ukazuje, že číslice na číselníku jsou vlastně zbytečné. Použijte tyto hodiny alespoň k opakování matematiky a vypočtěte si druhou odmocninu z devíti faktoriál. Na hodinách bez ručiček dole se to pak hodí.
 
-!
-
 Nyní naše vlastní varianta devítkových hodin. Zobrazení používá pouze textový tvar výrazů. Pro digitálky bylo navíc nutné pomocí tří devítek (tak jako u všech čísel) definovat nulu. Zvolil jsem nejjednodušší výraz (9-9)/9. Na druhé straně zůstala nevyužila zobrazení čísel 10, 11, 12 i když vypadají tak pěkně. Třeba 10 = 9 + 9/9, 11 = 99/9.
 
 Nevím jak vám, ale mě to moc číst nejde. A to jsem to programoval.
 
-!
-H
+| H | H | M | M | S | S |
+|:-:|:-:|:-:|:-:|:-:|:-:|
+| (9/9)⁹ | (9+9)/9 | √9+9−9 | √9+9/9 | √9!−9/9 | 9−9/√9 |
 
-!
-H
-
-**:**
-
-!
-M
-
-!
-M
-
-**:**
-
-!
-S
-
-!
-S
+Ukázka zobrazuje čas 12:34:56.
 
 [Petr Král](/hodinari/petr-kral)

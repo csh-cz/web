@@ -43,4 +43,4 @@ Původní magnety byly většinou z tvrzené uhlíkové oceli, někdy z wolfram
 
 **a také naše první pohlednice** Hodiny značeny **BULLE-CLOCK, BREVETÈ S.G.D.G. PATENTED**.
 
-!
+![Zadní strana první pohlednice Hodinária s motivem hodin Bulle z roku 1925](/img/pohlednice/bulle1925b.jpg)

@@ -20,8 +20,6 @@ Pokusím se je pro vás popsat, snad to půjde lépe, protože nebudu odkázaný
 
 V principu jde o **mechanické mateční hodiny s elektromagnetickým natahováním** závažového pohonu a s Huygensovým uzavřeným řetězem. Hodiny mají dvě oddělené části.; Jicí stroj a signálový stroj k vysílání polarizovaných [impulzů](/slovnik/impulsy) do podružných hodin. Oba stroje jsou společně natahovány.
 
-!
-
 **Jicí stroj** sestává z hnacího řetězového kola **E** se závažím **W2**, minutového kola **D**, mezilehlého kola **C** a krokového kola **B** s kotvou **A**.
 
 **Natahovací ústrojí** se skládá z elektromagnetu **M**, rotoru **R** a zdvihacích řetězových kol **F** a **N**. Elektromagnet jednou za minutu přitáhne rotor **R** a ten pomocí páky vlevo zabere za rohatku a pootočí kolo na hřídeli rotoru. Současně natahovací kola **F** a **N** částečně zdvihnou závaží **W1** a **W2**. Po ukončení elektrického impulzu závaží **V** vrací rotor do výchozí polohy. Západka **Q** brání kolu rotoru ve zpětném pohybu. Oba stroje se natahují současně. Na obrázku není dobře vidět dráha řetězu. Každý stroj má vlastní uzavřený řetěz. Kladka závaží visí na řetězu, který vede z hnacího kola (např. E) na zdvihací kolo (např. N). Řetěz se ve volně visící smyčce vrací na hnací kolo.

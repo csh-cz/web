@@ -64,7 +64,7 @@ Stará stránka je zde.
 - 2\. 3. 2019 [Vypouštěný věžní stroj neznámé provenience](https://hodinarium-eu.pages.dev/konstrukce/decin-vypousteny) - doplnění stránky
 - 20\. 2. 2019 Zápis z volební schůze spolku
 
-- 19.12.2018 Doplněna stránka strojů v Hodináriu o [stroj Krečmar](https://hodinarium-eu.pages.dev/kronika/akvizice-2015-2025#2015-2018)
+- 19.12.2018 Doplněna stránka strojů v Hodináriu o [stroj Krečmar](https://hodinarium-eu.pages.dev/kronika/akvizice-2015-2025#václav-krečmer-přelom-19-a-20-století)
 - 22.11.2018 Nová [fotogalerie z Hodinária](https://hodinarium-eu.pages.dev/kronika/decin-fotolistopad2018)
 - 24.10.2018 Informace o hodinách ze stavebnice [MERKUR](https://hodinarium-eu.pages.dev/zajimavosti/merkur)
 - 18\. 7.2018 [Stránka věnovaná starým "píchačkám"](https://hodinarium-eu.pages.dev/konstrukce/pichacky)

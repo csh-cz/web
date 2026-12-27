@@ -40,4 +40,3 @@ Některé "hodiny" jsme ukázali, jiné pro inspiraci na dalších odkazech..
 
 - **[Marc Tovar's Wooden ClockWorks](http://www.wooden-clockworks.com/)**
 
-!

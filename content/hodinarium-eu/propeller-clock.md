@@ -27,15 +27,7 @@ Analogové vrtulové hodiny zobrazují ručičky imaginárních hodin. Patří t
 
 Jsou technicky prakticky stejné. Pouze jiný program mikroprocesoru vytváří jiné zobrazení. Může být zvoleno jiné uspořádání řady LEDek a to rovnoběžně s osou otáčení. Virtuální obraz tak vzniká válcový. Nicméně se používá i uspořádání předchozí.
 
-!
-
-!
-
-Zde je použit stejný princip, pouze jako zdroj světla je zvolen digitron. Obraz číslice tak vzniká najednou v jedné poloze ramene. V dalších polohách dojde k rozsvícení dalšího řádu údaje času. Vypadají třeba takto:
-
-!
-
-!
+Zde je použit stejný princip, pouze jako zdroj světla je zvolen digitron. Obraz číslice tak vzniká najednou v jedné poloze ramene. V dalších polohách dojde k rozsvícení dalšího řádu údaje času.
 
 **Komerčně vyráběné "[kyvadlové](/slovnik/kyvadlo)" STROBO hodiny**
 
@@ -57,4 +49,3 @@ Myšlenka použití rotačního displeje již našla pokračovatele. Můžete je
 4. www.luberth.com/analog.htm
 5. hackedgadgets.com/2006/06/29/nixie-propeller-clock/
 
-!

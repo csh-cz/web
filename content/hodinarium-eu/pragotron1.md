@@ -15,7 +15,9 @@ ukázka ze soukromé sbírky
 
 *Popis některých historických podružných hodin firmy PRAGOTRON od jednoho ze sběratelských nadšenců. Následující část sepsal pan [Michal Klíč](mailto:Scatman.Klic@seznam.cz) . Dokazuje tak, že i [podružné hodiny](/slovnik/podruzne-hodiny) se dají sbírat.*
 
-!**Podružné hodiny C 30 / C 40** \- jsou to jednostranné čtvercové podružné hodiny, se závěsem na zeď. Ovládání - se provádí minutovými polarizovanými [impulzy](/slovnik/impulsy) o napětí 12 / 24 / 60V.
+![Podružné hodiny Pragotron C 30 zepředu](/img/pragotron/C%2030.jpg)
+
+**Podružné hodiny C 30 / C 40** \- jsou to jednostranné čtvercové podružné hodiny, se závěsem na zeď. Ovládání - se provádí minutovými polarizovanými [impulzy](/slovnik/impulsy) o napětí 12 / 24 / 60V.
 
 **Materiál:** rám je čtvercového tvaru z plechových částí (svařovaný),sklo je klasické lisované čtvercového tvaru, rám mezi číselníkem a sklem je též ze svařovaných plechových částí, číselník je z hliníkového plechu,strojek: je jugoslávské výroby ( PS 4 ) je vyroben hlavně z mosazi s kombinací ocelového plechu a plastu, ručky jsou z hliníkového plechu.
 
@@ -23,25 +25,27 @@ ukázka ze soukromé sbírky
 
 **Historie:** Tento typ byl vyvinut ke konci sedmdesátých let, vyráběl jej PRAGOTRON Čelakovice, dosazovaly se strojky jugoslávské výroby, v Česku se značily jako PS 4, tyto strojky byly většinou na dvoje napětí.( 24 / 60V ) Ke konci první poloviny osmdesátých let se místo velkých hlučných strojků začali dosazovat strojky originální výroby PRAGOTRON typu PS 100.
 
-!
+![Podružné hodiny Pragotron C 30 zezadu, strojek PS 4](/img/pragotron/C%2030%20ZEZADU+PS%204.jpg)
 
-!
+![Podružné hodiny Pragotron C 30 zezadu, strojek PS 100](/img/pragotron/C%2030%20zezadu%20+%20PS%20100.jpg)
 
 Hodiny C 30 / C 40 se též vyráběly jako dvoustranné se stropním závěsem ( typy PE 30 / PE 40 ). Výroba byla ukončena pravděpodobně okolo roku 1988.
 
 **C 301 / C 401**\- jsou to jednostranné čtvercové podružné hodiny,se závěsem na zeď. Ovládání - se provádí minutovými polarizovanými impulzy o napětí 6 /12 / 24 / 48/ 60V.
 
-!**Materiál:** rám je čtvercového tvaru z plechových částí (svařovaný),sklo je klasické lisované čtvercového tvaru, rám mezi číselníkem a sklem je též ze svařovaných plechových částí, číselník je z hliníkového plechu,strojek: je originální výroby PRAGOTRON typ: PS 100 - je z plastu, ručky jsou z hliníkového plechu.
+![Podružné hodiny Pragotron C 301 zepředu](/img/pragotron/C%20301.jpg)
 
-!**Barevné řešení:** rám světle šedý, rámeček mezi číselníkem a rámem bílý,číselník bílý s černou kresbou, ručky černé.
+**Materiál:** rám je čtvercového tvaru z plechových částí (svařovaný),sklo je klasické lisované čtvercového tvaru, rám mezi číselníkem a sklem je též ze svařovaných plechových částí, číselník je z hliníkového plechu,strojek: je originální výroby PRAGOTRON typ: PS 100 - je z plastu, ručky jsou z hliníkového plechu.
+
+**Barevné řešení:** rám světle šedý, rámeček mezi číselníkem a rámem bílý,číselník bílý s černou kresbou, ručky černé.
 
 **Historie:** Tento typ byl vyvinut ke konci osmdesátých let, vyráběl jej PRAGOTRON Čelakovice, dosazovaly se strojky PRAGOTRON PS 100, tyto strojky se vyráběly jen pro jedno napětí ( nepřepínatelné )
 
-!
+![Podružné hodiny Pragotron C 301 zezadu](/img/pragotron/C%20301%20ZEZADU.jpg)
 
 Hodiny C 301/ C 401 se též vyráběly jako dvoustranné se stropním závěsem ( typy PE 301 / PE 401 ). Výroba byla ukončena pravděpodobně okolo roku 1993.
 
-!
+![Digitální listové kalendářní hodiny Pragotron CPJ 061-1](/img/pragotron/CPJ061_1.jpg)
 
 **CPJ 061 - 1** jsou digitální listové kalendářní hodiny, zobrazují datum, měsíc, den v týdnu a čas. Rozeznávají kdy má měsíc 28 / 29 / 30 a 31 dní, rozeznávají též přestupný rok. Ovládání se provádí minutovými polarizovanými impulzy( 12 / 24V ), napájení je 220 V 50Hz.
 Materiál: Skříňka ve, které jsou hodiny uloženy je z plechových dílů, jako kryt čísel je použito plexisklo (lisované), rám, ve kterém je uloženo soustrojí hodin je ze slitiny hliníku. Listy čísel: kalendář - plastové plátky, dny v týdnu a měsíce - hliníkový plech, hodiny a minuty - plastové plátky, držení listů: datum: mosazná pacička ( též slouží pro okrasu ), měsíce a dny v týdnu - plechové háčky, hodiny a minuty - mosazné pacičky ( též slouží pro okrasu ) mechanické díly - mosaz, strojek - mosaz / ocelový plech.

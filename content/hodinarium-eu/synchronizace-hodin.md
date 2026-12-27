@@ -200,4 +200,3 @@ Odkazy:
 - [NTP: Filozofie synchronizace času po Internetu](http://www.lupa.cz/clanky/ntp-filozofie-synchronizace-casu-po-internetu/)
 - [Česká firma Vaelektronik](http://www.vaelektronik.cz/) vyrábějící široký sortiment přijímačů časového kódu DCF77 a další výrobky
 
-!

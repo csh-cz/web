@@ -67,48 +67,6 @@ Spolek se schází **jednou měsíčně, mimo letní prázdniny** (červenec a s
 
 **Za tu dobu bylo dosaženo mnoha úspěchů. Jmenujme jen například: formulování nových názorů na historii Pražského orloje, nové pohledy na jeho techniku, znovuobjevení rukopisu Erbena z roku 1866, jeho přepis a publikování na webu, vlastní stavba orlojů (Skála, Volf, Landa, Havlíček, ... ) , rozpoznání Steinichova Eclipsoskopu, sestavení jeho technického popisu a vytvoření jeho repliky a PC modelu... a jistě jsem na další důležité události zapomněl.....**
 
-**!
-
-!!
-
-!!
-
-!!
-
-!!
-
-!!
-
-!!
-
-!!
-
-!!
-
-!!
-
-!!
-
-!!
-
-!!
-
-!!
-
-!!
-
-!!
-
-!!
-
-!!
-
-!!
-
-!!
-
-!**
-
 **![Prototyp nového služebního vozidla shluku. (Bohužel předčasně objeveno serverem www.plesk.zde.cz)](/img/ujete/vozidlo4.jpg)**
 
 **Poznámka na okraj:** **Připomeňme jen, že Český spolek horologický vznikl zásadní proměnou ze **Shluku přátel kuriózních hodin**, který nebral svou existenci až tak vážně. Konečně tedy nastala doba, kdy můžeme " i psát zápisy z valných hromad a výborových sezení". Již na první valné hromadě jsme konstatovali, že účastníci jsou řádně sešlí a snášení schopní (ze schodů).;**

@@ -83,7 +83,7 @@ Tato stránka obsahuje pokus o chronologické sestavení hlavních změn na webu
     sponzorování včetně banerů. Založena možnost výměny odkazů.
 - 17\. 1. 2009 Obecně o orlojích a zejména o orlojích v Uherském Brodu
     s množstvím podstránek (převzato)
-- 17\. 1. 2009 Decimálky doplněny o [Internetový Swatch čas](https://hodinarium-eu.pages.dev/zajimavosti/decimalky#internet) "Jeden svět - jeden čas",
+- 17\. 1. 2009 Decimálky doplněny o [Internetový Swatch čas](https://hodinarium-eu.pages.dev/zajimavosti/decimalky#internetový-zavináčový-čas---zavinac-aneb-jeden-svět---jeden-čas) "Jeden svět - jeden čas",
     zavináčovky funkční včetně převodního formuláře
 - 17\. 1. 2009 Stránka o obdivu k prezentaci orloje v Ulmu
 - 15\. 1. 2009 Doplněna stránka o možnosti sponzorování
@@ -110,15 +110,15 @@ Tato stránka obsahuje pokus o chronologické sestavení hlavních změn na webu
 - 12\. 4. 2008 Kuriózní hodiny na [YouTube](https://hodinarium-eu.pages.dev/zajimavosti/youtube)
 - 12\. 4. 2008 Hodiny [ATO](https://hodinarium-eu.pages.dev/konstrukce/ato) - alespoň základ povídání o těchto elektrických hodinách
 - 8\. 4. 2008 Orloj v Litomyšli (1907–2007 - článek k výročí orloje)
-- 6\. 4. 2008 Přepracování stránek o **[jednotném čase](https://hodinarium-eu.pages.dev/konstrukce/jednotnycas#pneumatika)** a doplnění pneumatických
-    systémů [Elektronom](https://hodinarium-eu.pages.dev/konstrukce/elektricke1#elektronom) (Kompresní žárovka aneb natahování pneumatikou.)
+- 6\. 4. 2008 Přepracování stránek o **[jednotném čase](https://hodinarium-eu.pages.dev/konstrukce/jednotnycas)** a doplnění pneumatických
+    systémů [Elektronom](https://hodinarium-eu.pages.dev/konstrukce/elektricke1#kompresní-žárovka-aneb-natahování-pneumatikou-více-na-samostatné-stránce) (Kompresní žárovka aneb natahování pneumatikou.)
 - 6\. 4. 2008 Doplněny funkce obnovy rozbalovacího menu
 - 2\. 4. 2008 Dňovky - zobrazování času v 12 čí 24 hodinovém dělení
     hodiny [Hrbek - Wejrostek](https://hodinarium-eu.pages.dev/zajimavosti/hodinky-12-24-ciferniku)
 - 23\. 3. 2008 [Přestavby hodin](https://hodinarium-eu.pages.dev/zajimavosti/prestavby)
 - 20\. 3. 2008 Hodiny k ocenění - ["ZEMSKÉ JEZDECKÉ ZÁVODY PRAHA 1934"](https://hodinarium-eu.pages.dev/virtualni-muzeum/jezdecke)
 - 18\. 3. 2008 Hodiny s [elektrickým impulzem do oscilátoru](https://hodinarium-eu.pages.dev/konstrukce/elektricke2)
-- 15\. 3. 2008 Synchronní svítící budík [METAMEC](https://hodinarium-eu.pages.dev/konstrukce/sitovky#metamec)
+- 15\. 3. 2008 Synchronní svítící budík [METAMEC](https://hodinarium-eu.pages.dev/konstrukce/sitovky)
 - 25\. 2. 2008 **Terminologický slovník hodináře -** převzato s laskavým svolením autora ze serveru 62.168.39.166:80/paichl/hodiny.html Obsáhlý soubor zejména hodinářských nástrojů včetně fotografií.
 - 18\. 2. 2008 [Valící se kuličky](https://hodinarium-eu.pages.dev/konstrukce/kulicky)
 - 18\. 2. 2008 [Zapékané hodiny](https://hodinarium-eu.pages.dev/virtualni-muzeum/zapekane) (do skla)

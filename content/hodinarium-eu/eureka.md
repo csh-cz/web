@@ -24,4 +24,3 @@ Přenos časové informace se na ručkové [soukolí](/slovnik/soukoli) přená�
 
 Některá další provedení například na stránce www.davewestclocks.co.uk/bulle-and-Eureka/bulle.html
 
-!

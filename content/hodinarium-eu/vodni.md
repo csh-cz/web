@@ -21,7 +21,7 @@ Bylo také třeba měřit delší časové úseky. První vodní hodiny předsta
 
 Jednoduchost principu vodních hodin na jedné straně a síla tekoucí vody na straně druhé umožnily vytvoření důmyslných hydraulických mechanizmů, které kromě měření času začaly udivoval svým technickým a uměleckém zpracováním. Hodiny postupně dostaly figurální výzdobu, ukazovaly další astronomické údaje, doplňovaly se vodotrysky.
 
-!
+![Vodní hodiny sochaře Elmsteinera v Reichenthalu](/img/vodni/reichental_1.jpg)
 
 I dnes se můžeme setkat s novými vodními hodinami. Nemají však za úkol primárně měřit čas. Těžko by také dosáhly běžně požadované přesnost. Jsou to spíše sochařsky ztvárněné artefakty. Ozvláštňují některé exteriéry i interiéry. Okouzlují nás tekoucí vodou a oživují tak představu plynoucího času.
 

@@ -95,40 +95,42 @@ Poměrně s jistotou lze tvrdit, že nalezený stroj jsou hodiny, které v roce 
 
 ### Nalezené signatury a datace - velký stroj:
 
-!
+::photo{src="/img/vez/sign/sign_001.jpg" alt="Vyražený nápis RENOVATUM na sloupku velkého stroje" class="img-standalone"}
 
-!
+::photo{src="/img/vez/sign/sign_002.jpg" alt="Signatura Johan Höner" class="img-standalone"}
 
-!
+::photo{src="/img/vez/sign/sign_003.jpg" alt="Letopočet 1743" class="img-standalone"}
 
 **Johan Höner Kraslice 1743**
 
-!
+::photo{src="/img/vez/sign/sign_004.jpg" alt="Signatura Wasmon 1791" class="img-standalone"}
 
 **Wasmon 1791**
 
-!
+::photo{src="/img/vez/sign/sign_005.jpg" alt="Rytý nápis Renowatum na věnci ozubeného kola" class="img-standalone"}
 
-!
+::photo{src="/img/vez/sign/sign_006.jpg" alt="Signatura Karl Kraszl na věnci kola, první část" class="img-standalone"}
 
-!
+::photo{src="/img/vez/sign/sign_007.jpg" alt="Signatura Karl Kraszl na věnci kola, druhá část" class="img-standalone"}
 
-!
+::photo{src="/img/vez/sign/sign_008.jpg" alt="Letopočet 1806 na věnci kola" class="img-standalone"}
 
 **Karl Kraszl 1806**
+
+::photo{src="/img/vez/sign/sign_014.jpg" alt="Signatura Joseph Kotrbeletz na velkém stroji" class="img-standalone"}
 
 **Joseph Kotrbeletz**
 
 ### Malý stroj (čtvrtek)
 
-!
+::photo{src="/img/vez/sign/sign_010.jpg" alt="Tečkovaná signatura Joseph Kotrbeletz na malém stroji" class="img-standalone"}
 
-!
+::photo{src="/img/vez/sign/sign_013.jpg" alt="Tečkovaný letopočet 1829 na malém stroji" class="img-standalone"}
 
 **Joseph Kotrbeletz 1829**
 
-!
+::photo{src="/img/vez/sign/sign_011.jpg" alt="Vyražený nápis Opraveno O.P.K. Soběslav 1957" class="img-standalone"}
 
-!
+::photo{src="/img/vez/sign/sign_012.jpg" alt="Vyražený nápis Zedník B. Hořický Jar." class="img-standalone"}
 
 **Opraveno O.P.K. Soběslav 1957 Zedník B. Hořický Jar.**

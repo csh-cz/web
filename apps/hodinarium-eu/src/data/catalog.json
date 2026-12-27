@@ -8,7 +8,7 @@
     "year": null,
     "lastModified": "2017-04-26T13:40:00.000Z",
     "imageCount": 0,
-    "wordCount": 305,
+    "wordCount": 299,
     "tags": [
       "digi",
       "gps-rizeno",
@@ -612,7 +612,7 @@
     "year": null,
     "lastModified": "2017-04-26T13:39:00.000Z",
     "imageCount": 0,
-    "wordCount": 340,
+    "wordCount": 339,
     "tags": [
       "jednotny-cas",
       "elektromagneticke",
@@ -715,12 +715,12 @@
     "slug": "vodni",
     "title": "Čas plyne jako voda ... Hodiny vodní",
     "category": "zajimavosti",
-    "thumbnail": null,
+    "thumbnail": "/img/vodni/reichental_1.jpg",
     "excerpt": "Vodní hodiny se objevily na scéně již v počátcích měření času v Egyptě a na Dálném východě. K velké dokonalosti je pak dovedli Řekové. Vodní hodiny poskytly možnost určení času i době či místě, kde Slunce nesvítí a ne…",
     "year": null,
     "lastModified": "2017-04-26T16:25:00.000Z",
-    "imageCount": 0,
-    "wordCount": 489,
+    "imageCount": 1,
+    "wordCount": 488,
     "tags": [
       "vodni"
     ]
@@ -976,7 +976,7 @@
     "year": null,
     "lastModified": "2017-04-26T16:10:00.000Z",
     "imageCount": 0,
-    "wordCount": 218,
+    "wordCount": 234,
     "tags": [
       "digi",
       "kuriozita",
@@ -1221,8 +1221,8 @@
     "excerpt": "Klasické mechanické hodiny poháněné závažím nebo pérem mohou být natahovány pomocí elektřiny. Je to nejméně násilné zapojení elektrického proudu do konstrukce hodin. Poprvé se asi objevilo jako natahování věžních hodi…",
     "year": 1930,
     "lastModified": "2019-03-20T09:52:00.000Z",
-    "imageCount": 2,
-    "wordCount": 871,
+    "imageCount": 3,
+    "wordCount": 870,
     "tags": [
       "elektricke"
     ]
@@ -1236,7 +1236,7 @@
     "year": 1923,
     "lastModified": "2017-04-26T13:33:00.000Z",
     "imageCount": 0,
-    "wordCount": 293,
+    "wordCount": 289,
     "tags": [
       "elektromagneticke",
       "kyvadlo",
@@ -1318,8 +1318,8 @@
     "excerpt": "Jde o elektromagnetické hodiny s cívkou na kyvadle pohybující se kolem magnetu se složitě uspořádaným magnetickým polem.",
     "year": 1920,
     "lastModified": "2020-02-09T16:02:00.000Z",
-    "imageCount": 3,
-    "wordCount": 488,
+    "imageCount": 4,
+    "wordCount": 487,
     "tags": [
       "bulle",
       "elektromagneticke",
@@ -2755,7 +2755,7 @@
     "year": null,
     "lastModified": "2021-09-26T09:14:00.000Z",
     "imageCount": 7,
-    "wordCount": 3391,
+    "wordCount": 3390,
     "tags": [
       "synchronni",
       "jednotny-cas",
@@ -2958,7 +2958,7 @@
     "year": null,
     "lastModified": "2017-04-26T13:56:00.000Z",
     "imageCount": 3,
-    "wordCount": 252
+    "wordCount": 251
   },
   {
     "slug": "kinsner-astronomicke-hodiny",
@@ -3231,8 +3231,8 @@
     "excerpt": "Květinové hodiny v parku lázní v Poděbradech jistě patřily mezi hodiny, které by měl znát každý. Náležely ke koloritu města. Od roku 1932 byly námětem mnoha pohlednic. Za dobu své existence se až do roku 2006 příliš n…",
     "year": 1932,
     "lastModified": "2017-04-26T16:14:00.000Z",
-    "imageCount": 2,
-    "wordCount": 311,
+    "imageCount": 4,
+    "wordCount": 323,
     "tags": [
       "kvetinove",
       "cesko"
@@ -3359,7 +3359,7 @@
     "year": null,
     "lastModified": "2018-03-17T18:41:00.000Z",
     "imageCount": 1,
-    "wordCount": 105,
+    "wordCount": 104,
     "tags": [
       "elektromagneticke",
       "setrvacka",
@@ -4428,7 +4428,7 @@
     "year": null,
     "lastModified": "2017-04-26T13:59:00.000Z",
     "imageCount": 0,
-    "wordCount": 66,
+    "wordCount": 64,
     "tags": [
       "kuriozita"
     ]
@@ -5451,12 +5451,12 @@
     "slug": "pragotron1",
     "title": "Pragotroňky - Analogové i digitální podružné hodiny fy PRAGOTRON",
     "category": "virtualni-muzeum",
-    "thumbnail": null,
+    "thumbnail": "/img/pragotron/C%2030.jpg",
     "excerpt": "Popis některých historických podružných hodin firmy PRAGOTRON od jednoho ze sběratelských nadšenců. Následující část sepsal pan Michal Klíč . Dokazuje tak, že i podružné hodiny se dají sbírat.",
     "year": 1988,
     "lastModified": "2017-04-26T13:37:00.000Z",
-    "imageCount": 0,
-    "wordCount": 1558
+    "imageCount": 6,
+    "wordCount": 1554
   },
   {
     "slug": "prazsky-orloj-ciferniky-2018",
@@ -6839,7 +6839,7 @@
     "year": 1800,
     "lastModified": "2024-10-09T10:47:00.000Z",
     "imageCount": 8,
-    "wordCount": 588,
+    "wordCount": 587,
     "tags": [
       "mechanicke",
       "1800s"
@@ -6939,8 +6939,8 @@
     "excerpt": "Švarcvaldek se vyrobilo neuvěřitelně mnoho,odhaduje se, že více než milión kusů. Typické bylo použití nejdostupnějšího materiálu - dřeva. Přestože se jednalo mnohdy o lidovou výrobu v malých dílnách, základní součásti…",
     "year": null,
     "lastModified": "2017-04-26T16:31:00.000Z",
-    "imageCount": 10,
-    "wordCount": 964,
+    "imageCount": 14,
+    "wordCount": 989,
     "tags": [
       "mechanicke"
     ]
@@ -7197,7 +7197,7 @@
     "year": null,
     "lastModified": "2017-04-26T16:00:00.000Z",
     "imageCount": 15,
-    "wordCount": 388,
+    "wordCount": 387,
     "tags": [
       "kuriozita"
     ]
@@ -8132,12 +8132,12 @@
     "slug": "vodni-jegorov",
     "title": "Vodní hodiny pana MUDr. Alexandra Jegorova",
     "category": "virtualni-muzeum",
-    "thumbnail": null,
+    "thumbnail": "/img/vodni/jegorov1.jpg",
     "excerpt": "Pan doktor Jegorov má mnoho zajímavých zájmů a jedním z nich je i konstruování různých, řekli bychom \"netradičně tradičních\", hodin. Postavil dvoje sluneční hodiny, nyní pracuje na hodinách lihýřových.",
     "year": null,
     "lastModified": "2017-04-26T16:26:00.000Z",
-    "imageCount": 0,
-    "wordCount": 347,
+    "imageCount": 1,
+    "wordCount": 346,
     "tags": [
       "vodni",
       "diy",
@@ -8148,12 +8148,12 @@
     "slug": "vodni-minutky",
     "title": "Vodní minutky",
     "category": "zajimavosti",
-    "thumbnail": null,
+    "thumbnail": "/img/ujete/vodni.jpg",
     "excerpt": "Vodní hodiny nejsou dnes příliš rozšířené. \"Vodní kalendáře\" jsou už častější. Na mnoha domech v našem městě visí cedulky dosvědčující, kam dosahovala voda v roce 2002. I jiné datumy se najdou. Sběratele to naštěstí n…",
     "year": 2002,
     "lastModified": "2017-04-26T16:27:00.000Z",
-    "imageCount": 0,
-    "wordCount": 211,
+    "imageCount": 1,
+    "wordCount": 216,
     "tags": [
       "vodni",
       "kuriozita"
@@ -8168,7 +8168,7 @@
     "year": 1996,
     "lastModified": "2018-04-13T15:44:00.000Z",
     "imageCount": 1,
-    "wordCount": 734
+    "wordCount": 726
   },
   {
     "slug": "inv-A051-podruzne-vezni-elektrocas",

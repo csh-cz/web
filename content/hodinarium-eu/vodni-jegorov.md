@@ -19,7 +19,7 @@ Při cestě do Rakouska obdivoval vodní hodiny od sochaře Elmsteinera (v **[Re
 
 Pan doktor Jegorov píše: *".... vše je založeno na přesném vyvážení kývajícího se hranolu který má na konci mističku, do které přitéká shora «čůrek» vody, kývne se, voda se vylije a hranol se narovná a vše se opakuje. Hlavní problémem při mé výrobě bylo právě vymyslet vhodné uložení, takže od klasických kuličkových ložisek přes různé valivé konstrukce jsem dospěl k ose z RADEKA, která má spodní břit a ten se kýve ve vybroušeném loži opět z RADEKA. (RADEKO - ocel, ze které se dělají soustružnické nože.)*
 
-!
+![Vodní hodiny doktora Jegorova na zahradě: kývavý hranol s mističkou a dvěma číselníky](/img/vodni/jegorov1.jpg)
 
 *Sochař Elmsteiner z Pieberschlagu to má dělané továrně, já jsem vše pytlíkoval v domácí dílně. Kyv viklanu v mém případě je 9.6 x za minutu. Takže jsem z nerezu 3 mm vybrousil kolo s 96 zuby, do kterých při každém kyvu zabere lopatička. Kolo se pak otočí za 10 minut. Po jedné otočce zabere páčkou za zoubek druhého kola, které má 72 zubů - no a toto kolo ukazuje 12 hodin.*
 

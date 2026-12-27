@@ -13,9 +13,11 @@ sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:11.773Z"
 tldr: 'Lázeňská dominanta od roku 1932 prošla v roce 2006 zásadní přestavbou — výměna stroje i grafické úpravy vyvolala kritickou diskusi o hranici mezi rekonstrukcí a náhradou památky.'
 ---
-!
+::photo{src="/img/ujete/podebrady1.jpg" alt="Květinové hodiny v Poděbradech na staré pohlednici, pohled z cesty v lázeňském parku"}
 
-![Poděbrady staré foto](/img/ujete/podebrady2.jpg)!
+![Poděbrady staré foto](/img/ujete/podebrady2.jpg)
+
+![Květinové hodiny v Poděbradech na staré pohlednici, pohled zepředu s chodci](/img/ujete/podebrady3.jpg)
 
 Květinové hodiny v parku lázní v Poděbradech jistě patřily mezi hodiny, které by měl znát každý. Náležely ke koloritu města. Od roku 1932 byly námětem mnoha pohlednic. Za dobu své existence se až do roku 2006 příliš neměnily. (Pohnutou a poněkud stěhovavou, historii měl pouze unikátní odbíjecí trpaslík.) Současnost je trochu jiná. V roce 2006 proběhla zásadní přestavba hodin. Stroj byl nahrazen novým, grafická úprava byla změněna.
 

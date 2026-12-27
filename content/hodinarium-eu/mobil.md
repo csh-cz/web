@@ -36,12 +36,4 @@ Nás zajímá hlavně poslední bod. Nabídka programů je značně široká a s
 - Nastavení hodinek (hodin...) pomocí časového zvukového signálu.
 - Svou pozici mimo určování souřadnic můžete určit jednoduše pomocí zadání místa na mapě světa.
 
-!
-
-!!
-
-!!
-
-!
-
-Z popisu i obrázků je zřejmé, že toho umí dost a dost.
+Z popisu je zřejmé, že toho umí dost a dost.

@@ -60,13 +60,13 @@ Půlové bití.
 
 ![nejběžnější „škoťáky" / šotské hodiny — stroje uspořádány vedle sebe, výška rámu 92 mm, půlové bití](/img/svarcvald/sw_d4.jpg)
 
-!
+::photo{src="/img/svarcvald/stroj_kyvadlo_za_deskou1.jpg" alt="Švarcvaldský stroj s kyvadlem za zadní deskou, jicí a bicí stroj uspořádané za sebou" class="img-standalone"}
 
 Hodiny se stroji uspořádanými za sebou, **s [kyvadlem](/slovnik/kyvadlo) umístěným za zadní deskou** oddělenou od stěny distančními sloupky. Uspořádání se používalo spíše u polodřevěných hodin a označovalo se jako **hodiny "štolové"**.
 
 Bicí stroj odbíjející jen v celou hodinu.
 
-!
+::photo{src="/img/svarcvald/stroj_kyvadlo_za_deskou2b.jpg" alt="Zadní deska „štolových“ hodin s kyvadlem a jedním dochovaným distančním sloupkem" class="img-standalone"}
 
 Na obrázku vpravo viditelný jen horní distanční sloupek, ostatní chybí. Pro zavěšení potřebují hodinu dlouhou skobu.
 
@@ -86,13 +86,15 @@ Možná KIENZLE, 30. léta 20. století ?
 Poměrně vzácné **pérové švarcvaldky se stroji stranově obrácenými.** Při pohledu od číselníku je jicí stroj vpravo, bicí vlevo.
 \>>>>>>>>
 
-Pérové stroje nejsou příliš časté. O to víc překvapí drobné variace v provedení. První padne do oka například potřeba různých natahovacích klíčků. Některé natahovací trny jsou 3 mm, jiné 4,5 mm. Všimněte si, že jicí stroj je uložen na pravé straně a má jedno vložené kolo navíc. Prohození strojů není příliš používané. U jiných pérových strojů je uspořádání, řekněme klasické. Pozoruhodné je i to, že osa pérovníku musela být zúžena, aby se vložené kolo vešlo. !
+Pérové stroje nejsou příliš časté. O to víc překvapí drobné variace v provedení. První padne do oka například potřeba různých natahovacích klíčků. Některé natahovací trny jsou 3 mm, jiné 4,5 mm. Všimněte si, že jicí stroj je uložen na pravé straně a má jedno vložené kolo navíc. Prohození strojů není příliš používané. U jiných pérových strojů je uspořádání, řekněme klasické. Pozoruhodné je i to, že osa pérovníku musela být zúžena, aby se vložené kolo vešlo.
+
+![Rovinné závěrkové kolo a seřiditelné upevnění vidlice kyvadla](/img/svarcvald/inovace.jpg)
 
 Kromě větších změn se i na švarcvaldkách občas objevily a zase zanikly drobnější inovace. Na obrázku je ukázáno rovinné závěrkové kolo. Toto kolo může být vyrobeno lisováním. Na stejném obrázku je také vidět inovace upevnění vidlice kyvadla. Poloha vidlice vůči kotvě lze snáze seřídit.
 
 Podobných rozdílů se najde na všech typech strojů mnohem víc. Liší se i bicí stroje. Používají se bicí stroje s bitím v celou hodinu i půlové bicí stroje. Palička může udeřit buď shora nebo zdola. Zdálo by se, že z hlediska dynamiky pohybu je výhodnější vést úder shora, protože síle úderu přispívá přitažlivost zemská. Přesto většina švarcvaldek používá úder zdola. Samozřejmě kromě strojů, které bijí do zvonku. Ty bijí ze strany. Zajímavé je i to, že oba pérové stroje se natahují stejným směre, kdežto závažové švarcvaldky mají závaží zavěšena na vnějších koncích řetízků. Bicí stroj se tedy točí v opačném směru. To zajisté vyvolává konstrukční úpravy jak ve spouštění stroje, tak v ovládání paličky.
 
-!
+![Hodiny Kienzle s mosazným strojem v dřevěné skříňce, pohled ze strany](/img/svarcvald/drevomosazne2.jpg)
 
 ![mosazný stroj](/img/svarcvald/drevomosazne1.jpg)Přechod z doby dřevěné do doby mosazné neprobíhal závratným tempem. Ve sbírce máme i hodiny Kienzle sice s mosazným strojem, ale v téměř tradičním dřevěném "domečku". I kolečka jsou v podstatě shodná. Kovová základová deska je vruty přišroubována k dřevěným sloupkům. I použití vrutů je u švarcvaldek věc celkem nevídaná. Základové desky jsou zajímavě tvarovány.
 
