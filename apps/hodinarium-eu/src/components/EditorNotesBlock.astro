@@ -1,59 +1,81 @@
 ---
-import { inlineMarkdown } from '../utils/tinyMarkdown';
 /**
- * Renderer pro frontmatter `editorNotes[]` field.
+ * Zástupný prvek pro frontmatter `editorNotes[]`.
  *
- * Použití:
- *   <EditorNotesBlock notes={entry.data.editorNotes} sourceFile={`content/.../${slug}.mdx`} />
+ * Texty poznámek se do veřejného HTML nevypisují. Po přihlášení editora
+ * (událost `csh:editor-mode` z Base.astro) je skript níže načte přímo ze
+ * zdrojového souboru přes /api/cms (za Cloudflare Access).
  *
- * - Notes jsou skryté CSS-em pro anonymní návštěvníky.
- * - Po loginu editora (Base.astro JS přidá `body[data-editor-mode]`)
- *   se odhalí.
- * - Resolve tlačítko: smaže konkrétní položku v editorNotes[] přes
- *   /api/cms commit. (TODO: JS handler resolveEditorNote v Base.astro
- *   musí umět aktualizovat YAML frontmatter pole, ne `<aside>` v body.
- *   Pro teď: editor smaže poznámku ručně v Sveltia formuláři.)
+ * Pozn.: zdrojové soubory jsou ve veřejném repozitáři, takže nejde
+ * o utajení — jen o to, aby poznámky nebyly součástí webu.
  */
-
-interface Note {
-  level: 'info' | 'warn' | 'todo';
-  title?: string;
-  text: string;
-  noteKey?: string;
-}
-
 interface Props {
-  notes?: Note[];
+  notes?: unknown[];
   sourceFile?: string;
 }
 
 const { notes, sourceFile } = Astro.props;
-const titleByLevel = { info: 'Editorská poznámka', warn: 'Pozor — nejistota', todo: 'TODO' };
-const iconByLevel = {
-  info: 'fa-pen-to-square',
-  warn: 'fa-triangle-exclamation',
-  todo: 'fa-square',
-} as const;
 ---
-{notes && notes.length > 0 && notes.map((n) => (
-  <aside class={`editor-note editor-note-${n.level || 'info'}`}
-         data-source-file={sourceFile}
-         data-note-key={n.noteKey}
-         data-editor-only
-         role="note"
-         aria-label={n.title || titleByLevel[n.level || 'info']}>
-    <header class="editor-note-head">
-      <span class="editor-note-icon" aria-hidden="true">
-        <i class={`fa-solid ${iconByLevel[n.level || 'info']}`} aria-hidden="true"></i>
-      </span>
-      <span class="editor-note-title">{n.title || titleByLevel[n.level || 'info']}</span>
-      <span class="editor-note-meta" aria-hidden="true">viditelné jen přihlášenému editorovi</span>
-    </header>
-    <div class="editor-note-body">
-      <p set:html={inlineMarkdown(n.text)} />
-      <button type="button" class="editor-note-resolve" data-action="resolve-editor-note">
-        <i class="fa-solid fa-check" aria-hidden="true"></i> Vyřízeno (smazat tuto poznámku z MDX)
-      </button>
-    </div>
-  </aside>
-))}
+{notes && notes.length > 0 && sourceFile && (
+  <div data-editor-notes data-source-file={sourceFile} hidden></div>
+)}
+
+<script>
+  import { inlineMarkdown } from '../utils/tinyMarkdown';
+
+  type Level = 'info' | 'warn' | 'todo';
+  interface Note { level?: Level; title?: string; text?: string; noteKey?: string }
+
+  const TITLES: Record<Level, string> = { info: 'Editorská poznámka', warn: 'Pozor — nejistota', todo: 'TODO' };
+  const ICONS: Record<Level, string> = { info: 'fa-pen-to-square', warn: 'fa-triangle-exclamation', todo: 'fa-square' };
+
+  function buildNote(n: Note, sourceFile: string): HTMLElement {
+    const level: Level = n.level && n.level in TITLES ? n.level : 'info';
+    const title = n.title || TITLES[level];
+    const aside = document.createElement('aside');
+    aside.className = `editor-note editor-note-${level}`;
+    aside.dataset.sourceFile = sourceFile;
+    if (n.noteKey) aside.dataset.noteKey = n.noteKey;
+    aside.dataset.editorOnly = '';
+    aside.setAttribute('role', 'note');
+    aside.setAttribute('aria-label', title);
+    aside.innerHTML = `
+      <header class="editor-note-head">
+        <span class="editor-note-icon" aria-hidden="true"><i class="fa-solid ${ICONS[level]}"></i></span>
+        <span class="editor-note-title"></span>
+        <span class="editor-note-meta" aria-hidden="true">viditelné jen přihlášenému editorovi</span>
+      </header>
+      <div class="editor-note-body">
+        <p></p>
+        <button type="button" class="editor-note-resolve" data-action="resolve-editor-note">
+          <i class="fa-solid fa-check" aria-hidden="true"></i> Vyřízeno (smazat tuto poznámku z MDX)
+        </button>
+      </div>`;
+    aside.querySelector('.editor-note-title')!.textContent = title;
+    aside.querySelector('.editor-note-body p')!.innerHTML = inlineMarkdown(n.text ?? '');
+    aside.querySelector('button')!.addEventListener('click', (window as any).__csh.resolveEditorNote);
+    return aside;
+  }
+
+  async function loadNotes(slot: HTMLElement) {
+    const file = slot.dataset.sourceFile!;
+    const repo = document.body.dataset.githubRepo;
+    try {
+      const r = await fetch(`/api/cms/api/v3/repos/${repo}/contents/${file}`, { credentials: 'include' });
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      const data = await r.json();
+      const bytes = Uint8Array.from(atob(data.content.replace(/\n/g, '')), (c) => c.charCodeAt(0));
+      const fm = new TextDecoder('utf-8').decode(bytes).match(/^---\n([\s\S]*?)\n---/);
+      const { parse } = await import('yaml');
+      const notes: Note[] = (fm && parse(fm[1])?.editorNotes) || [];
+      slot.replaceWith(...notes.map((n) => buildNote(n, file)));
+    } catch (err) {
+      console.warn('Redakční poznámky se nepodařilo načíst:', err);
+    }
+  }
+
+  const loadAll = () => document.querySelectorAll<HTMLElement>('[data-editor-notes]').forEach(loadNotes);
+  // Přihlášení se může ověřit dřív, než se tento modul spustí.
+  if (document.body.hasAttribute('data-editor-mode')) loadAll();
+  else document.addEventListener('csh:editor-mode', loadAll, { once: true });
+</script>

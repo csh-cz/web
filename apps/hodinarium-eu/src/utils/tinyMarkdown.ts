@@ -68,6 +68,8 @@ export function tinyMarkdown(
   // Italic *text* — po bold (aby se nezasáhly stars uvnitř bold)
   // Vyžaduje boundary před `*` (začátek řádku, mezera, nebo závorka)
   html = html.replace(/(^|[\s(])\*(?!\s)((?:(?!\n\s*\n)[^*])+)\*/g, '$1<em>$2</em>');
+  // Nadpis (## …) — v YAML poli jen jako tučný samostatný řádek
+  html = html.replace(/^#{2,4} +(.+)$/gm, '\n\n<strong>$1</strong>\n\n').trim();
   // Paragraphs (double newline → </p><p>)
   html = html
     .split(/\n\n+/)

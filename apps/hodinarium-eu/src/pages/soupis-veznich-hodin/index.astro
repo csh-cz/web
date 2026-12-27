@@ -4,6 +4,7 @@ import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '@csh/ui/components/Breadcrumbs.astro';
 import { getCollection } from 'astro:content';
 import { hodinari } from '../../data/hodinari';
+import { krokTyp } from '../../utils/soupis-filtry';
 import { cdnUrl } from '../../utils/cdnImage';
 
 const hodiny = await getCollection('soupis-veznich-hodin');
@@ -107,15 +108,8 @@ for (const h of hodiny) {
   const k = h.data.puvodniMisto.kraj;
   if (z) stateSet.add(z);
   if (z === 'CZ' && k) krajeSet.add(k);
-  if (h.data.krok) {
-    // Extract first word/keyword pro filtraci (Graham, Manhardt, Amant, kotvový, vřetenový, …)
-    const krokKey = h.data.krok
-      .replace(/[*]/g, '')
-      .split(/[\s,;()]/)[0]
-      .trim()
-      .toLowerCase();
-    if (krokKey.length >= 3) krokSet.add(krokKey);
-  }
+  const krok = krokTyp(h.data.krok);
+  if (krok) krokSet.add(krok);
   const y = typeof h.data.rok === 'number' ? h.data.rok : parseInt(String(h.data.rok), 10);
   if (!isNaN(y) && y > 1000 && y < 2100) {
     if (y < yearMin) yearMin = y;
@@ -132,12 +126,6 @@ const hodinariOpts: Array<[string, string]> = [...hodinariSet.entries()]
 const krajeOpts = [...krajeSet].sort((a, b) => a.localeCompare(b, 'cs'));
 const stateOpts = [...stateSet].sort();
 const krokOpts = [...krokSet].sort((a, b) => a.localeCompare(b, 'cs'));
-
-// Helper: krok pro filter (extract keyword)
-function krokKeyword(krok?: string): string {
-  if (!krok) return '';
-  return krok.replace(/[*]/g, '').split(/[\s,;()]/)[0].trim().toLowerCase();
-}
 
 // Helper: location string pro display + filter
 function placeMeta(p: { obec: string; cast?: string; kraj?: string; zeme?: string }): { display: string; filter: string } {
@@ -291,7 +279,7 @@ function placeMeta(p: { obec: string; cast?: string; kraj?: string; zeme?: strin
           const place = placeMeta(h.data.puvodniMisto);
           const yr = typeof h.data.rok === 'number' ? h.data.rok : parseInt(String(h.data.rok), 10);
           const yrSafe = !isNaN(yr) && yr > 1000 ? yr : '';
-          const krokKw = krokKeyword(h.data.krok);
+          const krokKw = krokTyp(h.data.krok);
           const hodinarKey = h.data.hodinar || (h.data.hodinarText ? `__text:${h.data.hodinarText}` : '');
           // Hero photo priority: stroj > budova > cifernik > historicke > first.
           // Stejná logika jako v hodinari/[slug].astro, drží se konzistence napříč
@@ -892,6 +880,7 @@ function placeMeta(p: { obec: string; cast?: string; kraj?: string; zeme?: strin
     .soupis-table .col-krok { display: none; }
   }
   @media (max-width: 600px) {
+    .soupis-table { display: block; overflow-x: auto; }
     .soupis-table .col-kraj { display: none; }
   }
   @media (max-width: 480px) {

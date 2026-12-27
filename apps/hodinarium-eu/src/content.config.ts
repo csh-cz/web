@@ -1,3 +1,4 @@
+import { normalizeKraj } from './utils/soupis-filtry';
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 import tagsWhitelist from './data/tags.json';
@@ -627,7 +628,7 @@ const soupisVeznichHodin = defineCollection({
       cast: z.string().optional(),                  // městská část / čtvrť
       budova: z.string().optional(),                // kostel sv. X / radnice / zámek / továrna ...
       okres: z.string().optional(),
-      kraj: z.string().optional(),
+      kraj: z.string().transform(normalizeKraj).optional(),
       zeme: z.string().default('CZ'),
     }),
 

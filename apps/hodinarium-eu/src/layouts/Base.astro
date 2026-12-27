@@ -150,6 +150,8 @@ function ogSlugFromPath(path: string): string {
   // /sbirka/karta/<slug> — karta detail (per-karta OG)
   if (p.startsWith('sbirka/karta/')) return p.slice('sbirka/karta/'.length);
   const segments = p.split('/');
+  // /sbirka/typ/<tag> — vlastní OG s prefixem, aby se nepletl s tagy/články
+  if (p.startsWith('sbirka/typ/')) return `typ-${segments[2]}`;
   // /<collection>/<slug> — detail page má per-page OG
   if (segments.length >= 2 && COLLECTIONS_WITH_PER_PAGE_OG.has(segments[0])) {
     return segments[segments.length - 1];
@@ -160,7 +162,7 @@ function ogSlugFromPath(path: string): string {
 }
 const slug = ogSlug ?? ogSlugFromPath(Astro.url.pathname);
 const ogImage = ogImageOverride
-  ? new URL(ogImageOverride, site).toString()
+  ? new URL(cdnUrl(ogImageOverride), site).toString()
   : new URL(`/og/${slug}.png`, site).toString();
 
 // hreflang alternate — /en je samostatná anglická stránka
@@ -196,7 +198,7 @@ const orgJsonLd = isHome ? {
 } : null;
 ---
 <!DOCTYPE html>
-<html lang="cs" dir="ltr">
+<html lang={isEn ? 'en' : 'cs'} dir="ltr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -342,7 +344,7 @@ const orgJsonLd = isHome ? {
       <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={`{"token": "${cfAnalyticsToken}"}`}></script>
     )}
   </head>
-  <body class="min-h-screen flex flex-col antialiased" data-cms-edit-url={cmsEditUrl ?? null}>
+  <body class="min-h-screen flex flex-col antialiased" data-cms-edit-url={cmsEditUrl ?? null} data-github-repo={githubRepo}>
     <a href="#hlavni-obsah" class="skip-link">Přeskočit na obsah</a>
 
     <header class="site-header sticky top-0 z-20" role="banner">
@@ -712,10 +714,9 @@ const orgJsonLd = isHome ? {
           // Editor-mode flag — CSS odhalí .editor-note a [data-editor-only]
           document.body.setAttribute('data-editor-mode', 'true');
 
-          // Připoj resolve handler na "✓ Vyřízeno" buttony
-          document.querySelectorAll('[data-action="resolve-editor-note"]').forEach((btn) => {
-            btn.addEventListener('click', window.__csh.resolveEditorNote);
-          });
+          // Poznámky nejsou v HTML — EditorNotesBlock je po této události
+          // načte ze zdrojového souboru přes /api/cms.
+          document.dispatchEvent(new CustomEvent('csh:editor-mode'));
 
           // Redakční přehled link — vedle avataru, šipka ↻
           const redakceSlot = document.getElementById('admin-redakce-slot');
