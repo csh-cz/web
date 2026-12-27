@@ -1,19 +1,5 @@
 [
   {
-    "slug": "co-pisi-jini",
-    "title": "",
-    "category": "zajimavosti",
-    "thumbnail": null,
-    "excerpt": "O hodinách lze psát různě. Parafrázujeme-li známou větu ze hry \"Jak se chodí za holkama\", můžeme tvrdit, že o hodinách se píše dobře (když je čas) i špatně (když je nečas). Hodiny jsou zajímavé po technické i umělecké…",
-    "year": null,
-    "lastModified": "2016-07-02T20:07:00.000Z",
-    "imageCount": 0,
-    "wordCount": 509,
-    "tags": [
-      "popularizace"
-    ]
-  },
-  {
     "slug": "mobil",
     "title": "\"Hodinky\" v mobilu",
     "category": "projekty",
@@ -119,7 +105,7 @@
     "year": null,
     "lastModified": "2024-12-29T22:31:00.000Z",
     "imageCount": 2,
-    "wordCount": 1015,
+    "wordCount": 1014,
     "tags": [
       "gps-rizeno",
       "krystal",
@@ -229,7 +215,7 @@
     "year": null,
     "lastModified": "2025-02-09T10:19:00.000Z",
     "imageCount": 5,
-    "wordCount": 938,
+    "wordCount": 937,
     "tags": [
       "atomove",
       "kapesni",
@@ -626,7 +612,7 @@
     "year": null,
     "lastModified": "2017-04-26T13:39:00.000Z",
     "imageCount": 0,
-    "wordCount": 341,
+    "wordCount": 340,
     "tags": [
       "jednotny-cas",
       "elektromagneticke",
@@ -643,7 +629,7 @@
     "year": 1907,
     "lastModified": "2020-11-28T21:01:00.000Z",
     "imageCount": 5,
-    "wordCount": 1137,
+    "wordCount": 1136,
     "tags": [
       "popularizace"
     ]
@@ -678,6 +664,20 @@
     "tags": [
       "hlavni-sal",
       "funkcni"
+    ]
+  },
+  {
+    "slug": "co-pisi-jini",
+    "title": "Co píší jiní",
+    "category": "zajimavosti",
+    "thumbnail": null,
+    "excerpt": "O hodinách lze psát různě. Parafrázujeme-li známou větu ze hry \"Jak se chodí za holkama\", můžeme tvrdit, že o hodinách se píše dobře (když je čas) i špatně (když je nečas). Hodiny jsou zajímavé po technické i umělecké…",
+    "year": null,
+    "lastModified": "2016-07-02T20:07:00.000Z",
+    "imageCount": 0,
+    "wordCount": 494,
+    "tags": [
+      "popularizace"
     ]
   },
   {
@@ -1114,7 +1114,7 @@
     "year": 1925,
     "lastModified": "2017-04-25T18:02:00.000Z",
     "imageCount": 0,
-    "wordCount": 233
+    "wordCount": 238
   },
   {
     "slug": "inv-P413-dpj57",
@@ -1531,6 +1531,22 @@
     ]
   },
   {
+    "slug": "generator-60hz",
+    "title": "Generátor 115 V / 60 Hz s ESP-01 pro americké hodiny",
+    "category": "projekty",
+    "thumbnail": "/img/60hz/jefferson.jpg",
+    "excerpt": "Stává se, že potřebujeme připojit americké hodiny se synchronním motorem, které vyžadují 110 V a frekvenci 60 Hz (jako například hodiny Jefferson clock na obrázku). Rozdílné napětí 230/115 V snadno vyřeší transformáto…",
+    "year": null,
+    "lastModified": null,
+    "imageCount": 4,
+    "wordCount": 1806,
+    "tags": [
+      "synchronni",
+      "elektricke",
+      "diy"
+    ]
+  },
+  {
     "slug": "inv-A75-heliochronometr",
     "title": "Heliochronometr",
     "category": "sbirka",
@@ -1628,7 +1644,7 @@
     "year": null,
     "lastModified": "2026-03-16T16:42:00.000Z",
     "imageCount": 6,
-    "wordCount": 2342,
+    "wordCount": 2339,
     "tags": [
       "jednotny-cas",
       "ntp-rizeno",
@@ -1644,7 +1660,7 @@
     "year": null,
     "lastModified": "2025-10-05T10:30:00.000Z",
     "imageCount": 5,
-    "wordCount": 1010,
+    "wordCount": 1001,
     "tags": [
       "jednotny-cas",
       "ntp-rizeno",
@@ -1753,11 +1769,11 @@
     "category": "sbirka",
     "podsekce": "karta",
     "thumbnail": "/img/vezni/041a-j-achrer.jpg",
-    "excerpt": "Autorem hodin je hodinář a řezbář Josef Achrer (\\1927 - +1988). Hodiny byly zhotoveny v roce 1985 pro restauraci ČD v rámci rekonstrukce nádraží v pražských Holešovicích. V roce 2015 byly zakoupeny soukromým sběratele…",
+    "excerpt": "Autorem hodin je hodinář a řezbář Josef Achrer (1927–1988). Hodiny byly zhotoveny v roce 1985 pro restauraci ČD v rámci rekonstrukce nádraží v pražských Holešovicích. V roce 2015 byly zakoupeny soukromým sběratelem a …",
     "year": 1985,
     "lastModified": null,
     "imageCount": 1,
-    "wordCount": 147,
+    "wordCount": 145,
     "vyrobce": "Josef Achrer",
     "tags": [
       "hlavni-sal",
@@ -2661,7 +2677,7 @@
     "year": null,
     "lastModified": "2023-03-20T10:16:00.000Z",
     "imageCount": 7,
-    "wordCount": 1664,
+    "wordCount": 1663,
     "tags": [
       "jednotny-cas",
       "ntp-rizeno",
@@ -2925,7 +2941,7 @@
     "year": null,
     "lastModified": "2025-12-08T20:44:00.000Z",
     "imageCount": 4,
-    "wordCount": 942,
+    "wordCount": 935,
     "tags": [
       "synchronni",
       "jednotny-cas",
@@ -4814,7 +4830,7 @@
     "year": null,
     "lastModified": "2017-04-26T14:12:00.000Z",
     "imageCount": 7,
-    "wordCount": 716,
+    "wordCount": 715,
     "tags": [
       "kyvadlo"
     ]
@@ -5334,7 +5350,7 @@
     "year": null,
     "lastModified": "2025-04-29T11:00:00.000Z",
     "imageCount": 2,
-    "wordCount": 753,
+    "wordCount": 745,
     "tags": [
       "atomove",
       "rubidium",
@@ -5690,7 +5706,7 @@
     "year": null,
     "lastModified": "2025-04-03T16:47:00.000Z",
     "imageCount": 5,
-    "wordCount": 1406
+    "wordCount": 1384
   },
   {
     "slug": "ruzne",
@@ -5844,7 +5860,7 @@
     "year": null,
     "lastModified": "2017-04-26T16:08:00.000Z",
     "imageCount": 0,
-    "wordCount": 126
+    "wordCount": 117
   },
   {
     "slug": "inv-A190-sekvencni-hodiny",
@@ -8386,7 +8402,7 @@
     "year": null,
     "lastModified": "2017-04-26T16:12:00.000Z",
     "imageCount": 0,
-    "wordCount": 402,
+    "wordCount": 393,
     "tags": [
       "digi",
       "ntp-rizeno",

@@ -14,7 +14,7 @@ Tato stránka obsahuje pokus o chronologické sestavení hlavních změn na webu
 
 Stará stránka je zde.
 
-- 8\. 4. 2026 [Generátor napětí 110 V 60 Hz pro americké hodiny](https://hodinarium.eu/60Hz.php)
+- 8\. 4. 2026 [Generátor napětí 110 V 60 Hz pro americké hodiny](https://hodinarium-eu.pages.dev/projekty/generator-60hz)
 - 20.11. 2025 NTP server v Hodináriu
 - 12.11. 2025 [Timometer – historické americké časové razítko po roce 1903](https://hodinarium-eu.pages.dev/projekty/timometer)
 - 11.10. 2025 [Monitor expozice v Hodináriu](https://hodinarium.eu/hmonitor.php) (Chráněno heslem)
