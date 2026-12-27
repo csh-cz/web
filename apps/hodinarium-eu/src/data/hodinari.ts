@@ -12,7 +12,8 @@
  *   - aliasy: varianty pro fulltextové hledání ve článcích
  *   - relatedSlugs: slugy článků, kde je hodinář zmíněn nebo jím vyrobený stroj
  *   - obdobi: životní data nebo doba aktivity ("1869–1955" / "akt. ~1880–1920")
- *   - shrnuti: 1–3 věty pro stub stránku
+ *   - shrnuti: záloha pro hodináře bez medailonu. Na webu platí `shrnuti`
+ *     z content/hodinari/<slug>.mdx, které se upravuje v administraci.
  */
 export type HodinarTyp = 'osoba' | 'firma';
 

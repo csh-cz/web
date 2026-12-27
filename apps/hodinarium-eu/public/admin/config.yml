@@ -496,7 +496,7 @@ collections:
         widget: list
         required: false
         field: { name: alias, label: 'Alias', widget: string }
-      - { name: shrnuti, label: 'Shrnutí (1–3 věty)', widget: text, required: true, hint: 'Plain text — markdown linky se nerenderují, jen text.' }
+      - { name: shrnuti, label: 'Shrnutí (1–3 věty)', widget: text, required: true, hint: 'Zobrazí se v úvodu medailonu, v seznamu hodinářů a ve vyhledávačích.' }
       - { name: portret, label: 'Portrét (cesta)', widget: image, required: false }
       - { name: portretCredit, label: 'Atribuce portrétu', widget: string, required: false, hint: 'Autor + licence (např. „Wikimedia, CC BY-SA 3.0")' }
       - { name: portretSource, label: 'Zdroj portrétu (URL)', widget: string, required: false }
