@@ -37,7 +37,7 @@ Dalším možným principem atomových hodin je tzv. atomová fontána, která v
 - [NASA spustila svůj nový prototyp vesmírných atomových hodin DSAC](https://www.svethardware.cz/nasa-spustila-svuj-novy-prototyp-vesmirnych-atomovych-hodin-dsac/50043) — Svět hardware. [cit. 2026-04-28]
 - Deep Space Atomic Clock (DSAC) - atomové hodiny založené na jodových iontech.
 - [O přesnosti atomových hodin](http://fyzika.jreichl.com/main.article/view/1633-atomove-hodiny) — fyzika.jreichl.com. [cit. 2026-04-28]
-- [A History of the Rubidium Frequency Standard](https://hodinarium.eu/download/A%20History%20of%20the%20Rubidium%20Frequency%20Standard.pdf)
+- [A History of the Rubidium Frequency Standard](/download/elektrika/riley-history-of-rubidium-frequency-standard-2019.pdf) — W. J. Riley, 2019
 - [Jaderné hodiny s vyšší frekvencí](https://theconversation.com/why-timekeeping-is-now-on-the-verge-of-a-giant-leap-forward-in-accuracy-238744) — The Conversation. [cit. 2026-04-28]
 
 ## Atomové hodinky
