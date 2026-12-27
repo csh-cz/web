@@ -695,6 +695,36 @@
       }
     }
 
+    // 1.3. Velký obrázek vložený v odstavci s textem → vlastní odstavec.
+    // Jinak se řádek před ním roztáhne do bloku (není poslední v odstavci).
+    // Po dokončené větě se odstavec rozdělí, uprostřed věty jde obrázek až za něj.
+    for (const img of article.querySelectorAll(
+      'img.img-hero, img.img-large, img.img-full, img.img-standalone'
+    )) {
+      const p = img.closest('p');
+      if (!p || !article.contains(p) || p.querySelector('picture + picture')) continue;
+      let uzel = img;
+      while (uzel.parentElement !== p) uzel = uzel.parentElement;
+      // Obal s vlastním textem (např. tučný úsek) nevytrhávat
+      if (uzel.textContent.trim() !== '') continue;
+      const pred = document.createRange();
+      pred.setStart(p, 0);
+      pred.setEndBefore(uzel);
+      const textPred = pred.toString().trim();
+      if (!textPred) continue;
+      const po = document.createRange();
+      po.setStartAfter(uzel);
+      po.setEnd(p, p.childNodes.length);
+      const blok = document.createElement('p');
+      if (/[.!?…:][)"'“”»]*$/.test(textPred) && po.toString().trim() !== '') {
+        const zbytek = document.createElement('p');
+        zbytek.append(po.extractContents());
+        p.after(zbytek);
+      }
+      blok.append(uzel);
+      p.after(blok);
+    }
+
     // 1.4. Karta sbírky — pokud je první v prose-content, přesunout hned za hero
     {
       const karta = article.querySelector(':scope > .karta-sbirky');

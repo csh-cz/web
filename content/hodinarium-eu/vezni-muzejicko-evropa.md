@@ -71,9 +71,9 @@ Několik podobných "malých" projektů najdeme i u sousedů v Německu či Rako
 Toto muzeum mělo ještě nedávno velice působivou internetovou prezentaci včetně virtuální procházky po expozici. V roce 2006 vypukl v kostele požár a muzeum bylo uzavřeno. Muzeum však snad dále existuje, jen asi nemá vlastní prezentaci.
 Nalezené odkazy:
 
-[www.mojeurlopy.pl/gdansk/atrakcje-turystyczne/1906](https://web.archive.org/web/20180927230843/http://www.mojeurlopy.pl/gdansk/atrakcje-turystyczne/1906)
-[trojmiasto.tv/Muzeum-Zegarow-Wiezowych-5893.html](https://trojmiasto.tv/Muzeum-Zegarow-Wiezowych-5893.html)
-[pl.wikipedia.org/wiki/Muzeum\_Zegar%C3%B3w\_Wie%C5%BCowych](https://pl.wikipedia.org/wiki/Muzeum_Zegar%C3%B3w_Wie%C5%BCowych)
+- [www.mojeurlopy.pl/gdansk/atrakcje-turystyczne/1906](https://web.archive.org/web/20180927230843/http://www.mojeurlopy.pl/gdansk/atrakcje-turystyczne/1906)
+- [Muzeum Zegarów Wieżowych – trojmiasto.tv](https://trojmiasto.tv/Muzeum-Zegarow-Wiezowych-5893.html)
+- [Muzeum Zegarów Wieżowych – polská Wikipedie](https://pl.wikipedia.org/wiki/Muzeum_Zegar%C3%B3w_Wie%C5%BCowych)
 
 Muzeum sídlí ve věži kostela sv. Kateřiny. Jedná se o pobočku Historického muzea v Gdaňsku a uvádí se, že je to jediné specializované muzeum v Polsku. Vystavují se zde exponáty dokládající vývoj mechanických i elektrických věžních hodin. Ve věži se nachází i zvonkohra s 50 zvonky o celkové hmotnosti skoro 3 tuny. Inspirací by mělo být i to, že měly propagační materiály také v angličtině.
 

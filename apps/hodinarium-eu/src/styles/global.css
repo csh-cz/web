@@ -496,6 +496,13 @@ summary::-webkit-details-marker { display: none; }
   text-justify: inter-word;
 }
 
+/* Úzký sloupec na mobilu: zarovnání do bloku dělá mezi slovy díry. */
+@media (max-width: 600px) {
+  .prose-content p {
+    text-align: left;
+  }
+}
+
 /* První odstavec po H1 — větší, časopisecký lead */
 .prose-content > p:first-of-type {
   font-size: 1.2em;
