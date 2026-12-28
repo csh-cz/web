@@ -47,7 +47,7 @@ export default defineConfig({
       // Musí být PŘED remarkCshDirectives, který tyto direktivy mapuje na komponenty.
       remarkDirective,
       // imageSizes → ::photo v .md emituje multi-width srcset (A.34).
-      [remarkCshDirectives, { imageSizes }],
+      [remarkCshDirectives, { imageSizes, imageHashes }],
       // remark-math: `$inline$` a `$$display$$` LaTeX matematické výrazy
       remarkMath,
     ],
@@ -77,7 +77,7 @@ export default defineConfig({
     // remark-directive) se musí inicializovat v MDX parseru SPECIFICKY,
     // aby `::name{...}` syntax fungovala v .mdx souborech.
     mdx({
-      remarkPlugins: [remarkDirective, [remarkCshDirectives, { imageSizes }], remarkMath],
+      remarkPlugins: [remarkDirective, [remarkCshDirectives, { imageSizes, imageHashes }], remarkMath],
       // rehype-deadlink musí být explicitně i tady — mdx() nepřebírá markdown
       // rehypePlugins spolehlivě, takže bez tohoto by .mdx body odkazy
       // (hodinaři medailony, tabor…) nedostaly ⚠ marker. Stejné options.

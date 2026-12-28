@@ -74,14 +74,17 @@ const SRCSET_BREAKPOINTS = [480, 1024, 1920];
 const SRCSET_MIN_SOURCE_WIDTH = 1024;
 const SRCSET_SIZES = '(max-width: 768px) 100vw, 760px';
 
-/** srcset string pro daný formát; width descriptors jen pro dost velký zdroj. */
-function srcsetFor(variantBase, fmt, w) {
-  if (!w || w < SRCSET_MIN_SOURCE_WIDTH) return `${variantBase}.${fmt}`;
+/**
+ * srcset string pro daný formát; width descriptors jen pro dost velký zdroj.
+ * `cb` = cache-bust query (`?v=hash`) nebo '' — viz Photo.astro a rehype-picture.
+ */
+function srcsetFor(variantBase, fmt, w, cb = '') {
+  if (!w || w < SRCSET_MIN_SOURCE_WIDTH) return `${variantBase}.${fmt}${cb}`;
   const parts = [];
   for (const bp of SRCSET_BREAKPOINTS) {
-    if (bp < w) parts.push(`${variantBase}-${bp}w.${fmt} ${bp}w`);
+    if (bp < w) parts.push(`${variantBase}-${bp}w.${fmt}${cb} ${bp}w`);
   }
-  if (w <= 1920) parts.push(`${variantBase}.${fmt} ${w}w`);
+  if (w <= 1920) parts.push(`${variantBase}.${fmt}${cb} ${w}w`);
   return parts.join(', ');
 }
 
@@ -107,9 +110,10 @@ function esc(s) {
  * Credit (TASL) z explicitních atributů; XMP fallback tu nemáme (originály
  * po A.26 nejsou lokálně) — `.md` karty stejně uvádějí `author` přímo.
  */
-function photoHtml(p, imageSizes = {}) {
+function photoHtml(p, imageSizes = {}, imageHashes = {}) {
   const src = p.src || '';
-  const cdnSrc = src.startsWith('/img/') ? CDN_BASE + src : src;
+  const cb = imageHashes[src] ? `?v=${imageHashes[src]}` : '';
+  const cdnSrc = src.startsWith('/img/') ? CDN_BASE + src + cb : src;
   const isRaster = src.startsWith('/img/') && RASTER_RE.test(src);
   const variantBase = isRaster ? CDN_BASE + src.replace(RASTER_RE, '') : '';
   const imgClass = p.class ? ` class="${esc(p.class)}"` : '';
@@ -121,8 +125,8 @@ function photoHtml(p, imageSizes = {}) {
   const sizesAttr = w >= SRCSET_MIN_SOURCE_WIDTH ? ` sizes="${SRCSET_SIZES}"` : '';
   const media = isRaster
     ? `<picture>` +
-      `<source type="image/avif" srcset="${esc(srcsetFor(variantBase, 'avif', w))}"${sizesAttr}>` +
-      `<source type="image/webp" srcset="${esc(srcsetFor(variantBase, 'webp', w))}"${sizesAttr}>` +
+      `<source type="image/avif" srcset="${esc(srcsetFor(variantBase, 'avif', w, cb))}"${sizesAttr}>` +
+      `<source type="image/webp" srcset="${esc(srcsetFor(variantBase, 'webp', w, cb))}"${sizesAttr}>` +
       imgTag +
       `</picture>`
     : imgTag;
@@ -274,6 +278,7 @@ function reconstructText(node) {
 
 export default function remarkCshDirectives(opts = {}) {
   const imageSizes = opts.imageSizes ?? {};
+  const imageHashes = opts.imageHashes ?? {};
   return (tree, file) => {
     // `.md` (na rozdíl od `.mdx`) nejde přes MDX kompilátor → `mdxJsxFlowElement`
     // uzly se zahodí. Pro `::photo` v `.md` emitujeme proto raw HTML (photoHtml).
@@ -312,7 +317,7 @@ export default function remarkCshDirectives(opts = {}) {
       // v non-MDX pipeline zahodila). Ostatní direktivy jsou jen v `.mdx`.
       if (isMd && node.name === 'photo') {
         if (parent && typeof index === 'number') {
-          parent.children[index] = { type: 'html', value: photoHtml(props, imageSizes) };
+          parent.children[index] = { type: 'html', value: photoHtml(props, imageSizes, imageHashes) };
         }
         return;
       }
