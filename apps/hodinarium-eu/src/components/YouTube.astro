@@ -44,6 +44,7 @@ const watchUrl = start
   class={`yt-embed yt-align-${align}`}
   style={`aspect-ratio: ${ratio};`}
   data-yt-id={id}
+  data-skladba
   data-yt-start={start}
   role="button"
   tabindex="0"
@@ -87,6 +88,8 @@ const watchUrl = start
   }
   .yt-align-left,
   .yt-align-right {
+    /* Obsah je absolutní, bez šířky by plovoucí blok měl nulovou šířku. */
+    width: 100%;
     max-width: 360px;
     margin: 0.5rem 0 1rem;
   }
@@ -94,6 +97,7 @@ const watchUrl = start
   .yt-align-right { float: right; margin-left: 1.5rem; }
   .yt-align-inline {
     display: inline-block;
+    width: 100%;
     max-width: 360px;
     vertical-align: middle;
   }
@@ -145,7 +149,7 @@ const watchUrl = start
     margin: 0;
     padding: 0.6rem 0.8rem;
     background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
-    color: var(--color-text);
+    color: #fff !important; /* článek by jinak vrátil tmavý text */
     font-size: 0.9rem;
     line-height: 1.3;
     pointer-events: none;

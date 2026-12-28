@@ -669,7 +669,10 @@
     };
 
     // 0. První obrázek → automaticky img-hero (pokud nemá manuální override)
-    const allImgs = Array.from(article.querySelectorAll('img'));
+    // Obrázky uvnitř skládaných komponent ([data-skladba]: ciferník s ručičkami,
+    // náhled videa) mají vlastní rozložení; obtékání by je posunulo.
+    const allImgs = Array.from(article.querySelectorAll('img'))
+      .filter((img) => !img.closest('[data-skladba]'));
     if (allImgs.length > 0) {
       const first = allImgs[0];
       const hasManual = ['img-hero', 'img-full', 'img-standalone', 'img-skip-hero']

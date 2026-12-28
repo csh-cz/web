@@ -515,6 +515,12 @@ summary::-webkit-details-marker { display: none; }
   border: 1px solid color-mix(in srgb, var(--color-brass) 15%, transparent);
 }
 
+/* Skládané komponenty (ciferník + ručičky) si obrázky umisťují samy. */
+.prose-content [data-skladba] img {
+  margin: 0;
+  border: 0;
+}
+
 /* `<object type="image/svg+xml">` (SMIL animované SVG v /kroky/) potřebuje
    explicit aspect-ratio + max-width pro správný responsive resize.
    `<img>` má auto-aspect z viewBox, `<object>` ne — záleží na intrinsic

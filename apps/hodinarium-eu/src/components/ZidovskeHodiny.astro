@@ -24,7 +24,7 @@
 import { cdnUrl } from '../utils/cdnImage';
 ---
 <figure class="zidovske-hodiny" aria-label="Živý ciferník Židovské radnice">
-  <div class="zidovske-hodiny-canvas">
+  <div class="zidovske-hodiny-canvas" data-skladba>
     <img class="zidovske-podklad" src={cdnUrl("/img/zidovske/clock/podklad.jpg")} alt="Hebrejský ciferník Židovské radnice" width="500" height="362" loading="lazy" decoding="async" />
     <span class="zidovske-attribution"><strong>www.muzeumhodin.info</strong></span>
     <time class="zidovske-cas" data-clock-time>00:00</time>
@@ -63,7 +63,7 @@ import { cdnUrl } from '../utils/cdnImage';
     top: 79%;
     left: 50%;
     transform: translateX(-50%);
-    color: var(--color-text);
+    color: #fff;
     font-family: var(--font-serif);
     font-size: 0.9rem;
     font-weight: 600;
@@ -78,8 +78,8 @@ import { cdnUrl } from '../utils/cdnImage';
     font-family: ui-monospace, "SF Mono", Menlo, monospace;
     font-size: 1.6rem;
     font-weight: 700;
-    color: var(--color-text);
-    background: rgba(0, 0, 0, 0.55);
+    color: #fff;
+    background: rgba(0, 0, 0, 0.7);
     padding: 0.1em 0.4em;
     border-radius: 2px;
     pointer-events: none;

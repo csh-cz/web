@@ -12,7 +12,7 @@
 import { cdnUrl } from '../utils/cdnImage';
 ---
 <figure class="tabor-orloj" aria-label="Animace táborského orloje — jednoručičkové 24h hodiny">
-  <div class="tabor-orloj-canvas">
+  <div class="tabor-orloj-canvas" data-skladba>
     <img class="tabor-podklad"
          src={cdnUrl("/img/tabor/clock/podklad.jpg")}
          alt="24-hodinový ciferník táborského orloje s číslicí 24 nahoře"
@@ -66,14 +66,14 @@ import { cdnUrl } from '../utils/cdnImage';
 
   .tabor-rafie {
     position: absolute;
-    /* Kotva v ose ciferníku (~50% × ~38% canvasu, viz tab.php top:39px left:165px,
-       canvas 350×262 → 165/350=47%, 39/262=15%; transform-origin 50% 0% s top-center
-       znamená kotva nad ručičkou, takže umístíme tak aby horní střed byl ve středu ciferníku) */
-    top: 14%;
-    left: calc(50% - 10.5px);
-    width: 21px;
-    height: 172px;
-    transform-origin: 50% 0%;
+    /* Podle původního tab.php: top 39px, left 165px na ploše 350×262. Střed
+       obrázku leží na ose číselníku, ručička se proto otáčí kolem středu. */
+    top: 14.9%;
+    left: 47%;
+    width: 6%; /* 21 / 350 */
+    height: auto;
+    aspect-ratio: 21 / 172;
+    transform-origin: 50% 50%;
     transition: transform 200ms ease-out;
     pointer-events: none;
   }

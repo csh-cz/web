@@ -89,7 +89,8 @@ const kartaJsonLd = {
   inLanguage: 'cs',
   description: `Evidenční karta sbírkového předmětu — inv. č. ${k?.inventarniCislo ?? '?'}`,
   ...(k?.inventarniCislo && { identifier: k.inventarniCislo }),
-  ...(k?.datace && { dateCreated: k.datace }),
+  // dateCreated smí být jen skutečné datum; slovní datace patří do temporal
+  ...(k?.datace && (/^\d{4}$/.test(k.datace) ? { dateCreated: k.datace } : { temporal: k.datace })),
   ...(k?.vyrobce && {
     creator: { '@type': 'Person', name: k.vyrobce },
   }),

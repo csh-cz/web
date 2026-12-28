@@ -52,7 +52,7 @@ const { device, title = 'Monitor NTP impulzeru' } = Astro.props;
     color: var(--color-brass-bright);
   }
   .ntp-status { margin: 0; font-size: 0.85rem; color: var(--color-text-muted); }
-  .ntp-status[data-state='ok'] { color: var(--color-verdigris, #6aa78a); }
+  .ntp-status[data-state='ok'] { color: color-mix(in srgb, var(--color-verdigris, #6aa78a) 70%, var(--color-text)); }
   .ntp-status[data-state='stale'],
   .ntp-status[data-state='error'] { color: var(--color-copper); }
   dl { margin: 0.75rem 0 0; }
