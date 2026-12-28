@@ -34,7 +34,7 @@ const { cmsEditUrl } = Astro.props as Props;
 <div class="fab-stack" aria-label="Editorské nástroje">
   <button
     id="report-issue-trigger"
-    class="fab fab--secondary"
+    class="fab-btn fab-btn--secondary"
     type="button"
     aria-label="Nahlásit problém na této stránce"
     title="Nahlásit problém na této stránce (jen pro editory)"
@@ -46,7 +46,7 @@ const { cmsEditUrl } = Astro.props as Props;
     <a
       href={cmsEditUrl}
       id="cms-edit-fab"
-      class="fab fab--primary cms-edit-fab"
+      class="fab-btn fab-btn--primary cms-edit-fab"
       aria-label="Upravit tuto stránku v CMS"
       title="Upravit tuto stránku v CMS"
     >
@@ -123,7 +123,7 @@ const { cmsEditUrl } = Astro.props as Props;
 </dialog>
 
 <style>
-  /* FAB styly žijí v global.css (.fab, .fab--primary, .fab--secondary,
+  /* FAB styly žijí v global.css (.fab-btn, .fab-btn--primary, .fab-btn--secondary,
      .fab-stack) — tahle komponenta jen používá utility classes. */
 
   dialog#report-issue-modal {

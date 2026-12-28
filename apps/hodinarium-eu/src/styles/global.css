@@ -209,7 +209,7 @@ summary:focus-visible,
    spoléhaly na browser default outline (v dark theme často neviditelný).
    Konkrétní komponenty bez focus stylu: .search-mode-tab, .report-form-close,
    .report-form-cancel, .report-form-submit, .nav-search-btn, .editor-note-resolve,
-   .fab. */
+   .fab-btn. */
 
 /* `.link-bare` — kompaktní list links bez full border-bottom, ale stále
    s non-color signal (subtle dotted underline) pro WCAG 1.4.1 Use of Color.
@@ -1185,14 +1185,17 @@ body[data-editor-mode] [data-editor-only] {
  * containeru (pravý dolní roh). Každý FAB sám už nemá positioning —
  * stack drží layout, FABs jsou inline-flex pills.
  *
+ * Třída se nesmí jmenovat jen `fab`: tu má Font Awesome pro ikony značek
+ * a tlačítku by vnutila jejich písmo.
+ *
  * Variants:
- *   .fab--primary    — brass pill (default — Upravit v CMS)
- *   .fab--secondary  — outlined kontrast (Nahlásit problém)
+ *   .fab-btn--primary    — brass pill (default — Upravit v CMS)
+ *   .fab-btn--secondary  — outlined kontrast (Nahlásit problém)
  *
  * Použití (HTML):
  *   <div class="fab-stack">
- *     <a class="fab fab--primary"><i class="fa-solid fa-pen"></i><span>Upravit</span></a>
- *     <button class="fab fab--secondary"><i class="fa-solid fa-bug"></i><span>Nahlásit</span></button>
+ *     <a class="fab-btn fab-btn--primary"><i class="fa-solid fa-pen"></i><span>Upravit</span></a>
+ *     <button class="fab-btn fab-btn--secondary"><i class="fa-solid fa-bug"></i><span>Nahlásit</span></button>
  *   </div>
  *
  * Stack je hidden default (anon návštěvníci ho nevidí). Hydrate JS
@@ -1211,15 +1214,17 @@ body[data-editor-mode] [data-editor-only] {
 body[data-editor-mode] .fab-stack {
   display: flex;
 }
-.fab {
+.fab-btn {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
   padding: 0.6rem 1rem;
   border-radius: 2rem;
-  font-family: var(--font-serif);
-  font-size: 0.9rem;
-  font-weight: 500;
+  /* Ovládací prvek redakce, ne text webu → systémové bezpatkové písmo. */
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.25;
   text-decoration: none !important;
   border-bottom: none !important;
   cursor: pointer;
@@ -1228,30 +1233,30 @@ body[data-editor-mode] .fab-stack {
   transition: all 200ms ease;
   white-space: nowrap;
 }
-.fab:hover {
+.fab-btn:hover {
   opacity: 1;
   transform: translateY(-2px);
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
 }
-.fab i,
-.fab svg {
+.fab-btn i,
+.fab-btn svg {
   flex-shrink: 0;
   font-size: 1rem;
 }
-.fab--primary {
+.fab-btn--primary {
   background: var(--color-brass);
   color: var(--color-bg);
   border: 1px solid var(--color-brass-bright);
 }
-.fab--primary:hover {
+.fab-btn--primary:hover {
   background: var(--color-brass-bright);
 }
-.fab--secondary {
+.fab-btn--secondary {
   background: var(--color-bg-elevated);
   color: var(--color-brass-bright);
   border: 1px solid color-mix(in srgb, var(--color-brass) 45%, transparent);
 }
-.fab--secondary:hover {
+.fab-btn--secondary:hover {
   background: color-mix(in srgb, var(--color-bg-elevated) 70%, var(--color-brass));
   border-color: var(--color-brass);
 }
@@ -1259,7 +1264,7 @@ body[data-editor-mode] .fab-stack {
 /* Legacy alias — aby existující JS kód s `cms-edit-fab` class jméno
    stále fungoval (Base.astro inline script). */
 .cms-edit-fab {
-  /* Visual = .fab.fab--primary; class jen mark-and-style alias. */
+  /* Visual = .fab-btn.fab-btn--primary; class jen mark-and-style alias. */
 }
 
 @media print {
