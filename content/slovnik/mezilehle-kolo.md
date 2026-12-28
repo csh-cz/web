@@ -7,7 +7,7 @@ varianty:
   - term: mezilehlé kolo
     status: preferred
     note: 'Primární cs odborný termín — Martínek–Řehoř 1964 systematicky („mezilehlé kolo Z₃“ v obr. 46 hlavního soukolí).'
-    doloženo: 'Martínek–Řehoř 1964, s. 67, obr. 46'
+    doloženo: 'Martínek–Řehoř 1964, s. 58, obr. 46'
   - term: kolo mezitimní
     status: preferred
     note: 'Forma užívaná Sladkovským 1947 (14× v učebnici, označení B v převodových vzorcích).'
@@ -53,7 +53,7 @@ references:
   - key: martinek-rehor-1964
     title: 'Základy hodinářství'
     citace: 'Běžné uspořádání hlavního soukolí: hnací — minutové kolo Z₂ — mezilehlé kolo Z₃ — vteřinové kolo Z₄ — krokové kolo Z₅.'
-    pages: '67 (obr. 46)'
+    pages: '58 (obr. 46)'
     zoteroKey: LXZWE6KE
   - key: berner-mobile
     title: 'Berner — heslo „mobile“ (going train)'
@@ -93,7 +93,7 @@ Berner rozlišuje **dva významy „intermediate wheel“**:
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947 (typové soustavy hlavního soukolí).
 
 > „Běžné uspořádání hlavního soukolí: hnací — minutové kolo Z₂ — **mezilehlé kolo Z₃** — vteřinové kolo Z₄ — krokové kolo Z₅.“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 67, obr. 46.
+> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 58, obr. 46.
 
 > „**going train**: centre pinion, centre wheel, **third wheel and pinion**, fourth wheel and pinion, and escape pinion.“
 > — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „mobile“ ID 2228).

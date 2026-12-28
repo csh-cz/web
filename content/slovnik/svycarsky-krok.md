@@ -56,7 +56,7 @@ crossRefs:
 references:
   - bibKey: martinekZakladyHodinarstvi1964
     title: "Martínek J., Řehoř V., *Základy hodinářství*. SPN Praha 1964."
-    pages: "kapitola Švýcarský krok (obr. 38–40); ř. 1648, 1708, 1739"
+    pages: "s. 46 n., oddíl Švýcarský krok (obr. 38–40)"
     note: "Martínek explicitně používá termín švýcarský krok jako standardní; uvádí synonyma švýcarský kotvový nebo jen kotvový. Termín páčkový krok se v textu nevyskytuje."
     key: martinek-1964
     zoteroKey: ENIN3P86
@@ -71,13 +71,10 @@ references:
     note: "Used in almost all watches and chronometers."
     url: "https://dictionary.fhs.swiss/?l=en"
     key: berner-fhs
-  - bibKey: buresHodinoveStroje1965
-    title: "Bureš J., *Hodinové stroje I*. SPN, Praha 1965."
-    note: 'Švýcarský krok jako moderní standard kapesních a náramkových hodinek; volný kotvový krok s lopatkovými zuby krokového kola — popud sdílen mezi paletou a šikmou plochou zubu, což výrazně zlepšuje energetickou bilanci proti anglickému kotvovému kroku (Mudge ~1755).'
-    key: bures-1965
   - bibKey: martinekMechanischeUhren1968
     title: "Martínek B., Řehoř J., *Mechanische Uhren*. SNTL/DE překlad, Praha 1968."
-    note: 'Schweizer Ankerhemmung / freie Ankerhemmung — most k DE/EN/FR terminologii (Swiss lever escapement, échappement à ancre suisse). Pozn.: cs „švýcarský krok“ = DE „freie/Schweizer Ankerhemmung“ = EN „detached lever / Swiss lever escapement“ — v moderním úzu jsou si synonyma.'
+    pages: 's. 42 n.'
+    note: 'V německém vydání Palettenankerhemmung, zařazena mezi volné kroky (freie Hemmungen).'
     key: mr-1968
 ---
 

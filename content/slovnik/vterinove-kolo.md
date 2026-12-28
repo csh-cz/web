@@ -50,7 +50,7 @@ references:
   - key: martinek-rehor-1964
     title: 'Základy hodinářství'
     citace: 'Běžné uspořádání hlavního soukolí: hnací — minutové kolo Z₂ — mezilehlé kolo Z₃ — vteřinové kolo Z₄ — krokové kolo Z₅. U některých kyvadlových strojů je vteřinové kolo a vteřinový pastorek vypuštěn (obr. 47).'
-    pages: '67 (obr. 46)'
+    pages: '58 (obr. 46)'
     zoteroKey: LXZWE6KE
   - key: berner-mobile
     title: 'Berner — heslo „mobile“ (going train)'
@@ -91,4 +91,4 @@ Typické počty zubů u hodinek kapesních:
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
 > „Běžné uspořádání hlavního soukolí: hnací — minutové kolo Z₂ — mezilehlé kolo Z₃ — **vteřinové kolo Z₄** — krokové kolo Z₅. U některých kyvadlových strojů je **vteřinové kolo a vteřinový pastorek vypuštěn** (obr. 47).“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 67.
+> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 58.

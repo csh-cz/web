@@ -36,7 +36,7 @@ references:
     note: "Středověký kontext odbíjení Staroměstského orloje (kombinace čtvrťových a hodinových úderů)."
   - bibKey: buresHodinoveStroje1965
     title: "Bureš J., *Hodinové stroje I*. SPN, Praha 1965."
-    note: 'Odbíjení jako akt zvukového hlášení času; dělení podle vzorů (hodinové, čtvrťové, půlové, Westminster); součinnost jicího a bicího stroje přes spouštěcí palec.'
+    note: 'Kap. *Bicí stroje* — dělení podle způsobu odbíjení (půlové, čtvrťové) a podle konstrukce (se závěrkovým kolem, s početníkem).'
     key: bures-1965
   - bibKey: martinekZakladyHodinarstvi1964
     title: "Základy hodinářství"

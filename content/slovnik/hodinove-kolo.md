@@ -39,7 +39,7 @@ references:
   - key: martinek-rehor-1964
     title: 'Základy hodinářství'
     citace: 'Ručkové soukolí: minutová ručka — třecí pružina — ručkový pastorek z₁ — střídné kolo Z₂ s pastorkem z₂ — hodinové kolo Z₃ — hodinová ručka.'
-    pages: '75 (obr. 67)'
+    pages: '74–75 (obr. 67)'
     zoteroKey: LXZWE6KE
   - key: berner-pipe
     title: 'Berner — heslo „pipe“'
@@ -88,7 +88,7 @@ Trubka hodinová sedí volně na minutové trubce (která je sama dutá a sedí 
 > — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882.
 
 > „Ručkové soukolí: minutová ručka — třecí pružina — ručkový pastorek z₁ — střídné kolo Z₂ s pastorkem z₂ — **hodinové kolo Z₃** — hodinová ručka.“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 75, obr. 67.
+> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 74–75, obr. 67.
 
 > „**hour wheel**: in a watch, the wheel bearing the hour hand; **a** is the pipe of the hour-wheel and **b** is the hour wheel itself.“
 > — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „pipe“ ID 544).

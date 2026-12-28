@@ -6,7 +6,7 @@ varianty:
   - term: nýtování
     status: preferred
     note: 'Moderní cs odborný termín pro **mechanické spojování dvou dílů kovovým nýtem** (válcovým kolíkem zpěchovaným do roztažené hlavičky). Špatný 1882 systematicky pokrývá DE rodinu Niet-: Annieten (přinýtovati), Vernieten (zanýtovati), Nieten (nýtovati).'
-    doloženo: 'Špatný 1882; Bureš 1965; Skála (restaurátorské zprávy)'
+    doloženo: 'Špatný 1882; Skála (restaurátorské zprávy)'
   - term: nýtovati
     status: preferred
     note: 'Sloveso (Špatný 1882: „Nieten nýtovati“).'
@@ -47,10 +47,6 @@ references:
     note: 'Špatný systematicky pokrývá DE rodinu Niet-. Klíčový zdroj pro DE/cs ekvivalence v 19. století.'
     key: spatny-1882
     zoteroKey: W6VEJ854
-  - bibKey: buresHodinoveStroje1965
-    title: 'Bureš J., *Hodinové stroje I*. SPN, Praha 1965.'
-    note: 'Kap. *Spojování součástí* — nýtování jako trvalý mechanický spoj, srovnání s pájením a šroubováním.'
-    key: bures-1965
   - bibKey: npuMisMarkvartice2017
     title: 'NPÚ ÚOP Josefov, *Návrh na prohlášení věžních hodin kostela sv. Jiljí v Markvarticích za kulturní památku*. 24. 1. 2017.'
     citace: '„Rám stroje: kovaný klečový rám, spoje klínové i šroubové. Díly rámu i ozubená kola jsou kovaná železná.“'

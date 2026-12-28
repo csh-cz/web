@@ -43,16 +43,9 @@ references:
     key: kh-mannhardtuv
   - bibKey: buresHodinoveStroje1965
     title: "Bureš J., *Hodinové stroje I*. SPN, Praha 1965."
+    pages: 's. 104 (obr. 62)'
     note: 'Mannhardtův krok jako německá obdoba volného kroku pro velké věžní hodiny — kyvadlo dostává občasný impulz, mezi impulzy kýve volně.'
     key: bures-1965
-  - bibKey: martinekZakladyHodinarstvi1964
-    title: "Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964."
-    note: 'Mannhardtův věžní krok — popis konstrukce s občasným popudem (30 nebo 60 s); paralelní řešení k Denisonovu gravitačnímu kroku.'
-    key: mr-1964
-  - bibKey: martinekMechanischeUhren1968
-    title: "Martínek B., Řehoř J., *Mechanische Uhren*. SNTL/DE překlad, Praha 1968."
-    note: 'Mannhardt-Hemmung / Mannhardt-Gravitationshemmung — most k DE/EN/FR terminologii.'
-    key: mr-1968
 ---
 
 ## Výklad

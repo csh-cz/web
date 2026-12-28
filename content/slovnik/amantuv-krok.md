@@ -47,7 +47,7 @@ crossRefs:
 references:
   - bibKey: susickyHodinarstviProPraktickou1900
     title: "Sušický V. R., *Hodinářství*. Praha 1900."
-    pages: "s. 172 (Amant 1741)"
+    pages: "s. 6 a 52 (Amant 1741)"
     key: susicky-1900
     zoteroKey: V4C6HXI4
   - bibKey: miroslavhajnZakladyJemneMechaniky1953
@@ -68,7 +68,7 @@ references:
 
 ## Výklad
 
-**Kolíčkový krok** francouzského hodináře **Pierra Amanta** z roku **1741**. Krokové kolo nemá zuby, ale **kruhovou řadu zaražených ocelových kolíčků** (typicky 30 ks). Palety kotvy zabírají do kolíčků **z jedné strany** (po obvodu kola). Sušický 1900 (s. 172) píše: *„Hodinář francouzský Amant sestrojil r. 1741 krok kolíčkový.“*
+**Kolíčkový krok** francouzského hodináře **Pierra Amanta** z roku **1741**. Krokové kolo nemá zuby, ale **kruhovou řadu zaražených ocelových kolíčků** (typicky 30 ks). Palety kotvy zabírají do kolíčků **z jedné strany** (po obvodu kola). Sušický 1900 (s. 6) píše: *„Hodinář francouzský Amant sestrojil r. 1741 krok kolíčkový.“*
 
 Konstrukce je **robustnější a méně náchylná na hrubé prostředí** než ozubený kotvový krok — kolíčky se opotřebovávají rovnoměrněji, krok lépe toleruje špínu, vyšší výrobní tolerance a údržbu venkovskými řemeslníky. Proto se Amantův typ stal **standardem pro věžní a velké interiérové hodiny** v 18.–19. století.
 

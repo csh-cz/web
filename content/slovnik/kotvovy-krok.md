@@ -59,7 +59,7 @@ crossRefs:
 references:
   - bibKey: susickyHodinarstviProPraktickou1900
     title: "Sušický V. R., *Hodinářství*. Praha 1900."
-    pages: "s. 209–230"
+    pages: "s. 47–48"
     key: susicky-1900
     zoteroKey: V4C6HXI4
   - bibKey: buresHodinoveStroje1965

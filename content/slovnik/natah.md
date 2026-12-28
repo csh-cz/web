@@ -28,11 +28,12 @@ references:
     note: "Skála 1996: Stroj zámku Poděbrady má pětidenní chod + automatický nátah se stabilizátorem hnací síly."
   - bibKey: buresHodinoveStroje1965
     title: "Bureš J., *Hodinové stroje I*. SPN, Praha 1965."
-    note: 'Nátah jako akt dodání energie hodinovému stroji — popis závažového, pružinového, automatického (rotor) a elektrického nátahu; kap. *Hnací ústrojí*.'
+    note: 'Kap. *Hnací ústrojí* — pohon závažím a perem, zdvihání závaží a natahování pera.'
     key: bures-1965
   - bibKey: martinekZakladyHodinarstvi1964
     title: "Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964."
-    note: 'Nátahové ústrojí — rohatka s západkou pro zajištění proti zpětnému odvíjení; korunkový nátah u kapesních hodinek (Adrien Philippe 1842).'
+    pages: '77 (obr. 69), 101–102'
+    note: 'Natahovací ústrojí: rohatka se západkou umožňuje dodávat energii a brání zpětnému uvolnění; samonátah náramkových hodinek s rotorem.'
     key: mr-1964
   - bibKey: martinekMechanischeUhren1968
     title: "Martínek B., Řehoř J., *Mechanische Uhren*. SNTL/DE překlad, Praha 1968."

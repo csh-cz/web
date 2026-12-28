@@ -6,8 +6,8 @@ kategorie: mechanika
 varianty:
   - term: ručkový pastorek
     status: preferred
-    note: 'Primární cs odborný termín — Bureš 1965 (s. 152 tabulka, II. skupina č. 1) i Martínek–Řehoř 1964 (kap. 6 Ručkové soukolí, obr. 66–68).'
-    doloženo: 'Bureš 1965, s. 152; Martínek–Řehoř 1964, s. 75'
+    note: 'Primární cs odborný termín — Bureš 1965 (s. 85 tabulka, II. skupina č. 1) i Martínek–Řehoř 1964 (kap. 6 Ručkové soukolí, obr. 66–68).'
+    doloženo: 'Bureš 1965, s. 85; Martínek–Řehoř 1964, s. 74'
 prekladyDe:
   - term: Zeigertrieb
     genus: m
@@ -30,12 +30,12 @@ references:
   - key: bures-1965
     title: 'Hodinové stroje I'
     citace: 'II. skupina (ručkové soukolí): 1 pastorek ručkový, 2 střídné kolo, 3 pastorek střídného kola, 4 hodinové kolo.'
-    pages: '152, obr. 42'
+    pages: '85, obr. 42'
     zoteroKey: E93CMKRY
   - key: martinek-rehor-1964
     title: 'Základy hodinářství'
     citace: 'Ručkové soukolí se skládá z ručkového pastorku, střídného kola s pastorkem a hodinového kola, tedy ze dvou záběrových dvojic.'
-    pages: '75'
+    pages: '74'
     zoteroKey: LXZWE6KE
 ---
 
@@ -77,7 +77,7 @@ V mnoha konstrukcích jde fyzicky o **jednu a tutéž součást**, jen popsanou 
 ## Reference
 
 > „**II. skupina** (ručkové soukolí): **1 pastorek ručkový**, 2 střídné kolo, 3 pastorek střídného kola, 4 hodinové kolo.“
-> — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 152, obr. 42.
+> — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 85, obr. 42.
 
 > „**Ručkové soukolí** se skládá z **ručkového pastorku**, střídného kola s pastorkem a hodinového kola, tedy ze dvou záběrových dvojic.“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 75, kap. 6.
+> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 74, kap. 6.

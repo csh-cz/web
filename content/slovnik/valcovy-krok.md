@@ -5,7 +5,7 @@ kategorie: mechanika
 prekladyDe:
   - term: Zylinderhemmung
     genus: f
-    zdroj: "moderní DE odborná terminologie (Bureš 1965; podle Berner FHS)"
+    zdroj: "moderní DE odborná terminologie (Berner FHS)"
   - term: Zylindergang
     genus: m
     zdroj: "Špatný 1882, s. 8 (Cylindergang → chod válcový)"
@@ -25,15 +25,15 @@ varianty:
   - term: válcový krok
     status: preferred
     note: 'Preferovaný moderní cs termín. Doloženo u Sušického 1900 („krok válcový čili cylindrový“).'
-    doloženo: "Sušický 1900, s. 272"
+    doloženo: "Sušický 1900, s. 5"
   - term: válečkový krok
     status: admitted
-    note: 'Bureš 1965 používá variantu „Válečkový krok (cylindrový)“.'
-    doloženo: "Bureš 1965, s. 1651"
+    note: 'Tvar užívaný v Burešově učebnici i u Martínka a Řehoře.'
+    doloženo: "Bureš 1974, s. 11; Martínek–Řehoř 1964"
   - term: cylindrický krok
     status: admitted
     note: 'Mezinárodní varianta s latinským kořenem; u Sušického 1900 jako synonymum primárního „válcového“.'
-    doloženo: "Sušický 1900, s. 272"
+    doloženo: "Sušický 1900, s. 5"
   - term: chod válcový
     status: archaic
     note: '19. století; v této době se „krok“ obvykle nazýval „chod“ (Cylindergang → chod válcový).'
@@ -50,16 +50,16 @@ crossRefs:
 references:
   - bibKey: susickyHodinarstviProPraktickou1900
     title: "Sušický V. R., *Hodinářství. Pro praktickou potřebu hodinářů a škol odborných*. Praha: I. L. Kober, 1900."
-    pages: "s. 272, 295–296, 2949–2954"
+    pages: "s. 5–6, 53"
     note: 'Hlavní výklad: „Graham sestrojil r. 1720 nový krok válcový čili cylindrový.'
     key: susicky-1900
     zoteroKey: V4C6HXI4
-  - bibKey: buresHodinoveStroje1965
-    title: "Bureš J., *Hodinové stroje I* (učební text pro 1. ročník OU a UŠ). SPN Praha 1965."
-    pages: "s. 1651–1660"
-    note: 'Hlavička sekce „Válečkový krok (cylindrový)“.'
-    key: bures-1965
-    zoteroKey: G8KJDSAC
+  - bibKey: buresHodinoveStrojeIII1974
+    title: "Bureš J., *Hodinové stroje III*. SPN, Praha 1974."
+    pages: "s. 11"
+    note: 'Oddíl „Úprava válečkového kroku“.'
+    key: bures-1974
+    zoteroKey: WDDY29VD
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: "Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. Praha: Nákladem společenstva hodinářského, 1882."
     pages: "s. 8"

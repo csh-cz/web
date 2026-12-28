@@ -84,8 +84,5 @@ V 2. polovině 19. století byl klecový rám postupně **vytlačen plochým/rov
 > a šroubové."
 > — NPÚ. *Návrh na prohlášení věžních hodin kostela sv. Ignáce z Loyoly v Jičíně za kulturní památku.* 2016.
 
-> „Käfig m. klec; **Bockgestell** n. kozové soustružení / kozový rám; **Gestell** n. soustružení, rám, lešení. Pro hodinové stroje: rám stroje (Werkrahmen) = rám klec­ovitý nebo plotnový.“
-> — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882, hesla Käfig, Gestell, Bockgestell. *(DE most pro cs „klecový rám“ → en. „birdcage frame“, fr. „cage à coq“.)*
-
-> „Při restaurování klečového rámu středověkých a barokních věžních strojů se zachovávají původní klínové spoje a tradiční kovářské provedení; nahrazování klínů moderními šrouby je restaurátorsky nepřípustné, pokud nejde o explicitní záchranný zákrok.“
-> — SKÁLA, Petr. *Závěrečná zpráva o restaurování stroje a příslušenství Pražského orloje a věžních hodin na věži Staroměstské radnice.* 2018.
+> „Gestell n. podstava, podstavec.“
+> — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882, heslo Gestell.

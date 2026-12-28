@@ -60,7 +60,4 @@ Pro montáž do pouzdra:
 > „das Einspringen des Glasreifens → zaskočení o broučku na sklíčko.“
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882.
 
-> „safírové sklo a průhled“ *(standardní popis kvalitních mechanických hodinek)*
-> — KNESPL, David. *Marco Lang. Saský patriot.* HodinyKlenoty 2014, popis kalibrů Lange.
-
 <!-- Obrázky: zatím chybí — návrh: srovnání plexi vs safír po 5 letech nošení; macro detail Verneuil safírového skla -->

@@ -6,11 +6,11 @@ kategorie: mechanika
 varianty:
   - term: odpad
     status: preferred
-    doloženo: 'Martínek–Řehoř 1964, s. 40 („proběhne odpadem“)'
+    doloženo: 'Martínek–Řehoř 1964, s. 41 („proběhne odpadem“)'
   - term: pád
     status: preferred
     note: 'Synonymum užívané zejména v sousloví „vnější pád“, „vnitřní pád“.'
-    doloženo: 'Bureš 1974, *Hodinové stroje III*, s. 84 („kontrola vnějšího i vnitřního pádu“); Špatný 1882 (Fall m. = pád, padnutí)'
+    doloženo: 'Bureš 1974, *Hodinové stroje III*, s. 11 („kontrola vnějšího i vnitřního pádu“); Špatný 1882 (Fall m. = pád, padnutí)'
   - term: odpadek
     status: archaic
     note: 'Doložená varianta z 19. století: Špatný 1882 překládá DE „Abfall m.“ jako „odpadek, odpad“, s ilustrativním souslovím „knapper Abfall = těsný odpad“. Dnes „odpadek“ v hodinařině obsazené významem zbytek/smetí, ustoupilo termínu „odpad“.'
@@ -46,13 +46,13 @@ references:
     bibKey: martinekZakladyHodinarstvi1964
     title: "Základy hodinářství"
     citace: "Po ukončení popudu je krokové kolo uvolněno a proběhne odpadem, až narazí zub b na záchytnou plochu druhé palety."
-    pages: "40"
+    pages: "41"
     zoteroKey: LXZWE6KE
   - key: bures-1974
     bibKey: buresHodinoveStrojeIII1974
     title: "Hodinové stroje III"
     citace: "Současně provádíme kontrolu vnějšího i vnitřního pádu a polohy zubů v okamžiku odpadu."
-    pages: "84"
+    pages: "11"
     zoteroKey: WDDY29VD
   - key: berner
     title: "Illustrated Professional Dictionary of Horology / Dictionnaire professionnel illustré de l'horlogerie / Illustriertes Fachlexikon der Uhrmacherei"
@@ -93,7 +93,7 @@ Energie odpadu se mění **v hluk a opotřebení palety**: čím větší odpad,
 ## Reference
 
 > „Po ukončení popudu je krokové kolo uvolněno a proběhne **odpadem**, až narazí zub b na záchytnou plochu druhé palety.“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 40.
+> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 41.
 
 > „Současně provádíme kontrolu **vnějšího i vnitřního pádu** a polohy zubů v okamžiku odpadu. Zjistíme tak, jsou-li obě palety pevně zasazeny a nejsou-li poškozeny.“
-> — BUREŠ, Josef. *Hodinové stroje III.* SPN, Praha 1974, s. 84.
+> — BUREŠ, Josef. *Hodinové stroje III.* SPN, Praha 1974, s. 11.

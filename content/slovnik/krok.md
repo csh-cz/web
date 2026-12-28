@@ -51,7 +51,7 @@ V češtině termín **„krok“** razil Špatný 1882 (před tím se používa
 
 ## Rozdělení kroků (Bureš 1965)
 
-Hodinářská učebnice **Bureš J., *Hodinové stroje I*** (SPN, Praha 1965, s. 97) zavádí pro výuku 1. ročníku hodinářského učebního oboru **standardní dělení na tři skupiny** podle chování krokového kola při překyvu kyvadla:
+Hodinářská učebnice **Bureš J., *Hodinové stroje I*** (SPN, Praha 1965, s. 90) zavádí pro výuku 1. ročníku hodinářského učebního oboru **standardní dělení na tři skupiny** podle chování krokového kola při překyvu kyvadla:
 
 | Skupina | Charakteristika | Příklady |
 |---|---|---|
@@ -78,7 +78,7 @@ V opravářské praxi se podle Bureše ve vratných krocích setkáme s pěti ty
 ## Reference
 
 > „Kroky dělíme na několik skupin: podle provedení krokového kola a kotvy, podle přenosu síly na regulátor, nebo podle vynálezce. Vžité je rozdělení podle toho, jak se chová krokové kolo při překyvu kyvadla. … Podle zmíněného hlediska, jak se chová krokové kolo při překyvu kyvadla, dělíme kroky do tří základních skupin: 1. kroky vratné, 2. kroky klidové, 3. kroky volné."
-> — BUREŠ, Josef. *Hodinové stroje I — pro 1. ročník odborných učilišť a učňovských škol, učební obor 0463 hodinář, hodinářka.* Státní pedagogické nakladatelství, Praha 1965, s. 97.
+> — BUREŠ, Josef. *Hodinové stroje I — pro 1. ročník odborných učilišť a učňovských škol, učební obor 0463 hodinář, hodinářka.* Státní pedagogické nakladatelství, Praha 1965, s. 90.
 
 > „Robertův krok je klidový kotvový krok s kolíčkovým krokovým kolem a se středově umístěnou kotvou.“
 > — KNESPL, David. *Robertův krok – oprava chybného označení hodinového kroku.* Zpravodaj Společnosti přátel starožitných hodin, 38/2023, s. 10.

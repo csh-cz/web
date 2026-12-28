@@ -45,7 +45,7 @@ pribuzne:
 references:
   - key: spatny-1882
     title: 'Německo-český slovník pro hodináře a pouzdráře hodinářské'
-    citace: 'Spielwerk — hrací stroj, zvonkohra.'
+    citace: 'Spielwerk — hrací stroj.'
     zoteroKey: W6VEJ854
   - key: skala-2013
     title: 'Malé závěrkové kolečko na bicím stroji pražského orloje'
@@ -85,7 +85,7 @@ U **stojanových hodin se zvonkohrou** (např. tatovské „Hořkohorské hodiny
 
 ## Reference
 
-> „**Spielwerk** — hrací stroj, zvonkohra.“
+> „**Spielwerk** — hrací stroj.“
 > — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882.
 
 > „Vypouštění na palici změněno na vypouštění s náběhem, prováděné **kolíčkem na hlavním kole zvonicího stroje**.“

@@ -42,15 +42,18 @@ references:
     key: kh-rieflerov
   - bibKey: buresHodinoveStroje1965
     title: "Bureš J., *Hodinové stroje I*. SPN, Praha 1965."
+    pages: 's. 105'
     note: 'Rieflerův krok jako vrcholná konstrukce přesných kyvadlových hodin přelomu 19./20. století; popud přes závěsné pružinky kyvadla minimalizuje tření.'
     key: bures-1965
   - bibKey: martinekZakladyHodinarstvi1964
     title: "Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964."
-    note: 'Rieflerův krok — popis pružinového závěsu a achátového břitu kotvy; přesnost ~0,01 s/den u observatorních modelů.'
+    pages: 's. 38'
+    note: 'Rieflerův krok jen zmíněn jako příklad volného kroku kyvadlových hodin, užívaného u nejpřesnějších (hvězdárenských) hodin.'
     key: mr-1964
   - bibKey: martinekMechanischeUhren1968
     title: "Martínek B., Řehoř J., *Mechanische Uhren*. SNTL/DE překlad, Praha 1968."
-    note: 'Riefler-Hemmung — most k DE/EN/FR terminologii (Federchronometer System Riefler, Riefler spring escapement).'
+    pages: 's. 34–35'
+    note: 'Německý termín Riefler-Hemmung; jen zmíněna mezi volnými kroky kyvadlových hodin.'
     key: mr-1968
 ---
 

@@ -7,7 +7,7 @@ varianty:
   - term: ručkové soukolí
     status: preferred
     note: 'Primární cs odborný termín — Martínek–Řehoř 1964 systematicky (samostatná kapitola 6 „Ručkové soukolí“, obr. 66–68). Doloženo 9×.'
-    doloženo: 'Martínek–Řehoř 1964, kap. 6, s. 75'
+    doloženo: 'Martínek–Řehoř 1964, kap. 6, s. 74–75'
   - term: rafičkový stroj
     status: archaic
     note: 'Špatný 1882 překládá DE „Zeigerwerk“ jako „ručičkový stroj, rafičkový s.“ (= staročes. rafička = ručička). Dnes ustoupil termínu „ručkové soukolí“.'
@@ -54,7 +54,7 @@ references:
   - key: martinek-rehor-1964
     title: 'Základy hodinářství'
     citace: 'Ručkové soukolí se skládá z ručkového pastorku, střídného kola s pastorkem a hodinového kola, tedy ze dvou záběrových dvojic. Minutová ručka se upevňuje buď na ručkový pastorek, nebo přímo na prodloužený minutový hřídel. Hodinová ručka je nasazena na trubku hodinového kola.'
-    pages: '75, kap. 6, obr. 66–68'
+    pages: '74–75, kap. 6, obr. 66–68'
     zoteroKey: LXZWE6KE
   - key: berner-mobile
     title: 'Berner — heslo „mobile“ / „Drehteil“'
@@ -116,7 +116,7 @@ Detail viz [minutová trubka](/slovnik/minutova-trubka).
 > — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882.
 
 > „**Ručkové soukolí** se skládá z ručkového pastorku, střídného kola s pastorkem a hodinového kola, tedy ze dvou záběrových dvojic. Minutová ručka se upevňuje buď na ručkový pastorek, nebo přímo na prodloužený minutový hřídel. Hodinová ručka je nasazena na trubku hodinového kola.“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 75, kap. 6, obr. 66–68.
+> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 74–75, kap. 6, obr. 66–68.
 
 > „**motion work**: cannon pinion, minute wheel and pinion, and hour wheel.“
 > *DE: „**Zeigerwerkorgane**: Minutenrohr, Wechselrad und -trieb, Stundenrad.“*

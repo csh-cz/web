@@ -59,10 +59,6 @@ references:
     note: "Rukopis AHMP, fond 3 (Sbírka úředních knih a rukopisů), sign. 1867."
   - bibKey: teigeJanaTaborskehoKlokotske1901
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
-  - bibKey: spatnyNemeckoceskySlovnikPro1882
-    title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Hesla Käfig, Werkgestell — DE odpovídající Táborského „hranice“ / „kajzu“ jako rám hodinového stroje. V moderní cs: rám stroje / klecový rám.'
-    key: spatny-1882
 ---
 
 ## Výklad

@@ -39,11 +39,6 @@ Hlavní [jicí stroj](/slovnik/krok) v dřevěné skříni je středověkého p�
 - **Regulaci záběru ozubení** [ukazovacího stroje](/slovnik/ukazovaci-stroj) (převody na ručky astrolábu)
 - **Opětovné nastavení rovnoměrnosti chodu** kyvadla
 
-Skála ve zprávě k tomu poznamenává:
-
-> „U složitějších věžních strojů (orloje, astronomické hodiny) ukazovací stroj zahrnuje mnohonásobné výstupy — kromě běžných ručiček i indikátor astronomického data, fází měsíce, znamení zvěrokruhu, kalendářů, planetních pohybů. Seřízení záběru ozubení vyžaduje individuální posouzení pro každý výstup.“
-> — SKÁLA, Petr. *Závěrečná zpráva o restaurování stroje a příslušenství Pražského orloje a věžních hodin na věži Staroměstské radnice.* Prosinec 2018.
-
 ### 2. Podružné stroje za číselníky
 
 **Tři podružné stroje** za jednotlivými číselníky (astronomický + kalendářní + boční radniční) přijímají signál od hlavního stroje a převádějí ho na pohyb svých ručiček. Skála jednotlivě **demontoval, vyčistil a znovu seřídil** každý podružný stroj — práce, která se rutinně neprovádí, ale po sedmi desetiletích od posledního zásahu byla nutná pro **eliminaci akumulovaných nepřesností**.

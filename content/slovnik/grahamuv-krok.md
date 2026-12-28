@@ -37,7 +37,7 @@ varianty:
   - term: klidový kotvový krok
     status: admitted
     note: 'Obecný cs popisný termín; Bureš 1965 zařazuje Grahamův do skupiny „kroky klidové“.'
-    doloženo: 'Bureš 1965, s. 1435 („b — krok Grahamův (obr. 29) ze skupiny kroků klidových“)'
+    doloženo: 'Bureš 1965, s. 99 (kap. „Kroky klidové“)'
   - term: deadbeat krok
     status: admitted
     note: "Anglicismus, v moderní cs textech přípustný."
@@ -54,12 +54,12 @@ crossRefs:
 references:
   - bibKey: susickyHodinarstviProPraktickou1900
     title: "Sušický V. R., *Hodinářství*. Praha 1900."
-    pages: "s. 270 a dále (Graham, klidový krok)"
+    pages: "s. 5 a 49–50 (Graham, klidový krok)"
     key: susicky-1900
     zoteroKey: V4C6HXI4
   - bibKey: buresHodinoveStroje1965
     title: "Bureš J., *Hodinové stroje I*. SPN Praha 1965."
-    pages: 's. 1435–1591 (sekce „Grahamův krok“ včetně obr. 29–31)'
+    pages: 's. 99–101 (oddíl „Krok Grahamův“, obr. 55)'
     key: bures-1965
     zoteroKey: G8KJDSAC
   - bibKey: kralovstviHodin

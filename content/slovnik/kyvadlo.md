@@ -30,7 +30,7 @@ Kyvadlo přivedl do hodinářství **Christiaan Huygens v roce 1657** — jeho p
 
 ### Matematické vs fyzické kyvadlo (Bureš 1965)
 
-Bureš 1965 v učebnici „Hodinové stroje I“ (s. 50–56, kap. 2 *Regulátor chodu*) systematicky rozlišuje dvě úrovně modelu:
+Bureš 1965 v učebnici „Hodinové stroje I“ (s. 50–53, kap. 2 *Regulátor chodu*) systematicky rozlišuje dvě úrovně modelu:
 
 - **Kyvadlo matematické** — idealizace: bodová hmota na nehmotné niti délky *L*. Doba kyvu jen funkce délky a tíhového zrychlení: $T = 2\pi\sqrt{L/g}$.
 - **Kyvadlo fyzické** — reálné hodinové kyvadlo s **tyčí + čočkou**. Bureš: *„Takové kyvadlo kýve rychleji než stejně dlouhé kyvadlo matematické. Je to pochopitelné proto, že každou částici fyzického kyvadla musíme považovat za samostatné kyvadlo matematické. Poněvadž kratší kyvadla mezi nimi by sama o sobě kývala rychleji, urychlují tak kyvy kyvadel delších.“*
@@ -79,16 +79,16 @@ Pro přesné regulátory **kompenzace teploty**:
 > „Pendel n. kyvadlo; —schlag cva-...“ (zlomené v OCR)
 > — ŠUMAVSKÝ, Josef Franta. *Deutsch-böhmisches Wörterbuch.* 1846, díl K–Z, heslo Pendel. [archive.org `bub_gb_GOtJAAAAcAAJ`]
 
-> „Kyvadlo roštové (Graham 1721)“ + „kompensační kyvadlo Grahamovo rtuťové“
-> — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
+> „…podařilo se ještě Grahamovi sestrojiti v roce 1721 rtuťové a roštové kompensační kyvadlo, čímž i vliv různé teploty na chod hodin byl z valné části vyrovnán.“
+> — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, s. 22.
 
 > „**Kyvadlo fyzické** — zpravidla je to dřevěná nebo kovová tyč, zatížená dole závažím tvaru čočky nebo válce. Takové kyvadlo kýve rychleji než stejně dlouhé **kyvadlo matematické**. Je to pochopitelné proto, že každou částici fyzického kyvadla musíme považovat za samostatné kyvadlo matematické.“
-> — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 52, kap. 2 *Regulátor chodu*.
+> — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 53, kap. 2 *Regulátor chodu*.
 
 > „**Činnou délku fyzického kyvadla tvoří vzdálenost od bodu otáčení (tj. závěsu) do středního bodu kyvu.** Střední bod kyvu se nachází u kyvadla fyzického uprostřed mezi středem (těžištěm) čočky a těžištěm kyvadla.“
-> — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 52.
+> — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 53.
 
 > „**Vteřinové kyvadlo hodin regulovaných podle hvězdného času je o 5,5 mm kratší než kyvadlo času středního.**“
-> — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (astronomický kontext).
+> — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 19 (astronomický kontext).
 
 <!-- Obrázky: zatím chybí — návrh: roštové kyvadlo Graham, foto z Klementina nebo Hodinária -->

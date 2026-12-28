@@ -10,7 +10,7 @@ varianty:
   - term: klid
     status: preferred
     note: 'Synonymum užívané zejména v kontextu „úhel klidu“ / „plocha klidu“.'
-    doloženo: 'Bureš 1974, *Hodinové stroje III*, s. 84 („úhel klidu“, „plocha klidu“)'
+    doloženo: 'Bureš 1974, *Hodinové stroje III*, s. 11 („úhel klidu“, „plocha klidu“)'
   - term: poklid
     status: archaic
     note: 'Doložený překlad z 19. století: Špatný 1882 překládá DE „Ruhe f.“ jako „poklid“ (s ilustrativní větou „der Zahn fällt viel oder wenig auf die Ruhe = zub padá mnoho nebo málo na poklid“). Související Ruhepunkt → „bod klidu“. Po roce 1947 (Sladkovský) ustupuje termínu „klid“ / „záchyt“.'

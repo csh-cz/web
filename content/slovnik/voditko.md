@@ -15,7 +15,7 @@ varianty:
   - term: popudný kámen
     status: preferred
     note: 'Synonymum důsledně užívané Martínkem–Řehořem 1964 (rozlišení od „vodítka“ jako dvojkomplexu).'
-    doloženo: 'Martínek–Řehoř 1964, s. 55'
+    doloženo: 'Martínek–Řehoř 1964, s. 46'
   - term: elipsa
     status: admitted
     note: 'Z FR „ellipse“ (od tvaru průřezu kamene). Mezinárodně velmi rozšířeno.'
@@ -66,7 +66,7 @@ references:
   - key: martinek-rehor-1964
     title: 'Základy hodinářství'
     citace: 'Popudný kámen je zašelakován v popudném kotouči, který spolu s pojistným kotoučem tvoří tzv. vodítko, nalisované na hřídeli setrvačky.'
-    pages: '55'
+    pages: '46'
     zoteroKey: LXZWE6KE
   - key: bures-1974
     title: 'Hodinové stroje III'
@@ -140,10 +140,10 @@ Berner výslovně poznamenává, že v hodinářské mluvě je vodítko **nespr�
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
 > „**Popudný kámen** je zašelakován v popudném kotouči, který spolu s pojistným kotoučem tvoří tzv. **vodítko**, nalisované na hřídeli setrvačky.“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 55.
+> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 46.
 
 > „V okamžiku, kdy setrvačka prochází střední polohou, nastává náraz **vodicího kamene** na výřez na vidličce. Tento úder je první, co slyšíme.“
-> — BUREŠ, Josef. *Hodinové stroje III.* SPN, Praha 1974.
+> — BUREŠ, Josef. *Hodinové stroje III.* SPN, Praha 1974, s. 25.
 
 > „**impulse pin** (US: roller pin, roller jewel): In a lever escapement, the impulse-pin a is fixed into the roller b and works with the fork. It is made of ruby or sapphire or, in inexpensive watches, of steel.“
 > — BERNER, G.-A. *Illustrated Professional Dictionary of Horology* (heslo „pin“ ID 653).

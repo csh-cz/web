@@ -47,16 +47,9 @@ references:
     key: kh-denisonuv
   - bibKey: buresHodinoveStroje1965
     title: "Bureš J., *Hodinové stroje I*. SPN, Praha 1965."
+    pages: 's. 105 (obr. 63)'
     note: 'Denisonův gravitační krok — popud kyvadlu předává gravitace padajících ramének, ne přímo krokové kolo; tím je popud nezávislý na okamžitém zatížení pohonu (vítr na ručkách, opotřebení) a stroj je vhodný pro velmi přesné věžní hodiny.'
     key: bures-1965
-  - bibKey: martinekZakladyHodinarstvi1964
-    title: "Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964."
-    note: 'Gravitační kroky (Bloxam, Denison) — popis principu oddělení popudu od přímého tahu krokového kola.'
-    key: mr-1964
-  - bibKey: martinekMechanischeUhren1968
-    title: "Martínek B., Řehoř J., *Mechanische Uhren*. SNTL/DE překlad, Praha 1968."
-    note: 'Denison-Schwerkrafthemmung / doppelte dreischenklige Schwerkrafthemmung — most k DE/EN/FR terminologii.'
-    key: mr-1968
 ---
 
 ## Výklad

@@ -85,7 +85,7 @@ kde *p* = počet podávacích kolíků (obvykle 1).
 
 ### Typové soustavy zubů (Bureš 1965)
 
-Bureš 1965 (s. 240) uvádí konkrétní typovou soustavu pro **bicí stroj odbíjející 12 hodin**:
+Bureš 1965 (s. 139) uvádí konkrétní typovou soustavu pro **bicí stroj odbíjející 12 hodin**:
 
 | Kolo | Počet zubů |
 |---|---|
@@ -145,9 +145,9 @@ Tj. v remontoiru má větrník stejný **aerodynamický princip**, ale jiný cí
 > — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 93–94.
 
 > „**Větrník, který řídí rychlost úderů kladívka** při odbíjení hodin. Je pastorkem, který je opatřen ztuha otáčivým křídlem.“
-> — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 234.
+> — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 135.
 
 > „Krokové kolo, poháněné pružinou, se otáčí s válečkem, až zub větrníku proklouzne zářezem válečku. **Větrník se otočí o půl otáčky** a kolo v záběru s pastorkem zvětší napětí pružiny. Při každé otáčce je tedy větrník dvakrát vypuštěn a pružina dvakrát dotažena.“
-> — BUREŠ, Josef. *Hodinové stroje III.* SPN, Praha 1974, s. 127 (popis mechanického natahovacího ústrojí — remontoir).
+> — BUREŠ, Josef. *Hodinové stroje III.* SPN, Praha 1974, s. 59 (popis mechanického natahovacího ústrojí — remontoir).
 
 <!-- Obrázky: zatím chybí — návrh: foto větrníku věžních hodin z Hodinária, schéma z Sladkovského 1947 -->

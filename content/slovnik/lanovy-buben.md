@@ -160,5 +160,5 @@ NPÚ MIS Jičín 2016 detailněji popisuje historické bubny:
 > — NPÚ. *Návrh na prohlášení věžních hodin kostela sv. Ignáce z Loyoly v Jičíně za kulturní památku.* 2016.
 
 > „Závaží byla zavěšena vevnitř věže na dlouhých lanech navíjených
-> na dřevěné nátahové válce."
-> — SUŠICKÝ, V. R. *Hodinářství.* 1900.
+> na dřevěné nátahové válce.“
+> — HIMMLER, Radim. *Věžní hodinové stroje VMO Olomouc.* 2006.

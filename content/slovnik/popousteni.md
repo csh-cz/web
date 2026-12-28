@@ -45,7 +45,7 @@ references:
     zoteroKey: 9MK4QIHS
   - bibKey: buresHodinoveStroje1965
     title: 'Bureš J., *Hodinové stroje I*. SPN, Praha 1965.'
-    note: 'Kap. *Materiály*. Bureš specificky uvádí pro **dlouhoramennou kotvu**: „zhotovena obvykle z jednoho kusu oceli, zakalená a popuštěná“ (s. 179) — kotva nesmí být pouze kalená, popouštění je nutné pro houževnatost.'
+    note: 'Kalení a popouštění per (s. 67). Bureš specificky uvádí pro **dlouhoramennou kotvu**: „zhotovena obvykle z jednoho kusu oceli, zakalená a popuštěná“ (s. 100) — kotva nesmí být pouze kalená, popouštění je nutné pro houževnatost.'
     key: bures-1965
 ---
 
@@ -80,7 +80,7 @@ Při popouštění **vzniká na povrchu oceli barevný oxid** (tenká vrstva FeO
 
 ### Bureš 1965 — kotva musí být popouštěna
 
-Bureš (s. 179) specificky pro **dlouhoramennou kotvu**:
+Bureš (s. 100) specificky pro **dlouhoramennou kotvu**:
 > *„Dlouhoramenná kotva je zhotovena obvykle z jednoho kusu oceli, zakalená a popuštěná.“*
 
 To je důležité pravidlo: **kotva nesmí být pouze kalená** — popouštění je nutné, jinak by se ramena při popudu palety rozštípala.

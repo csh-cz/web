@@ -6,8 +6,8 @@ kategorie: mechanika
 varianty:
   - term: mezilehlý pastorek
     status: preferred
-    note: 'Primární cs odborný termín odvozený od mezilehlého kola; Bureš 1965 „pastorek mezilehlého kola“ (s. 152 tabulka).'
-    doloženo: 'Bureš 1965, s. 152'
+    note: 'Primární cs odborný termín odvozený od mezilehlého kola; Bureš 1965 „pastorek mezilehlého kola“ (s. 85 tabulka).'
+    doloženo: 'Bureš 1965, s. 85'
   - term: pastorek mezilehlého kola
     status: preferred
     note: 'Plnější forma podle Bureše 1965.'
@@ -39,7 +39,7 @@ references:
   - key: bures-1965
     title: 'Hodinové stroje I'
     citace: 'I. skupina: 1 minutové kolo, 2 pastorek mezilehlého kola, 3 mezilehlé kolo, 4 pastorek sekundového kola, 5 sekundové kolo, 6 pastorek krokového kola.'
-    pages: '152, obr. 42'
+    pages: '85, obr. 42'
     zoteroKey: E93CMKRY
   - key: sladkovsky-1947
     title: 'Učebnice odborné nauky hodinářské'
@@ -79,7 +79,7 @@ Bureš 1965 řadí mezilehlý pastorek do **I. skupiny (sekundové soukolí)** j
 ## Reference
 
 > „**I. skupina**: 1 minutové kolo, **2 pastorek mezilehlého kola**, 3 mezilehlé kolo, 4 pastorek sekundového kola, 5 sekundové kolo, 6 pastorek krokového kola.“
-> — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 152, obr. 42.
+> — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 85, obr. 42.
 
 > „Kolo minutové A = 72, **mezitimní B = 66**, **pastorek mezitimní b = 6**, kolo stupni C = 36, pastorek stupni c = 6.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.

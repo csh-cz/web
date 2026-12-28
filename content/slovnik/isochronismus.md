@@ -51,8 +51,8 @@ Tedy isochronismus setrvačky **závisí především na geometrii vlásku**. Te
 
 ## Reference
 
-> „Tyto kyvy stejně dlouhou dobu trvající nazývají se isochronické. Této vlastnosti kyvadla říká se isochronismus.“
-> — SUŠICKÝ, V. R. *Hodinářství.* 1900, kapitola Kyvadlo.
+> „Této vlastností kyvadla říká se isochronismus. Proto nerovně dlouhé kyvy stejně dlouho trvající jsou isochronické čili stejnodobé.“
+> — SUŠICKÝ, V. R. *Hodinářství.* 1900, s. 35.
 
 > „U kyvadla jsou kyvy, nepřesahující 5°, isochronické, rovnodobé. Větší kyvy než 5° trvají pak tím déle, čím větší je výkyv kyvadla. Setrvačka vykoná naopak velké kyvy někdy za kratší dobu než kyvy malé. Větší kyvy setrvačky mohou býti rychlejší než kyvy malé. Příčinou toho je vlásek.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.

@@ -53,7 +53,7 @@ Synonyma:
 > „...soukolí jedině bezprostředním účinkem hlavního péra, nýbrž děje se to zvláštním pérem, které napne po oběhnutí zase hlavní péro do jistého stupně. Toto napjetí jest jen nepatrné a proto účinkuje i druhé péro stejnomerně na soukolí, tak že nestejná síla hlavního péra nemá na soukolí žádný škodlivý vliv."
 > — SUŠICKÝ, V. R. *Hodinářství.* 1900, kapitola o remontoiru.
 
-> „Feder → zpruha; Zugfeder → tažná zpruha; Spiralfeder → spirálová zpruha; Auslösungsfeder → spouštěcí zpruha.“
+> „Feder → zpruha; Feder im Federhaus → pero; Zugfeder → pero; Spiralfeder → vlásek; Auslösungsfeder → zpruha spouštěcí.“
 > — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882.
 
 > „p. hodinní → Uhrfeder; bicí p. → Schlagfeder; p. vlasové → Haarfeder.“

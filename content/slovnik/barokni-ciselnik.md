@@ -100,9 +100,8 @@ Božkův argument se přímo vztahuje k barokní logice: hodinová ručka **mus�
 
 Barokní dva-ručkový ciferník je **mezikrok** mezi středověkým jedno-ručkovým a moderním ciferníkem (19. stol.+) s prohozenou hierarchií ručiček. Pre-barokní stav popisuje Bilfinger 1892:
 
-> „Věžní hodiny 16. století **v pravidle pouze čárkou mezi jednotlivými
-> hodinami** označovaly půlhodiny."
-> — BILFINGER, G. *Die mittelalterlichen Horen und die modernen Stunden.* 1892.
+> „…věžní hodiny 16. století se zpravidla spokojily s čárkou mezi jednotlivými hodinami, která označovala půlhodiny…“
+> — BILFINGER, G. *Die mittelalterlichen Horen und die modernen Stunden.* 1892 (překlad z němčiny).
 
 **Postavení barokního typu v chronologii:**
 

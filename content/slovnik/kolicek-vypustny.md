@@ -89,7 +89,7 @@ Skála 2013 zachycuje **tři fáze evoluce vypouštění** Pražského orloje:
 ## Reference
 
 > „[Signálový stroj má] … 14 — perovník; 15 — vypouštěcí páčka; 16 — **vypouštěcí kolíček**; 17 — vačka.“
-> — BUREŠ, Josef. *Hodinové stroje III.* SPN, Praha 1974 (popis sériového signálového stroje).
+> — BUREŠ, Josef. *Hodinové stroje III.* SPN, Praha 1974, s. 98 (popis sériového signálového stroje).
 
 > „**Spouštěcí palec** ručkového pastorku pomalu zdvihá spouštěcí páku, která svým druhým ramenem nadzdvihuje zapadací páku.“
 > — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 93–94 (kapesní hodiny, funkční analogie).

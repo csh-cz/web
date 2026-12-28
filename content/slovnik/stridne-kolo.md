@@ -39,7 +39,7 @@ references:
   - key: martinek-rehor-1964
     title: 'Základy hodinářství'
     citace: 'Ručkové soukolí: minutová ručka — třecí pružina — ručkový pastorek z₁ — střídné kolo Z₂ s pastorkem z₂ — hodinové kolo Z₃ — hodinová ručka. Stanovení tvaru zubu ručkového soukolí (zejména záběrové dvojice ručkový pastorek — střídné kolo) je poměrně složitá a dosud ne zcela vyjasněná záležitost.'
-    pages: '75'
+    pages: '74–75'
     zoteroKey: LXZWE6KE
   - key: berner-mobile
     title: 'Berner — heslo „mobile“'
@@ -84,7 +84,7 @@ Z toho důvodu je **stanovení tvaru zubů** záběru *ručkový pastorek — st
 > — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882.
 
 > „Ručkové soukolí: minutová ručka — třecí pružina — ručkový pastorek z₁ — **střídné kolo Z₂ s pastorkem z₂** — hodinové kolo Z₃ — hodinová ručka.“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 75, obr. 67.
+> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 74–75, obr. 67.
 
 > „**motion work**: cannon pinion, **minute wheel and pinion**, and hour wheel.“
 > — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „mobile“ ID 2228).

@@ -61,7 +61,7 @@ references:
   - key: martinek-rehor-1964
     title: 'Základy hodinářství'
     citace: 'Hnací kolo Z₁ je první v kaskádě hlavního soukolí. U strojů s krátkou dobou chodu zabírá hnací kolo přímo do minutového pastorku.'
-    pages: '67'
+    pages: '59'
     zoteroKey: LXZWE6KE
   - key: berner-mobile
     title: 'Berner — heslo „mobile“'
@@ -100,7 +100,7 @@ Hnací kolo přijímá moment pohonu (závaží přes lano, nebo pero) a předá
 > — TÁBORSKÝ Z KLOKOTSKÉ HORY, Jan. *Zpráva o Staroměstském orloji.* 1570 (popis pohonu).
 
 > „**Hnací kolo Z₁** je první v kaskádě hlavního soukolí. U strojů s krátkou dobou chodu zabírá hnací kolo přímo do minutového pastorku.“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 67.
+> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 59.
 
 > „**drive wheel**: the barrel.“
 > — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „mobile“ ID 2228).

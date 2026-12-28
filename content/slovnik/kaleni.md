@@ -56,7 +56,8 @@ references:
     zoteroKey: 9MK4QIHS
   - bibKey: buresHodinoveStroje1965
     title: 'Bureš J., *Hodinové stroje I*. SPN, Praha 1965.'
-    note: 'Kap. *Materiály* — kalení a popouštění oceli pro hodinářské součásti.'
+    pages: '67'
+    note: 'Kalení a popouštění hodinových per jako součást jejich výroby.'
     key: bures-1965
 ---
 

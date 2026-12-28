@@ -5,7 +5,7 @@ kategorie: mechanika
 prekladyDe:
   - term: Spindelgang
     genus: m
-    zdroj: "moderní DE odborná terminologie (Bureš 1965)"
+    zdroj: "moderní DE odborná terminologie"
   - term: Spindelhemmung
     genus: f
     zdroj: "moderní synonymum"
@@ -24,11 +24,11 @@ prekladyFr:
 varianty:
   - term: vřetenový krok
     status: preferred
-    note: "Moderní cs forma (Bureš 1965, Martínek 1964, Království hodin)."
+    note: "Moderní cs forma (Království hodin); Bureš 1965 užívá „krok vřeténkový“."
   - term: krok vřetenový
     status: admitted
     note: "Inverze slovního pořadí — Sušický 1900, Království hodin (jako lemma)."
-    doloženo: "Sušický 1900, s. 125–135"
+    doloženo: "Sušický 1900, s. 4"
   - term: chod vřetenový
     status: archaic
     note: '19. st.; tehdy se „krok“ obvykle nazýval „chod“.'
@@ -44,7 +44,7 @@ crossRefs:
 references:
   - bibKey: susickyHodinarstviProPraktickou1900
     title: "Sušický V. R., *Hodinářství*. Praha 1900."
-    pages: "s. 125–135, 209–226"
+    pages: "s. 4 a 47–48"
     note: "Detailní popis prvního kroku s vahadlem (lihýř), pozdější přechod na vřeteno s kyvadlem (Huygens 1656)."
     key: susicky-1900
     zoteroKey: V4C6HXI4
@@ -60,16 +60,9 @@ references:
     key: berner-fhs
   - bibKey: buresHodinoveStroje1965
     title: "Bureš J., *Hodinové stroje I*. SPN, Praha 1965."
-    note: 'Vřetenový krok jako historický prekurzor všech kotvových kroků; vratný princip s vysokou ztrátou energie a omezenou přesností, ale extrémně robustní a tolerantní k výrobním nepřesnostem (proto základ středověkých věžních hodin 13.–17. století).'
+    pages: 's. 34–35'
+    note: 'Bureš užívá tvar „krok vřeténkový“.'
     key: bures-1965
-  - bibKey: martinekZakladyHodinarstvi1964
-    title: "Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964."
-    note: 'Vřetenový krok — popis kinematiky: každý zub korunového kola působí na paletu pod úhlem 90°, vahadlo (lihýř) nebo později kyvadlo dostává impuls po každém přechodu nulou.'
-    key: mr-1964
-  - bibKey: martinekMechanischeUhren1968
-    title: "Martínek B., Řehoř J., *Mechanische Uhren*. SNTL/DE překlad, Praha 1968."
-    note: 'Spindelgang / Spindelhemmung — most k DE/EN/FR terminologii (verge escapement, échappement à verge, crown wheel escapement).'
-    key: mr-1968
 ---
 
 ## Výklad

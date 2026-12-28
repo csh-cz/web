@@ -11,10 +11,7 @@ varianty:
     note: "Obecnější opisný tvar, srozumitelný, ale ne primární."
   - term: pero vlasové
     status: historical
-    doloženo: 'Šumavský 1851 (adjektivní tvar; substantivum „vlásek“ se prosadilo ve 20. století)'
-  - term: váhadlová zpruha
-    status: archaic
-    doloženo: "Špatný 1882 (Unruhefeder → váhadlová zpruha)"
+    doloženo: 'Šumavský 1851 (adjektivní tvar; substantivum „vlásek“ dokládá už Špatný 1882)'
   - term: vlasová pružinka
     status: erroneous
     note: "Popisná moderní varianta z DE Haarfeder / EN hairspring — v cs odborné literatuře nedoložená (0 výskytů), nepoužívat jako primární."
@@ -29,7 +26,7 @@ prekladyDe:
     genus: f
   - term: Unruhspirale
     genus: f
-    zdroj: "Špatný 1882: Spirale → spirála, vlásek"
+    zdroj: "Špatný 1882: Spirale, Spiralfeder → vlásek"
 prekladyEn:
   - term: hairspring
   - term: balance spring
@@ -56,13 +53,13 @@ Konstrukční typy:
 
 Materiál: tradičně **kalená ocel** (Lutz 1847 razil kalený vlásek), pro nejjemnější hodinky **invar** nebo **Nivarox** (moderní slitina).
 
-**Moderní cs úzus je „vlásek“** (NE „vlasová pružinka“ jako primární!). Špatný 1882 dokumentuje synonyma „spirála“ (obecnější, jakákoli spirálová zpruha) a „vlásek“ — preferoval „vlásek“ jako kratší a univerzálnější. „Vlasová pružinka“ je popisná moderní varianta, akceptovatelná, ale ne primární. Sušický 1900 používá adjektivní formu **„pero vlasové“** (Haarfeder) — substantivní „vlásek“ se prosadil teprve ve 20. století.
+**Moderní cs úzus je „vlásek“** (NE „vlasová pružinka“ jako primární!). Špatný 1882 překládá německé *Spirale* i *Spiralfeder* jediným slovem „vlásek“. „Vlasová pružinka“ je popisná moderní varianta, akceptovatelná, ale ne primární. Šumavský 1851 má ještě adjektivní formu **„pero vlasové“** (Haarfeder); Sušický 1900 už píše „vlásek čili spirála“.
 
 Princip izochronismu vlasové pružinky popsal **Édouard Phillips 1860** (terminální křivka pro Breguetův vlásek).
 
 ### Pět rušivých vlivů vlásku (Bureš 1974)
 
-Bureš 1974 (kap. „Rušivé vlivy vlásku“, s. 23–24) systematicky popisuje **pět hlavních zdrojů nerovnodobosti** kývajícího systému setrvačka-vlásek:
+Bureš 1974 (kap. „Rušivé vlivy vlásku“, s. 12 n.) systematicky popisuje **pět hlavních zdrojů nerovnodobosti** kývajícího systému setrvačka-vlásek:
 
 1. **Proměnlivost momentu setrvačnosti** — při kývání setrvačky se vlásek rozvinuje a svinuje („dýchá“); při rozvinutí moment vzrůstá více než při svinutí (úchylka **2–3 s/d** při zmenšení rozkyvu z 270° na 150°, viditelná hlavně u šroubových válečkových vlásků).
 2. **Předpětí vlásku** v místech upevnění — vlásek pevně zasazen v nosníku, vzniká nesouměrné rozvinování při otáčení setrvačky.
@@ -75,14 +72,14 @@ Bureš 1974 (kap. „Rušivé vlivy vlásku“, s. 23–24) systematicky popisuj
 
 ### Vzorec doby kyvu setrvačky (Bureš 1974)
 
-Pro dobu trvání kyvu setrvačky s vláskem Bureš 1974 uvádí vzorec (s. 9):
+Pro dobu trvání kyvu setrvačky s vláskem Bureš 1974 uvádí vzorec (s. 5; kyvem rozumí polovinu kmitu):
 
-$$T = 2\pi \sqrt{\frac{I}{D}}, \quad D = \frac{E \cdot b \cdot h^3}{12 \cdot L}$$
+$$T = \pi \sqrt{\frac{J}{D}}, \quad D = \frac{E \cdot b \cdot h^3}{12 \cdot L}$$
 
-kde *D* = direkční moment vlásku, *E* = modul pružnosti, *b* = šířka, **h = tloušťka (ve třetí mocnině!)**, *L* = délka vlásku.
+kde *J* = moment setrvačnosti setrvačky, *D* = direkční moment vlásku, *E* = modul pružnosti, *b* = šířka, **h = tloušťka (ve třetí mocnině!)**, *L* = délka vlásku.
 
 > *„Při výběru vlásku k určité setrvačce hraje hlavní roli jeho **tloušťka s**, jež je ve vztahu obsažena ve **třetí mocnině**.“*
-> — Bureš 1974, s. 9
+> — Bureš 1974, s. 6
 
 ### Pravidla pro výběr vlásku (Bureš 1974)
 
@@ -95,26 +92,29 @@ kde *D* = direkční moment vlásku, *E* = modul pružnosti, *b* = šířka, **h
 
 ## Reference
 
-> „Spirale → spirála, vlásek; Breguetspirale → vlásek Breguetův; Chronometerspirale → vlásek časoměru“
+> „Spirale, Spiralfeder → vlásek; Breguetspirale → vlásek Breguetův; Chronometerspirale → vlásek časoměru, chronometru“
 > — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882.
 
 > „pero vlasové → Haarfeder“
 > — ŠUMAVSKÝ, Josef Franta. *Česko-německý slovník.* 1851, heslo Pero. *(historický kontext: substantivum „vlásek“ v 1851 ještě nezavedeno, jen adjektivní „pero vlasové“)*
 
-> „spirálový tvar vlásku 1674, vlásek kalený 1847 (Lutz)“
-> — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
+> „Spirálový tvar dal vlásku v r. 1674 Christian Huyghens.“
+> — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, s. 207.
 
-> „Phillips 1860, isochronismus malých i velkých kyvů“
-> — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
+> „V roce 1847 podařilo se Janu Célanisi Lutzovi vyrobiti vlásek kalený a tím umožněno bylo sestrojiti vlásek isochronický.“
+> — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, s. 26.
+
+> „V roce 1860 uveřejnil francouzský inženýr Eduard Phillips svoje znamenitá studia o vláskové křivce, kterou možno docíliti isochronismu malých i velkých kyvů setrvačky.“
+> — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, s. 26.
 
 > „Kývající systém **'setrvačka - vlásek'** podléhá ještě většímu množství rušivých vlivů než kyvadlo, a proto je dosažení izochronismu nepoměrně složitější otázkou. **Největší vliv na rovnodobost, popřípadě i nerovnodobost kyvů má vlásek.** Nemůžeme však hovořit izolovaně o vlásku bez setrvačky, proto se budeme zabývat oběma současně."
-> — BUREŠ, Josef. *Hodinové stroje III.* SPN, Praha 1974, s. 6, kap. *Izochronismus setrvačky s vláskem*.
+> — BUREŠ, Josef. *Hodinové stroje III.* SPN, Praha 1974, s. 5, kap. *Izochronismus setrvačky s vláskem*.
 
 > „Při výběru vlásku k určité setrvačce hraje hlavní roli jeho **tloušťka *s*, jež je ve vztahu obsažena ve třetí mocnině**. Je-li vlásek již vybrán, je pro nás nejdůležitější jeho délka, kterou je možno měnit, a tak provádět hrubou regulaci.“
-> — BUREŠ, Josef. *Hodinové stroje III.* SPN, Praha 1974, s. 9.
+> — BUREŠ, Josef. *Hodinové stroje III.* SPN, Praha 1974, s. 6.
 
 > „Rušivé vlivy vlásku: 1. Proměnlivost momentu setrvačnosti. 2. Předpětí vlásku v místech jeho upevnění. 3. Pohyb těžiště vlásku. 4. Upevnění vlásku v rolničce. 5. Proměnlivost čepového tření u setrvačky.“
-> — BUREŠ, Josef. *Hodinové stroje III.* SPN, Praha 1974, s. 23–24, kap. *Rušivé vlivy vlásku*.
+> — BUREŠ, Josef. *Hodinové stroje III.* SPN, Praha 1974, s. 12 n., kap. *Rušivé vlivy vlásku*.
 
 ### Phillipsova matematika — 3 podmínky pro isochronní vlásek
 

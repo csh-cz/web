@@ -6,12 +6,12 @@ kategorie: mechanika
 varianty:
   - term: minutový pastorek
     status: preferred
-    note: 'Plnější forma „pastorek minutového kola“ — Bureš 1965 (s. 152 tabulka 3 skupin) v III. skupině jako č. 4. Sladkovský 1947 doložen 1× v kontextu osmidenního stroje.'
-    doloženo: 'Bureš 1965, s. 152; Sladkovský 1947'
+    note: 'Plnější forma „pastorek minutového kola“ — Bureš 1965 (s. 85 tabulka 3 skupin) v III. skupině jako č. 4. Sladkovský 1947 doložen 1× v kontextu osmidenního stroje.'
+    doloženo: 'Bureš 1965, s. 85; Sladkovský 1947'
   - term: pastorek minutového kola
     status: preferred
     note: 'Plnější forma podle Bureš 1965 tabulky pojmenování.'
-    doloženo: 'Bureš 1965, s. 152, tabulka 3 skupin'
+    doloženo: 'Bureš 1965, s. 85, tabulka 3 skupin'
 prekladyDe:
   - term: Minutentrieb
     genus: m
@@ -38,12 +38,12 @@ references:
   - key: bures-1965
     title: 'Hodinové stroje I'
     citace: 'I když je základním typem hodinového stroje stroj jednodenní, použijeme pro schéma a pojmenování jednotlivých kol stroj osmidenní. III. skupina: 4 pastorek minutového kola.'
-    pages: '152, obr. 42'
+    pages: '85, obr. 42'
     zoteroKey: E93CMKRY
   - key: martinek-rehor-1964
     title: 'Základy hodinářství'
     citace: 'Je-li doba chodu krátká (např. u jednodenních), zabírá hnací kolo přímo do minutového pastorku (obr. 46) a II. soukolí se skládá z jedné záběrové dvojice. U strojů s delší dobou chodu bývá vloženo mezi hnací kolo a minutový pastorek jedno až dvě přísadní kola s pastorkem.'
-    pages: '68'
+    pages: '59'
     zoteroKey: LXZWE6KE
 ---
 
@@ -65,7 +65,7 @@ hnací kolo  →  přísadní kolo + pastorek  →  minutový pastorek  =na spol
 
 ### Bureš 1965 — definiční tabulka
 
-Bureš 1965 v učebnici „Hodinové stroje I“ pro 1. ročník hodinářského učebního oboru zavádí **kanonickou tabulku tří skupin pojmenování kol** (s. 152, obr. 42):
+Bureš 1965 v učebnici „Hodinové stroje I“ pro 1. ročník hodinářského učebního oboru zavádí **kanonickou tabulku tří skupin pojmenování kol** (s. 85, obr. 42):
 
 | I. skupina (sekundové soukolí) | II. skupina (ručkové soukolí) | III. skupina (hnací soukolí) |
 |---|---|---|
@@ -85,7 +85,7 @@ Minutový pastorek je tedy v III. skupině jako **rozhraní mezi hnacím soukol�
 ## Reference
 
 > „I když je základním typem hodinového stroje stroj jednodenní, použijeme pro schéma a pojmenování jednotlivých kol **stroj osmidenní**. **III. skupina: 4 — pastorek minutového kola**.“
-> — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 152, obr. 42.
+> — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 85, obr. 42.
 
 > „Je-li doba chodu krátká (např. u jednodenních), zabírá hnací kolo přímo do **minutového pastorku** (obr. 46) a II. soukolí se skládá z jedné záběrové dvojice. U strojů s delší dobou chodu bývá vloženo mezi hnací kolo a minutový pastorek jedno až dvě **přísadní kola s pastorkem**.“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 68.
+> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 59.

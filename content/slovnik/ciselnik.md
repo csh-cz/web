@@ -293,7 +293,7 @@ Po komparativní analýze: **žádný cs autor 1900–1974 nemá samostatnou kap
 
 | Pramen | Co o ciferníku říká |
 |---|---|
-| **Bilfinger 1892** *Die mittelalterlichen Horen und die modernen Stunden* | „**Věžní hodiny 16. století** v pravidle pouze **čárkou mezi jednotlivými hodinami** označovaly půlhodiny. O minutách nebo dokonce sekundách nebyla řeč.“ — kulturně-historický kontext vzniku minutové ručky |
+| **Bilfinger 1892** *Die mittelalterlichen Horen und die modernen Stunden* | **Věžní hodiny 16. století** se zpravidla spokojily s **čárkou mezi jednotlivými hodinami** pro půlhodiny; o minutách nebo dokonce sekundách nemohla být řeč — kulturně-historický kontext vzniku minutové ručky |
 | **Mosel** *Die Astronomische Uhr im St.-Paulus-Dom in Münster* | 2×12 hodin ciferník od 1535/1540, **hodinová ručka skáče po minutách**, minutová zbytečná |
 | **Schukowski 2009** *Uhren in Kirchen aus hansischer Zeit* | Stralsundská Nikolaikirche: starší typ ciferníku s **temporálními i ekvinokčními hodinami** současně |
 | **Kaulich 1866** *Erklärung der Kunstuhr am altstädter Rathause in Prag* | Pražský orloj německýma očima — vrstvený ciferník, **červené „německé“ hodiny I–XII** vedle „českého“ zlatého 24h kruhu |

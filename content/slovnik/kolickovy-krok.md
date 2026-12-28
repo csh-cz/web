@@ -37,11 +37,11 @@ varianty:
   - term: Amantův krok
     status: historical
     note: "Varianta A, Pierre Amant 1741. Kotva typu „nůžek“ se zuby, jedna řada kolíčků na kole."
-    doloženo: "Sušický 1900, s. 172; Hajn 1953, obr. 139"
+    doloženo: "Sušický 1900, s. 6 a 52; Hajn 1953, obr. 139"
   - term: Lepautův krok
     status: historical
     note: "Varianta A, Jean-André Lepaute. Dvě řady kolíčků (symetrická konstrukce), zlepšení Amantova řešení."
-    doloženo: "Sušický 1900, s. 172; Hajn 1953, obr. 142"
+    doloženo: "Sušický 1900, s. 6 a 52; Hajn 1953, obr. 142"
   - term: Brocotův krok
     status: historical
     note: "Varianta B, Achille Brocot ~1840. Kotva má kolíčky půlkruhového průřezu, krokové kolo zahrocené zuby. Typicky integrovaný do osy kyvadla, viditelný zepředu číselníku."
@@ -175,10 +175,10 @@ V citacích z primárních pramenů ponecháváme původní znění (i nejednozn
 > — MARTÍNEK, Zdeněk; ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, obr. 43 (varianta B).
 
 > „U přenosných strojů se setrvačkou se nejlépe osvědčil krok chronometrový, avšak v běžné praxi je nejpoužívanější hlavně krok švýcarský a kolíčkový.“
-> — BUREŠ, Josef. *Hodinové stroje III.* SPN, Praha 1974, s. 18 (varianta B).
+> — BUREŠ, Josef. *Hodinové stroje III.* SPN, Praha 1974, s. 10 (varianta B).
 
 > „Hodinář francouzský Amant sestrojil r. 1741. krok koláčkový [tj. kolíčkový]. … Tuto vadu opravil a tím krok kolíčkový zdokonalil Lepaute. Seslabil původně kulaté kolíčky na polovičku a ramena tak upravil, že jedno šlo před a druhé za kolem. Kolo opatřil dvěma řadami kolíčků.“
-> — SUŠICKÝ, V. R. *Hodinářství.* 1900, s. 172 (varianta A).
+> — SUŠICKÝ, V. R. *Hodinářství.* 1900, s. 6 (varianta A).
 
 > „Krok stroje (kotvový, válečkový, kolíčkový).“
 > — BOUKAL, Jaromír. *Opravy hodinek.* 1958, s. 18 — typologie hodinkových kroků (varianta B).

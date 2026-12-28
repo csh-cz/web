@@ -6,21 +6,20 @@ kategorie: mechanika
 varianty:
   - term: minutová trubka
     status: preferred
-    note: 'Primární cs odborný termín — Špatný 1882 („Minutenrohr → trubka minutová“). Dutý pastorek nasunutý na centrálním hřídeli, který nese minutovou ručku.'
-    doloženo: 'Špatný 1882'
+    note: 'Dutý pastorek nasunutý na centrálním hřídeli, který nese minutovou ručku.'
   - term: trubka minutová
     status: preferred
-    note: 'Inverzní slovosled — Špatný 1882.'
+    note: 'Inverzní slovosled.'
   - term: ručkový pastorek
     status: admitted
-    note: 'Synonymum zdůrazňující funkci — minutová trubka funguje jako pastorek hnaný centrálním hřídelem a hnoucí střídné kolo ručkového soukolí. **Pozor: NEZAMĚŇOVAT s [minutovým pastorkem](/slovnik/minutovy-pastorek)**, který je samostatná součást — pastorek na hřídeli minutového kola hnoucí mezilehlé kolo v hlavní převodové kaskádě jicího soukolí (Bureš 1965, s. 152, III. skupina č. 4).'
+    note: 'Synonymum zdůrazňující funkci — minutová trubka funguje jako pastorek hnaný centrálním hřídelem a hnoucí střídné kolo ručkového soukolí. **Pozor: NEZAMĚŇOVAT s [minutovým pastorkem](/slovnik/minutovy-pastorek)**, který je samostatná součást — pastorek na hřídeli minutového kola hnoucí mezilehlé kolo v hlavní převodové kaskádě jicího soukolí (Bureš 1965, s. 85, III. skupina č. 4).'
   - term: chaussée
     status: admitted
     note: 'Přejato z FR (Berner).'
 prekladyDe:
   - term: Minutenrohr
     genus: n
-    zdroj: 'Berner; Špatný 1882 (Minutenrohr → trubka minutová)'
+    zdroj: 'Berner'
 prekladyEn:
   - term: cannon pinion
     zdroj: 'Berner, *Illustrated Professional Dictionary of Horology* (heslo „cannon pinion“)'
@@ -39,14 +38,10 @@ pribuzne:
   - hridel
   - natah
 references:
-  - key: spatny-1882
-    title: 'Německo-český slovník pro hodináře a pouzdráře hodinářské'
-    citace: 'Minutenrohr — trubka minutová.'
-    zoteroKey: W6VEJ854
   - key: martinek-rehor-1964
     title: 'Základy hodinářství'
     citace: 'Spojka umístěna na minutovém pastorku (při běžném uspořádání hlavního soukolí), ručkový pastorek je hnacím orgánem. Jakmile začneme přestavovat ručky, stane se hnacím orgánem střídné kolo a ručkový pastorek je hnaný.'
-    pages: '75'
+    pages: '76'
     zoteroKey: LXZWE6KE
   - key: berner
     title: 'Illustrated Professional Dictionary of Horology'
@@ -85,11 +80,8 @@ Berner rozlišuje dvě konstrukční varianty:
 
 ## Reference
 
-> „**Minutenrohr** — trubka minutová.“
-> — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882.
-
 > „Spojka umístěna na minutovém pastorku (při běžném uspořádání hlavního soukolí), ručkový pastorek je hnacím orgánem. **Jakmile začneme přestavovat ručky, stane se hnacím orgánem střídné kolo a ručkový pastorek je hnaný.**“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 75.
+> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 76.
 
 > „**cannon pinion**: pinion that drives the motion work. It is made to complete 1 revolution per hour and is driven by the centre arbor.“
 > — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „cannon pinion“ ID 642).

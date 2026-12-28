@@ -55,7 +55,7 @@ references:
   - key: martinek-rehor-1964
     title: 'Základy hodinářství'
     citace: 'I. soukolí (hnací — minutové): pérovník — minutové kolo Z₂. II. soukolí (minutové — mezilehlé). III. soukolí (mezilehlé — vteřinové). IV. soukolí (vteřinové — krokové).'
-    pages: '67 (obr. 46)'
+    pages: '58 (obr. 46)'
     zoteroKey: LXZWE6KE
   - key: berner
     title: 'Illustrated Professional Dictionary of Horology'

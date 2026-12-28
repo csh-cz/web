@@ -50,12 +50,9 @@ references:
     key: kh-cernolesky
   - bibKey: buresHodinoveStroje1965
     title: "Bureš J., *Hodinové stroje I*. SPN, Praha 1965."
+    pages: 's. 96'
     note: 'Černoleský krok jako lidová varianta vratného kotvového kroku s kotvou svinutou z ocelového plechu — typický pro Schwarzwaldské lidové hodiny 19. století.'
     key: bures-1965
-  - bibKey: martinekMechanischeUhren1968
-    title: "Martínek B., Řehoř J., *Mechanische Uhren*. SNTL/DE překlad, Praha 1968."
-    note: 'Schwarzwälder Hemmung / Blechanker — most k DE/EN/FR terminologii.'
-    key: mr-1968
 ---
 
 ## Výklad

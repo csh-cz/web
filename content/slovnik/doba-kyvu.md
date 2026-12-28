@@ -57,10 +57,10 @@ references:
     key: hajn-1953
     zoteroKey: 9MK4QIHS
   - bibKey: buresHodinoveStroje1965
-    title: 'Bureš J., *Hodinové stroje I*. SPN, Praha 1965, s. 52.'
-    pages: "52"
+    title: 'Bureš J., *Hodinové stroje I*. SPN, Praha 1965, s. 53.'
+    pages: "53"
     citace: '„Činnou délku fyzického kyvadla tvoří vzdálenost od bodu otáčení (tj. závěsu) do středního bodu kyvu. Střední bod kyvu se nachází u kyvadla fyzického uprostřed mezi středem (těžištěm) čočky a těžištěm kyvadla.“'
-    note: 'Bureš definuje „činnou délku kyvadla“ L pro výpočet doby kyvu T = 2π√(L/g).'
+    note: 'Bureš definuje „činnou délku kyvadla“ L pro výpočet doby kyvu. Pozor na terminologii: kyvem rozumí polovinu kmitu (s. 52).'
     key: bures-1965
 ---
 
@@ -76,16 +76,18 @@ references:
 
 kde:
 - **T** = doba kyvu (s)
-- **L** = [aktivní délka kyvadla](/slovnik/kyvadlo) (m) — Bureš 1965 s. 52
+- **L** = [aktivní délka kyvadla](/slovnik/kyvadlo) (m) — Bureš 1965 s. 53
 - **g** = tíhové zrychlení (9,80665 m/s² na rovníku, 9,832 m/s² na pólu)
 
-**Pro setrvačku** s vláskem (Bureš 1974):
+**Pro setrvačku** s vláskem:
 
 > **T = 2π · √(J/D)**
 
 kde:
 - **J** = moment setrvačnosti setrvačky (kg·m²)
 - **D** = direkční moment vlásku (N·m/rad)
+
+**Pozor na terminologii:** Bureš nazývá kyvem jen **polovinu kmitu** (1965, s. 52), a proto pro dobu kyvu setrvačky uvádí poloviční hodnotu, T = π · √(J/D) (1974, s. 5). Zde uvedené vzorce platí pro celý kmit tam i zpět.
 
 ### Typické hodnoty doby kyvu
 

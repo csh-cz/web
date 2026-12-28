@@ -6,7 +6,7 @@ varianty:
   - term: montáž
     status: preferred
     note: 'Moderní cs odborný termín pro **zpětné složení** stroje po demontáži a opravě. Standardní závěrečný krok restaurátorského zásahu před zkušebním chodem a finální regulací.'
-    doloženo: 'Skála 2019, 2018; Bureš 1965 (kap. 6 Montáž a regulace strojů)'
+    doloženo: 'Skála 2019, 2018'
   - term: sestavení
     status: admitted
     note: 'Synonymum — méně technický registr.'
@@ -45,17 +45,13 @@ references:
     note: 'Detailní popis postupu montáže po restaurování originálního stroje 1410 — včetně sestavení astrolábu a kalendárního ústrojí.'
     key: skala-2018
     zoteroKey: NKIEQQ6E
-  - bibKey: buresHodinoveStroje1965
-    title: 'Bureš J., *Hodinové stroje I*. SPN, Praha 1965.'
-    note: 'Kap. 6 *Montáž a regulace strojů* — systematický postup montáže včetně kontroly záběru kol, paliček, vůle a chodu na sucho před nasazením oleje.'
-    key: bures-1965
 ---
 
 ## Výklad
 
 **Montáž** je zpětné složení hodinového stroje po [demontáži](/slovnik/demontaz) a opravě jednotlivých dílů. Je to **závěrečný krok restaurátorského zásahu** — po něm následuje pouze zkušební chod a finální regulace.
 
-### Standardní postup montáže (Bureš 1965, kap. 6)
+### Standardní postup montáže
 
 1. **Příprava** — všechny díly očištěné, opravené, zkontrolované, srovnané podle dokumentace
 2. **Předmontáž na sucho** — sestavení stroje bez oleje a bez závaží/pera, kontrola záběru kol, pohyblivosti hřídelů, vůle ložisek

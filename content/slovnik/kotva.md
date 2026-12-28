@@ -42,7 +42,7 @@ Bureš 1965 explicitně rozlišuje dva základní typy podle materiálu a konstr
 | **Krátkoramenná kotva** | mosaz, palety vsazené do drážek a přitažené ocelovou destičkou + 2 šroubky | menší stojací a stolní hodiny |
 
 > *„Dlouhoramenná kotva je zhotovena obvykle z jednoho kusu oceli, zakalená a popuštěná. Krátkoramenná kotva se vyrábí z mosazi. V ramenech jsou profrézovány drážky pro palety, které jsou do drážek vsazeny a přitaženy ocelovou destičkou vždy a dvěma šroubky. **Toto řešení usnadňuje i opravu kroku**.“*
-> — Bureš 1965, s. 179
+> — Bureš 1965, s. 100
 
 ### Záběrová vzdálenost — kritický parametr (Bureš 1965)
 
@@ -92,12 +92,12 @@ Materiál: tradičně mosaz pro tělo + ocelové palety (nebo rubínové kameny 
 > — ŠUMAVSKÝ, Josef Franta. *Česko-německý slovník.* 1851.
 
 > „V principu se každý krok skládá z **krokového kola** a **dílce, jenž působí zehrazování krokového kola a přenáší impuls na regulátor**. U některých kroků má tento dílec speciální název. **U kroků dnes nejvíce rozšířených se nazývá kotva**.“
-> — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 162.
+> — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 90.
 
 > „**Dlouhoramenná kotva** je zhotovena obvykle z jednoho kusu oceli, zakalená a popuštěná. **Krátkoramenná kotva** se vyrábí z mosazi. V ramenech jsou profrézovány drážky pro palety, které jsou do drážek vsazeny a přitaženy ocelovou destičkou a dvěma šroubky.“
-> — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 179.
+> — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 100.
 
 > „**Posadí-li se kotva níže** (zmenší se vzdálenost záběru), zůstává výstupní paleta trčet na zubu krokového kola. **Zvětšením záběrové vzdálenosti** se zvětší odpad u palety výstupní, zato paleta vstupní zůstává trčet. **Druhá paleta se chová vždy obráceně.**“
-> — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 180 (pravidla pro restaurátorskou diagnostiku).
+> — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 101 (pravidla pro restaurátorskou diagnostiku).
 
 <!-- Obrázky: zatím chybí — návrh: Dietzschold 1894 Tafel 4 Fig. 51, foto z Hodinária -->

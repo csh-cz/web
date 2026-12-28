@@ -80,7 +80,4 @@ ale **základní astronomický koncept** ekvivalentu nultého poledníku:
 > „Royal KonTiki Chronograph GMT s vlastním manufakturním chronografem na bázi kalibru Eterna 39“
 > — BÖHM, Ondřej a KNESPL, David. *Eterna. Návrat manufaktury.* HodinyKlenoty 2015.
 
-> Standardní novodobý popis: „Mechanické hodinky se samonátahem | kalibr X | hodiny, minuty, vteřinovka, GMT, datum“
-> — KNESPL, David. *HodinyKlenoty* časopisové reviews 2014–2015.
-
 <!-- Obrázky: zatím chybí — návrh: srovnání caller × traveler × world-timer schéma; foto Rolex GMT-Master „Pepsi“ -->

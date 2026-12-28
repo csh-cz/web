@@ -14,7 +14,7 @@ varianty:
 prekladyDe:
   - term: Sperrrad
     genus: n
-    zdroj: 'Berner, *Illustriertes Fachlexikon der Uhrmacherei*; Špatný 1882'
+    zdroj: 'Berner, *Illustriertes Fachlexikon der Uhrmacherei*; Špatný 1882 (kolo zpěrací, zavěrací, základkové)'
   - term: Rohatka
     genus: f
     note: 'V německé jihočeské hodinařině přejato z češtiny.'
@@ -43,7 +43,7 @@ references:
     zoteroKey: EQVW9VVP
   - key: spatny-1882
     title: 'Německo-český slovník pro hodináře a pouzdráře hodinářské'
-    citace: 'Sperrrad — kolo aretovací (rohatka).'
+    citace: 'Sperrrad — kolo zpěrací, zavěrací, základkové.'
     zoteroKey: W6VEJ854
 ---
 
@@ -76,5 +76,5 @@ Sklon **šikmé strany zubu** ovlivňuje sílu nutnou k jeho překonání: strm�
 > „Při každém úderu na cimbál přetočí **palec patnáctizubovou rohatku** o jeden zub, tato **rohatka je pak v každé poloze aretována klínem vtlačovaným mezi její zuby zpruhou**. V okamžiku zapadání zapadacího raménka je tedy závěrkové kolo v klidu, drženo klínem rohatky ve správné poloze.“
 > — SKÁLA, Petr. *Malé závěrkové kolečko na bicím stroji pražského orloje.* Pokroky matematiky, fyziky a astronomie 58 (2013), č. 3, s. 228.
 
-> „**Sperrrad** — kolo aretovací (rohatka).“
+> „**Sperrrad** — kolo zpěrací, zavěrací, základkové.“
 > — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882.

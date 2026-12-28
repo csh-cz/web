@@ -29,11 +29,11 @@ pribuzne:
 
 Rubínová ložiska zavedl do hodinářství v Anglii **Nicolas Fatio de Duillier** (1700). Princip: rubín má **mimořádně nízký součinitel tření** s ocelí (čep) a navíc je velmi tvrdý (Mohs 9, hned po diamantu) — neopotřebuje se ani po desetiletích chodu.
 
-Sušický 1900 popisuje funkci v palcovém kotouči:
+Sladkovský 1947 popisuje vodítko setrvačky:
 
-> „Vodítko bývá buď z granátu, rubínu nebo safiru zhotovené, a řez jeho má buďto tvar elipsy nebo půlměsíce, anebo jest tříhranný.“
+> „Vodítko bývá buď z granátu, rubínu nebo safíru zhotovené, a řez jeho má buďto tvar elipsy nebo půlměsíce, anebo jest tříhranný.“
 
-Také připomíná, že **rubín nenahrazuje olej** — i ložisko z drahokamu je nutno olejovati:
+Sušický 1900 připomíná, že **rubín nenahrazuje olej** — i ložisko z drahokamu je nutno olejovati:
 
 > „Je-li mnohými tvrzeno, že některý druh drahokamu činí olej zbytečným, na př. nahradí-li se rubín safirem, není to správné.“
 
@@ -62,11 +62,11 @@ V opěrném kotouči setrvačky se rubín objevuje jako **kotoučový kámen** (
 
 ## Reference
 
-> „Vodítko bývá buď z granátu, rubínu nebo safiru zhotovené, a řez jeho má buďto tvar elipsy nebo půlměsíce, anebo jest tříhranný.“
-> — SUŠICKÝ, V. R. *Hodinářství.* 1900, kapitola Krok kotvový.
+> „Vodítko bývá buď z granátu, rubínu nebo safíru zhotovené, a řez jeho má buďto tvar elipsy nebo půlměsíce, anebo jest tříhranný.“
+> — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
 > „Je-li mnohými tvrzeno, že některý druh drahokamu činí olej zbytečným, na př. nahradí-li se rubín safirem, není to správné.“
-> — SUŠICKÝ, V. R. *Hodinářství.* 1900.
+> — SUŠICKÝ, V. R. *Hodinářství.* 1900, s. 61.
 
 > „Rubinstein m. rubín. Gebohrt vrtaný; gebohrte Rubine vrtané rubíny; gebohrte Steine vrtané kamínky.“
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882, hesla Gebohrt a Rubin–.
