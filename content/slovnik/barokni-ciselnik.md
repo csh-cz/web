@@ -39,7 +39,7 @@ references:
     title: 'NPÚ ÚOP Josefov, *Návrh na prohlášení věžních hodin kostela sv. Jiljí v Markvarticích za kulturní památku*. 24. 1. 2017.'
     citace: '„Hodinová ručka byla větší, dosahovala ke středům cifer I–XII vyznačeným po obvodu ciferníku, a menší ručka minutová dosahovala jen k cifrám I–IIII menšího minutového ciferníku vyznačeného uvnitř ciferníku hodinového. Ručky a cifry byly pravděpodobně zlaceny."'
     key: npu-markvartice
-  - bibKey: bozekNoveMestskeHodiny1859
+  - bibKey: knesplRomualdBozekNeue2024
     title: 'Božek R., *Nové městské hodiny (Die neue Stadtuhr)*. 1859 (ed. Knespl 2024).'
     citace: '„Snadné a pohodlné odečítání času je vlastním účelem všech hodin a proto nejdůležitějším prvkem na vnější straně každých hodin zejména věžních nebo pouličních, jsou jejich číselníky. … Čím více se číslice prodlužují, tím kratší, a tedy méně viditelná je hodinová ručka což je rozhodně špatně."'
     note: 'Klíčové cs pravidlo design věžních ciferníků 19. století — vysvětluje logiku barokního schématu z hlediska čitelnosti z dálky.'

@@ -32,18 +32,18 @@ pribuzne:
   - restaurovani
   - konzervace
 references:
-  - bibKey: spatny1882nemeckoCeskySlovnik
+  - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
     citace: '„Reinigen čistiti, ciditi. Reinigung f. čistění, cídění; R. der Uhr č. hodin."'
     note: 'Špatný explicitně uvádí frázi „R. der Uhr — č. hodin" jako vžitý hodinářský úkon, ne jen obecné čištění.'
     key: spatny-1882
     zoteroKey: W6VEJ854
-  - bibKey: boukal1958opravyHodinek
+  - bibKey: boukalOpravyHodinekUrceno1958
     title: 'Boukal J., *Opravy hodinek: určeno pro hodináře a absolventy hodinářských škol*. 1958.'
     note: 'Kapitola o čištění hodinek — standardní postup: demontáž, čištění benzinem v ultrazvuku, sušení, naolejování, zpětná montáž.'
     key: boukal-1958
     zoteroKey: KQVUX5CB
-  - bibKey: skala2019markvartice
+  - bibKey: skalaZaverecnaZpravaRestaurovani2019
     title: 'Skála P., *Závěrečná zpráva o restaurování věžních hodin kostela sv. Jiljí v Markvarticích*. 2019.'
     citace: '„Důkladné očištění od nátěrů a poté nitroředidlem. Po vyschnutí byla napuštěna čistou napouštěcí fermeží."'
     note: 'Restaurátorský postup pro dřevěné komponenty (sochy apoštolů) — chemické čištění + finální napuštění fermeží.'

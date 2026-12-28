@@ -40,26 +40,29 @@ pribuzne:
   - doba-kyvu
   - regulace
 references:
-  - bibKey: martinekRehor1964
+  - bibKey: martinekZakladyHodinarstvi1964
     title: 'Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964, s. 12.'
+    pages: "12"
     citace: '„Mechanický oscilátor je těleso, na které působí síla (tzv. vratná síla) vracející hmotu oscilátoru stále do jedné polohy (tzv. střední polohy či nulové polohy). Výchylka oscilátoru ze střední polohy do úvrati (tj. krajní polohy) se nazývá amplituda. Je to např. úhel α na obr. 4, 5, 6."'
     note: 'Klíčová definice — explicitně definuje amplitudu jako úhlovou výchylku oscilátoru.'
     key: mr-1964
     zoteroKey: LXZWE6KE
-  - bibKey: martinekRehor1964p18
+  - bibKey: martinekZakladyHodinarstvi1964
     title: 'Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964, s. 18.'
+    pages: "18"
     citace: '„Ve skutečnosti se doba kyvu prodlužuje (hodiny se zpožďují), a to tím více, čím více se zvětšuje amplituda. Tuto tzv. cirkulární chybu můžeme pro určitou základní amplitudu kyvadla odstranit, a to změnou polohy čočky (pomocí regulační matice)."'
     note: 'Cirkulární chyba — souvislost mezi amplitudou a denním zpožděním kyvadlových hodin. Tabulka 1 (s. 19): základní amplituda × úchylka chodu v sekundách za den.'
     key: mr-1964-cirkular
     zoteroKey: LXZWE6KE
-  - bibKey: hajn1953amplituda
+  - bibKey: miroslavhajnZakladyJemneMechaniky1953
     title: 'Hajn M., *Základy jemné mechaniky a hodinářství*. 1953.'
     citace: '„Doba kyvu kyvadla rovnice (55) je zvýšena o ϕ²/52520 své hodnoty, tedy kyvadlo kývající s amplitudou ϕ stupňů se denně zpožďuje o 86400·ϕ²/52520 čili o R = 1,65·ϕ² s/d (rovnice 72). … Vadí však to, že amplituda nám kolísá, nechť jsou hodiny sebe dokonalejší. Je-li toto kolísání o q%, mění se amplituda v mezích Φ(1±q/100)."'
     note: 'Matematický aparát pro amplitudu — denní zpoždění hodin v závislosti na amplitudě (rovnice 72) + kolísání amplitudy (rovnice 73: ΔR = 0,033·q·ϕ² s/d). 53 výskytů „amplituda" v textu.'
     key: hajn-1953
     zoteroKey: 9MK4QIHS
-  - bibKey: boukal1958rozkyv
+  - bibKey: boukalOpravyHodinekUrceno1958
     title: 'Boukal J., *Opravy hodinek*. SPN 1958, s. 119, 157.'
+    pages: "119, 157"
     citace: '„Rozkyv setrvačky (amplituda) je kyv setrvačky z jedné úvratě do druhé čili z jednoho mrtvého bodu do druhého. U různých kroků je i rozkyv různý. … U válečkového kroku činí rozkyv 240 až 270°, u kroků kotvových až 330°. … Další důležitá vlastnost setrvačky je její rozkmit (rozkyv) čili amplituda."'
     note: 'Synonymie rozkyv = rozkmit = amplituda u setrvačky; typické hodnoty pro různé kroky.'
     key: boukal-1958

@@ -44,7 +44,7 @@ pribuzne:
   - ciselnik
   - barokni-ciselnik
 references:
-  - bibKey: knespl2018janProkes
+  - bibKey: knesplJanProkesHodinar2018
     title: 'Knespl D., *Jan Prokeš, hodinář ze Sobotky. 200 let od narození*. Zpravodaj Společnosti přátel starožitných hodin. 2018.'
     citace: '„Na soboteckou radniční věž umístil roku 1860, údajně jako první v Rakousku, hodiny s průsvitným podsvíceným číselníkem, aby vážení měšťané viděli, v kolik jdou z hospody domů."'
     note: 'Klíčové cs doložení Prokešovy priority — průsvitný podsvícený číselník 1860, 5 let před Hainzem na Pražském orloji.'
@@ -54,7 +54,7 @@ references:
     citace: '„Zřízení pak těchto nočních hodin průsvitných svěřených panu Hainzovi samému, kterýž se byl již léta 1856, když v radě městské byla řeč, aby ty hodiny byly obnoveny, za to přimlouval aby se k nim také přidělati dal ciferník času středního, jenž by v noci byl osvětlován."'
     note: 'Hainz navrhoval průsvitné podsvícení od 1856, realizoval v rámci velké opravy Pražského orloje 1865/66.'
     key: erben-orloj
-  - bibKey: chvalozpev1866
+  - bibKey: f.x.j.m.Chvalozpev1866
     title: 'F. X. J. M., *Chvalozpěv*. 1866 (strofa 11).'
     citace: '„Přidány dva ciferniky nově / Z obou radnice výklenku stran / Plynem osvícený v noční době / By se na ně ve tmách ohled bral. / By noční dobou čas zvěstovaly / Tak zevrubně, jako když je den / V noci účel pěstovaly…"'
     note: 'Dobová óda zaznamenala přidání průsvitných ciferníků k Pražskému orloji s plynovým osvětlením.'

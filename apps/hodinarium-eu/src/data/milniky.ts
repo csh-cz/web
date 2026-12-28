@@ -453,7 +453,7 @@ export const milniky: Milnik[] = [
       'Opat kláštera v St Albans navrhl kolem roku 1330 jeden z nejsložitějších astronomických orlojů ' +
       'středověku — s astrolábovým číselníkem, ukazatelem mořského přílivu, oválnými soukolími pro pohyb Slunce ' +
       'a Měsíce a vlastním krokem se dvěma „strob" koly a srpovými paletami („semicirculus") namísto obvyklého ' +
-      'vretenového kroku — a popsal jej v traktátu Tractatus Horologii Astronomici. Stroj byl vysoký jako člověk.',
+      'vřetenového kroku — a popsal jej v traktátu Tractatus Horologii Astronomici. Stroj byl vysoký jako člověk.',
     slovnik: 'orloj',
     bibKey: 'northGodsClockmakerRichard2005',
     zdroj: 'North 2005 — God’s Clockmaker: Richard of Wallingford and the Invention of Time',
@@ -749,16 +749,16 @@ export const milniky: Milnik[] = [
     oblast: 'svet',
     kategorie: 'vynalez',
     ikona: 'gears',
-    titulek: 'Horologium commune u Dondiho — nejstarší popis vretenového stroje',
+    titulek: 'Horologium commune u Dondiho — nejstarší popis vřetenového stroje',
     popis:
       'V první části Dondiho traktátu Tractatus astrarii má druhá kapitola „De inpositione communis horrologii ' +
       'in casamento inferiori" stylem i obsahem zvláštní postavení: Dondi tu na fol. 3a–3d odbočuje od popisu ' +
-      'astronomického stroje a stručně popisuje pohon — „commune horrologium" o devíti kolech s vretenovým ' +
+      'astronomického stroje a stručně popisuje pohon — „commune horrologium" o devíti kolech s vřetenovým ' +
       'krokem („frenum cum corona"), který do dolní kostry vsadil. Sám přitom přiznává, že popisuje jen letmo, ' +
       '„quoniam compositio ejus multiformis et comunis est" — protože konstrukce je rozmanitá a všeobecně ' +
       'známá — a několikrát odkáže „eo penitus modo quo facere solent communia horrologia componentes". ' +
       'Pasáž je nejstarším dochovaným popisem konstrukce běžných mechanických hodin své doby a vůbec ' +
-      'první svědectví o vretenovém kroku v textu, který se nevěnuje jen samotnému hodinovému řemeslu. ' +
+      'první svědectví o vřetenovém kroku v textu, který se nevěnuje jen samotnému hodinovému řemeslu. ' +
       'Je v původní redakci Dondiho autografu Padua D 39 (verze A, Biblioteca Capitolare Vescovile), ' +
       'datovaného Emmanuelem Poullem do environs 1380. Pozdější verze B a verze C (mj. Eton 172, ' +
       'jejichž rok opsání není přesně znám) text přebírají s drobnými variantami.',

@@ -34,7 +34,7 @@ isStub: true
 references:
   - bibKey: balbinAdmirandumRarumOpus1681
     note: 'BALBÍN, B. (Šlajer). *Admirandum… Horologium*. Praha 1681, Caput XII. Latinské vectis / počeštěné „vekta" pro páková ramena ve stroji orloje.'
-  - bibKey: spatny1882nemeckoCeskySlovnik
+  - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
     note: 'Heslo Hebel — páka.'
     key: spatny-1882

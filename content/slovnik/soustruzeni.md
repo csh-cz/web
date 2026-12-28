@@ -34,23 +34,23 @@ pribuzne:
   - hridelik-orloje
   - pastorek
 references:
-  - bibKey: spatny1882nemeckoCeskySlovnik
+  - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
     citace: '„Drehbank ť. velký soustruh. Drehbankspindel f. vřeteno soustruhu, vřeteno soustružní. Drehbankspitze f., Drehspitze špička soustružní, bodec soustružní. Drehbankwange f. stranice soustruhu, s. soustružní. Drechselabfälle pl., Drechselspäne, Drehspäne soustružky, okružky, ostružky, odstružky, struhovačky. Dreheisen n. struh, želízko soustružní. Drehen točití; das Drehen točení."'
     note: 'Špatný má kompletní rodinu Dreh- — celý technologický slovník soustružení 19. století. Klíčový zdroj pro DE/cs ekvivalence.'
     key: spatny-1882
     zoteroKey: W6VEJ854
-  - bibKey: hajn1953jemnaMechanika
+  - bibKey: miroslavhajnZakladyJemneMechaniky1953
     title: 'Hajn M., *Základy jemné mechaniky a hodinářství*. 1953.'
     note: 'Kap. *Obrábění* — soustružení v jemné mechanice, specifika hodinářského soustruhu.'
     key: hajn-1953
     zoteroKey: 9MK4QIHS
-  - bibKey: boukal1958opravyHodinek
+  - bibKey: boukalOpravyHodinekUrceno1958
     title: 'Boukal J., *Opravy hodinek*. SPN 1958.'
     note: 'Kapitola o výrobě a opravě hodinkových čepů — soustružení na hodinářském soustruhu.'
     key: boukal-1958
     zoteroKey: KQVUX5CB
-  - bibKey: vajsar2005prim
+  - bibKey: vajsarTechnologieNaramkovychHodinek2005
     title: 'Vajsar J., *Technologie náramkových hodinek Prim*. 2005.'
     note: 'Sériová výroba — automatické soustruhy a frézky pro hodinkové součásti v podniku Prim, Nové Město nad Metují.'
     key: vajsar-2005

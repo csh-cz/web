@@ -35,17 +35,17 @@ pribuzne:
   - restaurovani
   - regulace
 references:
-  - bibKey: skala2019markvartice
+  - bibKey: skalaZaverecnaZpravaRestaurovani2019
     title: 'Skála P., *Závěrečná zpráva o restaurování věžních hodin kostela sv. Jiljí v Markvarticích*. 2019.'
     citace: '„Stroj orloje byl po skončení restaurátorského zásahu zpětně namontován ve věži a uveden do zkušebního chodu."'
     key: skala-2019
     zoteroKey: 2JSQST94
-  - bibKey: skala2018prazskyOrloj
+  - bibKey: skalaZaverecnaZpravaRestaurovani2018
     title: 'Skála P., *Závěrečná zpráva o restaurování stroje a příslušenství Pražského orloje*. 2018.'
     note: 'Detailní popis postupu montáže po restaurování originálního stroje 1410 — včetně sestavení astrolábu a kalendárního ústrojí.'
     key: skala-2018
     zoteroKey: NKIEQQ6E
-  - bibKey: bures1965hodinoveStrojeI
+  - bibKey: buresHodinoveStroje1965
     title: 'Bureš J., *Hodinové stroje I*. SPN, Praha 1965.'
     note: 'Kap. 6 *Montáž a regulace strojů* — systematický postup montáže včetně kontroly záběru kol, paliček, vůle a chodu na sucho před nasazením oleje.'
     key: bures-1965

@@ -155,7 +155,7 @@ const wipStatus = detailVisible && showsWipBanner(detail.data.workflow) ? detail
       {(!krok.references || krok.references.length === 0) && (
         <aside class="krok-stub-note">
           <p>
-            <strong>Podrobný technický článek je zatím stub.</strong>
+            <strong>Podrobný technický článek zatím chybí.</strong>
             Připravujeme rozšířený text s nákresy mechanizmu, funkčním schématem
             a srovnáním přesnosti. Pokud disponujete technickou dokumentací,
             ozvěte&nbsp;se nám.
@@ -169,11 +169,7 @@ const wipStatus = detailVisible && showsWipBanner(detail.data.workflow) ? detail
           <ol>
             {krok.references.map((r) => {
               // Branch 1: bibKey (primárně, ISO 690 přes citeproc-js)
-              if (r.bibKey) {
-                const cslItem = getRef(r.bibKey);
-                if (!cslItem) {
-                  return <li><code>{r.bibKey}</code> <em>(nenalezeno v references.json — spusť pnpm refs:sync)</em></li>;
-                }
+              if (r.bibKey && getRef(r.bibKey)) {
                 const formatted = formatCite(r.bibKey) ?? r.bibKey;
                 return (
                   <li>
@@ -255,7 +251,7 @@ const wipStatus = detailVisible && showsWipBanner(detail.data.workflow) ? detail
     <footer class="article-byline">
       <span class="byline-author">Český spolek horologický</span>
       <span class="byline-sep" aria-hidden="true">·</span>
-      <span class="byline-date">Stub profil — připravujeme rozšířený technický popis</span>
+      <span class="byline-date">Stručný záznam, budeme ho doplňovat</span>
     </footer>
   </article>
 </Base>

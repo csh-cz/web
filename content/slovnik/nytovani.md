@@ -41,13 +41,13 @@ pribuzne:
   - klecovy-ram
   - klin-zapadky
 references:
-  - bibKey: spatny1882nemeckoCeskySlovnik
+  - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
     citace: '„Annieten přinýtovati. Vernieten zanýtovati něco; das Vernieten zanýtování. Nieten nýtovati."'
     note: 'Špatný systematicky pokrývá DE rodinu Niet-. Klíčový zdroj pro DE/cs ekvivalence v 19. století.'
     key: spatny-1882
     zoteroKey: W6VEJ854
-  - bibKey: bures1965hodinoveStrojeI
+  - bibKey: buresHodinoveStroje1965
     title: 'Bureš J., *Hodinové stroje I*. SPN, Praha 1965.'
     note: 'Kap. *Spojování součástí* — nýtování jako trvalý mechanický spoj, srovnání s pájením a šroubováním.'
     key: bures-1965

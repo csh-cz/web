@@ -33,12 +33,12 @@ pribuzne:
   - konzervace
   - klecovy-ram
 references:
-  - bibKey: skala2019markvartice
+  - bibKey: skalaZaverecnaZpravaRestaurovani2019
     title: 'Skála P., *Závěrečná zpráva o restaurování věžních hodin kostela sv. Jiljí v Markvarticích*. 2019.'
     citace: '„Orloj byl zastaven 8. ledna 2018 a následovala demontáž… 4. Demontáž a restaurování dřevěných soch na líci orloje. Dřevěné sochy na líci orloje byly demontovány a odvezeny do ateliéru."'
     key: skala-2019
     zoteroKey: 2JSQST94
-  - bibKey: skala2018prazskyOrloj
+  - bibKey: skalaZaverecnaZpravaRestaurovani2018
     title: 'Skála P., *Závěrečná zpráva o restaurování stroje a příslušenství Pražského orloje*. 2018.'
     citace: '„Astroláb – demontáž všech částí kromě základní desky."'
     note: 'Astroláb pražského orloje má dvojvrstvý plech (zadní + přední s rytinami) — demontáž vyžaduje speciální postup pro zachování originální měděné rytiny.'

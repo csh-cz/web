@@ -40,19 +40,20 @@ pribuzne:
   - chronometr
   - isochronismus
 references:
-  - bibKey: hajn1953dennichod
+  - bibKey: miroslavhajnZakladyJemneMechaniky1953
     title: 'Hajn M., *Základy jemné mechaniky a hodinářství*. 1953.'
     citace: '„V hodinářství je zvykem chod hodin udávat počtem sekund, oč se hodiny denně zpožďují nebo předbíhají. Zpoždění hodin, zaviněné útlumem bude R = 86400·(λ-1)·c/(4·D) = 4380·(λ-1)² (rovnice 47). Místo poměru λ můžeme zavést percentuální úbytek amplitudy (každým kyvem amplituda se zmenší o q procent) a pak R = 4380·(q/100)² = 0,438·q² (rovnice 48)."'
     note: 'Hajn odvozuje denní úchylku chodu z fyziky kmitání — souvislost s útlumem (viskózní tření, prosté tření), nestabilitou amplitudy, cirkulární chybou.'
     key: hajn-1953
     zoteroKey: 9MK4QIHS
-  - bibKey: martinekRehor1964dennichod
+  - bibKey: martinekZakladyHodinarstvi1964
     title: 'Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964, s. 19.'
+    pages: "19"
     citace: 'Tab. 1: „Úchylky chodu způsobené proměnlivou velikostí vratné síly. Základní amplituda × úchylka chodu v s/dan vyvolaná nestálostí amplitudy v rozsahu ±0,5° / ±1° / ±2°."'
     note: 'Tabulka denní úchylky chodu v sekundách za den (s/d) pro různé amplitudy a jejich kolísání.'
     key: mr-1964
     zoteroKey: LXZWE6KE
-  - bibKey: boukal1958regulace
+  - bibKey: boukalOpravyHodinekUrceno1958
     title: 'Boukal J., *Opravy hodinek*. SPN 1958.'
     note: 'Kap. *Regulace hodinek* — měření denní úchylky chodu, používání chronografu (timegrapher) pro detekci tempa.'
     key: boukal-1958

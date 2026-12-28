@@ -807,6 +807,8 @@ const slovnikPreklad = z.object({
 const slovnikReference = z.object({
   bibKey: z.string().optional(),
   title: z.string().optional(),
+  // jen u pramenů mimo Zotero; i vnitřní cesta (/sbirka/…)
+  url: z.union([z.string().url(), z.string().regex(/^\/[^\s]*/)]).optional(),
   citace: z.string().optional(),                   // doslovný citát z pramene
   pages: z.string().optional(),
   note: z.string().optional(),

@@ -38,7 +38,7 @@ pribuzne:
   - vlasek
   - herstuk
 references:
-  - bibKey: spatny1882nemeckoCeskySlovnik
+  - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
     citace: '„Hart tvrdý. Härte f. tvrdost. Härten kaliti; das H. kalení. Härtlich natvrdlý, přitvrdlý. Hartloth n. tvrdá pajka. Hartlöthen spájeti na tvrdo. Härtung f. kalení."'
     note: 'Špatný systematicky pokrývá celou rodinu Härt- — kalení, tvrdost, tvrdá pajka, spájení na tvrdo.'
@@ -49,12 +49,12 @@ references:
     citace: '„Herštukové, v kterých čepové hřídelní kola minutního jdou … čepové nebyli voceloví, než toliko v hertu kalení."'
     note: 'Staročes. terminologie — „v hertu" (= v ohni výhně) kalený. Technologický kontext 16. století: čep neměl být z plné oceli, stačilo povrchové zakalení.'
     key: taborsky-1570
-  - bibKey: hajn1953jemnaMechanika
+  - bibKey: miroslavhajnZakladyJemneMechaniky1953
     title: 'Hajn M., *Základy jemné mechaniky a hodinářství*. 1953.'
     note: 'Doloženo v textu — kapitola o materiálech hodinových strojů, kalení a popouštění oceli pro palety, čepy a pružiny.'
     key: hajn-1953
     zoteroKey: 9MK4QIHS
-  - bibKey: bures1965hodinoveStrojeI
+  - bibKey: buresHodinoveStroje1965
     title: 'Bureš J., *Hodinové stroje I*. SPN, Praha 1965.'
     note: 'Kap. *Materiály* — kalení a popouštění oceli pro hodinářské součásti.'
     key: bures-1965

@@ -32,18 +32,18 @@ pribuzne:
   - cisteni
   - demontaz
 references:
-  - bibKey: klimszovaChalupova2021
+  - bibKey: klimszovaRestaurovaniModeluOlomouckeho2021
     title: 'Klimszová V., Chalupová J., *Restaurování modelu olomouckého orloje s přední malovanou deskou*. FKR — Fórum konzervátorů-restaurátorů, 2021, vol. XI, č. 1.'
     note: 'Časopis FKR je primární cs odborné fórum konzervátorů-restaurátorů; restaurátorský zásah Klimszové & Chalupové explicitně rozlišuje konzervační (stabilizační) a restaurátorské (obnovující) prvky.'
     key: klimszova-2021
     zoteroKey: 23F9IU29
-  - bibKey: konzervatorskaZprava
+  - bibKey: masarykovauniverzitaUvodStudiaDejepisua
     title: 'Masarykova univerzita, *Úvod do studia dějepisu* (2. díl). Konzervátorská praxe.'
     citace: '„Z mého pohledu konzervátora je nejdůležitější částí práce vlastní příprava modelů na výstavu. V konzervátorské zprávě uvádím detaily týkající se jejich identifikace, stavu před konzervováním, průzkumu, pracovního postupu, stavu po konzervování, použitých materiálů, doporučených podmínek uložení a dokumentace."'
     note: 'Metodologická šablona konzervátorské zprávy — strukturuje proces od identifikace přes pracovní postup k dokumentaci.'
     key: muni-konzervace
     zoteroKey: 44GR383H
-  - bibKey: komzak2017aschau
+  - bibKey: komzakZehnJahreUhrenstube
     title: 'Komzak K., *Zehn Jahre Uhrenstube Aschau*. 2017.'
     citace: '„Ein wesentliches Merkmal der Museumsphilosophie der Uhrenstube Aschau besteht darin, dass… in erster Linie das Werk der Uhr… in seiner technischen, handwerklichen und gestalterischen Vielfalt gezeigt wird. Ziel der Restaurierung und Instandsetzung der Uhren ist neben deren Funktionsfähigkeit die weitgehende Erhaltung des Originalzustandes, ihrer Authentizität, des Zustandes in situ."'
     note: 'DE most: Erhaltung des Originalzustandes = cs „konzervace originálního stavu". Klíčová zásada muzejní filozofie hodinářských sbírek.'

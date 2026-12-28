@@ -46,7 +46,7 @@ references:
     note: "Rukopis AHMP, fond 3 (Sbírka úředních knih a rukopisů), sign. 1867."
   - bibKey: teigeJanaTaborskehoKlokotske1901
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
-  - bibKey: spatny1882nemeckoCeskySlovnik
+  - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
     note: 'Heslo Hebenagel (= zvedací kolík) — DE odpovídající Táborského „palice" jako spouštěcí palec staročes. orlojového bicího ústrojí.'
     key: spatny-1882

@@ -133,9 +133,15 @@ export function formatCite(bibKey: string, opts: FormatOptions = {}): string | n
   // Název končící tečkou („… — Wikipedie.") + tečka ze stylu = dvě tečky.
   html = html.replace(/\.<\/i>\./g, '.</i>');
 
+  // Místo vydání bez nakladatele a prázdné „In:" po sobě nechávají čárku nebo
+  // předložku před tečkou („Praha, .", „In: .").
+  html = html.replace(/,\s+\.(?=\s|<|$)/g, '.').replace(/\s*In:\s*\.(?=\s|<|$)/g, '');
+
   // Pokud má caller `pages` override, přidej " s. <pages>" za větu citace.
   if (opts.pages) {
-    html += ` s. ${opts.pages}.`;
+    // `pages` bývá „12–14", „s. 12–14" i slovní údaj („ID 1248", „pozn. 5").
+    const p = opts.pages.replace(/^s\.\s*/, '');
+    html += /^\d/.test(p) ? ` s. ${p}.` : ` ${p}.`;
   }
 
   formatCache.set(key, html);

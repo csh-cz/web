@@ -45,17 +45,17 @@ crossRefs:
   kroky:
     - amantuv-krok
 references:
-  - bibKey: susicky1900hodinarstvi
+  - bibKey: susickyHodinarstviProPraktickou1900
     title: "Sušický V. R., *Hodinářství*. Praha 1900."
     pages: "s. 172 (Amant 1741)"
     key: susicky-1900
     zoteroKey: V4C6HXI4
-  - bibKey: hajn1953jemnaMechanika
+  - bibKey: miroslavhajnZakladyJemneMechaniky1953
     title: "Hajn M., *Základy jemné mechaniky a hodinářství*. Praha 1953."
     note: "Obrázek 139 — Amantův krok."
     key: hajn-1953
     zoteroKey: 9MK4QIHS
-  - bibKey: dietzschold1905
+  - bibKey: dietzscholdHemmungenUhrenIhre1905
     title: "Dietzschold C., 1905."
     note: "Generický nadřazený termín Stiftengang pro Amantův + Brocotův + Roskopfův typ."
     key: dietzschold-1905

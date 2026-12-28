@@ -55,7 +55,7 @@ references:
     note: "Rukopis AHMP, fond 3 (Sbírka úředních knih a rukopisů), sign. 1867."
   - bibKey: teigeJanaTaborskehoKlokotske1901
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
-  - bibKey: spatny1882nemeckoCeskySlovnik
+  - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
     note: 'Hesla Saite, Draht, Seil — DE odpovídající moderní cs označení tažných spojovacích prvků hodinového stroje (struna pera, drát táhel, lano závaží).'
     key: spatny-1882

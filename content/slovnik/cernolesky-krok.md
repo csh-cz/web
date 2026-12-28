@@ -38,7 +38,7 @@ pribuzne:
   - krok
   - kotva
   - kotvovy-krok
-definice: "Vratný kotvový krok s kotvou svinutou z ocelového plechu. Typický prvek lidového jihoněmeckého hodinářství ze Schwarzwaldu (Černý les). Zaveden na přelomu 18. a 19. století, kdy nahradil vretenový krok v lidových hodinách. Levné, robustní, výrobně jednoduché řešení pro hodiny vyráběné v selských dílnách jako vedlejší zaměstnání zemědělců."
+definice: "Vratný kotvový krok s kotvou svinutou z ocelového plechu. Typický prvek lidového jihoněmeckého hodinářství ze Schwarzwaldu (Černý les). Zaveden na přelomu 18. a 19. století, kdy nahradil vřetenový krok v lidových hodinách. Levné, robustní, výrobně jednoduché řešení pro hodiny vyráběné v selských dílnách jako vedlejší zaměstnání zemědělců."
 crossRefs:
   kroky:
     - cernolesky-krok
@@ -48,11 +48,11 @@ references:
     url: "https://kralovstvihodin.cz/slovnicek/"
     note: '„krok kotvový černoleský — krok s kotvou svinutou z ocelového plechu. Typický prvek lidového jihoněmeckého hodinářství ze Schwarzwaldu (odtud název černoleský krok). Zaveden na přelomu 18. a 19. století, kde vystřídal krok vřetenový.'
     key: kh-cernolesky
-  - bibKey: bures1965hodinoveStrojeI
+  - bibKey: buresHodinoveStroje1965
     title: "Bureš J., *Hodinové stroje I*. SPN, Praha 1965."
     note: 'Černoleský krok jako lidová varianta vratného kotvového kroku s kotvou svinutou z ocelového plechu — typický pro Schwarzwaldské lidové hodiny 19. století.'
     key: bures-1965
-  - bibKey: martinekRehor1968
+  - bibKey: martinekMechanischeUhren1968
     title: "Martínek B., Řehoř J., *Mechanische Uhren*. SNTL/DE překlad, Praha 1968."
     note: 'Schwarzwälder Hemmung / Blechanker — most k DE/EN/FR terminologii.'
     key: mr-1968
@@ -60,7 +60,7 @@ references:
 
 ## Výklad
 
-**Vratný kotvový krok s kotvou svinutou z plechu** — charakteristický prvek **lidového jihoněmeckého hodinářství** ze **Schwarzwaldu (Černého lesa)**. Zaveden na **přelomu 18. a 19. století**, kdy nahradil starší [vretenový krok](/kroky/vretenovy-krok) v lidových (zemědělských) hodinách.
+**Vratný kotvový krok s kotvou svinutou z plechu** — charakteristický prvek **lidového jihoněmeckého hodinářství** ze **Schwarzwaldu (Černého lesa)**. Zaveden na **přelomu 18. a 19. století**, kdy nahradil starší [vřetenový krok](/kroky/vretenovy-krok) v lidových (zemědělských) hodinách.
 
 **Funkce kotvy** je shodná s běžným [vratným kotvovým krokem](/kroky/kotvovy-krok) (Hooke 1666), ale **konstrukce** je radikálně **levnější** a **výrobně jednodušší**:
 - Kotva není kovaná ze železa (jako klasicky), ale **svinutá z ocelového plechu** (Blechanker)
@@ -78,5 +78,5 @@ Detailní popis → **[Černoleský krok v sekci Kroky](/kroky/cernolesky-krok)*
 ## Související
 
 - [kotvový krok (vratný)](/kroky/kotvovy-krok) — sofistikovanější bratranec
-- [vretenový krok](/kroky/vretenovy-krok) — předchůdce v lidových hodinách
+- [vřetenový krok](/kroky/vretenovy-krok) — předchůdce v lidových hodinách
 - [krok](/slovnik/krok), [kotva](/slovnik/kotva) — slovník

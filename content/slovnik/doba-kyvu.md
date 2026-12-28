@@ -43,20 +43,22 @@ pribuzne:
   - cirkularni-chyba
   - isochronismus
 references:
-  - bibKey: martinekRehor1964dobakyvu
+  - bibKey: martinekZakladyHodinarstvi1964
     title: 'Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964, s. 18.'
+    pages: "18"
     citace: '„Doba kyvu se prodlužuje (hodiny se zpožďují), a to tím více, čím více se zvětšuje amplituda."'
     note: 'MR explicitně mluví o „době kyvu" jako standardním termínu. Souvislost s cirkulární chybou.'
     key: mr-1964
     zoteroKey: LXZWE6KE
-  - bibKey: hajn1953dobakyvu
+  - bibKey: miroslavhajnZakladyJemneMechaniky1953
     title: 'Hajn M., *Základy jemné mechaniky a hodinářství*. 1953.'
     citace: '„Pohybová rovnice dostane nový člen, vyjadřující útlum a zní pak J·d²ϕ/dt² + D·ϕ + c·dϕ/dt = 0 (rovnice 43). Řešení této rovnice vede k těmto výsledkům: Předně pohyb zůstává harmonickým, ale amplituda klesá podle exponenciální křivky ϕ = ϕ₀·e^(-ct/2J). Za druhé útlum prodlouží dobu kyvu na T_t = T·√(1 + c²/4·D·J) (rovnice 45)."'
     note: 'Hajn odvozuje dobu kyvu z pohybové rovnice oscilátoru — vliv útlumu (viskózní + prosté tření), vliv amplitudy (cirkulární chyba).'
     key: hajn-1953
     zoteroKey: 9MK4QIHS
-  - bibKey: bures1965cinnaDelka
+  - bibKey: buresHodinoveStroje1965
     title: 'Bureš J., *Hodinové stroje I*. SPN, Praha 1965, s. 52.'
+    pages: "52"
     citace: '„Činnou délku fyzického kyvadla tvoří vzdálenost od bodu otáčení (tj. závěsu) do středního bodu kyvu. Střední bod kyvu se nachází u kyvadla fyzického uprostřed mezi středem (těžištěm) čočky a těžištěm kyvadla."'
     note: 'Bureš definuje „činnou délku kyvadla" L pro výpočet doby kyvu T = 2π√(L/g).'
     key: bures-1965

@@ -31,6 +31,7 @@ import catalog from '../data/catalog.json';
 import { getCollection } from 'astro:content';
 import Card from './Card.astro';
 import { clanekHref } from '../data/url-helpers';
+import { soupisTitles } from '../utils/soupisTitle';
 import type { CatalogEntry } from '../data/catalog-types';
 
 const catalogEntries = catalog as CatalogEntry[];
@@ -114,6 +115,12 @@ async function loadTitles(type: string) {
   };
   const coll = collMap[type];
   if (!coll) return;
+  if (type === 'soupis') {
+    // Záznamy soupisu nemají `title`, nadpis se skládá z místa, roku a hodináře.
+    const vse = await getCollection('soupis-veznich-hodin');
+    titleMap[type] = Object.fromEntries(soupisTitles(vse.map((e) => e.data)));
+    return;
+  }
   const all = await getCollection(coll as never);
   for (const e of all) {
     // @ts-expect-error - heterogeneous collection types

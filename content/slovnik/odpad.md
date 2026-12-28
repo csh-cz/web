@@ -43,13 +43,13 @@ pribuzne:
   - krokove-kolo
 references:
   - key: martinek-rehor-1964
-    bibKey: martinek_rehor_1964
+    bibKey: martinekZakladyHodinarstvi1964
     title: "Základy hodinářství"
     citace: "Po ukončení popudu je krokové kolo uvolněno a proběhne odpadem, až narazí zub b na záchytnou plochu druhé palety."
     pages: "40"
     zoteroKey: LXZWE6KE
   - key: bures-1974
-    bibKey: bures_1974
+    bibKey: buresHodinoveStrojeIII1974
     title: "Hodinové stroje III"
     citace: "Současně provádíme kontrolu vnějšího i vnitřního pádu a polohy zubů v okamžiku odpadu."
     pages: "84"

@@ -39,11 +39,11 @@ references:
     url: "https://kralovstvihodin.cz/slovnicek/"
     note: "„krok dvoupákový (systém chevalier de béthune) — nejstarší druh ze skupiny rohatkových kroků s plochým krokovým kolem s čelním ozubením. Připisován Chevalierovi de Béthune."
     key: kh-de-bethune
-  - bibKey: bures1965hodinoveStrojeI
+  - bibKey: buresHodinoveStroje1965
     title: "Bureš J., *Hodinové stroje I*. SPN, Praha 1965."
     note: 'De Béthunův dvoupákový krok jako experimentální rohatková konstrukce 18. století s plochým krokovým kolem a dvěma páčkami; historicky málo rozšířen, ale dokumentuje hledání alternativ ke klasické geometrii kroku.'
     key: bures-1965
-  - bibKey: martinekRehor1968
+  - bibKey: martinekMechanischeUhren1968
     title: "Martínek B., Řehoř J., *Mechanische Uhren*. SNTL/DE překlad, Praha 1968."
     note: 'Béthune-Hemmung / doppelhebelige Hemmung — most k DE/EN/FR terminologii.'
     key: mr-1968
@@ -53,7 +53,7 @@ references:
 
 **Nejstarší druh ze skupiny rohatkových kroků** s **plochým krokovým kolem s čelním ozubením** a **dvěma pákami**. Připisován **Chevalierovi de Béthune** (Francie, 18. století).
 
-Tento krok stojí mimo hlavní vývojovou linii kroků pro kapesní hodinky (vretenový → válcový → páčkový) a kyvadlové hodiny (kotvový vratný → Grahamův klidový). Jde o **experimentální typ** zkoumající alternativní geometrie přenosu popudu — s **rohatkovým kolem** (plochá deska se zuby na čele, ne na obvodu) a **dvěma páčkami** přenášejícími pohyb.
+Tento krok stojí mimo hlavní vývojovou linii kroků pro kapesní hodinky (vřetenový → válcový → páčkový) a kyvadlové hodiny (kotvový vratný → Grahamův klidový). Jde o **experimentální typ** zkoumající alternativní geometrie přenosu popudu — s **rohatkovým kolem** (plochá deska se zuby na čele, ne na obvodu) a **dvěma páčkami** přenášejícími pohyb.
 
 Krok historicky **málo rozšířen**, ale představuje **rané zkoumání alternativních geometrií**, které později vedlo k modernějším řešením (švýcarský páčkový, co-axial).
 

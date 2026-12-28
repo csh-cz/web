@@ -152,9 +152,9 @@ export const kroky: Krok[] = [
      */
     references: [
       { bibKey: 'knesplRobertuvKrokOprava2023' },
-      { bibKey: 'knesplJanProkesHodinar2018a', note: 'Pozn. 1 — biografie Jana Prokeše ze Sobotky (1818–1890), hlavního českého uživatele kroku.' },
+      { bibKey: 'knesplJanProkesHodinar2018', note: 'Pozn. 1 — biografie Jana Prokeše ze Sobotky (1818–1890), hlavního českého uživatele kroku.' },
       { bibKey: 'michalHodinyOdGnomonu1980', pages: '87', note: 'Pozn. 2 — první vydání, zde poprvé v češtině označení „krok Roberta de Sancerre" (chybné).' },
-      { bibKey: 'michalHodinyOdGnomonu1987a', pages: '78', note: 'Pozn. 3 — druhé vydání, chyba převzata.' },
+      { bibKey: 'michalHodinyOdGnomonu1987', pages: '78', note: 'Pozn. 3 — druhé vydání, chyba převzata.' },
       { bibKey: 'grosEchappementsDhorlogesMontres1913', pages: '70–71', note: 'Pozn. 4–5 — primární popis kroku z roku 1913, zdroj francouzského „Robert de Sancerre".' },
       { bibKey: 'saunierTreatiseModernHorology1887', pages: '564', note: 'Pozn. 6 — anglická kritika kroku, autor neuveden („provincial clockmaker").' },
       {
@@ -398,7 +398,7 @@ export const kroky: Krok[] = [
     shrnuti:
       'Vratný kotvový krok s kotvou svinutou z ocelového plechu. Typický prvek lidového jihoněmeckého hodinářství ze Schwarzwaldu. Levné, robustní řešení pro masovou výrobu nástěnných hodin (kuckuhren).',
     charakteristika:
-      'Nahradil vretenový krok v lidových hodinách. Nízká přesnost (~30 s/den), ale dostupný v selských dílnách. V Čechách běžně dovážený + lokální kopie (Krušné hory, Šumava).',
+      'Nahradil vřetenový krok v lidových hodinách. Nízká přesnost (~30 s/den), ale dostupný v selských dílnách. V Čechách běžně dovážený + lokální kopie (Krušné hory, Šumava).',
     relatedSlugs: [],
     skupina: 'klasicke',
   },
@@ -474,7 +474,7 @@ export const kroky: Krok[] = [
     vynalezce: 'Flammenville',
     rok: '18. st.',
     shrnuti:
-      'Modifikace vretenového kroku, v níž jsou původní palety nahrazeny válečky s plošnými výbrusy. Pokus o vylepšení rovnoměrnosti vretenového kroku.',
+      'Modifikace vřetenového kroku, v níž jsou původní palety nahrazeny válečky s plošnými výbrusy. Pokus o vylepšení rovnoměrnosti vřetenového kroku.',
     charakteristika:
       'Historicky málo rozšířený typ. Technická kuriozita 18. století.',
     relatedSlugs: [],

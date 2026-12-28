@@ -50,12 +50,12 @@ crossRefs:
   kroky:
     - anglicky-kotvovy-krok
 references:
-  - bibKey: martinek1964zakladyHodinarstvi
+  - bibKey: martinekZakladyHodinarstvi1964
     title: "Martínek J., Řehoř V., *Základy hodinářství*. SPN Praha 1964."
     note: 'Cs terminologie kotvových kroků — „anglický" / „švýcarský" / „jen kotvový". Termín páčkový krok v textu nevyskytuje.'
     key: martinek-1964
     zoteroKey: ENIN3P86
-  - bibKey: susicky1900hodinarstvi
+  - bibKey: susickyHodinarstviProPraktickou1900
     title: "Sušický V. R., *Hodinářství*. Praha 1900."
     pages: "s. 310"
     note: "Volný krok dělí se na krok kotvový a chronometrový. Volný krok kotvový jest nejvíce rozšířen u kapesních hodinek."
@@ -72,11 +72,11 @@ references:
     note: "Its parts are the same as in the Swiss lever escapement. The difference is in the shape of the escape wheel teeth, which are pointed. The impulse is taken entirely by the pallet stones."
     url: "https://dictionary.fhs.swiss/?l=en"
     key: berner-fhs
-  - bibKey: bures1965hodinoveStrojeI
+  - bibKey: buresHodinoveStroje1965
     title: "Bureš J., *Hodinové stroje I*. SPN, Praha 1965."
     note: 'Mudgeův (anglický) kotvový krok jako první volný (detached) krok pro kapesní hodinky — setrvačka je v kontaktu s krokem pouze v okamžiku popudu a odjištění, mezi nimi kýve volně. Předchůdce moderního švýcarského kroku.'
     key: bures-1965
-  - bibKey: martinekRehor1968
+  - bibKey: martinekMechanischeUhren1968
     title: "Martínek B., Řehoř J., *Mechanische Uhren*. SNTL/DE překlad, Praha 1968."
     note: 'englische Ankerhemmung / Mudge lever escapement — most k DE/EN/FR terminologii (English lever escapement, échappement à ancre anglais).'
     key: mr-1968

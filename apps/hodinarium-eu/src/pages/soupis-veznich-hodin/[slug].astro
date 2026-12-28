@@ -15,6 +15,7 @@ import { pramenTooltip, extractWikiTitle } from '../../utils/referenceTypes';
 import { formatCite, getRef } from '../../utils/cite';
 import { deadLinkAttrs } from '../../utils/dead-links';
 import { isPubliclyBuildable, showsWipBanner } from '../../utils/workflow-visibility';
+import { soupisTitles } from '../../utils/soupisTitle';
 import CrossRefs from '../../components/CrossRefs.astro';
 
 /** Auto-detekce typu pramene z URL (když není explicitně uveden v frontmatteru).
@@ -121,7 +122,7 @@ const clanekHref = (slug: string) => `/${clanekBySlug.get(slug)?.category ?? 'cl
 const nedatovano = d.rok === '?' || d.rok === 'nedatováno';
 const rokText = nedatovano ? 'nedatováno' : String(d.rok);
 const hodinarText = d.hodinarText === 'neznámý' ? '' : d.hodinarText;
-const pageTitle = `${d.puvodniMisto.obec}${nedatovano ? ', ' : ' '}${rokText} — ${hodinarDisplay || hodinarText || 'neznámý hodinář'}`;
+const pageTitle = soupisTitles((await getCollection('soupis-veznich-hodin')).map((e) => e.data)).get(d.slug) ?? d.puvodniMisto.obec;
 ---
 <Base
   title={pageTitle}

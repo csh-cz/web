@@ -17,7 +17,7 @@ tldr: 'Demonstrační exponát postavený kolem staršího rubidiového oscilát
 ---
 ![PRS10 atomová část](/img/PRS10/PRS10stage3LG.jpg)
 
-Pro Hodinárium v Děčíně stavíme jako exponát polofunkční model atomových hodin. Základem exponátu bude starší [rubidiový oscilátor PRS10](/projekty/prs10), který poskytuje výstupní frekvenci 10MHz s teoretickou přesností 10\-11. Této přesnosti pro stáří oscilátoru nebude dosaženo. I další použité levné technologie budou spíše jen simulovat skutečné funkce atomových hodin.
+Pro Hodinárium v Děčíně stavíme jako exponát polofunkční model atomových hodin. Základem exponátu bude starší [rubidiový oscilátor PRS10](/projekty/prs10), který poskytuje výstupní frekvenci 10 MHz s teoretickou přesností 10⁻¹¹. Této přesnosti pro stáří oscilátoru nebude dosaženo. I další použité levné technologie budou spíše jen simulovat skutečné funkce atomových hodin.
 
 K oscilátoru bude připojen vlastní monitor chodu na bázi vývojové platformy WEMOS D1. Modul bude komunikovat s PRS10 prostřednictvím rozhraní RS-232 a stavové informace následně pošle na web, kde mohou být zobrazeny naším programem, viz [monitor](#monitor-a-komunikátor). Ze zobrazených chybových stavů je zřejmé, že použitá PRS10 již není schopen nastartovat exitační proces a nebude tedy rubidium disciplined. Frekvence teplotně stabilizovaného oscilátoru bude dostatečná pro výstavní účely.
 

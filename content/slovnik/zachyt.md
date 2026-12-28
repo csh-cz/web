@@ -44,13 +44,13 @@ pribuzne:
   - uhel-klidu
 references:
   - key: martinek-rehor-1964
-    bibKey: martinek_rehor_1964
+    bibKey: martinekZakladyHodinarstvi1964
     title: "Základy hodinářství"
     citace: "Úhel, který při tom kotva probíhá z bodu 2 do bodu 3, nazýváme záchytným úhlem. Krokové kolo je v klidu až do bodu 3."
     pages: "40"
     zoteroKey: LXZWE6KE
   - key: havrnek-2009
-    bibKey: havrnek_2009
+    bibKey: havrnekDesignKyvadlovychHodin2009
     title: "Design kyvadlových hodin"
     citace: "… kotva je opatřena dvojicí stavitelných palet, ty zastavují pohyb kola (záchytné plochy) a následně přenášejí silový impuls z kola na kotvu a oscilátor (popudné plochy)."
     zoteroKey: H5WNHDZ7

@@ -48,19 +48,19 @@ crossRefs:
   kroky:
     - valcovy-krok
 references:
-  - bibKey: susicky1900hodinarstvi
+  - bibKey: susickyHodinarstviProPraktickou1900
     title: "Sušický V. R., *Hodinářství. Pro praktickou potřebu hodinářů a škol odborných*. Praha: I. L. Kober, 1900."
     pages: "s. 272, 295–296, 2949–2954"
     note: 'Hlavní výklad: „Graham sestrojil r. 1720 nový krok válcový čili cylindrový.'
     key: susicky-1900
     zoteroKey: V4C6HXI4
-  - bibKey: bures1965hodinovestrojeI
+  - bibKey: buresHodinoveStroje1965
     title: "Bureš J., *Hodinové stroje I* (učební text pro 1. ročník OU a UŠ). SPN Praha 1965."
     pages: "s. 1651–1660"
     note: 'Hlavička sekce „Válečkový krok (cylindrový)".'
     key: bures-1965
     zoteroKey: G8KJDSAC
-  - bibKey: spatny1882slovnik
+  - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: "Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. Praha: Nákladem společenstva hodinářského, 1882."
     pages: "s. 8"
     note: "Cylindergang → chod válcový; Cylinder → válec; Cylinderrad → válcové kolo."

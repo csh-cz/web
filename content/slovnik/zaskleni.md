@@ -29,7 +29,7 @@ pribuzne:
   - pouzdro
   - ciselnik
 references:
-  - bibKey: spatny1882nemeckoCeskySlovnik
+  - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
     citace: '„Verglasen zasklili. Verglast zasklený. Verglasung f. zasklení; Verglasung des Uhrkastens zasklení skříně na hodiny."'
     note: 'Špatný explicitně rozlišuje sloveso (Verglasen — zasklít), přídavné jméno (Verglast — zasklený) a substantivum (Verglasung — zasklení).'

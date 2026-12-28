@@ -28,13 +28,14 @@ pribuzne:
   - doba-kyvu
   - regulace
 references:
-  - bibKey: martinekRehor1964cirkular
+  - bibKey: martinekZakladyHodinarstvi1964
     title: 'Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964, s. 18.'
+    pages: "18"
     citace: '„Proměnlivá velikost vratné síly vzniká tím, že kyvadlo je nuceno kývat po kruhové dráze, zatímco zemská přitažlivost působí stále ve svislém směru. V důsledku toho nevzrůstá vratná síla úměrně s výchylkou kyvadla, jak předpokládají rovnice (1) a (2). Obě tyto rovnice platí proto jen přibližně. Ve skutečnosti se doba kyvu prodlužuje (hodiny se zpožďují), a to tím více, čím více se zvětšuje amplituda. Tuto tzv. cirkulární chybu můžeme pro určitou základní amplitudu kyvadla odstranit, a to změnou polohy čočky (pomocí regulační matice). Vlivem nestálosti základní amplitudy dochází však ke kolísání chodu hodin, které je tím větší, čím větší má kyvadlo základní amplitudu."'
     note: 'Klíčová cs definice cirkulární chyby + důsledky pro regulaci hodin.'
     key: mr-1964
     zoteroKey: LXZWE6KE
-  - bibKey: hajn1953cirkular
+  - bibKey: miroslavhajnZakladyJemneMechaniky1953
     title: 'Hajn M., *Základy jemné mechaniky a hodinářství*. 1953.'
     citace: '„Doba kyvu kyvadla rovnice (55) je zvýšena o ϕ²/52520 své hodnoty, tedy kyvadlo kývající s amplitudou ϕ stupňů se denně zpožďuje o R = 1,65·ϕ² s/d (rovnice 72)."'
     note: 'Hajn odvozuje vzorec cirkulární chyby z přesnějšího Taylor row pro sin(ϕ/2) ≈ ϕ/2 − ϕ³/48 a numericky vyčísluje pro hodinářské hodnoty.'

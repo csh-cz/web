@@ -271,20 +271,13 @@ const STATUS_CS: Record<string, string> = {
             // jinak fallback na poziční index (legacy).
             const anchorId = `ref-${r.key ?? idx + 1}`;
             // bibKey: render ISO 690 přes citeproc-js (stejné jako kroky/[slug].astro)
-            if (r.bibKey) {
-              const cslItem = getRef(r.bibKey);
-              if (!cslItem) {
-                return (
-                  <li id={anchorId}>
-                    <code>{r.bibKey}</code>{' '}
-                    <em>(nenalezeno v references.json — spusť pnpm refs:sync)</em>
-                  </li>
-                );
-              }
+            // Klíč, který v knihovně není, se nevypisuje: zobrazí se ruční titulek níže.
+            if (r.bibKey && getRef(r.bibKey)) {
+              const prvni = data.references!.findIndex((x) => x.bibKey === r.bibKey) === idx;
               const formatted = formatCite(r.bibKey, r.pages ? { pages: r.pages } : undefined) ?? r.bibKey;
               return (
                 <li id={anchorId}>
-                  <span id={`ref-${r.bibKey}`}></span>
+                  {prvni && r.key !== r.bibKey && <span id={`ref-${r.bibKey}`}></span>}
                   <span set:html={formatted} />
                   {r.citace && (
                     <blockquote class="slovnik-ref-citace">{r.citace}</blockquote>
@@ -297,8 +290,11 @@ const STATUS_CS: Record<string, string> = {
             if (r.title || r.citace) {
               return (
                 <li id={anchorId}>
-                  {r.title && <strong set:html={tinyMarkdown(r.title).replace(/^<p>|<\/p>$/g, '')} />}
-                  {r.pages && <span class="slovnik-ref-pages">, s. {r.pages}</span>}
+                  {r.title && <span set:html={tinyMarkdown(r.pages ? r.title.replace(/\.$/, '') : r.title).replace(/^<p>|<\/p>$/g, '')} />}
+                  {r.pages && <span class="slovnik-ref-pages">, {/^\d/.test(r.pages) ? `s. ${r.pages}` : r.pages}</span>}
+                  {r.url && (r.url.startsWith('/')
+                    ? <> (<a href={r.url}>na tomto webu</a>)</>
+                    : <> Dostupné z: <a href={r.url} target="_blank" rel="noopener">{r.url}</a></>)}
                   {r.citace && (
                     <blockquote class="slovnik-ref-citace">{r.citace}</blockquote>
                   )}

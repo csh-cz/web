@@ -150,8 +150,10 @@ function extractExcerpt(body: string): string {
     .replace(/!\[[^\]]*\]\([^)]*\)/g, '')   // inline obrázky
     .replace(/\[([^\]]*)\]\([^)]+\)/g, '$1')
     .replace(/[*_`]/g, '')
+    .replace(/\\([-.!#()[\]+>~])/g, '$1')   // escapované znaky Markdownu („\-" → „-")
     .replace(/\s{2,}/g, ' ')
-    .trim();
+    .trim()
+    .replace(/^[-–]\s+/, '');
   return stripped.length > 220 ? stripped.slice(0, 217) + '…' : stripped;
 }
 

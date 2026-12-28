@@ -48,13 +48,13 @@ pribuzne:
   - uhel-zdvihu
 references:
   - key: martinek-rehor-1964
-    bibKey: martinek_rehor_1964
+    bibKey: martinekZakladyHodinarstvi1964
     title: "Základy hodinářství"
     citace: "Krokové kolo je v klidu až do bodu 3, kdy se začne pootáčet zub a krokového kola klouže po šikmé ploše palety (tzv. popudné ploše) a uděluje kyvadlu popud, který trvá až do bodu 4."
     pages: "40"
     zoteroKey: LXZWE6KE
   - key: berthoud-1802
-    bibKey: berthoud_1802
+    bibKey: berthoudHistoireMesureTemps1802
     title: "Histoire de la mesure du temps par les horloges"
     citace: "Les échappemens à repos sont ceux dans lesquels la dent de la roue, s'échappant de dessus la palette ou lévier d'impulsion, tombe sur un plan circulaire…"
     zoteroKey: "8VEUFG6S"

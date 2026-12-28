@@ -45,7 +45,7 @@ references:
     note: "Rukopis AHMP, fond 3 (Sbírka úředních knih a rukopisů), sign. 1867."
   - bibKey: teigeJanaTaborskehoKlokotske1901
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
-  - bibKey: spatny1882nemeckoCeskySlovnik
+  - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
     note: 'Heslo Hülse — DE odpovídající moderní cs „pouzdro hřídele"; pro souosé pouzdro typu Táborského pušky se v moderní cs užívá „dutá trubka" či „pouzdro".'
     key: spatny-1882

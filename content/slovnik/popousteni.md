@@ -32,18 +32,18 @@ pribuzne:
   - vlasek
   - vocel
 references:
-  - bibKey: spatny1882nemeckoCeskySlovnik
+  - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
     citace: '„Anlassen napustiti, napouštění."'
     note: 'Staročes. termín „napouštění" — etymologie z DE „anlassen" (rozjet, spustit, uvolnit napětí). V moderní cs hodinářské literatuře (Hajn 1953, Bureš 1965) ustoupil „popouštění".'
     key: spatny-1882
     zoteroKey: W6VEJ854
-  - bibKey: hajn1953jemnaMechanika
+  - bibKey: miroslavhajnZakladyJemneMechaniky1953
     title: 'Hajn M., *Základy jemné mechaniky a hodinářství*. 1953.'
     note: 'Doloženo — popouštění oceli jako standardní postup pro hodinové pružiny a palety.'
     key: hajn-1953
     zoteroKey: 9MK4QIHS
-  - bibKey: bures1965hodinoveStrojeI
+  - bibKey: buresHodinoveStroje1965
     title: 'Bureš J., *Hodinové stroje I*. SPN, Praha 1965.'
     note: 'Kap. *Materiály*. Bureš specificky uvádí pro **dlouhoramennou kotvu**: „zhotovena obvykle z jednoho kusu oceli, zakalená a popuštěná" (s. 179) — kotva nesmí být pouze kalená, popouštění je nutné pro houževnatost.'
     key: bures-1965

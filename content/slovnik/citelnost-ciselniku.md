@@ -32,7 +32,7 @@ pribuzne:
   - barokni-ciselnik
   - ruka-orloje
 references:
-  - bibKey: bozekNoveMestskeHodiny1859
+  - bibKey: knesplRomualdBozekNeue2024
     title: 'Božek R., *Nové městské hodiny (Die neue Stadtuhr)*. 1859 (ed. Knespl 2024).'
     citace: '„Snadné a pohodlné odečítání času je vlastním účelem všech hodin a proto nejdůležitějším prvkem na vnější straně každých hodin zejména věžních nebo pouličních, jsou jejich číselníky."'
     note: 'Klíčový programový text — Božkův funkcionalistický manifest o ciferníku jako primárním rozhraní mezi hodinami a uživatelem.'
@@ -42,12 +42,12 @@ references:
     title: 'Božek R., *Jak psát číslice na hodinových cifernících, aby byly snadno čitelné*. 1893 (rukopis Archiv NTM).'
     note: 'Samostatný Božkův spis věnovaný čistě typografii hodinových ciferníků. Doloženo: Dolenský 1935, *Inventář NTM Josef a Romuald Božek*.'
     key: bozek-1893
-  - bibKey: bozek1894astronomicke
+  - bibKey: bozekUberAstronomischeUhren1894
     title: 'Božek R., *Über astronomische Uhren / O astronomických hodinách*. 1894.'
     citace: '„Střední plocha ciferníku je nebesky modrá, číselník pak bílý a na něm se nacházející římské číslice jsou černé. Na slabé tyčce, dosahující od středu ciferníku až k číslicím, je upevněno lesklé Slunce ve tvaru koule, pod nímž se nachází malá ručička ukazující nataženým ukazováčkem na celé hodiny, čtvrthodiny a též mezi nimi."'
     note: 'Aplikace Božkových principů na vlastní hodiny pro lékárníka Hubatku — hierarchie tvarů, čistá geometrie.'
     key: bozek-1894
-  - bibKey: benson1863
+  - bibKey: bensonFewNotesChurch1863
     title: 'Benson J. W., *A Few Notes on Church & Turret Clocks: Addressed to Architects, the Clergy, & Others Interested in Procuring Them*. London 1863.'
     citace: '„The ease with which the time can be seen on a public Clock depends very much on the hands as well as the dials. These should be sufficiently bold to render them visible at a distance, and yet not so large or broad as to create any confusion. The end of the hour hand is generally spread into a heart shape to distinguish it from the minute hand which terminates in a blunt point."'
     note: 'Britský průvodce pro architekty a duchovní — paralelní pravidla designu k Božkovi 1859. Srdcový tvar hodinové ručky vs tupý hrot minutové.'
@@ -57,30 +57,30 @@ references:
     title: 'Skála P., *Ciferníky věžních hodin na památkově chráněné architektuře*. Památky středních Čech 19, 2005, č. 2.'
     note: 'Klíčový cs pramen — 5 pravidel pro rozpoznání ručiček na starých věžních ciferníkách (technické pravidlo, plocha ručky, vnitřní minutový kruh, atd.). Viz heslo [barokní číselník](/slovnik/barokni-ciselnik).'
     key: skala-2005
-  - bibKey: havrnek2009design
+  - bibKey: havrnekDesignKyvadlovychHodin2009
     title: 'Havrnek J., *Design kyvadlových hodin*. Diplomová práce ČVUT FS, Praha 2009.'
     citace: '„Snad jediným, avšak o to důležitějším ergonomickým hlediskem je v případě hodin (obecně, nejen kyvadlových) přirozená čitelnost a přehlednost sdělovačů a jasnost informace – časového údaje, kterou zprostředkovávají pozorovateli. V případě hodin opatřených rafičkami je sdělovač realizován pomocí dvou vzájemně provázaných funkčních součástí: 1) ručky a 2) ciferník (číselník)."'
     note: 'Moderní designérský pohled — kap. 3.1 *Sdělovače*. Definuje sdělovač jako dvojici ručka + ciferník; klíčové ergonomické hledisko hodin.'
     key: havrnek-2009
     zoteroKey: H5WNHDZ7
-  - bibKey: havrnek2009ciferniky
+  - bibKey: havrnekDesignKyvadlovychHodin2009
     title: 'Havrnek J., *Design kyvadlových hodin*. Diplomová práce ČVUT FS, Praha 2009.'
     citace: '„Druhá část sdělovače hodin – ciferník je navržen jako plochý kruhový talíř. Tento tvar umožňuje pohodlné odečítání údaje o aktuálním čase z velmi širokého pozorovacího úhlu, aniž by přitom docházelo k vizuálnímu zkreslení údajů."'
     note: 'Plochý kruhový talíř ciferníku — funkcionální zdůvodnění tradiční formy.'
     key: havrnek-2009-tvar
     zoteroKey: H5WNHDZ7
-  - bibKey: havrnek2009barevnost
+  - bibKey: havrnekDesignKyvadlovychHodin2009
     title: 'Havrnek J., *Design kyvadlových hodin*. Diplomová práce ČVUT FS, Praha 2009.'
     citace: '„S dobrou funkcí číselníku hodin souvisí také jeho barevnost. Značky i rafičky musí být snadno a rychle odlišitelné od pozadí tvořeného číselníkem."'
     note: 'Barevnost ciferníku jako součást funkce. Kontrast značek a ručiček vůči pozadí.'
     key: havrnek-2009-barevnost
     zoteroKey: H5WNHDZ7
-  - bibKey: janvier1811
+  - bibKey: janvierEssaiHorlogesPubliques1811
     title: 'Janvier A.-L., *Essai sur les horloges publiques pour les communes de la campagne*. 1811.'
     note: 'FR oborový spisek pro malé venkovské obce — finanční omezení + nezbytná minimální čitelnost z náměstí.'
     key: janvier-1811
     zoteroKey: MXKNWN3U
-  - bibKey: mckay1999turret
+  - bibKey: mckayTurretClockKeepers1999
     title: 'McKay, *The turret clock keeper''s handbook*. 1999.'
     note: '„Turret Clock Terminology" — glossář ciferníkových termínů; údržbové instrukce pro správce věžních hodin.'
     key: mckay-1999

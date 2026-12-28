@@ -35,7 +35,7 @@ pribuzne:
   - ruka-orloje
   - cisteni
 references:
-  - bibKey: spatny1882nemeckoCeskySlovnik
+  - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
     citace: '„Vergolden zlatili, pozlatití. Vergoldung f. pozlacení, zlacení. Galvanisch galvanický; galvanische Vergoldung galvanické pozlacení. Galvanisiren galvanisovati. Galvanisirung f. galvanisování."'
     note: 'Špatný 1882 už dokumentuje obě technologie — klasické pozlacení i moderní galvanické (Elkington patent 1840).'
@@ -46,7 +46,7 @@ references:
     citace: '„Vsazená jest ruka pozlacená, kteráž ukazuje na počet hodin."'
     note: 'Doložení pozlacení sluneční ručky Pražského orloje 16. století — pravděpodobně ohnivé pozlacení (rtuťový amalgam).'
     key: taborsky-1570
-  - bibKey: skala2018prazskyOrloj
+  - bibKey: skalaZaverecnaZpravaRestaurovani2018
     title: 'Skála P., *Závěrečná zpráva o restaurování stroje a příslušenství Pražského orloje*. 2018.'
     note: 'Restaurování zlatých vrstev astrolábu Pražského orloje — kombinace zachování originálního pozlacení a doplnění zlatých vrstev kde chybí.'
     key: skala-2018

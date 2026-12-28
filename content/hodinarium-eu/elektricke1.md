@@ -14,7 +14,7 @@ tldr: 'Přehled způsobů natahování mechanického stroje elektrickou energií
 ---
 mechanické hodiny elektricky natahované
 
-Klasické mechanické hodiny poháněné závažím nebo pérem mohou být natahovány pomocí elektřiny. Je to nejméně násilné zapojení elektrického proudu do konstrukce hodin. Poprvé se asi objevilo jako [natahování](/slovnik/natah) věžních hodin. Později se používalo i u stolních a závěsných hodin, vyjímečně i u hodinek. Tam použití naráželo na potřebu miniaturních baterií. Později i zde zvítězila konstrukce plně elektronických hodin a hodinek.
+Klasické mechanické hodiny poháněné závažím nebo pérem mohou být natahovány pomocí elektřiny. Je to nejméně násilné zapojení elektrického proudu do konstrukce hodin. Poprvé se asi objevilo jako [natahování](/slovnik/natah) věžních hodin. Později se používalo i u stolních a závěsných hodin, výjimečně i u hodinek. Tam použití naráželo na potřebu miniaturních baterií. Později i zde zvítězila konstrukce plně elektronických hodin a hodinek.
 
 Existují dva hlavní typy natahování a to **natahování motorem** a natahování **"postrčením" elektromagnetem** pokud pro natažení stačí menší síly a kratší dráha. Druhému způsobu budeme říkat "hodiny se šťouchem" (Angličané říkají Kick Rewind tedy "nakopávací"). Nesmíme ovšem zapomenout na konstrukce firmy Junghans vyráběné kolem roku 1930 s **elektro-pneumatickým natahování** pomocí kompresní žárovky. Dalším podivuhodným způsobem natahování je **odpařovací natahování s elektrickým ohřevem**. Trochu to celé připomíná "kývacího skleněného čápa".
 

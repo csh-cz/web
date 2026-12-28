@@ -105,7 +105,7 @@
     "year": null,
     "lastModified": "2024-12-29T22:31:00.000Z",
     "imageCount": 2,
-    "wordCount": 1014,
+    "wordCount": 1009,
     "tags": [
       "gps-rizeno",
       "krystal",
@@ -167,7 +167,7 @@
     "year": 2018,
     "lastModified": "2025-10-05T18:07:00.000Z",
     "imageCount": 2,
-    "wordCount": 520,
+    "wordCount": 519,
     "tags": [
       "ntp-rizeno",
       "diy"
@@ -730,7 +730,7 @@
     "title": "Časová symbolika trochu jinak",
     "category": "zajimavosti",
     "thumbnail": "/img/Mazan/mazan0.gif",
-    "excerpt": "\\- vizualizace celodenního AM/PM času s astronomickými prvky- úsporné zobrazení nejen pro děje v časové kompresi",
+    "excerpt": "vizualizace celodenního AM/PM času s astronomickými prvky- úsporné zobrazení nejen pro děje v časové kompresi",
     "year": 2021,
     "lastModified": "2022-04-29T16:43:00.000Z",
     "imageCount": 3,
@@ -834,7 +834,7 @@
     "year": 1874,
     "lastModified": "2017-04-23T09:11:00.000Z",
     "imageCount": 2,
-    "wordCount": 459,
+    "wordCount": 458,
     "tags": [
       "mechanicke",
       "kuriozita",
@@ -912,7 +912,7 @@
     "year": 1793,
     "lastModified": "2021-01-13T10:56:00.000Z",
     "imageCount": 1,
-    "wordCount": 1002,
+    "wordCount": 900,
     "tags": [
       "decimalka",
       "kuriozita",
@@ -976,7 +976,7 @@
     "year": null,
     "lastModified": "2017-04-26T16:10:00.000Z",
     "imageCount": 0,
-    "wordCount": 234,
+    "wordCount": 204,
     "tags": [
       "digi",
       "kuriozita",
@@ -1462,7 +1462,7 @@
     "year": 1931,
     "lastModified": "2019-03-10T12:44:00.000Z",
     "imageCount": 4,
-    "wordCount": 155,
+    "wordCount": 153,
     "tags": [
       "synchronni",
       "1900s"
@@ -1477,7 +1477,7 @@
     "year": null,
     "lastModified": "2019-11-22T23:29:00.000Z",
     "imageCount": 11,
-    "wordCount": 2171,
+    "wordCount": 2183,
     "tags": [
       "vezni",
       "evropa",
@@ -1698,7 +1698,7 @@
     "year": 2000,
     "lastModified": "2021-01-01T23:44:00.000Z",
     "imageCount": 0,
-    "wordCount": 1330,
+    "wordCount": 1299,
     "tags": [
       "cesko"
     ]
@@ -2259,7 +2259,7 @@
     "year": null,
     "lastModified": "2025-10-01T11:22:00.000Z",
     "imageCount": 4,
-    "wordCount": 2266,
+    "wordCount": 2265,
     "tags": [
       "nastenne",
       "elektricke",
@@ -2529,7 +2529,7 @@
     "title": "Hodiny v Holiday Inn Brno",
     "category": "virtualni-muzeum",
     "thumbnail": "/img/vlachynsky1b.jpg",
-    "excerpt": "Velmi zajímavé \"vodní hodiny\" se nacházejí ve foyer kongresové haly pětihvězdičkového hotelu Holiday Inn Brno. Hodiny vyrobilo pasířství Matys v roce 2001 podle návrhu ing. arch. Vlachynského a ing. arch. Foretníka \\-…",
+    "excerpt": "Velmi zajímavé \"vodní hodiny\" se nacházejí ve foyer kongresové haly pětihvězdičkového hotelu Holiday Inn Brno. Hodiny vyrobilo pasířství Matys v roce 2001 podle návrhu ing. arch. Vlachynského a ing. arch. Foretníka - …",
     "year": 2001,
     "lastModified": "2017-04-26T16:24:00.000Z",
     "imageCount": 3,
@@ -2974,7 +2974,7 @@
     "year": null,
     "lastModified": "2017-04-26T13:56:00.000Z",
     "imageCount": 3,
-    "wordCount": 251
+    "wordCount": 250
   },
   {
     "slug": "kinsner-astronomicke-hodiny",
@@ -4171,7 +4171,7 @@
     "year": null,
     "lastModified": "2020-05-17T08:27:00.000Z",
     "imageCount": 2,
-    "wordCount": 682,
+    "wordCount": 678,
     "tags": [
       "kuriozita",
       "1700s"
@@ -4333,7 +4333,7 @@
     "year": null,
     "lastModified": "2017-04-26T16:28:00.000Z",
     "imageCount": 0,
-    "wordCount": 111,
+    "wordCount": 84,
     "tags": [
       "vodni"
     ]
@@ -4864,7 +4864,7 @@
     "year": null,
     "lastModified": "2017-04-26T14:12:00.000Z",
     "imageCount": 7,
-    "wordCount": 715,
+    "wordCount": 708,
     "tags": [
       "kyvadlo"
     ]
@@ -5380,11 +5380,11 @@
     "title": "Polofunkční model atomových hodin pro Hodinárium",
     "category": "projekty",
     "thumbnail": "/img/PRS10/PRS10stage3LG.jpg",
-    "excerpt": "Pro Hodinárium v Děčíně stavíme jako exponát polofunkční model atomových hodin. Základem exponátu bude starší rubidiový oscilátor PRS10, který poskytuje výstupní frekvenci 10MHz s teoretickou přesností 10\\-11. Této př…",
+    "excerpt": "Pro Hodinárium v Děčíně stavíme jako exponát polofunkční model atomových hodin. Základem exponátu bude starší rubidiový oscilátor PRS10, který poskytuje výstupní frekvenci 10 MHz s teoretickou přesností 10⁻¹¹. Této př…",
     "year": null,
     "lastModified": "2025-04-29T11:00:00.000Z",
     "imageCount": 2,
-    "wordCount": 745,
+    "wordCount": 746,
     "tags": [
       "atomove",
       "rubidium",
@@ -5446,7 +5446,7 @@
     "year": null,
     "lastModified": "2024-01-15T14:23:00.000Z",
     "imageCount": 1,
-    "wordCount": 671
+    "wordCount": 668
   },
   {
     "slug": "podebrady2",
@@ -5740,7 +5740,7 @@
     "year": null,
     "lastModified": "2025-04-03T16:47:00.000Z",
     "imageCount": 5,
-    "wordCount": 1384
+    "wordCount": 1386
   },
   {
     "slug": "ruzne",
@@ -5825,7 +5825,7 @@
     "year": null,
     "lastModified": "2021-11-01T09:15:00.000Z",
     "imageCount": 2,
-    "wordCount": 150
+    "wordCount": 151
   },
   {
     "slug": "rimskedigi2",
@@ -5836,7 +5836,7 @@
     "year": 1550,
     "lastModified": "2022-04-04T09:25:00.000Z",
     "imageCount": 1,
-    "wordCount": 767
+    "wordCount": 755
   },
   {
     "slug": "inv-A193-rimske-odbijeni",
@@ -6325,7 +6325,7 @@
     "year": null,
     "lastModified": "2023-03-06T12:18:00.000Z",
     "imageCount": 0,
-    "wordCount": 81,
+    "wordCount": 80,
     "tags": [
       "slunecni"
     ]
@@ -7226,12 +7226,12 @@
     "slug": "ukazatele",
     "title": "Ukazatele času u \"normálních\" hodin",
     "category": "konstrukce",
-    "thumbnail": "/img/rucicky1.gif",
+    "thumbnail": "/img/24hodin2_i.jpg",
     "excerpt": "Je otázkou, jak nejlépe mají normální hodiny a hodinky ukazovat čas. Oznámení přesného času může vypadat následovně: \"Je osmnáct hodin nula nula\". nebo \"Je šest hodin odpoledne\" případně \"Je tolik hodin, že malá ručič…",
     "year": null,
     "lastModified": "2017-04-26T16:00:00.000Z",
     "imageCount": 15,
-    "wordCount": 387,
+    "wordCount": 393,
     "tags": [
       "kuriozita"
     ]
@@ -8074,7 +8074,7 @@
     "year": null,
     "lastModified": "2017-04-23T14:14:00.000Z",
     "imageCount": 35,
-    "wordCount": 804,
+    "wordCount": 791,
     "tags": [
       "vezni",
       "mechanicke",
@@ -8202,7 +8202,7 @@
     "year": 1996,
     "lastModified": "2018-04-13T15:44:00.000Z",
     "imageCount": 1,
-    "wordCount": 726
+    "wordCount": 736
   },
   {
     "slug": "inv-A051-podruzne-vezni-elektrocas",
@@ -8406,7 +8406,7 @@
     "year": 1926,
     "lastModified": "2017-04-26T16:14:00.000Z",
     "imageCount": 0,
-    "wordCount": 395,
+    "wordCount": 397,
     "tags": [
       "vezni",
       "cesko"
@@ -8536,7 +8536,7 @@
     "year": null,
     "lastModified": "2022-05-11T09:48:00.000Z",
     "imageCount": 2,
-    "wordCount": 266,
+    "wordCount": 265,
     "tags": [
       "pneumaticke"
     ]

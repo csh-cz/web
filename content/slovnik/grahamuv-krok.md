@@ -52,12 +52,12 @@ crossRefs:
   kroky:
     - grahamuv-krok
 references:
-  - bibKey: susicky1900hodinarstvi
+  - bibKey: susickyHodinarstviProPraktickou1900
     title: "Sušický V. R., *Hodinářství*. Praha 1900."
     pages: "s. 270 a dále (Graham, klidový krok)"
     key: susicky-1900
     zoteroKey: V4C6HXI4
-  - bibKey: bures1965hodinovestrojeI
+  - bibKey: buresHodinoveStroje1965
     title: "Bureš J., *Hodinové stroje I*. SPN Praha 1965."
     pages: 's. 1435–1591 (sekce „Grahamův krok" včetně obr. 29–31)'
     key: bures-1965
@@ -83,7 +83,7 @@ Graham vyvinul krok pro **přesné astronomické hodiny** v Královské observat
 - **Věžní hodiny** druhé poloviny 19. století — v Čechách u Prokeše, Krečmera, Janaty, Stibrala převažující typ
 - **Observatorní hodiny** do 20. století
 
-V Čechách často nahrazoval starší [vretenové](/kroky/vretenovy-krok) nebo [vratné kotvové](/kroky/kotvovy-krok) stroje při modernizaci 19. století. Pro stoletou dobu zůstal **nejpřesnějším mechanickým krokem** pro velké hodiny.
+V Čechách často nahrazoval starší [vřetenové](/kroky/vretenovy-krok) nebo [vratné kotvové](/kroky/kotvovy-krok) stroje při modernizaci 19. století. Pro stoletou dobu zůstal **nejpřesnějším mechanickým krokem** pro velké hodiny.
 
 ## Konstrukce a princip činnosti
 

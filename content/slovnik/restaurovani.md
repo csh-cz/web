@@ -33,23 +33,23 @@ pribuzne:
   - demontaz
   - montaz
 references:
-  - bibKey: klimszovaChalupova2021
+  - bibKey: klimszovaRestaurovaniModeluOlomouckeho2021
     title: 'Klimszová V., Chalupová J., *Restaurování modelu olomouckého orloje s přední malovanou deskou*. FKR — Fórum konzervátorů-restaurátorů, 2021, vol. XI, č. 1.'
     citace: '„Hlavním cílem restaurování však bylo očištění všech částí předmětu a zároveň zachování a prezentování co nejvíce autentické podoby díla divákovi."'
     key: klimszova-2021
     zoteroKey: 23F9IU29
-  - bibKey: skala2019markvartice
+  - bibKey: skalaZaverecnaZpravaRestaurovani2019
     title: 'Skála P., *Závěrečná zpráva o restaurování věžních hodin kostela sv. Jiljí v Markvarticích*. 2019.'
     citace: '„Předmětem restaurování byl kompletní mechanismus orloje včetně pohyblivých i nepohyblivých dřevěných soch a kompletní hodiny."'
     note: '16 výskytů termínu „restaurování" v textu.'
     key: skala-2019
     zoteroKey: 2JSQST94
-  - bibKey: skala2018prazskyOrloj
+  - bibKey: skalaZaverecnaZpravaRestaurovani2018
     title: 'Skála P., *Závěrečná zpráva o restaurování stroje a příslušenství Pražského orloje*. 2018.'
     note: 'Restaurátorský záměr a postup zpracoval ak. soch. Petr Skála, povolení MKČR k restaurování v rozsahu hodinových strojů, prosinec 2018.'
     key: skala-2018
     zoteroKey: NKIEQQ6E
-  - bibKey: komzak2017aschau
+  - bibKey: komzakZehnJahreUhrenstube
     title: 'Komzak K., *Zehn Jahre Uhrenstube Aschau*. 2017.'
     citace: '„Die Entscheidung über die Art der Restaurierung hängt in erster Linie vom Zustand der Erhaltung und den Merkmalen von Veränderungsphasen des Werkes ab. … Ziel der Restaurierung und Instandsetzung der Uhren ist neben deren Funktionsfähigkeit die weitgehende Erhaltung des Originalzustandes."'
     note: 'DE most pro Restaurierung × Instandsetzung — distinkce zachována i v cs restaurování × oprava.'

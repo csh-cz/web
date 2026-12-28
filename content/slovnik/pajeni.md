@@ -44,13 +44,13 @@ pribuzne:
   - cisteni
   - klecovy-ram
 references:
-  - bibKey: spatny1882nemeckoCeskySlovnik
+  - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
     citace: '„Loth n. pajka. Löthen spájeti. Löthkolben m. spájedlo, pájedlo. Löthlampe f. lampa k spájení. Löthrohr m. dmuchavka. Löthung f. spájení. Löthwasser n. vodička k spájení. Löthzinn n. cín k spájení. Hartloth n. tvrdá pajka. Hartlöthen spájeti na tvrdo. Weichlöthen spájeti na měkko. Anlöthen připájeti; das Anlöthen připájení. Verlöthen spájiti, zapájiti. Verlöthung f. spájení, zapájení."'
     note: 'Špatný má kompletní rodinu Löth- + Hart- + Weich- + An- + Ver- — celý technologický slovník pájení 19. století. Klíčový zdroj pro DE/cs ekvivalence.'
     key: spatny-1882
     zoteroKey: W6VEJ854
-  - bibKey: hajn1953jemnaMechanika
+  - bibKey: miroslavhajnZakladyJemneMechaniky1953
     title: 'Hajn M., *Základy jemné mechaniky a hodinářství*. 1953.'
     note: 'Kap. *Spojování kovů* — tvrdé a měkké pájení v jemné mechanice.'
     key: hajn-1953
