@@ -6,6 +6,7 @@ rok: 2013
 typ: sezona
 misto: "Věžní muzejíčko Soběslav"
 originalUrl: "https://hodinarium.eu/sezona2013.htm"
+popis: "Sezóna 2013 ve Věžním muzejíčku v Soběslavi: deset věžních strojů, rozšířená zvonařská expozice a minivýstavy."
 lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:33.121Z"

@@ -115,7 +115,17 @@ const citationData = {
   inventarniCislo: citation?.inventarniCislo,
 };
 const fullTitle = title === "Hodinárium" ? title : `${title} — Hodinárium`;
-const desc = stripMarkdown(description) || "Český spolek horologický — sbírka, expozice, projekty.";
+/** Vyhledávače zobrazí zhruba 160 znaků. Příliš dlouhý popis zkrátíme na celé
+ *  věty, a když se žádná nevejde, na celé slovo. */
+function zkratPopis(text: string, max = 300): string {
+  if (text.length <= max) return text;
+  const cast = text.slice(0, max);
+  const veta = [...cast.matchAll(/[^\s.\d]{3,}[.!?](?=\s+\p{Lu})/gu)].pop();
+  const konec = veta ? veta.index + veta[0].length : 0;
+  if (konec >= 80) return cast.slice(0, konec);
+  return `${cast.slice(0, cast.lastIndexOf(' ')).replace(/[\s,;:–—(-]+$/, '')}…`;
+}
+const desc = zkratPopis(stripMarkdown(description) ?? '') || "Český spolek horologický — sbírka, expozice, projekty.";
 // Cloudflare Web Analytics token — set in CF Pages env as PUBLIC_CF_ANALYTICS_TOKEN.
 // Bez tokenu beacon tag se nevyrenderuje (no-op v dev/preview).
 // Setup viz docs/setup-cloudflare-web-analytics.md.

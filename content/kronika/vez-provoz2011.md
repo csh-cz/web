@@ -6,6 +6,7 @@ rok: 2011
 typ: sezona
 misto: "Věžní muzejíčko Soběslav"
 originalUrl: "https://hodinarium.eu/vez_provoz2011.htm"
+popis: "První sezóna Věžního muzejíčka v Soběslavi v roce 2011: vystavené věžní hodiny, ukázka výroby zvonů, provozní doba a vstupné."
 lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:33.395Z"

@@ -1,5 +1,5 @@
 ---
-title: "Květinové hodiny v Poděbradech"
+title: "Květinové hodiny v Poděbradech — pohlednice a fotografie"
 author: "Petr Král"
 slug: "podebrady4"
 category: "virtualni-muzeum"
@@ -8,7 +8,7 @@ tags:
   - cesko
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/podebrady4.htm"
-lastModified: "Wed, 26 Apr 2017 16:17:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:13.360Z"
 ---

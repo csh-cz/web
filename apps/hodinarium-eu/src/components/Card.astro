@@ -21,7 +21,7 @@ const Nadpis = `h${nadpis}` as 'h2' | 'h3';
 import { categoryLabel } from '../data/labels';
 import { sklonuj } from '../utils/sklonuj';
 import { findHodinarFromVyrobce } from '../utils/findHodinarFromVyrobce';
-import { cdnUrl } from '../utils/cdnImage';
+import { cdnThumb } from '../utils/cdnImage';
 
 const hodinarLink = vyrobce ? findHodinarFromVyrobce(vyrobce) : null;
 
@@ -37,7 +37,7 @@ const lastModifiedShort = lastModified
 <a href={href} class="atlas-card" rel={external ? 'noopener' : undefined} target={external ? '_blank' : undefined}>
   <div class="atlas-card-photo">
     {thumbnail ? (
-      <img src={cdnUrl(thumbnail)} alt="" loading="lazy" decoding="async" />
+      <img src={cdnThumb(thumbnail)} alt="" loading="lazy" decoding="async" />
     ) : (
       <div class="atlas-card-photo-placeholder">
         <i class="fa-solid fa-clock" aria-hidden="true"></i>

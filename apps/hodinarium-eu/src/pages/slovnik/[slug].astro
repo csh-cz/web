@@ -6,7 +6,7 @@ import WipBanner from '../../components/WipBanner.astro';
 import { isPubliclyBuildable, showsWipBanner } from '../../utils/workflow-visibility';
 import { formatCite, getRef } from '../../utils/cite';
 import { tinyMarkdown, stripMarkdown } from '../../utils/tinyMarkdown';
-import { cdnUrl } from '../../utils/cdnImage';
+import { cdnUrl, cdnSrcset } from '../../utils/cdnImage';
 import CrossRefs from '../../components/CrossRefs.astro';
 import { CSH_CONTENT_COMPONENTS } from '../../utils/content-components';
 
@@ -252,7 +252,7 @@ const STATUS_CS: Record<string, string> = {
 
     {data.obrazek && (
       <figure class="slovnik-hero">
-        <img src={cdnUrl(data.obrazek.src)} alt={data.obrazek.alt} loading="eager" decoding="async" />
+        <img src={cdnUrl(data.obrazek.src)} srcset={cdnSrcset(data.obrazek.src)} sizes="(max-width: 768px) 100vw, 760px" alt={data.obrazek.alt} loading="eager" decoding="async" />
         {data.obrazek.caption && <figcaption>{data.obrazek.caption}</figcaption>}
         <p class="slovnik-figure-credit"><em>{data.obrazek.credit}</em></p>
       </figure>

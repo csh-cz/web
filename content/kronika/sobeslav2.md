@@ -6,6 +6,7 @@ rok: 2010
 typ: historie-spolku
 misto: "Soběslav"
 originalUrl: "https://hodinarium.eu/sobeslav2.htm"
+popis: "Kapitola z knihy Petra Lintnera Pohledy soběslavské o historii věžních hodin v Soběslavi od první písemné zmínky z roku 1484."
 lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:36.800Z"

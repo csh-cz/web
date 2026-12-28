@@ -6,6 +6,7 @@ rok: 2011
 typ: historie-spolku
 misto: "Soběslav"
 originalUrl: "https://hodinarium.eu/vez_signatury.htm"
+popis: "Signatury a datace nalezené při čištění součástek starého věžního stroje ze Soběslavi a jejich srovnání s písemnými prameny."
 lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:37.090Z"

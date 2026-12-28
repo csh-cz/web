@@ -195,7 +195,7 @@ Toto vědomí ztráty vlastně **stálo za vznikem výstavy 1903**: u příleži
 
 1. **Jméno hodinářského mistra orloje 1591** — městské knihy Ústí, mistrovské listiny, korpus signatur českých renesančních hodinářů; eventuální dochovaná část stroje se signaturou
 2. **Přesná datace Fischerova protokolu (měsíc a rok)** — Transkribus HTR přečetl jen den (6.). Dohledat *Konferenz Protocoll Sub. Acta Pol. 978* v ústeckém archivu by určilo měsíc a rok.
-3. **Souvislost Fischerovy smlouvy s opravou 1774 (J. J. N. Anno)** — ověřit datací rukopisu (viz bod #2)
+3. **Souvislost Fischerovy smlouvy s opravou 1774 (J. J. N. Anno)** — vyjasnit ji může datace rukopisu (viz bod 2)
 4. **Karl Kauffenbühl** — druhý ústecký hodinářský mistr, neúspěšný uchazeč o opravu městských hodin (dražší odhad než Fischer); identifikovat v matrikách a mistrovských listinách
 5. **Osud dřevěného „Räderwerku"** zaznamenaného Sonnewendem 1855 na půdě nové radnice
 6. **Osud zvonu Brikcího z Cymberka** — vyřešeno v červnu 2026: zvon (poplašný zvonek, 1579, Praha, znak města + nápis „Miesto Austi nad Labem") se dochoval a je **ve sbírkách Muzea města Ústí nad Labem** — viz [fotka na Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%C3%9Ast%C3%AD_nad_Labem_radnice_zvon.JPG) a publikace Velinský et al. 2007. Datace **1579** (Marianova 1574 byla chybná).

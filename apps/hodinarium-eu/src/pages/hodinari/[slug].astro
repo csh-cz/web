@@ -9,7 +9,7 @@ import catalog from '../../data/catalog.json';
 import { clanekHref } from '../../data/url-helpers';
 import { tinyMarkdown, inlineMarkdown, stripMarkdown } from '../../utils/tinyMarkdown';
 import { zivotniRoky } from '../../utils/hodinarUdaje';
-import { cdnUrl } from '../../utils/cdnImage';
+import { cdnUrl, cdnSrcset, cdnThumb } from '../../utils/cdnImage';
 import imageSizes from '../../data/image-sizes.json';
 import { formatAuthor } from '../../utils/formatAuthor';
 import { stavLabel } from '../../data/labels';
@@ -215,6 +215,8 @@ const personJsonLd = hasType(hodinar, 'osoba')
         <figure class="hodinar-portret">
           <img
             src={cdnUrl(medailon.data.portret)}
+            srcset={cdnSrcset(medailon.data.portret)}
+            sizes="(max-width: 768px) 60vw, 320px"
             alt={`${hodinar.jmeno} — portrét`}
             width={portretDims?.w}
             height={portretDims?.h}
@@ -298,7 +300,7 @@ const personJsonLd = hasType(hodinar, 'osoba')
                   {kartySbirky.map((k) => (
                     <tr>
                       <td class="stroje-col-thumb">
-                        {k.thumb && <a href={`/sbirka/karta/${k.slug}/`} class="stroje-thumb-link" aria-label={k.title}><img src={cdnUrl(k.thumb)} alt="" loading="lazy" decoding="async" /></a>}
+                        {k.thumb && <a href={`/sbirka/karta/${k.slug}/`} class="stroje-thumb-link" aria-label={k.title}><img src={cdnThumb(k.thumb)} alt="" loading="lazy" decoding="async" /></a>}
                       </td>
                       <td class="stroje-col-inv">{k.inv && <span class="stroje-inv">inv. {k.inv}</span>}</td>
                       <td class="stroje-col-datace">{k.datace}</td>
@@ -334,7 +336,7 @@ const personJsonLd = hasType(hodinar, 'osoba')
                   {soupisRecords.map((s) => (
                     <tr>
                       <td class="stroje-col-thumb">
-                        {s.thumb && <a href={`/soupis-veznich-hodin/${s.slug}/`} class="stroje-thumb-link"><img src={cdnUrl(s.thumb.src)} alt={s.thumb.alt ?? ''} loading="lazy" decoding="async" /></a>}
+                        {s.thumb && <a href={`/soupis-veznich-hodin/${s.slug}/`} class="stroje-thumb-link"><img src={cdnThumb(s.thumb.src)} alt={s.thumb.alt ?? ''} loading="lazy" decoding="async" /></a>}
                       </td>
                       <td class="stroje-col-rok">{s.rok}</td>
                       <td class="stroje-col-title">
@@ -408,7 +410,7 @@ const personJsonLd = hasType(hodinar, 'osoba')
               <li>
                 <a href={clanekHref(c)}>
                   {c.thumbnail && (
-                    <img src={cdnUrl(c.thumbnail)} alt="" loading="lazy" decoding="async" />
+                    <img src={cdnThumb(c.thumbnail)} alt="" loading="lazy" decoding="async" />
                   )}
                   <span class="related-text">
                     <strong>{c.title || c.slug}</strong>

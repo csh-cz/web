@@ -8,6 +8,7 @@ misto: Soběslav
 author: Petr Král
 imageCredit: "Archiv ČSH (Český spolek horologický)"
 originalUrl: https://hodinarium.eu/vez1.htm
+popis: "Kovaný věžní hodinový stroj ze Soběslavi: stavba rámu, jicí a bicí stroj, historie přestaveb od první zmínky z roku 1484."
 lastModified: Sun, 23 Apr 2017 15:48:00 GMT
 sourceCharset: windows-1250
 scrapedAt: 2026-04-27T17:36:36.535Z

@@ -11,7 +11,7 @@ import { formatCite, getRef } from '../../utils/cite';
 import { extractWikiTitle } from '../../utils/referenceTypes';
 import WipBanner from '../../components/WipBanner.astro';
 import { isPubliclyBuildable, showsWipBanner } from '../../utils/workflow-visibility';
-import { cdnUrl } from '../../utils/cdnImage';
+import { cdnUrl, cdnSrcset, cdnThumb } from '../../utils/cdnImage';
 import { CSH_CONTENT_COMPONENTS } from '../../utils/content-components';
 
 import type { CatalogEntry } from '../../data/catalog-types';
@@ -99,7 +99,7 @@ const wipStatus = detailVisible && showsWipBanner(detail.data.workflow) ? detail
 
     {hero && (
       <figure class="krok-hero">
-        <img src={cdnUrl(hero.src)} alt={hero.alt} loading="eager" decoding="async" />
+        <img src={cdnUrl(hero.src)} srcset={cdnSrcset(hero.src)} sizes="(max-width: 768px) 100vw, 760px" alt={hero.alt} loading="eager" decoding="async" />
         {hero.caption && <figcaption>{hero.caption}</figcaption>}
         <p class="krok-figure-credit"><em>{hero.credit}</em></p>
       </figure>
@@ -140,7 +140,7 @@ const wipStatus = detailVisible && showsWipBanner(detail.data.workflow) ? detail
                 {krok.images.map((img) => (
                   <figure class="krok-figure">
                     <a href={cdnUrl(img.src)} target="_blank" rel="noopener" aria-label="Otevřít v plné velikosti">
-                      <img src={cdnUrl(img.src)} alt={img.alt} loading="lazy" decoding="async" />
+                      <img src={cdnThumb(img.src)} alt={img.alt} loading="lazy" decoding="async" />
                     </a>
                     {img.caption && <figcaption>{img.caption}</figcaption>}
                     <p class="krok-figure-credit"><em>{img.credit}</em></p>
@@ -232,7 +232,7 @@ const wipStatus = detailVisible && showsWipBanner(detail.data.workflow) ? detail
               <li>
                 <a href={clanekHref(c)}>
                   {c.thumbnail && (
-                    <img src={cdnUrl(c.thumbnail)} alt="" loading="lazy" decoding="async" />
+                    <img src={cdnThumb(c.thumbnail)} alt="" loading="lazy" decoding="async" />
                   )}
                   <span class="related-text">
                     <strong>{c.title || c.slug}</strong>

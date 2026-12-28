@@ -7,6 +7,7 @@ typ: vernisaz
 misto: "Věžní muzejíčko Soběslav"
 imageCredit: "Archiv ČSH (Český spolek horologický)"
 originalUrl: "https://hodinarium.eu/dernisaz2013.htm"
+popis: "Slavnostní zakončení třetí sezóny Věžního muzejíčka v Soběslavi 13. září 2013 a její krátké zhodnocení."
 lastModified: "Sun, 23 Apr 2017 15:22:00 GMT"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:33.993Z"

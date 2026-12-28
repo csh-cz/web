@@ -247,7 +247,7 @@
     "year": 1570,
     "lastModified": null,
     "imageCount": 8,
-    "wordCount": 9844,
+    "wordCount": 9839,
     "tags": [
       "praha",
       "prazsky-orloj",
@@ -2259,7 +2259,7 @@
     "year": null,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 4,
-    "wordCount": 2265,
+    "wordCount": 2241,
     "tags": [
       "nastenne",
       "elektricke",
@@ -3290,21 +3290,6 @@
     ]
   },
   {
-    "slug": "podebrady4",
-    "title": "Květinové hodiny v Poděbradech",
-    "category": "virtualni-muzeum",
-    "thumbnail": "/img/podebrady/pohledy1/podebrady031.jpg",
-    "excerpt": "",
-    "year": null,
-    "lastModified": "2017-04-26T16:17:00.000Z",
-    "imageCount": 30,
-    "wordCount": 9,
-    "tags": [
-      "kvetinove",
-      "cesko"
-    ]
-  },
-  {
     "slug": "podebrady1b",
     "title": "Květinové hodiny v Poděbradech - Ohlasy v tisku",
     "category": "virtualni-muzeum",
@@ -3314,6 +3299,21 @@
     "lastModified": "2017-04-26T16:16:00.000Z",
     "imageCount": 0,
     "wordCount": 1439,
+    "tags": [
+      "kvetinove",
+      "cesko"
+    ]
+  },
+  {
+    "slug": "podebrady4",
+    "title": "Květinové hodiny v Poděbradech — pohlednice a fotografie",
+    "category": "virtualni-muzeum",
+    "thumbnail": "/img/podebrady/pohledy1/podebrady031.jpg",
+    "excerpt": "",
+    "year": null,
+    "lastModified": "2026-12-28T00:00:00.000Z",
+    "imageCount": 30,
+    "wordCount": 9,
     "tags": [
       "kvetinove",
       "cesko"
@@ -7260,7 +7260,7 @@
     "year": 1591,
     "lastModified": null,
     "imageCount": 6,
-    "wordCount": 2827,
+    "wordCount": 2829,
     "tags": [
       "vezni",
       "mechanicke",

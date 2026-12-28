@@ -6,7 +6,7 @@
 import type { APIRoute } from 'astro';
 import catalog from '../data/catalog.json';
 import type { CatalogEntry } from '../data/catalog-types';
-import { cdnUrl } from '../utils/cdnImage';
+import { cdnThumb } from '../utils/cdnImage';
 
 export const GET: APIRoute = () =>
   new Response(
@@ -17,7 +17,7 @@ export const GET: APIRoute = () =>
         c: e.category,
         e: e.excerpt.slice(0, 160),
         y: e.year,
-        th: e.thumbnail ? cdnUrl(e.thumbnail) : e.thumbnail,
+        th: e.thumbnail ? cdnThumb(e.thumbnail) : e.thumbnail,
         g: e.tags ?? [],
         k: e.searchKeywords ?? [],
       })),
