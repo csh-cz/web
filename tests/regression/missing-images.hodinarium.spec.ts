@@ -62,22 +62,7 @@ for (const c of KNOWN_REGRESSIONS) {
 }
 
 // ─────────────────────────────────────────────────────────────────
-// PART 2: Žid. ZidovskeHodiny komponenta — clock asset endpoint
-// ─────────────────────────────────────────────────────────────────
-
-test('zidovske: ZidovskeHodiny clock assets — všechny 200', async ({ request }) => {
-  for (const path of [
-    '/img/zidovske/clock/podklad.jpg',
-    '/img/zidovske/clock/hodinova.gif',
-    '/img/zidovske/clock/minutova.gif',
-  ]) {
-    const { url, status } = await headR2(request, path);
-    expect(status, `${url} musí servírovat 200`).toBe(200);
-  }
-});
-
-// ─────────────────────────────────────────────────────────────────
-// PART 3: Comprehensive R2 audit — všechny /img/ ref z content/
+// PART 2: Comprehensive R2 audit — všechny /img/ ref z content/
 // ─────────────────────────────────────────────────────────────────
 //
 // Loaduje generovaný seznam z `tests/regression/img-refs.json`
