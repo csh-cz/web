@@ -16,14 +16,15 @@ references:
     url: "https://en.wikipedia.org/wiki/Water_clock"
     type: wiki
     note: "Obecněji o vodních hodinách."
-  - title: "Bernard Gitton's time-flow clocks (marcdatabase.com)"
-    url: "http://www.marcdatabase.com/~lemur/dm-gitton.html"
+  - title: "Delightful Machines: Bernard Gitton's Liquid Science"
+    url: "https://circuitousroot.com/oldstuff/gitton/dm-gitton.html"
+    author: "David M. MacMillan"
     type: odkaz
     note: "Informačně nejhodnotnější stránka o autorovi včetně podrobného popisu hodin a vysvětlení principů. (en)"
-  - title: "Cadran-clepsydre — technický nákres (perso.orange.fr)"
-    url: "https://perso.orange.fr/cadrans.solaires/cadrans/Cadran-clepsydre.html"
+  - title: "L'horloge à eau de Bernard Gitton"
+    url: "https://web.archive.org/web/20070108231530/http://perso.orange.fr:80/cadrans.solaires/cadrans/Cadran-clepsydre.html"
     type: odkaz
-    note: "(fr)"
+    note: "Další popis hodin a návod, jak z nich číst čas; archivovaná kopie zaniklé stránky. (fr)"
 ---
 **TIME FLOW CLOCK** — hodiny protékajícího času.
 
