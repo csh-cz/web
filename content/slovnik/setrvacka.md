@@ -71,8 +71,8 @@ Klíčové: **moderní cs úzus je výhradně „setrvačka“**. Anglické *bal
 
 ## Reference
 
-> „**Moment setrvačnosti J je dán vztahem J = m·ρ² = G·ρ²/g**, kde *m* je hmota setrvačky, *G* její tíha, *g* tíhové zrychlení a *ρ* poloměr setrvačnosti. **Dvě setrvačky stejného průměru a stejné tíhy nemusí mít přesto stejný moment setrvačnosti** — setrvačka s tlustými raménky a tenkou obroučkou má menší poloměr setrvačnosti než setrvačka s tenkými raménky a tlustou obroučkou (tedy větší poloměr setrvačnosti)."
-> — BUREŠ, Josef. *Hodinové stroje III.* SPN, Praha 1974. *(klíčový praktický důsledek pro restaurátora — nelze hodnotit setrvačku jen podle průměru a hmotnosti)*
+> „[…] budeme-li mít dvě setrvačky stejného průměru a stejné tíhy, nemusí mít přesto stejný moment setrvačnosti, tj. nebudou dávat potřebný počet kyvů s jedním a týmž vláskem. Tato skutečnost zvlášť vynikne u setrvačky, která bude mít tlustá raménka a tenkou obroučku (menší poloměr setrvačnosti) v porovnání se setrvačkou, jež má naopak tenká raménka a tlustou obroučku (tedy větší poloměr setrvačnosti).“
+> — BUREŠ, Josef. *Hodinové stroje III.* SPN, Praha 1974.
 
 > „Unruhe → nepokoj, váhadlo; Unruhefeder → váhadlová zpruha“
 > — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882.
