@@ -12,7 +12,7 @@ searchKeywords:
   - Arduino, ESP8266
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: https://hodinarium.eu/Arduino_Solari.htm
-lastModified: Sun, 24 Apr 2022 09:31:00 GMT
+lastModified: "2026-12-28"
 sourceCharset: windows-1250
 scrapedAt: 2026-04-27T17:37:11.133Z
 ---
@@ -63,7 +63,7 @@ Realizovaná zpětná vazba však nevyřeší zcela obecný problém krokových 
 
 ## Ovládací web
 
-Aby bylo možné nastavit síť, ke které se mají hodiny připoji, zadat čas, který je na ukazatelích a pod, po startu modulu ESP8266 je WiFi aktivována v režimu STA +AP. tedy že jednou WiFi jednotkou se "současně" připojuje k síti a zároveň umožňuje WiFi přístup na ovládací web. Konkurenční je pouze stav, kdy se ESP8266 marně pokouší připojit k síti. V této době nestíhá obsluhovat požadavky na web. Proto po cca 5 minutách pokusy o připojení zastaví a umožní nové zadání sítě. Toto zadání sítě se provede na stránce WiFi. Vyberete si ze seznamu získaného scanováním okolí jiné jméno sítě zadáte heslo a případně jiný nameserver. Pokud nezačnete s nastavováním sítě do cca 30 minut, jednotky restartuje. Tím se může vyřešit i to, že zadaná síť nebyla k dispozici pouze dočasně. Přerušení neśpěšných pokusů o připojení lze dosáhnout tlačítkem. Ostatní nastavení je snad dostatečně intuitivní.
+Aby bylo možné nastavit síť, ke které se mají hodiny připoji, zadat čas, který je na ukazatelích a pod, po startu modulu ESP8266 je WiFi aktivována v režimu STA +AP. tedy že jednou WiFi jednotkou se "současně" připojuje k síti a zároveň umožňuje WiFi přístup na ovládací web. Konkurenční je pouze stav, kdy se ESP8266 marně pokouší připojit k síti. V této době nestíhá obsluhovat požadavky na web. Proto po cca 5 minutách pokusy o připojení zastaví a umožní nové zadání sítě. Toto zadání sítě se provede na stránce WiFi. Vyberete si ze seznamu získaného scanováním okolí jiné jméno sítě zadáte heslo a případně jiný nameserver. Pokud nezačnete s nastavováním sítě do cca 30 minut, jednotky restartuje. Tím se může vyřešit i to, že zadaná síť nebyla k dispozici pouze dočasně. Přerušení neúspěšných pokusů o připojení lze dosáhnout tlačítkem. Ostatní nastavení je snad dostatečně intuitivní.
 
 ![úvodní stránke webového rozhraní](/img/arduino/Solari/web_Solari.jpg)
 

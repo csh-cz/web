@@ -31,7 +31,7 @@ Díky zapůjčování dalších exponátů zvonařské techniky se daří expozi
 
 ![kozipatro - zvonařská expozice](/img/vez/zvony/f/kozipatro.jpg)
 
-V další části se představuje zvonařská technologie. Přesto, že v roce 2011 je část práce zvonařské dílny vystavena v Knihkupectví U sv. Víta v Soběslavi (Výstava "I zvony mají duši"), zůstává dost exponátů i ve věži a to i přesto, že Věžní muzejíčko bylo přestěováno do Hodinária v Děčíně.  Jedná se zejména o licí formy v různém stádiu vzniku. Expozice je doplněna počítačovou prezentací fotografií z vlastního odlévání zvonů.
+V další části se představuje zvonařská technologie. Přesto, že v roce 2011 je část práce zvonařské dílny vystavena v Knihkupectví U sv. Víta v Soběslavi (Výstava "I zvony mají duši"), zůstává dost exponátů i ve věži a to i přesto, že Věžní muzejíčko bylo přestěhováno do Hodinária v Děčíně.  Jedná se zejména o licí formy v různém stádiu vzniku. Expozice je doplněna počítačovou prezentací fotografií z vlastního odlévání zvonů.
 
 Soubor fotografií zvonů od pana Stanislava Marušáka je nyní také vystaven v Hodináriu
 

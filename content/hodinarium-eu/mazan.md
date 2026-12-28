@@ -31,7 +31,7 @@ Pan Ondrej Mazan navrhl časovou symboliku, která kombinuje analogové a digit�
 
 Je sice trochu otázka, co vlastně sluneční (respektive "noční" sluneční) symbol má ukazovat. Místní pásmový čas, nebo pravý sluneční čas? Přikláním se k názoru, že má být zobrazen místní pásmový čas i přesto, že Slunce je vlivem zeměpisné polohy, polohy Země vůči Slunci či nedejbože letnímu času, někde jinde. Při vnímání času jsme "všudypřítomným" pásmovým časem ovlivněni.
 
-Korekci na pravý místní sluneční čas pak v tomto zobrazení provádějí pohyblivé čáry východu a západu slunce společně se změnou podbarvení. Jejich nesouměrné postavení slouvisí se všemi uvedenými vlivy odchylky pásmového času od pravého Slunce. V extrémních polohách, například na pólu, mohou i splynout. Odhadnout tak lze roční období nebo naopak rovnoběžku. Horizonty východu a západu Slunce celý obrazec značně dynamizují.
+Korekci na pravý místní sluneční čas pak v tomto zobrazení provádějí pohyblivé čáry východu a západu slunce společně se změnou podbarvení. Jejich nesouměrné postavení souvisí se všemi uvedenými vlivy odchylky pásmového času od pravého Slunce. V extrémních polohách, například na pólu, mohou i splynout. Odhadnout tak lze roční období nebo naopak rovnoběžku. Horizonty východu a západu Slunce celý obrazec značně dynamizují.
 
 Doplnění o internetový "zavináčový" světově jednotný "Swatch" čas na první pohled poskytuje mnoho rozličných časových informací. Jedinou potíž vidím v tom, že běžnější je pohled na číselník s 12-ti hodinovým dělením. Rychlé odhadnutí času "celého orloje" chce bohužel zapojit i ty malé šedé buňky mozkové a trochu to ubírá z možnosti periferního sledování. Nicméně při větším rozšíření symbolu, například u již zmíněných časově komprimovaných meteozáznamů, lze předpokládat, že implicitní čtení se bude zlepšovat.
 
@@ -43,9 +43,9 @@ Myšlenka nového časového symbolu se dále rozvíjela a mimo jiné se stala v
 
 *Ukazatelem hodinového času je jen jeden symbol, kterým je (podle období dne) Slunce nebo Měsíc, který se pohybuje po vnějším obvodu číselníku – hodinové stupnice. Při její eliptickém tvaru se časový údaj lépe fixuje i při periferním vidění.*
 
-*Další částí číselníku jsou indexy východu západu Slunce – dvě vodorovníé čáry, jejichž poloha se odvozuje od kalendářního data a geografické polohy uživatele. V extrémních případech, jako u polárních oblastí, kde se vyskytují polární dny a noci, tyto indexy splývají v jeden – mizí. Když se ukazatel času nachází nad nimi, má podobu Slunce, protože se nachází nad horizontem. **Proto se tyto indexy nazývají také horizonty.** Když Slunce zapadá ve skutečnosti, tento západ probíhá i na této hodinové stupnici. – plynule se mění na symbol Měsíce a při východu opět na symbol sSunce.*
+*Další částí číselníku jsou indexy východu západu Slunce – dvě vodorovné čáry, jejichž poloha se odvozuje od kalendářního data a geografické polohy uživatele. V extrémních případech, jako u polárních oblastí, kde se vyskytují polární dny a noci, tyto indexy splývají v jeden – mizí. Když se ukazatel času nachází nad nimi, má podobu Slunce, protože se nachází nad horizontem. **Proto se tyto indexy nazývají také horizonty.** Když Slunce zapadá ve skutečnosti, tento západ probíhá i na této hodinové stupnici. – plynule se mění na symbol Měsíce a při východu opět na symbol sSunce.*
 
-*Časový údaj udávaný tímto ukazatelem je zčásti jen informativní, proto je podle potřeby doplněný přesným digitálním údajem uvnitř číselníku. Tady je možné umístnit i různé doplňkové informace jako datum, kalendář a podobně.*
+*Časový údaj udávaný tímto ukazatelem je zčásti jen informativní, proto je podle potřeby doplněný přesným digitálním údajem uvnitř číselníku. Tady je možné umístit i různé doplňkové informace jako datum, kalendář a podobně.*
 
 *Na rozdíl od klasických 12-hodinových dovedeme získat z těchto hodin více informací. Z analogové stupnice můžeme odečíst informativ, zda je právě zaveden letní čas.*
 

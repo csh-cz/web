@@ -9,7 +9,7 @@ tags:
 author: "Petr Král"
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/Arduino.htm"
-lastModified: "2026-12-27"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:09.887Z"
 tldr: 'Otevřená konstrukce levné řídící jednotky podružných hodin synchronizované přes NTP — moduly ESP8266 a L298N pokrývají polarizované pulzy i nepolarizovaný třídrátový rozvod.'
@@ -102,7 +102,7 @@ Pokud se jednotka neúspěšně snaží připojit k nezadané či neexistující
 
 - SE(L)C - nastavení časového pásma; implicitně čas GMT.
 - Cyklus 12:00 Při aktivace hodiny ukazují čas pouze v intervalu 00:00 až 12:00, jinak je cyklus 24 hodin.
-- Opakovat poslední pulz Tento parametr způsobí, že při startu zařízení se nejprve opakuje poslední vysílaný polarizovaný impulz. Na opakovaný polarizovaný imimpulz [podružné hodiny](/slovnik/podruzne-hodiny) typu Elektročas nereagují. Dojde však ke sjednocení hodin, pokud byly hlavní hodiny vypnuty právě během pulzu. Pokud v síti jsou hodiny reagující na nepolarizované pulzy, je potřeba volbu vypnout.
+- Opakovat poslední pulz Tento parametr způsobí, že při startu zařízení se nejprve opakuje poslední vysílaný polarizovaný impulz. Na opakovaný polarizovaný impulz [podružné hodiny](/slovnik/podruzne-hodiny) typu Elektročas nereagují. Dojde však ke sjednocení hodin, pokud byly hlavní hodiny vypnuty právě během pulzu. Pokud v síti jsou hodiny reagující na nepolarizované pulzy, je potřeba volbu vypnout.
 - Externí monitor Zapnutí nebo vypnutí vysílání dat pro externí monitor. Data se vysílají na web orloj.eu. Pokud je nebudete pravidelně vyhodnocovat, nepoužívejte tuto volbu.
 - Pulz 30 sekund Přepíná jednotku do půlminutového chodu. Pokud není volba aktivována, vysílají se minutové pulzy.
 - Délka impulzu v rozmezí 75 až 4000 \[ms\].

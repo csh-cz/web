@@ -16,7 +16,7 @@ Dnes radiotelegrafii nahradily vysílače kompletní časové informace, jako je
 
 Dnes již není signál vysílaný radiem či televizí dostatečně přesný, prostože rozhlasové i televizní vysílání přešlo na digitální zpracování, které se k posluchači dostává s různým zpožděním vzniklým při zpracování. Často putuje signál přes telekomunikační družice a tak je zatížen dalším dopravním zpožděním.
 
-Vraťme se počátků minulého století. Dlouhé signály trvaly dvě až tři minuty. Vysílaly se ve stanovených hodinách například v 8:57, 10:27, 20:57 a pod. Schema vysílání tohoto signálu je na obrázku. V Morseově abecedě by se mohl jmenovat XNG. Jiný tříminutový signál měl na konci minut místo šesti teček tři sekundové čárky v době od 55. do 60. sekundy. Byl znám pod jmonem ONOGO, protože jeho časové značky, čteny v Morseově abecedě, dávaly toto slovo.
+Vraťme se počátků minulého století. Dlouhé signály trvaly dvě až tři minuty. Vysílaly se ve stanovených hodinách například v 8:57, 10:27, 20:57 a pod. Schema vysílání tohoto signálu je na obrázku. V Morseově abecedě by se mohl jmenovat XNG. Jiný tříminutový signál měl na konci minut místo šesti teček tři sekundové čárky v době od 55. do 60. sekundy. Byl znám pod jménem ONOGO, protože jeho časové značky, čteny v Morseově abecedě, dávaly toto slovo.
 
 ![tříminutový signíl](/img/radiosignaly/3min.jpg)
 

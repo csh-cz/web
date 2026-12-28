@@ -2,11 +2,12 @@
 title: "Sezóna 2012"
 slug: "sezona2012"
 date: "2012-12-31"
+popis: "Sezóna 2012 ve Věžním muzejíčku v Soběslavi: zvon Petr Vok, restaurované věžní stroje, výstavka steampunkových šperků a fotografie zvonů."
 rok: 2012
 typ: sezona
 misto: "Věžní muzejíčko Soběslav"
 originalUrl: "https://hodinarium.eu/sezona2012.htm"
-lastModified: "Sun, 23 Apr 2017 15:25:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:34.257Z"
 ---
@@ -17,8 +18,6 @@ Sezóna 2012 ve Věžním muzejíčku byla ve znamení mnoha novinek. Vedle hlav
 Ve zvonařské části je i naznačena podoba nového stokilového soběslavského [zvonu Petr Vok](/zvony/zvon-petr-vok). Zvon čeká slavnostní vysvěcení a tažení na 22.9.2012. [![Hodiny z kostela v Prysku - nálezový stav](/img/vez/prysk/foto_0002.jpg)](/img/vez/prysk/f/foto_0002.jpg)
 
 Aby se i ženy měly na co dívat, byla pořádána [výstavka šperků](/kronika/steampunk) ve stylu steampunku. Tradičně doplněna výstavou fotografií pana Marušáka, tentokrát na téma [České a moravské zvony](/kronika/sezona2012-foto-marusak). Průvodní text výstavy [ke stažení](/download/zvony2012.pdf).
-
-ny měly na co dívat, byla pořádána [výstavka šperků](/kronika/steampunk) ve stylu steampunku. Tradičně doplněna výstavou fotografií pana Marušáka, tentokrát na téma [České a moravské zvony](/kronika/sezona2012-foto-marusak). Průvodní text výstavy [ke stažení](/download/zvony2012.pdf).
 
 ## Nový leták 2012
 
@@ -44,7 +43,7 @@ ny měly na co dívat, byla pořádána [výstavka šperků](/kronika/steampunk)
 
 ## Listování návštěvní knihou 2011, 2012
 
-Vzpomenete si, kdy vás naposledy někdo pochválil? Lidé se totiž vzájemně chválí málo, proto bývá oblíbené rčení: "Musím se pochválit sám, protože to za mne nikdo neudělá". Existují však výjimky a těší nás, že se jedna z nich týká právě soběslavského Věžního muzejíčka. Zápisy do knihy návštěv nás opravdu potěšily a moc si jich vážíme. Těšilo nás také to, že je psali návštěvníci různých věkový skupin i různé státní příslušnsti.
+Vzpomenete si, kdy vás naposledy někdo pochválil? Lidé se totiž vzájemně chválí málo, proto bývá oblíbené rčení: "Musím se pochválit sám, protože to za mne nikdo neudělá". Existují však výjimky a těší nás, že se jedna z nich týká právě soběslavského Věžního muzejíčka. Zápisy do knihy návštěv nás opravdu potěšily a moc si jich vážíme. Těšilo nás také to, že je psali návštěvníci různých věkových skupin i různé státní příslušnosti.
 
 Chceme se o svou radost s vámi podělit, proto jsme několik textů z návštěvní knihy vybrali. Neuvádíme jména pisatelů, protože stejně většinou nejdou přečíst.
 

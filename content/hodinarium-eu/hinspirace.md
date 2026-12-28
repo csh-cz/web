@@ -11,7 +11,7 @@ tags:
   - diy
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/hinspirace.htm"
-lastModified: "Wed, 26 Apr 2017 14:07:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:58.791Z"
 tldr: 'Volné repliky vzácných muzejních exponátů vyráběné sběratelem podle dobových obrázků — pilové gravitační hodiny, stolní s prstencovými číselníky, ptáček v kleci a další netradiční konstrukce přestavěné z běžných kuchyňských strojků.'
@@ -48,7 +48,7 @@ Hodiny jsou 60 cm vysoké, kyvadlo je dlouhé 23 cm. Pohon je vlastní vahou str
 
 Pilové hodiny jsou zařazeny do skupiny hodin zvláštních, kde je použito vlastní váhy hodinového stroje namísto hnacího závaží. Takové hodiny jsou nazývány gravitační, kdy [pouzdro](/slovnik/pouzdro) stroje pomalu klesá po kovové tyči s hřebenovým ozubením, do kterého zabírá pastorek na hnací hřídeli hodinového mechanismu, který je umístěn na zadní straně stroje. Aby byla využita délka hřebenu, je použit poměrně těžký převod k tomu, aby natažení stroje (které se provede pouze zvednutím hodin nahoru) vystačilo alespoň na jeden den. Vnitřek [pouzdra](/slovnik/pouzdro) stroje je proto vyplněn olověným závažím, které musí být před, a hlavně i za ozubeným hřebenem, aby váha byla rovnoměrně rozložena, aby se stroj nekřížil na hřebeny. Toto je důležitý poznatek, protože jinak hodiny nejdou.
 
-Frézař, který vyráběl hřebenovou tyč, řekl, že je lepší vyrobit tyče dvě, ptotože se upnou k sobě a tím tolik nepruží a neničí se frézovací nástroj, a proto, když byly dvě tyče, postavil jsem i já hodiny dvoje. Krok je běžný kotvový, ale aby kyvadlo mohlo být umístěno před číselníkem, je použit speciální převod, který toto umožňuje.![klec 1](/img/fucik/klec1.jpg)
+Frézař, který vyráběl hřebenovou tyč, řekl, že je lepší vyrobit tyče dvě, protože se upnou k sobě a tím tolik nepruží a neničí se frézovací nástroj, a proto, když byly dvě tyče, postavil jsem i já hodiny dvoje. Krok je běžný kotvový, ale aby kyvadlo mohlo být umístěno před číselníkem, je použit speciální převod, který toto umožňuje.![klec 1](/img/fucik/klec1.jpg)
 
 ![klec 2](/img/fucik/klec2.jpg)
 

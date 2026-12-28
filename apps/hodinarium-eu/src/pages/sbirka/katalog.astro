@@ -313,7 +313,7 @@ const vyrobceOpts = Object.entries(vyrobceCounts)
           const hasKarta = slug !== null;
           const vyrobce = slug ? (vyrobceMap.get(slug) || '') : '';
           const hodinarLink = vyrobce ? findHodinarSlug(vyrobce) : null;
-          const dataSearch = `${e.popis} ${e.typ} ${e.invCislo} ${vyrobce} ${e.rok ?? ''}`.toLowerCase();
+          const dataSearch = `${e.popis} ${e.typ} ${e.invCislo} ${vyrobce} ${e.rok ?? ''}`.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
           const inner = (
             <>
               <span class="katalog-inv" role="cell">{e.invCislo}</span>
@@ -681,7 +681,7 @@ const vyrobceOpts = Object.entries(vyrobceCounts)
   }
 
   function refresh() {
-    const q = (search?.value || '').toLowerCase().trim();
+    const q = (search?.value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
     const enabledLokace = activeSet(chipsLokace, 'filterLokace');
     const enabledVyrobce = activeSet(chipsVyrobce, 'filterVyrobce');
     const enabledTyp = activeSet(chipsTyp, 'filterTyp');

@@ -9,7 +9,7 @@ tags:
   - elektricke
   - elektromagneticke
 originalUrl: "https://hodinarium.eu/jednotnycas.htm"
-lastModified: "2026-12-26"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:44.349Z"
 tldr: 'Klasifikace systémů synchronizace času — od mechanických rozvodů přes Steinheilův a Bainův elektrický rozvod, francouzský Brillie, anglický Pulsynetic a třídrátový IBM až po dnešní kódovou linku MOBALine.'
@@ -21,7 +21,7 @@ Od nepaměti hodiny nařizujeme podle nějaké autority. Podle zvonů kostelů, 
 Pokusíme se to trochu roztřídit jak lze hodiny synchronizovat:
 
 - mechanicky, pneumaticky
-- elektricky polarizovanými [impulzy](/slovnik/impulsy), nepolarizovanými napěťovýmy i proudovými impulzy.
+- elektricky polarizovanými [impulzy](/slovnik/impulsy), nepolarizovanými napěťovými i proudovými impulzy.
 - Sofistikovanějšá částečně samořiditelné systémy ([IBM - třídrát](/konstrukce/tridratovy-rozvod-ibm))
 - elektronicky - přenosem kódových informací po drátech, rádiovým vysíláním, televizním vysíláním, satelitním vysíláním, speciální sítí, bezdrátovým přenosem, elektrickou silovou sítí, počítačovou sítí, ...
 
@@ -29,11 +29,11 @@ Pokusíme se to trochu roztřídit jak lze hodiny synchronizovat:
 
 ## **Elektrické systémy - elektrická revoluce v hodinářství**
 
-V roce 1839 si profesor na mnichovsk univerzitě, Carl August Steinheil dal patentovat mechanizmus vysílání "času" z centrálních (matečních) hodin do hodin podružných. O rok později podobný patent získal také pan Alexander Bain. Systém byl postupně vylepšován a stal se na dlouhou dobu ideálním systémem synchronizace času v úřadech, továrnách, na nádražích a v dalších velkých budovách v celém světě. Položil tak základ k elektrické revoluci v hodinách.
+V roce 1839 si profesor na mnichovské univerzitě, Carl August Steinheil dal patentovat mechanizmus vysílání "času" z centrálních (matečních) hodin do hodin podružných. O rok později podobný patent získal také pan Alexander Bain. Systém byl postupně vylepšován a stal se na dlouhou dobu ideálním systémem synchronizace času v úřadech, továrnách, na nádražích a v dalších velkých budovách v celém světě. Položil tak základ k elektrické revoluci v hodinách.
 
-(Možná i při rekonstrukci Pražského orloje v roce 1866 mohlo být jeho spouštění již řešeno elektricky místo tahem drátu od Božkova [chronometru](/slovnik/chronometr). Eletrické spouštění by zjednodušilo nároky na použitý chronometr, protože by mohl být umítěn v prostoru s více stabilními teplotními podmínkymi.)
+(Možná i při rekonstrukci Pražského orloje v roce 1866 mohlo být jeho spouštění již řešeno elektricky místo tahem drátu od Božkova [chronometru](/slovnik/chronometr). Eletrické spouštění by zjednodušilo nároky na použitý chronometr, protože by mohl být umístěn v prostoru s více stabilními teplotními podmínkami.)
 
-Krátce z historie. V roce 1923 vznikla v naší republice firma [Jednotný čas](/hodinari/jednotny-cas) sro. Hodiny jednotného času celé nevyráběla, ale nakupovala a instalovala. Nakupovala je od německé firmy Elektrozeit, později po fůzi přejmenované na Telefonbau und Normalzeit. Hodiny byly nejprve dováženy celé, později byly z celních důvodů odebírány jen stroje. V roce 1948 byla firma začleněna do národního podniku Chromotechna Šternberk. V roce 1949 se firma spojila s firmou Ludvík Heinz, která se mimo jinézabývala výrobou hlavních, signálních i podružných hodin. Tak vznikl závod Elektročas, později podnik Pragotron, pak zase Elektročas, aby nakonec byl koupen firmou Elekon. **Elekon** působí v oblasti hodin jednotného času, exteriérových, věžních a fasádních hodin a také v oblasti rozsáhlých informačních systémů a synchronizačních systémů všeho druhu. Výroba systému využívající napěťové polarizované impulzy minutové se v naší republice značně rozrostla. Nejčastější byl systém na 24 V, ale používalo se i napětí 12 V a i napětí vyšší (48V, 60V, ..). Vyráběly se i "univerzální podružné strojky" na 12 V s předřadnýmy odpory na vyšší napětí.
+Krátce z historie. V roce 1923 vznikla v naší republice firma [Jednotný čas](/hodinari/jednotny-cas) sro. Hodiny jednotného času celé nevyráběla, ale nakupovala a instalovala. Nakupovala je od německé firmy Elektrozeit, později po fůzi přejmenované na Telefonbau und Normalzeit. Hodiny byly nejprve dováženy celé, později byly z celních důvodů odebírány jen stroje. V roce 1948 byla firma začleněna do národního podniku Chromotechna Šternberk. V roce 1949 se firma spojila s firmou Ludvík Heinz, která se mimo jinézabývala výrobou hlavních, signálních i podružných hodin. Tak vznikl závod Elektročas, později podnik Pragotron, pak zase Elektročas, aby nakonec byl koupen firmou Elekon. **Elekon** působí v oblasti hodin jednotného času, exteriérových, věžních a fasádních hodin a také v oblasti rozsáhlých informačních systémů a synchronizačních systémů všeho druhu. Výroba systému využívající napěťové polarizované impulzy minutové se v naší republice značně rozrostla. Nejčastější byl systém na 24 V, ale používalo se i napětí 12 V a i napětí vyšší (48V, 60V, ..). Vyráběly se i "univerzální podružné strojky" na 12 V s předřadnými odpory na vyšší napětí.
 
 Ve světě se používaly i jiné systémy. Francouzský systém [Brillie](/sbirka/karta/inv-P104-brillie), například používá půlminutové impulzy 1,5 V. Anglický systém [Pulsynetic](/konstrukce/pulsynetic) (Gents) používá proudové impulzy. [Podružné hodiny](/slovnik/podruzne-hodiny) nebyly k centrální jednotce připojeny paralelně, ale seriově. Poměrně sofistikovaný systém navrhla firma IBM. Jednalo se o [třídrátový rozvod](/konstrukce/tridratovy-rozvod-ibm), který umožňoval automatické v určitém rozsahu nastavení podružných hodin na správný čas.
 

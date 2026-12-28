@@ -19,7 +19,7 @@ Tato stránka obsahuje pokus o chronologické sestavení hlavních změn na webu
 - 20\. 8. 2015 Instalován [elektrický bicí stroj Brillie](https://hodinarium-eu.pages.dev/sbirka/karta/inv-A037-bici-stroj-brillie)
 - 6\. 8. 2015 Výstavka 2015 v Hodináriu Děčín. [Výtvarné miniatury ve tvaru kostky - Dr. Jaroslav Adam](https://hodinarium-eu.pages.dev/virtualni-muzeum/kostky)
 
-- **V období srpen 2015 proběhla velká inovaci stránek v souvislosti s opuštěním Věžního muzejíčka Soběslav a budování [Hodinária Děčín](https://hodinarium-eu.pages.dev/o-hodinariu). Byly dle možností zkontrolovány odkazy na stránkách a nefunkční odkazy byly zručeny. Programové komponenty byly upravovány tak, aby vyhovovaliy prohlížečúm v tomto období. Některé méně důležité stránky byly odstraněny. Protože za v jistém smyslu nové byly všechny stránky nejsou některé opravdové novinky zaznamenány.**
+- **V období srpen 2015 proběhla velká inovaci stránek v souvislosti s opuštěním Věžního muzejíčka Soběslav a budování [Hodinária Děčín](https://hodinarium-eu.pages.dev/o-hodinariu). Byly dle možností zkontrolovány odkazy na stránkách a nefunkční odkazy byly zručeny. Programové komponenty byly upravovány tak, aby vyhovovaly prohlížečům v tomto období. Některé méně důležité stránky byly odstraněny. Protože za v jistém smyslu nové byly všechny stránky nejsou některé opravdové novinky zaznamenány.**
 
 - 6\. 3. 2015 Nový slovník hodinařiny pana Paichla *(původní zdroj zanikl)*
 - 29\. 9. 2014 [Pilové hodiny se samonivelačním fyzikálním kyvadlem](https://hodinarium-eu.pages.dev/konstrukce/pilovky)
@@ -33,7 +33,7 @@ Tato stránka obsahuje pokus o chronologické sestavení hlavních změn na webu
 - 21\. 7. 2012 Kalendářní hodiny [Datumatic](https://hodinarium-eu.pages.dev/konstrukce/datumatik)
 - 16\. 5. 2012 Věžní muzejíčko - [restaurování stroje](https://hodinarium-eu.pages.dev/sbirka/karta/inv-A006-vezni-michael-christ) z kostela Horní Prysk
 - 29\. 4. 2012 Věžní muzejíčko - [restaurování barokního "ministroje" stroje](https://hodinarium-eu.pages.dev/sbirka/karta/inv-A003-barokni-ministroj-18-stol) z kostela ve Zlatých horách
-- 29\. 4. 2012 Věžní muzejíčko - Příprava sezóna 2012 - [výstava fotografií známých zvonů](https://hodinarium-eu.pages.dev/kronika/sezona2012-foto-marusak). Plánovaná výstava [steapunkových šperků](https://hodinarium-eu.pages.dev/kronika/steampunk).
+- 29\. 4. 2012 Věžní muzejíčko - Příprava sezóna 2012 - [výstava fotografií známých zvonů](https://hodinarium-eu.pages.dev/kronika/sezona2012-foto-marusak). Plánovaná výstava [steampunkových šperků](https://hodinarium-eu.pages.dev/kronika/steampunk).
 
 - 30.10.2011 [Odlévání zvonu Petr Vok](https://hodinarium-eu.pages.dev/zvony/zvon-petr-vok)
 - 9\. 8. 2011 Soběslavské hodiny - [co se píše v archivech](https://hodinarium-eu.pages.dev/kronika/sobeslav2b) a [od historie k hypotézám](https://hodinarium-eu.pages.dev/kronika/sobeslav2c)
@@ -93,10 +93,10 @@ Tato stránka obsahuje pokus o chronologické sestavení hlavních změn na webu
 
 - 26.12. 2008 [Mapa serveru](https://hodinarium-eu.pages.dev/mapa) konečně aktualizována
 - 16.12. 2008 Parkovací hodiny trochu jinak
-- 26.11. 2008 [Přestavby hodin](https://hodinarium-eu.pages.dev/zajimavosti/prestavby) - doplněno o [historiché inspirace](https://hodinarium-eu.pages.dev/virtualni-muzeum/hinspirace)
+- 26.11. 2008 [Přestavby hodin](https://hodinarium-eu.pages.dev/zajimavosti/prestavby) - doplněno o [historické inspirace](https://hodinarium-eu.pages.dev/virtualni-muzeum/hinspirace)
 - 14.11. 2008 [FLYING PENDULUM CLOCK](https://hodinarium-eu.pages.dev/konstrukce/flying-pendulum) - hodiny, kde "oscilátor" je "létající kulička"
 - Metronom - krok, kdy nejdůležitější je hluk
-- Planičkův salónní orloj - rozporuplnnost sama
+- Planičkův salónní orloj - rozporuplnost sama
 - [Perpetuum mobile](https://hodinarium-eu.pages.dev/konstrukce/perpetum-mobile) Hodiny Atmos, fotovoltaika a jiné
 - [Bez ručiček](https://hodinarium-eu.pages.dev/konstrukce/ukazatele) to také jde
 - Pan Marce [Betrisey](https://hodinarium-eu.pages.dev/virtualni-muzeum/betrisey) - hodiny kuličkové, pneumatické a jiné

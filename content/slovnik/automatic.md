@@ -34,7 +34,7 @@ Předchůdci (18.–19. století):
 - **Abraham-Louis Breguet** (1780s) — *montre perpétuelle*, vylepšená
  konstrukce.
 - **John Harwood** (1923) — **první komerční náramkový automat**,
- průlomový. Rotor švytá v omezeném výseku 270°, bumper system.
+ průlomový. Rotor se kývá v omezeném výseku 270°, bumper system.
 - **Rolex „Perpetual"** (1931) — **plně rotující rotor 360°**, vyráběný
  v sériích. Patent Aegler / Rolex.
 - **Eterna „Eternamatic"** (1948) — **5 ložisek s kuličkami** pro

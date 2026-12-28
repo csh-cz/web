@@ -59,7 +59,7 @@ references:
 
 ## Výklad
 
-**Pájení** je spojování kovových dílů pomocí roztaveného **přídavného kovu (pajky)** s nižší teplotou tání než spojované materiály. Spoj vzniká **smáčením** pajky o spojované plochy — základní kov se neroztaví, jen se ohřeje na teplotu, při které je pajka schopná po něm rozetýt a vytvořit kovovou vazbu.
+**Pájení** je spojování kovových dílů pomocí roztaveného **přídavného kovu (pajky)** s nižší teplotou tání než spojované materiály. Spoj vzniká **smáčením** pajky o spojované plochy — základní kov se neroztaví, jen se ohřeje na teplotu, při které je pajka schopná po něm roztéct a vytvořit kovovou vazbu.
 
 ### Tvrdé × měkké pájení
 

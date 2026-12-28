@@ -65,7 +65,7 @@ references:
 
 **Princip:** Kyvadlo dostává popud nikoli přímo od krokového kola, ale od dvou **ramének („nohou")**, která jsou nadzdvihována krokovým kolem a poté **padají gravitací** na kyvadlo. Pulsy mají proto **konstantní velikost** (gravitace nemění svou sílu), nezávisle na **kolísavém točivém momentu** věžního pohonu (vítr na ručkách, opotřebení, špína v ložiscích). To je klíčové pro vysokou přesnost u věžních hodin, kde kolísá zatížení vnějšími vlivy.
 
-Big Ben dosahuje díky Denisonovu kroku přesnosti **~1 sekunda za týden**, což bylo na 19. století revoluční pro venkovní hodiny. Krok se rozšířil i do dalších britských věží (St. Paul's, Royal Exchange) a do nejprestižnějších evropských projektů. **V Čechách** Denisonův krok běžně **nenajdeme** — naše věžní hodiny 19.–20. století převažně používají Grahamův klidový krok nebo Mannhardtův věžní krok.
+Big Ben dosahuje díky Denisonovu kroku přesnosti **~1 sekunda za týden**, což bylo na 19. století revoluční pro venkovní hodiny. Krok se rozšířil i do dalších britských věží (St. Paul's, Royal Exchange) a do nejprestižnějších evropských projektů. **V Čechách** Denisonův krok běžně **nenajdeme** — naše věžní hodiny 19.–20. století převážně používají Grahamův klidový krok nebo Mannhardtův věžní krok.
 
 ## Konstrukce a princip činnosti
 

@@ -8,7 +8,7 @@ tags:
   - atomove
   - popularizace
 originalUrl: "https://hodinarium.eu/mereni_casu.htm"
-lastModified: "Wed, 26 Apr 2017 16:02:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:04.915Z"
 tldr: 'Souhrn astronomických a fyzikálních základů časomíry: tropický a siderický rok, hvězdný čas, UT, atomová sekunda, pásma, datová mez i kalendářní soustavy s ukázkovými výpočty zeměpisné délky.'
@@ -271,7 +271,7 @@ Patří mezi nejstarší vynálezy lidstva a první stimuly astronomie. Počátk
 
 ### Egyptský kalendář
 
-Vznikl přibližně ve 4. tisíciletí př. Kr. Nebyl číslován průběžně; roky se číslovaly od začátku vlády současného faraona. Rok egyptského kalendáře začínal, když hvězda Sirius (egyptsky Sopdet) měla předjitřní (heliaktický) východ, tj. v ranním svítání před východem Slunce. K tomu docházelo v období letního slunovratu a touto dobou začínaly záplavy Nilu. Protože zemědělské práce byly určovány východem Siria, určovali Egypťané pro tyto úcely hvězdný rok.
+Vznikl přibližně ve 4. tisíciletí př. Kr. Nebyl číslován průběžně; roky se číslovaly od začátku vlády současného faraona. Rok egyptského kalendáře začínal, když hvězda Sirius (egyptsky Sopdet) měla předjitřní (heliaktický) východ, tj. v ranním svítání před východem Slunce. K tomu docházelo v období letního slunovratu a touto dobou začínaly záplavy Nilu. Protože zemědělské práce byly určovány východem Siria, určovali Egypťané pro tyto účely hvězdný rok.
 
 Egyptský rok měl 365 dní, ale byl značně nepřesný a docházelo ke vzniku tzv. toulavého roku. Už za 71 let od zavedení kalendáře měli Egypťané rozdíl k hvězdnému času 1 den.
 

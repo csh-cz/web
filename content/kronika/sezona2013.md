@@ -1,5 +1,5 @@
 ---
-title: "Věžního muzejíčko Soběslav - sezóna 2013"
+title: "Věžní muzejíčko Soběslav - sezóna 2013"
 slug: "sezona2013"
 date: "2013-12-31"
 rok: 2013
@@ -30,13 +30,13 @@ Bohužel některé loňské exponáty již v expozici nebudou. To se týká repl
 
 - Nová produkce je zastoupena skeletovými hodinymi Kavalír (více na [samostatné stránce](http://www.kavalir.cz/hodiny/)) a také poněkud bláznivými hodinami s indikací času cyklistickým řetězem v čtvrtorlojním dělení (2. obrázek vpravo).
 
-### Hlavní zvonařské exponáty:
+## Hlavní zvonařské exponáty:
 
 - [zvon Petr Pavel](/zvony/zvon-petr-pavel)
 - [zvon Petr Vok](/zvony/zvon-petr-vok)
 - [zvonařská expozic](/zvony/zvony-uvod)e, postup výroby, ukázka forem, kování zvonů, ...
 
-### Minivýstavy:
+## Minivýstavy:
 
 - zajímavé stroje ze Schwarcwaldu, železný stroj ukazující pouze hodiny s budíkem (cca 1760), různé další výjimečné stroje, .....
 - steampunk - šperky a hodiny

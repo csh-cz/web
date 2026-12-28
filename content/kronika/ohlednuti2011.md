@@ -2,24 +2,25 @@
 title: "Ohlédnutí za rokem 2011"
 slug: "ohlednuti2011"
 date: "2011-12-31"
+popis: "Co se v roce 2011 podařilo: objev Erbenova rukopisu o Pražském orloji, nové články a první sezóna Věžního muzejíčka v Soběslavi."
 rok: 2011
 typ: sezona
 misto: "Věžní muzejíčko Soběslav"
 imageCredit: "Archiv ČSH (Český spolek horologický)"
 originalUrl: "https://hodinarium.eu/ohlednuti2011.htm"
-lastModified: "2026-12-27"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:35.329Z"
 ---
 [![Knobloch - kresba ze soukromé sbírky](/img/aktual/knobloch_kresba.jpg)](/img/aktual/f/knobloch_kresba.jpg)
 
-V závěru roku bývá zvykem, bilancovat minulé úspěchy a případní prohry. Čas údajně plyne rovnoměrně, ale často i nedávné události jsou již pokryty tlustou vrstvou času. Proto se raději již v prosinci ohlédneme za rokem 2011 očima členů a sympatizantů Virtuálního muzea hodin o.s. Právě díky spolupráci našeho týmu a mnohoprofesnímu pohledu se podařilo mnohého dosáhnout. Všem tedy patří poděkování a slova uznání.
+V závěru roku bývá zvykem, bilancovat minulé úspěchy a případné prohry. Čas údajně plyne rovnoměrně, ale často i nedávné události jsou již pokryty tlustou vrstvou času. Proto se raději již v prosinci ohlédneme za rokem 2011 očima členů a sympatizantů Virtuálního muzea hodin o.s. Právě díky spolupráci našeho týmu a mnohoprofesnímu pohledu se podařilo mnohého dosáhnout. Všem tedy patří poděkování a slova uznání.
 
 V tomto roce bylo nadále věnováno hodně pozornosti Pražskému orloji a orlojům vůbec. Byly nalezeny nové pohledy na historii i současnost orloje. Souběžně probíhala příprava a první sezóna Věžního muzejíčka. Podařilo se i navázat kontakty s podobnými projekty v zahraničí. Prostě v roce 2011 se toho událo tolik, že si to zaslouží alespoň krátkou rekapitulaci formou přehledu.
 
 ## Dění kolem orlojů ke kterému jsme přispěli:
 
-- Na prvním místě je třeba vyzdvihnout objevení ztraceného rukopisu K. J. Erbena - [Zpráva o starobylém orloji na radnici Starého města Pražského](http://www.orloj.eu/download/rkp.3412_Erben.pdf), jeho přepis, zveřejnění a rozbor. Ukázalo se, že z tohoto ztraceného rukopisu více než jen čerpali další autoři píšící o Pražském orloji. Zejména se to týká Rosického, Loriše, Horského a dalších. Je to tedy jedno ze stěžejních pojednáních o Pražském orloji. Zároveň ukazuje K.J. Erbena v jiné roli, tedy nikoliv jako básníka, ale jako odborného autora, který dokáže popularizovat jak zkutečnosti historické, tak astronomické a technické. Škoda, že pořadatelé konference pořádané na počest dvousetletého výročí autorova narození nepovažovali za potřebné toto dílo představit.
+- Na prvním místě je třeba vyzdvihnout objevení ztraceného rukopisu K. J. Erbena - [Zpráva o starobylém orloji na radnici Starého města Pražského](http://www.orloj.eu/download/rkp.3412_Erben.pdf), jeho přepis, zveřejnění a rozbor. Ukázalo se, že z tohoto ztraceného rukopisu více než jen čerpali další autoři píšící o Pražském orloji. Zejména se to týká Rosického, Loriše, Horského a dalších. Je to tedy jedno ze stěžejních pojednáních o Pražském orloji. Zároveň ukazuje K.J. Erbena v jiné roli, tedy nikoliv jako básníka, ale jako odborného autora, který dokáže popularizovat jak skutečnosti historické, tak astronomické a technické. Škoda, že pořadatelé konference pořádané na počest dvousetletého výročí autorova narození nepovažovali za potřebné toto dílo představit.
 
 - Druhým počinem v oblasti dokumentů je přepis části orlojní knihy z 17. století, která uvádí konstrukci a použití astrolábu k nastavování Pražského orloje, části nazvané Astrolabium parvum. Přepis je doplněn popularizačními interaktivními konstrukcemi v programu Cabri a další diskuzí kolem konstrukce číselníku orloje v závislosti na zeměpisné poloze. Domníváme se, že tento text představuje jedinečnou, ne zcela doceněnou, česky psanou památku ukazující teoretická východiska konstrukce Pražského orloje.
 

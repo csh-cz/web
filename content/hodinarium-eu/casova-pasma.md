@@ -52,7 +52,7 @@ Více o značení najdete např. zde. Doporučuji vaší pozornosti zejména pá
 
 ## Pásmovky mohou ale vypadat i jinak.
 
-Mapa světa v projekci ze severního pólu se otáčí jedenkrát za 24 hodin společně s nakreslenými hodinovými ručičkami. Po obvodu je pevný 24 hodinový číselník. Hodinových ručiček je celkem libovolně. Zde je konkrétně vyneseno 81 důležitých světových měst. Prakticky stačí jedna ručička pro jedno časové pásmo. Hodiny tak simultálně ukazují čas pro celý svět. Najděte město a snadno určíte místní čas.
+Mapa světa v projekci ze severního pólu se otáčí jedenkrát za 24 hodin společně s nakreslenými hodinovými ručičkami. Po obvodu je pevný 24 hodinový číselník. Hodinových ručiček je celkem libovolně. Zde je konkrétně vyneseno 81 důležitých světových měst. Prakticky stačí jedna ručička pro jedno časové pásmo. Hodiny tak simultánně ukazují čas pro celý svět. Najděte město a snadno určíte místní čas.
 
 ![sklenění pásmovky](/img/ujete/pasmovky_guartz.jpg)Na kanadském serveru [**worldclock2001**](http://web.archive.org/web/20100514052728/http://www.thisisit.ca:80/worldclock2001/)si je můžete prohlédnout i v animaci. Technicky se jedná o synchronní hodiny na 120V. Byly vyrobeny v limitované sérii 100 kusů.
 

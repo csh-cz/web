@@ -2,12 +2,13 @@
 title: Nonsens 2015 a víc
 slug: nonsens2015
 date: 2015-06-01
+popis: "Výstavka Nonsens 2015 a víc na zámku v Děčíně: funkční hodinové stroje v neobvyklé podobě a věci hodinami jen inspirované."
 rok: 2015
 typ: tematicka-vystava
 misto: Hodinárium Děčín
 author: Petr Král
 originalUrl: https://hodinarium.eu/nonsens2015.htm
-lastModified: "2026-12-27"
+lastModified: "2026-12-28"
 sourceCharset: windows-1250
 scrapedAt: 2026-04-27T17:36:10.133Z
 ---
@@ -40,7 +41,7 @@ Sluneční polarizační hodiny měří rovinu polarizace slunečního světla. 
 
 ![ilustrační obrázek](/img/nonsens2015/f/foto_0007.jpg)
 
-Sluneční polazizační hodiny se drží za pažbu a namíří se směrem k severnímu pólu oblohy. Pokud je tato část oblohy bez mraků, lze natáčením polaritační filtru s páskem z celofánu, který mění rovinu polarizace, najít poměrně přesně rovinu polarizace. Ukazatel na otočném filtru určujě čas s přesností cca 10 minut.
+Sluneční polarizační hodiny se drží za pažbu a namíří se směrem k severnímu pólu oblohy. Pokud je tato část oblohy bez mraků, lze natáčením polarizačního filtru s páskem z celofánu, který mění rovinu polarizace, najít poměrně přesně rovinu polarizace. Ukazatel na otočném filtru určuje čas s přesností cca 10 minut.
 
 ![ilustrační obrázek](/img/nonsens2015/f/foto_0008.jpg)
 

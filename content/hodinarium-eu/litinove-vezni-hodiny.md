@@ -132,7 +132,7 @@ V poslední době byl jeden z dochovaných Luzových strojů identifikován — 
 Z této instalace lze identifikovat technické podrobnosti:
 
 - **Modely byly dřevěné** — na finálních odlitcích je viditelná textura dřeva
-- **Konstrukce odpovídá Luzovu jednodušímu typu**: lucernovité pastorky, obdélníkové ozubení
+- **Konstrukce odpovídá Luzovu jednoduššímu typu**: lucernovité pastorky, obdélníkové ozubení
 - Hlavní motivace: **jednoduchost a nízká cena**
 - Kvalita odlitků je přesto **excelentní**
 

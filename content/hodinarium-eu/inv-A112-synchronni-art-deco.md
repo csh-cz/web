@@ -5,7 +5,7 @@ category: "sbirka"
 podsekce: "karta"
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium-eu.pages.dev/sbirka/katalog"
-lastModified: null
+lastModified: "2026-12-28"
 sourceCharset: "utf-8"
 scrapedAt: "2026-05-21T00:00:00.000Z"
 manualEdit: true
@@ -31,7 +31,7 @@ karta:
 
 Stolní [podružné hodiny](/slovnik/podruzne-hodiny) ve stylu art deco, vysoké 47 cm, osazené podružným strojkem na 24 V s otočnou kotvou (výrobce patrně Siemens). Strojek má velmi tichý chod a hodí se proto i do interiéru kanceláře. Obecný kontext podružných hodin a systémů jednotného času najdete v článku [Podružné hodiny](/konstrukce/podruzne-hodiny).
 
-### Historie strojku Siemens 1913
+## Historie strojku Siemens 1913
 
 Mechanismus s otočnou kotvou byl vyvinut před první světovou válkou v roce 1913. Nahradil předchozí mechanismus s kyvadlovou kotvou pro jednoduchost a tichý provoz v interiérových hodinách. Nový strojek měl jako rotor lehkou Z-armaturu, polarizovanou wolframovým magnetem. Osa rotoru nesla [šnek](/slovnik/snek) šnekového převodu na kolo, které bylo na ose minutové ručičky. Díky tvarování rotoru a dobré rovnováze mezi pohyblivou hmotou a magnetickým přídržným momentem bylo možné upustit od západky proti zpětnému chodu, takže ve strojku nebyl větší zdroj hluku. Zajímavý je způsob přenosu magnetického pole na hřídel v místě [šneku](/slovnik/snek).
 

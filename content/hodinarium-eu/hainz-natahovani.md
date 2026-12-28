@@ -10,7 +10,7 @@ tags:
   - hainz
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/hainz_natahovani.htm"
-lastModified: "Wed, 26 Apr 2017 16:29:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:17.690Z"
 tldr: 'Bezklíčové natahování nástěnných hodin se strojkem Farcot z Paříže — pohyblivý plochý tkaloun na navíjecím válci se zkrutnou pružinou nahrazuje klasický čtverhran a klíček.'
@@ -39,4 +39,4 @@ FARCOT B \_S.O.D.GA. PARIS
 
 Na zadní straně najdeme papírový štítek s instrukcemi pro instalaci a dvě ručně psaná čísla g 1160 a 13097
 
-Zajímavé a celkem jednoduché bezklíčové řešní. Nic ale není bez problémů. Takto místo ztráty klíče hrozí utržení hodin ze zdi. ;-)
+Zajímavé a celkem jednoduché bezklíčové řešení. Nic ale není bez problémů. Takto místo ztráty klíče hrozí utržení hodin ze zdi. ;-)

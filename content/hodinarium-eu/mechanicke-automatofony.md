@@ -134,7 +134,7 @@ Ve výrobě nadále pokračovali jejich synové **Anton Olbrich mladší (1821�
 
 Koncem 18. století se ustaluje **nový typ hrací skříňky**. Mechanismus je velice podobný hracím hřebíčkovým, avšak místo pevného válečku s kolíčky je v něm uchycen **kotouč s proraženými zoubky**, který je možno lehce vyměnit.
 
-Patent pro výrobu vlastnili angličan **Ellis Parr** a němec **Paul Lochmann**, kteří v posledním desetiletí devatenáctého století již vedli rozvíjející se továrnu v **Lipsku**, kde dle Parra zpočátku pracovalo „120 rukou" (dnes už nám zbývá odhadovat, zda myslel 60 nebo 120 zaměstnanců).
+Patent pro výrobu vlastnili Angličan **Ellis Parr** a Němec **Paul Lochmann**, kteří v posledním desetiletí devatenáctého století již vedli rozvíjející se továrnu v **Lipsku**, kde dle Parra zpočátku pracovalo „120 rukou" (dnes už nám zbývá odhadovat, zda myslel 60 nebo 120 zaměstnanců).
 
 Vyladěné zoubky hřebene v každé skříňce rozkmitávaly drápky otáčejícího se plechového kotouče. Pohon zůstával nadále pérový. Výroba se velmi brzy přizpůsobila požadavkům trhu — od levných typů podobných hračkám až po **luxusní kousky doplněné dalšími perkusními nástroji**. Ty se často stávaly spolu s **mincovními automaty** vybavením hostinců a tančíren.
 

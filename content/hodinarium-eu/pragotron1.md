@@ -31,7 +31,7 @@ ukázka ze soukromé sbírky
 
 Hodiny C 30 / C 40 se též vyráběly jako dvoustranné se stropním závěsem ( typy PE 30 / PE 40 ). Výroba byla ukončena pravděpodobně okolo roku 1988.
 
-**C 301 / C 401**\- jsou to jednostranné čtvercové podružné hodiny,se závěsem na zeď. Ovládání - se provádí minutovými polarizovanými impulzy o napětí 6 /12 / 24 / 48/ 60V.
+**C 301 / C 401**\- jsou to jednostranné čtvercové podružné hodiny, se závěsem na zeď. Ovládání - se provádí minutovými polarizovanými impulzy o napětí 6 /12 / 24 / 48/ 60V.
 
 ![Podružné hodiny Pragotron C 301 zepředu](/img/pragotron/C%20301.jpg)
 

@@ -33,7 +33,7 @@ Poněkud odlišný je číselník hodin v Hampton-courtském paláci v Anglii. H
 
 Nezapomeňte si všimnout, že i na snímku hodiny ukazují správný čas, respektive čas vašeho počítače.
 
-I na děkanském kostele Nanebevzetí Panny Marie v Havlíčkově Brodě je 24 hodinový číselník. Respektive jsou tam jak 12 hodinový tak 24 hodnový číselník umístěné v rohu věže ve kterém je uložen i stroj. Poměrně neobvyklé uspořádání. Fotografie věže i hodinového stroje a další informace na samostatné stránce zde.
+I na děkanském kostele Nanebevzetí Panny Marie v Havlíčkově Brodě je 24 hodinový číselník. Respektive jsou tam jak 12hodinový, tak 24hodinový číselník umístěné v rohu věže ve kterém je uložen i stroj. Poměrně neobvyklé uspořádání. Fotografie věže i hodinového stroje a další informace na samostatné stránce zde.
 
 ## Interiérové hodiny, hodinky
 
@@ -62,8 +62,8 @@ Hodinová ručička je na hodinách v několika variantách.
 - Hodinová ručička oběhne číselník za 12 hodin.
 - Hodinová ručička oběhne číselník za 24 hodin.
 - Na číselníku je více hodinových ručiček - každá ukazuje jiný pásmový čas.
-- Na hodinách jsou 2 ručičky, které ukazují stejný čas na různých číselnících viz náslledující ukázka.
-- Na hodinách se otáčí číselník, čas ukazuje jedna nebo více hodinových ručičk. Srovnej také [pásmové hodiny](/zajimavosti/casova-pasma).
+- Na hodinách jsou 2 ručičky, které ukazují stejný čas na různých číselnících viz následující ukázka.
+- Na hodinách se otáčí číselník, čas ukazuje jedna nebo více hodinových ručiček. Srovnej také [pásmové hodiny](/zajimavosti/casova-pasma).
 
 ## Hrbek & Wejrostek patent - Praha
 

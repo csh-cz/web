@@ -18,11 +18,11 @@ tldr: 'Experimentální regulátor s ESP8266 — IR čidlo měří periodu, RTC 
 
 Přesná mechanická [kyvadla](/slovnik/kyvadlo) jsou obvykle teplotně i barometricky kompenzována. Jednou z jiných cest může být (zejména u historických či věžních hodin) měření doby kyvu například infračerveným optickým snímačem a další zpracování pomocí mikroprocesoru (ESP8266). Na základě zjištěné odchylky od očekávaného stavu bude upraven moment setrvačnosti kyvadla. Úpravu v tomto příkladu provede krokový motor otáčením závitovou tyčí, která posunuje trimovací závažíčko na tyči kyvadla. Následující text je určitou inspirací k takovému postupu.
 
-### Základní princip
+## Základní princip
 
 V našem projektu kyvadlo s motoricky řízeným trimovacím závažíčkem na [kyvadlové](/slovnik/kyvadlo) tyči volně kývá a jeho průchod nulovou polohou je snímán infračerveným optickým čidlem. Časy průchodů jsou měřeny mikroprocesorem ESP8266 s přesností na mikrosekundy pomocí funkce `micros()`. Výsledné hodnoty (doby jednoho kyvu) jsou zpracovávány a srovnávány s ideální hodnotou, například 1000.00 ms. Při zjištění odchylky program vypočítá potřebný počet kroků motoru pro změnu polohy závažíčka na závitové tyči, čímž se změní moment setrvačnosti kyvadla – a tedy i jeho perioda.![Web kyvadla](/img/elektrika/kyvadlo/kyvadlo1.jpg)
 
-### **Možnosti a funkce systému**
+## **Možnosti a funkce systému**
 
 Webové rozhraní zpřístupněné přes WiFi umožňuje:
 
@@ -36,19 +36,19 @@ Webové rozhraní zpřístupněné přes WiFi umožňuje:
 - **Zobrazení korekčního faktoru času z RTC DS3231**
 - **Zobrazení přesného počtu kroků motoru**
 
-### **Princip měření a kalibrace**
+## **Princip měření a kalibrace**
 
 ESP8266 měří čas mezi průchody kyvadla snímačem pomocí funkce `micros()`, která vrací počet mikrosekund od startu programu. Tato funkce však není dostatečně přesná – její hodnota může být ovlivněna teplotou a stabilitou oscilátoru mikrokontroléru.
 
 Proto je připojen **RTC modul DS3231**, jehož vnitřní teplotně stabilizovaný oscilátor má typickou odchylku ±2 ppm. Pomocí dvacetisekundového kalibračního intervalu se spočítá korekční faktor, kterým jsou pak měření `micros()` násobena. Díky tomu je možné dosáhnout přesnosti lepší než 0,2 sekundy za den.
 
-### **Řízení motoru a kompenzace vůle v převodech**
+## **Řízení motoru a kompenzace vůle v převodech**
 
 Posuv trimovacího závažíčka zajišťuje **krokový motor 28BYJ-48** řízený pomocí čtyř výstupních pinů ESP8266. Každý „krok” na webu odpovídá jedné kompletní sekvenci motoru.
 
 Při změně směru otáčení se automaticky přidá několik kompenzačních kroků (např. 5) pro překonání mechanické vůle převodového systému, tzv. **backlash**.
 
-### Řešení hardwarových úskalí
+## Řešení hardwarových úskalí
 
 Pro zachování dlouhodobé přesnosti bylo třeba vyřešit dvě klíčové věci:
 
@@ -61,9 +61,9 @@ Pro zachování dlouhodobé přesnosti bylo třeba vyřešit dvě klíčové vě
 2. **Stabilní I²C komunikace**
     RTC DS3231 komunikuje po sběrnici I²C. ESP8266 neumožňuje na všech pinech aktivovat interní pull-up rezistory, které navíc mají příliš vysokou hodnotu. Proto musely být přidány externí pull-up odpory 4k7 na SDA i SCL. Zároveň bylo nutné zvolit nekolizní piny – například GPIO0 (SDA) a GPIO5 (SCL). V programovacím přípravku tyto piny způsobovaly chyby. Program mohl být zkoušen až po vložení ESP8266 do celého systému.
 
-### **Technické detaily**
+## **Technické detaily**
 
-Na obrázku vlevo je zkušební přípravek pro řízení pohybu trimovacího závaží. V RTC modulu není vložena baterie, protože se vyučívá jen frekvence oscilátoru.
+Na obrázku vlevo je zkušební přípravek pro řízení pohybu trimovacího závaží. V RTC modulu není vložena baterie, protože se využívá jen frekvence oscilátoru.
 
 | Prvek | Funkce | Pin ESP8266 |
 |---|---|---|

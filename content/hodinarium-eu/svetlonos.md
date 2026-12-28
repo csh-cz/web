@@ -43,8 +43,8 @@ Zeměpisný posun a posun letního času jsou konstantní a je možné je korigo
 
 Tabulky jednak uvádějí základní informace o "největších slunečních horizontálních hodinách v České republice s číselníkem 20 x 21 m vybudovaných v Sezimově Ústí v roce 2005. Hodiny se nacházejí ve výšce 412, n.m. a ukazují pravý sluneční čas odpovídající poloze 14° 41' východní zeměpisné délky a 49° 24' severní šířky.
 
-Dále jsou na tabulkách vyčísleny časové odchylky po 15 dnech a zároveň je tato zázislost zobrazena jako graf.
+Dále jsou na tabulkách vyčísleny časové odchylky po 15 dnech a zároveň je tato závislost zobrazena jako graf.
 
-Druhá tabulka uvádí znamení zvěrokruhu a grafické znázornění závislosti výšky Slunce nad obzozem na hodině a datu. Na posledním zobrazení je číselník hodin s doplněnými astronomickými údaji.
+Druhá tabulka uvádí znamení zvěrokruhu a grafické znázornění závislosti výšky Slunce nad obzorem na hodině a datu. Na posledním zobrazení je číselník hodin s doplněnými astronomickými údaji.
 
 Pouze jeden údaj vzbuzuje pochybnosti. Socha údajně drží kouli v LEVÉ ruce. Možná má přezdívaný "lovec tuleňů" obě ruce levé. ;-(

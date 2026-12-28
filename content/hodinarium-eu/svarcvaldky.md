@@ -76,7 +76,7 @@ V Čechách švarcvaldky vyráběla v letech 1887–1940 firma J. Kienzle, tová
 
 **NA STRÁNKÁCH O ŠVARCVALDKÁCH SE TAKÉ JEŠTĚ PRACUJE. A jak vidíte, je tu práce dost.**
 
-Pro základní orientaci uveďmě přehled typů švarcvaldek podle rozměrů stroje (v mm). V názvech strojů ponecháno německé označení protože české patrně není dostatečně stabilizováno. Hodiny Schottenwerk bývají nazývány někdy Šotské hodiny někdy Škoťáky a podobně. (Zpracováno podle knihy Jüttermann, Herbert - **Die Schwarzwalduhr.** Tabulka by si zasloužila rozšířit )
+Pro základní orientaci uveďme přehled typů švarcvaldek podle rozměrů stroje (v mm). V názvech strojů ponecháno německé označení protože české patrně není dostatečně stabilizováno. Hodiny Schottenwerk bývají nazývány někdy Šotské hodiny někdy Škoťáky a podobně. (Zpracováno podle knihy Jüttermann, Herbert - **Die Schwarzwalduhr.** Tabulka by si zasloužila rozšířit )
 
 | Typ stroje                  | od roku | Výška (mm) | Šířka (mm) | Hloubka (mm) |
 |-----------------------------|---------|------------|------------|--------------|

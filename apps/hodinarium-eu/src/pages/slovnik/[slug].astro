@@ -382,13 +382,6 @@ const STATUS_CS: Record<string, string> = {
   )}
 </Base>
 
-<script>
-  // Tabulka s vodorovným posuvem musí jít posouvat i klávesnicí
-  document.querySelectorAll<HTMLTableElement>('.prose-content table').forEach((t) => {
-    if (t.scrollWidth > t.clientWidth) t.tabIndex = 0;
-  });
-</script>
-
 <style>
   .slovnik-detail {
     max-width: 72ch;

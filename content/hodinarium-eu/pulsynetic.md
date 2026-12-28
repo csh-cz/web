@@ -10,7 +10,7 @@ tags:
   - elektromagneticke
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: https://hodinarium.eu/pulsynetic.htm
-lastModified: Sat, 11 Jun 2022 09:27:00 GMT
+lastModified: "2026-12-28"
 sourceCharset: windows-1250
 scrapedAt: 2026-04-27T17:36:42.058Z
 ---
@@ -19,7 +19,7 @@ scrapedAt: 2026-04-27T17:36:42.058Z
 
 Informace na této stránce se opírají jednak o vlastní zkušenosti s rekonstrukcí torza tohoto stroje a jednak o zdroje uvedené v části odkazy. Najdete tam mnoho netradičních řešení jako je řízení doby kyvu [kyvadla](/slovnik/kyvadlo) elektromagnetickým vkládáním závažíčka na misku kyvadla, zvonek signalizující slabou baterii a zejména legendární věžní stroj Waiting Train.
 
-### Jak to všechno začalo
+## Jak to všechno začalo
 
 John Thomas Gent začal podnikat v roce 1872. Říká se, že firma GTGent & Co. byla jedna z prvních, která začala s výrobou elektrických zvonů ve Velké Británii. V prvních letech se Gent zajímal o rozvoj elektrických zařízení, včetně telefonů, požárních hlásičů a další zařízení. V roce 1903 byla zaregistrována akciová společnost Gent & Co. Gent společně s pány Parsons a Stavely krátce nato začal vyrábět hodinové výrobky, známé nakonec jako řada „PUL-SYN-ETIC”. V roce 1907 završená slavným věžním strojem Waiting Train. Dalo by se říci, že Parsons, Stavely a Ball byli důmyslní vynálezci, kteří společně vytvořili obrovské množství vynikajících hodinářských výrobků. (Převzato z webu [pulsynetic.eu](http://pulsynetic.eu/) )
 

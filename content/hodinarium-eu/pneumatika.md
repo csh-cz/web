@@ -37,7 +37,7 @@ Princip řízení podružných hodin stlačeným vzduchem je poměrně jednoduch
 
 **[Podružné hodiny](/slovnik/podruzne-hodiny):** 15 - píst, 16 - rohatka minutového kola, 17 - postrkovací páka, 18, 19 - podružné hodiny
 
-### Odkazy
+## Odkazy
 
 - [Katalog Junghans](https://junghansarchiv.de/uploads/1928_01_full_de1508c12e.pdf)
 - [Historie a technický rozbor](https://www.hwynen.de/jgh-elektronom.html)  Více najdete zde  (v němčině) Rovněž zde najdete fotografie hodin ve sbírce autora.

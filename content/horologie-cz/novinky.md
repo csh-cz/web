@@ -4,7 +4,7 @@ slug: "novinky"
 category: "spolek"
 imageCredit: "Archiv ČSH (Český spolek horologický)"
 originalUrl: "https://hodinarium.eu/novinky.htm"
-lastModified: "2026-12-27"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:08.403Z"
 popis: "Chronologický přehled nových a doplněných stránek o hodinách, orlojích a sbírce Hodinária od roku 2017."
@@ -54,10 +54,10 @@ Stará stránka je zde.
 - 1\. 5. 2020 [Astronomické spínací hodiny](https://hodinarium-eu.pages.dev/konstrukce/astronomicke-sauter) syst Fr. Sauter
 - 29\. 4. 2020 [Alžběta](https://hodinarium-eu.pages.dev/projekty/alzbeta) - hlášení přesného času
 - 20\. 4. 2020 [Nocturnal](https://hodinarium-eu.pages.dev/konstrukce/nocturnal)
-- 19\. 4. 2020 [Kalendářní kopmlikace u hodinek Orient a Raketa](https://hodinarium-eu.pages.dev/projekty/orient)
+- 19\. 4. 2020 [Kalendářní komplikace u hodinek Orient a Raketa](https://hodinarium-eu.pages.dev/projekty/orient)
 - 16\. 4. 2020 [Astronomické a pásmové hodiny Staiger](https://hodinarium-eu.pages.dev/projekty/staiger)
 - 26\. 3. 2020 [Podružné hodiny s vteřinovkou](https://hodinarium-eu.pages.dev/sbirka/karta/inv-A201-podruzne-hodiny-s-vterinovkou)
-- 14\. 3. 2020 Rozšířené stránky o květinovývh hodinách [Nové Město nad Mětuí](https://hodinarium-eu.pages.dev/virtualni-muzeum/kvetinovehodiny-nove-mesto-nad-metuji) a [zaniklé hodiny Chomuto](https://hodinarium-eu.pages.dev/virtualni-muzeum/kvetinovehodiny-chomutov)v (Dle Libora Hovorky)
+- 14\. 3. 2020 Rozšířené stránky o květinových hodinách [Nové Město nad Mětuí](https://hodinarium-eu.pages.dev/virtualni-muzeum/kvetinovehodiny-nove-mesto-nad-metuji) a [zaniklé hodiny Chomuto](https://hodinarium-eu.pages.dev/virtualni-muzeum/kvetinovehodiny-chomutov)v (Dle Libora Hovorky)
 
 - 21.12. 2019 [Stolní podružné hodiny od firmy Jednotný čas.](https://hodinarium-eu.pages.dev/konstrukce/podruzne-hodiny)
 - 1\. 4. 2019 [Nový věžní stroj v přírůstcích Hodinária](https://hodinarium-eu.pages.dev/kronika/akvizice-2015-2025#2019)

@@ -447,6 +447,7 @@ collections:
         widget: select
         required: false
         options: [vernisaz, fotoreport, sezona, akvizice, tisk, tv, restaurace, historie-spolku, tematicka-vystava, jine]
+      - { name: popis, label: 'Popis pro vyhledávače', widget: string, required: false, hint: 'Jedna až dvě věty. Bez vyplnění se použije nadpis.' }
       - { name: misto, label: 'Místo', widget: string, required: false }
       - { name: author, label: 'Autor záznamu', widget: string, required: false }
       - name: related

@@ -87,6 +87,7 @@ const exponatuWord = pocet === 1 ? 'exponát' : pocet < 5 ? 'exponáty' : 'expon
     <div class="typ-grid">
       {cards.map((e) => (
         <Card
+          nadpis={2}
           href={`/sbirka/karta/${e.slug}/`}
           title={e.title}
           excerpt={e.excerpt}

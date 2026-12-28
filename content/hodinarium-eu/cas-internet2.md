@@ -8,14 +8,14 @@ tags:
   - ntp-rizeno
   - kuriozita
 originalUrl: "https://hodinarium.eu/cas_internet2.htm"
-lastModified: "2026-12-27"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:08.659Z"
 tldr: 'Kompromisní architektura — server jednorázově odešle přesný NTP čas, prohlížeč pak animuje plynutí sekund vlastními zdroji; ukázky služeb thetimenow.com, presnycas.cz a time.gov.'
 ---
 Nejjednodušší je zobrazovat čas vždy správně. Nejlépe touto tautologií: *Je právě tolik hodin, kolik právě je.* S tím ovšem daleko nedojdeme. Se statickým zobrazením máme potíž. Většinou nám nestačí **vyjádření času, které jednorázově vydal www server**. Nápis aukce končí za 2 minuty, nám moc neřekne, když nevíme, před jakou dobou tuto informaci server vyrobil. Pomoci musí aktivní technologie na straně prohlížeče. Bylo by možné informaci periodicky opakovat třeba pomocí tagu Refresh a pravidelně žádat server o zaslání času znovu. Ovšem to by vyvolávalo zbytečnou potřebu přenosu ostatních dat stránky.
 
-Naštěstí je možné udělat jakýsi kompromis. **Vyslat informaci o správném čase www serverem a** dále **animovat plynutí času** třeba pomocí JAVA scriptu. Tento animační program zjistí odchylku vašich hodin od spráného času a pak již vesele přičítá vteřiny v rytmu vlastních hodin počítače - s přesností podle podmínek spojení tak 0,5 sekundy.
+Naštěstí je možné udělat jakýsi kompromis. **Vyslat informaci o správném čase www serverem a** dále **animovat plynutí času** třeba pomocí JAVA scriptu. Tento animační program zjistí odchylku vašich hodin od správného času a pak již vesele přičítá vteřiny v rytmu vlastních hodin počítače - s přesností podle podmínek spojení tak 0,5 sekundy.
 
 Tak pracovala například stránka [cs.thetimenow.com](https://web.archive.org/web/20150920012926/http://cs.thetimenow.com/clock/), kde si návštěvník mohl složit vlastní embed widget — výběr formátu (12 / 24h), barev pozadí i číslic, šířky okraje, fontu. Vložená ukázka byla na původním webu virtuálního muzea, dnes by stejně přestala fungovat (služba změnila API i embed-URL formát).
 

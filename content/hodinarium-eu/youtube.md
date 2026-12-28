@@ -4,7 +4,7 @@ author: "Petr Král"
 slug: "youtube"
 category: "zajimavosti"
 originalUrl: "https://hodinarium.eu/youtube.htm"
-lastModified: "Wed, 26 Apr 2017 14:13:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:01.550Z"
 tags:
@@ -12,13 +12,13 @@ tags:
   - popularizace
 tldr: 'Seznam vyhledávacích řetězců a videí ke kuriózním hodinám — dřevěné stroje, kuličkové, vrtulové, tourbillony, exotické kroky a další amatérská i profesionální díla.'
 ---
-Fenomén amatérsky pořizovaných videozáznamů a jejich ukládání na **[YouTube](http://www.youtube.com/)** nemůže zůstat nepovšimnut ani při pátrání po kuriózních hodinách. Není rychlejší prostředek, jak informace o podivuhodných hodinách šířit po celém světě. Zkuste vyhledání třeba dřevěných hodin a uvidíte, jaké množtví nápadů naleznete.
+Fenomén amatérsky pořizovaných videozáznamů a jejich ukládání na **[YouTube](http://www.youtube.com/)** nemůže zůstat nepovšimnut ani při pátrání po kuriózních hodinách. Není rychlejší prostředek, jak informace o podivuhodných hodinách šířit po celém světě. Zkuste vyhledání třeba dřevěných hodin a uvidíte, jaké množství nápadů naleznete.
 
 Pokud najdete příspěvky obzvláště vypečené, sdělte nám adresu nebo vyhledávací řetězec a můžete se o úlovek podělit.
 
 **Několik vybraných typů:**
 
-- dřevené hodiny, vyhledání na slova "[wooden Clock](http://www.youtube.com/results?search_query=wooden+clock&search_type=%C2%A0)"
+- dřevěné hodiny, vyhledání na slova "[wooden Clock](http://www.youtube.com/results?search_query=wooden+clock&search_type=%C2%A0)"
 - létající kuličky - [roling ball clock](http://www.youtube.com/results?search_query=roling+ball+clock&search_type=)
 - vrtulové hodiny - [propeller clock](http://www.youtube.com/results?search_query=propeller+clock&search_type=)
 - buzení vodním dělem? - [Water Gun Alarm Clock](http://www.youtube.com/results?search_query=Water+Gun+Alarm+Clock&search_type=)

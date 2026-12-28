@@ -4,7 +4,7 @@ author: "Petr Král"
 slug: "download"
 category: "zajimavosti"
 originalUrl: "https://hodinarium.eu/download.htm"
-lastModified: "2026-12-27"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:40.635Z"
 tldr: 'Archiv ke stažení obsahující freeware utility z dílny členů spolku (počítačové kukačky M. Špačka, metronom), historické katalogy hodin Bulle a Trenkle a několik zvukových vzorků odbíjení.'
@@ -33,7 +33,7 @@ Vlajkovou lodí jsou **počítačové kukačky 1.0 Beta** pana Michala Špačka 
 
 **Šetřiče obrazovky**
 
-- 7art Cheerful Clock ScreenSaver ke stažní ztřeba [zde
+- 7art Cheerful Clock ScreenSaver ke stažení třeba [zde
     ](http://www.download3k.com/DownloadLink1-7art-Cheerful-Clock-ScreenSaver.html)Výtvarně zajímavý "šetřič", který zobrazuje mnoho různých hodinových kreací.
 
 **Různé**

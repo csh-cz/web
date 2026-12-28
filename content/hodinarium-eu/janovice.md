@@ -18,7 +18,7 @@ references:
     note: Zdrojový web — text k článku převzat se souhlasem.
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: https://hodinarium.eu/janovice.htm
-lastModified: Wed, 26 Apr 2017 16:20:00 GMT
+lastModified: "2026-12-28"
 sourceCharset: windows-1250
 scrapedAt: "2026-04-27T17:37:15.610Z"
 tldr: Generální oprava věžních hodin Rich. Liebing z Vídně (1899) v kostele sv. Josefa po sto letech provozu — renovace rozvodu, kardanových kloubů a převodovek 1:12, doplnění elektrického nátahu se zachováním původního stroje.
@@ -27,7 +27,7 @@ tldr: Generální oprava věžních hodin Rich. Liebing z Vídně (1899) v koste
 
 Kostel sv. Josefa v **Janovicích** u Frýdku - Místku (od roku 2000 národní kulturní památka) v sobě skrývá mnoho pozoruhodností. Zajímavý je i jeho "technický" inventář. S varhanami se můžete velmi podrobně seznámit v sekci "**varhany - Janovice**".
 
-Další zajímavostí jsou **hodiny**. V roce 2000 byla provedena jejich generální oprava. Hodiny byly pořízeny do nového kostela až téměř po deseti letech jeho existence **v roce 1899**. Od té doby sloužily prakticky nepřetržitě až do roku 1999, až se sto let po svém vzniku nadlouho zastavily. Příčin bylo několik, především zchátralost rozvodu a číselnikových převodovek. Samotný stroj byl v poměrně dobrém stavu, poslední větší opravu prodělal cca o deset let dříve. I na něm se však našlo několik menších závad.
+Další zajímavostí jsou **hodiny**. V roce 2000 byla provedena jejich generální oprava. Hodiny byly pořízeny do nového kostela až téměř po deseti letech jeho existence **v roce 1899**. Od té doby sloužily prakticky nepřetržitě až do roku 1999, až se sto let po svém vzniku nadlouho zastavily. Příčin bylo několik, především zchátralost rozvodu a číselníkových převodovek. Samotný stroj byl v poměrně dobrém stavu, poslední větší opravu prodělal cca o deset let dříve. I na něm se však našlo několik menších závad.
 
 ![Řez věží.](/img/vezni/janovice/kostel.jpg)
 
@@ -47,7 +47,7 @@ Celý rozvod jsme renovovali, doplnili do něj další kloub tak, aby mohl být 
 
 ## Hodinový stroj
 
-Výrobek firmy Rich. Liebing z Vídně je nádhernou ukázkou výborného řemeslného zpracování. Pro představu o měřítcích - široký je asi jeden metr. Skládá se ze tří samostatných částí, uprostřed je vlastní hodinový stroj, na krajích pak dva stroje pro čtvrťové a hodinové cimbálové [odbíjení](/slovnik/odbijeni) (s aerodynamickou brzdou ve formě zelených lopatek). Každá část má svůj buben, na kterém bylo navinuto lanko se zavěšeným závažím (hmotnost závaží se pohybovala mezi 30 až 45kg). Stroj šel na jedno natažení přesně 24 hodin, denně tedy musel někdo ve stejnou hodinu vyšlapat 74 schodů ve věži až k hodinám a tyto natáhnout. V popředí je pak vidět jeden z kardanových kloubů a výstupní tyč vedoucí nahoru k číselníkům, [kyvadlo](/slovnik/kyvadlo) je zavěšeno vzadu.
+Výrobek firmy Rich. Liebing z Vídně je nádhernou ukázkou výborného řemeslného zpracování. Pro představu o měřítkách - široký je asi jeden metr. Skládá se ze tří samostatných částí, uprostřed je vlastní hodinový stroj, na krajích pak dva stroje pro čtvrťové a hodinové cimbálové [odbíjení](/slovnik/odbijeni) (s aerodynamickou brzdou ve formě zelených lopatek). Každá část má svůj buben, na kterém bylo navinuto lanko se zavěšeným závažím (hmotnost závaží se pohybovala mezi 30 až 45kg). Stroj šel na jedno natažení přesně 24 hodin, denně tedy musel někdo ve stejnou hodinu vyšlapat 74 schodů ve věži až k hodinám a tyto natáhnout. V popředí je pak vidět jeden z kardanových kloubů a výstupní tyč vedoucí nahoru k číselníkům, [kyvadlo](/slovnik/kyvadlo) je zavěšeno vzadu.
 
 Při elektrifikaci zvonění bylo odbíjení zrušeno, z hodin byly demontovány části, které odbíjení spouštěly. Bohužel se nezachovaly. Při opravách hodin byla v minulosti taky nahrazena ložiska [kyvadla](/slovnik/kyvadlo) a krokového kola (jsou vidět na nástavci nad strojem pod orientačním číselníčkem) a poškozeno jedno kolečko, pohánějící orientační číselníček. Proto byl asi demontován i jeho náhon, který se rovněž nezachoval. Bylo jej tedy nutné vyrobit nově.
 
@@ -59,7 +59,7 @@ Pohled na pohon nátahu ukazuje, že je použit asynchronní převodový motorek
 
 ## Rozvodka.
 
-Otáčivý pohyb tyče rozvodu se v patře číselníků rozvádí na všechny čtyři strany věže. Tady je zahycena rozvodka ještě před opravou, je vidět přidrátovaná spojka svislého rozvodu. Ten byl nestabilní a při jeho pohybu docházelo k vypadávání vidlice svislé tyče, proto byl takto svázán drátem. Zvláštností této rozvodky je použití pětice stejných kol, aby se na obvod vodorovného kolečka vešly čtyři stejně velké, musí být jejich osy mírně skloněny. Jiní výrobci používají postranní kola menší, příslušný převod pak není 1:1 a musí být kompenzován opačným převodem v náhonu rozvodu u hodinového stroje.
+Otáčivý pohyb tyče rozvodu se v patře číselníků rozvádí na všechny čtyři strany věže. Tady je zachycena rozvodka ještě před opravou, je vidět přidrátovaná spojka svislého rozvodu. Ten byl nestabilní a při jeho pohybu docházelo k vypadávání vidlice svislé tyče, proto byl takto svázán drátem. Zvláštností této rozvodky je použití pětice stejných kol, aby se na obvod vodorovného kolečka vešly čtyři stejně velké, musí být jejich osy mírně skloněny. Jiní výrobci používají postranní kola menší, příslušný převod pak není 1:1 a musí být kompenzován opačným převodem v náhonu rozvodu u hodinového stroje.
 
 ## Převodovky 1:12
 
@@ -77,9 +77,11 @@ Demontáž ručiček byla poměrně obtížnou záležitostí. Centrální matic
 
 ![DCF hodinový stroj](/img/vezni/janovice/DCF_hodiny.jpg)
 
-Pro Vaše srovnání - takto vypadá elektrický hodinový stroj, řízený rádiovým signálem (DCF z Frankfurtu). Má tři části - řídicí elektroniku, přijímač rádiového signálu a elektromotor s převodovkou a čidlem polohy pro pohon ručiček. Na pohled velmi jednoduché, kompaktní a moderní. Ale ve srovnání s klasickým stoletým strojem na předchozích snímcích bez jakékoliv elegance. Vzhledem k mé profesi mne nikdo nemůže podezírat, že jsem proti novým technologiím, když je stále prosazujido praxe. Proto jen kratičké vysvětlení proč jsme byli proti řešení, které nabízelo výměnu hodin za tyto elektrické.
+Pro Vaše srovnání - takto vypadá elektrický hodinový stroj, řízený rádiovým signálem (DCF z Frankfurtu). Má tři části - řídicí elektroniku, přijímač rádiového signálu a elektromotor s převodovkou a čidlem polohy pro pohon ručiček. Na pohled velmi jednoduché, kompaktní a moderní. Ale ve srovnání s klasickým stoletým strojem na předchozích snímcích bez jakékoliv elegance. Vzhledem k mé profesi mne nikdo nemůže podezírat, že jsem proti novým technologiím, když je stále prosazuji do praxe. Proto jen kratičké vysvětlení proč jsme byli proti řešení, které nabízelo výměnu hodin za tyto elektrické.
 
-![Detail popouštěcího mechanismu - krokového kola hodin.](/img/vezni/janovice/hodiny_krok.jpg)Staré hodiny šly v Janovicích sto let. Vykazovaly až na pár výjimek jen vady, které šly na vrub běžnému opotřebení. Vždyť velká ručička za tu dobu oběhla číselník 876 tisíckrát, počet kyvů kyvadla se přehoupl přes 1,5 miliardy! Bylo by škoda vyhodit takový krásný kus historie jen proto, že se časem unavil. Vždyť k němu za ta léta musel denně někdo chodit, denně je natahovat a seřizovat. Za těch sto let to je 36,5 tisíce návštěv, při kterých musel někdo vyšlapat 2.701.000 schodů nahoru a stejný počet dolů. I po sto letech jsou hodiny technicky na výši, stejný princip mechanického kroku používají všechny dodnes vyráběné mechanické hodiny. Nový stroj by se ale sta let bez úprav nedožil. Fyzická životnost použité elektroniky (jednočipový mikropočítač, paměti EPROM...) je maximálně dvě desítky let, morální ještě méně. (Teď nepomlouvám tento moderní výrobek, jeho nasazení v nových stavbách a jako náhrada za zničené stroje je dnes jedno z možných řešení a přináší i mnoho výhod, které jiné hodiny přinést nemohou - záruku přesného chodu, automatické přestavování letní/zimní čas apod.).
+![Detail popouštěcího mechanismu - krokového kola hodin.](/img/vezni/janovice/hodiny_krok.jpg)
+
+Staré hodiny šly v Janovicích sto let. Vykazovaly až na pár výjimek jen vady, které šly na vrub běžnému opotřebení. Vždyť velká ručička za tu dobu oběhla číselník 876 tisíckrát, počet kyvů kyvadla se přehoupl přes 1,5 miliardy! Bylo by škoda vyhodit takový krásný kus historie jen proto, že se časem unavil. Vždyť k němu za ta léta musel denně někdo chodit, denně je natahovat a seřizovat. Za těch sto let to je 36,5 tisíce návštěv, při kterých musel někdo vyšlapat 2.701.000 schodů nahoru a stejný počet dolů. I po sto letech jsou hodiny technicky na výši, stejný princip mechanického kroku používají všechny dodnes vyráběné mechanické hodiny. Nový stroj by se ale sta let bez úprav nedožil. Fyzická životnost použité elektroniky (jednočipový mikropočítač, paměti EPROM...) je maximálně dvě desítky let, morální ještě méně. (Teď nepomlouvám tento moderní výrobek, jeho nasazení v nových stavbách a jako náhrada za zničené stroje je dnes jedno z možných řešení a přináší i mnoho výhod, které jiné hodiny přinést nemohou - záruku přesného chodu, automatické přestavování letní/zimní čas apod.).
 
 Hodiny po opravě jsou poměrně přesné, nesplnila se naše obava z možného nepravidelného chodu. Předpokládali jsme, že při každodenním [natahování](/slovnik/natah) bylo nutné denně hodiny seřídit. Po nainstalování elektrického nátahu však hodiny šly prakticky dva měsíce přesně i bez seřizování, což je na staletý stroj parádní výkon, svědčící o precizním provedení mechanismu. A potvrzuje to i správnost našeho rozhodnutí zachovat tento stroj dalším generacím.
 

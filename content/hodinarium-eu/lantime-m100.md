@@ -10,7 +10,7 @@ tags:
   - meinberg
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/Lantime_M100.htm"
-lastModified: "Mon, 01 Feb 2021 01:21:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:29.659Z"
 tldr: 'Nejmenší NTP server řady Meinberg LANTIME postavený na průmyslovém PC s Linuxem a upraveným ntpd. GPS synchronizace včetně PPS pulzů, jediný ethernetový port. V roce 2021 neúspěšný pokus o aukční pořízení do expozice.'
@@ -26,7 +26,7 @@ Do expozice Hodinária jsme v roce 2021 chtěli zakoupit v aukci starší a nejj
 
 Všechny NTP servery Meinberg jsou založené na miniaturním průmyslovém PC třídy Pentium s operačním systémem Linux a používají upravenou variantou open-source ntpd. Model M100 má jeden ethernetový port a k hlavní časové synchronizaci používá GPS přijímač včetně příjmu PPS pulzů. Bohužel je schopen přijímat jen družice Novastar GPS, má tedy trochu nevýhodu proti modelům přijímající i ostatní družice. Server může využít i údaje z externích NTP serverů nebo nějako dobu pracovat bez synchronizace díky přesnému vnitřnímu oscilátoru. Více o [oscilátorech](https://www.meinbergglobal.com/english/specs/gpsopt.htm) a jejich přesnostech na stránkách firmy.
 
-Jiné modely mají možnost přijímat časovou informaci z DCF77, GPS, GLONASS, Galileo, IRIG-A/B či jako řetězec na RS-232, PPS, .. Rovněž výstupy mohou být třeba řetězec na RS-232 (v několika různých formátech a s volitelnou rychlostí UARTu), NTP na Ethernetu, PTP na Ethernetu, pulse per second, pulse per minute, stabilní frekvence na rozhraní TTL (100 kHz, 1 MHz, 10 MHz, volně programovatelný syntezátor), generovaný signál IRIG-A/B, generovaný signál DCF77, normalizovaný signál GPS (vzniklý analogovou konverzí mezifrekvenčního vstupu 35 MHz zpět do základního pásma), "telekomikační" výstupy pro PDH/SDH, synchronizační signály pro studiovou audio a video techniku. [Podrobněji zde](http://support.fccps.cz/download/Meinberg/prehled/mbg-vystupy.htm).
+Jiné modely mají možnost přijímat časovou informaci z DCF77, GPS, GLONASS, Galileo, IRIG-A/B či jako řetězec na RS-232, PPS, .. Rovněž výstupy mohou být třeba řetězec na RS-232 (v několika různých formátech a s volitelnou rychlostí UARTu), NTP na Ethernetu, PTP na Ethernetu, pulse per second, pulse per minute, stabilní frekvence na rozhraní TTL (100 kHz, 1 MHz, 10 MHz, volně programovatelný syntezátor), generovaný signál IRIG-A/B, generovaný signál DCF77, normalizovaný signál GPS (vzniklý analogovou konverzí mezifrekvenčního vstupu 35 MHz zpět do základního pásma), "telekomunikační" výstupy pro PDH/SDH, synchronizační signály pro studiovou audio a video techniku. [Podrobněji zde](http://support.fccps.cz/download/Meinberg/prehled/mbg-vystupy.htm).
 
 Model LANTIME M100 PS (ELX) je nejmenším ze NTP serverů firmy a je v možnostech omezen. Přesto by byl nejsilnějším článkem na panelu našich NTP serverů. Šíře nastavovacích možností na ilustračním obrázku webového přístupu ukazuje množství funkcí tohoto modelu. Server dále vytváří různé statistiky chodu a umožňuje chod monitorovat.
 [![Ovládací web zařízení](/img/decin/NTP_Meinberg/M100_web_control_m.jpg)](/img/decin/NTP_Meinberg/M100_web_control.jpg)

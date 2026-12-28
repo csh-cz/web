@@ -11,9 +11,12 @@ interface Props {
   /** Volné jmeno hodináře / výrobce (z karta.vyrobce). Zobrazí se pod názvem
       jako kurzíva. Pokud match v hodinari.ts, je klikatelné (link na medailon). */
   vyrobce?: string;
+  /** Úroveň nadpisu karty; 2 na stránkách, kde karty následují hned po h1. */
+  nadpis?: 2 | 3;
 }
 
-const { href, title, excerpt, thumbnail, category, lastModified, imageCount, external, vyrobce } = Astro.props;
+const { href, title, excerpt, thumbnail, category, lastModified, imageCount, external, vyrobce, nadpis = 3 } = Astro.props;
+const Nadpis = `h${nadpis}` as 'h2' | 'h3';
 
 import { categoryLabel } from '../data/labels';
 import { sklonuj } from '../utils/sklonuj';
@@ -57,7 +60,7 @@ const lastModifiedShort = lastModified
         </span>
       )}
     </div>
-    <h3 class="atlas-card-title">{title}</h3>
+    <Nadpis class="atlas-card-title">{title}</Nadpis>
     {vyrobce && (
       <p class="atlas-card-vyrobce">
         {hodinarLink ? (
@@ -169,7 +172,10 @@ const lastModifiedShort = lastModified
     opacity: 0.75;
   }
 
+  /* Karta bez linky, kterou mají nadpisy h2 v textu */
+  .atlas-card-title::after { content: none; }
   .atlas-card-title {
+    padding-bottom: 0;
     font-family: var(--font-serif);
     font-weight: 500;
     font-size: 1.2rem;

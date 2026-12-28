@@ -128,12 +128,12 @@ const stateOpts = [...stateSet].sort();
 const krokOpts = [...krokSet].sort((a, b) => a.localeCompare(b, 'cs'));
 
 // Helper: location string pro display + filter
-function placeMeta(p: { obec: string; cast?: string; kraj?: string; zeme?: string }): { display: string; filter: string } {
+function placeMeta(p: { obec: string; cast?: string; budova?: string; kraj?: string; zeme?: string }): { display: string; filter: string } {
   const parts = [p.obec];
   if (p.cast) parts.push(`(${p.cast})`);
   return {
     display: parts.join(' '),
-    filter: [p.obec, p.cast, p.kraj, p.zeme].filter(Boolean).join(' ').toLowerCase(),
+    filter: [p.obec, p.cast, p.budova, p.kraj, p.zeme].filter(Boolean).join(' ').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(),
   };
 }
 ---
@@ -152,7 +152,7 @@ function placeMeta(p: { obec: string; cast?: string; kraj?: string; zeme?: strin
     <p class="lede">
       Dochované i ztracené věžní hodiny v českých zemích — sestavené z dobových pramenů,
       hodinářských tabulek (Krečmer, Landesbergerové, Prokeš), evidence Hodinária, NPÚ
-      pamatkového katalogu a OSM. Záznamy doplňujeme postupně.
+      památkového katalogu a OSM. Záznamy doplňujeme postupně.
     </p>
     <p class="lede">
       <a href="/soupis-veznich-hodin/mapa/" class="cta-link">→ zobrazit jako interaktivní mapu</a>
@@ -388,7 +388,7 @@ function placeMeta(p: { obec: string; cast?: string; kraj?: string; zeme?: strin
         const krok = $krok.value;
         const rOd = parseInt($rOd.value, 10);
         const rDo = parseInt($rDo.value, 10);
-        const misto = ($misto.value || '').trim().toLowerCase();
+        const misto = ($misto.value || '').trim().normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
         const stavSet = new Set($stavCBs.filter((c) => c.checked).map((c) => c.value));
 
         let visible = 0;

@@ -148,7 +148,7 @@ Autorský hudební záznam však mohou deformovat následky módních, společen
 
 ### Bicí systémy
 
-Velká většina historických hodin sděluje pozici ručiček na číselníku akusticky, a to po 30 nebo i 15 minutách. **Grande Sonnerie** *(4/4 Stunden-Schlagwerk; Großer Schlag)* byl středoevropský systém bití čtvrthodin a opakování celých hodin (např. 12:45 → tři výše laděné údery + dvanáct hubších).
+Velká většina historických hodin sděluje pozici ručiček na číselníku akusticky, a to po 30 nebo i 15 minutách. **Grande Sonnerie** *(4/4 Stunden-Schlagwerk; Großer Schlag)* byl středoevropský systém bití čtvrthodin a opakování celých hodin (např. 12:45 → tři výše laděné údery + dvanáct hlubších).
 
 Ve Francii převládal naopak systém **Petite Sonnerie** *(Halbstundenschlagwerke)*. Drobnou zvláštností bylo opakování odbíjení hodin u francouzského typu **Comtoise**, které ale i v českém prostředí nalezlo své alternativy — **české věžní hodiny s opakovacím mechanismem nalezneme na radniční věži v Jilemnici**.
 

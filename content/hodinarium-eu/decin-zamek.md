@@ -8,7 +8,7 @@ tags:
   - historie-spolku
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/decin_zamek.htm"
-lastModified: "Sat, 22 Apr 2017 22:36:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:09.253Z"
 tldr: 'Stručná historie sídla expozice — přemyslovský hrad nad soutokem Ploučnice a Labe, klasicistně sjednocený koncem 18. století, s Růžovou zahradou, jižními terasami a Dlouhou jízdou do města.'
@@ -17,7 +17,7 @@ tldr: 'Stručná historie sídla expozice — přemyslovský hrad nad soutokem P
 
 Expozice časoměrných strojů sídlí na zámku Děčín. Zde uvádíme jen krátkou informaci o zámku. Ostatní najdete na stránkách [zamekdecin.cz](http://zamekdecin.cz).
 
-Původní přemyslovský hrad, vystavěný na skalním ostrohu nad soutokem řeky Ploučnice a Labe, byl v průběhu času několikrát přestavován. Poslední velká přestavba proběhla na konci 18. století, kdy silueta hradu, tvořená malebným seskupením budov různého stáří i stavebního slohu, byla nahrazena klasicistní jednotící úpravou, při které bylo strženo příčné křídlo a zasypán příkop, oddělující horní hrad od dolního, sjednoceny fasády jak z nádvoří, tak z vnějšku. Terénními úpravami byl odstraněn výškový rozdíl mezi bývalým horním a dolním hradem, takže vzniklo rozsáhlé nádvoří s parkovou úpravou a kašnou. S městem je zámek spojen tzv. Dlouhou jízdou. K ní na severní straně přiléhá krásná Růžová zahrada s glorietem a salou terrenou, na opačné straně se ozkládají terasovité jižní zahrady s čajovým pavilonem.
+Původní přemyslovský hrad, vystavěný na skalním ostrohu nad soutokem řeky Ploučnice a Labe, byl v průběhu času několikrát přestavován. Poslední velká přestavba proběhla na konci 18. století, kdy silueta hradu, tvořená malebným seskupením budov různého stáří i stavebního slohu, byla nahrazena klasicistní jednotící úpravou, při které bylo strženo příčné křídlo a zasypán příkop, oddělující horní hrad od dolního, sjednoceny fasády jak z nádvoří, tak z vnějšku. Terénními úpravami byl odstraněn výškový rozdíl mezi bývalým horním a dolním hradem, takže vzniklo rozsáhlé nádvoří s parkovou úpravou a kašnou. S městem je zámek spojen tzv. Dlouhou jízdou. K ní na severní straně přiléhá krásná Růžová zahrada s glorietem a salou terrenou, na opačné straně se rozkládají terasovité jižní zahrady s čajovým pavilonem.
 
 Hezký obrázek ze začátku 18. stol. před přestavbou zámku.
 

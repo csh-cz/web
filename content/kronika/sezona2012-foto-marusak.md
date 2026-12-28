@@ -2,6 +2,7 @@
 title: "Věžní muzejíčko Soběslav"
 slug: "sezona2012-foto-marusak"
 date: "2012-08-01"
+popis: "Výstava fotografií českých a moravských zvonů Stanislava Marušáka ve Věžním muzejíčku v Soběslavi v roce 2012."
 rok: 2012
 typ: fotoreport
 misto: "Věžní muzejíčko Soběslav"

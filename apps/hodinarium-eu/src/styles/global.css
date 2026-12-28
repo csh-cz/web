@@ -695,6 +695,8 @@ summary::-webkit-details-marker { display: none; }
 
 .prose-content pre code {
   background: transparent;
+  /* Barvu určuje blok (zvýrazňovač má vlastní tmavý podklad) */
+  color: inherit;
   border: none;
   padding: 0;
 }

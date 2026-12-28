@@ -743,5 +743,11 @@ const orgJsonLd = isHome ? {
         }
       })();
     </script>
+    <script>
+      // Tabulka s vodorovným posuvem musí jít posouvat i klávesnicí
+      document.querySelectorAll<HTMLTableElement>('main table').forEach((t) => {
+        if (t.scrollWidth > t.clientWidth) t.tabIndex = 0;
+      });
+    </script>
   </body>
 </html>

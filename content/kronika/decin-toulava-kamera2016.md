@@ -2,18 +2,19 @@
 title: "Toulavá kamera 3.1.2016"
 slug: "decin-toulava-kamera2016"
 date: "2016-01-03"
+popis: "Reportáž České televize z Hodinária na zámku v Děčíně, natočená koncem roku 2015 a poprvé vysílaná 3. ledna 2016."
 rok: 2016
 typ: tv
 misto: "Hodinárium Děčín"
 imageCredit: "Archiv ČSH (Český spolek horologický)"
 originalUrl: "https://hodinarium.eu/decin_toulava_kamera2016.htm"
-lastModified: "Sat, 22 Apr 2017 22:32:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:10.807Z"
 ---
 [![Toulavá kamera 3.1.2016](/img/decin/toulava_kamera.jpg)](http://www.ceskatelevize.cz/ivysilani/1126666764-toulava-kamera/216562221500001/obsah/444135-hodinarium)
 
-V závěru roku 2015 v Hodináriu natáčela Toulavá kamera. Reportáž byla poprvé odvysílána 3.1. 2016. Prohlédnout si jí můžete v archivu ČT. Klikněta na obrázek.
+V závěru roku 2015 v Hodináriu natáčela Toulavá kamera. Reportáž byla poprvé odvysílána 3.1. 2016. Prohlédnout si ji můžete v archivu ČT. Klikněte na obrázek.
 
 ## Reportáž byla uvedena textem:
 

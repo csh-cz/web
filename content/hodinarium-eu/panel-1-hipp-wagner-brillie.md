@@ -13,7 +13,7 @@ tags:
   - wagner
   - brillie
 originalUrl: "https://hodinarium-eu.pages.dev/sbirka/panel-1-hipp-wagner-brillie"
-lastModified: null
+lastModified: "2026-12-28"
 sourceCharset: "utf-8"
 scrapedAt: "2026-05-05T00:00:00.000Z"
 manualEdit: true
@@ -35,7 +35,7 @@ tldr: 'Pět zástupců rané elektrické časomíry 19. století — Hippův kon
 
 ## 1. Kyvadlo s Hippovým kontaktem
 
-[Model Hippovy konstrukce](/sbirka/karta/inv-P101-model-hipp/) — [kyvadlo](/slovnik/kyvadlo) kývá volně. Poklesne-li jeho amplituda pod určitou mez, jazýček se vzpříčí v zářezu, sepne se kontakt a kyvadlo obdrží impulz od elektromagnetu. Kontakt je velmi spolehlivý, vynalezl jej württenbergský hodinář **Mathäus Hipp** kolem roku **1850**.
+[Model Hippovy konstrukce](/sbirka/karta/inv-P101-model-hipp/) — [kyvadlo](/slovnik/kyvadlo) kývá volně. Poklesne-li jeho amplituda pod určitou mez, jazýček se vzpříčí v zářezu, sepne se kontakt a kyvadlo obdrží impulz od elektromagnetu. Kontakt je velmi spolehlivý, vynalezl jej württemberský hodinář **Mathäus Hipp** kolem roku **1850**.
 
 Kyvadlo vysílá minutové polarizované [impulzy](/slovnik/impulsy), jimiž je řízen podružný strojek.
 

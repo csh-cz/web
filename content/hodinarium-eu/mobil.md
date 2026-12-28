@@ -10,7 +10,7 @@ tags:
   - 2000s
   - popularizace
 originalUrl: "https://hodinarium.eu/mobil.htm"
-lastModified: "2026-12-27"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:47.608Z"
 tldr: 'Reflexe nad přesunem čtení času z hodinek do mobilních telefonů — synchronizace NTP a GPS, automatický letní čas a Java aplikace WTime jako příklad rozšířených časoměrných funkcí.'
@@ -26,7 +26,7 @@ Asi každý mobil nějakým způsobem čas zobrazit umí. Nejčastěji v digitá
 
 Nás zajímá hlavně poslední bod. Nabídka programů je značně široká a stále se vyvíjí. Na této stránce proto uvedeme jen jeden starší příklad. Jedná se o program WTime Jde o Java aplikaci sloužící jako kompas, zobrazení světových časů a dalších informací. Dejme raději slovo autorovi:
 
-### Program WTime (J2ME):
+## Program WTime (J2ME):
 
 - Čas pro více než 90 světových metropolí přehledně na mapě světa.
 - Kompas pomocí Slunce a Měsíce (pro Měsíc zobrazuje i fázi).

@@ -4,7 +4,7 @@ author: "Petr Král"
 slug: "settopbox"
 category: "projekty"
 originalUrl: "https://hodinarium.eu/settopbox.htm"
-lastModified: "2026-12-27"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:21.057Z"
 tldr: 'Srovnání přesnosti časového údaje v analogovém vysílání (pípání v 90. letech, ±0,1 s), v DVB tabulkách TDT/TOT (±1 s) a v IPTV s NTP — s legislativní úvahou nad zákonem č. 348/2005 Sb.'
@@ -48,7 +48,7 @@ V digitálním vysílání se vše se zpracovává **v blocích**: komprese, mul
 
 ### 3\. **Interní hodiny set-top boxu**
 
-Pokud žádný jiný čas není k dispozici (např. při výpadku signálu), může zařízení používat **interní RTC (real-time clock)**, pokud je jím vybaveno. Tyto hodiny jsou ale často **méně přesné** (drift v minutách až hodinách za den) a používají se jen jako záložní řešení. Může jít o čas nastavený do zazení "ručně". Některé televizory mají vestavěné hodiny, které se synchronizují s atomovými hodinami přes internet.
+Pokud žádný jiný čas není k dispozici (např. při výpadku signálu), může zařízení používat **interní RTC (real-time clock)**, pokud je jím vybaveno. Tyto hodiny jsou ale často **méně přesné** (drift v minutách až hodinách za den) a používají se jen jako záložní řešení. Může jít o čas nastavený do zařízení "ručně". Některé televizory mají vestavěné hodiny, které se synchronizují s atomovými hodinami přes internet.
 
 ### Shrnutí přesností:
 

@@ -4,7 +4,7 @@ slug: "zvon-petr-vok"
 category: "zvony"
 author: "Petr Král"
 originalUrl: "https://hodinarium.eu/zvon_petr_vok.htm"
-lastModified: "Sun, 23 Apr 2017 20:05:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:39.442Z"
 tags:
@@ -103,9 +103,9 @@ odplynění
 
 začíná hlavní fáze lití
 
-!["tyglík" se zvonovinou je vyzdvižen z pece a přemístněn k formě](/img/vez/zvony/petrvok/f/foto_021.jpg)
+!["tyglík" se zvonovinou je vyzdvižen z pece a přemístěn k formě](/img/vez/zvony/petrvok/f/foto_021.jpg)
 
-"tyglík" se zvonovinou je vyzdvižen z pece a přemístněn k formě
+"tyglík" se zvonovinou je vyzdvižen z pece a přemístěn k formě
 
 ![A už to teče](/img/vez/zvony/petrvok/f/foto_022.jpg)
 

@@ -5,7 +5,7 @@ slug: "slunecni-polarizacni"
 category: "konstrukce"
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/slunecni_polarizacni.htm"
-lastModified: "Wed, 26 Apr 2017 16:22:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:16.762Z"
 tags:
@@ -45,7 +45,7 @@ Na obrázcích pokusný průhled fotografickým polarizačním filtrem s proužk
 
 Čas se odečítá podle šipky momentálně představující hodinovou ručičku SEČ na 24 hodinovém číselníku s dvanáckou nahoře. Téměř správné natočení je na druhém obrázku. Je tedy poledne, čas na oběd.
 
-Další vývojová etapa by zahrnovala vložení aretovatelně otočného skla za filtr s namalovanou ručičkou. Také filtr by měl býr uložen v přípravku s kompasem pro snadnější orientaci, nebo na pevném stanovičti. Pro realizaci těchto hodin jsem vybral styl steampunk. Hodiny jsou pro držení v ruce doplněny pažbou a kompasem pro orientaci.
+Další vývojová etapa by zahrnovala vložení aretovatelně otočného skla za filtr s namalovanou ručičkou. Také filtr by měl býr uložen v přípravku s kompasem pro snadnější orientaci, nebo na pevném stanovišti. Pro realizaci těchto hodin jsem vybral styl steampunk. Hodiny jsou pro držení v ruce doplněny pažbou a kompasem pro orientaci.
 
 ![Naše zkušenosti](/img/nonsens2015/f/foto_0006.jpg)
 

@@ -9,7 +9,7 @@ tags:
 author: "Petr Král"
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/astronomicke_Sauter.htm"
-lastModified: "Tue, 08 Sep 2020 00:00:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:24.078Z"
 manualEdit: true
@@ -24,7 +24,7 @@ Hodiny System Fr. Sauter a. s. v Basileji (zakoupeny pro Č. S. R. S. Schop. Pra
 
 Otáčivý číselník nese dvě dvojice spínacích a vypínacích ovládacích pák. V polední poloze je stupnice kalendářního měsíce. Prvek v poloze 12 zajišťuje posun o jeden den při každé otáčce. Rozdělení číselníku respektuje rozdílný počet dní v jednotlivých měsících. U zkoumaného exempláře chyběl trn, který by přepínání prováděl, takže hodiny byly degradovány na běžné spínací hodiny.
 
-Jednodenní posun natáčí dvě vačky; samostatně pro východ a západ Slunce. Vačky mají označení 17261 A, což se nepovedlo přiřadit k zeměpisné šířce. Obvod vaček přes pákový systém sludují ramena nesoucí pohyblivé kontakty. Jsou to na obrázku ta ramena nesoucí seřititelné kontakty. Lze tak nastavit, při jaké úrovni soumraku mají spínat. Nastavení je v rozmezí cca dvou hodin. Protože nejde o "absolutní astronomickou přesnost", je vačka spočtena pro nějakou "střední?" zeměpisnou šířku.
+Jednodenní posun natáčí dvě vačky; samostatně pro východ a západ Slunce. Vačky mají označení 17261 A, což se nepovedlo přiřadit k zeměpisné šířce. Obvod vaček přes pákový systém sledují ramena nesoucí pohyblivé kontakty. Jsou to na obrázku ta ramena nesoucí seřiditelné kontakty. Lze tak nastavit, při jaké úrovni soumraku mají spínat. Nastavení je v rozmezí cca dvou hodin. Protože nejde o "absolutní astronomickou přesnost", je vačka spočtena pro nějakou "střední?" zeměpisnou šířku.
 
 Střední šrouby s půlkulatou hlavou slouží jednak k manipilaci s číselníkem, ale také umožňují číselník natočit (opět v rozsahu cca dvou hodin) a kompenzovat tak zeměpisný posun vůči poledníku, pro který je astaven pásmový čas. Spínací hodiny je tak možné nastavit lépe na pravý sluneční čas. Systém umožňuje i nastavit posun letního času i když tak asi nebyl zamýšlen.
 
@@ -40,7 +40,7 @@ Při jarní rovnodennosti spínací hodiny reagují na časy přibližně 5:30 a
 
 Na snímku zdola jsou od leva páky pro vypnují po východu Slunce, Pevně nastavené zapnutí po půlnoci, pevně nastavená večerná vypnutí a zapnutí po západu Slunce. Bohužel jsou vačky a snímací páky na snímku špatně rozeznatelné. Páky nesou zapínací kolík - dále od středu a vypínací kolík - blíže ke středu.
 
-Výklopná páčka na třetím rameni umožňuje vynechat noční vypnutí. V této poloze vypnutí způsobí kolíkem na vnitřní poloze. Pokud se vyklopí, Je vypínací kolík v poloze, kdy by měl způsobit zapnutí, ale k tomu nedojde, protože zapnuto je. Nedojde ani k vypnutí. Spínač vypně až další páka. Polohu páčky lze sledovat v čelním pohledu podle malé červené šipky na rameni se šroubem označeným číslicí 2.
+Výklopná páčka na třetím rameni umožňuje vynechat noční vypnutí. V této poloze vypnutí způsobí kolíkem na vnitřní poloze. Pokud se vyklopí, Je vypínací kolík v poloze, kdy by měl způsobit zapnutí, ale k tomu nedojde, protože zapnuto je. Nedojde ani k vypnutí. Spínač vypne až další páka. Polohu páčky lze sledovat v čelním pohledu podle malé červené šipky na rameni se šroubem označeným číslicí 2.
 
 ## Příklad ve věžních hodinách
 

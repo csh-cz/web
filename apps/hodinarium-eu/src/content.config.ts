@@ -523,6 +523,8 @@ const kronika = defineCollection({
       'vernisaz', 'fotoreport', 'sezona', 'akvizice', 'tisk', 'tv',
       'restaurace', 'historie-spolku', 'tematicka-vystava', 'jine',
     ]).optional(),
+    /** Popis pro vyhledávače a sdílení; bez něj se použije nadpis. */
+    popis: z.string().optional(),
     misto: z.string().optional(),
     /** Cross-link na exponáty / projekty / hodináře. */
     related: z.array(z.object({

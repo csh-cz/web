@@ -299,7 +299,7 @@ Po komparativní analýze: **žádný cs autor 1900–1974 nemá samostatnou kap
 | **Kaulich 1866** *Erklärung der Kunstuhr am altstädter Rathause in Prag* | Pražský orloj německýma očima — vrstvený ciferník, **červené „německé" hodiny I–XII** vedle „českého" zlatého 24h kruhu |
 | **Dietzschold 1894** *Die Turmuhren* | Praktická příručka pro velkohodináře — viz Himmler 2006 |
 | **Seebass 1846** *Praktische Anweisung zur Behandlung und Reparatur der Thurmuhren* | Příručka pro mechaniky, hodináře, **kasteláni a věžníky** — instrukce o pohledu na ciferník zvenčí (z věže) i pro orientaci v jeho mechanických propojeních |
-| **Schulte 1902** *Lexikon der Uhrmacherkunst* | Encyklopedická heslá o ciferníku a jeho komponentách |
+| **Schulte 1902** *Lexikon der Uhrmacherkunst* | Encyklopedická hesla o ciferníku a jeho komponentách |
 | **Astronomische Uhr — MünsterWiki** | Stupnice astronomického ciferníku (Ziffernkreis, Planetenzeiger, ungleiche Tag- und Nachtstunden, Himmelshäuser, Rete, Tierkreiszeiger, Planetentafeln) |
 
 ### Francouzské prameny

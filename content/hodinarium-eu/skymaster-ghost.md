@@ -4,7 +4,7 @@ author: "Petr Král"
 slug: "skymaster-ghost"
 category: "projekty"
 originalUrl: "https://hodinarium.eu/skymaster_ghost.htm"
-lastModified: "Tue, 02 Apr 2019 22:40:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:24.983Z"
 tldr: 'Britský konstatovací stroj pro závody poštovních holubů — papírový pásek tiskne čas a kroužek holuba, doplňkový Dolometr od Smith detekuje pokusy o manipulaci otáčením skříně.'
@@ -13,7 +13,7 @@ Konstatovací hodiny slouží při závodech poštovních holubů k zaznamenán�
 
 Závody holubů byl ve Velké Británii seriózní byznys s více jak 100 000 registrovanými fanoušky. V závodech poštovních holubů se však podvádělo a bylo třeba zavést tvrdé standardy. Do boje s podvody vstoupila důmyslná horologie.
 
-Holubářské hodiny Skymyster obsahují základnu se 7 kamenovými ložisky a platformovým setvačkovým krokem. Hodiny jsou propojeny s páskovou tiskárnou, která tiskne pomocí zrcadlově obráceného vnitřního číselníku čas příletu holuba po vložení jeho identifikačního kroužku.
+Holubářské hodiny Skymyster obsahují základnu se 7 kamenovými ložisky a platformovým setrvačkovým krokem. Hodiny jsou propojeny s páskovou tiskárnou, která tiskne pomocí zrcadlově obráceného vnitřního číselníku čas příletu holuba po vložení jeho identifikačního kroužku.
 
 V závodech rozhodují sekundy. Hodiny jsou zapečetěny, takže možnost podvodů je minimalizována. Nicméně podvodníci se pokoušeli ovlivnit samotnou rychlost chodu hodin, tak že jimi otáčeli tam a zpět, aby ovlivnili chod [setrvačky](/slovnik/setrvacka) a hodiny zpomalily před příletem holuba a následně se je zase naopak snažili přinutit k rychlejšímu chodu, před tím, než je zkontroloval komisař.
 

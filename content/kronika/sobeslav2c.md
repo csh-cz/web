@@ -6,7 +6,7 @@ rok: 2010
 typ: historie-spolku
 misto: "Soběslav"
 originalUrl: "https://hodinarium.eu/sobeslav2c.htm"
-lastModified: "2026-12-26"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:37.648Z"
 ---
@@ -29,7 +29,7 @@ scrapedAt: "2026-04-27T17:36:37.648Z"
 
 Uvedené archivní zápisy a nalezené [signatury](/slovnik/signatura) nedávají jednoznačnou odpověď na stáří hodin, ani jednoznačně neurčují jejich tvůrce. Rovněž není jasné jejich umístění ve věži, počet číselníků a ani umístění a počet odbíjecích cimbálů. Stáří stroje bohužel nepotvrzují nalezené signatury. Rám signován není. Nejstarší nalezená [signatura](/slovnik/signatura) je z roku 1743.
 
-Soběslavské hodiny mají vysoký štíhlý ručně kovaný rám. Sloupky jsou zakončeny hlavicemi kovanými do podoby gotických hřebů. Základ stroje, zejména rám, může pocházet z roku 1484 z prvních soběslavských hodin. Většinu zápisů o vytvoření nových hodin lze spíše chápat jako přestavbu, nahrazení opotřeběných kol. Svědčí o tom i použitá množství železa nedostačující na celý stroj. Hlavní stroj bez "čtvrtku" (tedy jen jicí a [bicí stroj](/slovnik/bici-stroj) celých hodin) dnes váží 160 kg, tedy cca 300 liber.
+Soběslavské hodiny mají vysoký štíhlý ručně kovaný rám. Sloupky jsou zakončeny hlavicemi kovanými do podoby gotických hřebů. Základ stroje, zejména rám, může pocházet z roku 1484 z prvních soběslavských hodin. Většinu zápisů o vytvoření nových hodin lze spíše chápat jako přestavbu, nahrazení opotřebených kol. Svědčí o tom i použitá množství železa nedostačující na celý stroj. Hlavní stroj bez "čtvrtku" (tedy jen jicí a [bicí stroj](/slovnik/bici-stroj) celých hodin) dnes váží 160 kg, tedy cca 300 liber.
 
 Záměna výměny hodin s výměnou číselníku je v historických zápisech častá. Formulace "byly na věž taženy hodiny nový" pravděpodobně hovoří o číselníku, který se musí i pro svou velikost dopravovat vně věže. Naproti tomu hodiny jsou uvnitř věže. Ve věži není vhodné okno, kterým by se hodiny dostaly dovnitř a tažení po točitém schodišti není možné pro značné rozměry sestaveného stroje. Hodiny byly patrně sestaveny až na definitivním místě.
 
