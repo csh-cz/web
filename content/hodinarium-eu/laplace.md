@@ -16,7 +16,7 @@ tldr: 'Síťové synchronní hodiny ing. Roberta Michla z Košic (1919–1920) s
 ---
 Síťové synchronní hodiny jak z Verneových románů. Stroj přímo svádí k přestavbě na steampunkové skeletové hodiny.
 
-Konstruoval je ing. Robert Michl ( \*1869, +1952) v Košicích. Na konstrukci s ním v letech 1919–1920 spolupracoval německý mechanik Július LANGHANS. Vynález byl později patentován ve všech průmyslově vyspělých státech Evropy a v USA. Unikátní a typické je použití odstředivého [regulátoru](/slovnik/regulator) otáček u synchronního motoru.
+Konstruoval je ing. Robert Michl (\*1869, +1952) v Košicích. Na konstrukci s ním v letech 1919–1920 spolupracoval německý mechanik Július LANGHANS. Vynález byl později patentován ve všech průmyslově vyspělých státech Evropy a v USA. Unikátní a typické je použití odstředivého [regulátoru](/slovnik/regulator) otáček u synchronního motoru.
 
 Hodiny nejprve malosériově vyráběl ing. Michl ve své továrně Laplace, s. s r. o., Košice, později prodal licence na výrobu. Většinu hodin Laplace v českých sbírkách vyrobila Továrna na elektrická počitadla, s. s r. o. Praha, která byla afilovaným podnikem akciové společnosti Českomoravská-Kolben. Na základě licence byly hodiny vyráběny také v Mauthe, Schwenningen nad Neckerm a v hodinářské továrně Hammond Clock Co., Chicago.;
 

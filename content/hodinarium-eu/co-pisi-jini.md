@@ -16,7 +16,7 @@ tldr: 'Polemika nad způsobem, jakým laická publicistika zaměňuje pohon, kro
 
 Občas narazím na článek, který napíše osoba snad ani nepoučená, přesto však publikující. Nezlobí mě ani tolik uvedené technické nesmysly.,ale zlobí mě, že článek o výstavě hodin není "autorizován" vystavovatelem. Zlobí mě, že autor necítí ani potřebu text nějak ověřovat. Na druhé straně je to možná jedno. Když v televizi ukáží veverku a budou tvrdit, že je to vrabec pižmový, laikovi to neuškodí a odborník to pozná tak jako tak.
 
-Pro pobavení cituji doslovně z části textu k jedné výstavě. ( Autorku raději neuvádím)
+Pro pobavení cituji doslovně z části textu k jedné výstavě. (Autorku raději neuvádím)
 
 **.... Hodiny podle pohonu**
 Co se týče druhů pohonu - najdete na výstavě: pilové hodiny pohybující se vlastní vahou na pilovém hřebenu, hodiny caplovky s malým kyvadélkem před vlastním číselníkem, strojky s mechanickým pohonem s oscilátorem (věžní hodiny), hodiny na pérový pohon, tzv. nepokoj (většina hodin, včetně kapesních), kyvadlový pohon (orloje, pendlovky), pohon způsobený závažím (švarcvaldky, kukačky) a elektrický pohon (elektrické hodiny a budíky).....

@@ -63,7 +63,7 @@ Nejlevnější nové DCF hodiny lze patrně získat zakoupením vestavného modu
 
 ## Další použití
 
-**Signál DCF 77** je možné použít **i k synchronizaci systémových hodin počítače**. Potřebujeme k tomu speciální radiový modul. Abychom vyloučili možnou nedostupnost signálu nebo rušení v bezprostřední vzdálenosti od počítače, vestavuje se přijímač signálu do externího zařízení často připojeného na sériový port počítače ( RS 232 ). Vlastní synchronizaci řídí speciální ovladač.
+**Signál DCF 77** je možné použít **i k synchronizaci systémových hodin počítače**. Potřebujeme k tomu speciální radiový modul. Abychom vyloučili možnou nedostupnost signálu nebo rušení v bezprostřední vzdálenosti od počítače, vestavuje se přijímač signálu do externího zařízení často připojeného na sériový port počítače (RS 232). Vlastní synchronizaci řídí speciální ovladač.
 
 ## Jiné vysílače:USA WWVB, Japonsko JJY, Čína BPC, Velká Británie MSF
 

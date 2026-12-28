@@ -18,7 +18,7 @@ Soběslavská věž v první podobě vznikla někdy na přelomu 12. a 13.stolet�
 - **Starý** – pocházející snad ještě z doby předhusitské, 959 kg
 - **Cerazský** (později zvaný **Poledník**, případně Jan Evangelista) – vysvěcený v roce 1490, 486 kg
 - **Marie** - vysvěcený v roce 1492, 252 kg
-    (zvon prask r. 1811 a byl přelit pražským zvonařem Karlem Bellmannem v roce 1852. Nesl ornamentální výzdobu a nápis (volně přeloženo) !PŘELITÝ ZA ČASŮ PRVNÍHO CONSTITUČNÍHO PURKMISTRA JOSEFA PALETY A RADNÍCH AUGUSTINA BUZKA, MUDr. BRAULIKA A ANTONÍNA BÍLKA". )
+    (zvon prask r. 1811 a byl přelit pražským zvonařem Karlem Bellmannem v roce 1852. Nesl ornamentální výzdobu a nápis (volně přeloženo) !PŘELITÝ ZA ČASŮ PRVNÍHO CONSTITUČNÍHO PURKMISTRA JOSEFA PALETY A RADNÍCH AUGUSTINA BUZKA, MUDr. BRAULIKA A ANTONÍNA BÍLKA".)
 - **Velký (později zvaný [Petr Pavel](/zvony/zvon-petr-pavel)) – vysvěcený v roce 1492, 1440 kg**
     (v roce 1663 po poškození bleskem nově přelit)
 
@@ -62,9 +62,9 @@ Zdá se, že ani ve století dvacátém nekončí historie soběslavských zvon�
 
 V lucerně pod horní bání jsou zavěšeny dva cimbály pro [odbíjení](/slovnik/odbijeni) čtvrtí a celých hodin. Od věžního stroje k nim vedou poměrně dlouhé dráty. Zatím jsme nenalezli žádné písemné prameny určující jejich stáří a historii. Jsme tedy odkázáni pouze na vnější popis a odhady.
 
-Velký cimbál je zvonovitý. Stáří odhaduje pan Votruba na 15-16 století. Cimbál nenese žádné nápisy ani reliéfy. Průměr cimbálu je 78cm, výška 35cm, síla stěny 4cm. Cimbál je zavěšený na dvouuché koruně se středovým sloupkem pomocí kovaných třmenů přitažených čtyřhrannými maticemi.
+Velký cimbál je zvonovitý. Stáří odhaduje pan Votruba na 15-16 století. Cimbál nenese žádné nápisy ani reliéfy. Průměr cimbálu je 78 cm, výška 35 cm, síla stěny 4 cm. Cimbál je zavěšený na dvouuché koruně se středovým sloupkem pomocí kovaných třmenů přitažených čtyřhrannými maticemi.
 
-Malý cimbál má průměr 57cm, výšku 26cm, sílu stěny 3,5cm. Cimbál je mísovitý. Jako datum odlití je uveden rok 1703. Cimbál nese nápis (ve volném překladu): "V BUDĚJOVICÍCH MNE ULIL SILVIUS KREYZ L.P. 1703" a dále 2 ozdobné reliéfní pásy a oblouny po obvodu. Tento zvonař působil v Linci. Je také tvůrcem největšího zvonu Bumerin na Černé věži v Českých Budějovicích. Hmotnost tohoto zvonu dosahuje 3429 kg průměr 181cm rok odlití 1723.
+Malý cimbál má průměr 57 cm, výšku 26 cm, sílu stěny 3,5 cm. Cimbál je mísovitý. Jako datum odlití je uveden rok 1703. Cimbál nese nápis (ve volném překladu): "V BUDĚJOVICÍCH MNE ULIL SILVIUS KREYZ L.P. 1703" a dále 2 ozdobné reliéfní pásy a oblouny po obvodu. Tento zvonař působil v Linci. Je také tvůrcem největšího zvonu Bumerin na Černé věži v Českých Budějovicích. Hmotnost tohoto zvonu dosahuje 3429 kg průměr 181 cm rok odlití 1723.
 
 [![cimbýly zdola](/img/vez/cimbaly/cimbaly_vez_zdola.jpg)](/img/vez/cimbaly/f/cimbaly_vez_zdola.jpg)
 

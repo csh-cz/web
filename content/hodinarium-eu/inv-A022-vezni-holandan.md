@@ -27,7 +27,7 @@ karta:
 
 ::photo{src="/img/vezni/022-holandan.jpg" alt="věžní stroj „Holanďan“ v expozici Hodinária — zdobný litinový rám se dvěma soukolími (jicí stroj s Clementovým kotvovým krokem + bicí stroj), netypicky umístěný větrník kolmo k stroji, lanový buben s vačkou pro střídání odbíjení celých hodin a půlí, natahovací pastorky na otočné tyči" author="Miroslav Baudisch"}
 
-Hodinový stroj je uložen ve zdobném litinovém rámu. Sestává ze dvou soukolí: jicího a bicího. Jicí stroj má vratný **[kotvový krok](/kroky/kotvovy-krok)** ( Clementův).
+Hodinový stroj je uložen ve zdobném litinovém rámu. Sestává ze dvou soukolí: jicího a bicího. Jicí stroj má vratný **[kotvový krok](/kroky/kotvovy-krok)** (Clementův).
 
 Bicí stroj je zajímavý málo užívaným umístěním [větrníku](/slovnik/vetrnik) kolmo na stroj. Na obou stranách kola lanového bubnu jsou osazeny zdvihací kolíky. Jedna strana je určená pro [odbíjení](/slovnik/odbijeni) celých hodin, druhá pro odbíjení půlí. Je to řízeno vačkou na lanovém bubnu hodinového stroje. Vačka pohybuje táhlem, které přesouvá tyč se zdvihacími palci tak, aby v půl byly v záběru kolíky na jedné straně, a v celou kolíky na druhé straně lanového bubnu. V soukolí chybí [početník](/slovnik/pocetnik) s pastorkem.
 

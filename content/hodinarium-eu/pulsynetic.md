@@ -21,7 +21,7 @@ Informace na této stránce se opírají jednak o vlastní zkušenosti s rekonst
 
 ## Jak to všechno začalo
 
-John Thomas Gent začal podnikat v roce 1872. Říká se, že firma GTGent & Co. byla jedna z prvních, která začala s výrobou elektrických zvonů ve Velké Británii. V prvních letech se Gent zajímal o rozvoj elektrických zařízení, včetně telefonů, požárních hlásičů a další zařízení. V roce 1903 byla zaregistrována akciová společnost Gent & Co. Gent společně s pány Parsons a Stavely krátce nato začal vyrábět hodinové výrobky, známé nakonec jako řada „PUL-SYN-ETIC”. V roce 1907 završená slavným věžním strojem Waiting Train. Dalo by se říci, že Parsons, Stavely a Ball byli důmyslní vynálezci, kteří společně vytvořili obrovské množství vynikajících hodinářských výrobků. (Převzato z webu [pulsynetic.eu](http://pulsynetic.eu/) )
+John Thomas Gent začal podnikat v roce 1872. Říká se, že firma GTGent & Co. byla jedna z prvních, která začala s výrobou elektrických zvonů ve Velké Británii. V prvních letech se Gent zajímal o rozvoj elektrických zařízení, včetně telefonů, požárních hlásičů a další zařízení. V roce 1903 byla zaregistrována akciová společnost Gent & Co. Gent společně s pány Parsons a Stavely krátce nato začal vyrábět hodinové výrobky, známé nakonec jako řada „PUL-SYN-ETIC”. V roce 1907 završená slavným věžním strojem Waiting Train. Dalo by se říci, že Parsons, Stavely a Ball byli důmyslní vynálezci, kteří společně vytvořili obrovské množství vynikajících hodinářských výrobků. (Převzato z webu [pulsynetic.eu](http://pulsynetic.eu/))
 
 ![zapojení podružných hodin](/img/elektrika/pulsynetic/schema1.jpg)
 

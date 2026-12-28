@@ -13,7 +13,7 @@ tldr: 'Rozcestník institucionálních sbírek (NTM, UPM, TM Brno, Šternberk, P
 ---
 *Sbírky hodin vede mnoho subjektů. Některé podléhají evidenční povinnosti. Pro představu lze nahlédnout na stránky **centrální evidence sbírek muzejní povahy (CES) Ministerstva kultury České republiky**. **CES je veřejnosti přístupným informačním systémem** - seznamem sbírek, které jsou spravovány podle zákona č. 122/2000 Sb., o ochraně sbírek muzejní povahy a o změně některých dalších zákonů.*
 
-*Při vyhledání dne 12.6.2009 **v podsbírkách** se prohledávalo 2 435 záznamů. Hledaný výraz "**předměty=hodin**" byl obsažen v 101 záznamech. (Záměrně je volen tvar "hodin", který zahrnuje hodiny, hodinky, hodinářství a pod. ) Někdy šlo o sbírky z jiného oblasti doplnění hodinkami historické osoby, někdy o tématické sbírky hodin jako například v [Chebu](http://www.muzeumcheb.cz/) nebo Chronometrie v Přerově. Zabádejte si. (Více o systému na [www.ikaros.cz/node/5382](http://www.ikaros.cz/node/5382)) Následující odkazy podléhají vlivu času. Přesvědčtě se, zda jsou stále platné, případně napište o nových aktivitách.*
+*Při vyhledání dne 12.6.2009 **v podsbírkách** se prohledávalo 2 435 záznamů. Hledaný výraz "**předměty=hodin**" byl obsažen v 101 záznamech. (Záměrně je volen tvar "hodin", který zahrnuje hodiny, hodinky, hodinářství a pod.) Někdy šlo o sbírky z jiného oblasti doplnění hodinkami historické osoby, někdy o tématické sbírky hodin jako například v [Chebu](http://www.muzeumcheb.cz/) nebo Chronometrie v Přerově. Zabádejte si. (Více o systému na [www.ikaros.cz/node/5382](http://www.ikaros.cz/node/5382)) Následující odkazy podléhají vlivu času. Přesvědčtě se, zda jsou stále platné, případně napište o nových aktivitách.*
 
 **Vybrané sbírky:**
 

@@ -150,7 +150,7 @@ Zelená a modrá LED blikají při aktivitě krokového motoru,
 
 5. **Hodiny lze spustit poprvé i bez použití webového rozhraní.** Připojení zajistíte **tlačítemWPS**. Nastavíte ručičky na přibližně správný čas a po připojení k internetu zmáčknete tlačítko tentokráte ve významu **"rychlý chod"**. Ručičky se začnou pohybovat rychlejším pohybem, dokud držíte tlačítko.
 
-6. **Nahrání nové verze programu.** Případná nová verze bude k dispozici v přeložené formě. Pro nahrání musí být na počítači nainstalován ovladač USB CH340, modul s ESP8266 musí být umístěn v dodaném základovém modulu. ( USB konektor na desce slouží jen k napájení. )
+6. **Nahrání nové verze programu.** Případná nová verze bude k dispozici v přeložené formě. Pro nahrání musí být na počítači nainstalován ovladač USB CH340, modul s ESP8266 musí být umístěn v dodaném základovém modulu. (USB konektor na desce slouží jen k napájení.)
 
 - **Ovladače pro převodník USB CH340**
 - [Pro Windows](https://dratek.cz/docs/produkty/0/142/driver_ch341ser.ZIP)

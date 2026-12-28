@@ -17,7 +17,7 @@ tldr: 'Reflexe nad přesunem čtení času z hodinek do mobilních telefonů —
 ---
 Trochu s povzdechem na první stránce tvrdíme, že dnes se čas měří více mobilem než hodinkami. Zdá se nám, že je to trochu škoda. Ovšem doba je dnes mobilní. Mobilů je snad víc než lidí. Proto i Virtuální muzeum hodin musí mobilům věnovat alespoň zmínku.
 
-Asi každý mobil nějakým způsobem čas zobrazit umí. Nejčastěji v digitální formě ve 24 hodinovém formátu. Analogové zobrazení hodin se na dá mnohdy nastavit jako "šetřič obrazovky" i na starších typech. Alespoň můj postarší Siemens A55 to dokáže. Nové mobilní telefony s podporou programování vytvářejí prostor pro velmi zajímavá řešení hodin. Shrňme to ( naplatí pro všechny telefony):
+Asi každý mobil nějakým způsobem čas zobrazit umí. Nejčastěji v digitální formě ve 24 hodinovém formátu. Analogové zobrazení hodin se na dá mnohdy nastavit jako "šetřič obrazovky" i na starších typech. Alespoň můj postarší Siemens A55 to dokáže. Nové mobilní telefony s podporou programování vytvářejí prostor pro velmi zajímavá řešení hodin. Shrňme to (naplatí pro všechny telefony):
 
 - Telefon si umí pamatovat čas i po vyjmutí baterie.
 - Telefon je schopen synchronizovat čas se sítí, Internetem či podle GPS. Přesnost zobrazení času pak odpovídá atomovým hodinám.

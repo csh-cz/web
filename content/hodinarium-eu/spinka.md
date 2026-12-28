@@ -12,7 +12,7 @@ tldr: 'Dřevořezby Jiřího Špinky (Zastavený čas, Čas teče jako voda, Zla
 ---
 Dříve, tak někdy v renezanci, byly každé hodiny osobité umělecké dílo. Průmyslová revoluce umožnila masovou tovární výrobu a umění se trochu vytratilo. Nástupem asijských výrobců to platí dvojnásobně. Je třeba trochu ***zastavit čas.** **Čas, který teče jako voda*** a doufat, že ***zlaté časy*** umění se vrátí.
 
-Tak jako v **kinetických dřevořezbách** pana **Jiřího Špinky**. ( Více jich najdete na jeho stránce **[spinka.webz.cz](http://spinka.webz.cz/)** a to včetně veršů Vlasty Špinkové. )
+Tak jako v **kinetických dřevořezbách** pana **Jiřího Špinky**. (Více jich najdete na jeho stránce **[spinka.webz.cz](http://spinka.webz.cz/)** a to včetně veršů Vlasty Špinkové.)
 
 [![Jiří Špinka - Zastavený čas](/img/plastiky/zastaveny_cas_n.jpg)](/img/plastiky/zastaveny_cas.jpg)
 

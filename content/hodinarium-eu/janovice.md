@@ -37,7 +37,7 @@ Proti tomu, aby byl krásný starý stroj nahrazen jsme ale silně protestovali.
 
 ## Takto to vypadá ve věži
 
-Výška věže je 55m, číselníky jsou ve výšce cca 30m, hodinový stroj ještě o 15m níže. Otáčivý pohyb se od stroje na číselníky převádí rozvodem z tyčí, které jsou pohyblivě spojeny kardanovými klouby. V úrovni číselníků se rozvod pomocí rozvodky rozdělí na čtyři strany (viz dále) a v každém číselníku s pomocí převodovky 1:12 otáčí ručičkami. Ty jsou dlouhé 70 a 100cm a mají protizávaží na vnitřní straně (u převodovky).
+Výška věže je 55m, číselníky jsou ve výšce cca 30m, hodinový stroj ještě o 15m níže. Otáčivý pohyb se od stroje na číselníky převádí rozvodem z tyčí, které jsou pohyblivě spojeny kardanovými klouby. V úrovni číselníků se rozvod pomocí rozvodky rozdělí na čtyři strany (viz dále) a v každém číselníku s pomocí převodovky 1:12 otáčí ručičkami. Ty jsou dlouhé 70 a 100 cm a mají protizávaží na vnitřní straně (u převodovky).
 
 Stav rozvodu byl špatný. Velmi opotřebované byly především klouby, některé měly prasklý střední litinový kruh a chybějící čepy. Velké vůle pak znemožňovaly přesný chod a vadné klouby způsobovaly zasekávání hodin. V roce 1971 při výměně zvonové stolice a elektrifikaci zvonění byl celý rozvod navíc dost necitlivě posunut aby nepřekážel zvonům. Ztratil tak stabilitu a aby se nerozpadal, byl různě zadrátován (viz obrázek rozvodky dále).
 
@@ -47,7 +47,7 @@ Celý rozvod jsme renovovali, doplnili do něj další kloub tak, aby mohl být 
 
 ## Hodinový stroj
 
-Výrobek firmy Rich. Liebing z Vídně je nádhernou ukázkou výborného řemeslného zpracování. Pro představu o měřítkách - široký je asi jeden metr. Skládá se ze tří samostatných částí, uprostřed je vlastní hodinový stroj, na krajích pak dva stroje pro čtvrťové a hodinové cimbálové [odbíjení](/slovnik/odbijeni) (s aerodynamickou brzdou ve formě zelených lopatek). Každá část má svůj buben, na kterém bylo navinuto lanko se zavěšeným závažím (hmotnost závaží se pohybovala mezi 30 až 45kg). Stroj šel na jedno natažení přesně 24 hodin, denně tedy musel někdo ve stejnou hodinu vyšlapat 74 schodů ve věži až k hodinám a tyto natáhnout. V popředí je pak vidět jeden z kardanových kloubů a výstupní tyč vedoucí nahoru k číselníkům, [kyvadlo](/slovnik/kyvadlo) je zavěšeno vzadu.
+Výrobek firmy Rich. Liebing z Vídně je nádhernou ukázkou výborného řemeslného zpracování. Pro představu o měřítkách - široký je asi jeden metr. Skládá se ze tří samostatných částí, uprostřed je vlastní hodinový stroj, na krajích pak dva stroje pro čtvrťové a hodinové cimbálové [odbíjení](/slovnik/odbijeni) (s aerodynamickou brzdou ve formě zelených lopatek). Každá část má svůj buben, na kterém bylo navinuto lanko se zavěšeným závažím (hmotnost závaží se pohybovala mezi 30 až 45 kg). Stroj šel na jedno natažení přesně 24 hodin, denně tedy musel někdo ve stejnou hodinu vyšlapat 74 schodů ve věži až k hodinám a tyto natáhnout. V popředí je pak vidět jeden z kardanových kloubů a výstupní tyč vedoucí nahoru k číselníkům, [kyvadlo](/slovnik/kyvadlo) je zavěšeno vzadu.
 
 Při elektrifikaci zvonění bylo odbíjení zrušeno, z hodin byly demontovány části, které odbíjení spouštěly. Bohužel se nezachovaly. Při opravách hodin byla v minulosti taky nahrazena ložiska [kyvadla](/slovnik/kyvadlo) a krokového kola (jsou vidět na nástavci nad strojem pod orientačním číselníčkem) a poškozeno jedno kolečko, pohánějící orientační číselníček. Proto byl asi demontován i jeho náhon, který se rovněž nezachoval. Bylo jej tedy nutné vyrobit nově.
 

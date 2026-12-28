@@ -118,7 +118,7 @@ chronologický výpis z archivních dokumentů a hypotézy vzniku
 - 1730 – zámečník Václav Bažant při hodinách na věži ke čtvrtím pro vytahování váh nový kolo z obecního železa udělal, dráty potrhaný zase novým vyvázal u cimbálu kladiva, aby lépe bily přirychtoval a pera pod ně udělal, větrník též při čtvrtech spravil, na čepy dvě zdířky udělal, dáno mu 5 zl.
 
 - **1743 – na hřídeli krokového kola signovaná oprava Johan Höner Kraslice**
-    *(Johan Höner z Bechyně byl známý stavitel věžních hodin 18. století. )*
+    *(Johan Höner z Bechyně byl známý stavitel věžních hodin 18. století.)*
 
 - **1791 - na stroji signovaná oprava Wasmon 1791** (srovnej 1794)
 

@@ -76,7 +76,7 @@ Na obrázku vlevo je zkušební přípravek pro řízení pohybu trimovacího z�
 
 ### Měření periody
 
-Každý průchod kyvadla je měřen s přesností na mikrosekundy. Lze asi očekávat, že na senzor působí rušivé vlivy jak mechanické ( například vibrace ) nebo změna světelných podmínek. Používá se **klouzavý průměr z posledních 20 hodnot**, aby se omezil vliv náhodného šumu nebo chybného snímání. Hodnoty +- 20 procent od očekávané hodnoty jsou vyřazeny. Provedení senzoru je asi nejdůležitější oblastí omezení rušení.
+Každý průchod kyvadla je měřen s přesností na mikrosekundy. Lze asi očekávat, že na senzor působí rušivé vlivy jak mechanické (například vibrace) nebo změna světelných podmínek. Používá se **klouzavý průměr z posledních 20 hodnot**, aby se omezil vliv náhodného šumu nebo chybného snímání. Hodnoty +- 20 procent od očekávané hodnoty jsou vyřazeny. Provedení senzoru je asi nejdůležitější oblastí omezení rušení.
 
 ### Vliv „kulhání hodin”
 

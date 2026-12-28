@@ -92,7 +92,7 @@ popis: "Historie a poslání Českého spolku horologického, který vznikl ze s
 
 vznikl z původního občanského sdružení Virtuální muzeum hodin o.s., které bylo dne 9.1.2009 **zapsáno na MVČR**.
 Po změně OZ bylo převedeno na zapsaný spolek k datu 1.1.2014.
-Na členské schůzi 5.6.2015 byla mimo jiné schválena změna názvu, stanovy a nový výbor spolku. Usnesením Krajského soudu v Č.B. ze dne 12.2.2016 bylo rozhodnuto o zápisu změny do spolkového rejstříku. ( L4908/RD10/KSCB Fj 4845/2016/KSCB ) Zapsáno 5.3.2016.
+Na členské schůzi 5.6.2015 byla mimo jiné schválena změna názvu, stanovy a nový výbor spolku. Usnesením Krajského soudu v Č.B. ze dne 12.2.2016 bylo rozhodnuto o zápisu změny do spolkového rejstříku. (L4908/RD10/KSCB Fj 4845/2016/KSCB) Zapsáno 5.3.2016.
 
 ## Adresa spolku: nábřeží Otakara Ostrčila 273/6, Soběslav III, 392 01 Soběslav
 

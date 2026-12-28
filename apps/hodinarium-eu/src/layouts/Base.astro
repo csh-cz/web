@@ -575,6 +575,11 @@ const orgJsonLd = isHome ? {
         details.addEventListener('toggle', function () {
           summary.setAttribute('aria-label', details.open ? 'Zavřít menu' : 'Otevřít menu');
         });
+        document.addEventListener('keydown', function (e) {
+          if (e.key !== 'Escape' || !details.open) return;
+          details.open = false;
+          summary.focus();
+        });
       })();
 
       // ---- Helper: odvodit zdrojový MDX soubor z URL routy ----

@@ -84,7 +84,7 @@ Miniaturní nástěnné [kyvadlové](/slovnik/kyvadlo) hodiny byly vyrobeny ve z
 
 ![2 0](/img/fucik/2000.jpg)
 
-Hodiny jsou 13.5cm vysoké a 9 cm široké. Kyvadélko před číselníkem je dlouhé 11 cm. Pohon stroje je jedním závažím s protizávažím na provázku. Vyrobeny v roce **2000**. Jsou příkladem toho, co jde s běžným strojem kuchyňských hodin udělat.
+Hodiny jsou 13,5 cm vysoké a 9 cm široké. Kyvadélko před číselníkem je dlouhé 11 cm. Pohon stroje je jedním závažím s protizávažím na provázku. Vyrobeny v roce **2000**. Jsou příkladem toho, co jde s běžným strojem kuchyňských hodin udělat.
 
 ## Replika lucernových hodin
 

@@ -54,7 +54,7 @@ Klasické neprůhledné číselníky věžních hodin se osvětlují třemi způ
 
 Kromě již zmíněných průhledných nebo průsvitných číselníků na Big Ben či na Staroměstské radnici, ukážeme ještě štítové hodiny původně umístěné na hlavní budově Textilany Liberec.
 
-*(Textilní tovární impérium založil v Liberci Johann Liebieg. Všechny německé textilní firmy byly nejprve v roce 1945 konfiskovány a o rok později znárodněny. V letech 2003 až 2004 byl celý areál Textilany zbourán. )*
+*(Textilní tovární impérium založil v Liberci Johann Liebieg. Všechny německé textilní firmy byly nejprve v roce 1945 konfiskovány a o rok později znárodněny. V letech 2003 až 2004 byl celý areál Textilany zbourán.)*
 
 ![štítové hodiny Siemens-Halske (30. léta 20. století) z hlavní budovy Textilany v Liberci — průsvitný malovaný skleněný číselník, ručičky z hliníku, mosazi a litiny, prosvětleno systémem Siemens-Schuckert](/img/elektrika/svitici/textilana.jpg)
 
@@ -66,7 +66,7 @@ Kromě již zmíněných průhledných nebo průsvitných číselníků na Big B
 
 ![hodiny Textilana Liberec — detail držáků žárovek za skleněným číselníkem](/img/elektrika/svitici/textilana6.jpg)
 
-Zpět k hodinám. Jedná se o elektrické [podružné hodiny](/slovnik/podruzne-hodiny) **Siemens - Halske**, 30. léta 20. stol., malba a nástřik na skle, prosvětleno systémem Siemens - Schuckert. Na obrázcích je vidět číselník a ručičky ( hliník, mosaz, litina), detail číslic, podružný hodinový stroj a detail a držáky žárovek.
+Zpět k hodinám. Jedná se o elektrické [podružné hodiny](/slovnik/podruzne-hodiny) **Siemens - Halske**, 30. léta 20. stol., malba a nástřik na skle, prosvětleno systémem Siemens - Schuckert. Na obrázcích je vidět číselník a ručičky (hliník, mosaz, litina), detail číslic, podružný hodinový stroj a detail a držáky žárovek.
 
 **I** v domácnostech v nedávné době (cca 1890) sloužily svítící hodiny. Jako zdroj světla se používala svíčka. Na snímcích dole jsou **stolní**, **[kyvadlové](/slovnik/kyvadlo)** hodiny s otáčivým **průsvitným číselníkem** za pevnou ručičkou. Stroj v dolní části podstavce, hodinová hřídel protažena vzhůru a zakončena držákem kruhového skleněného číselníku. Výška je 22 cm, průměr skleněné koule asi 9,5 cm. Zajímavé je provedení [kyvadla](/slovnik/kyvadlo), které kývá kolmo ke stroji. Protože není minutová ručička, není ani střídné kolo.
 

@@ -16,7 +16,7 @@ tldr: 'Skeletová kinetická plastika v pražské restauraci U Špirků s elektr
 ---
 V historických částech měst jsou oblíbené hospůdky, které uspořádáním svého interiéru navozují starobylou, někdy až středověkou atmosféru. Atmosféru klidu. Atmosféru, ve které jako bychom vnímali ubíhající čas. Napomáhá tomu i materiál - dřevěný "starobylý" nábytek, ozdobně kovaná zábradlí a lustry. A hodiny.
 
-V pražské restauraci **U Špirků** (viz [web](http://www.u-spirku.cz/) restaurace ) je tento pocit ubíhajícího času ještě umocněn či zvýrazněn nezvyklou výzdobou. Dominantou interiéru jsou totiž velké netradiční hodiny. Také ony se tváří "starobyle". Vypadají jako skeletové věžní hodiny. I když ukazují čas, jsou vlastně spíše kinetickou plastikou. Ačkoliv, podle sdělení majitele, by prý po malých úpravách byly i schopny samostatného mechanického chodu. No, spíše pochybuji o pravdivosti této informace.
+V pražské restauraci **U Špirků** (viz [web](http://www.u-spirku.cz/) restaurace) je tento pocit ubíhajícího času ještě umocněn či zvýrazněn nezvyklou výzdobou. Dominantou interiéru jsou totiž velké netradiční hodiny. Také ony se tváří "starobyle". Vypadají jako skeletové věžní hodiny. I když ukazují čas, jsou vlastně spíše kinetickou plastikou. Ačkoliv, podle sdělení majitele, by prý po malých úpravách byly i schopny samostatného mechanického chodu. No, spíše pochybuji o pravdivosti této informace.
 
 ![Skeletové věžní hodiny v restauraci U Špirků — celkový pohled](/img/vezni/praha/uspirku1.JPG)
 

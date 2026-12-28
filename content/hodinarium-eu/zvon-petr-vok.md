@@ -17,7 +17,7 @@ Je říjen LP 2011 a odlévá se nový zvon pro soběslavskou věž. Neodlévá 
 
 ## Základních informace o novém zvonu
 
-Hmotnost 93 kg, spodní průměr 53cm, výška 55 cm.
+Hmotnost 93 kg, spodní průměr 53 cm, výška 55 cm.
 
 Zvon byl odléván do klasické hliněné formy vytvořené pomocí šablon pro vnitřní a vnější tvar zvonu. Výtvarná výzdoba pro model zvonu byla zhotovena z včelího vosku. Podobiznu pana Petra Voka ztvárnil akademický sochař Václav Hrůza. Zvon je odlit ze zvonařského bronzu při teplotě cca 1100 stupňů Celsia. Po odlití následovalo cizelovaní a výroba zvonového příslušenství obsahující kované srdce i dubový závěs s kováním.
 

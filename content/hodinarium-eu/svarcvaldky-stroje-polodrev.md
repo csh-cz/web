@@ -13,7 +13,7 @@ sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:50.136Z"
 tldr: 'Dva typické švarcvaldky doby polodřevěné — dřevěné náboje s železným trnem ložiska a mosaznými věnci, s ukázkou různých konstrukčních variant rámu a hřídelového uspořádání.'
 ---
-(polodřevěný stroj = náboje kol dřevěné s železným středem, ozubení mosaz )
+(polodřevěný stroj = náboje kol dřevěné s železným středem, ozubení mosaz)
 
 Jicí a [bicí stroj](/slovnik/bici-stroj) uloženy za sebou. Vyráběly se tak od roku 1820. Zobrazené stroje pravděpodobně budou cca o 20 let mladší. Povšimněte si, že oba stroje mají totožný hřídel řetězového a minutového kola. Později bylo obvyklejší ztotožnění hřídele řetězového a střídného kola. Převod na minutové kolo byl 1:1. 2:1 i 3:2. Tím se osa minutového a hodinového kola přemístila do středu stroje. Lze také poukázat na celomosazné závěrkové kolo. To trochu vybočuje z polodřevěné koncepce.
 

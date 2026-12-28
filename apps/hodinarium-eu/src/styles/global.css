@@ -1753,7 +1753,7 @@ a[href*="openstreetmap.org"]:hover::after {
     font-size: 11pt;
   }
   body::before { display: none; }
-  .site-header, .site-footer, .skip-link, details, .mobile-menu { display: none !important; }
+  .site-header, .site-footer, .skip-link, details, .mobile-menu, button.btn-primary, button.btn-secondary { display: none !important; }
   main { max-width: none; padding: 0; }
   h1, h2, h3, h4 { color: black !important; page-break-after: avoid; }
   h2::before { color: black !important; }

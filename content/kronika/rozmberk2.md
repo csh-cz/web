@@ -28,7 +28,7 @@ V Bechyni Petr Vok věnoval pozornost i věžním hodinám. Václav Březan zazn
 
 ## **Hodiny na bechyňském zámku**
 
-Mají 30.dne (před tim časem) dohotoveni a zdárně sliti dva cimbálové k hodinám na zámku Bechyni, kteréž dal pan Petr Vok na svůj náklad Brikcímu zvonaři Z Cimperku v Novém Městě pražském slíti: větší vážil 6 centnéřů 30 liber a druhý, menší, pro čtvrti 2 centéře 7 liber. Kladl sobě zvonař za libru 13 gr., a takž přišlo za toto dílo přes sto osmdesát kop míšeňských. (str.477). Jen pro srovnání – centnéř byla stará jednotka hmotnosti představující asi 61,65 kg (případně centnéř rakouský – vídeňský představuje 56 kg) a 1 libra česká představoval 0,51kg ( a libra vídeňská asi 0,56 kg). Kopa míšeňská představoval 60 míšeňských grošů (původně to bylo 30 pražských grošů).
+Mají 30.dne (před tim časem) dohotoveni a zdárně sliti dva cimbálové k hodinám na zámku Bechyni, kteréž dal pan Petr Vok na svůj náklad Brikcímu zvonaři Z Cimperku v Novém Městě pražském slíti: větší vážil 6 centnéřů 30 liber a druhý, menší, pro čtvrti 2 centéře 7 liber. Kladl sobě zvonař za libru 13 gr., a takž přišlo za toto dílo přes sto osmdesát kop míšeňských. (str.477). Jen pro srovnání – centnéř byla stará jednotka hmotnosti představující asi 61,65 kg (případně centnéř rakouský – vídeňský představuje 56 kg) a 1 libra česká představoval 0,51 kg (a libra vídeňská asi 0,56 kg). Kopa míšeňská představoval 60 míšeňských grošů (původně to bylo 30 pražských grošů).
 
 Jak již jsme uváděli, měl Petr Vok z Rožmberka ve svých sbírkách řadu hodin. Mezi údaji, které se vztahují k roku 1601 se u Václava Březana dočteme i toto:
 

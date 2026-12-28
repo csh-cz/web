@@ -19,11 +19,11 @@ V[![cimbýly zdola](/img/vez/cimbaly/cimbaly_vez_zdola.jpg)](/img/vez/cimbaly/f/
 
 Nalezli a vystavili jsme mnoho zbytků kování, závěsů a starých ložisek ze zvonů původně zavěšených ve zdejší věž. Některá kování jsem vystavili na maketu závěsu zvonů. Nalezli jsme i pozůstatky závěsu zvonu pořízeného pro sousední kostel sv. Víta. Na obrázku vpravo je deska s věnováním. Po kliknutí se zobrazí v restaurovaném stavu.![deska zvon 2](/img/vez/zvony/f/deska_zvon2.jpg)
 
-\*( Nápis na závěsu hlásá:
+\*(Nápis na závěsu hlásá:
 1650 - 1871 v kapli dvorce Reifsmanky u Prahy.
 1871 - 1912 uchován v dvorci Stanovském ve Slaném.
 1912 věnován kostelu sv. Víta v Soběslavi na paměť Karla a Marie
-svob. pánů Spens z Boodenů. + 1869 a + 1878. )\*
+svob. pánů Spens z Boodenů. + 1869 a + 1878.)\*
 
 ![litinovy zaves](/img/vez/zvony/f/litinovy_zaves.jpg)
 
@@ -37,4 +37,4 @@ Soubor fotografií zvonů od pana Stanislava Marušáka je nyní také vystaven 
 
 ## Nové zvony ve věži
 
-Unikátem našeho Věžního muzejíčka je, že kurátor zvonařské expozice je současně představitel [**zvonařství Votruba**](http://www.zvonarstvi-votruba.cz/). Můžeme se proto těšit na další nové zvony z jeho dílny. Rožmberský rok (400 let od smrti posledního Rožmberka Petr Voka ) přinese nejen nový **zvon Petr Vok** (průměr 53 cm, hmotnost cca 100 kg). Viset bude na horním trámovém roštu v jihovýchodním rohu zvonice, kde původně visel zvon rekvírovaný. Jakmile se tak stane, jistě rozšíříme i tuto stránku.
+Unikátem našeho Věžního muzejíčka je, že kurátor zvonařské expozice je současně představitel [**zvonařství Votruba**](http://www.zvonarstvi-votruba.cz/). Můžeme se proto těšit na další nové zvony z jeho dílny. Rožmberský rok (400 let od smrti posledního Rožmberka Petr Voka) přinese nejen nový **zvon Petr Vok** (průměr 53 cm, hmotnost cca 100 kg). Viset bude na horním trámovém roštu v jihovýchodním rohu zvonice, kde původně visel zvon rekvírovaný. Jakmile se tak stane, jistě rozšíříme i tuto stránku.

@@ -16,4 +16,4 @@ Dnes již není mnoho lidí, kteří umí číst staré a dnes již nepoužívan
 Sice máme naprogramované i vlastní muzejní čárokódové hodiny, ale jiní to dokázali lépe. Proto tyto čárokódky přebíráme ze serveru [www.clocklink.com](https://www.clocklink.com/)
 (Nevíme proč, ale hodiny asi neumí letní čas.)
 
-( Pro ty, kteří mají rozbitý scaner jsou tam i číslice. )
+(Pro ty, kteří mají rozbitý scaner jsou tam i číslice.)

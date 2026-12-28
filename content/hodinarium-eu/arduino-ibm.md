@@ -18,7 +18,7 @@ tldr: 'Konstrukce levné NTP synchronizované řídící jednotky pro třídrát
 
 Elektronika je stále výkonnější a levnější. I elektronické hodiny jsou stále přesnější, případně synchronizované dle DCF 77, GPS, sítě mobilních operátorů nebo z Internetu. Pomalu ztrácí význam řešit sítě jednotného času na bázi rozvodů polarizovaných či stejnosměrných [impulzů](/slovnik/impulsy). Přesto jsou místa, kde takové sítě jsou vhodné.
 
-Dnes se někdejší "fabrické hodiny" stále častěji stávají cílem sběratelů. Lze občas získat i [podružné hodiny](/slovnik/podruzne-hodiny) pro třídrátový rozvod systému IBM (INTERNATIONAL) původně řízené poměrně složitějšími elektromechanickými kyvadlovými hodinami. Hlavní hodiny IBM se však na trhu se starožitnostmi tak často neobjevují, proto jsou někdy "třídrátové" podružné hodiny připojovány na dvoudrátový rozvod, čímž ztratí schopnost částečného seřízení a jejich hlavní přednost je tak degradována. (Více na stránce [Třídrátový rozvod IBM](/konstrukce/tridratovy-rozvod-ibm). ) Na fotografii stroje jsou vidět přepínací vačky 59. minuty mezi dráty A a B.
+Dnes se někdejší "fabrické hodiny" stále častěji stávají cílem sběratelů. Lze občas získat i [podružné hodiny](/slovnik/podruzne-hodiny) pro třídrátový rozvod systému IBM (INTERNATIONAL) původně řízené poměrně složitějšími elektromechanickými kyvadlovými hodinami. Hlavní hodiny IBM se však na trhu se starožitnostmi tak často neobjevují, proto jsou někdy "třídrátové" podružné hodiny připojovány na dvoudrátový rozvod, čímž ztratí schopnost částečného seřízení a jejich hlavní přednost je tak degradována. (Více na stránce [Třídrátový rozvod IBM](/konstrukce/tridratovy-rozvod-ibm).) Na fotografii stroje jsou vidět přepínací vačky 59. minuty mezi dráty A a B.
 
 Přistoupili jsme k vývoji co nejlevnější varianty elektronických hlavních hodin na bázi ESP8266 i pro třídrátový rozvod hodin INTERNATIONAL. **[Řešení je odvozeno od NTP impulzeru pro polarizované pulzy.](/projekty/arduino)**
 
@@ -71,7 +71,7 @@ Hlášení stavu se lehce liší:
 - WAIT = Čekání, až aktuální čas dosáhne stavu linky. Používá se maximálně pro odchylku do 61 minut. (Při konci letního času se čeká.)
 - STOP = Linka je zastavena povelem. Slouží například ke změně topologie linky, ručnímu seřízení a pod.
 
-Červená RGB LED značí zastavení. V normálním stavu jednou za minutu krátce blikne. Rychlé blikání červené LED značí stav PANIKA, kdy není dosaženo počáteční připojení k internetu. (Stav PANIKA lze vyvolat stiskem tlačítka při zapnutí napájení. ) V tomto stavu je potřeba se připojit k wifi impulzeru a na IP adrewse 192.168.4.1. nastavit funkční připojení. Úspěšné připojení signalizuje malá modrá LEDka. Při ztrátě připojení během provozu, malá modrá LEDka zhasne, ale hodiny fungují dál.
+Červená RGB LED značí zastavení. V normálním stavu jednou za minutu krátce blikne. Rychlé blikání červené LED značí stav PANIKA, kdy není dosaženo počáteční připojení k internetu. (Stav PANIKA lze vyvolat stiskem tlačítka při zapnutí napájení.) V tomto stavu je potřeba se připojit k wifi impulzeru a na IP adrewse 192.168.4.1. nastavit funkční připojení. Úspěšné připojení signalizuje malá modrá LEDka. Při ztrátě připojení během provozu, malá modrá LEDka zhasne, ale hodiny fungují dál.
 
 Na této stránce býval externí monitor reálného provozu NTP impulzeru v Hodináriu. Pro snadnější identifikaci zobrazoval MAC i přidělenou IP adresu, ačkoliv tato IP adresa byla dostupná pouze v místní síti. Uvažoval pouze dvanáctihodinový číselník.
 
