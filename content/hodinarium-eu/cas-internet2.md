@@ -8,7 +8,7 @@ tags:
   - ntp-rizeno
   - kuriozita
 originalUrl: "https://hodinarium.eu/cas_internet2.htm"
-lastModified: "Wed, 26 Apr 2017 16:12:00 GMT"
+lastModified: "2026-12-27"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:08.659Z"
 tldr: 'Kompromisní architektura — server jednorázově odešle přesný NTP čas, prohlížeč pak animuje plynutí sekund vlastními zdroji; ukázky služeb thetimenow.com, presnycas.cz a time.gov.'

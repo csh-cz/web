@@ -4,7 +4,7 @@ author: "Petr Král"
 slug: timometer
 category: "projekty"
 originalUrl: "https://hodinarium.eu/Timometer.htm"
-lastModified: "Mon, 03 Nov 2025 17:07:00 GMT"
+lastModified: "2026-12-27"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:20.481Z"
 tags:

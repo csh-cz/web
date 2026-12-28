@@ -10,7 +10,7 @@ tags:
 ogImage: /img/flying/Ignatz_clock3.jpg
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: https://hodinarium.eu/flying_pendulum.htm
-lastModified: Wed, 26 Apr 2017 15:59:00 GMT
+lastModified: "2026-12-28"
 sourceCharset: windows-1250
 scrapedAt: 2026-04-27T17:37:02.874Z
 ---

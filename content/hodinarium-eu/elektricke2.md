@@ -7,7 +7,7 @@ tags:
   - elektricke
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/elektricke2.htm"
-lastModified: "Wed, 24 May 2017 08:25:00 GMT"
+lastModified: "2026-12-26"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:40.599Z"
 tldr: 'Mechanické stroje, kde elektromagnetický impulz dodává energii přímo do oscilátoru (kyvadla či setrvačky). Vyšší přesnost než klasický kotvový krok, ilustrovaná na hodinách ATO, Bulle, Elchron Polná a Pulsynetic.'

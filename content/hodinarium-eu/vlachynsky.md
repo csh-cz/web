@@ -9,7 +9,7 @@ tags:
   - kuriozita
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/vlachynsky.htm"
-lastModified: "Wed, 26 Apr 2017 16:24:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:53.030Z"
 tldr: 'Kinetická plastika z nerezu, mosazi a skla ve foyer brněnského hotelu s vodním krokovým ústrojím a kolmými lucernovými převody — návrh Atelieru 90 z roku 2001, realizace pasířství Matys.'

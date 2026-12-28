@@ -6,7 +6,7 @@ rok: 2013
 typ: tematicka-vystava
 misto: "Věžní muzejíčko Soběslav"
 originalUrl: "https://hodinarium.eu/faust.htm"
-lastModified: "Sun, 23 Apr 2017 15:21:00 GMT"
+lastModified: "2026-12-27"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:33.689Z"
 ---

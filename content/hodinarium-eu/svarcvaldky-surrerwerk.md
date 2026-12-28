@@ -8,7 +8,7 @@ tags:
   - 1800s
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/svarcvaldky_surrerwerk.htm"
-lastModified: "Wed, 09 Oct 2024 10:47:00 GMT"
+lastModified: "2026-12-27"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:50.796Z"
 tldr: 'Čtvrťový bicí stroj s kolíkovým kolem různé délky a posuvným palcem — alternativa k závěrkovému kolu, umožňující opakování bití. Italský původ, ve Schwarzwaldu doložen od počátku 19. století.'

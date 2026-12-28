@@ -14,7 +14,7 @@ tags:
 tldr: 'Jan Prokeš (1818–1890) vyrobil 1839–1890 přes 400 strojů, z nichž se desítky dochovaly. Charakteristický „podpis": Robertův klidový kotvový krok adoptovaný 1868 — v Čechách jeho prakticky výhradní uživatel.'
 manualEdit: true
 originalUrl: "https://hodinarium-eu.pages.dev/zajimavosti/sobotecka-dilna-prokesova-robertuv-krok"
-lastModified: "Sun, 17 May 2026 06:00:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "utf-8"
 scrapedAt: "2026-05-17T06:00:00.000Z"
 ---

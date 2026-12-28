@@ -9,7 +9,7 @@ tags:
   - diy
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/Arduino_IBM.htm"
-lastModified: "Sun, 05 Oct 2025 10:30:00 GMT"
+lastModified: "2026-12-27"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:10.187Z"
 tldr: 'Konstrukce levné NTP synchronizované řídící jednotky pro třídrátový rozvod podružných hodin systému IBM International — postavená na modulu ESP8266 s webovým rozhraním.'

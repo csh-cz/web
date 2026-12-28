@@ -9,7 +9,7 @@ tags:
   - elektricke
   - elektromagneticke
 originalUrl: "https://hodinarium.eu/jednotnycas.htm"
-lastModified: "Thu, 12 May 2022 22:56:00 GMT"
+lastModified: "2026-12-26"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:44.349Z"
 tldr: 'Klasifikace systémů synchronizace času — od mechanických rozvodů přes Steinheilův a Bainův elektrický rozvod, francouzský Brillie, anglický Pulsynetic a třídrátový IBM až po dnešní kódovou linku MOBALine.'

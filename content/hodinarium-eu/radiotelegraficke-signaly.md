@@ -5,7 +5,7 @@ slug: "radiotelegraficke-signaly"
 category: "projekty"
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/radiotelegraficke_signaly.htm"
-lastModified: "Mon, 04 Mar 2024 13:06:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:48.635Z"
 tldr: 'Distribuce přesného času bezdrátovou telegrafií od roku 1905 — krátké a dlouhé signály typu ONOGO, čtvrthodinové vysílání z pražské hvězdárny od 1947, metody odečtu setin sekundy podle Schneidera.'

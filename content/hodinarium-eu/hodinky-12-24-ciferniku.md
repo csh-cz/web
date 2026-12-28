@@ -7,7 +7,7 @@ tags:
   - popularizace
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/12_24.htm"
-lastModified: "Sat, 28 Nov 2020 21:01:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:17.360Z"
 tldr: 'Historický přehled celodenního dělení číselníku — od orlojů a věžních hodin přes Hampton Court, pásmové a polární náramkové hodinky, spínací domácí časovače až po pražský patent Hrbek a Wejrostek se dvěma souběžnými hodinovými ručkami.'

@@ -8,7 +8,7 @@ relatedKarty:
   - inv-A83-nocturnal
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/nocturnal.htm"
-lastModified: "Sun, 17 May 2020 08:27:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:17.951Z"
 tags:

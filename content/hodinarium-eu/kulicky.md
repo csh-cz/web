@@ -8,7 +8,7 @@ tags:
   - kuriozita
   - mechanicke
 originalUrl: "https://hodinarium.eu/kulicky.htm"
-lastModified: "Wed, 26 Apr 2017 15:59:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:02.221Z"
 tldr: 'Tři funkční role kuliček v hodinářské konstrukci — časový normál (Congrevova konstrukce z roku 1808 na základě Galileova poznatku), zdroj konstantního popudu do kyvadla i kuriózní indikátor.'

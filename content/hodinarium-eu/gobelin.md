@@ -9,7 +9,7 @@ tags:
   - kuriozita
 imageCredit: "Jindřiška Bumerlová"
 originalUrl: https://hodinarium.eu/gobelin.htm
-lastModified: Wed, 26 Apr 2017 14:07:00 GMT
+lastModified: "2026-12-27"
 sourceCharset: windows-1250
 scrapedAt: 2026-04-27T17:36:59.134Z
 ---

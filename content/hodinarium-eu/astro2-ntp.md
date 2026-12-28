@@ -10,7 +10,7 @@ author: Petr Král
 manualEdit: true
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: https://hodinarium.eu/astro2_NTP.htm
-lastModified: Sun, 05 Oct 2025 18:07:00 GMT
+lastModified: "2026-12-28"
 sourceCharset: windows-1250
 scrapedAt: 2026-04-27T17:37:20.757Z
 ---

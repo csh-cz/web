@@ -4,7 +4,7 @@ author: "Petr Král"
 slug: "vodni-minutky"
 category: "zajimavosti"
 originalUrl: "https://hodinarium.eu/vodni_minutky.htm"
-lastModified: "Wed, 26 Apr 2017 16:27:00 GMT"
+lastModified: "2026-12-27"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:54.545Z"
 tags:

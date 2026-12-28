@@ -6,7 +6,7 @@ category: "virtualni-muzeum"
 tags:
   - kuriozita
 originalUrl: "https://hodinarium.eu/betrisey.htm"
-lastModified: "Wed, 26 Apr 2017 13:59:00 GMT"
+lastModified: "2026-12-27"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:55.757Z"
 tldr: 'Krátký medailon švýcarského tvůrce unikátních časoměrných objektů — propadávajících kuličkových hodin, pneumatických mechanismů a jiných nestandardních konstrukcí na pomezí techniky a umění.'

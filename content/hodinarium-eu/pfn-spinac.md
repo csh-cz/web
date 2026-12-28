@@ -8,7 +8,7 @@ tags:
   - mechanicke
   - restaurovane
 originalUrl: "https://hodinarium.eu/PFN_spinac.htm"
-lastModified: null
+lastModified: "2026-12-27"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-12-27T12:00:00.000Z"
 manualEdit: true

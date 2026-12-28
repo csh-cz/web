@@ -7,7 +7,7 @@ author: ''
 tags:
   - kyvadlo
 originalUrl: https://hodinarium.eu/pilovky.htm
-lastModified: Wed, 26 Apr 2017 14:12:00 GMT
+lastModified: "2026-12-28"
 sourceCharset: windows-1250
 scrapedAt: 2026-04-27T17:37:01.254Z
 ---

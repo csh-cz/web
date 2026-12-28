@@ -5,7 +5,7 @@ slug: "svitici"
 category: "zajimavosti"
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/svitici.htm"
-lastModified: "Wed, 26 Apr 2017 14:10:00 GMT"
+lastModified: "2026-12-27"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:00.055Z"
 tldr: 'Přehled způsobů osvětlení hodin od plynového podsvícení číselníků pražského orloje a Big Benu přes vnitřní a vnější reflektory věžních hodin až po autohodiny, noční budíky a Art Deco lampy.'

@@ -6,7 +6,7 @@ year: null
 category: "zvony"
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/prehled_zvonu.htm"
-lastModified: "Sun, 23 Apr 2017 15:56:00 GMT"
+lastModified: "2026-12-26"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:38.852Z"
 relatedKarty:

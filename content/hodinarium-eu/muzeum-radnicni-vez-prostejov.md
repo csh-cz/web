@@ -3,7 +3,7 @@ title: Radniční věž s orlojem — Prostějov
 slug: muzeum-radnicni-vez-prostejov
 category: muzea
 originalUrl: https://hodinarium.eu/vezni_muzejicko_evropa.htm
-lastModified: null
+lastModified: "2026-12-28"
 sourceCharset: utf-8
 scrapedAt: "2026-04-29T17:00:00.000Z"
 manualEdit: true

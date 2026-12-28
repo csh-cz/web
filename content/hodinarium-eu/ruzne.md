@@ -4,7 +4,7 @@ author: "Petr Král"
 slug: "ruzne"
 category: "zajimavosti"
 originalUrl: "https://hodinarium.eu/ruzne.htm"
-lastModified: "Wed, 12 Feb 2025 10:53:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:04.597Z"
 tldr: 'Seznam vybraných odkazů na publikace o metrologii času a frekvence, historii měření a tematické časopisy — torzo z dřívější rozsáhlejší rozcestníkové stránky.'

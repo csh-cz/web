@@ -4,7 +4,7 @@ slug: "inv-A048-podlahove-hodiny-barokni"
 category: "sbirka"
 podsekce: "karta"
 originalUrl: "https://hodinarium-eu.pages.dev/sbirka/katalog"
-lastModified: null
+lastModified: "2026-12-27"
 sourceCharset: "utf-8"
 scrapedAt: "2026-04-30T04:12:37.525Z"
 manualEdit: true

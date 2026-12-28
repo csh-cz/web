@@ -8,7 +8,7 @@ tags:
   - slunecni
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/svetlonos.htm"
-lastModified: "Wed, 26 Apr 2017 16:22:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:16.426Z"
 tldr: 'Čtyřmetrová socha v Sezimově Ústí coby horizontální sluneční hodiny — diskuze o pravém slunečním čase, časové rovnici a korekcích vůči SEČ ve sporu o „správnost" údaje.'

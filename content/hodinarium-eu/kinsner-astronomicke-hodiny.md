@@ -14,7 +14,7 @@ tags:
   - cesko
 imageCredit: "David Knespl"
 originalUrl: https://www.digitalniknihovna.cz/nkp/uuid/uuid:b4e9a040-435d-11dd-b505-00145e5790ea
-lastModified: "2026-05-04T00:00:00Z"
+lastModified: "2026-12-26"
 sourceCharset: utf-8
 scrapedAt: "2026-05-04T00:00:00Z"
 tldr: Salonní mechanismus Edmunda Kinšnera z Chlumce nad Cidlinou (patent DRP 82 689, privilegium 5963/1895). Ukazuje polohu Slunce ve zvěrokruhu, fáze Měsíce a okamžiky východu/západu kalibrované pro zeměpisnou šířku.

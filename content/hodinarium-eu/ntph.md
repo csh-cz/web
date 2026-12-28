@@ -14,7 +14,7 @@ author: Petr Král
 manualEdit: true
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: https://hodinarium.eu/NTPH.htm
-lastModified: Wed, 01 Oct 2025 11:22:00 GMT
+lastModified: "2026-12-28"
 sourceCharset: windows-1250
 scrapedAt: 2026-04-27T17:37:23.264Z
 ---

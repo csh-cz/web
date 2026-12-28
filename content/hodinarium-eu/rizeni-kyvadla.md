@@ -9,7 +9,7 @@ tags:
   - elektricke
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/rizeni_kyvadla.htm"
-lastModified: "Mon, 26 May 2025 10:10:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:21.432Z"
 tldr: 'Experimentální regulátor s ESP8266 — IR čidlo měří periodu, RTC DS3231 kalibruje časovač, krokový motor 28BYJ-48 posunuje trimovací závaží podle odchylky. Web rozhraní přes WiFi.'

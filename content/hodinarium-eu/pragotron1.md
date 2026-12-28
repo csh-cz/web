@@ -4,7 +4,7 @@ author: "Petr Král"
 slug: "pragotron1"
 category: "virtualni-muzeum"
 originalUrl: "https://hodinarium.eu/pragotron1.htm"
-lastModified: "Wed, 26 Apr 2017 13:37:00 GMT"
+lastModified: "2026-12-27"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:44.695Z"
 relatedKarty:

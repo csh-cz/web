@@ -11,7 +11,7 @@ tags:
   - ntp-rizeno
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/synchronizace_hodin.htm"
-lastModified: "Sun, 26 Sep 2021 09:14:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:09.010Z"
 tldr: 'Historický průřez přesné synchronizace — od mechanického řízení Pražského orloje přes pneumatický Elektronom, polarizované impulzy Steinheila a Baina, OMA 50, DCF 77 a GPS až po dnešní NTP infrastrukturu.'

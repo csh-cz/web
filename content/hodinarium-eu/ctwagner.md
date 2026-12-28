@@ -9,7 +9,7 @@ tags:
   - wagner
   - 1900s
 originalUrl: "https://hodinarium.eu/ctwagner.htm"
-lastModified: "Wed, 26 Apr 2017 13:39:00 GMT"
+lastModified: "2026-12-27"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:45.712Z"
 tldr: 'Mateční hodiny C.T. Wagner s elektromagnetickým natahováním závaží jednou za minutu a samostatným signálovým strojem vysílajícím polarizované impulzy do sítě podružných hodin.'

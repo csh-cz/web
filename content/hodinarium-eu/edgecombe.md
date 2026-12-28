@@ -8,7 +8,7 @@ tags:
   - 1900s
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/edgecombe.htm"
-lastModified: "Sun, 10 Mar 2019 12:44:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:43.694Z"
 tldr: 'Krbové synchronní hodiny z roku 1931 s motorem 220V/50 Hz a převodovkou redukující 3 000 ot/min na minutovou otáčku. Zapouzdřený rotor a indikátor výpadku napájení patří k charakteristickým prvkům konstrukce.'

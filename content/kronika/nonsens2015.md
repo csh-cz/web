@@ -7,7 +7,7 @@ typ: tematicka-vystava
 misto: Hodinárium Děčín
 author: Petr Král
 originalUrl: https://hodinarium.eu/nonsens2015.htm
-lastModified: Wed, 09 Jun 2021 18:29:00 GMT
+lastModified: "2026-12-27"
 sourceCharset: windows-1250
 scrapedAt: 2026-04-27T17:36:10.133Z
 ---

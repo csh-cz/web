@@ -4,7 +4,7 @@ author: "Petr Král"
 slug: "zmizele"
 category: "virtualni-muzeum"
 originalUrl: "https://hodinarium.eu/zmizele.htm"
-lastModified: "Wed, 26 Apr 2017 16:14:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:11.445Z"
 tags:

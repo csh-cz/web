@@ -8,7 +8,7 @@ tags:
   - pneumaticke
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: https://hodinarium.eu/pneumatika.htm
-lastModified: Wed, 11 May 2022 09:48:00 GMT
+lastModified: "2026-12-28"
 sourceCharset: windows-1250
 scrapedAt: 2026-04-27T17:37:26.041Z
 ---

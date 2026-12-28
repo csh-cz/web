@@ -5,7 +5,7 @@ slug: "mazan"
 category: "zajimavosti"
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/mazan.htm"
-lastModified: "Fri, 29 Apr 2022 16:43:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:09.600Z"
 tags:

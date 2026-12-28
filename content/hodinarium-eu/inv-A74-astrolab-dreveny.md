@@ -4,7 +4,7 @@ slug: "inv-A74-astrolab-dreveny"
 category: "sbirka"
 podsekce: "karta"
 originalUrl: "https://hodinarium-eu.pages.dev/sbirka/katalog"
-lastModified: null
+lastModified: "2026-12-26"
 sourceCharset: "utf-8"
 scrapedAt: "2026-05-24T00:00:00.000Z"
 manualEdit: true

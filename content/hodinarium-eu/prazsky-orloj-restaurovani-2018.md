@@ -10,7 +10,7 @@ tags:
 tldr: 'Závěrečná zpráva Petra Skály z prosince 2018 — největší zásah od poválečného restaurování 1948. Hlavní stroj, podružné ukazovací stroje, paličkové stroje cimbálů, rozvod tahové síly. Vrchol dlouhé série oprav počínaje Hainzem–Daňkem–Holubem 1864–66.'
 manualEdit: true
 originalUrl: "https://hodinarium-eu.pages.dev/zajimavosti/prazsky-orloj-restaurovani-2018"
-lastModified: "Sat, 16 May 2026 23:30:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "utf-8"
 scrapedAt: "2026-05-16T23:30:00.000Z"
 ---

@@ -12,7 +12,7 @@ manualEdit: true
 originalUrl: "https://hodinarium-eu.pages.dev/zajimavosti/prazsky-orloj-ciferniky-2018"
 sourceCharset: "utf-8"
 scrapedAt: "2026-05-30T22:00:00.000Z"
-lastModified: "Fri, 30 May 2026 22:00:00 GMT"
+lastModified: "2026-12-26"
 ---
 
 Práce akademického sochaře **[Petra Skály](/hodinari/petr-skala)** z **13. března 2018** (*Hodinové ciferníky věže Staroměstské radnice*, rukopis) dokumentuje **boční hodinové ciferníky** na věži [Staroměstské radnice](https://cs.wikipedia.org/wiki/Starom%C4%9Bstsk%C3%A1_radnice) — ty se nacházejí **nad astronomickým ciferníkem Pražského orloje** a jsou součástí samostatného hodinového stroje (ne orloje). Tato studie navazuje na komplexní [restaurování stroje Pražského orloje 2017–2018](/zajimavosti/prazsky-orloj-restaurovani-2018) a doplňuje pohled na **vizibilní rozhraní mezi mechanikou a veřejností**.

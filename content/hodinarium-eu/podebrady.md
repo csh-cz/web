@@ -8,7 +8,7 @@ tags:
   - cesko
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/podebrady.htm"
-lastModified: "Wed, 26 Apr 2017 16:14:00 GMT"
+lastModified: "2026-12-27"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:11.773Z"
 tldr: 'Lázeňská dominanta od roku 1932 prošla v roce 2006 zásadní přestavbou — výměna stroje i grafické úpravy vyvolala kritickou diskusi o hranici mezi rekonstrukcí a náhradou památky.'

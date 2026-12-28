@@ -7,7 +7,7 @@ tags:
   - mechanicke
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/svarcvaldky_stroje.htm"
-lastModified: "Wed, 26 Apr 2017 16:31:00 GMT"
+lastModified: "2026-12-27"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:49.846Z"
 tldr: 'Vývoj černoleských mechanismů od celodřevěného soukolí přes polodřevěné po mosazné, s typickými konstrukčními variantami pohonu, ozubení a uspořádání jicí a bicí části rámu.'

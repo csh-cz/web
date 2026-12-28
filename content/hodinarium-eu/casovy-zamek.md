@@ -9,7 +9,7 @@ tags:
   - kuriozita
   - 1800s
 originalUrl: https://hodinarium.eu/casovy_zamek.htm
-lastModified: Sun, 23 Apr 2017 09:11:00 GMT
+lastModified: "2026-12-28"
 sourceCharset: windows-1250
 scrapedAt: 2026-04-27T17:36:30.563Z
 imageCredit: Archiv Petra Krále (hodinarium.eu)

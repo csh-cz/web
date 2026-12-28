@@ -7,7 +7,7 @@ typ: historie-spolku
 misto: "Soběslav"
 imageCredit: "Archiv ČSH (Český spolek horologický)"
 originalUrl: "https://hodinarium.eu/sobeslav3.htm"
-lastModified: "Sun, 23 Apr 2017 15:51:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:37.922Z"
 ---

@@ -6,7 +6,7 @@ category: "virtualni-muzeum"
 tags:
   - kuriozita
 originalUrl: "https://hodinarium.eu/TimHunkin.htm"
-lastModified: "Sun, 14 May 2017 09:44:00 GMT"
+lastModified: "2026-12-26"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:54.223Z"
 tldr: 'Vodní hodiny na molu v Southwoldu (1998) a další kuriózní instalace britského kineticismu „horological urologists" — figurální výzdoba doprovázená komickými efekty.'

@@ -6,7 +6,7 @@ rok: 2010
 typ: historie-spolku
 misto: "Soběslav"
 originalUrl: "https://hodinarium.eu/sobeslav2c.htm"
-lastModified: "Sun, 23 Apr 2017 15:51:00 GMT"
+lastModified: "2026-12-26"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:37.648Z"
 ---

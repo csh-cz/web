@@ -9,7 +9,7 @@ tags:
   - popularizace
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/casova_pasma.htm"
-lastModified: "Wed, 26 Apr 2017 16:02:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:05.222Z"
 tldr: 'Přehled hodin zobrazujících čas ve více pásmech současně — od náramkových automatů Louis Valon přes letištní instalace až po projekce mapy světa ze severního pólu s pohyblivým 24hodinovým číselníkem.'

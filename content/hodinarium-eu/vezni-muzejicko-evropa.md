@@ -9,7 +9,7 @@ tags:
   - cesko
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/vezni_muzejicko_evropa.htm"
-lastModified: "Fri, 22 Nov 2019 23:29:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:32.434Z"
 tldr: 'Přehled českých i evropských muzeí instalovaných do středověkých věží a kostelních prostor — od Jindřišské věže a prostějovské radnice po Gdaňsk, Mindelheim, Chemnitz a Aschau im Burgenland.'

@@ -8,7 +8,7 @@ tags:
   - elektricke
   - diy
 originalUrl: "https://hodinarium.eu/60Hz.php"
-lastModified: null
+lastModified: "2026-12-27"
 sourceCharset: "utf-8"
 scrapedAt: "2026-12-27T04:00:00.000Z"
 manualEdit: true

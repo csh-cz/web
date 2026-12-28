@@ -13,7 +13,7 @@ tags:
   - 1800s
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/lenzkirch.htm"
-lastModified: "Wed, 26 Apr 2017 13:54:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:51.819Z"
 relatedKarty:

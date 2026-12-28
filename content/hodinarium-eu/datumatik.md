@@ -10,7 +10,7 @@ tags:
   - 1900s
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/datumatik.htm"
-lastModified: "Wed, 26 Apr 2017 16:00:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:04.066Z"
 tldr: 'Pražská konstrukce věčného kalendáře Ing. Zdeňka Jiskry (patent 1937) — soustava pěti zubatých kotoučků a vačkové páky, vyráběno firmou Metalco a Hodinářským družstvem Praha do roku 1952.'

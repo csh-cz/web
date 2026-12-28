@@ -6,7 +6,7 @@ rok: 2013
 typ: sezona
 misto: "Věžní muzejíčko Soběslav"
 originalUrl: "https://hodinarium.eu/sezona2013.htm"
-lastModified: "Sun, 23 Apr 2017 14:18:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:33.121Z"
 ---

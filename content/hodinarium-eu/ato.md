@@ -9,7 +9,7 @@ tags:
   - 1900s
   - junghans
 originalUrl: "https://hodinarium.eu/ATO.htm"
-lastModified: "Wed, 26 Apr 2017 13:33:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:40.873Z"
 tldr: 'Princip elektromagnetického popudu kyvadla s pohyblivým magnetem a nehybnou cívkou — vynález Leona Hatota z roku 1923, masivně vyráběný i firmami Junghans, Hau či Haller & Benzing.'

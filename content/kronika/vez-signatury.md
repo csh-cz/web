@@ -6,7 +6,7 @@ rok: 2011
 typ: historie-spolku
 misto: "Soběslav"
 originalUrl: "https://hodinarium.eu/vez_signatury.htm"
-lastModified: "Sun, 23 Apr 2017 15:50:00 GMT"
+lastModified: "2026-12-27"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:37.090Z"
 ---

@@ -5,7 +5,7 @@ slug: "propeller-clock"
 category: "projekty"
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/propeller_clock.htm"
-lastModified: "Fri, 13 Apr 2018 15:44:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:46.948Z"
 tldr: 'Konstrukce s rotujícím LED ukazatelem, kde mikroprocesor synchronizuje záblesky polohou pohybu — od Blickova projektu z roku 1997 přes komerční stroboskopické varianty po patent US 6856303.'

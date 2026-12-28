@@ -5,7 +5,7 @@ slug: "slunecni-digi"
 category: "zajimavosti"
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/slunecni_digi.htm"
-lastModified: "Wed, 26 Apr 2017 16:23:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:17.056Z"
 tags:

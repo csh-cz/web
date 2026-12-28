@@ -6,7 +6,7 @@
     "thumbnail": null,
     "excerpt": "Trochu s povzdechem na první stránce tvrdíme, že dnes se čas měří více mobilem než hodinkami. Zdá se nám, že je to trochu škoda. Ovšem doba je dnes mobilní. Mobilů je snad víc než lidí. Proto i Virtuální muzeum hodin …",
     "year": null,
-    "lastModified": "2017-04-26T13:40:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 299,
     "tags": [
@@ -59,7 +59,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -89,7 +89,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -103,7 +103,7 @@
     "thumbnail": "/img/arduino/GPS_PPS.jpg",
     "excerpt": "Při zamyšlením nad tím, jak mohou být přesné hodiny na bázi Arduina jsem narazil na stránku, kde pan Paul Leskinen představuje svou konstrukci atomových hodin s Arduinem. To mě přivedlo k úvahám, jak to vlastně s přes…",
     "year": null,
-    "lastModified": "2024-12-29T22:31:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 2,
     "wordCount": 1009,
     "tags": [
@@ -165,7 +165,7 @@
     "thumbnail": "/img/astro2/meteo.jpg",
     "excerpt": "Základem těchto astronomicko-astrologických hodin je čínská stavebnice meteostanice podobná té na obrázku. Řídí jí modul ESP01S. který výsledky výpočtů zobrazuje na OLED displeji. Bohužel stavebnice nebyla softwarově …",
     "year": 2018,
-    "lastModified": "2025-10-05T18:07:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 2,
     "wordCount": 519,
     "tags": [
@@ -213,7 +213,7 @@
     "thumbnail": "/img/atomove/schema.gif",
     "excerpt": "Asi každý slyšel slovní spojení \"atomové hodiny. Málokdo už ví, jak vlastně fungují. Často se tak nesprávně označují hodiny které jsou jen dálkově atomovými hodinami řízené nebo synchronizované (vysílač DCF 77, GPS si…",
     "year": null,
-    "lastModified": "2025-02-09T10:19:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 5,
     "wordCount": 937,
     "tags": [
@@ -231,7 +231,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -301,7 +301,7 @@
     "thumbnail": null,
     "excerpt": "V hodinářském slovníku je „Big Ben\" jedním z nejčastěji nesprávně používaných termínů. Big Ben není věž, ani hodinový stroj — je to velký zvon (∅ 2,7 m, hmotnost 13,76 t), na který se vykazuje hodinové bití. Vlastní h…",
     "year": 1834,
-    "lastModified": "2026-05-17T05:30:00.000Z",
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 1829,
     "tags": [
@@ -323,7 +323,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -356,7 +356,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -371,7 +371,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -386,7 +386,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -401,7 +401,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -416,7 +416,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -431,7 +431,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -446,7 +446,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -461,7 +461,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -476,7 +476,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -491,7 +491,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -506,7 +506,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -521,7 +521,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -536,7 +536,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -551,7 +551,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -566,7 +566,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -581,7 +581,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -596,7 +596,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -610,7 +610,7 @@
     "thumbnail": null,
     "excerpt": "Vážení sběratelé, znáte ten pocit, že o nějakých hodinách jen čtete, studujete jejich internetovou podobu, v tomto případě dokonce výbornou animaci, a pak najednou přijde krabice a jsou tam. Skoro celé. C.T. Wagner ja…",
     "year": null,
-    "lastModified": "2017-04-26T13:39:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 339,
     "tags": [
@@ -627,7 +627,7 @@
     "thumbnail": "/img/vezni/litomysl/litomysl1907.jpg",
     "excerpt": "Den má 24 hodin, proto by se zdálo logické, že i číselníky hodin budou dělené na 24 částí. Nějak se však v minulosti stalo, že vyhrál orloj poloviční (půlorloj či půlový orloj či číselník německý). Vznikla tím určitá …",
     "year": 1907,
-    "lastModified": "2020-11-28T21:01:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 5,
     "wordCount": 1136,
     "tags": [
@@ -673,7 +673,7 @@
     "thumbnail": null,
     "excerpt": "O hodinách lze psát různě. Parafrázujeme-li známou větu ze hry \"Jak se chodí za holkama\", můžeme tvrdit, že o hodinách se píše dobře (když je čas) i špatně (když je nečas). Hodiny jsou zajímavé po technické i umělecké…",
     "year": null,
-    "lastModified": "2016-07-02T20:07:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 494,
     "tags": [
@@ -688,7 +688,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "vyrobce": "Pragotron",
@@ -718,7 +718,7 @@
     "thumbnail": "/img/vodni/reichental_1.jpg",
     "excerpt": "Vodní hodiny se objevily na scéně již v počátcích měření času v Egyptě a na Dálném východě. K velké dokonalosti je pak dovedli Řekové. Vodní hodiny poskytly možnost určení času i době či místě, kde Slunce nesvítí a ne…",
     "year": null,
-    "lastModified": "2017-04-26T16:25:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 1,
     "wordCount": 488,
     "tags": [
@@ -732,7 +732,7 @@
     "thumbnail": "/img/Mazan/mazan0.gif",
     "excerpt": "vizualizace celodenního AM/PM času s astronomickými prvky- úsporné zobrazení nejen pro děje v časové kompresi",
     "year": 2021,
-    "lastModified": "2022-04-29T16:43:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 3,
     "wordCount": 860,
     "tags": [
@@ -782,7 +782,7 @@
     "thumbnail": "/img/sbirka/A270-casovy-strojek-modelarsky.jpg",
     "excerpt": "Časový strojek používaný v leteckém modelářství. Po uplynutí nastaveného času se překlopí výškovky tak, aby letadlo přistálo.",
     "year": 2026,
-    "lastModified": null,
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 1,
     "wordCount": 52,
     "vyrobce": "PRIM",
@@ -799,7 +799,7 @@
     "thumbnail": "/img/sbirka/A268-casovy-strojek-trezorovy.jpg",
     "excerpt": "Starší provedení časového strojku do trezorového zámku, jaký rovněž ve vitríně 2 představuje exponát A92. Časový zámek po nastavenou dobu zabraňuje otevření trezoru.",
     "year": 2026,
-    "lastModified": null,
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 1,
     "wordCount": 107,
     "vyrobce": "Sargent & Greenleaf",
@@ -832,7 +832,7 @@
     "thumbnail": "/img/decin/casove_zamky/f/T_FOX_a_CO_LTD.jpg",
     "excerpt": "Hodiny, které nejsou primárně určeny pro zobrazování času se označují jako hodiny profesní. Zajímavou oblast tvoří i časové zámky. Moc se o nich nepíše, protože představují jeden z prvků zabezpečení trezorů. Úkolem ča…",
     "year": 1874,
-    "lastModified": "2017-04-23T09:11:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 2,
     "wordCount": 458,
     "tags": [
@@ -849,7 +849,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -896,7 +896,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -910,7 +910,7 @@
     "thumbnail": "/img/decimalky/225.jpg",
     "excerpt": "Od malička se učíme hodiny v soustavě 24-60-60 a připadá nám to normální, ačkoliv kopy či mandele dnes nepoužíváme a všude jinde počítáme většinou v soustavě desítkové. Tradice je holt tradice. Francouzi se v roce 179…",
     "year": 1793,
-    "lastModified": "2021-01-13T10:56:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 1,
     "wordCount": 900,
     "tags": [
@@ -927,7 +927,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -974,7 +974,7 @@
     "thumbnail": null,
     "excerpt": "Na číselnících hodin se již objevila čísla ve všech možných vyjádřeních. Známe římské digitálky, čárokódky, digitálky s překladem, hodiny bez ručiček, snad i hodiny s nožičkami a kdo ví co ještě.",
     "year": null,
-    "lastModified": "2017-04-26T16:10:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 204,
     "tags": [
@@ -1006,7 +1006,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -1020,7 +1020,7 @@
     "thumbnail": "/img/elektrika/kyvadlo/pripravek.jpg",
     "excerpt": "Přesná mechanická kyvadla jsou obvykle teplotně i barometricky kompenzována. Jednou z jiných cest může být (zejména u historických či věžních hodin) měření doby kyvu například infračerveným optickým snímačem a další z…",
     "year": 2000,
-    "lastModified": "2025-05-26T10:10:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 2,
     "wordCount": 950,
     "tags": [
@@ -1052,7 +1052,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -1066,7 +1066,7 @@
     "thumbnail": "/img/svarcvald/17stol5.jpg",
     "excerpt": "Asi nejstarší švarcvaldky, co se objevily v poslední době na portálu www.allegro.pl, jsou tyto nádherné \"klášterní\" hodiny údajně z roku cca 1650. I když se jedná pouze o neúplné hodiny, dražba začínala na ceně 10 000…",
     "year": 1650,
-    "lastModified": "2017-04-26T21:04:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 5,
     "wordCount": 468,
     "tags": [
@@ -1081,7 +1081,7 @@
     "thumbnail": "/img/svarcvald/18stol1.jpg",
     "excerpt": "Opět nádherné hodiny z aukce na www.aukro.cz, údajně z roku 1771. Prodejce sice začínal cenou 1.- Kč, ale očekává pětičíselnou částku. Bohužel jsme hodiny viděli jen na fotografiích, tak vyjdeme z popisu prodejce a př…",
     "year": 1771,
-    "lastModified": "2017-04-26T21:09:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 5,
     "wordCount": 258,
     "tags": [
@@ -1112,7 +1112,7 @@
     "thumbnail": null,
     "excerpt": "Virtuální muzeum má tu výhodu, že může některé své exponáty přímo virtuálně šířit. V této části najdete jednak programy našich \"klubáků\" a různé převzaté programy (pokud autoři takovéto šíření dovolují) a jednak rozli…",
     "year": 1925,
-    "lastModified": "2017-04-25T18:02:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 238
   },
@@ -1124,7 +1124,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "vyrobce": "Pragotron",
@@ -1174,7 +1174,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "vyrobce": "Pragotron",
@@ -1190,7 +1190,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "vyrobce": "Pragotron",
@@ -1206,7 +1206,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -1220,7 +1220,7 @@
     "thumbnail": "/img/elektrika/brevet.jpg",
     "excerpt": "Klasické mechanické hodiny poháněné závažím nebo pérem mohou být natahovány pomocí elektřiny. Je to nejméně násilné zapojení elektrického proudu do konstrukce hodin. Poprvé se asi objevilo jako natahování věžních hodi…",
     "year": 1930,
-    "lastModified": "2019-03-20T09:52:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 3,
     "wordCount": 870,
     "tags": [
@@ -1234,7 +1234,7 @@
     "thumbnail": null,
     "excerpt": "Elektrické hodiny ATO jsou nádhernou etapou vývoje elektrických hodin. Jsou nejen technicky zajímavé, ale lahodí i oku. Nejčastěji jsou hodiny ATO spojovány s firmou Junghans. Je to možná trochu jinak. Za zakladatele …",
     "year": 1923,
-    "lastModified": "2017-04-26T13:33:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 289,
     "tags": [
@@ -1317,7 +1317,7 @@
     "thumbnail": "/img/elektrika/bulle/magnet.jpg",
     "excerpt": "Jde o elektromagnetické hodiny s cívkou na kyvadle pohybující se kolem magnetu se složitě uspořádaným magnetickým polem.",
     "year": 1920,
-    "lastModified": "2020-02-09T16:02:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 4,
     "wordCount": 487,
     "tags": [
@@ -1334,7 +1334,7 @@
     "thumbnail": null,
     "excerpt": "Sedmi segmentový displej je nejúspornější způsob vyjádření číslic a několika znaků. Většinou se s nimi setkáváme v provedení LED nebo LCD. Mechanické provedení sedmi segmentového displeje ovládané elektromagnety má ně…",
     "year": 1998,
-    "lastModified": "2021-10-10T11:33:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 835,
     "tags": [
@@ -1383,7 +1383,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -1398,7 +1398,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -1413,7 +1413,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -1460,7 +1460,7 @@
     "thumbnail": "/img/elektrika/edgecombe/celek.jpg",
     "excerpt": "V expozici Hodinária jsou vystaveny funkční krbové hodiny, označené na číselníku Everest Edgecombe elektric synchroclock London. Jádrem hodinového stroje je válcové pouzdro, v němž je ukryt motorek 220V/50 Hz, mající …",
     "year": 1931,
-    "lastModified": "2019-03-10T12:44:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 4,
     "wordCount": 153,
     "tags": [
@@ -1475,7 +1475,7 @@
     "thumbnail": "/img/vezni/sestava_howard.jpg",
     "excerpt": "Je něco velmi uspokojivého, když se nevzhledný a zrezivělý kus stroje vrací zpět do života jako krásná kinetická socha. Mark Frank",
     "year": null,
-    "lastModified": "2019-11-22T23:29:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 11,
     "wordCount": 2183,
     "tags": [
@@ -1491,7 +1491,7 @@
     "thumbnail": "/img/flying/Ignatz_clock3.jpg",
     "excerpt": "Flying Pendulum Clock, také nazývané \"Ignatz clock\" byly poprvé vynalezené v roce 1883. Znovu se vyráběly v 50. letech minulého století. Malá kulička zavěšená na ramenu se při vodorovné půlotáčce ramene se na závěsu z…",
     "year": 1883,
-    "lastModified": "2017-04-26T15:59:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 1,
     "wordCount": 216,
     "tags": [
@@ -1506,7 +1506,7 @@
     "thumbnail": "/img/line_kyvadlo/kyvadlo_vahy.jpg",
     "excerpt": "Všechno, co kývá, je kyvadlo. Prakticky každý, kdo se zajímá o hodiny, zná vzoreček na výpočet doby kyvu $t = \\pi\\sqrt{l/g}$. Mnozí se na základě toho domnívají, že u kyvadla na hmotě nezáleží. Vzorec však platí pouze…",
     "year": null,
-    "lastModified": "2023-06-30T11:40:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 3,
     "wordCount": 1401,
     "tags": [
@@ -1537,7 +1537,7 @@
     "thumbnail": "/img/60hz/jefferson.jpg",
     "excerpt": "Stává se, že potřebujeme připojit americké hodiny se synchronním motorem, které vyžadují 110 V a frekvenci 60 Hz (jako například hodiny Jefferson clock na obrázku). Rozdílné napětí 230/115 V snadno vyřeší transformáto…",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 4,
     "wordCount": 1806,
     "tags": [
@@ -1570,7 +1570,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -1642,7 +1642,7 @@
     "thumbnail": "/img/arduino/NTP_W_E.jpg",
     "excerpt": "Samostatná stránka popisuje variantu pro třídrátový nepolarizovaný rozvod dle IBM.",
     "year": null,
-    "lastModified": "2026-03-16T16:42:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 6,
     "wordCount": 2323,
     "tags": [
@@ -1658,7 +1658,7 @@
     "thumbnail": "/img/decin/IBM/stroj.jpg",
     "excerpt": "Elektronika je stále výkonnější a levnější. I elektronické hodiny jsou stále přesnější, případně synchronizované dle DCF 77, GPS, sítě mobilních operátorů nebo z Internetu. Pomalu ztrácí význam řešit sítě jednotného č…",
     "year": null,
-    "lastModified": "2025-10-05T10:30:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 5,
     "wordCount": 1001,
     "tags": [
@@ -1685,7 +1685,7 @@
     "thumbnail": null,
     "excerpt": "Původní představa byla, udělat pro Hodinárium exponát, který by zobrazoval čas přenášený v televizním signálu. Myšlenka narazila na legislativní překážku. V ČR jsou rozhlasové a televizní poplatky upraveny zákonem č. …",
     "year": 2005,
-    "lastModified": "2025-05-28T11:54:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 963
   },
@@ -1696,7 +1696,7 @@
     "thumbnail": null,
     "excerpt": "Sbírky hodin vede mnoho subjektů. Některé podléhají evidenční povinnosti. Pro představu lze nahlédnout na stránky centrální evidence sbírek muzejní povahy (CES) Ministerstva kultury České republiky. CES je veřejnosti …",
     "year": 2000,
-    "lastModified": "2021-01-01T23:44:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 1299,
     "tags": [
@@ -1711,7 +1711,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -1726,7 +1726,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -1741,7 +1741,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -1756,7 +1756,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -1771,7 +1771,7 @@
     "thumbnail": "/img/vezni/041a-j-achrer.jpg",
     "excerpt": "Autorem hodin je hodinář a řezbář Josef Achrer (1927–1988). Hodiny byly zhotoveny v roce 1985 pro restauraci ČD v rámci rekonstrukce nádraží v pražských Holešovicích. V roce 2015 byly zakoupeny soukromým sběratelem a …",
     "year": 1985,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 1,
     "wordCount": 145,
     "vyrobce": "Josef Achrer",
@@ -1807,7 +1807,7 @@
     "thumbnail": "/img/budiky1/budik_schw1.jpg",
     "excerpt": "U hodin švarcvaldského typu se budicí mechanismus vyskytuje celkem často a to již od počátku jejich výroby. Společným znakem je malý číselníček umístěný ve středu okolo hodinového kola.",
     "year": null,
-    "lastModified": "2017-04-26T13:46:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 17,
     "wordCount": 242,
     "tags": [
@@ -1843,7 +1843,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -1894,7 +1894,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -1909,7 +1909,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -1938,7 +1938,7 @@
     "thumbnail": "/img/datumatic/foto_0001.jpg",
     "excerpt": "Na našem serveru dělíme časoměrné přístroje na hodiny, hodinky, minutky, sekundovky a dňovky - tedy hodiny s kalendářem. U hodinek nepřekvapí zobrazení data, někdy i dalších kalendářních údajů, avšak u větších hodin j…",
     "year": 1906,
-    "lastModified": "2017-04-26T16:00:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 4,
     "wordCount": 545,
     "tags": [
@@ -1956,7 +1956,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -1971,7 +1971,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -1986,7 +1986,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2016,7 +2016,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2031,7 +2031,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2046,7 +2046,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2061,7 +2061,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2076,7 +2076,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2144,7 +2144,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2179,7 +2179,7 @@
     "thumbnail": "/img/sbirka/A271-hodiny-k-fotokulometu.jpg",
     "excerpt": "Hodiny k fotokulometu se spustí při činnosti palubního kulometu, aby se na filmový pás zaznamenal čas a účinnost palby.",
     "year": 2026,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 1,
     "wordCount": 70,
     "tags": [
@@ -2212,7 +2212,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "vyrobce": "Kienzle",
@@ -2228,7 +2228,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2243,7 +2243,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2257,7 +2257,7 @@
     "thumbnail": "/img/3D/magneticke.jpg",
     "excerpt": "Hodiny jsou vyrobeny 3D tiskem ve dvou variantách a jsou ovládané elektronikou sestávající z modulu ESP8266 ESP-12F a motoru s řadičem 28BYJ48. Design hodin je převzat z hodin publikovaných na internetu, SW je vlastní…",
     "year": null,
-    "lastModified": "2025-10-01T11:22:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 4,
     "wordCount": 2265,
     "tags": [
@@ -2277,7 +2277,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2292,7 +2292,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2307,7 +2307,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2322,7 +2322,7 @@
     "thumbnail": "/img/sbirka/A266-hodiny-psane.jpg",
     "excerpt": "Pohledově atraktivní hodiny, které po stisknutí tlačítka napíšou aktuální čas na tabulku.",
     "year": 2026,
-    "lastModified": null,
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 1,
     "wordCount": 84,
     "tags": [
@@ -2339,7 +2339,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2354,7 +2354,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2368,7 +2368,7 @@
     "thumbnail": "/img/elektrika/elchron1.jpg",
     "excerpt": "Druhou skupinou mechanických elektrifikovaných hodin jsou hodiny s impulzem dodávaným do oscilátoru. Může se jednat o kyvadlové hodiny, například hodiny ATO nebo hodiny Bulle. Elektromagnetický popud může být dodáván …",
     "year": 1925,
-    "lastModified": "2017-05-24T08:25:00.000Z",
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 3,
     "wordCount": 448,
     "tags": [
@@ -2394,7 +2394,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2409,7 +2409,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2439,7 +2439,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2454,7 +2454,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2469,7 +2469,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2484,7 +2484,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2498,7 +2498,7 @@
     "thumbnail": "/img/decin/GPS_Sakul/f/GPS_Sakul1.jpg",
     "excerpt": "V roce 2020 jsme do Hodinária dostali prototyp hodin řízených signálem z družice. Jde o hodiny popsané na webu sakul.cz včetně podrobné dokumentace pro vlastní stavbu. Rozšířila se tak část expozice věnovaná systémům …",
     "year": 2015,
-    "lastModified": "2020-06-23T10:27:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 2,
     "wordCount": 680,
     "tags": [
@@ -2531,7 +2531,7 @@
     "thumbnail": "/img/vlachynsky1b.jpg",
     "excerpt": "Velmi zajímavé \"vodní hodiny\" se nacházejí ve foyer kongresové haly pětihvězdičkového hotelu Holiday Inn Brno. Hodiny vyrobilo pasířství Matys v roce 2001 podle návrhu ing. arch. Vlachynského a ing. arch. Foretníka - …",
     "year": 2001,
-    "lastModified": "2017-04-26T16:24:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 3,
     "wordCount": 199,
     "tags": [
@@ -2567,7 +2567,7 @@
     "thumbnail": "/img/congrevovy1.jpg",
     "excerpt": "Valící se kuličky se kupodovu používají v hodinářství poměrně hojně a to dokonce v několika funkcích.",
     "year": 1808,
-    "lastModified": "2017-04-26T15:59:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 1,
     "wordCount": 169,
     "tags": [
@@ -2583,7 +2583,7 @@
     "thumbnail": null,
     "excerpt": "Pozoruhodné jsou tyto vodní hodiny na molu Southwold. Označeny jsou Hunkin and Jackson horological urologists 1998. Hodiny mají bohatou figurální výzdobu a jejich chod je doprovázen mnoha efekty. Figury koupající se v…",
     "year": 1998,
-    "lastModified": "2017-05-14T09:44:00.000Z",
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 113,
     "tags": [
@@ -2598,7 +2598,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2613,7 +2613,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2628,7 +2628,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2643,7 +2643,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2675,7 +2675,7 @@
     "thumbnail": "/img/elektrika/NTP/NTPschema2.jpg",
     "excerpt": "Synchronizace hodin jednotného času se dělala nejčastěji vysíláním polarizovaných minutových impulzů po dvoudrátovém rozvodu od matečních hodin k hodinám podružným. Méně často se používaly impulzy půlminutové (Brillie…",
     "year": null,
-    "lastModified": "2023-03-20T10:16:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 7,
     "wordCount": 1663,
     "tags": [
@@ -2712,7 +2712,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2727,7 +2727,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "vyrobce": "Pragotron",
@@ -2742,7 +2742,7 @@
     "thumbnail": "/img/slunecni/heliomat.jpg",
     "excerpt": "V současné době je snaha vyrábět čím dál zelenější energii. Energii z větru, z biomasy (tedy také z větrů ???), ze slunečního svitu, z příboje, prostě z kdečeho. Trochu se při tom zapomíná na porovnání množství takto …",
     "year": 1963,
-    "lastModified": "2017-04-24T20:52:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 2,
     "wordCount": 446
   },
@@ -2753,7 +2753,7 @@
     "thumbnail": "/img/elektrika/junhhans/elektronom_patent.gif",
     "excerpt": "Potřebujeme, nebo si jen přejeme, hodiny, které jdou přesně a správně. K tomu vede několik cest. Buď je musíme stále přesnější vyrábět nebo je můžeme neustále dálkově řídit, či pravidelně automaticky seřizovat podle j…",
     "year": null,
-    "lastModified": "2021-09-26T09:14:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 7,
     "wordCount": 3390,
     "tags": [
@@ -2788,7 +2788,7 @@
     "thumbnail": null,
     "excerpt": "Potřebujeme, nebo si jen přejeme, mít hodiny, které jdou co nejpřesněji a hlavně správně, tedy v souladu s ostatními hodinami. K tomu vedou prakticky dvě cesty. Buď je musíme vyrábět přesnější, nebo je co nejčastěji o…",
     "year": 1839,
-    "lastModified": "2022-05-12T22:56:00.000Z",
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 698,
     "tags": [
@@ -2861,7 +2861,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2892,7 +2892,7 @@
     "thumbnail": "/img/elektrika/pfn-spinac/celni-strana.jpg",
     "excerpt": "Mechanický spínací přístroj německé výroby, pravděpodobně z první poloviny 20. století. Výrobce Paul Firchow Nachfolger (PFN), Berlín, později součást skupiny Landis & Gyr. Hodinový mechanismus ovládá elektrický rotač…",
     "year": 1898,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 4,
     "wordCount": 612,
     "tags": [
@@ -2941,7 +2941,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -2955,7 +2955,7 @@
     "thumbnail": "/img/elektrika/Kappa/Kappa1.jpg",
     "excerpt": "Kappa Orologi Industriali (případně Kappa Time Systems) byla italská firma specializovaná na výrobu přesných hodinových systémů jednotného času, zejména určených pro námořní a průmyslové použití. Po mnoho let byla zná…",
     "year": null,
-    "lastModified": "2025-12-08T20:44:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 4,
     "wordCount": 935,
     "tags": [
@@ -2972,7 +2972,7 @@
     "thumbnail": "/img/plastiky/zastaveny_cas_n.jpg",
     "excerpt": "Dříve, tak někdy v renezanci, byly každé hodiny osobité umělecké dílo. Průmyslová revoluce umožnila masovou tovární výrobu a umění se trochu vytratilo. Nástupem asijských výrobců to platí dvojnásobně. Je třeba trochu …",
     "year": null,
-    "lastModified": "2017-04-26T13:56:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 3,
     "wordCount": 250
   },
@@ -2983,7 +2983,7 @@
     "thumbnail": "/img/zajimavosti/kinsner-astronomicke-hodiny/fig-1-dial-design-i.png",
     "excerpt": "V devadesátých letech 19. století začal chlumecký hodinář Edmund Kinšner (1846–1913) vyrábět astronomické hodiny určené pro privátní obytné prostory — nástěnné nebo stojací, srovnatelné rozměrově s běžným nábytkem. Uk…",
     "year": 1895,
-    "lastModified": "2026-05-04T00:00:00.000Z",
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 3,
     "wordCount": 2349,
     "tags": [
@@ -3004,7 +3004,7 @@
     "thumbnail": null,
     "excerpt": "Komplex barokních budov bývalé jezuitské koleje v centru Prahy, dnes hlavní sídlo Národní knihovny. Pro horologa zajímavé hned ze dvou důvodů:",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 84,
     "tags": [
@@ -3041,7 +3041,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -3067,7 +3067,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -3082,7 +3082,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -3097,7 +3097,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -3162,7 +3162,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -3191,7 +3191,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -3206,7 +3206,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -3221,7 +3221,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -3246,7 +3246,7 @@
     "thumbnail": "/img/ujete/podebrady2.jpg",
     "excerpt": "Květinové hodiny v parku lázní v Poděbradech jistě patřily mezi hodiny, které by měl znát každý. Náležely ke koloritu města. Od roku 1932 byly námětem mnoha pohlednic. Za dobu své existence se až do roku 2006 příliš n…",
     "year": 1932,
-    "lastModified": "2017-04-26T16:14:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 4,
     "wordCount": 323,
     "tags": [
@@ -3373,7 +3373,7 @@
     "thumbnail": "/img/elektrika/eureka/eureka1.jpg",
     "excerpt": "Tento zajímavý typ hodin sestrojil Timothy Bernard Powers v New Yorku na počátku 20. století. Hodiny poté vyráběla firma Eureka Clock Company v Londýně.",
     "year": null,
-    "lastModified": "2018-03-17T18:41:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 1,
     "wordCount": 104,
     "tags": [
@@ -3389,7 +3389,7 @@
     "thumbnail": "/img/svarcvald/lenzkirch/lodicka.jpg",
     "excerpt": "Hodiny ze Schawrzwaldu, to nejsou jen lidové hodiny s řetízky a závažími. Již v předminulém století se zde továrně vyráběly hodiny pérové i závažové, hodiny závěsné, volně stojící i stolní či krbové.",
     "year": 1810,
-    "lastModified": "2017-04-26T13:54:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 5,
     "wordCount": 452,
     "tags": [
@@ -3409,7 +3409,7 @@
     "thumbnail": "/img/fotokulomet/cifernik.jpg",
     "excerpt": "Mezi nejnovější přírůstky sbírky Hodinária patří zapůjčený neobvyklý přístroj z období studené války – „pulsoměr“ používaný ve fotokulometu S-13 proudového stíhacího letounu MiG-15 a dalších letadel. Ve sbírce má inve…",
     "year": 1957,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 3,
     "wordCount": 1585,
     "tags": [
@@ -3445,7 +3445,7 @@
     "thumbnail": null,
     "excerpt": "Linkový rozváděč EHU 260 rozšiřuje kapacitu hodinové ústředny EHU 0660, kterým se zvýší počet řízených linek o dalších 16.",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 64,
     "tags": [
@@ -3461,7 +3461,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "vyrobce": "Pragotron",
@@ -3477,7 +3477,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "vyrobce": "Pragotron",
@@ -3492,7 +3492,7 @@
     "thumbnail": "/img/zajimavosti/litinove-vezni-hodiny/fig1-krivoklat-bozek.jpg",
     "excerpt": "V první třetině 19. století vzniklo v českých zemích něco mimořádného i z evropského pohledu — sériová výroba kompletně litinových věžních hodin. Místo konvenční konstrukce z kovaného železa a bronzu se z litiny odlév…",
     "year": 1648,
-    "lastModified": "2026-05-04T00:00:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 1,
     "wordCount": 1381,
     "tags": [
@@ -3512,7 +3512,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "vyrobce": "Kappa",
@@ -3599,7 +3599,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "vyrobce": "Siemens",
@@ -3633,7 +3633,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -3768,7 +3768,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -3783,7 +3783,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "vyrobce": "Elekon",
@@ -3799,7 +3799,7 @@
     "thumbnail": "/img/sbirka/A269-mluvici-budik.jpg",
     "excerpt": "Digitální budík, který po stisknutí tlačítka oznámí německy zobrazený čas.",
     "year": 2026,
-    "lastModified": null,
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 1,
     "wordCount": 46,
     "tags": [
@@ -3834,7 +3834,7 @@
     "thumbnail": null,
     "excerpt": "Replika středověkého astrolábu, kterou vyrobila firma Kavalír cz.",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 155,
     "vyrobce": "Kavalír",
@@ -3971,7 +3971,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -3986,7 +3986,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -4001,7 +4001,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -4032,7 +4032,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -4047,7 +4047,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -4062,7 +4062,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -4077,7 +4077,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -4092,7 +4092,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -4107,7 +4107,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "vyrobce": "Laplace",
@@ -4123,7 +4123,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "vyrobce": "Laplace",
@@ -4139,7 +4139,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -4154,7 +4154,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "vyrobce": "Schauer",
@@ -4169,7 +4169,7 @@
     "thumbnail": "/img/nocturnal/princip_mereni.jpg",
     "excerpt": "Ve dne k určení času slouží sluneční hodiny. V noci bylo možné k určení času využít postavení hvězd. Noční hodiny ovšem neukazují sami. Bylo třeba nějakým přístrojem postavení hvězd změřit. I když byl noční chod hvězd…",
     "year": null,
-    "lastModified": "2020-05-17T08:27:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 2,
     "wordCount": 678,
     "tags": [
@@ -4185,7 +4185,7 @@
     "thumbnail": null,
     "excerpt": "Lepenkový demonstrační model nokturnálu — přístroje k určení nočního času podle natočení referenční hvězdy vůči Polárce. Slouží k názorné ukázce principu, který podrobně popisuje článek Nocturnal. Spolek vlastní i dob…",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 33,
     "tags": [
@@ -4217,7 +4217,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -4268,7 +4268,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -4283,7 +4283,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -4316,7 +4316,7 @@
     "thumbnail": "/img/vezni/Jablonec/ZSSumVezP.gif",
     "excerpt": "Nerad pokračuji v seriálu o zmizelých hodinách. Život to tak ale chce. Narazil jsem na web hodináře z Jablonce nad Nisou, pana Miloše Zikmunda, a přečetl si kauzu opravy hodin na ZŠ Šumava. S jeho dovolením ji zde pře…",
     "year": 2004,
-    "lastModified": "2017-04-26T16:21:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 2,
     "wordCount": 512,
     "tags": [
@@ -4331,7 +4331,7 @@
     "thumbnail": null,
     "excerpt": "Sbírka externích odkazů na téma vodních hodin. Bohužel odkazy rychle stárnou — najdete-li lepší, dejte vědět.",
     "year": null,
-    "lastModified": "2017-04-26T16:28:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 84,
     "tags": [
@@ -4446,7 +4446,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -4460,7 +4460,7 @@
     "thumbnail": null,
     "excerpt": "Kuriózní hodiny mají být nejen technicky zajímavé a tajemné, ale i krásné. A právě takové jsou hodiny které tvoří Marcel Betrisey ze Sion ve Švýcarsku.",
     "year": null,
-    "lastModified": "2017-04-26T13:59:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 64,
     "tags": [
@@ -4474,7 +4474,7 @@
     "thumbnail": "/img/mystery/clockincline1.jpg",
     "excerpt": "Na této stránce vyjadřujeme obdiv k nápadům pana Rick Stanley.",
     "year": null,
-    "lastModified": "2017-04-26T13:59:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 1,
     "wordCount": 138
   },
@@ -4578,7 +4578,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "vyrobce": "Elektročas",
@@ -4605,7 +4605,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -4619,7 +4619,7 @@
     "thumbnail": "/img/elektrika/svetovy_cas1.jpg",
     "excerpt": "Mezi kuriózní hodiny můžeme zařadit i hodiny ukazující více časů. Na úvodním obrázku jsou hodiny „SVĚTOVÝ ČAS” od firmy Spel. Jedná se o analogové hodiny v kombinaci s digitálním datumem. Hodiny ukazují místní čas a č…",
     "year": null,
-    "lastModified": "2017-04-26T16:02:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 10,
     "wordCount": 666,
     "tags": [
@@ -4668,7 +4668,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "vyrobce": "Perconta",
@@ -4683,7 +4683,7 @@
     "thumbnail": "/img/pichacky/fronta2.jpg",
     "excerpt": "Ještě nedávno většina zaměstnanců začínala svou pracovní směnu \"odpíchnutím\" příchodu. Na snímku fronty zaměstnanců před píchačkami IBM v USA. Elektronické kontrolní hodiny či různé čipy se používají dodnes. Obvykle m…",
     "year": 1888,
-    "lastModified": "2018-07-18T09:10:00.000Z",
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 9,
     "wordCount": 1325,
     "tags": [
@@ -4699,7 +4699,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -4714,7 +4714,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -4745,7 +4745,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -4760,7 +4760,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -4832,7 +4832,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -4862,7 +4862,7 @@
     "thumbnail": "/img/pilovky/f/foto_0001.jpg",
     "excerpt": "Stroj používá fyzikální kyvadlo, které má protizávaží nahoře. Tím dochází k rozdílu mezi hmotou, který ovlivňuje setrvačnost kyvadla a mezi hmotou na kterou působí v těžišti gravitační síla. Díky tomuto provedení je j…",
     "year": null,
-    "lastModified": "2017-04-26T14:12:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 7,
     "wordCount": 708,
     "tags": [
@@ -4876,7 +4876,7 @@
     "thumbnail": "/img/Paris_pneumatika/poulicni.jpg",
     "excerpt": "Podle článku Orologi\\pubblici\\pneumatici\\a\\Parigi, který napsala MARISA ADDOMINE, zkrácenou verzi zpracoval Petr Král.",
     "year": 1877,
-    "lastModified": "2024-03-04T10:56:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 3,
     "wordCount": 1395,
     "tags": [
@@ -4891,7 +4891,7 @@
     "thumbnail": "/img/podebrady/trpaslik_puvodni_b.jpg",
     "excerpt": "Co by to bylo za veřejné hodiny bez odbíjení času. Věžní hodiny odbíjejí na zvony, protože zvony k věžím patří. Odbíjení někdy dokonce provádějí figurky, například vojáci ve zbroji, nazývané jacquemarty.",
     "year": 2007,
-    "lastModified": "2017-04-26T16:17:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 3,
     "wordCount": 568,
     "tags": [
@@ -4925,7 +4925,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -4940,7 +4940,7 @@
     "thumbnail": "/img/sbirka/A048-podlahove-barokni.jpg",
     "excerpt": "Barokní kovaný stroj vestavěný do pozdější skříně. Ve vrcholu číselníku je Boží oko, které se pohybuje spolu s kyvadlem. Stroj je poháněn závažím zavěšeným na řetízku a je pouze chodový (bez bicího stroje).",
     "year": 2026,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 1,
     "wordCount": 83,
     "tags": [
@@ -4998,7 +4998,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "vyrobce": "Bürk",
@@ -5111,7 +5111,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -5184,7 +5184,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "vyrobce": "Pragotron",
@@ -5200,7 +5200,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -5252,7 +5252,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -5267,7 +5267,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -5339,7 +5339,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -5354,7 +5354,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -5382,7 +5382,7 @@
     "thumbnail": "/img/PRS10/PRS10stage3LG.jpg",
     "excerpt": "Pro Hodinárium v Děčíně stavíme jako exponát polofunkční model atomových hodin. Základem exponátu bude starší rubidiový oscilátor PRS10, který poskytuje výstupní frekvenci 10 MHz s teoretickou přesností 10⁻¹¹. Této př…",
     "year": null,
-    "lastModified": "2025-04-29T11:00:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 2,
     "wordCount": 746,
     "tags": [
@@ -5400,7 +5400,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -5415,7 +5415,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -5430,7 +5430,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -5444,7 +5444,7 @@
     "thumbnail": "/img/ujete/sikma_plocha_1.jpg",
     "excerpt": "O hodinách jsme četli spoustu knížek. Ještě víc jsme jich nečetli. Víte-li o nějaké pěkné, napište.",
     "year": null,
-    "lastModified": "2024-01-15T14:23:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 1,
     "wordCount": 668
   },
@@ -5488,7 +5488,7 @@
     "thumbnail": "/img/pragotron/C%2030.jpg",
     "excerpt": "Popis některých historických podružných hodin firmy PRAGOTRON od jednoho ze sběratelských nadšenců. Následující část sepsal pan Michal Klíč . Dokazuje tak, že i podružné hodiny se dají sbírat.",
     "year": 1988,
-    "lastModified": "2017-04-26T13:37:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 6,
     "wordCount": 1554
   },
@@ -5499,7 +5499,7 @@
     "thumbnail": null,
     "excerpt": "Práce akademického sochaře Petra Skály z 13. března 2018 (Hodinové ciferníky věže Staroměstské radnice, rukopis) dokumentuje boční hodinové ciferníky na věži Staroměstské radnice — ty se nacházejí nad astronomickým ci…",
     "year": 1657,
-    "lastModified": "2026-05-30T22:00:00.000Z",
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 1520,
     "tags": [
@@ -5515,7 +5515,7 @@
     "thumbnail": null,
     "excerpt": "Závěrečná zpráva akademického sochaře Petra Skály z prosince 2018 dokumentuje vrcholný restaurátorský zásah na Pražském staroměstském orloji v 21. století. Skála je restaurátor pověřený správou orloje s povolením Mini…",
     "year": 1410,
-    "lastModified": "2026-05-16T23:30:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 1419,
     "tags": [
@@ -5547,7 +5547,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -5591,7 +5591,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -5621,7 +5621,7 @@
     "thumbnail": "/img/radiosignaly/3min.jpg",
     "excerpt": "Ještě ve dvacátých letech minulého století musel každý, kdo potřeboval přesný čas a neměl spojení s některou hvězdárnou, měřit si jej sám. Na hvězdárnách pak bylo měření času jedním ze základních úkolů. To se s přícho…",
     "year": 1905,
-    "lastModified": "2024-03-04T13:06:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 1,
     "wordCount": 425
   },
@@ -5632,7 +5632,7 @@
     "thumbnail": null,
     "excerpt": "Secesní věž radnice v Prostějově prošla v letech 2011 razantní přestavbou financovanou z Regionálního operačního programu Střední Morava (cca 6 mil. Kč). Cílem bylo zpřístupnit věž, posílit cestovní ruch a prezentovat…",
     "year": 2011,
-    "lastModified": null,
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 80,
     "tags": [
@@ -5653,7 +5653,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -5668,7 +5668,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -5705,7 +5705,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "vyrobce": "Pragotron",
@@ -5738,7 +5738,7 @@
     "thumbnail": "/img/PRS10/PRS10stage2LG.jpg",
     "excerpt": "výtah ze stránek výrobce (přeloženo strojově, trochu problematicky)",
     "year": null,
-    "lastModified": "2025-04-03T16:47:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 5,
     "wordCount": 1386
   },
@@ -5749,7 +5749,7 @@
     "thumbnail": null,
     "excerpt": "Tato stránka odkazů byla aktualizována 12.2.2025. Bohužel velká většina dříve zde uvedených odkazů již nefungovala. Ze stránky zbylo jen torzo.",
     "year": 2004,
-    "lastModified": "2025-02-12T10:53:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 72
   },
@@ -5761,7 +5761,7 @@
     "thumbnail": "/img/sbirka/A267-rychlomer-hasler.jpg",
     "excerpt": "Mechanický rychloměr (tachometr) Hasler se používal na různých motorových jednotkách a lokomotivách, například řad 810 a 729.",
     "year": 2026,
-    "lastModified": null,
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 2,
     "wordCount": 173,
     "vyrobce": "Hasler / Sécheron",
@@ -5778,7 +5778,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -5793,7 +5793,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "vyrobce": "Gema",
@@ -5809,7 +5809,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -5823,7 +5823,7 @@
     "thumbnail": "/img/digitalky_naramkove1_i.jpg",
     "excerpt": "Digitálky se sedmisegmentovým LCD ukazatelem zná každý. I na digitrony si mnozí vzpomenou. V nádražních halách dodnes někde fungují elektromechanické digitálky ukazující čas překlápěním lístků z číslicemi. Z ukazatele…",
     "year": null,
-    "lastModified": "2021-11-01T09:15:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 2,
     "wordCount": 151
   },
@@ -5834,7 +5834,7 @@
     "thumbnail": "/img/orloje/venecia/digitalky1.jpg",
     "excerpt": "Prosakují zprávy, že se uvažuje o vyřazení římských číslic ze školních osnov. Protože s tímto trendem nesouhlasíme, navrhli jsme římské digitálky nejprve jako script pro tento web (viz níže), následně pak jako exponát…",
     "year": 1550,
-    "lastModified": "2022-04-04T09:25:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 1,
     "wordCount": 755
   },
@@ -5861,7 +5861,7 @@
     "thumbnail": null,
     "excerpt": "Díky laskavosti autora uvádíme celý článek ze serveru ANTIKA.avonet.cz Případný zájemce na něm najde přes třista článků o antice. Doporučujeme.",
     "year": null,
-    "lastModified": "2018-06-11T08:48:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 1200,
     "tags": [
@@ -5878,7 +5878,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -5892,7 +5892,7 @@
     "thumbnail": null,
     "excerpt": "Sedmisegmentový display byl navržen z cílem minimalizovat počet prvků nutných pro zobrazení všech číslic. Celkem se to podařilo a z měřicí a výpočetní techniky se rozšířila kultura lidu sedmisegmentových displejů do c…",
     "year": null,
-    "lastModified": "2017-04-26T16:08:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 117
   },
@@ -5904,7 +5904,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -5919,7 +5919,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -5934,7 +5934,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "vyrobce": "Pragotron",
@@ -5950,7 +5950,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -5997,7 +5997,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6029,7 +6029,7 @@
     "thumbnail": "/img/slunecni/slunecni_profilas1.jpg",
     "excerpt": "Za sluneční hodiny lze považovat různé konstrukce. Například elektronické hodiny napájené fotovoltaickým článkem. I ty jde také považovat za hraniční typ slunečních hodin. Ze stejné oblasti pochází i „sledovač Slunce“…",
     "year": null,
-    "lastModified": "2017-04-26T16:23:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 2,
     "wordCount": 863,
     "tags": [
@@ -6043,7 +6043,7 @@
     "thumbnail": "/img/slunecni/diptych1a.jpg",
     "excerpt": "Sluneční hodiny patří k nejstarším měřičům času. Tato stránka shromažďuje odkazy na české i zahraniční zdroje o slunečních hodinách a uzavírá ji funkční ukázka slunečních hodin pražského Klementina od Vlasty Fillera.",
     "year": null,
-    "lastModified": "2016-07-02T20:07:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 2,
     "wordCount": 187,
     "tags": [
@@ -6058,7 +6058,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6089,7 +6089,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6104,7 +6104,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6184,7 +6184,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6199,7 +6199,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6214,7 +6214,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6277,7 +6277,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6323,7 +6323,7 @@
     "thumbnail": null,
     "excerpt": "Díky laskavosti pana Vlasty Fillera, autora webu vlastafiller.wz.cz, můžeme zde ukázat sluneční hodiny z jižní stěny Hospodářského dvora pražského Klementina. Program byl s laskavým souhlasem autora přepsán do moderní…",
     "year": null,
-    "lastModified": "2023-03-06T12:18:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 80,
     "tags": [
@@ -6337,7 +6337,7 @@
     "thumbnail": null,
     "excerpt": "V dějinách českého hodinařství 19. století stojí Sobotka — drobné město v Českém ráji s asi 2 000 obyvateli — překvapivě vysoko. Vděčí za to jednomu člověku a jednomu hodinovému kroku: hodinářskému mistru Janu Prokešo…",
     "year": 1818,
-    "lastModified": "2026-05-17T06:00:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 1861,
     "tags": [
@@ -6390,7 +6390,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6405,7 +6405,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6420,7 +6420,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6434,7 +6434,7 @@
     "thumbnail": "/img/vezni/tabor/foto0189x.jpg",
     "excerpt": "Každé staré hodiny s 24 hodinovým číselníkem se někdy nazývaly orloje.",
     "year": 1512,
-    "lastModified": "2022-09-24T12:20:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 3,
     "wordCount": 761,
     "tags": [
@@ -6450,7 +6450,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6465,7 +6465,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6480,7 +6480,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6511,7 +6511,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6526,7 +6526,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6541,7 +6541,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6556,7 +6556,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6571,7 +6571,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6606,7 +6606,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6621,7 +6621,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6636,7 +6636,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6666,7 +6666,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6681,7 +6681,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6696,7 +6696,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6728,7 +6728,7 @@
     "thumbnail": "/img/slunecni/svetlonos.jpg",
     "excerpt": "Sluneční hodiny symbolizují sepětí člověka s přírodou. Proto jsem rád, že například i v Sezimově Ústí byla postavena nová čtyřmetrová socha Strážce času - artefakt s funkcí slunečních hodin. (Web autora zde). Podrobně…",
     "year": 2007,
-    "lastModified": "2017-04-26T16:22:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 3,
     "wordCount": 648,
     "tags": [
@@ -6796,7 +6796,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "vyrobce": "Hainz",
@@ -6812,7 +6812,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6827,7 +6827,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6842,7 +6842,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6857,7 +6857,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6871,7 +6871,7 @@
     "thumbnail": "/img/svarcvald/surrerwerk1.jpg",
     "excerpt": "U většiny strojů švarcvaldích je vidět celkem jednotná koncepce. Většinou to jsou dřevěné závažové jednodenní hodiny s černoleským krokem a bicím strojem se závěrkovým kolem. Byly však i výjimky. Stroj s jiným typem b…",
     "year": 1800,
-    "lastModified": "2024-10-09T10:47:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 8,
     "wordCount": 587,
     "tags": [
@@ -6886,7 +6886,7 @@
     "thumbnail": "/img/elektrika/svitici/svitici2.jpg",
     "excerpt": "Na začátku tohoto povídání je nový přírůstek mé sbírky - svítící hodiny či snad osvětlovací těleso s hodinami Watch the light od firmy Massive (katalogové číslo 80999/22/47). Svítidlo používá dvě úsporné \"žárovky\" do …",
     "year": 1854,
-    "lastModified": "2017-04-26T14:10:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 19,
     "wordCount": 1518
   },
@@ -6898,7 +6898,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6913,7 +6913,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6928,7 +6928,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -6943,7 +6943,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "vyrobce": "Spar",
@@ -6972,7 +6972,7 @@
     "thumbnail": "/img/svarcvald/technologie.jpg",
     "excerpt": "Švarcvaldek se vyrobilo neuvěřitelně mnoho,odhaduje se, že více než milión kusů. Typické bylo použití nejdostupnějšího materiálu - dřeva. Přestože se jednalo mnohdy o lidovou výrobu v malých dílnách, základní součásti…",
     "year": null,
-    "lastModified": "2017-04-26T16:31:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 14,
     "wordCount": 989,
     "tags": [
@@ -6987,7 +6987,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -7052,7 +7052,7 @@
     "thumbnail": "/img/vodni/time_flow_clock0.jpg",
     "excerpt": "Francouz Bernard Gitton v roce 1979 vytvořil ze skleněných trubic několik fantastických vodních hodin. Dnes je ve světě více než 30 míst, kde se lze těmto hodinám obdivovat. Je to například The Children´s Museum v Ind…",
     "year": 1979,
-    "lastModified": "2017-04-26T16:25:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 2,
     "wordCount": 331,
     "tags": [
@@ -7082,7 +7082,7 @@
     "thumbnail": "/img/Timometer/f/foto_0008.jpg",
     "excerpt": "V roce 2015 se na Aukru objevil Timometr a byl zakoupen soukromou osobou a umístěn v Hodináriu. Timometr se tak stane jedním ze dvou nejstarších \"píchaček\" v Hodináriu. AI k tomu dohledala následující informace:",
     "year": 1899,
-    "lastModified": "2025-11-03T17:07:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 11,
     "wordCount": 380,
     "tags": [
@@ -7134,7 +7134,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -7184,7 +7184,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -7229,7 +7229,7 @@
     "thumbnail": "/img/24hodin2_i.jpg",
     "excerpt": "Je otázkou, jak nejlépe mají normální hodiny a hodinky ukazovat čas. Oznámení přesného času může vypadat následovně: \"Je osmnáct hodin nula nula\". nebo \"Je šest hodin odpoledne\" případně \"Je tolik hodin, že malá ručič…",
     "year": null,
-    "lastModified": "2017-04-26T16:00:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 15,
     "wordCount": 393,
     "tags": [
@@ -7279,7 +7279,7 @@
     "thumbnail": null,
     "excerpt": "Elektronická hodinová ústředna EHU 0660 slouží jako zdroj přesného časového signálu pro šest okruhů podružných hodin.",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 135,
     "tags": [
@@ -7326,7 +7326,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -7435,7 +7435,7 @@
     "thumbnail": "/img/vezni/024-bassler.jpg",
     "excerpt": "Hodinový stroj poměrně jednoduché konstrukce je uložen v kovaných pásnicích, které jsou uchyceny v hlavním vodorovném pásu. Pásnice pro hlavní soukolí je k tomuto pásu přichycena jedním šroubem, druhý uchycovací bod j…",
     "year": 1864,
-    "lastModified": null,
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 1,
     "wordCount": 145,
     "vyrobce": "Friedrich Moritz Bassler",
@@ -7455,7 +7455,7 @@
     "thumbnail": "/img/vezni/029a-benesov-1.jpg",
     "excerpt": "Věžní hodinový stroj od neznámého výrobce původně řídil ručky hodin na fasádě městského domu (Benešov n. Pl.), čemuž odpovídají jeho poměrně malé rozměry. Stroj má jen chodové soukolí, které je oproti běžně používané …",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 2,
     "wordCount": 146,
     "tags": [
@@ -7509,7 +7509,7 @@
     "thumbnail": "/img/vezni/007a-beitel.jpg",
     "excerpt": "Hodinový stroj má jeden bicí stroj - hodinový. Stroj jicí má krokový mechanismus s klidovým krokem (krok Grahamův s kotvou krátkoramennou). Na hodinovém stroji je osazen kontrolní číselníček. Rám hodin je litinový – d…",
     "year": 1931,
-    "lastModified": null,
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 3,
     "wordCount": 290,
     "vyrobce": "F. X. Beitel",
@@ -7595,7 +7595,7 @@
     "thumbnail": "/img/vezni/022-holandan.jpg",
     "excerpt": "Hodinový stroj je uložen ve zdobném litinovém rámu. Sestává ze dvou soukolí: jicího a bicího. Jicí stroj má vratný kotvový krok ( Clementův).",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 1,
     "wordCount": 157,
     "tags": [
@@ -7631,7 +7631,7 @@
     "thumbnail": "/img/vezni/023a-jilove.jpg",
     "excerpt": "Hodiny pocházejí z kostela Nejsvětější Trojice. Kostel má pohnutou historii: v roce 1859 vyhořel po zásahu moždíře při oslavách na zámku. Majitel panství hrabě Thun zafinancoval stavbu nového kostela, takže již za rok…",
     "year": 1859,
-    "lastModified": null,
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 3,
     "wordCount": 245,
     "tags": [
@@ -7649,7 +7649,7 @@
     "thumbnail": "/img/vezni/026a-jirkostroj.jpg",
     "excerpt": "Hodinový stroj byl sestaven ze zachráněných kol stroje věžních hodin. Původní rám se nezachoval, soukolí jicího stroje bylo namontováno do nově zhotovené konstrukce. Stroj má Grahamův krok, pohon závažím.",
     "year": 1881,
-    "lastModified": null,
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 4,
     "wordCount": 250,
     "vyrobce": "Johann Lissner",
@@ -7686,7 +7686,7 @@
     "thumbnail": "/img/vezni/015a-kohlert.jpg",
     "excerpt": "Hodinář Josef Kohlert se narodil v Kraslicích roku 1839. Navázal na hodinářskou tradici v obci, vyučil se hodinářem (roku 1865 je uváděn v matrice s tímto povoláním) a roku 1873 založil hodinářskou firmu. Vyráběl kval…",
     "year": 1839,
-    "lastModified": null,
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 2,
     "wordCount": 214,
     "vyrobce": "Kohlert",
@@ -7745,7 +7745,7 @@
     "thumbnail": "/img/vezni/067a-lissner.jpg",
     "excerpt": "Věžní hodiny pocházejí původně z budovy školy v Mikulášovicích. Jejich autorem je zřejmě místní hodinář Johan Lissner, který zde působil v druhé polovině 19. století.",
     "year": 1881,
-    "lastModified": null,
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 2,
     "wordCount": 197,
     "vyrobce": "Johann Lissner",
@@ -7828,7 +7828,7 @@
     "thumbnail": "/img/vezni/030a-polevsko.jpg",
     "excerpt": "Hodinový stroj byl vyroben v roce 1896. V ozdobném litinovém rámu opatřeném nápisem Praha L. Hainz Prag, jsou uloženy tři stroje: jicí, bicí čtvrtí a bicí celých hodin. Amantův krok je řízen kyvadlem, zavěšeným na dvo…",
     "year": 1896,
-    "lastModified": null,
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 2,
     "wordCount": 222,
     "vyrobce": "Hainz",
@@ -7913,7 +7913,7 @@
     "thumbnail": "/img/vezni/028a-vezni-se-setrvackou.jpg",
     "excerpt": "Věžní hodinový stroj je zajímavé konstrukce. Hlavní soukolí je poháněno pérem, uloženým ve velkém pérovníku. Chod stroje je řízen setrvačkou, která dostává popudnou sílu od pomocného perka. Každou minutu kolečko, říze…",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 4,
     "wordCount": 238,
     "tags": [
@@ -7953,7 +7953,7 @@
     "thumbnail": "/img/decin/dalsi_stroje/thondel_restaurovany_stav.jpg",
     "excerpt": "Torzo věžních hodin z dílny Rudolfa Thöndela v Uničově (Mährisch Neustadt), datovaných podle signatury do druhé poloviny prvního desetiletí 20. století („Thöndel Rud. 191? Mähr. Neustat.\"). Hodiny zřejmě přežily požár…",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 2,
     "wordCount": 105,
     "vyrobce": "Rudolf Thöndel (firma Thöndel, Uničov)",
@@ -7973,7 +7973,7 @@
     "thumbnail": "/img/vezni/036a-thondel-2.jpg",
     "excerpt": "Hodinový stroj věžních hodin byl vyroben firmou Thöndel v Uničově (Mährisch Neustadt) roku 1911 — jde o atypický kus v rámci Thöndelovy produkce, která jinak používala standardně Grahamův kotvový krok. Stroj je konstr…",
     "year": 1911,
-    "lastModified": null,
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 1,
     "wordCount": 153,
     "vyrobce": "Thöndel (Uničov / Mährisch Neustadt)",
@@ -7993,7 +7993,7 @@
     "thumbnail": null,
     "excerpt": "Hodinový stroj byl sestaven ze zachráněných kol stroje věžních hodin. Původní rám se nezachoval — soukolí jicího stroje bylo namontováno do nově zhotovené konstrukce. Stroj má Grahamův krok a pohon závažím.",
     "year": 1881,
-    "lastModified": null,
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 235,
     "vyrobce": "Johann Lissner",
@@ -8072,7 +8072,7 @@
     "thumbnail": "/img/Mindelheim/f/foto_0001.jpg",
     "excerpt": "Muzeum věžních hodin Mindelheim — kurátor a majitel sbírá věžní hodiny už 33 let. Pokud na ně má, tak si je koupí sám, a pokud jsou drahé, zaplatí to město. Město také hradí i provoz. Prakticky každý z 50 strojů je v …",
     "year": null,
-    "lastModified": "2017-04-23T14:14:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 35,
     "wordCount": 791,
     "tags": [
@@ -8124,7 +8124,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -8155,7 +8155,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -8169,7 +8169,7 @@
     "thumbnail": "/img/vodni/jegorov1.jpg",
     "excerpt": "Pan doktor Jegorov má mnoho zajímavých zájmů a jedním z nich je i konstruování různých, řekli bychom \"netradičně tradičních\", hodin. Postavil dvoje sluneční hodiny, nyní pracuje na hodinách lihýřových.",
     "year": null,
-    "lastModified": "2017-04-26T16:26:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 1,
     "wordCount": 346,
     "tags": [
@@ -8185,7 +8185,7 @@
     "thumbnail": "/img/ujete/vodni.jpg",
     "excerpt": "Vodní hodiny nejsou dnes příliš rozšířené. \"Vodní kalendáře\" jsou už častější. Na mnoha domech v našem městě visí cedulky dosvědčující, kam dosahovala voda v roce 2002. I jiné datumy se najdou. Sběratele to naštěstí n…",
     "year": 2002,
-    "lastModified": "2017-04-26T16:27:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 1,
     "wordCount": 216,
     "tags": [
@@ -8200,7 +8200,7 @@
     "thumbnail": "/img/propcloch_anim1.gif",
     "excerpt": "Občas si myslím, že všechno tady již bylo. Pak se náhle objeví nová myšlenka. A je to tu. Jsou tu magické virtuální vrtulové hodiny. Tato myšlenka se poprvé objevila +- v roce 1996. Jsme velmi rádi, že na stránkách to…",
     "year": 1996,
-    "lastModified": "2018-04-13T15:44:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 1,
     "wordCount": 736
   },
@@ -8241,7 +8241,7 @@
     "thumbnail": "/img/ujete/gobelin.jpg",
     "excerpt": "Trpaslík a jeho rýč- prý že je to leda kýč, jak ale odpovědět na otázku - co jsou hodiny vyšívané na zakázku ?",
     "year": null,
-    "lastModified": "2017-04-26T14:07:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 7,
     "wordCount": 29,
     "tags": [
@@ -8340,7 +8340,7 @@
     "thumbnail": "/img/vitraze/diricakova2_m.jpg",
     "excerpt": "Věrni záměru představovat netradiční druhy hodin uvádíme hodiny pí Kateřiny Dořičákové. Číselníky těchto hodin jsou vyráběné metodou \"fusing\" - spékání a ohýbání skla nebo číselníky metodou \"Tiffany\" - řezání, broušen…",
     "year": null,
-    "lastModified": "2017-04-26T14:04:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 4,
     "wordCount": 86,
     "tags": [
@@ -8375,7 +8375,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -8390,7 +8390,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "tags": [
@@ -8404,7 +8404,7 @@
     "thumbnail": null,
     "excerpt": "Jsou hodiny, které kdysi budily pozornost, a pak se po nich zem slehla. O některých nevíme vlastně nic. A to pod slovo my zahrnuji i odbornou veřejnost. To je případ Votického orloje, o kterém existuje snad jen článek…",
     "year": 1926,
-    "lastModified": "2017-04-26T16:14:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 397,
     "tags": [
@@ -8434,7 +8434,7 @@
     "thumbnail": null,
     "excerpt": "Nejjednodušší je zobrazovat čas vždy správně. Nejlépe touto tautologií: Je právě tolik hodin, kolik právě je. S tím ovšem daleko nedojdeme. Se statickým zobrazením máme potíž. Většinou nám nestačí vyjádření času, kter…",
     "year": null,
-    "lastModified": "2017-04-26T16:12:00.000Z",
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 393,
     "tags": [
@@ -8465,7 +8465,7 @@
     "thumbnail": "/img/vez/zvony/f/petrpavel1.jpg",
     "excerpt": "Hlavní zvon soběslavské věže. Vysvěcený v roce 1492, přelit v roce 1663. SPODNÍ PRŮMĚR 144 CM HMOTNOST cca 1800 KG (původní uváděná hmotnost 1440 kg) HMOTNOST SRDCE cca 100 KG",
     "year": 1663,
-    "lastModified": "2017-04-23T20:02:00.000Z",
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 2,
     "wordCount": 183,
     "tags": [
@@ -8507,7 +8507,7 @@
     "thumbnail": "/img/vez/zvony/rekvirovani.jpg",
     "excerpt": "Soběslavská věž v první podobě vznikla někdy na přelomu 12. a 13.století. Zdá se, že již tehdy na ní zvony byly. První zmínka odkazuje na rok 1210. Ve druhé polovině 15. stol. se již uvádějí zvony čtyři:",
     "year": null,
-    "lastModified": "2017-04-23T15:56:00.000Z",
+    "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 6,
     "wordCount": 723
   },
@@ -8519,7 +8519,7 @@
     "thumbnail": null,
     "excerpt": "",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
     "wordCount": 0,
     "vyrobce": "Pragotron",
@@ -8534,7 +8534,7 @@
     "thumbnail": null,
     "excerpt": "Princip řízení podružných hodin stlačeným vzduchem je poměrně jednoduchý. Žárovkový kompresor je zapnut kontaktem aktivovaným hlavními hodinami v minutových intervalech. Žhavicí vlákno ohřívá vzduch ve skleněné žárovc…",
     "year": null,
-    "lastModified": "2022-05-11T09:48:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 2,
     "wordCount": 265,
     "tags": [
@@ -8548,7 +8548,7 @@
     "thumbnail": "/img/zidovske/holmstad_2014_cifernik.jpg",
     "excerpt": "Na půdě Židovské radnice, proti Staronové synagoze v Praze, se nacházejí patrně nejstarší známé hebrejské hodiny na veřejném místě, možná dokonce nejstarší hebrejské hodiny vůbec. Není dokonce vyloučeno, že na stejném…",
     "year": 1764,
-    "lastModified": "2020-11-24T02:06:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 4,
     "wordCount": 1260,
     "tags": [

@@ -6,7 +6,7 @@ category: "muzea"
 tags:
   - cesko
 originalUrl: "https://hodinarium.eu/muzea_cr.htm"
-lastModified: "Fri, 01 Jan 2021 23:44:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:06.093Z"
 tldr: 'Rozcestník institucionálních sbírek (NTM, UPM, TM Brno, Šternberk, Polná, Teplice, Prostějov) i soukromých aktivit (Dům hodin Karlštejn, Klášterec n. Ohří) doplněný odkazy na specializované weby a komunitní projekty.'

@@ -11,7 +11,7 @@ tags:
   - popularizace
 imageCredit: "David Knespl"
 originalUrl: "https://hodinarium-eu.pages.dev/zajimavosti/litinove-vezni-hodiny/"
-lastModified: "2026-05-04T00:00:00Z"
+lastModified: "2026-12-27"
 sourceCharset: "utf-8"
 scrapedAt: "2026-05-04T00:00:00Z"
 tldr: 'Dvě nezávislé linie sériové výroby celolitinových strojů (Komárov 1809, Luz 1834) propojily Pražskou polytechniku s metalurgií Berounska a Brna. Dochované exempláře na Křivoklátu a ve Vanovicích dokládají evropsky unikátní technologii.'

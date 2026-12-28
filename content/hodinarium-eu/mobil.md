@@ -10,7 +10,7 @@ tags:
   - 2000s
   - popularizace
 originalUrl: "https://hodinarium.eu/mobil.htm"
-lastModified: "Wed, 26 Apr 2017 13:40:00 GMT"
+lastModified: "2026-12-27"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:47.608Z"
 tldr: 'Reflexe nad přesunem čtení času z hodinek do mobilních telefonů — synchronizace NTP a GPS, automatický letní čas a Java aplikace WTime jako příklad rozšířených časoměrných funkcí.'

@@ -5,7 +5,7 @@ slug: "zapekane"
 category: "virtualni-muzeum"
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/zapekane.htm"
-lastModified: "Wed, 26 Apr 2017 14:04:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:57.416Z"
 tags:

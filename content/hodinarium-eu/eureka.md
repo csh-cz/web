@@ -9,7 +9,7 @@ tags:
   - 1900s
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/eureka.htm"
-lastModified: "Sat, 17 Mar 2018 18:41:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:41.714Z"
 tldr: 'Bateriové elektromagnetické hodiny T. B. Powerse, vyráběné firmou Eureka Clock Company v Londýně. Charakteristickým prvkem je velká setrvačka v kuličkových ložiscích s navinutým elektromagnetem a přenos pohybu lomenou pákou přes excentr.'

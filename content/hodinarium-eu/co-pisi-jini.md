@@ -6,7 +6,7 @@ category: "zajimavosti"
 tags:
   - popularizace
 originalUrl: "https://hodinarium.eu/co_pisi_jini.htm"
-lastModified: "Sat, 02 Jul 2016 20:07:00 GMT"
+lastModified: "2026-12-27"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:40.353Z"
 tldr: 'Polemika nad způsobem, jakým laická publicistika zaměňuje pohon, krok a oscilátor; doplněná zamyšlením nad správným členěním mechanických hodin podle energetického zdroje.'

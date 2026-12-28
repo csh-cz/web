@@ -8,7 +8,7 @@ tags:
   - 1700s
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/svarcvaldky_17stol.htm"
-lastModified: "Wed, 26 Apr 2017 21:04:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:49.223Z"
 tldr: 'Polské aukční „klášterní" hodiny s vřetenovým krokem, dřevěnými koly s drátěnými pastorky a třemi stroji se skleněnými zvonky — diskuse o nereálnosti udávaného datování roku 1650.'

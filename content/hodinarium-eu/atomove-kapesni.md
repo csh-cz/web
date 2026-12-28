@@ -10,7 +10,7 @@ tags:
   - 2000s
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/atomove_kapesni.htm"
-lastModified: "Sun, 09 Feb 2025 10:19:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:22.630Z"
 tldr: 'Vysvětlení principu cesiových a rubidiových atomových hodin (zpětnovazební smyčka mezi krystalovým oscilátorem a atomovou rezonancí) s ukázkou miniaturizace až do podoby kapesních hodinek Hoptroff No. 10.'

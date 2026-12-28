@@ -7,7 +7,7 @@ tags:
   - elektricke
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/elektricke1.htm"
-lastModified: "Wed, 20 Mar 2019 09:52:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:40.000Z"
 tldr: 'Přehled způsobů natahování mechanického stroje elektrickou energií — motorem, elektromagnetem (kick rewind), pneumatickým systémem Junghans s kompresní žárovkou i odpařovacím termo-pneumatickým pohonem podle patentu z roku 1940.'

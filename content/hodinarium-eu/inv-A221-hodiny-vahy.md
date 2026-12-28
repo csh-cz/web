@@ -4,7 +4,7 @@ slug: "inv-A221-hodiny-vahy"
 category: "sbirka"
 podsekce: "karta"
 originalUrl: "https://hodinarium-eu.pages.dev/sbirka/katalog"
-lastModified: null
+lastModified: "2026-12-27"
 sourceCharset: "utf-8"
 scrapedAt: "2026-05-21T00:00:00.000Z"
 manualEdit: false

@@ -15,7 +15,7 @@ tags:
 tldr: 'Westminster Great Clock (1859) byl v době vzniku nejpřesnějším strojem světa — chyba zřídka přesahovala sekundu za týden. Klíčem byl Denisonův dvojitý třícípý gravitační krok (1852); v Čechách jej aplikoval Romuald Božek u Holuba/Daňka v Karlíně.'
 manualEdit: true
 originalUrl: "https://hodinarium-eu.pages.dev/zajimavosti/big-ben-denisonuv-gravitacni-krok"
-lastModified: "Sun, 17 May 2026 05:30:00 GMT"
+lastModified: "2026-12-26"
 sourceCharset: "utf-8"
 scrapedAt: "2026-05-17T05:30:00.000Z"
 references:

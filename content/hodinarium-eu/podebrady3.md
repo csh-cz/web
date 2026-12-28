@@ -8,7 +8,7 @@ tags:
   - cesko
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/podebrady3.htm"
-lastModified: "Wed, 26 Apr 2017 16:17:00 GMT"
+lastModified: "2026-12-27"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:13.017Z"
 tldr: 'Esej sochaře Petra Skály nad osudem litinové figurky odbíjející na muchomůrku — od umístění u hodin přes opakovaná vyhnání ve jménu boje proti kýči až po úvahu o povaze kýče.'

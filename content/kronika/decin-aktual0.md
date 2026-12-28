@@ -6,7 +6,7 @@ rok: 2015
 typ: historie-spolku
 misto: "Hodinárium Děčín"
 originalUrl: "https://hodinarium.eu/decin_aktual0.htm"
-lastModified: "Sun, 23 Apr 2017 09:50:00 GMT"
+lastModified: "2026-12-27"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:09.529Z"
 ---

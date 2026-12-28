@@ -7,7 +7,7 @@ typ: historie-spolku
 misto: "Soběslav"
 imageCredit: "Archiv ČSH (Český spolek horologický)"
 originalUrl: "https://hodinarium.eu/vezni_muzejicko.htm"
-lastModified: "Sat, 18 Jul 2020 10:44:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:32.117Z"
 ---

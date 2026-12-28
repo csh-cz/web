@@ -11,7 +11,7 @@ tags:
   - 1900s
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: https://hodinarium.eu/bulle.htm
-lastModified: Sun, 09 Feb 2020 16:02:00 GMT
+lastModified: "2026-12-28"
 sourceCharset: windows-1250
 scrapedAt: 2026-04-27T17:36:41.432Z
 ---

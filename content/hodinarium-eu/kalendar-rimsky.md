@@ -9,7 +9,7 @@ tags:
   - vodni
   - popularizace
 originalUrl: "https://hodinarium.eu/kalendar_rimsky.htm"
-lastModified: "Mon, 11 Jun 2018 08:48:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:05.516Z"
 tldr: 'Stručná historie římského kalendáře od Romulova desetiměsíčního pořádku přes Numovy lunární vsuvky a juliánskou reformu (46 př. n. l.) až po pojetí kalend, nón a id. Včetně dělení dne na nestejně dlouhé hodiny.'

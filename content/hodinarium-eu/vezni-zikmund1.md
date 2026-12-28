@@ -5,7 +5,7 @@ slug: "vezni-zikmund1"
 category: "virtualni-muzeum"
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/vezni_zikmund1.htm"
-lastModified: "Wed, 26 Apr 2017 16:21:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:15.998Z"
 tags:

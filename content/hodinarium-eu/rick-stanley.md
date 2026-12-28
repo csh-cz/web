@@ -5,7 +5,7 @@ slug: "rick-stanley"
 category: "projekty"
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/RickStanley.htm"
-lastModified: "Wed, 26 Apr 2017 13:59:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:55.472Z"
 tldr: 'Americké kuriózní konstrukce — válcové hodiny kutálející se po nakloněné rovině brzděné viskózní kapalinou, doménové, golfové či vláčkové; skrytá elektronika řídí mechanickou iluzi.'

@@ -5,7 +5,7 @@ slug: "ukazatele"
 category: "konstrukce"
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/ukazatele.htm"
-lastModified: "Wed, 26 Apr 2017 16:00:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:03.447Z"
 tags:

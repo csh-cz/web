@@ -3,7 +3,7 @@ title: Klementinum — Praha
 slug: muzeum-klementinum
 category: muzea
 originalUrl: https://www.google.com/maps/d/viewer?mid=1Wga_RKn7FmqptR4d2P1AqfXRMDg
-lastModified: null
+lastModified: "2026-12-28"
 sourceCharset: utf-8
 scrapedAt: "2026-04-29T17:00:00.000Z"
 manualEdit: true

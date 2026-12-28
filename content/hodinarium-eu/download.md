@@ -4,7 +4,7 @@ author: "Petr Král"
 slug: "download"
 category: "zajimavosti"
 originalUrl: "https://hodinarium.eu/download.htm"
-lastModified: "Tue, 25 Apr 2017 18:02:00 GMT"
+lastModified: "2026-12-27"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:40.635Z"
 tldr: 'Archiv ke stažení obsahující freeware utility z dílny členů spolku (počítačové kukačky M. Špačka, metronom), historické katalogy hodin Bulle a Trenkle a několik zvukových vzorků odbíjení.'

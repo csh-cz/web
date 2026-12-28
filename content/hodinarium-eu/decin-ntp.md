@@ -21,7 +21,7 @@ relatedKarty:
   - inv-P502-podruzne-hodiny-mobatime
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: https://hodinarium.eu/decin_NTP.htm
-lastModified: Mon, 20 Mar 2023 10:16:00 GMT
+lastModified: "2026-12-28"
 sourceCharset: windows-1250
 scrapedAt: 2026-04-27T17:36:29.360Z
 ---

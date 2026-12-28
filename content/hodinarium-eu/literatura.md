@@ -6,7 +6,7 @@ year: null
 category: "zajimavosti"
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/literatura.htm"
-lastModified: "Mon, 15 Jan 2024 14:23:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:05.801Z"
 tldr: 'Bibliografický rozcestník k tématu měření času, hodin a hodinářství — knihy o chronologii, světové i české literatura k orlojům a věžním hodinám, praktické příručky, firemní katalogy i video materiály.'
