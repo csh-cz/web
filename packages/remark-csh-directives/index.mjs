@@ -15,6 +15,7 @@
  *   ::tabor-orloj                     → <TaborOrloj />
  *   ::zidovske-hodiny                 → <ZidovskeHodiny />
  *   ::graf-kyvadla                    → <GrafKyvadla /> (jen .mdx)
+ *   ::animace-ntp, ::krok-ato         → kreslené animace (jen .mdx)
  *   ::decimalni-cas{typ="internetovy"} → <DecimalniCas /> (jen .mdx; výchozí typ decimální)
  *   ::prevod-decimalni, ::prevod-internetovy, ::rimske-digitalky,
  *   ::devitkove-hodiny, ::rubidiove-stopky   → časové hříčky (jen .mdx)
@@ -174,6 +175,8 @@ const DIRECTIVES = {
   'tabor-orloj':       { component: 'TaborOrloj' },
   'zidovske-hodiny':   { component: 'ZidovskeHodiny' },
   'graf-kyvadla':      { component: 'GrafKyvadla' },
+  'animace-ntp':       { component: 'AnimaceNtp' },
+  'krok-ato':          { component: 'KrokAto' },
   'prevod-decimalni':  { component: 'PrevodDecimalni' },
   'prevod-internetovy': { component: 'PrevodInternetovy' },
   'rimske-digitalky':  { component: 'RimskeDigitalky' },

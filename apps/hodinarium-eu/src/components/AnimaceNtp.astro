@@ -1,0 +1,115 @@
+---
+/**
+ * Šíření přesného času protokolem NTP: server pošle pakety třem počítačům
+ * a jejich hodiny se po přijetí srovnají. Náhrada GIFu ntpanim.gif.
+ * Direktiva (jen .mdx): ::animace-ntp
+ */
+const POCITACE = [{ x: 90 }, { x: 250 }, { x: 410 }];
+---
+<figure class="animace-ntp" data-animace-ntp>
+  <svg viewBox="0 0 500 316" role="img" aria-label="Časový server posílá po síti pakety NTP třem počítačům s nesprávným časem; po přijetí paketu se jejich hodiny srovnají se serverem">
+    <path class="sit" d="M250 92V142M90 196V142H410V196M250 142V196" />
+
+    <g>
+      <rect class="skrin" x="135" y="48" width="230" height="44" rx="3" />
+      <rect class="displej" x="190" y="55" width="120" height="30" rx="2" />
+      <text class="cas srovnany" x="250" y="77" data-server>--:--:--</text>
+      <circle class="dioda" cx="153" cy="70" r="4" />
+      <path class="mrizka" d="M330 60V80M338 60V80M346 60V80" />
+      <text class="popis" x="250" y="34">časový server</text>
+    </g>
+
+    {POCITACE.map(({ x }) => (
+      <g transform={`translate(${x} 196)`}>
+        <rect class="skrin" x="-64" width="128" height="68" rx="4" />
+        <rect class="displej" x="-56" y="8" width="112" height="52" rx="2" />
+        <text class="cas" y="42" data-pocitac>--:--:--</text>
+        <path class="skrin" d="M-14 68H14L20 82H-20Z" />
+        <text class="popis" y="106" data-stav>nesprávný čas</text>
+      </g>
+    ))}
+
+    {POCITACE.map(() => (
+      <g data-paket opacity="0">
+        <circle class="paket" r="15" />
+        <text class="paket-napis" y="4.5">NTP</text>
+      </g>
+    ))}
+  </svg>
+  <button type="button" class="btn-secondary" data-prepinac>Zastavit</button>
+  <figcaption>Server posílá přesný čas v paketech NTP. Počítač, který paket přijme, si podle něj srovná hodiny.</figcaption>
+</figure>
+
+<style>
+  .animace-ntp {
+    margin: 1.5rem auto;
+    max-width: 560px;
+    padding: 1rem;
+    text-align: center;
+    background: var(--color-bg-elevated);
+    border: 1px solid color-mix(in srgb, var(--color-brass) 25%, transparent);
+    border-radius: 2px;
+  }
+  svg { display: block; width: 100%; height: auto; }
+  figcaption { margin-top: 0.75rem; }
+  button { margin-top: 0.5rem; }
+  .sit { fill: none; stroke: var(--color-text-muted); stroke-width: 2.5; }
+  .skrin { fill: #3a4149; stroke: #20252a; stroke-width: 2; }
+  .displej { fill: #11161a; }
+  .mrizka { stroke: #20252a; stroke-width: 3; }
+  .dioda { fill: #7fd18c; }
+  text { text-anchor: middle; }
+  .cas { fill: #ffb86b; font: 600 21px ui-monospace, 'SF Mono', Menlo, monospace; }
+  .cas.srovnany { fill: #9fe3a8; }
+  .popis { fill: var(--color-text-soft); font-size: 17px; }
+  .paket { fill: #b3392b; stroke: #fff; stroke-width: 2; }
+  .paket-napis { fill: #fff; font: 700 12px system-ui, sans-serif; }
+</style>
+
+<script>
+  import { animuj } from '../utils/animace';
+
+  /** O kolik sekund se který počítač rozchází se serverem (jako v původní animaci). */
+  const ODCHYLKY = [-138, 130, 1099];
+  const CESTY = [90, 250, 410].map((x) => [[250, 92], [250, 142], [x, 142], [x, 190]]);
+  const RYCHLOST = 62; // bodů za sekundu
+  const CEKANI = 1.2;
+  const CYKLUS = 10;
+
+  const delky = CESTY.map((c) => c.slice(1).map(([x, y], i) => Math.abs(x - c[i][0]) + Math.abs(y - c[i][1])));
+  const dojezd = delky.map((d) => CEKANI + d.reduce((a, b) => a + b, 0) / RYCHLOST);
+
+  function poloha(i: number, draha: number): [number, number] {
+    for (let u = 0; u < 3; u++) {
+      if (draha <= delky[i][u] && delky[i][u] > 0) {
+        const k = draha / delky[i][u];
+        const [a, b] = [CESTY[i][u], CESTY[i][u + 1]];
+        return [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k];
+      }
+      draha -= delky[i][u];
+    }
+    return CESTY[i][3] as [number, number];
+  }
+  const hodiny = (posun: number) => new Date(Date.now() + posun * 1000).toLocaleTimeString('cs-CZ', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+  const pis = (el: Element, t: string) => { if (el.textContent !== t) el.textContent = t; };
+
+  document.querySelectorAll<HTMLElement>('[data-animace-ntp]').forEach((el) => {
+    const server = el.querySelector('[data-server]')!;
+    const pocitace = [...el.querySelectorAll('[data-pocitac]')];
+    const stavy = [...el.querySelectorAll('[data-stav]')];
+    const pakety = [...el.querySelectorAll('[data-paket]')];
+    animuj(el, (cas) => {
+      const t = cas % CYKLUS;
+      pis(server, hodiny(0));
+      pakety.forEach((p, i) => {
+        const srovnano = t >= dojezd[i];
+        const [x, y] = poloha(i, Math.max(0, (t - CEKANI) * RYCHLOST));
+        p.setAttribute('transform', `translate(${x.toFixed(1)} ${y.toFixed(1)})`);
+        p.setAttribute('opacity', t < CEKANI || srovnano ? '0' : '1');
+        pis(pocitace[i], hodiny(srovnano ? 0 : ODCHYLKY[i]));
+        pocitace[i].classList.toggle('srovnany', srovnano);
+        pis(stavy[i], srovnano ? 'srovnáno' : 'nesprávný čas');
+      });
+    });
+  });
+</script>

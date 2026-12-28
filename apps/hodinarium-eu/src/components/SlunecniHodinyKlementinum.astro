@@ -1,208 +1,168 @@
 ---
 /**
- * Sluneční hodiny Vlasty Fillera (Klementinum) — interaktivní
- * vizualizace pražského pravého slunečního času.
+ * Sluneční hodiny na Hospodářském dvoře pražského Klementina — vlastní kresba
+ * v SVG podle fotografie. Hodinové čáry i stín se počítají stejným vzorcem pro
+ * svislé jižní hodiny v zeměpisné šířce Prahy (utils/slunecni-cas.ts).
  *
- * Nahrazuje původní iframe na /slunecni2.htm (port z legacy
- * `slunecni2.htm`, https://hodinarium.eu/slunecni2.htm).
- *
- * Co se změnilo proti originálu:
- *   - výpočet rovnice času používá tečky místo čárek (původní
- *     hodnoty `58,0915570` JS interpretoval jako comma-operator
- *     a vracel `915570` — odchylka E byla v podstatě jen sin2)
- *   - 200 absolutně umístěných <img> dot-spritů → jedna SVG čára
- *   - žádný `document.write` / `setInterval` / META REFRESH —
- *     update přes `requestAnimationFrame` jednou za minutu
- *   - dark/light + responsive layout, přizpůsobeno hodinariu
+ * Původní skript a nápad: Vlasta Filler. V noci (18–6 h) ukazují s posunem
+ * o 12 hodin, jak je popsáno v článku.
  */
-const SUNDIAL_W = 496;
-const SUNDIAL_H = 459;
-import { cdnUrl } from '../utils/cdnImage';
+import { uhelStinu } from '../utils/slunecni-cas';
+
+const X = 248;
+const Y = 64;
+const RAD = Math.PI / 180;
+/** Kde paprsek pod daným úhlem opustí pole číselníku. */
+const konec = (h: number) => {
+  const a = uhelStinu(h * 60) * RAD;
+  const dole = [9, 15].includes(h) ? 326 : h === 12 ? 280 : 292;
+  const d = Math.min((dole - Y) / Math.cos(a), Math.abs(223 / Math.sin(a)));
+  return { x: +(X + d * Math.sin(a)).toFixed(1), y: +(Y + d * Math.cos(a)).toFixed(1) };
+};
+const CARY = [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17].map(konec);
+const PAPRSKY = Array.from({ length: 24 }, (_, i) => i * 15);
+const KRAJ: [string, number, number][] = [
+  ['VI', 12, 69], ['VII', 12, 157], ['VIII', 12, 268], ['VI', 484, 69], ['V', 484, 157], ['IV', 484, 268],
+];
+const DOLE: [string, number, number][] = [
+  ['IX', 73, 345], ['X', 157, 312], ['XI', 207, 312], ['XII', 248, 300], ['I', 289, 312], ['II', 339, 312], ['III', 423, 345],
+];
 ---
-<figure class="klementinum" aria-label="Sluneční hodiny — Klementinum, Praha">
-  <div class="klementinum-canvas" data-skladba>
-    <img
-      class="klementinum-photo"
-      src={cdnUrl("/img/slunecni/klementinum_anim.jpg")}
-      alt="Sluneční hodiny na jižní stěně Hospodářského dvora pražského Klementina"
-      width={SUNDIAL_W}
-      height={SUNDIAL_H}
-      loading="lazy"
-      decoding="async"
-    />
-    <img
-      class="klementinum-overlay"
-      src={cdnUrl("/img/slunecni/b0.gif")}
-      alt="Sluneční hodiny umístěné na jižní stěně Hospodářského dvora pražského Klementina vyzdobené dětmi vypouštějícími mýdlové bubliny, další děti z dolních rohů do bublin foukají, uprostřed stojí přesýpací hodiny na lebce s hnáty — my jsme ty děti, které se bez užitku pachtějí za bublinami tohoto světa a zapomínáme na pomíjivost pozemského života, i když jsme varováni skrze hodiny před jeho krácením s každou uplynulou hodinou"
-      width={SUNDIAL_W}
-      height={SUNDIAL_H}
-      loading="lazy"
-      decoding="async"
-    />
-    <svg
-      class="klementinum-svg"
-      viewBox={`0 0 ${SUNDIAL_W} ${SUNDIAL_H}`}
-      role="img"
-      aria-hidden="true"
-    >
-      <line data-sun-line stroke="#fff" stroke-width="2" stroke-dasharray="2 3" stroke-linecap="round" x1="247" y1="61" x2="247" y2="61" />
-      <circle data-sun-marker cx="247" cy="61" r="6" fill="#ffd966" stroke="#fff" stroke-width="1.5" />
-    </svg>
-  </div>
-  <figcaption class="klementinum-status">
-    <span class="klementinum-line">
-      <span data-status-greeting>Vítejte</span>.
-      Tyto sluneční hodiny fungují za jakéhokoliv počasí.
-    </span>
-    <span class="klementinum-line">
-      Právě je <strong data-solar-time>—:—</strong> pražského pravého slunečního času.
-    </span>
+<figure class="klementinum">
+  <svg viewBox="0 0 496 459" role="img" aria-label="Sluneční hodiny pražského Klementina; stín ukazuje aktuální pravý sluneční čas">
+    <defs>
+      <linearGradient id="kl-nebe" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#8b9596" />
+        <stop offset="0.5" stop-color="#c9a878" />
+        <stop offset="1" stop-color="#8b9596" />
+      </linearGradient>
+      <radialGradient id="kl-pole" cx="0.5" cy="0.1" r="1">
+        <stop offset="0" stop-color="#f3dfb4" />
+        <stop offset="1" stop-color="#dcc391" />
+      </radialGradient>
+      <linearGradient id="kl-sloup" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#a98678" />
+        <stop offset="0.5" stop-color="#cfae9d" />
+        <stop offset="1" stop-color="#a98678" />
+      </linearGradient>
+    </defs>
+
+    <rect width="496" height="459" fill="url(#kl-pole)" />
+    <rect width="496" height={Y} fill="url(#kl-nebe)" />
+
+    <path d="M24 459V398Q90 366 160 384T300 378T472 392V459Z" fill="#b9a45f" />
+    <path d="M24 459V424Q130 398 248 418T472 414V459Z" fill="#8d8a57" />
+
+    <g fill="none" stroke="#6f8791" stroke-width="1.5">
+      <circle cx="118" cy="388" r="13" /><circle cx="150" cy="362" r="8" /><circle cx="92" cy="368" r="6" />
+      <circle cx="378" cy="388" r="13" /><circle cx="346" cy="362" r="8" /><circle cx="404" cy="368" r="6" />
+    </g>
+    <g fill="#fff" opacity="0.7">
+      <circle cx="113" cy="383" r="2.5" /><circle cx="147" cy="359" r="1.7" /><circle cx="373" cy="383" r="2.5" /><circle cx="343" cy="359" r="1.7" />
+    </g>
+
+    <g stroke="#5a3d22" stroke-width="2" stroke-linejoin="round">
+      <path d="M230 352H266V359H230ZM230 425H266V432H230Z" fill="#8a5a2e" />
+      <path d="M234 359H262C262 378 251 384 251 392C251 400 262 406 262 425H234C234 406 245 400 245 392C245 384 234 378 234 359Z" fill="#eef0e4" />
+      <path d="M238 372H258C255 381 250 385 248 389C246 385 241 381 238 372ZM236 424C238 414 244 410 248 407C252 410 258 414 260 424Z" fill="#d49a3a" stroke="none" />
+    </g>
+
+    <g fill="#c6b98f" stroke="#8c7d55" stroke-width="1.5">
+      <path d="M94 296H222V286H274V296H402V318H274V308H222V318H94Z" />
+      <path d="M32 329H114V351H32ZM382 329H464V351H382Z" />
+    </g>
+
+    <rect width="24" height="459" fill="url(#kl-sloup)" />
+    <rect x="472" width="24" height="459" fill="url(#kl-sloup)" />
+
+    <g stroke="#5c4a35" stroke-width="2.5">
+      <path d={`M24 ${Y}H472`} />
+      {CARY.map((k) => <path d={`M${X} ${Y}L${k.x} ${k.y}`} />)}
+    </g>
+
+    <g class="klementinum-cislice" fill="#3f3122" text-anchor="middle">
+      {KRAJ.map(([t, x, y]) => <text x={x} y={y} font-size={t.length > 3 ? 11 : 14}>{t}</text>)}
+      {DOLE.map(([t, x, y]) => <text x={x} y={y} font-size="17">{t}</text>)}
+    </g>
+
+    <g data-stin>
+      <path d={`M${X - 3} ${Y}H${X + 3}L${X + 2} ${Y + 205}H${X - 2}Z`} fill="#1f1a2b" opacity="0.72" />
+      <circle cx={X} cy={Y + 205} r="8" fill="#ffd45a" stroke="#7a4a12" stroke-width="2" />
+    </g>
+
+    <g fill="#e08a2c" stroke="#a8571a" stroke-width="1" stroke-linejoin="round">
+      {PAPRSKY.map((a, i) => (
+        <path d={`M${X - 5} ${Y - 21}L${X} ${Y - (i % 2 ? 35 : 45)}L${X + 5} ${Y - 21}Z`} transform={`rotate(${a} ${X} ${Y})`} />
+      ))}
+      <circle cx={X} cy={Y} r="24" fill="#eea43f" />
+    </g>
+    <g fill="none" stroke="#8a4513" stroke-width="2" stroke-linecap="round">
+      <path d={`M${X - 11} ${Y - 5}Q${X - 8} ${Y - 9} ${X - 5} ${Y - 5}M${X + 5} ${Y - 5}Q${X + 8} ${Y - 9} ${X + 11} ${Y - 5}M${X - 8} ${Y + 9}Q${X} ${Y + 15} ${X + 8} ${Y + 9}`} />
+    </g>
+    <circle cx={X} cy={Y} r="3.5" fill="#1f1a2b" />
+  </svg>
+  <figcaption>
+    <span class="klementinum-radek"><span data-status-greeting>Vítejte</span>. Tyto sluneční hodiny fungují za jakéhokoliv počasí.</span>
+    <span class="klementinum-radek">Právě je <strong data-solar-time>--:--</strong> pražského pravého slunečního času.</span>
   </figcaption>
 </figure>
 
 <style>
   .klementinum {
     margin: 1.5rem auto;
-    max-width: 496px;
+    max-width: 500px;
   }
 
-  .klementinum-canvas {
-    position: relative;
-    width: 496px;
-    max-width: 100%;
-    aspect-ratio: 496 / 459;
+  .klementinum svg {
+    display: block;
+    width: 100%;
+    height: auto;
     border: 1px solid color-mix(in srgb, var(--color-brass) 25%, transparent);
     border-radius: 2px;
-    overflow: hidden;
-    background: var(--color-bg-deep);
   }
 
-  .klementinum-photo,
-  .klementinum-overlay,
-  .klementinum-svg {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
+  .klementinum-cislice {
+    font-family: var(--font-serif);
+    font-weight: 600;
   }
 
-  .klementinum-overlay { mix-blend-mode: normal; }
-  .klementinum-svg { pointer-events: none; }
-
-  .klementinum-status {
+  .klementinum figcaption {
     margin-top: 0.75rem;
-    font-size: 0.95rem;
-    color: var(--color-text-soft);
-    line-height: 1.5;
     text-align: center;
   }
-  .klementinum-line { display: block; }
-  .klementinum-status strong {
-    color: var(--color-brass-bright);
-    font-feature-settings: "tnum";
-    font-variant-numeric: tabular-nums;
-  }
+
+  .klementinum-radek { display: block; }
+  .klementinum strong { font-variant-numeric: tabular-nums; }
 </style>
 
 <script>
-  /**
-   * Pražský pravý sluneční čas + projekce slunce na ciferníku.
-   *
-   * 1) Equation of Time (rovnice času) — odchylka mezi pravým a
-   *    středním slunečním časem v minutách.
-   *    Anal. aproximace s ročními a půlročními sin složkami:
-   *    E = -(7.9·sin(B1) + 9.9·sin(B2))
-   *    kde B1 = (dr - 2.7395833) / (365.05/2π)
-   *        B2 = (dr + 10.047222) / (182.52/2π)
-   *
-   * 2) Anchor points — pixel pozice slunce na fotce ciferníku
-   *    pro hodiny 6—18 (pravý sluneční čas), získané z původního
-   *    slunecni2.htm.
-   */
-  const ANCHORS: Record<number, { l: number; t: number }> = {
-    6:  { l: 50,  t: 61  },
-    7:  { l: 64,  t: 133 },
-    8:  { l: 98,  t: 190 },
-    9:  { l: 137, t: 227 },
-    10: { l: 176, t: 248 },
-    11: { l: 212, t: 258 },
-    12: { l: 247, t: 260 },
-    13: { l: 280, t: 258 },
-    14: { l: 317, t: 248 },
-    15: { l: 357, t: 227 },
-    16: { l: 398, t: 190 },
-    17: { l: 430, t: 134 },
-    18: { l: 443, t: 61  },
-  };
-  const GNOMON = { l: 247, t: 61 };
+  import { pravySlunecniCas, uhelStinu } from '../utils/slunecni-cas';
 
-  function computeEquationOfTime(now: Date): number {
-    // Dny od 1970-01-01 v lokálním (pražském) čase, jak to dělal originál.
-    const offMs = now.getTimezoneOffset() * 60_000;
-    const localMs = now.getTime() - offMs;
-    const dr = localMs / 86_400_000;
-    const b1 = (dr - 2.7395833) / (365.05 / (2 * Math.PI));
-    const b2 = (dr + 10.047222) / (182.52 / (2 * Math.PI));
-    return -(Math.sin(b1) * 7.9 + Math.sin(b2) * 9.9);
-  }
+  const cas = document.querySelector('[data-solar-time]');
+  const pozdrav = document.querySelector('[data-status-greeting]');
+  const stin = document.querySelector('[data-stin]');
 
-  function greetingFor(h: number, m: number): string {
-    if (h < 6) return 'Dobrou noc';
+  function osloveni(h: number, m: number): string {
+    if (h < 6 || h >= 22) return 'Dobrou noc';
     if (h < 9) return 'Dobré ráno';
     if (h < 11 || (h === 11 && m < 30)) return 'Dobré dopoledne';
-    if ((h === 11 && m >= 30) || h === 12) return 'Dobré poledne';
-    if (h < 18) return 'Dobré odpoledne';
-    if (h < 22) return 'Dobrý večer';
-    return 'Dobrou noc';
-  }
-
-  function pickAnchor(hh: number, mm: number) {
-    // V "noci" (mimo 6—18) posuň o 12 hodin, aby ručička jezdila
-    // pořád po denní oblouku — zachováno z originálu pro UX.
-    let h = hh;
-    if (h < 6) h += 12;
-    if (h > 18) h -= 12;
-
-    if (h < 6) return ANCHORS[6];
-    if (h >= 18 && mm === 0) return ANCHORS[18];
-    if (h >= 18) return ANCHORS[6];
-
-    const cur = ANCHORS[h];
-    const nxt = ANCHORS[h + 1] ?? ANCHORS[18];
-    return {
-      l: cur.l + ((nxt.l - cur.l) * mm) / 60,
-      t: cur.t + ((nxt.t - cur.t) * mm) / 60,
-    };
+    if (h < 13) return 'Dobré poledne';
+    return h < 18 ? 'Dobré odpoledne' : 'Dobrý večer';
   }
 
   function tick() {
-    const now = new Date();
-    const E = computeEquationOfTime(now);
-
-    // Pražský pravý sluneční čas = lokální čas + E (v minutách).
-    const solar = new Date(now.getTime() + E * 60_000);
-    const hh = solar.getHours();
-    const mm = solar.getMinutes();
-
-    const time = document.querySelector('[data-solar-time]');
-    const greet = document.querySelector('[data-status-greeting]');
-    const line = document.querySelector('[data-sun-line]');
-    const marker = document.querySelector('[data-sun-marker]');
-    if (!time || !greet || !line || !marker) return;
-
-    time.textContent =
-      String(hh).padStart(2, '0') + ':' + String(mm).padStart(2, '0');
-    greet.textContent = greetingFor(now.getHours(), now.getMinutes());
-
-    const a = pickAnchor(hh, mm);
-    line.setAttribute('x2', String(a.l));
-    line.setAttribute('y2', String(a.t));
-    line.setAttribute('x1', String(GNOMON.l));
-    line.setAttribute('y1', String(GNOMON.t));
-    marker.setAttribute('cx', String(a.l));
-    marker.setAttribute('cy', String(a.t));
+    const ted = new Date();
+    const minuty = pravySlunecniCas(ted);
+    if (cas) {
+      cas.textContent = `${String(Math.floor(minuty / 60)).padStart(2, '0')}:${String(Math.floor(minuty % 60)).padStart(2, '0')}`;
+    }
+    if (pozdrav) pozdrav.textContent = osloveni(ted.getHours(), ted.getMinutes());
+    // Kladné otočení v SVG jde doleva od svislice dolů, proto minus.
+    stin?.setAttribute('transform', `rotate(${(-uhelStinu(minuty)).toFixed(2)} 248 64)`);
   }
 
-  tick();
-  setInterval(tick, 30_000);
+  if (stin) {
+    tick();
+    setInterval(tick, 10_000);
+  }
 </script>

@@ -1,109 +1,126 @@
 ---
 /**
- * Animovaný táborský orloj — JEDNORUČIČKOVÝ na 24-hodinovém ciferníku
- * s číslicí 24 nahoře. Náhrada původního iframe na
- * hodinarium.eu/tabor/tab.php (server-side PHP renderoval rotaci
- * jednou za načtení; nahradili jsme nativní client-side komponentou
- * podle stejného vzoru jako ZidovskeHodiny / SlunecniHodinyKlementinum).
+ * Táborský orloj — vlastní kresba v SVG podle skutečného číselníku.
+ * Jediná ručka oběhne číselník s číslicí 24 nahoře jednou za 24 hodin.
  *
- * Statické assety (podklad ciferníku + ručička) zrcadlené z
- * hodinarium.eu/tabor/ do /public/img/tabor/clock/ — servírováno z R2 přes cdnUrl (A.26).
+ * Střed číselníku je 0,0. Číslice jsou tahy vysoké 28, dvojka má na orloji
+ * tvar Z. Stojí patkou ke středu.
  */
-import { cdnUrl } from '../utils/cdnImage';
+const CISLICE = [
+  'M0 0Q-8 2-8 14Q-8 26 0 28Q8 26 8 14Q8 2 0 0Z',
+  'M-3 3L1 0V27M-3 28Q1 25 5 28',
+  'M-7 1H7L-7 27H8',
+  'M-6 1H6L-1 11Q8 12 7 20Q5 28-7 27',
+  'M3 28V0L-8 19H8',
+  'M6 0H-4L-5 11Q7 9 7 19Q6 28-6 27',
+  'M5 0Q-7 8-7 19Q-6 28 0 28Q7 27 7 19Q6 12 0 12Q-6 13-7 19',
+  'M-7 1H7Q0 14-1 28',
+  'M0 13Q-6 11-6 6Q-5 0 0 0Q5 0 6 6Q5 11 0 13Q-7 15-7 21Q-6 28 0 28Q6 28 7 21Q7 15 0 13',
+  'M-5 28Q7 20 7 9Q6 0 0 0Q-7 1-7 9Q-6 16 0 16Q6 15 7 9',
+];
+/** Poloviční šířka číslice i s mezerou; jednička je užší. */
+const pul = (c: number) => (c === 1 ? 6 : 10);
+const HODINY = Array.from({ length: 24 }, (_, i) => {
+  const c = [...String(i + 1)].map(Number);
+  if (c.length === 1) return [{ c: c[0], x: 0 }];
+  const s = pul(c[0]) + pul(c[1]);
+  return [{ c: c[0], x: pul(c[0]) - s }, { c: c[1], x: s - pul(c[1]) }];
+});
 ---
-<figure class="tabor-orloj" aria-label="Animace táborského orloje — jednoručičkové 24h hodiny">
-  <div class="tabor-orloj-canvas" data-skladba>
-    <img class="tabor-podklad"
-         src={cdnUrl("/img/tabor/clock/podklad.jpg")}
-         alt="24-hodinový ciferník táborského orloje s číslicí 24 nahoře"
-         width="350" height="262"
-         loading="lazy" decoding="async" />
-    <img class="tabor-rafie"
-         data-tabor-rafie
-         src={cdnUrl("/img/tabor/clock/rafie2.png")}
-         alt=""
-         width="21" height="172" />
-    <time class="tabor-cas" data-tabor-cas>00:00</time>
-  </div>
-  <figcaption><strong>Jediná hodinová ručička</strong> obíhá ciferník jednou za 24 hodin — ukazuje SEČ na ciferníku s číslicí 24 nahoře.</figcaption>
+<figure class="tabor-orloj">
+  <svg
+    viewBox="-220 -220 440 440"
+    role="img"
+    aria-label="Číselník táborského orloje s hodinami 1 až 24; jediná ručka ukazuje aktuální čas"
+  >
+    <defs>
+      <linearGradient id="to-ram" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#8f857d" />
+        <stop offset="0.45" stop-color="#e9e1d6" />
+        <stop offset="1" stop-color="#fffaf0" />
+      </linearGradient>
+      <linearGradient id="to-zlato" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#f3e2a0" />
+        <stop offset="1" stop-color="#b8953f" />
+      </linearGradient>
+      <filter id="to-stin" x="-30%" y="-30%" width="160%" height="160%">
+        <feDropShadow dx="5" dy="7" stdDeviation="4" flood-color="#000" flood-opacity="0.45" />
+      </filter>
+    </defs>
+
+    <rect x="-218" y="-218" width="436" height="436" rx="3" fill="#c2b5aa" stroke="#a1948a" stroke-width="2" />
+    <circle r="204" fill="url(#to-ram)" stroke="#8c8178" stroke-width="1" filter="url(#to-stin)" />
+    <circle r="187" fill="#26323f" stroke="#161d25" stroke-width="3" />
+    <circle r="130" fill="#c9bdb2" stroke="#161d25" stroke-width="3" />
+
+    <g fill="none" stroke="#efe0a4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      {HODINY.map((cislice, i) => (
+        <g transform={`rotate(${(i + 1) * 15}) translate(0 -175)`}>
+          {cislice.map(({ c, x }) => <path d={CISLICE[c]} transform={`translate(${x} 0)`} />)}
+        </g>
+      ))}
+    </g>
+
+    <g filter="url(#to-stin)">
+      <g data-tabor-rafie stroke="#6d5219" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M-2 0H2V78H-2Z" fill="#4a3b1c" />
+        <circle cy="86" r="10" fill="url(#to-zlato)" />
+        <path d="M-7 0L-6 -72H6L7 0Z" fill="url(#to-zlato)" />
+        <path d="M-10 -72H10L8 -84H-8Z" fill="url(#to-zlato)" />
+        <path
+          d="M-8 -84C-13 -92-20 -94-21 -101C-20 -106-14 -104-10 -98L-10 -116C-10 -121-5 -121-5 -116L-4 -126C-4 -131 2 -131 2 -126L3 -116C4 -121 9 -120 9 -115L9 -108C11 -112 15 -110 14 -106C13 -96 11 -90 8 -84Z"
+          fill="url(#to-zlato)"
+        />
+        <path d="M-5 -116V-103M2.5 -116V-103M9 -108V-100" fill="none" />
+        <circle r="14" fill="url(#to-zlato)" />
+        <circle r="4" fill="#4a3b1c" />
+      </g>
+    </g>
+  </svg>
+  <p class="tabor-kontrola">Právě je <time class="tabor-cas" data-tabor-cas>--:--</time></p>
+  <figcaption>Jediná hodinová ručka oběhne číselník jednou za 24 hodin, číslice 24 je nahoře. Kresba podle číselníku na radnici.</figcaption>
 </figure>
 
 <style>
   .tabor-orloj {
     margin: 1.5rem auto;
-    max-width: 350px;
+    max-width: 440px;
+    text-align: center;
   }
 
-  .tabor-orloj-canvas {
-    position: relative;
-    width: 350px;
-    max-width: 100%;
-    aspect-ratio: 350 / 262;
-    border: 1px solid color-mix(in srgb, var(--color-brass) 25%, transparent);
-    border-radius: 2px;
-    overflow: hidden;
-    background: var(--color-bg-deep);
-  }
-
-  .tabor-podklad {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+  .tabor-orloj svg {
     display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .tabor-kontrola {
+    margin: 0.75rem 0 0;
+    text-align: center;
+    text-indent: 0;
   }
 
   .tabor-cas {
-    position: absolute;
-    top: 4%;
-    left: 5%;
-    font-family: ui-monospace, "SF Mono", Menlo, monospace;
-    font-size: 1.5rem;
+    font-size: 1.4em;
     font-weight: 700;
-    color: #000;
-    pointer-events: none;
-    /* Nepoužíváme dark text-shadow, podklad obrazu má zde jasné místo */
-  }
-
-  .tabor-rafie {
-    position: absolute;
-    /* Podle původního tab.php: top 39px, left 165px na ploše 350×262. Střed
-       obrázku leží na ose číselníku, ručička se proto otáčí kolem středu. */
-    top: 14.9%;
-    left: 47%;
-    width: 6%; /* 21 / 350 */
-    height: auto;
-    aspect-ratio: 21 / 172;
-    transform-origin: 50% 50%;
-    transition: transform 200ms ease-out;
-    pointer-events: none;
-  }
-
-  @media (max-width: 540px) {
-    .tabor-cas { font-size: 1.1rem; }
+    font-variant-numeric: tabular-nums;
   }
 </style>
 
 <script>
-  /**
-   * Táborský orloj jednoručičkový: hand obíhá ciferník jednou za 24 h.
-   * Úhel = ((h * 60 + m) / 1440) * 360 ° clockwise from 12 (vrchol = 24).
-   */
+  const cas = document.querySelector('[data-tabor-cas]');
+  const rucka = document.querySelector('[data-tabor-rafie]');
+
+  /** Úhel po směru od číslice 24: celý den = 360°. */
   function tick() {
-    const elCas = document.querySelector<HTMLElement>('[data-tabor-cas]');
-    const elRafie = document.querySelector<HTMLElement>('[data-tabor-rafie]');
-    if (!elCas || !elRafie) return;
-
-    const now = new Date();
-    const h = now.getHours();
-    const m = now.getMinutes();
-
-    elCas.textContent =
-      String(h).padStart(2, '0') + ':' + String(m).padStart(2, '0');
-
-    const deg = ((h * 60 + m) / 1440) * 360;
-    elRafie.style.transform = `rotate(${deg}deg)`;
+    const ted = new Date();
+    const minuty = ted.getHours() * 60 + ted.getMinutes();
+    if (cas) cas.textContent = `${String(ted.getHours()).padStart(2, '0')}:${String(ted.getMinutes()).padStart(2, '0')}`;
+    rucka?.setAttribute('transform', `rotate(${minuty / 4})`);
   }
 
-  tick();
-  setInterval(tick, 30_000);
+  if (rucka) {
+    tick();
+    setInterval(tick, 1000);
+  }
 </script>

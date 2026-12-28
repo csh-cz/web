@@ -24,6 +24,8 @@ import SlunecniHodinyKlementinum from '../components/SlunecniHodinyKlementinum.a
 import TaborOrloj from '../components/TaborOrloj.astro';
 import ZidovskeHodiny from '../components/ZidovskeHodiny.astro';
 import GrafKyvadla from '../components/GrafKyvadla.astro';
+import AnimaceNtp from '../components/AnimaceNtp.astro';
+import KrokAto from '../components/KrokAto.astro';
 import DecimalniCas from '../components/DecimalniCas.astro';
 import PrevodDecimalni from '../components/PrevodDecimalni.astro';
 import PrevodInternetovy from '../components/PrevodInternetovy.astro';
@@ -43,6 +45,8 @@ export const CSH_CONTENT_COMPONENTS = {
   TaborOrloj,
   ZidovskeHodiny,
   GrafKyvadla,
+  AnimaceNtp,
+  KrokAto,
   DecimalniCas,
   PrevodDecimalni,
   PrevodInternetovy,

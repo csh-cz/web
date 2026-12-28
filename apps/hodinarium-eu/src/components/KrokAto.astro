@@ -1,0 +1,120 @@
+---
+/**
+ * Krok elektrických hodin ATO — vlastní schematická kresba místo vypůjčeného
+ * GIFu atopend.gif. Pohyb počítá utils/krokAto.ts.
+ * Direktiva (jen .mdx): ::krok-ato
+ */
+import { obrysKola } from '../utils/krokAto';
+---
+<figure class="krok-ato" data-krok-ato>
+  <svg viewBox="0 0 400 500" role="img" aria-label="Animace kroku hodin ATO: kyvadlo západkou posouvá západkové kolo o jeden zub, zub zvedne kladku na páce, ta sepne kontakt a proud v cívce přitáhne magnet na kyvadle">
+    <rect class="nosnik" x="205" y="26" width="90" height="22" rx="2" />
+    <path class="cara" d="M250 48V84" />
+
+    <path class="vodic" d="M34 150V432H76M60 279V452H76" />
+
+    <g data-kyvadlo>
+      <path class="magnet" d="M118 436Q250 462 334 436V450Q250 476 118 450Z" />
+      <path class="magnet-pol" d="M118 436Q150 443 178 446V460Q150 457 118 450Z" />
+      <rect class="tyc" x="243" y="120" width="14" height="334" />
+      <rect class="blok" x="230" y="84" width="40" height="38" rx="2" />
+      <path class="drzak" d="M270 104H278V236H270Z" />
+      <circle class="osa" cx="274" cy="114" r="3" />
+    </g>
+
+    <g>
+      <rect class="civka" x="72" y="418" width="74" height="50" rx="4" />
+      <path class="vinuti" d="M82 418V468M92 418V468M102 418V468M112 418V468M122 418V468M136 418V468" />
+    </g>
+
+    <path class="zapadka" data-zapadka />
+    <circle class="osa" r="4" data-cep />
+
+    <g data-kolo>
+      <path class="kolo" d={obrysKola()} />
+      <circle class="naboj" r="6" />
+    </g>
+
+    <g data-paka>
+      <path class="paka" d="M0 0H78M0 0V-104" />
+      <circle class="kladka" cx="80" cy="0" r="6" />
+      <circle class="osa" r="4.5" />
+      <circle class="dotek" cx="-4" cy="-104" r="4.5" />
+    </g>
+    <g>
+      <path class="pero" data-pero />
+      <rect class="nosnik" x="24" y="140" width="20" height="12" rx="2" />
+    </g>
+    <path class="blesk" data-blesk d="M66 158L54 178H64L56 198L78 172H67L76 158Z" />
+
+    <g class="popisky">
+      <text x="304" y="42">závěs</text>
+      <text x="302" y="180">kyvadlo</text>
+      <text x="304" y="241">západka</text>
+      <text x="172" y="360" text-anchor="middle">západkové kolo</text>
+      <text x="82" y="190">kontakt</text>
+      <text x="76" y="488">cívka</text>
+      <text x="290" y="488">magnet</text>
+    </g>
+  </svg>
+  <button type="button" class="btn-secondary" data-prepinac>Zastavit</button>
+  <figcaption>Při kyvu doleva posune západka kolo o jeden zub. Zub zvedne kladku na páce, kontakt se sepne a cívka přitáhne magnet, takže kyvadlo dostane popud. Jakmile kladka spadne ze zubu, proud se přeruší. Schéma, výchylka je pro názornost zvětšená.</figcaption>
+</figure>
+
+<style>
+  .krok-ato {
+    margin: 1.5rem auto;
+    max-width: 460px;
+    padding: 1rem;
+    text-align: center;
+    background: var(--color-bg-elevated);
+    border: 1px solid color-mix(in srgb, var(--color-brass) 25%, transparent);
+    border-radius: 2px;
+  }
+  svg { display: block; width: 100%; height: auto; }
+  figcaption { margin-top: 0.75rem; }
+  button { margin-top: 0.5rem; }
+  .nosnik { fill: #6b6258; stroke: #3b352e; stroke-width: 1.5; }
+  .cara { stroke: var(--color-text); stroke-width: 2; }
+  .tyc { fill: #b98e58; stroke: #6d4c23; stroke-width: 1.5; }
+  .blok, .drzak { fill: #d8b45a; stroke: #7d5f1f; stroke-width: 1.5; }
+  .zapadka { fill: none; stroke: #7d5f1f; stroke-width: 6; stroke-linejoin: round; stroke-linecap: round; }
+  .kolo { fill: #d8b45a; stroke: #7d5f1f; stroke-width: 1.5; stroke-linejoin: round; }
+  .naboj, .osa { fill: #3b352e; }
+  .paka { fill: none; stroke: #6f7f8c; stroke-width: 5; stroke-linejoin: round; stroke-linecap: round; }
+  .kladka { fill: #c6d0d8; stroke: #46525c; stroke-width: 2; }
+  .dotek { fill: #b8653a; }
+  .pero { fill: none; stroke: #b8653a; stroke-width: 3; stroke-linecap: round; }
+  .vodic { fill: none; stroke: #8c5a3a; stroke-width: 2.5; }
+  .civka { fill: #a8552c; fill-opacity: 0.8; stroke: #5f2c13; stroke-width: 2; }
+  .vinuti { stroke: #5f2c13; stroke-width: 2; }
+  .magnet { fill: #7c8791; stroke: #46525c; stroke-width: 1.5; }
+  .magnet-pol { fill: #b3392b; }
+  .blesk { fill: #e0a100; stroke: #7a5200; stroke-width: 1; opacity: 0; }
+  .sepnuto .blesk { opacity: 1; }
+  .sepnuto .vodic { stroke: #e0a100; }
+  .sepnuto .civka { fill: #e0843a; }
+  .popisky { fill: var(--color-text-soft); font-size: 16px; }
+</style>
+
+<script>
+  import { animuj } from '../utils/animace';
+  import { stavKroku, KOLO, PAKA } from '../utils/krokAto';
+
+  document.querySelectorAll<HTMLElement>('[data-krok-ato]').forEach((el) => {
+    const d = (n: string) => el.querySelector(`[data-${n}]`)!;
+    const [kyvadlo, zapadka, cep, kolo, paka, pero] = ['kyvadlo', 'zapadka', 'cep', 'kolo', 'paka', 'pero'].map(d);
+    const f = (n: number) => n.toFixed(2);
+    animuj(el, (cas) => {
+      const s = stavKroku(cas);
+      kyvadlo.setAttribute('transform', `rotate(${f(s.kyvadlo)} 250 66)`);
+      cep.setAttribute('cx', f(s.cep.x));
+      cep.setAttribute('cy', f(s.cep.y));
+      zapadka.setAttribute('d', `M${f(s.cep.x + 14)} ${f(s.cep.y)}L${f(s.hrot.x + 20)} ${f(s.hrot.y - 14)}L${f(s.hrot.x)} ${f(s.hrot.y)}`);
+      kolo.setAttribute('transform', `translate(${KOLO.x} ${KOLO.y}) rotate(${f(s.kolo)})`);
+      paka.setAttribute('transform', `translate(${PAKA.x} ${PAKA.y}) rotate(${f(s.paka)})`);
+      pero.setAttribute('d', `M34 150Q34 180 ${f(s.pero)} ${PAKA.y - 100}`);
+      el.classList.toggle('sepnuto', s.sepnuto);
+    }, 0.5);
+  });
+</script>
