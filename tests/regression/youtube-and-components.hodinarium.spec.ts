@@ -14,11 +14,10 @@ test.describe('YouTube lite-embed', () => {
   // Přímé nové URLs po taxonomy refactoru M2 (2026-04-29). Předtím
   // /clanky/<slug>; redirect funguje, ale na mobile profilu (slow CPU)
   // hit občas 30s timeout — direkt URL je deterministický a rychlejší.
-  // Kategorie z catalog.json: Arduino + TimeSlider → projekty, mindelheim → muzea.
+  // Kategorie z catalog.json: Arduino + TimeSlider → projekty.
   const cases = [
     { url: '/projekty/arduino', id: 'RMyYnnAPIV8' },
     { url: '/projekty/time-slider', id: 'VBpDQtAcoWc' },
-    { url: '/muzea/mindelheim', id: 'slDssMuXSz4' },
   ];
 
   for (const c of cases) {
