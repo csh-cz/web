@@ -11,7 +11,7 @@ lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:33.689Z"
 ---
-Sezóna 2013 byla ve Věžním muzejíčku zahájena trochu předčasně. Nestačili jsme ani nainstalovat letošní přírůstky, což jsou zejména dva barokní věžní hodinové stroje a vtrhl k nám "Faust". V sobotu 17. 2. 2013 byl totiž ve Věžním muzejíčku, ve zvonařství i na zámku Brandlín osvobozován z prokletí. Obruče lámaly děti ze Zvole. Následně Faust ústy hlavního pořadatele pana Jiřího Knébla poděkoval panu Královi z Věžního muzejíčka, zvonaři panu Votrubovi a paní Hájkové i Kratochvílové ze zámku Brandlín. Celou akci pak popsal na stránkách [www.woleschko.cz](http://www.woleschko.cz/) odkud jsme převzali následující text i fotografie.
+Sezóna 2013 byla ve Věžním muzejíčku zahájena trochu předčasně. Nestačili jsme ani nainstalovat letošní přírůstky, což jsou zejména dva barokní věžní hodinové stroje a vtrhl k nám "Faust". Dne 17. 2. 2013 byl totiž ve Věžním muzejíčku, ve zvonařství i na zámku Brandlín osvobozován z prokletí. Obruče lámaly děti ze Zvole. Následně Faust ústy hlavního pořadatele pana Jiřího Knébla poděkoval panu Královi z Věžního muzejíčka, zvonaři panu Votrubovi a paní Hájkové i Kratochvílové ze zámku Brandlín. Celou akci pak popsal na stránkách [www.woleschko.cz](http://www.woleschko.cz/) odkud jsme převzali následující text i fotografie.
 
 Na své zlomení čeká další obruč. Pochopitelně, protože se již podruhé děti z Matýskovy třídy vydaly na cestu, aby pomohly vysvobodit Fausta z jeho prokletí. O té první obruči jsem si tu psal vloni před prázdninami. Teď je na řadě ta druhá. Jestli všechno dobře dopadne, bude zlomena zítra dopoledne. To totiž děti složí stroj, který objevily v Síni Času.
 

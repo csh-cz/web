@@ -56,7 +56,7 @@ Termín **[ručkové soukolí](/slovnik/ruckove-soukoli)** (Martínek–Řehoř 
 
 - **Sluneční ručka** — otáčí se 1× za 24 h, ukazuje pravý sluneční čas po obvodu astrolábu.
 - **Měsíční ručka** — otáčí se 1× za **24 h 50 min 28 s** (synodický měsíční den), ukazuje polohu Měsíce na obloze.
-- **Ekliptika** — kruhový pás se znameními zvěrokruhu, otáčí se proti rotaci Slunce 1× za **23 h 56 min 4 s** (siderický den).
+- **Ekliptika** — kruhový pás se znameními zvěrokruhu, otáčí se stejným směrem jako sluneční ručka, jen o něco rychleji: 1× za **23 h 56 min 4 s** (siderický den).
 - **Kalendář** — denní disk (Mánesovo kalendárium na Pražském orloji), otáčí se 1× za rok (365,25 dne).
 - **Fáze Měsíce** — koule, plovoucí indikátor nebo otáčející se disk.
 - **Planety** *(historicky)* — Strasbourg, Lyon, Praha mají různé řešení; planetní indikátory s vlastními převody pro Merkur (88 dní), Venuši (224 dní), Mars (687 dní), Jupiter (12 let), Saturn (29 let).

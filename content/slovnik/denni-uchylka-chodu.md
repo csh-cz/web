@@ -49,7 +49,7 @@ references:
   - bibKey: martinekZakladyHodinarstvi1964
     title: 'Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964, s. 19.'
     pages: "19"
-    citace: 'Tab. 1: „Úchylky chodu způsobené proměnlivou velikostí vratné síly. Základní amplituda × úchylka chodu v s/dan vyvolaná nestálostí amplitudy v rozsahu ±0,5° / ±1° / ±2°.“'
+    citace: 'Tab. 1: „Úchylky chodu způsobené proměnlivou velikostí vratné síly. Úchylka chodu v s/den vyvolaná nestálostí amplitudy v rozsahu ±1 % / ±2 % / ±5 %.“'
     note: 'Tabulka denní úchylky chodu v sekundách za den (s/d) pro různé amplitudy a jejich kolísání.'
     key: mr-1964
     zoteroKey: LXZWE6KE
@@ -83,7 +83,7 @@ Při čtení odborné literatury proto **kontrolujte konvenci** podle kontextu.
 | **Křemenné hodinky** (běžné) | ±0,5 s/d | Spotřební elektronika |
 | **Riefler observatorní regulátor** | ±0,01 s/d | Hvězdárny 1890–1950 |
 | **COSC mechanický chronometr** | -4 až +6 s/d | Luxusní hodinky (Rolex, Omega) |
-| **ISO 3159** | ±10 s/d | Mechanický chronometr |
+| **ISO 3159** | -4 až +6 s/d | Mechanický chronometr |
 | **Běžné mechanické hodinky** | ±20–30 s/d | Spotřební mechanika |
 | **Věžní hodiny — kvalitní (Mannhardt, Skála)** | ±5–10 s/d | Restaurované |
 | **Věžní hodiny — typické historické** | ±30–60 s/d | Většina venkovských kostelů |

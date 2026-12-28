@@ -66,7 +66,7 @@ V opravářské praxi se podle Bureše ve vratných krocích setkáme s pěti ty
 - **kotvový krok** (Robert Hooke / William Clement, ~1670)
 - **Grahamův krok / klidový** (George Graham, 1715)
 - **Amantův kolíčkový krok** (Pierre Amant, ~1741)
-- **válečkový / cylindrový krok** (Tomáš Tompion ~1695, Graham 1720)
+- **válečkový / cylindrový krok** (Tomáš Tompion ~1695, Graham 1726)
 - **chronometrový krok** (Pierre Le Roy ~1748, Earnshaw)
 - **Robertův krok** (Adolphe Robert, 1852)
 - **Hippův přerušovač** (Matthäus Hipp, 1843, elektromechanický)

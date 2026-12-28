@@ -61,7 +61,7 @@ kde **ϕ** je amplituda ve stupních, **R** denní zpoždění v sekundách za d
 
 Tab. 1 (Martínek-Řehoř 1964, s. 19) — úchylka chodu způsobená nestálostí amplitudy:
 
-| Základní amplituda | Úchylka při kolísání ±0,5° | ±1° | ±2° |
+| Základní amplituda | Úchylka při kolísání amplitudy o ±1 % | ±2 % | ±5 % |
 |---|---|---|---|
 | ±0,5° | 0,01 s/d | 0,02 s/d | 0,04 s/d |
 | ±1° | 0,03 | 0,07 | 0,16 |
@@ -70,7 +70,7 @@ Tab. 1 (Martínek-Řehoř 1964, s. 19) — úchylka chodu způsobená nestálost
 | ±10° | 3,3 | 6,6 | 16,5 |
 | ±20° | 13,2 | 26,4 | 66 |
 
-**Důležitý insight**: čím **větší základní amplituda**, tím **více se zhoršuje chod hodin** při sebemenším kolísání amplitudy. Proto se **přesné hodiny stavějí s velmi malou amplitudou** (1°–1,5°), kde i 100% kolísání amplitudy způsobí jen drobné kolísání chodu.
+**Důležitý insight**: čím **větší základní amplituda**, tím **více se zhoršuje chod hodin** při sebemenším kolísání amplitudy. Proto se **přesné hodiny stavějí s velmi malou amplitudou** (1°–1,5°), kde kolísání amplitudy o několik procent způsobí jen drobné kolísání chodu.
 
 ### Praktické řešení
 

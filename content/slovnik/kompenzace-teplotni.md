@@ -25,7 +25,7 @@ pribuzne:
 
 ## Výklad
 
-**Problém**: kovová tyč kyvadla se v létě prodlouží (například ocel: 12·10⁻⁶ /K), což zpomalí hodiny — rozdíl 1 °C způsobí cca 0,4 sekundy zpoždění za den. U přesných hodin (chronometry, hvězdárenské regulátory) je nutné teplotní vliv vykompenzovat.
+**Problém**: kovová tyč kyvadla se v létě prodlouží (například ocel: 12·10⁻⁶ /K), což zpomalí hodiny — rozdíl 1 °C způsobí cca 0,5 sekundy zpoždění za den. U přesných hodin (chronometry, hvězdárenské regulátory) je nutné teplotní vliv vykompenzovat.
 
 Sušický 1900 popisuje **4 základní typy** kompenzace podle umístění:
 1. **Nad osou kyvadla** — bimetalový proužek (ocel + mosaz), zdvíhal/snižoval závěs

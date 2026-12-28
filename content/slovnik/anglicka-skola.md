@@ -35,7 +35,7 @@ hluboké 19. století byl hodinářské labutí píseň), ale dlouhodobě
 | Rok | Vynálezce | Vynález |
 |---|---|---|
 | 1670 | Robert Hooke / William Clement | **kotvový krok** (zvratný) |
-| 1695 | Thomas Tompion | **válečkový (cylindrový) krok** (i když kontroverzní atribuce vs Graham 1720) |
+| 1695 | Thomas Tompion | **válečkový (cylindrový) krok** (i když kontroverzní atribuce vs Graham 1726) |
 | 1715 | George Graham | **klidový kotvový krok** |
 | 1721 | George Graham | **rtuťové kompenzační kyvadlo** |
 | 1726 | John Harrison | **roštové kompenzační kyvadlo** (gridiron) |

@@ -50,10 +50,10 @@ Tato dohoda položila základ pro **éru síťových (elektrických) hodin**, kt
 
 ### Princip přesnosti
 
-Provozovatel evropské synchronní sítě (ENTSO-E) garantuje:
+V evropské synchronní síti (ENTSO-E) platí:
 
-- **Krátkodobou stabilitu**: ±0,2 Hz okamžitě (max. ±200 ms za den)
-- **Dlouhodobou integraci**: kumulovaná chyba synchronního času sítě **nepřesáhne ±20 sekund** za týden
+- **Krátkodobá stabilita**: odchylka nejvýš ±0,2 Hz (kdyby trvala celý den, hodiny by se rozešly asi o 6 minut)
+- **Dlouhodobá integrace**: jakmile kumulovaná chyba synchronního času sítě **překročí ±20 sekund**, frekvence se upraví
 - **Reset**: dispatcher provádí kompenzaci frekvenčním biásem (±0,01 Hz) tak, aby kumulovaná chyba „synchronního času“ sítě byla průměrně nulová
 
 To znamená, že **každé hodiny napájené přímo ze sítě s synchronním motorem mají měsíční chybu řádově ±10–20 sekund** — což pro běžnou domácí ani institucionální aplikaci stačí. Pro vyšší přesnost (telekomunikace, observatoře) se vyvinuly **krystaly** (od 30. let) a [atomové hodiny](https://en.wikipedia.org/wiki/Atomic_clock) (od 50. let).

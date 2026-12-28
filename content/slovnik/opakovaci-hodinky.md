@@ -39,12 +39,12 @@ Trojí typ podle granularity:
 
 2. **Five-minute repeater** (pětiminutová) — kompromis 18. století.
  Bije hodiny + počet pětiminutových intervalů. Příklad 7:35 → 7 +
- 7×ding-dong = 14 úderů.
+ 7×ding-dong = 21 úderů.
 
 3. **Minute repeater** (minutová) — vrchol komplikace (od 1750,
  Breguet zdokonalil). Bije hodiny nízkým, čtvrtě dvojitým, **minuty
  v rámci čtvrti** vysokým. Příklad 7:38 → 7 nízkých + 2 dvojité
- (= 30 min) + 8 vysokých = 21 úderů. Trvá až 30 sekund.
+ (= 30 min) + 8 vysokých = 19 úderů. Trvá až 30 sekund.
 
 **Aktivace:**
 - **Repetirstückchen** (Špatný 1882: „spoušť opakovací“) — tlačítko

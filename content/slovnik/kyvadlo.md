@@ -32,14 +32,14 @@ Kyvadlo přivedl do hodinářství **Christiaan Huygens v roce 1657** — jeho p
 
 Bureš 1965 v učebnici „Hodinové stroje I“ (s. 50–53, kap. 2 *Regulátor chodu*) systematicky rozlišuje dvě úrovně modelu:
 
-- **Kyvadlo matematické** — idealizace: bodová hmota na nehmotné niti délky *L*. Doba kyvu jen funkce délky a tíhového zrychlení: $T = 2\pi\sqrt{L/g}$.
+- **Kyvadlo matematické** — idealizace: bodová hmota na nehmotné niti délky *L*. Doba celého kmitu (tam i zpět) je jen funkcí délky a tíhového zrychlení: $T = 2\pi\sqrt{L/g}$.
 - **Kyvadlo fyzické** — reálné hodinové kyvadlo s **tyčí + čočkou**. Bureš: *„Takové kyvadlo kýve rychleji než stejně dlouhé kyvadlo matematické. Je to pochopitelné proto, že každou částici fyzického kyvadla musíme považovat za samostatné kyvadlo matematické. Poněvadž kratší kyvadla mezi nimi by sama o sobě kývala rychleji, urychlují tak kyvy kyvadel delších.“*
 
 ### Činná délka kyvadla (Bureš 1965)
 
 > *„Činnou délku fyzického kyvadla tvoří vzdálenost od bodu otáčení (tj. závěsu) do **středního bodu kyvu**. Střední bod kyvu se nachází u kyvadla fyzického uprostřed mezi středem (těžištěm) čočky a těžištěm kyvadla.“* (s. 52)
 
-Pro praktický výpočet se proto **činná délka** ≠ skutečná délka tyče; pro vteřinové kyvadlo (T = 1 s) je činná délka ~994 mm při g = 9,81 m/s².
+Pro praktický výpočet se proto **činná délka** ≠ skutečná délka tyče; pro vteřinové kyvadlo (kyv 1 s, celý kmit T = 2 s) je činná délka ~994 mm při g = 9,81 m/s².
 
 ### Hvězdný vs sluneční čas (Bureš 1965)
 
@@ -50,8 +50,8 @@ Bureš zaznamenává specifický astronomický detail:
 Cesta Země kolem Slunce trvá 365,2422 slunečních a 366,2422 hvězdných dnů — hvězdný den je tedy o 3 min 56 s kratší, což vyžaduje odpovídající kratší kyvadlo u astronomických observačních hodin.
 
 Konstrukční varianty:
-- **Vteřinové kyvadlo** — délka cca 99 cm, doba kyvu 1 s (pro stojací regulátory, věžní hodiny)
-- **Půlvteřinové kyvadlo** — délka cca 25 cm, doba kyvu 0,5 s (vídeňské sloupkové hodiny)
+- **Vteřinové kyvadlo** — délka cca 99 cm, jeden kyv 1 s, celý kmit 2 s (pro stojací regulátory, věžní hodiny)
+- **Půlvteřinové kyvadlo** — délka cca 25 cm, jeden kyv 0,5 s, celý kmit 1 s (vídeňské sloupkové hodiny)
 - **Krátké kyvadlo** — pro stolní hodiny
 
 Komponenty:

@@ -44,7 +44,7 @@ pribuzne:
   - krok
   - setrvacka
   - berthouduv-krok
-definice: "Volný zarážkový krok (free detent escapement) pro mořské chronometry. Setrvačka kýve plně volně mimo dva krátké okamžiky: odjištění zubu krokového kola pružinovou zástavkou a předání popudu paletě. Vynalezl Thomas Earnshaw (1749–1814) roku 1782 v Anglii. Standardní krok pro mořské chronometry 19.–20. století, používán dodnes ve sběratelských a vědeckých chronometrech."
+definice: "Volný zarážkový krok (free detent escapement) pro mořské chronometry. Setrvačka kýve plně volně mimo dva krátké okamžiky: odjištění zubu krokového kola pružinovou zástavkou a předání popudu paletě. Vynalezl Thomas Earnshaw (1749–1829) roku 1782 v Anglii. Standardní krok pro mořské chronometry 19.–20. století, používán dodnes ve sběratelských a vědeckých chronometrech."
 crossRefs:
   kroky:
     - earnshawuv-krok
@@ -52,7 +52,7 @@ references:
   - bibKey: kralovstviHodin
     title: "Království hodin — Slovníček"
     url: "https://kralovstvihodin.cz/slovnicek/"
-    note: "„krok chronometrický earnshawův — krok Thomase Earnshawa (1749–1814) patřící do skupiny volných zarážkových kroků.“"
+    note: "„krok chronometrický earnshawův — krok Thomase Earnshawa (1749–1814) patřící do skupiny volných zarážkových kroků.“ (Správný rok úmrtí je 1829.)"
     key: kh-earnshawuv
   - bibKey: bernerFHS
     title: "Berner G.-A., *Illustrated Professional Dictionary of Horology*."
@@ -74,7 +74,7 @@ references:
 
 ## Výklad
 
-**Volný zarážkový krok** (anglicky *spring detent escapement*) — nejpřesnější mechanický krok pro **mořské chronometry**. Vynalezl jej anglický hodinář **Thomas Earnshaw** (1749–1814) roku **1782**. Klíčový rys: **setrvačka kýve plně volně** mimo dva krátké okamžiky:
+**Volný zarážkový krok** (anglicky *spring detent escapement*) — nejpřesnější mechanický krok pro **mořské chronometry**. Vynalezl jej anglický hodinář **Thomas Earnshaw** (1749–1829) roku **1782**. Klíčový rys: **setrvačka kýve plně volně** mimo dva krátké okamžiky:
 
 1. **Odjištění** — paleta na setrvačce vychýlí pružinovou zástavku (*detent spring*), což uvolní zub krokového kola
 2. **Popud** — uvolněný zub předá popud impulsní paletě setrvačky

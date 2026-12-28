@@ -32,12 +32,12 @@ Vynálezem grande sonnerie v náramkové formě:
 
 | Čas | Petite sonnerie | Grande sonnerie |
 |---|---|---|
-| 14:15 | ding (1 čtvrt) | bong-bong-bong-bong-bong-bong-bong-bong-bong-bong-bong-bong-bong-bong + ding-dong (2× hodiny + 14× hodin + 1 čtvrt = 14 + 1) |
-| 14:30 | ding-dong (2 čtvrti) | 14 hodin + 2 čtvrti |
-| 14:45 | ding-dong-ding (3 čtvrti) | 14 hodin + 3 čtvrti |
-| 15:00 | 4 čtvrti + 15 hodin | 4 čtvrti + 15 hodin |
+| 14:15 | ding (1 čtvrt) | bong-bong + ding (2 hodiny + 1 čtvrt) |
+| 14:30 | ding-dong (2 čtvrti) | 2 hodiny + 2 čtvrti |
+| 14:45 | ding-dong-ding (3 čtvrti) | 2 hodiny + 3 čtvrti |
+| 15:00 | 4 čtvrti + 3 hodiny | 4 čtvrti + 3 hodiny |
 
-Tj. v 14:15 grande zazní **15× úderů** (14 hodin + 1 čtvrť), zatímco
+Tj. v 14:15 grande zazní **3 údery** (2 hodiny + 1 čtvrť), zatímco
 petite **1×** (jen čtvrť). Energy/akustická náročnost grande je 4×–8×
 větší.
 

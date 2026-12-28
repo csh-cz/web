@@ -77,7 +77,7 @@ references:
 kde:
 - **T** = doba kyvu (s)
 - **L** = [aktivní délka kyvadla](/slovnik/kyvadlo) (m) — Bureš 1965 s. 53
-- **g** = tíhové zrychlení (9,80665 m/s² na rovníku, 9,832 m/s² na pólu)
+- **g** = tíhové zrychlení (asi 9,780 m/s² na rovníku, 9,832 m/s² na pólu; normální hodnota je 9,80665 m/s²)
 
 **Pro setrvačku** s vláskem:
 
@@ -87,13 +87,14 @@ kde:
 - **J** = moment setrvačnosti setrvačky (kg·m²)
 - **D** = direkční moment vlásku (N·m/rad)
 
-**Pozor na terminologii:** Bureš nazývá kyvem jen **polovinu kmitu** (1965, s. 52), a proto pro dobu kyvu setrvačky uvádí poloviční hodnotu, T = π · √(J/D) (1974, s. 5). Zde uvedené vzorce platí pro celý kmit tam i zpět.
+**Pozor na terminologii:** Bureš nazývá kyvem jen **polovinu kmitu** (1965, s. 52), a proto pro dobu kyvu setrvačky uvádí poloviční hodnotu, T = π · √(J/D) (1974, s. 5). V tomto pojetí má vteřinové kyvadlo dobu kyvu 1 s. Zde uvedené vzorce platí pro celý kmit tam i zpět.
 
 ### Typické hodnoty doby kyvu
 
 | Stroj | Doba kyvu T | Frekvence f = 1/T |
 |---|---|---|
-| **Vteřinové kyvadlo** (Riefler, Big Ben) | **2,000 s** | 0,5 Hz |
+| **Dvouvteřinové kyvadlo** (Big Ben) | **4,000 s** | 0,25 Hz |
+| **Vteřinové kyvadlo** (Riefler) | **2,000 s** | 0,5 Hz |
 | **Půlsekundové kyvadlo** | **1,000 s** | 1 Hz |
 | **Čtvrťsekundové kyvadlo** | **0,500 s** | 2 Hz |
 | **Setrvačka 18 000 bph** | 0,400 s | 2,5 Hz |
@@ -109,9 +110,10 @@ kde:
 
 - **Aktivní délka L ≈ 994 mm** (pro g = 9,81 m/s²)
 - Jeden půldobový kyv = **1 sekunda** (přímo ukazuje sekundu)
-- Big Ben (Westminster Great Clock 1859): T = 2 s, čočka 14 kg
-- Riefler observatorní (1890): T = 2 s, kompenzační invarové kyvadlo
+- Riefler, observatorní hodiny: T = 2 s, kompenzační kyvadlo (rtuťové, patent 1891, později invarové)
 - Klementinum (Praha 1900): T = 2 s
+
+Velké věžní hodiny mívají i delší kyvadlo. Westminster Great Clock (Big Ben, 1859) má kyvadlo dlouhé 4,4 m o hmotnosti 310 kg, jehož jeden kyv trvá 2 s, tedy celý kmit T = 4 s ([UK Parliament](https://www.parliament.uk/about/living-heritage/building/palace/big-ben/facts-figures/great-clock-facts/)).
 
 ### Cirkulární chyba
 

@@ -64,7 +64,7 @@ references:
 
 **Moderní ekvivalent mechanického kroku** — místo mechanického oscilátoru a paletek řídí pohyb ručky **elektronický mikroprocesor**, který v daný okamžik vydá impulz krokovému motoru. Referenčním zdrojem signálu obvykle:
 
-- **Krystalový oscilátor 32 768 Hz** (= 2^15 — standard pro quartz hodinky/hodiny od 1969)
+- **Krystalový oscilátor 32 768 Hz** (= 2^15 — pozdější standard křemenných hodinek a hodin; první křemenné náramkové hodinky Seiko Astron z roku 1969 měly 8 192 Hz)
 - **GPS** (atomový čas přes družice)
 - **DCF77** (rádiový signál z německé Mainflingen pro střední Evropu)
 - **NTP server přes Internet** (chytré hodiny, počítače)
