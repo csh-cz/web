@@ -7,6 +7,7 @@
  *   - [text](url) → <a href="url">text</a>
  *   - `code` → <code>code</code>
  *   - dvojité \n\n → odstavec </p><p>
+ *   - \* → hvězdička („\*1818" = narozen), ne kurzíva
  *
  * Escapuje HTML pro bezpečnost (proti XSS).
  *
@@ -15,6 +16,9 @@
 function escapeHtml(s: string): string {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
+
+/** Zástupný znak za `\*`, než proběhne převod tučného písma a kurzívy. */
+const ESCAPED_STAR = '\uE000';
 
 export interface TinyMarkdownOptions {
   /** Pokud true, markdown link `[text](url)` se převede jen na `text`
@@ -38,6 +42,7 @@ export interface TinyMarkdownOptions {
 export function stripMarkdown(s: string | undefined | null): string {
   if (!s) return '';
   return s
+    .replace(/\\\*/g, ESCAPED_STAR)
     .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
     .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
     .replace(/\*\*((?:(?!\n\s*\n)[^*])+)\*\*/g, '$1')
@@ -46,6 +51,7 @@ export function stripMarkdown(s: string | undefined | null): string {
     .replace(/`([^`]+)`/g, '$1')
     .replace(/\s*\n\s*/g, ' ')
     .replace(/\s+/g, ' ')
+    .replaceAll(ESCAPED_STAR, '*')
     .trim();
 }
 
@@ -54,7 +60,7 @@ export function tinyMarkdown(
   options: TinyMarkdownOptions = {}
 ): string {
   if (!s) return '';
-  let html = escapeHtml(s);
+  let html = escapeHtml(s).replace(/\\\*/g, ESCAPED_STAR);
   // Inline code `code`
   html = html.replace(/`([^`]+)`/g, '<code>$1</code>');
   // Markdown links [text](url) — volitelně bez <a> wrapperu
@@ -75,6 +81,7 @@ export function tinyMarkdown(
     .split(/\n\n+/)
     .map((p) => `<p>${p.replace(/\n/g, ' ')}</p>`)
     .join('');
+  html = html.replaceAll(ESCAPED_STAR, '*');
   // Remove wrapping <p> if it's a single paragraph and only contains inline content
   // (caller can decide; default keep <p>)
   return html;

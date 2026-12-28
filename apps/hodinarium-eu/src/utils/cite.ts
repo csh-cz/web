@@ -130,6 +130,9 @@ export function formatCite(bibKey: string, opts: FormatOptions = {}): string | n
   // Citeproc vrací <div class="csl-entry">…</div> — strip wrapper, vrať inner
   html = html.replace(/^<div[^>]*>([\s\S]*)<\/div>\s*$/m, '$1').trim();
 
+  // Název končící tečkou („… — Wikipedie.") + tečka ze stylu = dvě tečky.
+  html = html.replace(/\.<\/i>\./g, '.</i>');
+
   // Pokud má caller `pages` override, přidej " s. <pages>" za větu citace.
   if (opts.pages) {
     html += ` s. ${opts.pages}.`;
