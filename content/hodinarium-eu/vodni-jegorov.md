@@ -25,6 +25,6 @@ Pan doktor Jegorov píše: *".... vše je založeno na přesném vyvážení ký
 
 *Jedno symbolické okénko ukazuje minuty, druhé hodiny. Čísla jsem vyřezal z bronzové planžety a každé číslo je přichyceno do kol dvěma dvoumilimetrovými mosaznými nýtky - to mi dalo velkou práci, protože vrtat nerez tenkým vrtáčkem a navíc jsem měl jediný, to dalo hlídání. Samotná konstrukce je z černé žuly - dioritu s vyztužením a spojením nerezovými trubkami. Kyvadlový efekt dělá symbolická plachetnice zavěšená na spodině viklanu, dolaďování se děje na horní hraně viklanu posuvným závažím. Vše je z mosazi a nerezu."*
 
-Tolik tedy pan doktor o svých hodinách a k informacím přidal ještě další zajímavost:"... hodiny od sochaře Elmsteinera, které byly v v Reichethalu, koupil soukromník z Vídně za **38.000 EURO**. Město Reichenthal na to nedosáhlo."
+Tolik tedy pan doktor o svých hodinách a k informacím přidal ještě další zajímavost:"... hodiny od sochaře Elmsteinera, které byly v Reichethalu, koupil soukromník z Vídně za **38.000 EURO**. Město Reichenthal na to nedosáhlo."
 
 Jsme rádi, že jsme pana doktora egorova "objevili". Jsme rádi, že existují lidé, kteří vytvářejí tak úžasné věci.

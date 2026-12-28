@@ -32,7 +32,7 @@ references:
     key: bures-1965
   - bibKey: martinekZakladyHodinarstvi1964
     title: "Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964."
-    note: 'Nátahové ústrojí — rohatka s západkou pro zajištění proti zpětnému odvíjení; korunkový nátah u kapesních hodinek (Adrien Phillipe 1842).'
+    note: 'Nátahové ústrojí — rohatka s západkou pro zajištění proti zpětnému odvíjení; korunkový nátah u kapesních hodinek (Adrien Philippe 1842).'
     key: mr-1964
   - bibKey: martinekMechanischeUhren1968
     title: "Martínek B., Řehoř J., *Mechanische Uhren*. SNTL/DE překlad, Praha 1968."

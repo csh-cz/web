@@ -37,8 +37,7 @@ Sušický 1900 popisuje **4 základní typy** kompenzace podle umístění:
 
 Klíčové vynálezy:
 - **George Graham 1721** — rtuťové kyvadlo (rtuť v nádobě se roztáhne nahoru, zatímco tyč dolů; doba kyvu konstantní)
-- **George Graham 1721** — roštové kompensační kyvadlo (Sladkovský: „v roce 1721 rtuťové a roštové kompensační kyvadlo“)
-- **John Harrison 1726** — gridiron pendulum (rošt) — předchozí Grahamova konstrukce
+- **John Harrison 1726** — roštové kyvadlo (angl. *gridiron pendulum*). Sladkovský 1947 připisuje i roštové kyvadlo Grahamovi („v roce 1721 rtuťové a roštové kompensační kyvadlo“), obecně se však za jeho vynálezce považuje Harrison.
 - **John Arnold 1780** — kompensační (bimetalová) setrvačka pro chronometry
 - **Charles Édouard Guillaume 1896** — slitina **invar** (nikl-ocel), eliminuje potřebu mechanické kompenzace pro běžné chody
 

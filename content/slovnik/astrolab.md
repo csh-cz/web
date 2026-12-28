@@ -31,7 +31,7 @@ references:
 
 ## Stručně
 
-Astroláb je **původně samostatný astronomický přístroj** používaný od starověku (vrcholný rozvoj v islámském světě 9.–13. století, evropský recepce přes Andalusii a Sicílii). V hodinářství 14.–15. století se princip astrolábu **mechanizoval** — stal se základem astronomických číselníků prvních orlojů (Padova 1344, Praha 1410).
+Astroláb je **původně samostatný astronomický přístroj** používaný od starověku (vrcholný rozvoj v islámském světě 9.–13. století, evropská recepce přes Andalusii a Sicílii). V hodinářství 14.–15. století se princip astrolábu **mechanizoval** — stal se základem astronomických číselníků prvních orlojů (Padova 1344, Praha 1410).
 
 ## Mechanický astroláb u orlojů
 
@@ -45,7 +45,7 @@ Pro detailní výklad mechaniky viz Skála 2013 — *Nepřesnosti v konstrukci p
 
 ## Hlavní mechanické astroláby v Evropě
 
-- **Padova** (1344, Jacopo de Dondi — *astrarium*)
+- **Padova** (1364, Giovanni de Dondi — *astrarium*)
 - **Praha** (1410, Mikuláš z Kadaně)
 - **Olomouc** (15. století)
 - **Strasburg** (1352, přestavován 1574 a 1843)

@@ -27,7 +27,7 @@ varianty:
     note: 'Souborný moderní badatelský termín pro 24hodinový ab-occasu systém — používáno Ungererem 1926 („heures italiennes ou bohémiennes“), v cs literatuře Šolc 2009 jako „staročeský či italský čas“.'
   - term: sistema orario a 6 ore
     status: preferred
-    note: 'Italský termín pro **variantu** zavedenou papežem Klimentem VII. (kolem 1537): odbíjení 1–6 čtyřikrát denně (Arnaldi 2006, cit. Ranieri 1887). Užíváno zejména v Papežském státě a Neapolském království; Ungerer 1926 zaznamenává přežívání do počátku 20. století. Český ekvivalent NEEXISTUJE.'
+    note: 'Italský termín pro **variantu** zavedenou papežem Klimentem VII. (doloženo k roku 1537): odbíjení 1–6 čtyřikrát denně (Arnaldi 2006, cit. Ranieri 1887). Užíváno zejména v Papežském státě a Neapolském království; Ungerer 1926 zaznamenává přežívání do počátku 20. století. Český ekvivalent NEEXISTUJE.'
 prekladyDe:
   - term: italische Stunden
     genus: f
@@ -81,7 +81,7 @@ references:
     title: 'Arnaldi M., *Le ore italiane (prima parte)*, 2006, pozn. 5 cit. Ranieri 1887.'
     pages: "pozn. 5 (cit. Ranieri 1887)"
     citace: '„(Clemente VII) sostituire il suono delle ventiquattro ore con quattro gruppi di sole sei ore. … Se comenzò a rebatere le orre, che in prima se rebateano in 24 orre [...] e fu Papa Clemento 7 che messò questa usanza quando el vene a Bologna.“ — Jacopo RANIERI, *Diario*, ed. 1887, k roku 1537.'
-    note: 'Klíčové doložení původu varianty *sistema orario a 6 ore* — zavedeno papežem Klimentem VII. během jeho návštěvy Bologně 1537. Ranieri (Diario boloňské kroniky) zaznamenal moment přechodu z 24 úderů na 4× po 6.'
+    note: 'Klíčové doložení původu varianty *sistema orario a 6 ore* — zavedeno papežem Klimentem VII. při jeho pobytu v Bologni, tedy nejpozději roku 1534, kdy zemřel; kronika o tom píše k roku 1537. Ranieri (Diario boloňské kroniky) zaznamenal moment přechodu z 24 úderů na 4× po 6.'
     key: arnaldi-clemente-7
     zoteroKey: E74B4P5A
   - bibKey: ungerer1926horlogesEdifice
@@ -219,7 +219,7 @@ Poslední doložené **sluneční ciferníky** s italskými hodinami: Modica (S.
 
 ## 6hodinový systém — *sistema orario a 6 ore*
 
-### Vznik 1537 — papež Kliment VII. v Bologni
+### Vznik — papež Kliment VII. a Bologna 1537
 
 Arnaldi 2006 (pozn. 5) cituje boloňskou kroniku **Jacopo Ranieriho** k srpnu 1537:
 
@@ -229,7 +229,7 @@ Arnaldi 2006 (pozn. 5) cituje boloňskou kroniku **Jacopo Ranieriho** k srpnu 15
 > — RANIERI, J. *Diario*, ed. 1887, ad annum 1537. Cit. ARNALDI, M.
 > *Le ore italiane (prima parte)*. 2006, pozn. 5.
 
-Tj. v srpnu 1537, během pobytu papeže Klimenta VII. v Bologni, byl **počet úderů** zvonu věžního orloje z 24 na den **redukován na 4× po 6**. Princip:
+Tj. k srpnu 1537 kronika zaznamenává, že se zvon věžního orloje začal místo do 24 odbíjet **4× po 6**. Zvyk podle ní zavedl papež Kliment VII., „když přijel do Bologně“ — tedy ještě za svého života (zemřel 1534). Princip:
 
 - Cyklus 1–6 odbíjí **4× za 24 h** (přibližně každých 6 hodin)
 - Začátek cyklu vázán na *Ave Maria* (půl hodiny po západu) → 6. hodina ~ půlnoc, 6. hodina ~ poledne…
@@ -262,7 +262,7 @@ Dochované veřejné 6hodinové ciferníky dnes na fasádách kostelů, kampanil
 | **Začátek dne** | Západ Slunce (resp. + 30 min) | Vázáno na *Ave Maria* |
 | **Cyklus** | 1–24 (24h) | 1–6 (4× za den) |
 | **Úderů zvonu / den** | 1+2+…+24 = **300** | 4 × (1+…+6) = **84** |
-| **Zavedení** | Pol. 14. století (Milán 1335) | 1537 (Bologna, Kliment VII.) |
+| **Zavedení** | Pol. 14. století (Milán 1335) | Kliment VII. († 1534), v Bologni doloženo 1537 |
 | **Geografie** | Celá Itálie + Boemia + Rakousy + Slezsko | Papežský stát + jih + lokálně Toskánsko |
 | **Zrušení** | 1749–1846, postupně | Souběžně, přežívá v některých lokalitách dodnes |
 | **Vazba na Boemii** | *Heures italiennes ou bohémiennes* (Ungerer 1926) | NEEXISTUJE — čistě italský úzus |

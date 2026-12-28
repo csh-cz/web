@@ -87,7 +87,7 @@ Na starých číselnících **„čas“ neznamená dnešní rovnoměrný střed
 |---|---|---|
 | **Rovnodenné hodiny** | Den dělen na 24 stejně dlouhých hodin | Moderní občanský čas |
 | **Temporální hodiny** | Denní část a noc dělená každá na 12 částí; **délka hodiny kolísá podle ročního období** | Antika, středověk klášterní praxe |
-| **Italské hodiny** | Počítání hodin **od západu Slunce** (24h cyklus); varianta *da campanile* od r. 1670 + půl hodiny; **6hodinová varianta** (Kliment VII., 1537) 4× 1–6 za den | Itálie, Středozemí do 18. stol. (Řím-Quirinal do 1846); viz [italské hodiny](/slovnik/italske-hodiny) |
+| **Italské hodiny** | Počítání hodin **od západu Slunce** (24h cyklus); varianta *da campanile* od r. 1670 + půl hodiny; **6hodinová varianta** (Kliment VII., doloženo 1537) 4× 1–6 za den | Itálie, Středozemí do 18. stol. (Řím-Quirinal do 1846); viz [italské hodiny](/slovnik/italske-hodiny) |
 | **Babylonské hodiny** | Počítání **od východu Slunce** | Astronomie + některé orloje |
 | **Staročeské hodiny** | 24hodinový cyklus, počítaný od **západu Slunce** (= [italské hodiny](/slovnik/italske-hodiny); Ungerer 1926 *„heures italiennes ou bohémiennes“*) | Čechy do 18. století; viz [hodiny celé / česká hodina](/slovnik/hodiny-celeorloje) |
 | **Kanonické hodiny** | Liturgický čas modliteb (matutinum, primae, tercie, sexta, nona, vesper, completorium) | Kláštery, kostely |
@@ -157,7 +157,7 @@ Schéma cifer na barokních číselnících bývá **dvojí** — hodinová stup
 - **Barokní kovaný plechový** (17.–18. století) — viz samostatná sekce „Barokní číselník“ níže — kovaný železný rám potažený plechem, ručně malované cifry, ručky tepané ve fantazijních tvarech (trojlístek, lilie, šíp), **prohozené velikosti ručiček** vůči dnešnímu zvyku
 - **Klasicistní litinový/plechový** (1. polovina 19. století) — odlévaný litinový rám nebo válcovaný plech, standardizované římské číslice, jednodušší ručky
 - **Smaltovaný** (od 2. poloviny 19. století) — bílý smaltový povrch, černé číslice; typický pro pozdně 19. století (Hainz, Krečmer, Prokeš)
-- **Skleněný průsvitný (lit-from-behind)** (od poloviny 19. století) — opálové, matné nebo leptané sklo s vnitřním zdrojem světla. Nejstarší dochované příklady: **Big Ben** (Westminsterské opatství 1854, **312 ks opálového skla**, August Pugin), **Sobotka — Prokešovy radniční hodiny 1860** (viz „Osvětlení číselníku“ níže), **Pražský orloj** boční číselníky po opravě **1865/66** (matné sklo, plynové hořáky). Ve 20. století elektrifikace + leptané sklo: textilana Liberec Siemens-Halske 30. léta
+- **Skleněný průsvitný (lit-from-behind)** (od poloviny 19. století) — opálové, matné nebo leptané sklo s vnitřním zdrojem světla. Nejstarší dochované příklady: **Big Ben** (Westminsterský palác 1854, **312 ks opálového skla**, August Pugin), **Sobotka — Prokešovy radniční hodiny 1860** (viz „Osvětlení číselníku“ níže), **Pražský orloj** boční číselníky po opravě **1865/66** (matné sklo, plynové hořáky). Ve 20. století elektrifikace + leptané sklo: textilana Liberec Siemens-Halske 30. léta
 
 **U strojů v interiéru** (radnice, škola) je číselník často **vsazený do atiky** nebo **trojúhelníkového štítu** flankovaného pilastry — typicky kraslická radnice, nebo „segmentový štít“ Kristiánov-Liberec (NPÚ MIS 1737276 popisuje **„černý ciferník věžních hodin s bílými rafijemi a číslicemi, obklopený bohatou štukovou ornamentikou s florálními motivy**“). Mechanismus stroje sedí v podkroví, číselník je s ním propojen **kovovým táhlem** (typicky vertikálním nebo lomeným přes vidlici).
 

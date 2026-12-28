@@ -37,7 +37,8 @@ hluboké 19. století byl hodinářské labutí píseň), ale dlouhodobě
 | 1670 | Robert Hooke / William Clement | **kotvový krok** (zvratný) |
 | 1695 | Thomas Tompion | **válečkový (cylindrový) krok** (i když kontroverzní atribuce vs Graham 1720) |
 | 1715 | George Graham | **klidový kotvový krok** |
-| 1721 | George Graham | **rtuťové + roštové kompenzační kyvadlo** |
+| 1721 | George Graham | **rtuťové kompenzační kyvadlo** |
+| 1726 | John Harrison | **roštové kompenzační kyvadlo** (gridiron) |
 | 1735 | John Harrison | **H1 mořský chronometr** |
 | 1761 | John Harrison | **H4** — splnil Longitude Act, BoL cena |
 | 1748 | Pierre Le Roy (FR) — pozn. konkurence | chronometrový krok |

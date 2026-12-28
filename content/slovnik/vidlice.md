@@ -58,7 +58,7 @@ Funkce ve dvou krocích:
 
 ## Historie
 
-- **1759** — Thomas Mudge vynalézá první **levered escapement** (předchůdce moderní vidlice) v Londýně
+- **~1755** — Thomas Mudge vynalézá první **levered escapement** (předchůdce moderní vidlice) v Londýně
 - **19. století** — postupné zdokonalování: bezpečnostní kolík, geometrie palet, rubínové trny
 - **20. století** — průmyslová standardizace ve Švýcarsku (Glashütte, La Chaux-de-Fonds), **rubín / safír** jako standardní materiál pro palety
 

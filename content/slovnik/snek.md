@@ -29,7 +29,7 @@ Sušický 1900 popisuje detailně: **„závitek čili šnek“** se navíjí st
 Historický vývoj:
 - **15.–18. století**: šnek + **střevová struna** — kolíčky/lana z ovčích střev. Brzy praskaly.
 - **19. století**: šnek + **řetízek** — z jemných nýtovaných článků s háčky na koncích. Trvanlivější.
-- **1842 (Adrien Phillipe)**: vynalezen **otáčivý ozubený perovník** s **stavítkem maltézským** — odpadla potřeba šneku, hodinky se zploštily a zlevnily (Lépine architecture). Sladkovský: „Tím odpadl šnek se řetízkem a výroba válcovek i kotvovek vyvíjela se ve velkém množství v úhledném plochém zevnějšku.“
+- **2. polovina 18. století (Antoine Lépine)**: zaveden **otáčivý ozubený perovník** se **stavítkem maltézským** — odpadla potřeba šneku, hodinky se zploštily a zlevnily (Lépine architecture). Sladkovský: „Tím odpadl šnek se řetízkem a výroba válcovek i kotvovek vyvíjela se ve velkém množství v úhledném plochém zevnějšku.“
 
 Sušický 1900 dále zaznamenává nevýhodu šneku: **„závitek hodně vysoký a tím i celé hodiny byly vysoké a nepěkného tvaru“** — kuželový tvar šneku vyžaduje vysokou skříň, což pro kapesní hodinky bylo nepraktické. Lépineho ozubený perovník dovolil ploché kapesky.
 

@@ -26,8 +26,8 @@ Perovník je **kompaktní pohonná schránka kapesních a stolních hodin**. Skl
 - **Stavítka** (`stopwork`) — omezuje rozsah natažení (typicky 4 závity z 5–6 možných)
 
 **Historický vývoj**:
-1. **Před 1842**: pohon kapesních hodinek přes **šnek (závitek)** + **řetízek** spojující šnek s nepohyblivým bubnem. Šnek vyrovnával nestejný tah pera.
-2. **Adrien Phillipe 1842 / Antoine Lépine ~1750**: ozubený **otáčivý perovník** nahradil šnek se řetízkem. Buben sám má ozubení, přímo zabírá do prvního kola soukolí. Stavítko maltézské omezuje rozsah natažení tak, aby se používala jen rovnoměrnější část tahu pera.
+1. **Původně**: pohon kapesních hodinek přes **šnek (závitek)** + **řetízek** spojující šnek s nepohyblivým bubnem. Šnek vyrovnával nestejný tah pera.
+2. **Antoine Lépine, 2. polovina 18. století**: ozubený **otáčivý perovník** nahradil šnek se řetízkem. Buben sám má ozubení, přímo zabírá do prvního kola soukolí. Stavítko maltézské omezuje rozsah natažení tak, aby se používala jen rovnoměrnější část tahu pera.
 
 Šumavský 1851 razil ženskou variantu **„perovnice“**; Špatný 1882 a moderní cs preferuje mužský **„perovník“**. Sušický 1900 používá synonymum **„bubínek pérový“** nebo prostě **„bubínek“** — termín odkazující na podobnost s hudebním bubnem.
 

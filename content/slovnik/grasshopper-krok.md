@@ -77,7 +77,7 @@ references:
 **Slabiny**:
 - **Náročná regulace** — citlivá nastavení vratných pružin
 - **Komplikovaná výroba** — drobné komponenty
-- **Pro velké hodiny ne typický** — Harrison ho použil v experimentálních věžních hodinách v Brocklesby Park (Anglie 1722), ale nikdy se nestal standardem
+- **Pro velké hodiny netypický** — Harrison ho použil v experimentálních věžních hodinách v Brocklesby Park (Anglie 1722), ale nikdy se nestal standardem
 
 V Berner FHS dictionary je grasshopper zařazen mezi **recoil escapements**. Harrisonův přínos hodinářství je obrovský, ale grasshopper sám zůstal **kuriozitou**. Harrison sám později pro mořské chronometry přešel na **detent escapement**.
 

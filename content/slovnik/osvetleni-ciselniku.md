@@ -84,7 +84,7 @@ Plný technický přehled způsobů osvětlení viz článek [Svítící hodiny]
 
 | Rok | Lokalita | Autor | Provedení |
 |---|---|---|---|
-| **1854** | Big Ben, Westminsterské opatství (Londýn) | August Pugin (návrh ciferníku) | **312 ks opálového skla** v kovové konstrukci |
+| **1854** | Big Ben, Westminsterský palác (Londýn) | August Pugin (návrh ciferníku) | **312 ks opálového skla** v kovové konstrukci |
 | **1860** | **Sobotka — radniční věž** | Jan Prokeš (Sobotka) | **Údajně jako první v Rakousku** — průsvitný podsvícený číselník (Knespl 2018) |
 | **1865/66** | **Pražský orloj** — boční číselníky | **Ludvík Hainz** (Praha) | Průsvitné ciferníky, plynové hořáky zezadu; **Hainz se přimlouval o osvětlení už od 1856** |
 | **1866** | **Pražský orloj** — automatizace zapalování | **Václav Krečmer** (Praha) | Jednodušší plynový automat na orloji (sám Krečmer 1883 označoval za „pouhý experiment“) |

@@ -60,7 +60,7 @@ Komponenty:
 - **závěs kyvadla** (`Pendelaufhängung`) — pružinová planžeta, přes kterou kyvadlo visí
 
 Pro přesné regulátory **kompenzace teploty**:
-- **roštové kyvadlo** (Graham 1721) — sestava pruhů ocel + zinek/mosaz, vzájemně vyrovnávající roztažnost
+- **roštové kyvadlo** (Harrison 1726; Sladkovský uvádí Grahama 1721) — sestava pruhů ocel + zinek/mosaz, vzájemně vyrovnávající roztažnost
 - **rtuťové kyvadlo** (Graham) — válcové nádoby s rtutí, rtuť stoupne při zvýšení teploty
 - **invarové kyvadlo** (Guillaume ~1900) — slitina s minimální tepelnou roztažností
 - **křemenné kyvadlo** (Satori 1910) — ještě nižší roztažnost

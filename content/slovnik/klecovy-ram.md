@@ -30,7 +30,7 @@ pribuzne:
 
 ## Výklad
 
-Klecový rám je **charakteristický pro středověké až raně novověké věžní hodiny** — od prvních doložených strojů z konce 13. století (Padova 1344 Dondi, Strasbourg) byla základní kostra hodinového stroje řešena právě jako klec ze železných pásnic. Konstrukce vyplývá ze způsobu výroby — kovaná železná příprava ve výhni a u kovadliny — a z požadavku na **přístupnost soukolí ze všech stran** pro údržbu, čištění a opravu jednotlivých kol.
+Klecový rám je **charakteristický pro středověké až raně novověké věžní hodiny** — od prvních doložených strojů ze 14. století (Padova 1344, Štrasburk 1352) byla základní kostra hodinového stroje řešena právě jako klec ze železných pásnic. Konstrukce vyplývá ze způsobu výroby — kovaná železná příprava ve výhni a u kovadliny — a z požadavku na **přístupnost soukolí ze všech stran** pro údržbu, čištění a opravu jednotlivých kol.
 
 Himmler 2006 charakterizuje typologii cs věžních strojů:
 

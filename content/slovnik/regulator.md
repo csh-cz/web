@@ -42,7 +42,7 @@ V tomto smyslu zahrnuje:
 
 Sušický 1900: **„regulátory hvězdářské s kompenzačními kyvadly“** — speciální stojací (skříňové) hodiny s nejvyšší přesností:
 
-- **Kyvadlo**: vteřinové (1 m), kompenzační (roštové Graham 1721, rtuťové, později invarové Guillaume 1900)
+- **Kyvadlo**: vteřinové (1 m), kompenzační (rtuťové Graham 1721, roštové Harrison 1726, později invarové Guillaume 1900)
 - **Krok**: Grahamův (klidový) — minimální tření, žádný zpětný pohyb
 - **Pohon**: závaží (konstantní tah; péro nedostatečně rovnoměrné)
 - **Skříň**: dřevěná, prosklená, často štíhlá vysoká

@@ -62,7 +62,7 @@ references:
     key: berner-fhs
   - bibKey: buresHodinoveStroje1965
     title: "Bureš J., *Hodinové stroje I*. SPN, Praha 1965."
-    note: 'Earnshawův pružinový detent — nejpřesnější mechanický krok díky volnému kýmu setrvačky mimo dva krátké okamžiky (odjištění + popud).'
+    note: 'Earnshawův pružinový detent — nejpřesnější mechanický krok díky volnému kyvu setrvačky mimo dva krátké okamžiky (odjištění + popud).'
     key: bures-1965
   - bibKey: martinekZakladyHodinarstvi1964
     title: "Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964."

@@ -59,7 +59,7 @@ Krokový motor podružných hodin se otočí o **6° na impuls** (1/60 plné ot�
 |---|---|---|
 | **1839** | Alexander Bain (Skot) | první elektromagnetické hodiny — kyvadlo udržováno elektromagnetem |
 | **1840–50** | Charles Wheatstone | první **podružné hodiny** — master hodiny posílají proud elektromagnetu, který posunuje ručku |
-| **1862** | Matthäus Hipp (Švýcar) | **Hippův přerušovač** — mechanický spínač generující polaritou střídající impuls; standard pro Mobatime, Schauer, atd. |
+| **~1843** | Matthäus Hipp (Švýcar) | **Hippův přerušovač** — mechanický spínač generující polaritou střídající impuls; standard pro Mobatime, Schauer, atd. |
 | **1923–** | Synchronní motor | alternativa: hodiny řízené **frekvencí síťového napětí** (50 Hz EU, 60 Hz USA), netřeba master clock — viz [synchronní motor](/slovnik/synchronni-motor) |
 | **1960+** | Křemenné hodiny | postupné nahrazení synchronních motorů; podružné systémy přežívají v institucionálním nasazení |
 
