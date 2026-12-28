@@ -58,7 +58,7 @@ Další možností je použít vnější oscilátor zpracovávaný pomocí přer
 
 Zásadním krokem by bylo nahrazení vnitřního oscilátoru rubidiovým oscilátorem z atomových hodinách. O připojení staršího rubidiového oscilátoru k Arduinu je na internetu několik zmínek. Jeden z použitelných rubidiových oscilátorů je na obrázku. Oscilátor používá i PPS IN. Pomocí sériové linky (TX, RX) lze obvykle získat informace o jeho stavu případně mu poslat nějaký povel.
 
-Nejjednodušší způsob implementace je nahradit PPS signál z GPS signálem PPS z rubidiového oscilátoru. Tím se v programi Arduina nic nemění. Pokud chceme upřesnit i hodnoty v mikrosekundách použijeme frekvenci 10 MHz jako přerušení. V tomto případě u Arduino UNO možná musíme snížit děličkou frekvenci na třeba 0.1 MHz pro získání přetušení každých 10 mikrosekund. Je ovšem možné použít rychlejší základnu, jako je například Arduino Due 84 MHz, Arduino Zero 48 MHz, Arduino Protenta H7 až 480 MHz, Raspberry Pi 4B je jeho 1.5GHz čtyřjádrový procesor ARM Cortex-A72 a i jiné.
+Nejjednodušší způsob implementace je nahradit PPS signál z GPS signálem PPS z rubidiového oscilátoru. Tím se v programu Arduina nic nemění. Pokud chceme upřesnit i hodnoty v mikrosekundách použijeme frekvenci 10 MHz jako přerušení. V tomto případě u Arduino UNO možná musíme snížit děličkou frekvenci na třeba 0.1 MHz pro získání přerušení každých 10 mikrosekund. Je ovšem možné použít rychlejší základnu, jako je například Arduino Due 84 MHz, Arduino Zero 48 MHz, Arduino Protenta H7 až 480 MHz, Raspberry Pi 4B je jeho 1.5GHz čtyřjádrový procesor ARM Cortex-A72 a i jiné.
 
 ## Využití
 

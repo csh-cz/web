@@ -40,7 +40,7 @@ pribuzne:
 
 ## Výklad
 
-Ukazovací stroj je **terminologicky odlišný od** [jicího stroje](/slovnik/stroj-podsestava) (= jdoucího, časoměrného, který nese krok a regulátor) a od [bicího stroje](/slovnik/bici-stroj) (který spouští kladívko na cimbál). Tři stroje sdílejí společný **klečový rám**, ale tvoří samostatná soukolí s vlastními pohonnými závažími.
+Ukazovací stroj je **terminologicky odlišný od** [jicího stroje](/slovnik/stroj-podsestava) (= jdoucího, časoměrného, který nese krok a regulátor) a od [bicího stroje](/slovnik/bici-stroj) (který spouští kladívko na cimbál). Tři stroje sdílejí společný **klecový rám**, ale tvoří samostatná soukolí s vlastními pohonnými závažími.
 
 U **složitějších věžních strojů** (orloje, astronomické hodiny) ukazovací stroj zahrnuje **mnohonásobné výstupy** — kromě běžných ručiček i indikátor astronomického data, fází měsíce, znamení zvěrokruhu, kalendárů, planetních pohybů. Petr Skála ve své závěrečné zprávě o restaurování Pražského orloje (2018) popisuje technický detail seřízení záběru ozubení:
 

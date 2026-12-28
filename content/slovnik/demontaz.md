@@ -26,7 +26,7 @@ prekladyFr:
   - term: démontage
     genus: m
     zdroj: 'Mezinárodní technický termín.'
-definice: 'Rozebrání hodinového stroje na jednotlivé díly za účelem opravy, restaurování, přemístění nebo důkladné prohlídky. Standardní první krok každého restaurátorského zásahu — předchází mu **dokumentace stavu před demontáží** (fotograficky, popisně) a po něm následuje [montáž](/slovnik/montaz) po skončení prací. U historických věžních strojů se klečovými rámy (Táborský 1570) vyžaduje znalost klínových spojů.'
+definice: 'Rozebrání hodinového stroje na jednotlivé díly za účelem opravy, restaurování, přemístění nebo důkladné prohlídky. Standardní první krok každého restaurátorského zásahu — předchází mu **dokumentace stavu před demontáží** (fotograficky, popisně) a po něm následuje [montáž](/slovnik/montaz) po skončení prací. U historických věžních strojů se klecovými rámy (Táborský 1570) vyžaduje znalost klínových spojů.'
 pribuzne:
   - montaz
   - restaurovani
@@ -76,4 +76,4 @@ U **věžních hodin** je demontáž obtížnější než u stojanových — str
 
 ## Příbuzné termíny
 
-[montáž](/slovnik/montaz) · [restaurování](/slovnik/restaurovani) · [konzervace](/slovnik/konzervace) · [klečový rám](/slovnik/klecovy-ram) · [čištění](/slovnik/cisteni)
+[montáž](/slovnik/montaz) · [restaurování](/slovnik/restaurovani) · [konzervace](/slovnik/konzervace) · [klecový rám](/slovnik/klecovy-ram) · [čištění](/slovnik/cisteni)

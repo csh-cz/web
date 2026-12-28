@@ -76,7 +76,7 @@ Do formuláře času na hodinách se zadává aktuální hodnota zobrazená na h
 
 Funkce nastavení linky byla rozšířena o možnost nastavení kalendářních hodin například CPJ061. Pokud je nastaven cyklus 24 hodin, je na stránce hlavních voleb výběrový seznam pro nastavení dne v týdnu, který hodiny ukazují. Pokud je zobrazený den v týdnu na hodinách odlišný od aktuálního dne, provede řídící jednotka tolik kroků, aby byl dosažen požadovaný den. Nastavení dne proběhne po nastavení hodin na požadovaný čas.
 
-![nastaveni WiFi](/img/arduino/E/Eimpulzer2.jpg)
+![nastavení WiFi](/img/arduino/E/Eimpulzer2.jpg)
 
 Další oblasti jsou tlačítka pro přechod na další nastavovací stránky: Připojení WiFi, Nastavení parametrů, Zobrazení protokolu chodu a Aktualizace SW. Aktualizace SW otevře vlastní stránku, kde informuje o úspěchu či neúspěchu aktualizace. Funkce by měla být raději spouštěna při zastavené lince a během aktualizace by jednotka neměla být vypnuta.
 
@@ -122,7 +122,7 @@ V okně výše běží reálný externí monitor NTP impulzeru. Zobrazuje kódov
 
 Údaje monitoru nejsou internetové hodiny. Je to zpožděná informace o nastavení linky. Zpoždění je zejména proto, že na obrazovce vašeho počítače se nová hodnota objeví až nastane Refresh okna. Refresh je prováděn v normálním režimu jednou za minutu tak, aby byl několik sekund po celé minutě. Impulzer posílá tuto informaci až po dokončení pohybu ručiček.
 
-Je však třeba připomenout, že původní účel použitého čipu ESP8266, byl přenos sériové komunikace pomocí WiFi. Pro zpracovaní vlastního kódu se musí přerušit původní rutina obsluhující WiFi a když se zase její běh v krátkém čase neobnoví tak to může dělat různá zpoždění v komunikaci. Zároveň se asi uplatňují úspory napájení, kdy modul upadá do různě hlubokého spánku. To také lehce ovlivňuje přesnost odeslání impulzu. Tato chyba se však při připojení k NTP serveru nekumuluje a asi nebude v daném okamžiku větší než zlomek sekundy.
+Je však třeba připomenout, že původní účel použitého čipu ESP8266, byl přenos sériové komunikace pomocí WiFi. Pro zpracování vlastního kódu se musí přerušit původní rutina obsluhující WiFi a když se zase její běh v krátkém čase neobnoví tak to může dělat různá zpoždění v komunikaci. Zároveň se asi uplatňují úspory napájení, kdy modul upadá do různě hlubokého spánku. To také lehce ovlivňuje přesnost odeslání impulzu. Tato chyba se však při připojení k NTP serveru nekumuluje a asi nebude v daném okamžiku větší než zlomek sekundy.
 
 ## Příklad použití pro historický podružný strojek s kývavou kotvou.
 
@@ -147,7 +147,7 @@ Na videu v režimu nastavení na čas (FAST).
 
 Po asi ročním provozu jsem přikročil k vývoji druhé varianty. Doplněno hlášení chyby EEPROM fialovou barvou ve všech režimech. Chyba vznikne v okamžiku, kdy se nepodaří zápis do EEPROM reálné či simulované. Podstatné je odstranění občasné chyby, kdy patrně při zakmitání napájecího napětí došlo k vymazání paměti nastavení. Patrně to bylo proto, že použité Arduino nemá reálnou paměť EEPROM. Tato paměť je u první varianty pouze softwarově simulovaná. Použitý HW druhé varianty je rozšířen o modul I2C EEPROM AT24C256. Tím je do impulzeru přidána reálná EEPROM paměť. Konstrukce se o několik desetikorun prodražila.
 
-Lehce se také zvětšila spotřeba energie. Při použití pro 24 V linku se vestavěný zdroj 5 V až moc zahříval. Na snímku přidán chladič bez většího úspěchu. Nakonec byl zdroj na desce H můstku vypnut a nahražen napájecím modulem Mini Step Down Buck 3A DC 5-23 na DC 1-17 umístěným pod desku ESP8266.
+Lehce se také zvětšila spotřeba energie. Při použití pro 24 V linku se vestavěný zdroj 5 V až moc zahříval. Na snímku přidán chladič bez většího úspěchu. Nakonec byl zdroj na desce H můstku vypnut a nahrazen napájecím modulem Mini Step Down Buck 3A DC 5-23 na DC 1-17 umístěným pod desku ESP8266.
 
 V posledních verzích jsou zapojeny oba H můstky paralelně, takže lze řídit dvě výstupní linky. Zvýší se tak možnost připojení více podružných hodin. Zároveň je zvoleno takové propojení, že HW je pro střídavé i stejnosměrné impulzy ala IBM stejný. Liší se jen použitý SW.
 

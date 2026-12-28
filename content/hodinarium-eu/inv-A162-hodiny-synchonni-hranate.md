@@ -1,5 +1,5 @@
 ---
-title: "Hodiny synchonní hranaté"
+title: "Hodiny synchronní hranaté"
 slug: "inv-A162-hodiny-synchonni-hranate"
 category: "sbirka"
 podsekce: "karta"

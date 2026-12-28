@@ -25,7 +25,7 @@ Nalezli a vystavili jsme mnoho zbytků kování, závěsů a starých ložisek z
 1912 věnován kostelu sv. Víta v Soběslavi na paměť Karla a Marie
 svob. pánů Spens z Boodenů. + 1869 a + 1878.)\*
 
-![litinovy zaves](/img/vez/zvony/f/litinovy_zaves.jpg)
+![litinový závěs](/img/vez/zvony/f/litinovy_zaves.jpg)
 
 Díky zapůjčování dalších exponátů zvonařské techniky se daří expozici nadále rozšiřovat. Příkladem může být litinový závěs se zalomenou osou otáčení a překlápěcími ložisky pocházející z kostela sv. Imricha v obci Báb (okres Nitra) zobrazený na snímku vlevo.
 

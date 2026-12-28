@@ -20,7 +20,7 @@ relatedKarty:
   - inv-A148-junghans-ato-mat
 tldr: 'Schwarzwaldská manufaktura Uhrenfabrik (1851–1932, později začleněná do Junghans) reprezentuje tovární výrobu kvalitních pérových i závažových strojů. Tabulka výrobních čísel pomáhá s datací exemplářů AGUL a 1 Million.'
 ---
-Hodiny ze Schawrzwaldu, to nejsou jen lidové hodiny s řetízky a závažími. Již v předminulém století se zde továrně vyráběly hodiny pérové i závažové, hodiny závěsné, volně stojící i stolní či krbové.
+Hodiny ze Schwarzwaldu, to nejsou jen lidové hodiny s řetízky a závažími. Již v předminulém století se zde továrně vyráběly hodiny pérové i závažové, hodiny závěsné, volně stojící i stolní či krbové.
 
 V *Ottově encyklopedii se u hesla Bádensko mimo jiné praví: "Hodinářství (švarcvaldky) kvete ve Furtwangen, **Lenzkirchu**, Neustadtu, Tribergu"*
 

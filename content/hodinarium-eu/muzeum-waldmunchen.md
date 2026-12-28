@@ -18,7 +18,7 @@ tags:
 tldr: 'Šestnáct hodinových strojů z let 1600–1920 v gotické věži poblíž česko-bavorské hranice (16 km od Klenčí). Originální mechanika je dnes nahrazena elektronikou, ale historický soubor zůstává vystaven.'
 ---
 
-Malé věžní muzeum v gotické (později baroknì přestavěné) **věži kostela sv. Štěpána** ve Waldmünchenu (Bavorsko, ~7000 obyvatel). Vzdáleno pouze 16 km od Klenčí pod Čerchovem; od hraničního přechodu Lísková cca 6 km pěšky.
+Malé věžní muzeum v gotické (později barokně přestavěné) **věži kostela sv. Štěpána** ve Waldmünchenu (Bavorsko, ~7000 obyvatel). Vzdáleno pouze 16 km od Klenčí pod Čerchovem; od hraničního přechodu Lísková cca 6 km pěšky.
 
 První doložitelná zpráva o hodinách je **Merianova rytina z roku 1644**. Ve věži najdete **16 strojů věžních hodin** z let **1600–1920**. Vlastní mechanický stroj se ve věži již nepoužívá — nahradila ho elektronika s dálkovým řízením.
 

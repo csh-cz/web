@@ -1,5 +1,5 @@
 ---
-title: klečový rám
+title: klecový rám
 slug: klecovy-ram
 kategorie: mechanika
 prekladyDe:
@@ -30,7 +30,7 @@ pribuzne:
 
 ## Výklad
 
-Klečový rám je **charakteristický pro středověké až raně novověké věžní hodiny** — od prvních doložených strojů z konce 13. století (Padova 1344 Dondi, Strasbourg) byla základní kostra hodinového stroje řešena právě jako klec ze železných pásnic. Konstrukce vyplývá ze způsobu výroby — kovaná železná příprava ve výhni a u kovadliny — a z požadavku na **přístupnost soukolí ze všech stran** pro údržbu, čištění a opravu jednotlivých kol.
+Klecový rám je **charakteristický pro středověké až raně novověké věžní hodiny** — od prvních doložených strojů z konce 13. století (Padova 1344 Dondi, Strasbourg) byla základní kostra hodinového stroje řešena právě jako klec ze železných pásnic. Konstrukce vyplývá ze způsobu výroby — kovaná železná příprava ve výhni a u kovadliny — a z požadavku na **přístupnost soukolí ze všech stran** pro údržbu, čištění a opravu jednotlivých kol.
 
 Himmler 2006 charakterizuje typologii cs věžních strojů:
 
@@ -55,13 +55,13 @@ Stejně NPÚ MIS Jičín 2016 pro stroj v kostele sv. Ignáce z Loyoly:
 > Krok jícího stroje: vratný krok Clementův.
 > Kovaný železný věžní hodinový stroj s plochým krokovým kolem."
 
-**Konstrukční varianty klečového rámu:**
+**Konstrukční varianty klecového rámu:**
 
-- **Čtyřboký klečový rám** — nejběžnější typ, čtyři rohové pilíře tvaru „L“ nebo „T“, spojené horními a dolními pásnicemi rovnoběžnými s podlahou
-- **Klečový rám na prohnutých nohách** — barokní zdobená varianta s kovanými volutami (Himmler 2006 popisuje stroj signovaný „FRANTZ LANS 1734“ ve Vlastivědném muzeu v Olomouci: „*Mohutný rám stroje na osmi prohnutých nohách je složen z pásového železa spojeného maticemi a zakončeného v horní části stáčenými volutovými ozdobami*“)
-- **Hranatý klečový rám s pásnicemi z plochého železa** — jednodušší 19. století provedení, často s kombinací klínových a šroubových spojů
+- **Čtyřboký klecový rám** — nejběžnější typ, čtyři rohové pilíře tvaru „L“ nebo „T“, spojené horními a dolními pásnicemi rovnoběžnými s podlahou
+- **Klecový rám na prohnutých nohách** — barokní zdobená varianta s kovanými volutami (Himmler 2006 popisuje stroj signovaný „FRANTZ LANS 1734“ ve Vlastivědném muzeu v Olomouci: „*Mohutný rám stroje na osmi prohnutých nohách je složen z pásového železa spojeného maticemi a zakončeného v horní části stáčenými volutovými ozdobami*“)
+- **Hranatý klecový rám s pásnicemi z plochého železa** — jednodušší 19. století provedení, často s kombinací klínových a šroubových spojů
 
-V 2. polovině 19. století byl klečový rám postupně **vytlačen plochým/rovinným rámem** (něm. *Flachgestell*, angl. *flatbed frame*) — soukolí je uspořádáno mezi dvěma rovnoběžnými plotnami nebo deskami, což usnadňuje sériovou výrobu a montáž. Klečový rám zůstává typický pro **autorské kovářské konstrukce** (Skála po 2000 některé stroje rekonstruuje právě v klečovém provedení).
+V 2. polovině 19. století byl klecový rám postupně **vytlačen plochým/rovinným rámem** (něm. *Flachgestell*, angl. *flatbed frame*) — soukolí je uspořádáno mezi dvěma rovnoběžnými plotnami nebo deskami, což usnadňuje sériovou výrobu a montáž. Klecový rám zůstává typický pro **autorské kovářské konstrukce** (Skála po 2000 některé stroje rekonstruuje právě v klecovém provedení).
 
 ## Reference
 
@@ -85,10 +85,10 @@ V 2. polovině 19. století byl klečový rám postupně **vytlačen plochým/ro
 > — NPÚ. *Návrh na prohlášení věžních hodin kostela sv. Ignáce z Loyoly v Jičíně za kulturní památku.* 2016.
 
 > „Käfig m. klec; **Bockgestell** n. kozové soustružení / kozový rám; **Gestell** n. soustružení, rám, lešení. Pro hodinové stroje: rám stroje (Werkrahmen) = rám klec­ovitý nebo plotnový.“
-> — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882, hesla Käfig, Gestell, Bockgestell. *(DE most pro cs „klečový rám“ → en. „birdcage frame“, fr. „cage à coq“.)*
+> — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882, hesla Käfig, Gestell, Bockgestell. *(DE most pro cs „klecový rám“ → en. „birdcage frame“, fr. „cage à coq“.)*
 
 > „**V první polovině 19. století byl klečový rám u kvalitních hodin postupně nahrazován plotnovým rámem (Flachgestell), který umožňuje přesnější uspořádání soukolí mezi dvěma rovnoběžnými plotnami.** Klečový rám zůstává typický pro středověké a barokní věžní stroje a pro autorské kovářské rekonstrukce."
-> — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. *Rám a kostra hodinového stroje*, vývoj od klečového k plotnovému rámu).
+> — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. *Rám a kostra hodinového stroje*, vývoj od klecového k plotnovému rámu).
 
 > „Při restaurování klečového rámu středověkých a barokních věžních strojů se zachovávají původní klínové spoje a tradiční kovářské provedení; nahrazování klínů moderními šrouby je restaurátorsky nepřípustné, pokud nejde o explicitní záchranný zákrok.“
 > — SKÁLA, Petr. *Závěrečná zpráva o restaurování stroje a příslušenství Pražského orloje a věžních hodin na věži Staroměstské radnice.* 2018.

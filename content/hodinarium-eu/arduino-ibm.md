@@ -40,7 +40,7 @@ Přistoupili jsme k vývoji co nejlevnější varianty elektronických hlavních
 | 59. minuta | 15 impulzů po vodiči A | dokrokování zpožděných hodin |
 | 60. minuta a dál | minutové impulzy po vodičích A i B | normální chod |
 
-## Webové rozhraní [popsáno na stráne hlavních hodit pro polarizované impulzy](/projekty/arduino)
+## Webové rozhraní [popsáno na stránce hlavních hodin pro polarizované impulzy](/projekty/arduino)
 
 ![Hlavní volby](/img/arduino/web_IBM.jpg) ![volba WiFi](/img/arduino/web_IBM2.jpg) ![parametry](/img/arduino/web_IBM3.jpg)
 

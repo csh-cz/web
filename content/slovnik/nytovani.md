@@ -35,7 +35,7 @@ prekladyFr:
   - term: rivet
     genus: m
     zdroj: 'FR substantivum — nýt.'
-definice: 'Mechanické spojování dvou nebo více dílů pomocí **kovového nýtu** — válcového kolíku, jehož vyčnívající konec se za studena (nebo zahřátý) zpěchuje kladívkem do roztažené hlavičky, čímž díly trvale spojí. V hodinářství se nýty používají u **klečových rámů** (alternativa klínových spojů), pro **přibíjení paliček** k hodinovým strojům, **spojování číselníků s plotnou**, **fixaci ručkové trubky** a v restaurátorské praxi i pro **doplnění chybějících spojů** historických strojů (NPÚ MIS Markvartice 2017: rám klečový, spoje klínové i šroubové — i nýtové u některých variant).'
+definice: 'Mechanické spojování dvou nebo více dílů pomocí **kovového nýtu** — válcového kolíku, jehož vyčnívající konec se za studena (nebo zahřátý) zpěchuje kladívkem do roztažené hlavičky, čímž díly trvale spojí. V hodinářství se nýty používají u **klecových rámů** (alternativa klínových spojů), pro **přibíjení paliček** k hodinovým strojům, **spojování číselníků s plotnou**, **fixaci ručkové trubky** a v restaurátorské praxi i pro **doplnění chybějících spojů** historických strojů (NPÚ MIS Markvartice 2017: rám klecový, spoje klínové i šroubové — i nýtové u některých variant).'
 pribuzne:
   - pajeni
   - klecovy-ram
@@ -54,7 +54,7 @@ references:
   - bibKey: npuMisMarkvartice2017
     title: 'NPÚ ÚOP Josefov, *Návrh na prohlášení věžních hodin kostela sv. Jiljí v Markvarticích za kulturní památku*. 24. 1. 2017.'
     citace: '„Rám stroje: kovaný klečový rám, spoje klínové i šroubové. Díly rámu i ozubená kola jsou kovaná železná.“'
-    note: 'Klečové rámy 1. poloviny 19. století mají typicky klínové spoje; nýtování se objevuje v některých variantách.'
+    note: 'Klecové rámy 1. poloviny 19. století mají typicky klínové spoje; nýtování se objevuje v některých variantách.'
     key: npu-markvartice
 ---
 
@@ -67,7 +67,7 @@ references:
 | Materiál nýtu | Použití |
 |---|---|
 | Mosaz | Hodinové komponenty (nekoroduje, dobře se pěchuje) |
-| Ocel | Klečové rámy, robustní spoje |
+| Ocel | Klecové rámy, robustní spoje |
 | Měď | Historické restaurátorské doplnění |
 | Hliník | Moderní lehčí stroje (20. století) |
 
@@ -75,14 +75,14 @@ references:
 
 | Spoj | Reverzibilita | Pevnost | Použití |
 |---|---|---|---|
-| **Klínový** (Táborský) | reverzibilní (vyrazit klín) | střední | středověké a barokní klečové rámy |
-| **Nýtový** | nereverzibilní (rozvrtat) | vysoká | klečové rámy 19. století, paličky |
+| **Klínový** (Táborský) | reverzibilní (vyrazit klín) | střední | středověké a barokní klecové rámy |
+| **Nýtový** | nereverzibilní (rozvrtat) | vysoká | klecové rámy 19. století, paličky |
 | **[Pájený](/slovnik/pajeni)** | nereverzibilní (rozpájet) | velmi vysoká | pastorek k hřídeli, mostky |
 | **Šroubový** | reverzibilní (vyšroubovat) | střední | moderní stroje 20. století |
 
 ### V hodinářství nýtujeme
 
-- **Klečový rám** — některé varianty 19. století mají rám spojený nýty (alternativa ke klínům)
+- **Klecový rám** — některé varianty 19. století mají rám spojený nýty (alternativa ke klínům)
 - **Palicky bicího stroje** — nýt drží paliček na hřídeli
 - **Číselník k plotně** — drobné mosazné nýty
 - **Ručkové trubky** — fixace na hřídel kola
@@ -105,4 +105,4 @@ V restaurátorské praxi (Skála) je nýtování **respektováno jako origináln
 
 ## Příbuzné termíny
 
-[pájení](/slovnik/pajeni) (chemický spoj) · [klečový rám](/slovnik/klecovy-ram) (klínový spoj) · [klín západky](/slovnik/klin-zapadky)
+[pájení](/slovnik/pajeni) (chemický spoj) · [klecový rám](/slovnik/klecovy-ram) (klínový spoj) · [klín západky](/slovnik/klin-zapadky)

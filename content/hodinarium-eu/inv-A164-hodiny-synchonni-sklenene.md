@@ -1,5 +1,5 @@
 ---
-title: "Hodiny synchonní skleněné"
+title: "Hodiny synchronní skleněné"
 slug: "inv-A164-hodiny-synchonni-sklenene"
 category: "sbirka"
 podsekce: "karta"

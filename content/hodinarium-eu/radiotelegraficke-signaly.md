@@ -14,7 +14,7 @@ Ještě ve dvacátých letech minulého století musel každý, kdo potřeboval 
 
 Dnes radiotelegrafii nahradily vysílače kompletní časové informace, jako je u nás známý vysílač DCF později signály z družic systémů GPS včetně Glonass, Galileo, Beidou a dalších. Prof. Schneider rozlišuje signály na obyčejné a vědecké. Obyčejné pak dělí na krátké a dlouhé. Nejjednodušší signál u nás vysílaný od října 1947 ze státní hvězdárna v Prze oznamuje čas v posledních pěti vteřinách jednotlivých čtvrthodin. Tečky značí přesně 55, 56, 57, 58, 59,a 60 sekund. Rozhlas vysílal signál dle potřeby a hlasatel ohlásil o kterou čtvrthodinu jde. Později vyl signál změněn na 4 tečka a čárku.
 
-Dnes již není signál vysílaný radiem či televizí dostatečně přesný, prostože rozhlasové i televizní vysílání přešlo na digitální zpracování, které se k posluchači dostává s různým zpožděním vzniklým při zpracování. Často putuje signál přes telekomunikační družice a tak je zatížen dalším dopravním zpožděním.
+Dnes již není signál vysílaný radiem či televizí dostatečně přesný, protože rozhlasové i televizní vysílání přešlo na digitální zpracování, které se k posluchači dostává s různým zpožděním vzniklým při zpracování. Často putuje signál přes telekomunikační družice a tak je zatížen dalším dopravním zpožděním.
 
 Vraťme se počátků minulého století. Dlouhé signály trvaly dvě až tři minuty. Vysílaly se ve stanovených hodinách například v 8:57, 10:27, 20:57 a pod. Schema vysílání tohoto signálu je na obrázku. V Morseově abecedě by se mohl jmenovat XNG. Jiný tříminutový signál měl na konci minut místo šesti teček tři sekundové čárky v době od 55. do 60. sekundy. Byl znám pod jménem ONOGO, protože jeho časové značky, čteny v Morseově abecedě, dávaly toto slovo.
 

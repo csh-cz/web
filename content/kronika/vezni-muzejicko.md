@@ -1,5 +1,5 @@
 ---
-title: "Věžní muzejíčko Soběslav bylo v roce 2015 zrušeno. Pokračuje jako HODIÁRIUM Děčín."
+title: "Věžní muzejíčko Soběslav bylo v roce 2015 zrušeno. Pokračuje jako HODINÁRIUM Děčín."
 slug: "vezni-muzejicko"
 date: "2015-12-31"
 rok: 2015

@@ -67,7 +67,7 @@ nomenklatuře zůstává **„GMT“** (značkový tag, Rolex GMT-Master 1955).
 
 ## Reference
 
-Sladkovský 1947 GMT komplikaci nezmíňuje (vzniká až 1955). Dokumentuje
+Sladkovský 1947 GMT komplikaci nezmiňuje (vzniká až 1955). Dokumentuje
 ale **základní astronomický koncept** ekvivalentu nultého poledníku:
 
 > „Pro jistotu chodu chronometrů tím, že hvězdárna v Greenwichi vysílá

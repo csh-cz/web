@@ -258,7 +258,7 @@ Janvier reprezentuje **starší jednoručkovou tradici** (přežívající z 17.
 
 ## Petr Skála (2005) — typologie ručiček na starých věžních ciferníkách
 
-Skála 2005 (*Ciferníky věžních hodin na památkově chráněné architektuře*) formuluje **5 pravidel pro rozpoznání ručiček** na starých věžních ciferníkách, kde dochází k častým záměnám hodinové × minutové (důsledek baroknich úprav 19. století). Plný výklad včetně typologie 5 typů pozdějších úprav viz heslo [barokní číselník](/slovnik/barokni-ciselnik).
+Skála 2005 (*Ciferníky věžních hodin na památkově chráněné architektuře*) formuluje **5 pravidel pro rozpoznání ručiček** na starých věžních ciferníkách, kde dochází k častým záměnám hodinové × minutové (důsledek barokních úprav 19. století). Plný výklad včetně typologie 5 typů pozdějších úprav viz heslo [barokní číselník](/slovnik/barokni-ciselnik).
 
 Klíčový **univerzální princip**:
 

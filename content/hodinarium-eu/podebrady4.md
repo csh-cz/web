@@ -18,7 +18,7 @@ scrapedAt: "2026-04-27T17:37:13.360Z"
 
 ![podebrady 1](/img/podebrady/pohledy1/podebrady001.jpg)![podebrady 2](/img/podebrady/pohledy1/podebrady002.jpg)
 
-![podebrady 3](/img/podebrady/pohledy1/podebrady003.jpg)[![poheldnice](/img/podebrady/pohledy1/ikona/podebrady_i005.jpg)](/img/podebrady/pohledy1/podebrady005.jpg)
+![podebrady 3](/img/podebrady/pohledy1/podebrady003.jpg)[![pohlednice](/img/podebrady/pohledy1/ikona/podebrady_i005.jpg)](/img/podebrady/pohledy1/podebrady005.jpg)
 
 ![podebrady 4](/img/podebrady/pohledy1/podebrady004.jpg)![podebrady 6](/img/podebrady/pohledy1/podebrady006.jpg)
 

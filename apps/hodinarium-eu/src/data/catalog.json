@@ -2462,36 +2462,6 @@
     ]
   },
   {
-    "slug": "inv-A162-hodiny-synchonni-hranate",
-    "title": "Hodiny synchonní hranaté",
-    "category": "sbirka",
-    "podsekce": "karta",
-    "thumbnail": null,
-    "excerpt": "",
-    "year": null,
-    "lastModified": "2026-12-27T00:00:00.000Z",
-    "imageCount": 0,
-    "wordCount": 0,
-    "tags": [
-      "vitrina-2-vedlejsi"
-    ]
-  },
-  {
-    "slug": "inv-A164-hodiny-synchonni-sklenene",
-    "title": "Hodiny synchonní skleněné",
-    "category": "sbirka",
-    "podsekce": "karta",
-    "thumbnail": null,
-    "excerpt": "",
-    "year": null,
-    "lastModified": "2026-12-27T00:00:00.000Z",
-    "imageCount": 0,
-    "wordCount": 0,
-    "tags": [
-      "vitrina-2-vedlejsi"
-    ]
-  },
-  {
     "slug": "gps-sakul",
     "title": "Hodiny synchronizované systémem GPS respektive GNSS",
     "category": "projekty",
@@ -2506,6 +2476,36 @@
       "gps-rizeno",
       "elektricke",
       "diy"
+    ]
+  },
+  {
+    "slug": "inv-A162-hodiny-synchonni-hranate",
+    "title": "Hodiny synchronní hranaté",
+    "category": "sbirka",
+    "podsekce": "karta",
+    "thumbnail": null,
+    "excerpt": "",
+    "year": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
+    "imageCount": 0,
+    "wordCount": 0,
+    "tags": [
+      "vitrina-2-vedlejsi"
+    ]
+  },
+  {
+    "slug": "inv-A164-hodiny-synchonni-sklenene",
+    "title": "Hodiny synchronní skleněné",
+    "category": "sbirka",
+    "podsekce": "karta",
+    "thumbnail": null,
+    "excerpt": "",
+    "year": null,
+    "lastModified": "2026-12-27T00:00:00.000Z",
+    "imageCount": 0,
+    "wordCount": 0,
+    "tags": [
+      "vitrina-2-vedlejsi"
     ]
   },
   {
@@ -3387,7 +3387,7 @@
     "title": "Lenzkirch - Rolls-Royce ze Schwarzwaldu",
     "category": "virtualni-muzeum",
     "thumbnail": "/img/svarcvald/lenzkirch/lodicka.jpg",
-    "excerpt": "Hodiny ze Schawrzwaldu, to nejsou jen lidové hodiny s řetízky a závažími. Již v předminulém století se zde továrně vyráběly hodiny pérové i závažové, hodiny závěsné, volně stojící i stolní či krbové.",
+    "excerpt": "Hodiny ze Schwarzwaldu, to nejsou jen lidové hodiny s řetízky a závažími. Již v předminulém století se zde továrně vyráběly hodiny pérové i závažové, hodiny závěsné, volně stojící i stolní či krbové.",
     "year": 1810,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 5,
@@ -3899,7 +3899,7 @@
     "title": "Muzeum hodin ve věži kostela sv. Štěpána — Waldmünchen",
     "category": "muzea",
     "thumbnail": null,
-    "excerpt": "Malé věžní muzeum v gotické (později baroknì přestavěné) věži kostela sv. Štěpána ve Waldmünchenu (Bavorsko, ~7000 obyvatel). Vzdáleno pouze 16 km od Klenčí pod Čerchovem; od hraničního přechodu Lísková cca 6 km pěšky.",
+    "excerpt": "Malé věžní muzeum v gotické (později barokně přestavěné) věži kostela sv. Štěpána ve Waldmünchenu (Bavorsko, ~7000 obyvatel). Vzdáleno pouze 16 km od Klenčí pod Čerchovem; od hraničního přechodu Lísková cca 6 km pěšky.",
     "year": 1600,
     "lastModified": null,
     "imageCount": 0,
@@ -3995,7 +3995,7 @@
   },
   {
     "slug": "inv-A131-mysteriozni-jefferson-se-zdrojem",
-    "title": "Mysteriozní Jefferson se zdrojem",
+    "title": "Mysteriózní Jefferson se zdrojem",
     "category": "sbirka",
     "podsekce": "karta",
     "thumbnail": null,
@@ -5517,7 +5517,7 @@
     "year": 1410,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
-    "wordCount": 1415,
+    "wordCount": 1413,
     "tags": [
       "prazsky-orloj",
       "restaurovane",
@@ -6888,7 +6888,7 @@
     "year": 1854,
     "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 19,
-    "wordCount": 1516
+    "wordCount": 1515
   },
   {
     "slug": "inv-P510-switch",

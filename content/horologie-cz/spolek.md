@@ -138,7 +138,7 @@ Spolek se schází **jednou měsíčně, mimo letní prázdniny** (červenec a s
     Návštěva Klementina - Kleinovy hodiny
     Návštěva Nostického paláce
     Výlet muzeum Aschau, Vídeň
-- **2016** **Výlet Mnichov, Mindelsheim
+- **2016** **Výlet Mnichov, Mindelheim
     Návštěva pana Komzaka z muzea Aschau a dalších v Praze a v Děčíně**
 - **2017** **Otevření elektroexpozice v Hodináriu
     Výlet Anglie**

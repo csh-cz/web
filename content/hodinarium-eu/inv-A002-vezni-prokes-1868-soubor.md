@@ -9,7 +9,7 @@ lastModified: null
 sourceCharset: "utf-8"
 scrapedAt: "2026-04-30T04:12:37.519Z"
 manualEdit: true
-tldr: 'Inv. č. 2. Čtvrťový komplet ze zámku Býchory (1868) signovaný Janem Prokešem ze Sobotky — patentovaný Robertův krok (1852), přídavný zvonicí stroj s kuriozní třísériovou závěrkou a dvojice cimbálů z Bellmannovy slévárny.'
+tldr: 'Inv. č. 2. Čtvrťový komplet ze zámku Býchory (1868) signovaný Janem Prokešem ze Sobotky — patentovaný Robertův krok (1852), přídavný zvonicí stroj s kuriózní třísériovou závěrkou a dvojice cimbálů z Bellmannovy slévárny.'
 author: "Český spolek horologický"
 tags:
   - hlavni-sal

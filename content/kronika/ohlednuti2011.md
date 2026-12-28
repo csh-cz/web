@@ -42,7 +42,7 @@ V tomto roce bylo nadále věnováno hodně pozornosti Pražskému orloji a orlo
 
 - Zahájení první sezóny Věžního muzejíčka si kromě vybudování vlastní expozice vyžádalo rozsáhlé změny webu [www.muzeumhodin.info](/zajimavosti/index) Snažíme se, aby celá expozice byla popsána na těchto stránkách. Pravděpodobně bude pro propagaci použita i doména soběslav.cz. Pro propagaci muzejíčka jsme uvedli záznam na portálu Kudy z nudy a i na webu Toulavé kamery. ČR 2 odvysílal procházku věží.
 
-- V roce 2011 jsme vystavili jak v hodinářské části, tak ve zvonařské nové exponáty. Zejména to byl zapůjčený a restaurovaný komplet Prokeš 1868 pocházející ze zámku Býchory. Díky němu se podstatně přestavěla hlavní expozice. Doufáme, že tuto expozici budeme brzy přestavovat znovu pro vystavení nově zapůjčeného věžního stroje s vřetenovým krokem. Pro rok 2012 připravujeme také funkční propojení zvonícího stroje z Býchor a cimbálu. Expozice byla obohacena o sestavu věžních rozvodů ze zvoničky Svinky.
+- V roce 2011 jsme vystavili jak v hodinářské části, tak ve zvonařské nové exponáty. Zejména to byl zapůjčený a restaurovaný komplet Prokeš 1868 pocházející ze zámku Býchory. Díky němu se podstatně přestavěla hlavní expozice. Doufáme, že tuto expozici budeme brzy přestavovat znovu pro vystavení nově zapůjčeného věžního stroje s vřetenovým krokem. Pro rok 2012 připravujeme také funkční propojení zvonicího stroje z Býchor a cimbálu. Expozice byla obohacena o sestavu věžních rozvodů ze zvoničky Svinky.
 
 - Ve věži byla obnovena výstava fotografií s. Marušáka věnovaná orloji. Fotografie jsou doplněny o dětské kresby s tématem hodiny. Doplňková miniexpozice hodin z bakelitu, nepřinesla takovou odezvu, jak se u více než stoleté hmoty očekávalo.
 

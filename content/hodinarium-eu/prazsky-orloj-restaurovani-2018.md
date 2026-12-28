@@ -50,7 +50,7 @@ Skála ve zprávě k tomu poznamenává:
 
 ### 3. Paličkové stroje cimbálů a systém rozvodu tahové síly
 
-Hodinové bití na cimbály (čtvrtové a celohodinové) zajišťují tři **paličkové stroje** — mechanická soustava paliček, které úderem rozezvučí cimbál v okamžiku přesně synchronizovaném s hlavním strojem. Systém **rozvodu tahové síly** přenáší impulz ze závěrkového kola bití k paličce přes ohebnou tyč a páku.
+Hodinové bití na cimbály (čtvrťové a celohodinové) zajišťují tři **paličkové stroje** — mechanická soustava paliček, které úderem rozezvučí cimbál v okamžiku přesně synchronizovaném s hlavním strojem. Systém **rozvodu tahové síly** přenáší impulz ze závěrkového kola bití k paličce přes ohebnou tyč a páku.
 
 Skála v 2018 zaměřil na:
 
@@ -88,7 +88,7 @@ Publikační činnost (výběr):
 ## Související
 
 - **[Pražský orloj — boční ciferníky věže Staroměstské radnice](/zajimavosti/prazsky-orloj-ciferniky-2018)** — samostatná Skálova práce z 13. 3. 2018 o **bočních hodinových cifernících** (nad astronomickým ciferníkem orloje) — historie 1787 Ferdinand Londensperger → 2017–2018 Skálova rekonstrukce, paralelní k tomuto restaurování stroje
-- [Číselník (číselnik, číselník)](/slovnik/ciselnik) — sekce o orlojních číselníkách + Skálova pravidla rozpoznání ručiček
+- [Číselník](/slovnik/ciselnik) — sekce o orlojních číselníkách + Skálova pravidla rozpoznání ručiček
 - [Ukazovací stroj](/slovnik/ukazovaci-stroj) — odkaz na Skálovu zprávu 2018
 - [Astroláb](/slovnik/astrolab), [orloj](/slovnik/orloj), [kalendárium](/slovnik/kalendarium) — slovník
 - [Jan Holub](/hodinari/jan-holub), [Čeněk Daněk](/hodinari/cenek-danek), [Ludvík Hainz](/hodinari/ludvik-hainz), [Václav Krečmer](/hodinari/vaclav-krecmer) — autoři opravy 1864–66

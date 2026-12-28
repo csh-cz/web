@@ -77,7 +77,7 @@ Hodiny jsou velmi dekorativní, neobvyklé a na první pohled zaujmou. Majitel �
 **Další způsoby osvětlení**
 
 - **Svítící ručičky a číslice - neonové hodiny a pod.**
-    Povívejte se třeba na do digitálního archívu ateliéru Šechtl Voseček. Vybrali jsme například snímky
+    Podívejte se třeba do digitálního archívu ateliéru Šechtl Voseček. Vybrali jsme například snímky
     - **[Spořitelna Tábor](http://sechtl-vosecek.ucw.cz/cml/desky/deska1031.html)**
     - **[Grand hotel Tábor](http://sechtl-vosecek.ucw.cz/cml/desky/deska1023.html)**
 - Ostatní - pasivně světélkující budíky a hodinky, ...

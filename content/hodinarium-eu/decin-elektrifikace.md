@@ -32,7 +32,7 @@ Nejjednodušším případem je použití elektrického vypouštění na klasick
 
 V odborném časopisu Die Uhrmacherwoche z roku 1924 je příklad jiného řešení. Další informace na [www.horology-mosel.de](http://www.horology-mosel.de)
 
-![Eletkrické vypoiuštění Schmitt](/img/decin/elektrika/schnitt_M-M.jpg)
+![Elektrické vypouštění Schmitt](/img/decin/elektrika/schnitt_M-M.jpg)
 
 ## Hodiny synchronizované polarizovanými impulzy
 

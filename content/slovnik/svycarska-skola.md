@@ -52,7 +52,7 @@ hugenotská perzekuce ve Francii.
 - **Établissage** — distribuovaná výroba, mistr montuje stroj z dílů
  od desítek subdodavatelů. **Důsledek:** rychle scaluje výroba,
  ale kvalita variabilní. Vrcholné firmy (Patek, AP) postupně
- přechodí na **manufaktura** (vše in-house).
+ přecházejí na **manufakturu** (vše in-house).
 - **Roskopf 1867** — **levné lidové hodinky** (Pin-pallet kotva,
  ETA later). Dle Sladkovského: „velmi levné, ale s velmi nízkou
  přesností."

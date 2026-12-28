@@ -58,7 +58,7 @@ Hodiny jsou 15 cm vysoké, průměr mají 7,8 cm. Pohon je pérový a krok se [s
 
 Poprvé jsem podobné hodiny uviděl u jednoho sběratele v Praze. Podruhé jsem získal reklamní kalendář, kde byly celé krásně vyfocené a to už jsem se pustil do výroby. Strojek je ze starších kuchyňských hodin se setrvačkou.
 
-Správný čas ukazuje červený ukazatel na prstencových kroužcích s čísly. ![vlastni konstrukce](/img/fucik/vlastni_konstrukce.jpg) Spodní kroužek I-XII zastupuje malou ručku a horní kroužek 5 - 60 je ručka velká.
+Správný čas ukazuje červený ukazatel na prstencových kroužcích s čísly. ![vlastní konstrukce](/img/fucik/vlastni_konstrukce.jpg) Spodní kroužek I-XII zastupuje malou ručku a horní kroužek 5 - 60 je ručka velká.
 
 ## Stolní hodiny pod sklem
 

@@ -141,7 +141,7 @@ chronologický výpis z archivních dokumentů a hypotézy vzniku
 
 - 1846 – zmínka o hodinářském tovaryši Janu Kreisslovi (Zdrchalovi)
 
-- 1872 – vetší opravu provedl **zámečnický mistr Josef Kopecký**. Celý stroj rozebral a řádně vyčistil. Čepy rovnal a vykotlané díry vyplnil, kolečka rovnal, péra nová dával, bicí hodinový stroj rozebral a v ohni vyčistil, pánvičky vysazoval, péra k natahování nově dělal, bicí čtvrteční stroj rozebral a v ohni vyčistil, buben k natahování předělal, rafikové štangle porovnal a rafiku navařoval. Zaplaceno za dílo 96 zl.)
+- 1872 – větší opravu provedl **zámečnický mistr Josef Kopecký**. Celý stroj rozebral a řádně vyčistil. Čepy rovnal a vykotlané díry vyplnil, kolečka rovnal, péra nová dával, bicí hodinový stroj rozebral a v ohni vyčistil, pánvičky vysazoval, péra k natahování nově dělal, bicí čtvrteční stroj rozebral a v ohni vyčistil, buben k natahování předělal, rafikové štangle porovnal a rafiku navařoval. Zaplaceno za dílo 96 zl.)
 
 - 1939 – oprava hodin. Soběslavští radní žádají Jana Lintnera o zjištění historie hodin.
 

@@ -55,7 +55,7 @@ Hodiny jsou vyrobeny 3D tiskem ve dvou variantách a jsou ovládané elektroniko
 
 ### Nastavení ručiček na správný čas
 
-Řídící jednotka bohužel nemá zpětnou informaci, jak jsou nastaveny ručičky. Natavit je můžete trojím způsobem:
+Řídící jednotka bohužel nemá zpětnou informaci, jak jsou nastaveny ručičky. Nastavit je můžete trojím způsobem:
 
 - Ručičky vyjmete ze elektroniky a znovu sestavíte. Asi se to nepovede úplně přesně, protože nebudou správně sedět zuby [soukolí](/slovnik/soukoli).
 - Stisknete na modulu hodin tlačítko. Krátce blikne červená a začnou se vpřed pohybovat ručičky nejvyšší možnou rychlostí. V okamžiku, kdy tlačítko pustíte, považuje řídící jednotka ručičky za seřízené.
@@ -113,7 +113,7 @@ Volba vyprovokuje posun minutové ručičky o 1/10 minuty. Slouží k přesněj�
 
 ### Další informace
 
-Tyto informace jsou závislé na verzi hodin a na způsobu získání času. Jako první se zobrazuje informace o použité verzi převodů. Dále je uvedeno jméno WiFi sítě, které je zadané. Pokud jsou hodiny připojeny k síti, uvádí se kam je modul připojen. Dále může být uvedena externí IP adresa, kterou přiřadil router. Pokud jste například mobilem připojeni na stejnou WiFi síť, můžete s výhodou požívat tuto adresu. Tato adresa pravděpodobně nebude dostupná z internetu. Následuje informace o délce provozu a času, kdy byla tato stránky vystavena. Volba "Refresch" způsobí obnovu stránky.
+Tyto informace jsou závislé na verzi hodin a na způsobu získání času. Jako první se zobrazuje informace o použité verzi převodů. Dále je uvedeno jméno WiFi sítě, které je zadané. Pokud jsou hodiny připojeny k síti, uvádí se kam je modul připojen. Dále může být uvedena externí IP adresa, kterou přiřadil router. Pokud jste například mobilem připojeni na stejnou WiFi síť, můžete s výhodou používat tuto adresu. Tato adresa pravděpodobně nebude dostupná z internetu. Následuje informace o délce provozu a času, kdy byla tato stránky vystavena. Volba "Refresch" způsobí obnovu stránky.
 
 ### Poznámky
 

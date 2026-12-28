@@ -18,7 +18,7 @@ tags:
   - elektrocas
   - sobeslav
   - 1900s
-tldr: 'Mechanický čtvrťový věžní mechanismus s elektrickým natahem od navazovatele firmy Hainz působící v soběslavské věži — zajímavý zejména diferenciálním remontoirem oddělujícím krok od kolísavé síly pohonu.'
+tldr: 'Mechanický čtvrťový věžní mechanismus s elektrickým nátahem od navazovatele firmy Hainz působící v soběslavské věži — zajímavý zejména diferenciálním remontoirem oddělujícím krok od kolísavé síly pohonu.'
 ---
 ![současný stroj Elektročas 1959](/img/vez/f/elektrocas1959.jpg)
 

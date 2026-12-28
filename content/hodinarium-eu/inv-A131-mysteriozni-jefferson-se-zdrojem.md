@@ -1,5 +1,5 @@
 ---
-title: "Mysteriozní Jefferson se zdrojem"
+title: "Mysteriózní Jefferson se zdrojem"
 slug: "inv-A131-mysteriozni-jefferson-se-zdrojem"
 category: "sbirka"
 podsekce: "karta"

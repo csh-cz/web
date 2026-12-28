@@ -25,7 +25,7 @@ Bohužel některé loňské exponáty již v expozici nebudou. To se týká repl
 - [barokní špindlový stroj](/sbirka/karta/inv-A004-vezni-18-stol) věžních hodin
 - barokní špindlový [stroj věžních hodin z obce Budislav](/sbirka/karta/inv-A005-vezni-18-stol-spindl)
 - [stroj věžních hodin 1884 - Podmokly](/sbirka/karta/inv-A001-vezni-hiemann-1884)
-- soustrojí [Prokeš 1868](/sbirka/karta/inv-A002-vezni-prokes-1868-soubor) za zámku Býchory včetně cimbálů a zvonícího stroje
+- soustrojí [Prokeš 1868](/sbirka/karta/inv-A002-vezni-prokes-1868-soubor) za zámku Býchory včetně cimbálů a zvonicího stroje
 - stroj věžních hodin - [Horní Prysk](/sbirka/karta/inv-A006-vezni-michael-christ)
 - [věžní rozvody](/sbirka/karta/inv-A002-vezni-prokes-1868-soubor) z obce Svinky, samostatné ručkové převody, rozvodové tyče a pod.
 
@@ -39,7 +39,7 @@ Bohužel některé loňské exponáty již v expozici nebudou. To se týká repl
 
 ## Minivýstavy:
 
-- zajímavé stroje ze Schwarcwaldu, železný stroj ukazující pouze hodiny s budíkem (cca 1760), různé další výjimečné stroje, .....
+- zajímavé stroje ze Schwarzwaldu, železný stroj ukazující pouze hodiny s budíkem (cca 1760), různé další výjimečné stroje, .....
 - steampunk - šperky a hodiny
 - fotovýstavy Pražský orloj a České a Moravské zvony
 - .....

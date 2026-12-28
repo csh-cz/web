@@ -101,4 +101,4 @@ V hodinářství se rozlišují **dva základní typy** podle teploty pajky:
 
 ## Příbuzné termíny
 
-[nýtování](/slovnik/nytovani) (alternativa pájení pro spoje) · [čištění](/slovnik/cisteni) (před pájením) · [klečový rám](/slovnik/klecovy-ram) (klínové spoje × pájení)
+[nýtování](/slovnik/nytovani) (alternativa pájení pro spoje) · [čištění](/slovnik/cisteni) (před pájením) · [klecový rám](/slovnik/klecovy-ram) (klínové spoje × pájení)
