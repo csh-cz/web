@@ -20,7 +20,7 @@ tldr: 'Rozcestník institucionálních sbírek (NTM, UPM, TM Brno, Šternberk, P
 - [www.ntm.cz](http://www.ntm.cz/) **NTM Praha**
     V expozici Měření času jsou vystaveny vedle elementárních časoměrných přístrojů, jako jsou sluneční, vodní, ohňové a přesýpací hodiny, a mechanických kolečkových hodin, kterým je v expozici dán velký prostor, také přístroje sestavené za využití elektřiny, elektroniky a nakonec též aplikace kvantových fyzikálních jevů při konstrukci hodin. Expozice zachycuje rozvoj domácího hodinářství, jehož počátky jsou doloženy již za vlády Lucemburků. V průběhu 19. století došlo k úspěšným snahám o vyrovnání se s nejnovějším pokrokem v daném oboru. Také tyto snahy, spojené zejména s osobnostmi Josefa Božka a Josefa Kosska, jsou v expozici prezentovány. Nezanedbatelný prostor je věnován technologické stránce výroby hodin. Návštěvník si může prohlédnout ukázky z bohaté kolekce ručního hodinářského nářadí, přípravků a pomůcek. Součástí expozice je prostorová audiovizuální projekce, která návštěvníkům emocionální formou přibližuje fenomén času v širokých souvislostech.
 
-- [www.upm.cz](http://www.upm.cz/index.php?language=cz&page=197)**UPM Praha**
+- [www.upm.cz](https://www.upm.cz/) **UPM Praha**
     Stálá expozice Uměleckoprůmyslového musea v Praze - STROJE ČASU.
     Expozice hodin, hodinek a měřících přístrojů ukazuje proměny měření času především z hlediska uměleckého ztvárnění hodinových schránek a zároveň dokumentuje i vývoj mechaniky hodinového stroje Nově otevřený sál stálé expozice věnovaný sbírce hodin a hodinek je pro veřejnost zpřístupněn od 1. prosince 2005. Sbírky hodin a hodinek Uměleckoprůmyslového musea v Praze patří k nejvýznamnějším, nejcennějším, ale bohužel k nejméně vystavovaným sbírkám této instituce.
     V roce 2015 je muzeum uzavřeno a opravuje se. Podstatnou část hodinářské expozice najdete na zámku [Světlá nad Sázavou](http://www.zameksvetla.cz/).
@@ -42,7 +42,7 @@ tldr: 'Rozcestník institucionálních sbírek (NTM, UPM, TM Brno, Šternberk, P
     **Muzeum Těšínska v Českém Těšíně**
     Fond hodin se rozvíjí od počátku 60. let 20. století. O jeho vytvoření se zasloužil L. Báča. Jsou zastoupeny předměty z lidového prostředí i prostředí měšťanského, obsahuje i několik předmětů ze zámeckého interiéru. Předměty jsou dokladem nejen životního stylu, ale i technického vývoje těchto časoměrných přístrojů. Ve fondu jsou zastoupeny hodiny mechanické, elektrické i elektronické. Významnou roli hrají i nástěnné lidové hodiny s malovanými deskami, hodiny pilové poháněné vlastní tíhou.
 
-- wwwold.nkp.cz/bp/2\_12.htm**Klementinské matematické muzeum**
+- [wwwold.nkp.cz/bp/2\_12.htm](https://web.archive.org/web/20201124072525/http://wwwold.nkp.cz/bp/2_12.htm) **Klementinské matematické muzeum**
 - www.muzeumpv.cz **Muzeum Prostějovska** Od prosince 2000 nabízí Muzeum Prostějovska návštěvníkům stálou expozici „Hodiny, hodinky”, vytvořenou ze svých vlastních sbírek. Podává přehled o vývoji měření času od nejstarších dob do poloviny 20. století. Zahrnuje ukázky hodin stolních, kapesních, nástěnných, sloupkových, ale ukazuje i dva hodinové stroje věžní. Jedním z významných základů muzejní sbírky hodin byl dar továrníka Bruna Wintera, který roku 1940 muzeu věnoval svoji rozsáhlou soukromou sbírku.
 
 - .... I mnohá jiná muzea mají v depozitářích množství hodin a někdy uspořádají nějakou výstavku. Někdy.
@@ -51,7 +51,7 @@ tldr: 'Rozcestník institucionálních sbírek (NTM, UPM, TM Brno, Šternberk, P
 
 Musíme přiznat, že vedle našeho **[Hodinária Děčín](/kronika/decin-aktual0)** existují i jiné a větší aktivity:
 
-- [www.muzeumhodin.eu/cs/](http://www.muzeumhodin.eu/cs/) **Dům hodin Karlštejn** \- Stálá expozice historických hodin, hodinek a časoměrných přístrojů.
+- [www.muzeumhodin.eu/cs/](https://web.archive.org/web/20220630231217/http://www.muzeumhodin.eu/cs/) **Dům hodin Karlštejn** \- Stálá expozice historických hodin, hodinek a časoměrných přístrojů.
     **Hodiny od renesance po secesi** - to je přehlídka u nás v současné době nejbohatší sbírky hodinářské krásy, vynalézavosti a přesnosti od 16. století po novověk. ***Dům hodin v Karlštejně*** je soukromým muzeem obsahujícím výsledky sběratelské činnosti zejména jednoho člověka. Mezi cca 1000 exponáty jsou časoměrné stroje od kapesních a náramkových přes stolní, nástěnné a podlahové až po věžní stroje. Další informace také v [článku Radio Praha](http://www.radio.cz/cz/clanek/50301). Muzeum určitě nevynechat virtuálně ani reálně. Na návštěvu je třeba se objednat.
 
 - [www.muzeumhodin-kno.cz](http://www.muzeumhodin-kno.cz/)**Muzeum hodin Klášterec nad Ohří**. Muzeum starožitných hodin zřízené v historické části Klášterce nad Ohří založil v červenci 2014 Václav Šimonovský spolu se svým synem Václavem. Václav Šimonovský hodiny sbíral 50 let, junior 20 let. Tato vášeň nacházet, opravovat a posléze vystavovat starožitné hodiny, které objevovali, nakupovali v Čechách i v celé Evropě je přiměla k tomu, podělit se se svými poklady široké veřejnosti. Dodnes neustále rozšiřují svou sbírku hodin. Celkem je zde vystaveno v dobových vitrinách na 250 kusů starožitných hodin vyrobených do roku 1900. Jsou zde hodiny caplové, špindlové, [regulátory](/slovnik/regulator), hodiny porcelánové, stojánky na pánské kapesní hodinky a spousty dalších.
@@ -60,7 +60,7 @@ Musíme přiznat, že vedle našeho **[Hodinária Děčín](/kronika/decin-aktua
 
 - [www.muzeum-kolovec.cz](http://www.muzeum-kolovec.cz/)**Muzeum techniky a řemesel Koloveč** má i expozici hodin převážně lidových, ale nechybí aní hodiny věžní.
 
-- Od 1.4.2008 je otevřena v Městském muzeu **Nové Město nad Metují** expozice mapující historii hodinářských závodů v Novém Městě nad Metují a Šternberku. Rovněř na webech **[toulavakamera.ct24.cz](http://toulavakamera.ct24.cz/article.asp?article_id=700)** a na stránkách muzea [**www.muzeum-nmnm.cz**](http://www.muzeum-nmnm.cz/index.php/cz/expozice/hodinarska-expozice) se dovíte více.
+- Od 1.4.2008 je otevřena v Městském muzeu **Nové Město nad Metují** expozice mapující historii hodinářských závodů v Novém Městě nad Metují a Šternberku. Rovněř na webech **[toulavakamera.ct24.cz](https://web.archive.org/web/20080503224204/http://toulavakamera.ct24.cz/article.asp?article_id=700)** a na stránkách muzea [**www.muzeum-nmnm.cz**](http://www.muzeum-nmnm.cz/index.php/cz/expozice/hodinarska-expozice) se dovíte více.
 
 - * * *
 
@@ -69,6 +69,6 @@ Musíme přiznat, že vedle našeho **[Hodinária Děčín](/kronika/decin-aktua
 
 - Poměrně podrobný katalog též na německém vebu [www.mikrolisk.de](http://www.mikrolisk.de/show.php/280/letter_F)Ačkoliv nejde o český web, zařazuji ho na tuto stránku.
 
-- Osobní stránky městského hodináře...www.hodinyjbc.eu
+- Osobní stránky městského hodináře... [www.hodinyjbc.eu](https://web.archive.org/web/20180330072229/http://hodinyjbc.eu/)
 
 - Pod heslem "U nás máš času dost ..." se oblevují i kavárny či čokoládovny CafeBudík plné budíků. Jsou [v Táboře a v Černovicích](http://www.cafebudik.cz/). Budíky jsou často věnovány návštěvníky.

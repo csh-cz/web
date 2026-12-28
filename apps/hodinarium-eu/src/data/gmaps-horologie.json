@@ -841,8 +841,8 @@
   },
   {
     "name": "Uhrenmuseum, Zwickauer Str. 164",
-    "description": "http://www.aequalis.de/index.html",
-    "descriptionHtml": "http://www.aequalis.de/index.html",
+    "description": "https://web.archive.org/web/20150201093300/http://www.aequalis.de/index.html",
+    "descriptionHtml": "https://web.archive.org/web/20150201093300/http://www.aequalis.de/index.html",
     "coords": {
       "lng": 12.88814,
       "lat": 50.82184
@@ -961,8 +961,8 @@
   },
   {
     "name": "Uhrensammlung Kellenberger, Gewerbemuseum",
-    "description": "http://uhrensammlung.ch",
-    "descriptionHtml": "http://uhrensammlung.ch",
+    "description": "https://web.archive.org/web/20150704100927/http://uhrensammlung.ch",
+    "descriptionHtml": "https://web.archive.org/web/20150704100927/http://uhrensammlung.ch",
     "coords": {
       "lng": 8.72946000000002,
       "lat": 47.4992
@@ -971,8 +971,8 @@
   },
   {
     "name": "Museum Lindengut",
-    "description": "http://de.wikipedia.org/wiki/Museum_Lindengut http://www.winterthur-glossar.ch/app/default/pub/fw.action/article?ce_id=285&ce_name=Person Astronomické hodiny z Unterer Bogen od Laurentia Liechti",
-    "descriptionHtml": "http://de.wikipedia.org/wiki/Museum_Lindengut<br>http://www.winterthur-glossar.ch/app/default/pub/fw.action/article?ce_id=285&ce_name=Person<br>Astronomické hodiny  z Unterer Bogen od Laurentia Liechti",
+    "description": "http://de.wikipedia.org/wiki/Museum_Lindengut https://web.archive.org/web/20160324095851/http://www.winterthur-glossar.ch/app/default/pub/fw.action/article?ce_id=285&ce_name=Person Astronomické hodiny z Unterer Bogen od Laurentia Liechti",
+    "descriptionHtml": "http://de.wikipedia.org/wiki/Museum_Lindengut<br>https://web.archive.org/web/20160324095851/http://www.winterthur-glossar.ch/app/default/pub/fw.action/article?ce_id=285&ce_name=Person<br>Astronomické hodiny  z Unterer Bogen od Laurentia Liechti",
     "coords": {
       "lng": 8.74741240000003,
       "lat": 47.5019495
@@ -1021,8 +1021,8 @@
   },
   {
     "name": "Chronomium",
-    "description": "http://www.chronos.nl/NL/index.html",
-    "descriptionHtml": "http://www.chronos.nl/NL/index.html",
+    "description": "",
+    "descriptionHtml": "",
     "coords": {
       "lng": 6.89739810000003,
       "lat": 52.4081944
@@ -1161,8 +1161,8 @@
   },
   {
     "name": "TOINE DAELMANS KLOKKEN & UURWERKEN",
-    "description": "http://www.daelmans.com",
-    "descriptionHtml": "http://www.daelmans.com",
+    "description": "https://web.archive.org/web/20130531191256/http://www.daelmans.com",
+    "descriptionHtml": "https://web.archive.org/web/20130531191256/http://www.daelmans.com",
     "coords": {
       "lng": 5.62279100000001,
       "lat": 51.4875951

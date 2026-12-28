@@ -52,7 +52,7 @@ V první sérii je výroba zaměřena především na sběratele. Hodinky budou 
 
 Za zmínku ještě stojí, že [pouzdro](/slovnik/pouzdro) hodinek s průměrem 82 mm je ze zlata vyrobeno 3D tiskem. Nový majitel musí podepsat dohodu, že čip SA.45s z hodinek nevybere a nepoužije k vojenským účelům. Množství ručkových ukazatelů na číselníku snad nejde ani spočítat. Cena okolo £ 50,000.
 
-## Nová varianta miniaturního čipu atomových hodin: [MAC-SA5X](https://microsemi.com/product-directory/embedded-clocks-frequency-references/5570-miniature-atomic-clock-mac-sa5x)
+## Nová varianta miniaturního čipu atomových hodin: [MAC-SA5X](https://web.archive.org/web/20240127044531/https://microsemi.com/product-directory/embedded-clocks-frequency-references/5570-miniature-atomic-clock-mac-sa5x)
 
 Miniaturizované miniaturní rubidiové atomové hodiny MAC-SA5X společnosti Microchip vytvářejí stabilní referenci času a frekvence, která udržuje vysoký stupeň synchronizace s referenčními hodinami. Jeho kombinace nízké rychlosti driftu, krátkodobé stability a stability při změnách teploty umožňuje zařízení udržovat přesné požadavky na frekvenci a načasování po delší dobu výdrže během výpadků GNSS nebo pro aplikace, kde nejsou možné velké hodiny pro montáž do racku.
 

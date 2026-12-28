@@ -38,5 +38,5 @@ Některé "hodiny" jsme ukázali, jiné pro inspiraci na dalších odkazech.
 
 - **[Clayton Boyer Clock Designs](http://www.lisaboyer.com/Claytonsite/Claytonsite1.htm)**
 
-- **[Marc Tovar's Wooden ClockWorks](http://www.wooden-clockworks.com/)**
+- **[Marc Tovar's Wooden ClockWorks](https://web.archive.org/web/20160521151519/http://www.wooden-clockworks.com/)**
 

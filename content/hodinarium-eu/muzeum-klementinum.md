@@ -16,8 +16,8 @@ tags:
   - cesko
   - praha
 references:
-  - title: Klementinum — Národní knihovna ČR
-    url: https://klementinum.com/
+  - title: Astronomická věž a barokní knihovna Klementinum — Prague.eu
+    url: https://prague.eu/cs/objevujte/astronomicka-vez-a-barokni-knihovna-klementinum/
     type: odkaz
 tldr: V bývalé jezuitské koleji jsou pro hodinářskou historii zásadní Kleinovy barokní astronomické hodiny, Trautmannsdorfské nástěnné stroje a astronomická věž, z níž se od 18. století odvozovala přesná časomíra pro celé město.
 ---

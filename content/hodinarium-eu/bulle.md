@@ -36,7 +36,7 @@ Původní magnety byly většinou z tvrzené uhlíkové oceli, někdy z wolfram
 
 - [Katalog BULLE hodin z r. 1925](/download/elektrika/bulle_catalogue_1925.pdf) 6.6 MB
 - [Velká spírka časových zámků](http://www.my-time-machines.net/my_time_lock_collection.htm)
-- [Praktický návod na opravu](http://www.nawcc-index.net/Articles/Smith-restore_bulle_section_01.pdf)
+- [Praktický návod na opravu](https://web.archive.org/web/20141202212535/http://www.nawcc-index.net/Articles/Smith-restore_bulle_section_01.pdf)
 - [Restaurování Bulle clock seriového čísla 174475](http://www.horologix.com/restore_bulle_174475.pdf)
 - [Oprava hodin z roku 1927](http://www.csprojects.eu/bulle_clock.htm)
 - ![bulle 1925](/img/pohlednice/bulle1925.jpg)

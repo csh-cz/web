@@ -14,7 +14,7 @@ tldr: 'Ryze optické konstrukce zobrazující čas číslicemi bez elektroniky �
 references:
   - title: "First True Digital Sundial"
     author: "North American Sundial Society"
-    url: "https://sundials.org/index.php/all-things-sundial/digital-sundials/178-first-true-digital-sundial.html"
+    url: "https://web.archive.org/web/20260515020731/https://sundials.org/index.php/all-things-sundial/digital-sundials/178-first-true-digital-sundial.html"
     type: odkaz
     note: "Podrobný popis hodin se světlovodnými vlákny."
   - title: "US patent 4 782 472"

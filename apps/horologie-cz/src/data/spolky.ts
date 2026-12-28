@@ -111,7 +111,7 @@ export const spolky: Spolek[] = [
     popis:
       'Francouzská společnost milovníků starého hodinářství. Pořádá '
       + 'srazy, výstavy a vydává bulletin.',
-    web: 'https://www.afaha.com/',
+    web: 'https://afaha.com/',
     typ: 'spolek',
   },
 

@@ -14,7 +14,7 @@ sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:05.516Z"
 tldr: 'Stručná historie římského kalendáře od Romulova desetiměsíčního pořádku přes Numovy lunární vsuvky a juliánskou reformu (46 př. n. l.) až po pojetí kalend, nón a id. Včetně dělení dne na nestejně dlouhé hodiny.'
 ---
-*Díky laskavosti autora uvádíme celý článek ze serveru [**ANTIKA.avonet.cz**](http://antika.avonet.cz/) Případný zájemce na něm najde přes třista článků o antice. Doporučujeme.*
+*Díky laskavosti autora uvádíme celý článek ze serveru [**ANTIKA.avonet.cz**](https://web.archive.org/web/20120614091117/http://antika.avonet.cz/) Případný zájemce na něm najde přes třista článků o antice. Doporučujeme.*
 
 Římský kalendář vznikl podle legendy již za doby prvního krále Romula. Ten rozdělil - nebo se tak alespoň traduje - rok na deset lunárních měsíců, které nenesly žádné jméno, jen pořadové číslo (I, II, III,...). Romulův rok měl celkem 304 dny, což bylo pro praxi poměrně dost nevýhodné. Jeden z jeho nástupců na královském trůně Numa Pompilius proto přidal další dva měsíce, ale pokračoval v lunárním počítání, takže měsíce měly 29 nebo 31 dnů. Rok měl tedy pouze 355 dní, což se mělo napravovat tím, že se jednou za dva roky vložil měsíc o 22 nebo 23 dnech zvaný Mercedonius. Římský čtyřletý cyklus měl tak 355 + 378 + 355 + 377 dnů, což je dohromady 1465 dnů a po vydělení čtyřmi dojdeme k průměru 366,25 dne, což je v podstatě správné. I toto Numovo uspořádání se ale ukázalo jako silně nepraktické a navíc i nesprávné, neboť kněží občas z politických důvodů ignorovali vkládání Mercedonia. Pořádek do kalendáře tak zavedl až roku 46 před n.l. Gaius Iulius Caesar.
 

@@ -14,7 +14,7 @@ scrapedAt: 2026-04-27T17:37:01.254Z
 
 ![Pilovky se samonivelačním fyzikálním kyvadlem](/img/pilovky/f/foto_0001.jpg)
 
-Stroj používá fyzikální kyvadlo, které má protizávaží nahoře. Tím dochází k rozdílu mezi hmotou, který ovlivňuje setrvačnost kyvadla a mezi hmotou na kterou působí v těžišti gravitační síla. Díky tomuto provedení je jejich chod velmi pomalý, důstojný a klidný. Seřízení přesnosti se provádí malým závažím na závitu na kyvadle u spodní kuličky. Nezvykle se seřizují naopak jako u pendlovky. Hodiny jdou rychleji při šroubování závaží dolů, pomaleji při šroubování nahoru. Díky konstrukci kroku hodiny nejsou závislé na ideálně vodorovné ploše stolu, protože kyvadlo nekývá v klasických ložiskách, ale odvaluje se na čepech v půlkruhovém segmentu. Krokový mechanismus je za chodu pod sklem vidět. Výška hodin je 25 cm, průměr tubusu je 10,3 cm. Klikněte zde a uvidíte [hodiny v pohybu](https://www.youtube.com/watch?v=yUnEWZihKKg).
+Stroj používá fyzikální kyvadlo, které má protizávaží nahoře. Tím dochází k rozdílu mezi hmotou, který ovlivňuje setrvačnost kyvadla a mezi hmotou na kterou působí v těžišti gravitační síla. Díky tomuto provedení je jejich chod velmi pomalý, důstojný a klidný. Seřízení přesnosti se provádí malým závažím na závitu na kyvadle u spodní kuličky. Nezvykle se seřizují naopak jako u pendlovky. Hodiny jdou rychleji při šroubování závaží dolů, pomaleji při šroubování nahoru. Díky konstrukci kroku hodiny nejsou závislé na ideálně vodorovné ploše stolu, protože kyvadlo nekývá v klasických ložiskách, ale odvaluje se na čepech v půlkruhovém segmentu. Krokový mechanismus je za chodu pod sklem vidět. Výška hodin je 25 cm, průměr tubusu je 10,3 cm.
 
 ## Pilové hodiny - zvláštní případ hodin s pohonem závažím
 

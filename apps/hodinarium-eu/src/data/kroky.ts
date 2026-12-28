@@ -159,7 +159,7 @@ export const kroky: Krok[] = [
       { bibKey: 'saunierTreatiseModernHorology1887', pages: '564', note: 'Pozn. 6 — anglická kritika kroku, autor neuveden („provincial clockmaker").' },
       {
         title: 'BENOIT, François Célestin a Léon Émile Adolphe ROBERT. Échappements de pendules. Patent č. 1BB13653. Paříž, 22. července 1852.',
-        url: 'http://bases-brevets19e.inpi.fr/Thot/FrmFicheDoc.asp?idfiche=71127&refFiche=39321&baseCindoc=THOTDESC',
+        url: 'https://archives.inpi.fr/ark:55749/1ef04195dae2698ab7af0050568c1d46',
         note: 'Pozn. 7 — původní francouzský patent (15letá ochrana). Mimo Zotero.',
       },
       { bibKey: 'RevueChronometrique1857', pages: '153', note: 'Pozn. 8 — dobová francouzská kritika kroku (1857).' },
@@ -168,7 +168,6 @@ export const kroky: Krok[] = [
       { bibKey: 'himmlerHradRaabsUhrenmuseum2019', pages: '29–31', note: 'Pozn. 11 — věžní stroj s Robertovým krokem na rakouském hradě Raabs.' },
       {
         title: 'Aukce Antikvity Praha, s.r.o., 38. aukce — Historické zbraně, stará technika a užité umění, 2022, položka 9414.',
-        url: 'https://eaukce.antiques-auctions.eu/cz/archivDetail/59/0/9414-vezni-hodiny/',
         note: 'Pozn. 12 — nesignovaný věžní stroj získaný v aukci 2022 (dnes Hodinárium Děčín, inv. č. 31).',
       },
       { bibKey: 'bonninDescriptionVilleSancerre1999', note: 'Pozn. 13 — kronika města Sancerre, údaje o Robertovi (zemřel před 1876).' },

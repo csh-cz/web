@@ -17,8 +17,8 @@ tags:
   - restaurovane
   - cesko
 references:
-  - title: Prostějovský orloj — Orloje.eu
-    url: https://www.orloje.eu/sekce/prostejovsky-orloj/
+  - title: Prostějovský orloj — orloj.eu
+    url: https://www.orloj.eu/cs/prostejov.htm
     type: odkaz
 tldr: Z 46 m vysoké secesní věže turisté pozorují panorama přes čtyři dalekohledy; vystaveno je restaurované kyvadlové soustrojí s vřetenovým krokem a expozice k historii města a orloje (rekonstrukce 2011 za 6 mil. Kč).
 ---

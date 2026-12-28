@@ -18,7 +18,7 @@ Elektrické hodiny **ATO** jsou nádhernou etapou vývoje elektrických hodin. J
 
 Pod obchodním jménem **"ATO**" roku 1923 pan Leon Hatot vyráběl elektrické hodiny s velkým obchodním úspěchem. Přesto, nebo právě proto výrobu zavedly i jiné firmy. Kromě firmy **ETABLISSEMENT LEON HATOT**, také firmy **HALLER & BENZING, JUNGHANS, HAU, ..** V šedesátých letech minulého století bylo mechanické spínání nahrazeno trantistorovým a hodiny se znovu začaly vyrábět. (Například hodiny **Kundo**)
 
-Na namlsání doporučujeme galerii hodin na **[www.lothar-frerking.de](http://www.lothar-frerking.de/)**
+Na namlsání doporučujeme galerii hodin na **[www.lothar-frerking.de](https://web.archive.org/web/20130427125925/http://www.lothar-frerking.de/)**
 Tyto stránky nevynechejte. Najdete zde i vysvětlení principu a velmi bohatou galerii.
 
 Hodiny ATO byly založeny na stejném principu jako **[Bulle hodiny](/konstrukce/bulle)** s tím rozdílem, že cívka elektromagnetu byla nehybná a permanentní magnet byl uložen pohyblivě na kyvadle. Vypůjčená animace kroku [zde](/img/elektrika/ato/atopend.gif).

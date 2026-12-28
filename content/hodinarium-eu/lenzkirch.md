@@ -36,7 +36,7 @@ Hodiny z Lenzkirchu, technicky zajímavé i pěkné na pohled, dosáhly na celé
 
 Hodiny většinou zachovávaly tradiční design, který ukazujeme na skupinové fotografii převzaté ze serveru Beacham´s Clock Company. V Lenzkirchu se vyráběl rozmanitý sortiment hodin. Na našich stránkách se zaměříme na design používaný koncem 19. století.
 
-Zpodkladů v odkazech přebíráme tabulku výrobních čísel, která by měla pomoci při datování hodin. Zpracováno původně dle stránek Na Lenzkirch Story (server clockguy.com, dnes již nedostupný). Na stránkách [Lenzkirch clock](http://www.lenzkirchclocks.com/lenzkirch-serial-numbers.shtml) je ale uvedeno jiné, podrobnější a zároveň dost odlišné přiřazení let k výrobním číslům. Že by to byla příslovečná německá přesnost? Uvedeny oba údaje.
+Zpodkladů v odkazech přebíráme tabulku výrobních čísel, která by měla pomoci při datování hodin. Zpracováno původně dle stránek Na Lenzkirch Story (server clockguy.com, dnes již nedostupný). Na stránkách [Lenzkirch clock](https://web.archive.org/web/20170222235258/http://www.lenzkirchclocks.com/lenzkirch-serial-numbers.shtml) je ale uvedeno jiné, podrobnější a zároveň dost odlišné přiřazení let k výrobním číslům. Že by to byla příslovečná německá přesnost? Uvedeny oba údaje.
 
 **Rok výroby**
 
@@ -88,7 +88,7 @@ Zpodkladů v odkazech přebíráme tabulku výrobních čísel, která by měla 
 
 Jako ukázku uvádíme krásné stolní hodiny Lenzkirch značené "**AGUL R4 1 Million**", snad výrobního čísla 927375, které podle uvedené tabulky (modré) svědčí o roku výroby po roce 1891. Označení je poněkud v rozporu s tabulkami výrobních čísel. Bude se muset ještě pátrat. Pracovní hypotéza zní: je možné, že hodiny, vyráběné na začátku existence společnosti, nebyly číslovány v této řadě výrobních čísel. Proto milionté hodiny mohou mít výrobní číslo něco přes 900 000.
 
-Zkratka AGUL znamená: Aktien (Stockholder) Gesellschaft (Corporation) Uhrenfabrikation (Clock Factory) Lenzkirch (Location). Označení **1 Million** se používalo pro hodiny vyrobené až po milióntém kusu. Vyskytuje se i označení **2 Million** . Více o značkách [zde.](http://www.lenzkirchclocks.com/lenzkirch-trade-symbols.shtml)
+Zkratka AGUL znamená: Aktien (Stockholder) Gesellschaft (Corporation) Uhrenfabrikation (Clock Factory) Lenzkirch (Location). Označení **1 Million** se používalo pro hodiny vyrobené až po milióntém kusu. Vyskytuje se i označení **2 Million** . Více o značkách [zde.](https://web.archive.org/web/20160518030732/http://www.lenzkirchclocks.com/lenzkirch-trade-symbols.shtml)
 
 ![krbové hodiny Lenzkirch „AGUL R4 1 Million" výr. č. 927375 (kolem 1891) — bohatě zdobená kovová schrána s reliéfní výzdobou, AGUL = Aktien Gesellschaft Uhrenfabrikation Lenzkirch](/img/svarcvald/lenzkirch/361747077.jpg)
 
@@ -104,7 +104,7 @@ Rok výroby kolem roku 1895, rozměry 52 x 25 x 15
 
 **Odkazy:**
 
-- [**Lenzkirch clock**](http://www.lenzkirchclocks.com/)Rozsáhlé stránky **Lenzkirch Clock Community** s galerií, historií, výrobními značkami a mnoha dalšími informacemi.
+- [**Lenzkirch clock**](https://web.archive.org/web/20160518030857/http://www.lenzkirchclocks.com/)Rozsáhlé stránky **Lenzkirch Clock Community** s galerií, historií, výrobními značkami a mnoha dalšími informacemi.
 - **showroom** na stránkách Beacham´s Clock Company
     \- Lenzkirch - The Rolls-Royce of the Black Forest Clockmakers
 - **wikipedia**

@@ -22,5 +22,5 @@ Hodiny jsou nápadné velkou [setrvačkou](/slovnik/setrvacka) ( průměr až 8c
 
 Přenos časové informace se na ručkové [soukolí](/slovnik/soukoli) přenáší lomenou pákou, mající na jednom konci kladku, která kopíruje povrch excentrického válečku, nalisovaného na ose setrvačky. Druhý konec páky má zobáček, který postrkuje ozubené kolo ručkového soukolí.
 
-Některá další provedení například na stránce www.davewestclocks.co.uk/bulle-and-Eureka/bulle.html
+Některá další provedení například na stránce [www.davewestclocks.co.uk/bulle-and-Eureka/bulle.html](https://web.archive.org/web/20150508184207/http://www.davewestclocks.co.uk/bulle-and-Eureka/bulle.html)
 

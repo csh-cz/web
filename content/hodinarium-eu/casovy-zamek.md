@@ -37,4 +37,4 @@ Exponát Hodinária je funkční časový zámek Thomas Fox Mechanical Time Over
 - [Web dodavatele našeho exponátu.](http://www.safeandvaultcompany.co.uk/) — Safe + Vault. [cit. 2026-04-28
 - [Time lock](https://en.wikipedia.org/wiki/Time_lock) — en.wikipedia.org. [cit. 2026-04-28]
 - [TMI Guide to Timelock Movements](http://www.sopl.us/uploads/1/3/0/1/1301029/tmi_guide_to_timelock_2009.pdf) — sopl.us. [cit. 2026-04-28]
-- [Trezor s časovým zámkem](https://jinova.cz/index.php/trezor-s-casovym-zamkem)
+- [Trezor s časovým zámkem](https://web.archive.org/web/20260308205519/https://www.jinova.cz/index.php/trezor-s-casovym-zamkem)

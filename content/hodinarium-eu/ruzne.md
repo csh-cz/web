@@ -14,6 +14,6 @@ Tato stránka odkazů byla aktualizována 12.2.2025. Bohužel velká většina d
 - **[metrologie času a frekvence](https://unmz.gov.cz/files/metrologie/casopis/priloha-metrologie-2013.pdf)** Tato příloha časopisu Netrologie obsahuje mnoho tematických článků. Doporučujeme.
 - **[www.aldebaran.cz/bulletin/2004\_43\_nah.html](http://www.aldebaran.cz/bulletin/2004_43_nah.html)** Martin Žáček: **Nejmenší atomové hodiny** a **Historie měření času**
 - **[www.watchmagazine.cz](http://www.watchmagazine.cz/)** **časopis** pro milovníky hodinek
-- **[www.chronomag.cz](http://www.chronomag.cz/)** Svět hodinek jako pánských šperků
+- **[www.chronomag.cz](https://web.archive.org/web/20140624070337/http://www.chronomag.cz/)** Svět hodinek jako pánských šperků
 - stránky [presný čas](http://www.presnycas.cz/) Server také obsahuje databázi 20 000 světových měst.
 - [Presny-cas-na-PC-prostrednictvim-Internetu](http://www.hw.cz/Teorie-a-praxe/Dokumentace/ART1027-Presny-cas-na-PC-prostrednictvim-Internetu.html)

@@ -98,7 +98,7 @@ Po smrti L. Prokeše (přesné datum neznámé, pravděpodobně mezi 1910 a 1920
 
 Z přibližně 400 Prokešových strojů se do dneška dochovalo **několik desítek** — přesný systematický soupis dosud neexistuje. **Nejvíce dochovaných exemplářů** je v severovýchodních Čechách (Český ráj, Český středohoří, Polabí, Hradecko, Náchodsko). Mnoho strojů je **stále funkčních a v původním umístění**.
 
-Hodinářský atelier **[Petra Skály](/hodinari/petr-skala)** (Sadská) zrestauroval v posledních dvou desetiletích nejméně **5 Prokešových strojů**, z nich několik s Robertovým krokem. Také hodinářství **Jan Marek** ([webové stránky](https://www.hodinarstvi-marek.cz/)) provedl restaurace mj. v **Jenišovicích u Turnova (1882)** a **Bošíně u Nymburka (1887)** — obě s Robertovým krokem (viz restaurátorská dokumentace v Zoteru `marekHodinovyVezniStroj2017` a `marekHodinovyVezniStroj2020`).
+Hodinářský atelier **[Petra Skály](/hodinari/petr-skala)** (Sadská) zrestauroval v posledních dvou desetiletích nejméně **5 Prokešových strojů**, z nich několik s Robertovým krokem. Také hodinářství **Jan Marek** ([webové stránky](https://www.hodinarmarek.cz/)) provedl restaurace mj. v **Jenišovicích u Turnova (1882)** a **Bošíně u Nymburka (1887)** — obě s Robertovým krokem (viz restaurátorská dokumentace v Zoteru `marekHodinovyVezniStroj2017` a `marekHodinovyVezniStroj2020`).
 
 Aktuální nejstarší dochovaný Prokešův stroj s Robertovým krokem je **Bychory 1868** ve sbírce ČSH ([inv. 2](/sbirka/karta/inv-A002-vezni-prokes-1868-soubor/)). Nejnovější je **Milíčeves 1905** (L. Prokeš).
 
@@ -130,7 +130,7 @@ Aktuální nejstarší dochovaný Prokešův stroj s Robertovým krokem je **Byc
 - **Knespl, D.** *Progress versus Tradition – Traditional Craftsmanship and Attempts at Industrial Tower Clock Production in the Czech Lands in the 19th Century*. **2024**. (Zotero `knesplProgressTraditionTraditional2024`) — Prokeš v širším kontextu českého věžního hodinařství 19. století; revidovaný odhad 400+ strojů.
 - **Markvartice — Rozhodnutí o prohlášení za KP** (NPÚ Josefov, 2017). (Zotero `J5QHN6HG`) — popis přestavby barokního stroje 1788 na Robertův krok roku 1879.
 - **Vlach, M.** *Sobotečtí hodinářové Prošovi*. **1941**. (Zotero `vlachSoboteckemHodinaroviProksovi1941`) — meziválečný regionální výzkum.
-- **Marek, J.** *Hodinové stroje Jana Janaty z Poděbrad — Hodinářství Jan Marek* ([webové stránky](https://www.hodinarstvi-marek.cz/)). Restaurátorské dokumentace.
+- **Marek, J.** *Hodinové stroje Jana Janaty z Poděbrad — Hodinářství Jan Marek* ([webové stránky](https://www.hodinarmarek.cz/)). Restaurátorské dokumentace.
 - **Skála, P.** Osobní konzultace (Český spolek horologický, Sadská), 2023–2024.
 
 ## Související
