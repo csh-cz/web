@@ -20,19 +20,18 @@
   --color-paper: #fffbf2;
 
   /* Tlumený dark-brass (klidné, formální, čitelné na pergamenu) */
-  --color-brass: #8b6d2e;
+  --color-brass: #755a22;
   --color-brass-bright: #6e4d1d;
-  /* --color-copper sjednocen s Hodinariem (#a85a3c → #c47049, WCAG AA
-     contrast pro text). Audit: docs/audit-design-system-2026-05-12.md
-     bod 7a — drift mezi sister apps; Hodinariova hodnota je závazná
-     (původně bumped per A11y audit C1). */
-  --color-copper: #c47049;
+  /* --color-copper je tmavší než v Hodináriu (#c47049): ta hodnota má
+     dost kontrastu jen na tmavém pozadí. Tady musí být čitelná jako drobný
+     text i na --color-bg-deep v patičce (WCAG AA, 4,5 : 1). */
+  --color-copper: #823d1f;
   --color-verdigris: #3d6b5a;
 
   /* Tělo textu — tmavá inkoust */
   --color-text: #2a1f15;
   --color-text-soft: #4a3a28;
-  --color-text-muted: #6f5f48;
+  --color-text-muted: #5f4f3a;
   --color-ink: #1a140a;
 
   /* `--font-serif` + `--font-mono` přicházejí z @csh/ui/styles/tokens.css. */

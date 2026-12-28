@@ -752,8 +752,13 @@ const mistaCZ = [...new Set(hainz1904.filter((z) => z.zeme === 'CZ').map((z) => 
     user-select: none;
     background: color-mix(in srgb, var(--color-bg-elevated) 60%, transparent);
   }
+  /* Vypnutý filtr: zešedne tečka a okraj, text zůstává čitelný. */
   .hainz-filtr:has(input:not(:checked)) {
-    opacity: 0.45;
+    color: var(--color-text-muted);
+    background: none;
+  }
+  .hainz-filtr:has(input:not(:checked)) .hainz-filtr-tecka {
+    opacity: 0.35;
   }
   .hainz-filtr input {
     position: absolute;
