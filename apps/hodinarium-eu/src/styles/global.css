@@ -283,19 +283,6 @@ summary::-webkit-details-marker { display: none; }
 /* Steampunkové prvky — drobné, ne kýčovité */
 /* .eyebrow + .fleuron přesunuto do @csh/ui/styles/utilities.css (FU5, 2026-05-19). */
 
-/* Drop cap pro první odstavec článku */
-.drop-cap > p:first-of-type::first-letter {
-  font-family: var(--font-serif);
-  float: left;
-  font-size: 4.5em;
-  line-height: 0.85;
-  font-weight: 500;
-  margin: 0.05em 0.1em 0 0;
-  color: var(--color-brass-bright);
-  font-feature-settings: "lnum";
-  text-shadow: 0 1px 0 rgba(0,0,0,0.4);
-}
-
 /* Karta — pevně tmavá, brass jen jako tenký rám */
 .card {
   display: block;
@@ -1599,9 +1586,6 @@ body[data-editor-mode] .fab-stack {
     background-image:
       url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' seed='3'/><feColorMatrix values='0 0 0 0 0.4 0 0 0 0 0.25 0 0 0 0 0.1 0 0 0 0.04 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
   }
-  .drop-cap > p:first-of-type::first-letter {
-    text-shadow: none;
-  }
   /* Light mode tile filter na mapě — bez sépiového ztmavení */
   :global(.leaflet-tile) {
     filter: sepia(0.15) saturate(0.95) brightness(1) !important;
@@ -1769,7 +1753,6 @@ a[href*="openstreetmap.org"]:hover::after {
   a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.85em; font-style: italic; }
   img { max-width: 100% !important; page-break-inside: avoid; }
   p, li { orphans: 3; widows: 3; }
-  .drop-cap > p:first-of-type::first-letter { color: black !important; text-shadow: none; }
 }
 
 @media (forced-colors: active) {

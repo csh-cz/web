@@ -220,7 +220,7 @@ const articleJsonLd = {
       )}
     </header>
 
-    <div class="prose-content drop-cap" itemprop="articleBody">
+    <div class="prose-content" itemprop="articleBody">
       {karta && <KartaSbirky karta={karta} />}
       <EditorNotesBlock notes={editorNotes} sourceFile={slug ? `content/hodinarium-eu/${slug}.md` : undefined} />
       {category === 'edice' && <EditorialNotesToggle />}
