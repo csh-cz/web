@@ -56,6 +56,4 @@ Sušický 1900 dále zaznamenává nevýhodu šneku: **„závitek hodně vysok�
 > „**Geometrie šnekové šroubovice je kompromis mezi přesností vyrovnání tahu a praktickými limity konstrukce.** Ideální tvar (vyrovnání odchylky tahu na <2 %) vyžaduje sice spirálu odpovídající přesné inverzní charakteristice pera, ale v praxi se používala aproximovaná logaritmická spirála. **Hlavní nevýhodou šneku byly velké rozměry — vysoká skříň hodinek**, což pro kapesní hodinky brzdilo komerční úspěch. Lépineho ozubený perovník proto převzal vedení od 19. století."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. *Hnací ústrojí*, šnek vs maltézské stavítko).
 
-## Obrázky
-
-*(zatím chybí — návrh: schéma šneku s řetízkem ze Sushického 1900, srovnání kapesní hodinky se šnekem vs. Lépine ploché provedení)*
+<!-- Obrázky: zatím chybí — návrh: schéma šneku s řetízkem ze Sushického 1900, srovnání kapesní hodinky se šnekem vs. Lépine ploché provedení -->

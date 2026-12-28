@@ -153,14 +153,14 @@ const wipStatus = detailVisible && showsWipBanner(detail.data.workflow) ? detail
       }
 
       {(!krok.references || krok.references.length === 0) && (
-        <aside class="krok-stub-note">
+        <div class="krok-stub-note">
           <p>
             <strong>Podrobný technický článek zatím chybí.</strong>
             Připravujeme rozšířený text s nákresy mechanizmu, funkčním schématem
             a srovnáním přesnosti. Pokud disponujete technickou dokumentací,
             ozvěte&nbsp;se nám.
           </p>
-        </aside>
+        </div>
       )}
 
       {krok.references && krok.references.length > 0 && (

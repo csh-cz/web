@@ -63,6 +63,4 @@ Mechanismus pohyblivého kotouče měsíce — typický pro středověké astron
 
 [pukla](/slovnik/pukla), [pravidlo-orloje](/slovnik/pravidlo-orloje)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

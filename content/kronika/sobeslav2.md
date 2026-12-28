@@ -1,12 +1,12 @@
 ---
-title: "Soběslavské hodiny z 15. století ??"
+title: "Soběslavské hodiny z 15. století?"
 slug: "sobeslav2"
 date: "2010-01-01"
 rok: 2010
 typ: historie-spolku
 misto: "Soběslav"
 originalUrl: "https://hodinarium.eu/sobeslav2.htm"
-lastModified: "Sun, 23 Apr 2017 15:48:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:36.800Z"
 ---

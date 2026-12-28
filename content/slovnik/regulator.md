@@ -87,6 +87,4 @@ Tj. v 1900 byly v Praze (Klementinum) a Karlíně (vojenská invalidovna) instal
 > „Pod pojmem **regulace hodin** si představujeme úpravu těch částí hodin, které mají vliv na přesnost chodu stroje. U kyvadlových hodin je to hlavně kyvadlo a u setrvačkových strojů setrvačka a vlásek, tedy **regulátor chodu**. **Regulátor chodu není však jediným mechanismem, na němž závisí přesnost chodu hodin**, neboť sám je pod vlivem hnací síly pera nebo závaží, pod vlivem funkce kroku, teploty, tření a dalších činitelů."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 260 (regulace hodin).
 
-## Obrázky
-
-*(zatím chybí — návrh: regulátor z Klementina 1900, schéma vteřinového roštového kyvadla)*
+<!-- Obrázky: zatím chybí — návrh: regulátor z Klementina 1900, schéma vteřinového roštového kyvadla -->

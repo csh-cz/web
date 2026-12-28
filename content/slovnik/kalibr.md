@@ -57,6 +57,4 @@ Journe, Roger W. Smith) jsou vyvíjené in-house od desky.
 > „Spirit používá právě modifikovaný ETA kalibr označovaný jako Calibre FW2012, díky čemuž se podařilo udržet relativně dostupnou cenu. Není to však jen obyčejná ETA, můstky, základny, páky i rotor jsou modifikovány a dekorovány."
 > — KNESPL, David. *Peter Speake-Marin. Angličan ve Švýcarsku.* HodinyKlenoty 2014.
 
-## Obrázky
-
-*(zatím chybí — návrh: srovnání ETA 2824-2 vs Lange L901.0 photo + dimensional drawing)*
+<!-- Obrázky: zatím chybí — návrh: srovnání ETA 2824-2 vs Lange L901.0 photo + dimensional drawing -->

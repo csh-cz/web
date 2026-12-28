@@ -15,7 +15,7 @@ varianty:
     note: 'Špatný 1882: „Drehspäne soustružky, okružky, ostružky, odstružky, struhovačky" — drobné kovové třísky (špony) odebrané při soustružení.'
 prekladyDe:
   - term: Drehen
-    zdroj: 'Špatný 1882 (W6VEJ854): „Drehen točití; das Drehen točení."'
+    zdroj: 'Špatný 1882: „Drehen točití; das Drehen točení."'
   - term: Drehbank
     genus: f
     note: 'Špatný 1882: „Drehbank ť. velký soustruh" — soustruh jako stroj.'

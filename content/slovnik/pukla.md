@@ -25,6 +25,4 @@ V moderním orlojnictví: **střední terč** nebo **měsíční kotouček**. Sl
 
 [sphera](/slovnik/sphera), [zodiak](/slovnik/zodiak)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

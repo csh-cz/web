@@ -57,6 +57,4 @@ Tabulka časové rovnice se vydává každoročně hvězdárnami (Sladkovský p�
 > „A formula which gives the equation of time, the difference between solar time and mean time, as a function of UT is proposed."
 > — HUGHES, D. W., YALLOP, B. D., HOHENKERK, C. Y. *The equation of time.* Monthly Notices of the Royal Astronomical Society, 1989.
 
-## Obrázky
-
-*(zatím chybí — návrh: graf časové rovnice z roku 1933 dle Sladkovského, schéma aequačního kotouče)*
+<!-- Obrázky: zatím chybí — návrh: graf časové rovnice z roku 1933 dle Sladkovského, schéma aequačního kotouče -->

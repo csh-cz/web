@@ -11,7 +11,7 @@ tags:
   - popularizace
 imageCredit: "David Knespl"
 originalUrl: "https://hodinarium-eu.pages.dev/zajimavosti/litinove-vezni-hodiny/"
-lastModified: "2026-12-27"
+lastModified: "2026-12-28"
 sourceCharset: "utf-8"
 scrapedAt: "2026-05-04T00:00:00Z"
 tldr: 'Dvě nezávislé linie sériové výroby celolitinových strojů (Komárov 1809, Luz 1834) propojily Pražskou polytechniku s metalurgií Berounska a Brna. Dochované exempláře na Křivoklátu a ve Vanovicích dokládají evropsky unikátní technologii.'
@@ -119,7 +119,7 @@ Luz vyrobil:
 - **Hodiny pro vlastní brněnskou továrnu** — viditelné na ikonografii kolem 1850
 - **Hodiny pro starou brněnskou radnici**
 
-> **Poznámka k ikonografii Luzovy továrny:** Známá historická rytina H. A. Luzovy brněnské továrny kolem 1850 (s hodinami nad vchodem) je v public domain, ale do našeho repozitáře dosud nebyla integrována — viz Knespl 2024 *Acta Polytechnica* Fig. 5 (článek je celý CC-BY a obrázky lze přebrat).
+> **Poznámka k ikonografii Luzovy továrny:** Známá historická rytina H. A. Luzovy brněnské továrny kolem 1850 (s hodinami nad vchodem) je volným dílem; otištěna je v článku Knespl 2024, *Acta Polytechnica*, obr. 5.
 
 Bohužel **nevíme**, jak dlouho Luz hodiny vyráběl ani kolik kusů celkem. Ze sériové výroby se nedochoval seznam.
 
@@ -127,7 +127,7 @@ Bohužel **nevíme**, jak dlouho Luz hodiny vyráběl ani kolik kusů celkem. Ze
 
 V poslední době byl jeden z dochovaných Luzových strojů identifikován — věžní hodiny **evangelického kostela ve Vanovicích u Blanska**. Stroj **nebyl signován**, autorství bylo dlouho neznámé.
 
-> **Poznámka k fotografiím Vanovic:** Fotografie celkového pohledu a detailu krokového kola pochází z restaurátorské dokumentace [Petra Skály](/hodinari/petr-skala) (2011). Vyšší rozlišení do našeho repozitáře dosud nebylo poskytnuto — předmět dohledávání u restaurátora.
+> **Poznámka k fotografiím Vanovic:** Fotografie celkového pohledu a detailu krokového kola pochází z restaurátorské dokumentace [Petra Skály](/hodinari/petr-skala) (2011).
 
 Z této instalace lze identifikovat technické podrobnosti:
 
@@ -157,4 +157,4 @@ Litinové věžní hodiny jsou **v evropském měřítku vzácností**. Sériov�
 - [Komárovské železárny — záznam](/soupis-veznich-hodin/1810-komarov-bozek/)
 - [Pražská polytechnika — testovací stroj](/soupis-veznich-hodin/1810-praha-polytechnika-bozek/)
 
-*Český zkrácený výklad podle posteru: KNESPL, David. Cast Iron Tower Clockworks Manufacturing and the Role of Prague Polytechnic. POSTER 2024, Praha, ČVUT FEL, 23. května 2024. Originální text v angličtině je v Zotero knihovně CSH (klíč MJY8NFRD). Fotografie použity s laskavým svolením restaurátorů Jana Marka (Křivoklát) a Petra Skály (Vanovice). © David Knespl 2024 (text), © Jan Marek 2018, © [Petr Skála](/hodinari/petr-skala) 2011 (fotografie).*
+*Český zkrácený výklad podle posteru: KNESPL, David. Cast Iron Tower Clockworks Manufacturing and the Role of Prague Polytechnic. POSTER 2024, Praha, ČVUT FEL, 23. května 2024. Fotografie použity s laskavým svolením restaurátorů Jana Marka (Křivoklát) a Petra Skály (Vanovice). © David Knespl 2024 (text), © Jan Marek 2018, © [Petr Skála](/hodinari/petr-skala) 2011 (fotografie).*

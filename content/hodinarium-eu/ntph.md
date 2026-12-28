@@ -50,7 +50,7 @@ Hodiny jsou vyrobeny 3D tiskem ve dvou variantách a jsou ovládané elektroniko
 6. Pokud se hodiny takto nepřipojí, nastaví se stav STOP. Pak můžeme zadat zvolené jméno a heslo WiFi sítě na interním webu hodin nebo používat hodiny bez NTP synchronizace. Chod hodin spustíme opětovným stiskem tlačítka na modulu. Tento stav je zapamatován i pro příští zapnutí hodin a lze ho zrušit novým připojením k WiFi.
 7. Pro zadání jména a hesla WiFi sítě mobilem nebo jiným zařízením s WiFi se připojte na WiFi síť hodin, která se jmenuje NTPH-xxxx, kde xxxx je rozlišení jednotlivých hodin odvozené od posledních znaků Mac adresy. (Někdy se "telefon" odmítá připojit k síti, která neposkytuje připojení k internetu. Musíte připojení povolit.)
 8. V prohlížeči zadejte http://192.168.4.1 **POZOR nezadávat https://192.168.4.1 šifrovasnou komunikaci hodiny neumí !!!**
-9. Na zobrazené stránce přejdete na volbu "Scan + WiFi" , vyberete z nabídky svůj domácí WiFi router a zadáte heslo. (Nastavený NTP server změňte jen pokud není v síti dostupný.) Po odeslání volbou "Send" hodiny opakují pokus o připojení podle nového zadání. Po připojení hodiny spustíte volbou "CHOD".
+9. Na zobrazené stránce přejdete na volbu "Scan + WiFi", vyberete z nabídky svůj domácí WiFi router a zadáte heslo. (Nastavený NTP server změňte jen pokud není v síti dostupný.) Po odeslání volbou "Send" hodiny opakují pokus o připojení podle nového zadání. Po připojení hodiny spustíte volbou "CHOD".
 10. Po připojení je vhodné si zapamatovat externí IP adresu uvedenou dole na zobrazené stránce a příště se připojovat telefonem nebo notebookem k domácí a do prohlížeče zadávat tuto externí adresu. Tato IP adresa se může časem změnit.
 
 ### Nastavení ručiček na správný čas
@@ -67,7 +67,7 @@ Modul ESP8266 prvotně obsluhuje WiFi komunikaci. Zde ještě obtížněji, prot
 
 ### Připojení na vnitřní web
 
-Vnitřní web je základním způsobem ovládání hodin. Po zapnutí hodiny spustí WiFi s názvem sítě NTPH-xxxx, kde xxxx jsou poslední čtyři znaky MAC adresy WiFi adaptéru. Připojíte se na tuto síť bez hesla a v prohlížeči zadáte 192.168.4.1 Objeví se základní obrazovka jako na spodním obrázku. Přistoupíte k zadání způsobu získání aktuálního času, tedy obvykle k nastavení připojení k internetu.Modul provede Scan okolí a umožní vybrat síť a zadat heslo.
+Vnitřní web je základním způsobem ovládání hodin. Po zapnutí hodiny spustí WiFi s názvem sítě NTPH-xxxx, kde xxxx jsou poslední čtyři znaky MAC adresy WiFi adaptéru. Připojíte se na tuto síť bez hesla a v prohlížeči zadáte 192.168.4.1 Objeví se základní obrazovka jako na spodním obrázku. Přistoupíte k zadání způsobu získání aktuálního času, tedy obvykle k nastavení připojení k internetu. Modul provede Scan okolí a umožní vybrat síť a zadat heslo.
 
 ![NTPH 2](/img/NTPH/NTPH2.jpg)
 

@@ -68,6 +68,4 @@ Trojí typ podle granularity:
 > „Střediskem výroby lepších druhů hodin, zvláště složitých, opakovaček, chronografů a chronometrů, jest Ženeva."
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, kapitola švýcarský průmysl 19. století.
 
-## Obrázky
-
-*(zatím chybí — návrh: schéma minute repeater mechanism — racks, snail, gongs)*
+<!-- Obrázky: zatím chybí — návrh: schéma minute repeater mechanism — racks, snail, gongs -->

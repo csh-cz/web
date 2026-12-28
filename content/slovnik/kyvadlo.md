@@ -91,6 +91,4 @@ Pro přesné regulátory **kompenzace teploty**:
 > „**Vteřinové kyvadlo hodin regulovaných podle hvězdného času je o 5,5 mm kratší než kyvadlo času středního.**"
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (astronomický kontext).
 
-## Obrázky
-
-*(zatím chybí — návrh: roštové kyvadlo Graham, foto z Klementina nebo Hodinária)*
+<!-- Obrázky: zatím chybí — návrh: roštové kyvadlo Graham, foto z Klementina nebo Hodinária -->

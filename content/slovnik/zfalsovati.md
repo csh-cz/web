@@ -53,6 +53,4 @@ Z něm. *fälschen* (= falšovat, padělat). V moderní češtině: **pokazit**,
 
 [zmotrchati](/slovnik/zmotrchati), [majlit](/slovnik/majlit)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

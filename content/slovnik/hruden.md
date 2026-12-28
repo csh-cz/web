@@ -26,6 +26,4 @@ Teigeho ed. pozn. [2]: „Takový rok, v němž se 13 nových měsíců nahodí.
 
 [hodiny-celeorloje](/slovnik/hodiny-celeorloje)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

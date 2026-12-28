@@ -18,14 +18,14 @@ prekladyDe:
     genus: f
 prekladyEn:
   - term: escapement
-    zdroj: "Saunier 1887, en, klíč `25YXVRCA`"
+    zdroj: "Saunier 1887, en"
   - term: drop
   - term: cylinder
   - term: grasshopper
 prekladyFr:
   - term: échappement
     genus: m
-    zdroj: "Gros 1913, fr, klíč `AQI736GP`"
+    zdroj: "Gros 1913, fr"
   - term: chute
     genus: f
   - term: cylindre
@@ -92,6 +92,4 @@ V opravářské praxi se podle Bureše ve vratných krocích setkáme s pěti ty
 > „Hemmung, f. zadrženi, zastaweni." (= ne hodinářský termín v 1846, jen obecné „zastavení")
 > — ŠUMAVSKÝ, Josef Franta. *Deutsch-böhmisches Wörterbuch.* 1844, A–J. [archive.org `bub_gb_3ehJAAAAcAAJ`]
 
-## Obrázky
-
-*(zatím chybí — k doplnění z Dietzschold 1894 Tafel 4)*
+<!-- Obrázky: zatím chybí — k doplnění z Dietzschold 1894 Tafel 4 -->

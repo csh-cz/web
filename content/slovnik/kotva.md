@@ -100,6 +100,4 @@ Materiál: tradičně mosaz pro tělo + ocelové palety (nebo rubínové kameny 
 > „**Posadí-li se kotva níže** (zmenší se vzdálenost záběru), zůstává výstupní paleta trčet na zubu krokového kola. **Zvětšením záběrové vzdálenosti** se zvětší odpad u palety výstupní, zato paleta vstupní zůstává trčet. **Druhá paleta se chová vždy obráceně.**"
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 180 (pravidla pro restaurátorskou diagnostiku).
 
-## Obrázky
-
-*(zatím chybí — návrh: Dietzschold 1894 Tafel 4 Fig. 51, foto z Hodinária)*
+<!-- Obrázky: zatím chybí — návrh: Dietzschold 1894 Tafel 4 Fig. 51, foto z Hodinária -->

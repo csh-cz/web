@@ -10,7 +10,7 @@ tags:
   - decin
   - 1700s
 originalUrl: "https://hodinarium.eu/decin_patek.htm"
-lastModified: "Wed, 26 Apr 2017 13:50:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:24.780Z"
 tldr: 'Dva věžní stroje ze zámku v Pátku nad Ohří — barokní torzo ze 17. století shozené z půdy do Ohře a jeho nástupce signovaný Wenceslaus Neumann Praga 1728, restaurovaný atelierem Skálových.'
@@ -27,4 +27,4 @@ Torzo starého hodinového stroje v nálezovém stavu dokládá, jak vypadá str
 
 Ze stroje se zachovaly je některé součástky. Shození z půdy mu jistě nepřidalo. Bicí stroj se závěrkovým kolem obsahuje všechna kola, chybí ovšem většina pák. Z jicího stroje se zachovalo jen jedno kolo s lanovým bubnem. Nad ním můžeme tušit kolo s kolmým ozubením a vodorovné krokové korunové kolo s paletovou hřídelí krátkého [kyvadla](/slovnik/kyvadlo). Podobné řešení vidíme na střední části novějšího hodinového stroje.
 
-Stroj je zatím ponechán v nálezovém stavu. Je možné uvažovat o odrezení a o srovnání částí poškozených pádem. S jistou fantazií si lze představit i doplnění chybějících částí. O tom se však neuvažuje. V tomto stavu stroj nevypadá nijak odpudivě, ale spíše smutně. Jak mohl někdo svědka minulých časů shodit s půdy ??
+Stroj je zatím ponechán v nálezovém stavu. Je možné uvažovat o odrezení a o srovnání částí poškozených pádem. S jistou fantazií si lze představit i doplnění chybějících částí. O tom se však neuvažuje. V tomto stavu stroj nevypadá nijak odpudivě, ale spíše smutně. Jak mohl někdo svědka minulých časů shodit s půdy?

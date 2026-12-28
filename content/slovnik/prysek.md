@@ -25,6 +25,4 @@ Hapax legomenon (jediný doklad v textu). V moderní češtině: **vidlice** (pr
 
 [vrub-zub](/slovnik/vrub-zub), [tryb](/slovnik/tryb)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

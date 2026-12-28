@@ -89,6 +89,4 @@ grande sonnerie, [opakovací hodinky](/slovnik/opakovaci-hodinky)
 > „**Stroj odbíjející čtvrtě je dnes standard u věžních hodin** a u kvalitních interiérových strojů; u jednodušších věžních hodin se odbíjejí pouze celé hodiny. **Westminsterský úder je vrcholným vývojem čtvrťového bití** — místo prostého počítání čtvrtí hraje melodickou frázi, jejíž délka odpovídá příslušné čtvrtině."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. 5 *Bicí stroj*, hierarchie čtvrťového bití).
 
-## Obrázky
-
-*(zatím chybí — návrh: schéma 2-cymbál čtvrťový stroj; Sladkovský 1947 obr. 51 čtvrťový bicí stroj)*
+<!-- Obrázky: zatím chybí — návrh: schéma 2-cymbál čtvrťový stroj; Sladkovský 1947 obr. 51 čtvrťový bicí stroj -->

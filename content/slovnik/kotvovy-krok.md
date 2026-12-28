@@ -44,7 +44,7 @@ varianty:
     doloženo: "Království hodin: hák anglický (Robert Hooke 1666)"
   - term: chod kotvičný
     status: archaic
-    note: 'Špatný 1882 forma (Ankergang); „kotvičný„ jako adjektivum se v moderním úzu nahrazuje „kotvový".'
+    note: 'Špatný 1882 forma (Ankergang); „kotvičný" jako adjektivum se v moderním úzu nahrazuje „kotvový".'
     doloženo: "Špatný 1882"
 pribuzne:
   - krok
@@ -74,7 +74,7 @@ references:
   - bibKey: kralovstviHodin
     title: "Království hodin — Slovníček"
     url: "https://kralovstvihodin.cz/slovnicek/"
-    note: 'Hesla „hák anglický„ (Hooke 1666) a „krok kotvový clementův" (Clement ~1670).'
+    note: 'Hesla „hák anglický" (Hooke 1666) a „krok kotvový clementův" (Clement ~1670).'
     key: kh-kotvovy
 ---
 

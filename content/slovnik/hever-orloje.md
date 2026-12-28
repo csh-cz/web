@@ -54,6 +54,4 @@ Hever Táborského 1570 řešil praktický problém: závaží Staroměstského 
 
 Moderní ekvivalent u věžních hodin: **elektrický motor s šnekovým převodem** (Skála 2018+), který automatizuje to, co Táborského hever řešil mechanicky. Princip převodu do pomala (force advantage) zůstává.
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

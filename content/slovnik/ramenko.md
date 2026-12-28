@@ -59,6 +59,4 @@ Tedy u dvourežimového bicího stroje (kombinace závěrkového kola + srdcovky
 > „**Páky bicího stroje (spouštěcí, zapadací, výpustná) zajišťují přesnou koordinaci spuštění, počítání úderů a zastavení v základní poloze.** Každá páka musí mít přesně určenou hmotnost a moment setrvačnosti — příliš lehká páka by nezvládla spolehlivě zachytit kolík, příliš těžká by zpomalovala chod stroje. **Pružinky pák udržují páky v klidové poloze, aniž by tlačily nadměrnou silou na kontaktní plochy** — opotřebení by jinak rostlo nepřípustně rychle."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. 5 *Bicí stroj*, geometrie pák).
 
-## Obrázky
-
-*(zatím chybí — návrh: schéma 3 ramének z popisu Sladkovského 1947)*
+<!-- Obrázky: zatím chybí — návrh: schéma 3 ramének z popisu Sladkovského 1947 -->

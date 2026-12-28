@@ -42,7 +42,7 @@ Určení polohy v systémech GPS vychází z toho, že mikropočítač v přijí
 
 Situace se zlepší v okamžiku, kdy přijímač GTS již určil svou polohu a takzvaně se fixnul. Potřebuje k tomu přijímat signál minimálně ze 4 družic. V tomto okamžiku dokáže modul GPS spočítat svůj vnitřní "atomový" čas. Můžeme tedy splnit bod 1. a nastavit čas na Arduinu tento čas v sekundách.
 
-GPS modul navíc s přesností na nanosekundy dokáže určit, kdy začíná sekunda a vyslat signál PPS = Pulz Per Secund. Tento signál formou přerušení může zpracovat Arduino. Přesnost se trochu sníží, protože na zpracování PPS musí Arduino provést několik instrukcí. Přitom je časováno vnitřním oscilátorem. Programová obsluha přerušení se prakticky redukuje jen na přičtení jedničky do časového razítka systémového času v sekundách. i TAK TO U aRDUINO UNO bude trvat několik mikrosekund.Tím jsme skoro vyřešili bod 2.
+GPS modul navíc s přesností na nanosekundy dokáže určit, kdy začíná sekunda a vyslat signál PPS = Pulz Per Secund. Tento signál formou přerušení může zpracovat Arduino. Přesnost se trochu sníží, protože na zpracování PPS musí Arduino provést několik instrukcí. Přitom je časováno vnitřním oscilátorem. Programová obsluha přerušení se prakticky redukuje jen na přičtení jedničky do časového razítka systémového času v sekundách. i TAK TO U aRDUINO UNO bude trvat několik mikrosekund. Tím jsme skoro vyřešili bod 2.
 
 ## Zlomky sekund
 
@@ -60,7 +60,7 @@ Zásadním krokem by bylo nahrazení vnitřního oscilátoru rubidiovým oscilá
 
 Nejjednodušší způsob implementace je nahradit PPS signál z GPS signálem PPS z rubidiového oscilátoru. Tím se v programi Arduina nic nemění. Pokud chceme upřesnit i hodnoty v mikrosekunách použijeme frekvenci 10 MHz jako přerušení. V tomto připadě u Arduino UNO možná musíme snížit děličkou frekvenci na třeba 0.1 MHz pro získání přetušení každých 10 mikrosekund. Je ovšem možné použít rychlejší základnu, jako je například Arduino Due 84 MHz, Arduino Zero 48 MHz, Arduino Protenta H7 až 480 MHz, Raspberry Pi 4B je jeho 1.5GHz čtyřjádrový procesor ARM Cortex-A72 a i jiné.
 
-## Využití ??
+## Využití
 
 Celý tento projekt má spíše význam školníhou příkladu.
 

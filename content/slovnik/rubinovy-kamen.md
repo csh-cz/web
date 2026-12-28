@@ -74,6 +74,4 @@ V opěrném kotouči setrvačky se rubín objevuje jako **kotoučový kámen** (
 > „Einfassen zasaditi; einen Stein einfassen kámen zasaditi."
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882, heslo Einfass–.
 
-## Obrázky
-
-*(zatím chybí — návrh: makro foto rubínového ložiska v desce, schéma vrtaného × kuželového × oprýtého kamene)*
+<!-- Obrázky: zatím chybí — návrh: makro foto rubínového ložiska v desce, schéma vrtaného × kuželového × oprýtého kamene -->

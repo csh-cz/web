@@ -86,6 +86,4 @@ Po 1800 anglické hodinářství **úpadá**:
 > „Englisch anglický; englische Feile pilník anglický; englischer Haken anglický hák [= kotvový krok]."
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882, heslo Englisch.
 
-## Obrázky
-
-*(zatím chybí — návrh: Harrison H1 1735; Tompion bracket clock 1700; Mercer marine chronometer 20. st.)*
+<!-- Obrázky: zatím chybí — návrh: Harrison H1 1735; Tompion bracket clock 1700; Mercer marine chronometer 20. st. -->

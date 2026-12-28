@@ -59,6 +59,4 @@ Funkce: za normálního chodu drží **západka** kolíček v kole náběžném.
 > „**Spouštěcí mechanismus musí být navržen tak, aby spouštění proběhlo plynule a v přesný okamžik**, ale aby zároveň jicí stroj nezpomalil rušivou změnou zatížení. Proto je spouštěcí síla přenesena přes pružinovou páku, která absorbuje krátkodobý odpor a vrátí jicí stroj rychle do normálního chodu. **U přesných hodin je rozdíl mezi okamžikem spuštění a prvním úderem mezi 1 a 2 sekundami** — krátký a pravidelný."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. 5 *Bicí stroj*, spouštěcí ústrojí).
 
-## Obrázky
-
-*(zatím chybí — návrh: detail spouště z věžních hodin, schéma šňůrky opakovací z opakovací hodinky)*
+<!-- Obrázky: zatím chybí — návrh: detail spouště z věžních hodin, schéma šňůrky opakovací z opakovací hodinky -->

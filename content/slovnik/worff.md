@@ -65,6 +65,4 @@ Germanismus, dnes nahrazeno termíny **palčík**, **zdvih**, **vačka**. Worff 
 
 [rykl](/slovnik/rykl), [lermo](/slovnik/lermo), [palice-orloje](/slovnik/palice-orloje)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

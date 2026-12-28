@@ -64,7 +64,7 @@ references:
     key: solc-2009-italy
   - bibKey: hadravovaZazemiStaromestskehoOrloje2009
     title: 'Hadravová A., Hadrava P., *Zázemí staroměstského orloje v pražské astronomické škole*. Pokroky matematiky, fyziky a astronomie 54, 2009, č. 4.'
-    citace: '„Pražský orloj patří k typu orlojů s astrolábem, což znamená, že jeho stupnice zobrazuje celou oblohu nebo její podstatnou část a na ní pak ukazatele vyznačují aktuální postavení nebeských těles. Zobrazení nebeské sféry do roviny astrolábu se zpravidla řešilo pomocí matematického principu **stereografické projekce**, tj. promítnutí povrchu koule přímkami vedenými z pólu do roviny rovníku."'
+    citace: '„Pražský orloj patří k typu orlojů s astrolábem, což znamená, že jeho stupnice zobrazuje celou oblohu nebo její podstatnou část a na ní pak ukazatele vyznačují aktuální postavení nebeských těles. Zobrazení nebeské sféry do roviny astrolábu se zpravidla řešilo pomocí matematického principu stereografické projekce, tj. promítnutí povrchu koule přímkami vedenými z pólu do roviny rovníku."'
     note: 'Klíčový technický popis astrolábu Pražského orloje. Definuje **planisférický astroláb** jako rovinnou alternativu sférického.'
     key: hadravove-2009
   - bibKey: hadravovaZazemiStaromestskehoOrloje2009
@@ -79,7 +79,7 @@ references:
     key: krizek-2009
   - bibKey: pakostaSTOLETLITOMYSLSKEHO
     title: 'Pakosta, *STO LET LITOMYŠLSKÉHO ORLOJE 1907–2007*. 2007.'
-    citace: '„Astronomický ciferník je astroláb poháněný hodinovým strojem orloje. Znázorňuje **geocentrický model vesmíru** s nehybnou Zemí uprostřed kolem níž obíhá Slunce, Měsíc a znamení zvěrokruhu nebeské sféry."'
+    citace: '„Astronomický ciferník je astroláb poháněný hodinovým strojem orloje. Znázorňuje geocentrický model vesmíru s nehybnou Zemí uprostřed kolem níž obíhá Slunce, Měsíc a znamení zvěrokruhu nebeské sféry."'
     note: 'Pakostova definiční formulace pro Litomyšlský orloj — astronomický ciferník = astroláb poháněný hodinovým strojem.'
     key: pakosta-2007
   - bibKey: skalaNepresnostiKonstrukciPuvodniho2013
@@ -273,6 +273,4 @@ Pražský orloj kombinuje:
 
 [číselník](/slovnik/ciselnik) (hlavní heslo) · [barokní číselník](/slovnik/barokni-ciselnik) · [italské hodiny](/slovnik/italske-hodiny) · [hodiny celé / česká hodina](/slovnik/hodiny-celeorloje) · [hodiny polouorlojní](/slovnik/hodiny-polouorlojni) · [hodiny planetní](/slovnik/hodiny-planetni) · [orloj](/slovnik/orloj)
 
-## Obrázky
-
-*(zatím chybí — k doplnění: schéma stereografické projekce, čtyřiadvacetník Pražského orloje, italský typ Brescia/Mantova, anglický typ Exeter — z Wikimedia Commons s plnou atribucí dle skill obrazky §6.1)*
+<!-- Obrázky: zatím chybí — k doplnění: schéma stereografické projekce, čtyřiadvacetník Pražského orloje, italský typ Brescia/Mantova, anglický typ Exeter — z Wikimedia Commons s plnou atribucí dle skill obrazky §6.1 -->

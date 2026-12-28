@@ -33,7 +33,7 @@ varianty:
     note: "Generický cs termín pro celou skupinu (Amant, Lepaute, Brocot, Roskopf). V užším smyslu Amantův typ."
   - term: krok kolíčkový
     status: archaic
-    note: 'Sušický 1900: „Amant sestrojil r. 1741 krok koláčkový„ (OCR „koláčkový" = „kolíčkový").'
+    note: 'Sušický 1900: „Amant sestrojil r. 1741 krok koláčkový" (OCR „koláčkový" = „kolíčkový").'
     doloženo: "Sušický 1900"
 pribuzne:
   - krok

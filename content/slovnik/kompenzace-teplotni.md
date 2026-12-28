@@ -65,6 +65,4 @@ Klíčové vynálezy:
 > „Compensation f. vyrovnání, kompensace. Compensationspendel m. kyvadlo vyrovnávací."
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882.
 
-## Obrázky
-
-*(zatím chybí — návrh: schéma roštového kyvadla z Sladkovského 1947, foto kompensační setrvačky)*
+<!-- Obrázky: zatím chybí — návrh: schéma roštového kyvadla z Sladkovského 1947, foto kompensační setrvačky -->

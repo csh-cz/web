@@ -50,6 +50,4 @@ literatuře (Sušický, Sladkovský, Bureš) výhradně **„stroj"**.
 > „die Zugfeder im Werk abspannen → peru ve stroji povoliti."
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882, heslo Abspannen.
 
-## Obrázky
-
-*(zatím chybí)*
+<!-- Obrázky: zatím chybí -->

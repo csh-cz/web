@@ -14,7 +14,7 @@ tags:
 tldr: 'Největší cs průmyslová přehlídka 19. století v Praze. 17 vystavovatelů; centrem byla firma L. Hainz s věžními hodinami o 1400 dílcích. Datace pro Jana Mareše a Karla Adamce.'
 manualEdit: true
 originalUrl: "https://hodinarium-eu.pages.dev/zajimavosti/jubilejni-vystava-zemska-1891-hodinari"
-lastModified: "Mon, 18 May 2026 02:00:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "utf-8"
 scrapedAt: "2026-05-18T02:00:00.000Z"
 ---
@@ -133,9 +133,9 @@ Pro historickou rekonstrukci cs hodinářství 19. století je tento katalog **k
 ## Reference
 
 - **Jubilejní výstava zemská království Českého v Praze 1891.** Hodinářský oddíl. Citace dostupná v digitalizované verzi na [Google Books](https://www.google.cz/books/edition/Jubilejn%C3%AD_v%C3%BDstava_zemsk%C3%A1_kr%C3%A1lovstv%C3%AD/S9tvQy_8o8EC?hl=en&gbpv=1&pg=PA587&printsec=frontcover), s. 587 a násl.
-- **Nosonovsky, M.** *Early Renaissance Concepts of Time and the Invention of Mechanical Clocks.* 2024. (Zotero `RHHYLVK9`) — moderní výklad počátků mechanických hodin (vyvrácení gerbertovské legendy).
-- **North, J.** *God's Clockmaker: Richard of Wallingford and the Invention of Time.* OUP 2005. (Zotero `NRN8RVQ9`) — kontextová monografie o vrcholu středověkého hodinářství.
-- **Knespl, D.** *Progress versus Tradition – Traditional Craftsmanship and Attempts at Industrial Tower Clock Production in the Czech Lands in the 19th Century.* 2024. (Zotero `knesplProgressTraditionTraditional2024`) — analytická studie cs hodinářství 19. století (Prokeš, Hainz, Krečmer).
+- **Nosonovsky, M.** *Early Renaissance Concepts of Time and the Invention of Mechanical Clocks.* 2024. — moderní výklad počátků mechanických hodin (vyvrácení gerbertovské legendy).
+- **North, J.** *God's Clockmaker: Richard of Wallingford and the Invention of Time.* OUP 2005. — kontextová monografie o vrcholu středověkého hodinářství.
+- **Knespl, D.** *Progress versus Tradition – Traditional Craftsmanship and Attempts at Industrial Tower Clock Production in the Czech Lands in the 19th Century.* 2024. — analytická studie cs hodinářství 19. století (Prokeš, Hainz, Krečmer).
 
 ## Související
 

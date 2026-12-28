@@ -177,6 +177,4 @@ geometrickou křivkou.
 > „[Immichovu vláskovou křivku] tvar její neodpovídá přesně pravidlům Phillipsovým, má tu výhodu, že křivka je velmi jednoduchá, možno ji v praxi lehce zhotoviti i případnou opravu isochronismu lze [provádět snadno]. Činná délka křivky rovná se zde rovněž polovině zevního obvodu vlásku a vzdálenost kolíčků ručky korekční i upevnění zevního konce od středu rovná se ²⁄₃ poloměru vlásku. Špalíček a kolíčky rovné ručky korekční svírají úhel 90°."
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, kapitola Immichova praktická křivka.
 
-## Obrázky
-
-*(zatím chybí — návrh: Breguetův vlásek s terminální křivkou, ilustrace z Sauniera 1887 nebo Sladkovského 1947 obr. 99 + 100; geometrické označení AC, BD, ζ)*
+<!-- Obrázky: zatím chybí — návrh: Breguetův vlásek s terminální křivkou, ilustrace z Sauniera 1887 nebo Sladkovského 1947 obr. 99 + 100; geometrické označení AC, BD, ζ -->

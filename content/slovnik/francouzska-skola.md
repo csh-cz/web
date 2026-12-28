@@ -79,6 +79,4 @@ Besançon = **francouzský protějšek Glashütte / La Chaux-de-Fonds**:
 > „Abraham Louis Bréguet (* v Neuchatelu 1747, + v Paříži 1825), věhlasný hodinář, provedl mnoho změn ku zdokonalení strojů hodin. On upravil válečkový krok tak, jak jej dnes spatřujeme, totiž s ocelovým stupníkem."
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-## Obrázky
-
-*(zatím chybí — návrh: Bréguet pendule 1815; Le Roy chronometer; Lépine kalibr drawing)*
+<!-- Obrázky: zatím chybí — návrh: Bréguet pendule 1815; Le Roy chronometer; Lépine kalibr drawing -->

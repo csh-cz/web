@@ -28,6 +28,4 @@ Lat. *horae inequales* (= nestejné hodiny) nebo *horae temporales*. Antický sy
 
 [hodiny-celeorloje](/slovnik/hodiny-celeorloje), [hodiny-polouorlojni](/slovnik/hodiny-polouorlojni)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

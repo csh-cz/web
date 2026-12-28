@@ -50,6 +50,4 @@ V moderní hodinářské praxi je „kvadrant" často součástí **astrolabií*
 > „Hodináři té doby robili též mechanické nástroje, složité kvadranty a sextanty k pracím astronomickým."
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, kapitola pražští hodináři XVI. století.
 
-## Obrázky
-
-*(zatím chybí — návrh: foto kapesního slunečního kvadrantu, kresba Tychonova murálního kvadrantu)*
+<!-- Obrázky: zatím chybí — návrh: foto kapesního slunečního kvadrantu, kresba Tychonova murálního kvadrantu -->

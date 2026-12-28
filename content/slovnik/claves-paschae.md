@@ -27,6 +27,4 @@ Výpočet *clavis paschae* (= klíč) byl ve středověku komplikovaný — Veli
 
 [hruden](/slovnik/hruden), [hodiny-celeorloje](/slovnik/hodiny-celeorloje)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

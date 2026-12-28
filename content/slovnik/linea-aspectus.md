@@ -28,6 +28,4 @@ Lat. *linea* (čára) + *coniunctio* (spojení) / *oppositio* (proti-stání). S
 
 [coniunctio-oppositio](/slovnik/coniunctio-oppositio), [zodiak](/slovnik/zodiak)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

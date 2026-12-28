@@ -56,6 +56,4 @@ pribuzne:
 > „Breguetspirale f. vlásek Breguetův."
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882, heslo Breguet–.
 
-## Obrázky
-
-*(zatím chybí — návrh: schéma plochý × Breguetův × Phillips vlásek dle Sladkovského 1947 obr. 99)*
+<!-- Obrázky: zatím chybí — návrh: schéma plochý × Breguetův × Phillips vlásek dle Sladkovského 1947 obr. 99 -->

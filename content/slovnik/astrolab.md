@@ -26,7 +26,7 @@ isStub: true
 references:
   - title: "Nepřesnosti v konstrukci původního astrolábu staroměstského orloje"
     bibKey: "skalaNepresnostiKonstrukciPuvodniho2013"
-    note: "Petr Skála, Pokroky matematiky, fyziky a astronomie 58, 2013, č. 3. Zotero 9MSY6PPS."
+    note: "Petr Skála, Pokroky matematiky, fyziky a astronomie 58, 2013, č. 3."
 ---
 
 ## Stručně
@@ -41,7 +41,7 @@ Astronomický číselník Pražského orloje funguje jako mechanický astroláb:
 - **Ručky Slunce a Měsíce** = ekvivalent alidády (ukazují polohu na sféře)
 - **Indikace** v 5 časových systémech současně (středoevropský, staročeský, italský, planetární, babylonský)
 
-Pro detailní výklad mechaniky viz Skála 2013 — *Nepřesnosti v konstrukci původního astrolábu staroměstského orloje* (Zotero `9MSY6PPS`).
+Pro detailní výklad mechaniky viz Skála 2013 — *Nepřesnosti v konstrukci původního astrolábu staroměstského orloje*.
 
 ## Hlavní mechanické astroláby v Evropě
 

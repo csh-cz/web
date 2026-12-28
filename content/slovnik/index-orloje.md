@@ -32,6 +32,4 @@ V moderní češtině nahrazeno termíny **ukazatel** / **rafije** / **ručička
 
 [pravidlo-orloje](/slovnik/pravidlo-orloje), [declinatio-solis](/slovnik/declinatio-solis)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

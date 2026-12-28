@@ -100,6 +100,4 @@ V češtině do konce 19. století fungoval **„závaž" / „váha"** jako syn
 > „**Kyvadla přesných hodin mají v cit­livém místě (uprostřed činné délky) připevněn malý talířek, na nějž se pokládají lehká závažíčka pro vyrovnání nepatrných odchylek chodu.** Přidání tenkého plíšku o hmotě třeba jen 0,2 gramu přivodí zrychlení denního chodu hodin, i když vlastní čočka je 6 až 7 kg těžká."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (závažíčko = Bernerův *auxiliary weight*).
 
-## Obrázky
-
-*(zatím chybí — návrh: foto závaží z věžního stroje Hodinária, schéma navíjení lana na buben)*
+<!-- Obrázky: zatím chybí — návrh: foto závaží z věžního stroje Hodinária, schéma navíjení lana na buben -->

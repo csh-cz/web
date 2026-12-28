@@ -160,7 +160,7 @@ export const kroky: Krok[] = [
       {
         title: 'BENOIT, François Célestin a Léon Émile Adolphe ROBERT. Échappements de pendules. Patent č. 1BB13653. Paříž, 22. července 1852.',
         url: 'https://archives.inpi.fr/ark:55749/1ef04195dae2698ab7af0050568c1d46',
-        note: 'Pozn. 7 — původní francouzský patent (15letá ochrana). Mimo Zotero.',
+        note: 'Pozn. 7 — původní francouzský patent (15letá ochrana).',
       },
       { bibKey: 'RevueChronometrique1857', pages: '153', note: 'Pozn. 8 — dobová francouzská kritika kroku (1857).' },
       { bibKey: 'kavkovaVezniHodinyAstronomicke2001', note: 'Pozn. 9 — Klementinské hodiny s Robertovým krokem (Praha).' },
@@ -176,7 +176,7 @@ export const kroky: Krok[] = [
       { bibKey: 'dietzscholdHemmungenUhrenIhre1905', note: 'Standardní práce o hodinových krocích, dostupná na Internet Archive.' },
       {
         title: 'STAMPFER, Simon. Pojednání o vylepšení věžních hodin a nových hodinách na radnici ve Lvově. 1839.',
-        note: 'Detailní výkres stroje zobrazuje týž mechanismus jako Robertův krok (kotva nad kolíčkovým kolem se středovou kotvou) — 13 let před patentem 1852. Mimo Zotero.',
+        note: 'Detailní výkres stroje zobrazuje týž mechanismus jako Robertův krok (kotva nad kolíčkovým kolem se středovou kotvou) — 13 let před patentem 1852.',
       },
     ],
     images: [

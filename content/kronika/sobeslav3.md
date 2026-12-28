@@ -45,7 +45,7 @@ začíná skládačka
 
 ![fenix 12](/img/vezni/sobeslav/fenix/fenix_012.jpg)
 
-prach jsi a v prach se obrátíš ?
+prach jsi a v prach se obrátíš?
 
 tohle už vypadá jako jicí stroj
 
@@ -55,7 +55,7 @@ a mohlo by to tikat
 
 přidáme bicí
 
-prach jsi a v prach se obrátíš ?
+prach jsi a v prach se obrátíš?
 
 tohle už vypadá jako jicí stroj
 

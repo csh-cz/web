@@ -1,5 +1,5 @@
 ---
-title: Vyšívané květinové hodiny - hodiny jedna báseň ??
+title: Vyšívané květinové hodiny - hodiny jedna báseň?
 slug: gobelin
 category: virtualni-muzeum
 tldr: 'Sbírka vyšívaných nástěnných hodin coby kuriózních dekorativních předmětů, doprovázená čtyřverším o tom, kam zařadit hodiny šité na zakázku.'
@@ -9,12 +9,12 @@ tags:
   - kuriozita
 imageCredit: "Jindřiška Bumerlová"
 originalUrl: https://hodinarium.eu/gobelin.htm
-lastModified: "2026-12-27"
+lastModified: "2026-12-28"
 sourceCharset: windows-1250
 scrapedAt: 2026-04-27T17:36:59.134Z
 ---
 
-Jsou to hodiny jedna báseň ??
+Jsou to hodiny jedna báseň?
 
 ![Kulaté vyšívané nástěnné hodiny s květinovým brokátovým podkladem (růžové růže, zlaté listy), zelené skleněné cabochony místo číslic, jediná černá ručka v pozlaceném dřevěném rámu](/img/ujete/gobelin.jpg)
 
@@ -22,7 +22,7 @@ Trpaslík a jeho rýč-
 prý že je to leda kýč,
 jak ale odpovědět na otázku -
 co jsou
-hodiny vyšívané na zakázku ?
+hodiny vyšívané na zakázku?
 
 ![Čtvercové vyšívané hodiny s mariánským motivem — Madona s dítětem na trůnu na červeném pozadí, římské číslice a zlaté ornamenty v rozích](/img/ujete/vysivka4.jpg)
 

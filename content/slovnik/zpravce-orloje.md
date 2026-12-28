@@ -27,6 +27,4 @@ Funkce *zprávce orloje* (= jmenovaný opatrovník) je doložena u všech velký
 
 [orlojnik](/slovnik/orlojnik), [mistr-malych-hodinek](/slovnik/mistr-malych-hodinek)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

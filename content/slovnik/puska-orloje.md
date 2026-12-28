@@ -72,6 +72,4 @@ Táborského „herštuk" pokrývá oba významy — moderní úzus je rozliší
 
 [herštuk](/slovnik/herstuk) (Táborského synonymum — kalené ložiskové pouzdro) · [kstudle](/slovnik/kstudle) (drobné ložisko) · [sphera](/slovnik/sphera)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

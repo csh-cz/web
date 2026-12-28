@@ -60,6 +60,4 @@ U Táborského *palice* označuje specificky vnitřní spouštěcí prvek bicíh
 
 [worff](/slovnik/worff), [rykl](/slovnik/rykl), [zamek-orloje](/slovnik/zamek-orloje), [kladivko](/slovnik/kladivko)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

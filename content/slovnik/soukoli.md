@@ -61,6 +61,4 @@ Konstrukčně: kola jsou typicky **mosazná** s **ocelovými pastorky** (drobný
 
 > „Kolostroj — das Räderwerk, Uhrwerk." — ŠUMAVSKÝ, Josef Franta. *Česko-německý slovník.* 1851, heslo Kolo, podheslo -stroj.
 
-## Obrázky
-
-*(zatím chybí — návrh: schéma soukolí jicího ze Sladkovského 1947 nebo foto rozloženého stroje z Hodinária)*
+<!-- Obrázky: zatím chybí — návrh: schéma soukolí jicího ze Sladkovského 1947 nebo foto rozloženého stroje z Hodinária -->

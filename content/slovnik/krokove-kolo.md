@@ -60,6 +60,4 @@ Plochy zubů krokového kola:
 > „...nakonec kolo stupní (korunové), které bylo regulováno, tj. bržděno a vypouštěno v pravidelných intervalech..."
 > — HIMMLER, Radim. *Věžní hodinové stroje VMO Olomouc.* 2006.
 
-## Obrázky
-
-*(zatím chybí — návrh: korunové kolo vřetenového kroku z Dietzscholda 1894, kolíčkové kolo Robertova kroku — foto z Hodinária inv. 2)*
+<!-- Obrázky: zatím chybí — návrh: korunové kolo vřetenového kroku z Dietzscholda 1894, kolíčkové kolo Robertova kroku — foto z Hodinária inv. 2 -->

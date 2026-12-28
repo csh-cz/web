@@ -27,6 +27,4 @@ Princip — protiváha pro vyvážení excentrického indikátoru — je dodnes 
 
 [vocel](/slovnik/vocel), [okolek](/slovnik/okolek)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

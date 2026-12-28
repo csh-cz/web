@@ -36,7 +36,7 @@ varianty:
 pribuzne:
   - krok
   - kyvadlo
-definice: 'Dvojitý třícípý gravitační krok pro velmi přesné věžní hodiny. Kyvadlo dostává popud ne od krokového kola přímo, ale od gravitací padajících ramének („nohou„), takže síla popudu je nezávislá na třením kolísající síle pohonu. Vynalezl Edmund Beckett Denison (1816–1905, později Lord Grimthorpe) roku 1852 a uplatnil 1854 v londýnských věžních hodinách Westminster Great Clock („Big Ben").'
+definice: 'Dvojitý třícípý gravitační krok pro velmi přesné věžní hodiny. Kyvadlo dostává popud ne od krokového kola přímo, ale od gravitací padajících ramének („nohou"), takže síla popudu je nezávislá na třením kolísající síle pohonu. Vynalezl Edmund Beckett Denison (1816–1905, později Lord Grimthorpe) roku 1852 a uplatnil 1854 v londýnských věžních hodinách Westminster Great Clock („Big Ben").'
 crossRefs:
   kroky:
     - denisonuv-gravitacni-krok

@@ -27,6 +27,4 @@ V 16.–18. století specializovaná cechovní profese. Vyžadovala znalost astr
 
 [zpravce-orloje](/slovnik/zpravce-orloje), [mistr-malych-hodinek](/slovnik/mistr-malych-hodinek)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

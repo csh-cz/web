@@ -61,6 +61,4 @@ Germanismus typický pro hodinářské lexikum 16. století. V moderním orlojni
 
 [worff](/slovnik/worff), [lermo](/slovnik/lermo), [palice-orloje](/slovnik/palice-orloje), [zamek-orloje](/slovnik/zamek-orloje)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

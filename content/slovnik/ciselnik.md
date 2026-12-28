@@ -280,12 +280,12 @@ Dva detaily významné pro pochopení orlojního ciferníku:
 
 | Učebnice | Co o ciferníku říká |
 |---|---|
-| **Sušický 1900** [`M2MD5J34`] | „Registrátor času, ukazuje uplynulý čas na **číselníku** hodin" (definice ciferníku jako funkce ze 4 dílčích strojů). Užívá střídavě *číselník* / *ciferník* (audit: 4× / 6×). Popis kontrolních a sympatetických hodin („otáčí se papírový ciferník") |
-| **Sladkovský 1947** [`VIBRCUZT`] | **Číselník výhradně** (16× / 0×). Kapitoly o bicím stroji s vazbou na čtvrťovou stupnici |
-| **Hajn 1953** [`9MK4QIHS`] | **Číselník výhradně** (38× / 0×). Detail rozdělení moderní hodinky pod číselník (ručkové soukolí, hodinová a minutová ručka) |
-| **Boukal 1958** [`KQVUX5CB`] | **Číselník výhradně** (80× / 0×). Samostatná kapitola **„VIII. Číselník"** (str. 37) v obsahu opravárenské učebnice — postup snímání, čištění, smaltování, oprava |
-| **Martínek+Řehoř 1964** [`LXZWE6KE`] + DE edice *Mechanische Uhren* 1968 [`PMZ3J9WY`] | Modernizující standardní termín *číselník* + systematický popis konstrukčních prvků hodinového stroje |
-| **Bureš 1974** [`WDDY29VD`] | **Číselník výhradně** (10× / 0×). Učební text pro učební obor 0463 Hodinář — fixace moderního cs úzu |
+| **Sušický 1900** | „Registrátor času, ukazuje uplynulý čas na **číselníku** hodin" (definice ciferníku jako funkce ze 4 dílčích strojů). Užívá střídavě *číselník* / *ciferník* (audit: 4× / 6×). Popis kontrolních a sympatetických hodin („otáčí se papírový ciferník") |
+| **Sladkovský 1947** | **Číselník výhradně** (16× / 0×). Kapitoly o bicím stroji s vazbou na čtvrťovou stupnici |
+| **Hajn 1953** | **Číselník výhradně** (38× / 0×). Detail rozdělení moderní hodinky pod číselník (ručkové soukolí, hodinová a minutová ručka) |
+| **Boukal 1958** | **Číselník výhradně** (80× / 0×). Samostatná kapitola **„VIII. Číselník"** (str. 37) v obsahu opravárenské učebnice — postup snímání, čištění, smaltování, oprava |
+| **Martínek+Řehoř 1964** + DE edice *Mechanische Uhren* 1968 | Modernizující standardní termín *číselník* + systematický popis konstrukčních prvků hodinového stroje |
+| **Bureš 1974** | **Číselník výhradně** (10× / 0×). Učební text pro učební obor 0463 Hodinář — fixace moderního cs úzu |
 
 Po komparativní analýze: **žádný cs autor 1900–1974 nemá samostatnou kapitolu „číselník věžních hodin"** — věž je pojímána jako exteriér konkrétní stavby, ne jako téma per se. Detail o ciferníku pochází z NPÚ MIS památkových dokumentů a Knesplových studií.
 
@@ -293,33 +293,33 @@ Po komparativní analýze: **žádný cs autor 1900–1974 nemá samostatnou kap
 
 | Pramen | Co o ciferníku říká |
 |---|---|
-| **Bilfinger 1892** *Die mittelalterlichen Horen und die modernen Stunden* [`TF5QAS76`] | „**Věžní hodiny 16. století** v pravidle pouze **čárkou mezi jednotlivými hodinami** označovaly půlhodiny. O minutách nebo dokonce sekundách nebyla řeč." — kulturně-historický kontext vzniku minutové ručky |
-| **Mosel** *Die Astronomische Uhr im St.-Paulus-Dom in Münster* [`HU6I4WC2`] | 2×12 hodin ciferník od 1535/1540, **hodinová ručka skáče po minutách**, minutová zbytečná |
-| **Schukowski 2009** *Uhren in Kirchen aus hansischer Zeit* [`UWNCIXIQ`] | Stralsundská Nikolaikirche: starší typ ciferníku s **temporálními i ekvinokčními hodinami** současně |
-| **Kaulich 1866** *Erklärung der Kunstuhr am altstädter Rathause in Prag* [`UCGTRXDX`] | Pražský orloj německýma očima — vrstvený ciferník, **červené „německé" hodiny I–XII** vedle „českého" zlatého 24h kruhu |
-| **Dietzschold 1894** *Die Turmuhren* [`43WJSI44`] | Praktická příručka pro velkohodináře — viz Himmler 2006 |
-| **Seebass 1846** *Praktische Anweisung zur Behandlung und Reparatur der Thurmuhren* [`J3VCDAZI`] | Příručka pro mechaniky, hodináře, **kasteláni a věžníky** — instrukce o pohledu na ciferník zvenčí (z věže) i pro orientaci v jeho mechanických propojeních |
-| **Schulte 1902** *Lexikon der Uhrmacherkunst* [`XIIAFBU7`] | Encyklopedická heslá o ciferníku a jeho komponentách |
-| **Astronomische Uhr — MünsterWiki** [`VS7C565C`] | Stupnice astronomického ciferníku (Ziffernkreis, Planetenzeiger, ungleiche Tag- und Nachtstunden, Himmelshäuser, Rete, Tierkreiszeiger, Planetentafeln) |
+| **Bilfinger 1892** *Die mittelalterlichen Horen und die modernen Stunden* | „**Věžní hodiny 16. století** v pravidle pouze **čárkou mezi jednotlivými hodinami** označovaly půlhodiny. O minutách nebo dokonce sekundách nebyla řeč." — kulturně-historický kontext vzniku minutové ručky |
+| **Mosel** *Die Astronomische Uhr im St.-Paulus-Dom in Münster* | 2×12 hodin ciferník od 1535/1540, **hodinová ručka skáče po minutách**, minutová zbytečná |
+| **Schukowski 2009** *Uhren in Kirchen aus hansischer Zeit* | Stralsundská Nikolaikirche: starší typ ciferníku s **temporálními i ekvinokčními hodinami** současně |
+| **Kaulich 1866** *Erklärung der Kunstuhr am altstädter Rathause in Prag* | Pražský orloj německýma očima — vrstvený ciferník, **červené „německé" hodiny I–XII** vedle „českého" zlatého 24h kruhu |
+| **Dietzschold 1894** *Die Turmuhren* | Praktická příručka pro velkohodináře — viz Himmler 2006 |
+| **Seebass 1846** *Praktische Anweisung zur Behandlung und Reparatur der Thurmuhren* | Příručka pro mechaniky, hodináře, **kasteláni a věžníky** — instrukce o pohledu na ciferník zvenčí (z věže) i pro orientaci v jeho mechanických propojeních |
+| **Schulte 1902** *Lexikon der Uhrmacherkunst* | Encyklopedická heslá o ciferníku a jeho komponentách |
+| **Astronomische Uhr — MünsterWiki** | Stupnice astronomického ciferníku (Ziffernkreis, Planetenzeiger, ungleiche Tag- und Nachtstunden, Himmelshäuser, Rete, Tierkreiszeiger, Planetentafeln) |
 
 ### Francouzské prameny
 
 | Pramen | Co o ciferníku říká |
 |---|---|
-| **Berthoud 1763** *Essai sur l'horlogerie* [`3C66Z8N2`] / 1802 *Histoire de la mesure du temps* [`6FQFHF6G`, `8VEUFG6S`] | Foundational FR text, alphabetický slovník „pieces qui composent les Horloges" (str. 295 + appendix); detailní popisy planétaire a astronomických ciferníků |
-| **Janvier 1811** *Essai sur les horloges publiques pour les communes de la campagne* [`MXKNWN3U`] | **Venkovské veřejné hodiny** — finanční omezení obcí + minimální čitelnost; nejstarší explicit „pro vesnice" |
-| **Wagner 1822** *Description d'une horloge publique en fer fondu* [`R4LC3DGQ`] | Litinové rámy veřejných hodin — technologická modernizace tradiční kovaní |
-| **Saunier 1887** *Traité d'horlogerie moderne* [`D9B2LYFW` / `25YXVRCA`] | Standardní reference 19. století — detailní popis konstrukce hodinek a hodin pro praxi i učení |
-| **Sasaki 2004** *The astronomical clock with Temporal Hour Dial in Old Paris Observatory* [`8VRSJXWC`] | Specifický příklad starého pařížského observatorního ciferníku s **temporálními (proměnlivými) hodinami** |
-| **Souchier 2019** *Science et techniques au service du public — La synchronisation des horloges parisiennes au XIXe siècle* [`V67JUIXJ`, `PULDRX6Y`] | „pour la grande majorité des habitants, il suffit que **toutes les horloges publiques marquent la même minute et sonnent en même temps**" — **přechod od individuálních místních ciferníků k veřejné synchronizaci** (= moderní představa standardního času) |
+| **Berthoud 1763** *Essai sur l'horlogerie* / 1802 *Histoire de la mesure du temps* | Foundational FR text, alphabetický slovník „pieces qui composent les Horloges" (str. 295 + appendix); detailní popisy planétaire a astronomických ciferníků |
+| **Janvier 1811** *Essai sur les horloges publiques pour les communes de la campagne* | **Venkovské veřejné hodiny** — finanční omezení obcí + minimální čitelnost; nejstarší explicit „pro vesnice" |
+| **Wagner 1822** *Description d'une horloge publique en fer fondu* | Litinové rámy veřejných hodin — technologická modernizace tradiční kovaní |
+| **Saunier 1887** *Traité d'horlogerie moderne* | Standardní reference 19. století — detailní popis konstrukce hodinek a hodin pro praxi i učení |
+| **Sasaki 2004** *The astronomical clock with Temporal Hour Dial in Old Paris Observatory* | Specifický příklad starého pařížského observatorního ciferníku s **temporálními (proměnlivými) hodinami** |
+| **Souchier 2019** *Science et techniques au service du public — La synchronisation des horloges parisiennes au XIXe siècle* | „pour la grande majorité des habitants, il suffit que **toutes les horloges publiques marquent la même minute et sonnent en même temps**" — **přechod od individuálních místních ciferníků k veřejné synchronizaci** (= moderní představa standardního času) |
 
 ### Britská pojednání o věžních hodinách
 
 | Pramen | Co o ciferníku říká |
 |---|---|
-| **Benson 1863** *A Few Notes on Church & Turret Clocks: Addressed to Architects, the Clergy, & Others Interested in Procuring Them* [`7D5UC346`] | **Praktická pravidla pro design ciferníku** — „dial and hands sufficiently bold to render them visible at a distance"; **srdcový tvar hodinové ručky** vs. **tupý hrot minutové** (Knespl interpret: paralelní k Božkovi 1859) |
-| **McKay 1999** *The turret clock keeper's handbook* [`6CWV6YDW`] | „Turret Clock Terminology", glossář ciferníkových termínů; údržbové instrukce pro správce |
-| **Snyder 2021** *A King's Treasury Could Not Compare* [`NLQ5CVJL`] | Medievalní hodiny **kombinovaly hourly + calendrical + astronomical + religious time in a single device** — antropologická interpretace ciferníku |
+| **Benson 1863** *A Few Notes on Church & Turret Clocks: Addressed to Architects, the Clergy, & Others Interested in Procuring Them* | **Praktická pravidla pro design ciferníku** — „dial and hands sufficiently bold to render them visible at a distance"; **srdcový tvar hodinové ručky** vs. **tupý hrot minutové** (Knespl interpret: paralelní k Božkovi 1859) |
+| **McKay 1999** *The turret clock keeper's handbook* | „Turret Clock Terminology", glossář ciferníkových termínů; údržbové instrukce pro správce |
+| **Snyder 2021** *A King's Treasury Could Not Compare* | Medievalní hodiny **kombinovaly hourly + calendrical + astronomical + religious time in a single device** — antropologická interpretace ciferníku |
 
 ### Bibliografická literatura pro další studium
 
@@ -347,7 +347,7 @@ Z Himmlerovy bibliografie 2006 a dalších:
 | Historizující číselník 19. století napodobující středověk | „Velký Bratrský orloj" stylizace |
 | Elektrifikovaný / synchronizovaný mechanismus za starým číselníkem | Velenice 2009; mnoho radnic po 1950 |
 
-**Číselník je tedy palimpsest** — nese stopy různých epoch. NPÚ Jičín 2016 explicitně konstatuje toto rozlišení: „Stroj zachován, **dožilé jsou pouze ciferníky**." Tj. stroj jednoho stáří, ciferníky jiného. Naopak NPÚ Markvartice (HFFICJDA / J5QHN6HG) pro stroj 1. pol. 19. století říká: „Ciferníky byly **původně pravděpodobně barokního typu**" — pozdější přemalby a opravy zakryly původní barokní schéma.
+**Číselník je tedy palimpsest** — nese stopy různých epoch. NPÚ Jičín 2016 explicitně konstatuje toto rozlišení: „Stroj zachován, **dožilé jsou pouze ciferníky**." Tj. stroj jednoho stáří, ciferníky jiného. Naopak NPÚ Markvartice pro stroj 1. pol. 19. století říká: „Ciferníky byly **původně pravděpodobně barokního typu**" — pozdější přemalby a opravy zakryly původní barokní schéma.
 
 **„Nepřesnosti" číselníku jsou často záměrné nebo pochopitelné.** Staré číselníky někdy nemají rovnoměrné mezery, přesné typografické proporce nebo dokonale geometrické členění. Nemusí to být chyba — důvody:
 
@@ -362,7 +362,7 @@ Z Himmlerovy bibliografie 2006 a dalších:
 
 **Minutové dělení je mladší vrstva.** Jemné minutové značky na starém číselníku jsou často **později přidaný doplněk** — dlouho nebylo prakticky nutné, aby věžní hodiny ukazovaly minuty přesně. Veřejný čas byl hrubší.
 
-Zavedení minutové ručičky je kulturně zajímavé: ukazuje **přechod od městského/liturgického rytmu k přesnějšímu, disciplinovanějšímu času** raného novověku a modernity. Jičínský barokní ciferník (NPÚ E8NULF2Z) je archeologickým dokladem této vrstvy:
+Zavedení minutové ručičky je kulturně zajímavé: ukazuje **přechod od městského/liturgického rytmu k přesnějšímu, disciplinovanějšímu času** raného novověku a modernity. Jičínský barokní ciferník (NPÚ) je archeologickým dokladem této vrstvy:
 
 > „**Hodinová ručka byla větší**, dosahovala ke středům cifer I–XII
 > vyznačeným po obvodu ciferníku, a **menší ručka minutová** dosahovala

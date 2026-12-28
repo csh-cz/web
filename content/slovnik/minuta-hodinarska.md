@@ -27,6 +27,4 @@ references:
 
 [hodiny-celeorloje](/slovnik/hodiny-celeorloje), [grad-zodiakalni](/slovnik/grad-zodiakalni)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

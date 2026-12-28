@@ -86,6 +86,4 @@ Grande Sonnerie.
 > „**Grande sonnerie je vrcholná komplikace mechanických hodinek** — kombinuje plné čtvrťové i hodinové odbíjení automaticky každých 15 minut, často doplněné repetičním tlačítkem pro odbití na vyžádání. U prestižních kalibrů (Patek Philippe Grandmaster Chime) se tři samostatná hnací pera starají o (1) chod stroje, (2) automatické bicí, (3) repetici. **Přepínací mechanismus G/P/N/R umožňuje nositeli volbu mezi grande (G), petite (P), mlčením (N) nebo jen repeticí (R)** — důležité pro úsporu energie a sociální kontext."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. *Bicí stroj*, hierarchie sonnerie režimů).
 
-## Obrázky
-
-*(zatím chybí — návrh: schéma G/P/N/R selektor pozic; rozkreslené 3-perovník Grande Sonnerie kalibr)*
+<!-- Obrázky: zatím chybí — návrh: schéma G/P/N/R selektor pozic; rozkreslené 3-perovník Grande Sonnerie kalibr -->

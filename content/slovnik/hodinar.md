@@ -63,6 +63,4 @@ hodinářských **odborných škol**:
 > „abychom vychovali zdatné mistry cechu hodinářského"
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, předmluva.
 
-## Obrázky
-
-*(zatím chybí — návrh: dobová litografie hodinářské dílny 19. století; foto současného restaurátora při práci)*
+<!-- Obrázky: zatím chybí — návrh: dobová litografie hodinářské dílny 19. století; foto současného restaurátora při práci -->

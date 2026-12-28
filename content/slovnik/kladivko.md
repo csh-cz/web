@@ -83,6 +83,4 @@ U **opakovacích hodinek** (Taschen­repetiruhren) bývá **opěrák kladívka**
 > „Vyzdvihne kladivo neb palici v té straně třetí tam nahoře na věži."
 > — TÁBORSKÝ Z KLOKOTSKÉ HORY, Jan. *Zpráva o Staroměstském orloji.* 1570 (staročes. „kladivo" = vnější úderník na velký zvon ve věži; rozlišuje od „palice" = vnitřní spouštěcí prvek). Rukopis AHMP, fond 3, sign. 1867. Edice J. Teige, Praha 1901.
 
-## Obrázky
-
-*(zatím chybí — návrh: foto kladívkové sestavy věžních hodin z Hodinária)*
+<!-- Obrázky: zatím chybí — návrh: foto kladívkové sestavy věžních hodin z Hodinária -->

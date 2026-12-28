@@ -26,6 +26,4 @@ Lat. *spatium* = prostor, pásmo. Na pražském orloji je toto členění dodnes
 
 [sphera](/slovnik/sphera), [supra-orizontem](/slovnik/supra-orizontem)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

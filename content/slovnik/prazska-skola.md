@@ -75,6 +75,4 @@ tradice + středoevropské obchodní pozice.
 > „Po delším pobytu ve Francii a Švýcarsku pana Václava Krečmera, hodináře, později výrobníka věžních hodin, měl on dne 26. ledna 1871 v průmyslové jednotě v Praze českou přednášku o hodinářském průmyslu ve Francii a Švýcarsku."
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882, předmluva (geneze slovníku).
 
-## Obrázky
-
-*(zatím chybí — návrh: Pražský orloj historický + foto Sladkovského učebnice 1947)*
+<!-- Obrázky: zatím chybí — návrh: Pražský orloj historický + foto Sladkovského učebnice 1947 -->

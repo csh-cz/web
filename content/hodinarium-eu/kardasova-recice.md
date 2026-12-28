@@ -1,5 +1,5 @@
 ---
-title: "Jsou v Kardašově Řečici hodiny mistra Hanuše ??"
+title: "Jsou v Kardašově Řečici hodiny mistra Hanuše?"
 author: "Petr Král"
 slug: "kardasova-recice"
 category: "virtualni-muzeum"
@@ -11,7 +11,7 @@ tags:
   - restaurovane
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/kardasova_recice.htm"
-lastModified: "Tue, 23 Jul 2019 14:50:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:14.920Z"
 tldr: 'Polemika nad atribucí věžního stroje v Kardašově Řečici mistru Hanušovi z roku 1494. Konfrontace tradičních pramenů (Rosický, Loriš) se zápisem z roku 1604 o tom, že staré hodiny byly nahrazeny novokřtěnským taufarem.'

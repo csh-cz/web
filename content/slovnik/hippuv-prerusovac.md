@@ -40,7 +40,7 @@ pribuzne:
   - krok
   - kyvadlo
   - elektronicky-mikroprocesorovy-krok
-definice: 'Elektromagnetický „toggle„ mechanismus pro elektrické kyvadlové hodiny. Vyvinul jej švýcarský hodinář Matthäus Hipp kolem 1843. Aktivuje se až když amplituda kyvadla klesne pod kritickou hranici; pak elektromagnet vyšle pulz, který kyvadlo „dotlačí" zpět na plnou amplitudu. Mezitím kyvadlo kýve volně, bez kontaktu s elektrickou částí. Stojí na hranici mezi mechanikou a elektrotechnikou; podle Berner FHS jde o speciální typ kroku („electric escapement").'
+definice: 'Elektromagnetický „toggle" mechanismus pro elektrické kyvadlové hodiny. Vyvinul jej švýcarský hodinář Matthäus Hipp kolem 1843. Aktivuje se až když amplituda kyvadla klesne pod kritickou hranici; pak elektromagnet vyšle pulz, který kyvadlo „dotlačí" zpět na plnou amplitudu. Mezitím kyvadlo kýve volně, bez kontaktu s elektrickou částí. Stojí na hranici mezi mechanikou a elektrotechnikou; podle Berner FHS jde o speciální typ kroku („electric escapement").'
 crossRefs:
   kroky:
     - hippuv-prerusovac

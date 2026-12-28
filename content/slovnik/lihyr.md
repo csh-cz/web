@@ -67,6 +67,4 @@ V Hodináriu jsou dochované exempláře barokních strojů s lihýřem (sluneč
 > „**Tehdejší vynálezce neodděloval krok od regulátoru, jak se to děje dnes, a lihýř byl přímou součástí kroku**, jak tomu nasvědčuje pevné spojení s vřeténkem."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 84 (klíčový historický vhled — krok a regulátor byly před Huygensem jednou součástí).
 
-## Obrázky
-
-*(zatím chybí — návrh: schéma lihýře z Sushického 1900 nebo Sladkovského 1947, foto barokního stroje s lihýřem z Hodinária)*
+<!-- Obrázky: zatím chybí — návrh: schéma lihýře z Sushického 1900 nebo Sladkovského 1947, foto barokního stroje s lihýřem z Hodinária -->

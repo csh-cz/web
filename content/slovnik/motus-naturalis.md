@@ -28,6 +28,4 @@ Středověký termín pro pravý orbitální pohyb planet (s tehdejším pochope
 
 [cursus-violentus](/slovnik/cursus-violentus), [zodiak](/slovnik/zodiak), [declinatio-solis](/slovnik/declinatio-solis)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

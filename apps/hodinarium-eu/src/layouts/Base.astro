@@ -152,6 +152,7 @@ function ogSlugFromPath(path: string): string {
   // /sbirka/karta/<slug> — karta detail (per-karta OG)
   if (p.startsWith('sbirka/karta/')) return p.slice('sbirka/karta/'.length);
   const segments = p.split('/');
+  if (p === '404') return 'home';
   // /sbirka/typ/<tag> — vlastní OG s prefixem, aby se nepletl s tagy/články
   if (p.startsWith('sbirka/typ/')) return `typ-${segments[2]}`;
   // /<collection>/<slug> — detail page má per-page OG
@@ -481,7 +482,7 @@ const orgJsonLd = isHome ? {
       <div class="max-w-6xl mx-auto px-6 py-10 text-sm text-[var(--color-text-muted)]">
         <div class="footer-grid">
           <div>
-            <h3 class="footer-h">Muzeum</h3>
+            <h2 class="footer-h">Muzeum</h2>
             <ul>
               <li><a href="/o-hodinariu">O Hodináriu</a></li>
               <li><a href="/sbirka">Sbírka</a></li>
@@ -500,14 +501,14 @@ const orgJsonLd = isHome ? {
             </ul>
           </div>
           <div>
-            <h3 class="footer-h">Sesterské weby</h3>
+            <h2 class="footer-h">Sesterské weby</h2>
             <ul>
               <li><a href={SISTER_SPOLEK} target="_blank" rel="noopener">Český spolek horologický</a></li>
               <li><a href="https://orloj.eu" target="_blank" rel="noopener">Orloj.eu</a></li>
             </ul>
           </div>
           <div>
-            <h3 class="footer-h">Externí</h3>
+            <h2 class="footer-h">Externí</h2>
             <ul>
               <li><a href="https://www.facebook.com/Hodin%C3%A1rium-%C4%8Cesk%C3%BD-spolek-horologick%C3%BD-169939123371944" target="_blank" rel="noopener">Facebook</a></li>
               <li><a href="https://www.youtube.com/@muzeum_veznich_hodin" target="_blank" rel="noopener">YouTube</a></li>
@@ -515,7 +516,7 @@ const orgJsonLd = isHome ? {
             </ul>
           </div>
           <div>
-            <h3 class="footer-h">Kontakt</h3>
+            <h2 class="footer-h">Kontakt</h2>
             <ul class="footer-kontakt">
               <li><a href="mailto:info@orloj.eu">info@orloj.eu</a></li>
               <li><a href="tel:+420603502735">+420 603 502 735</a></li>

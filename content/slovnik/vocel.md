@@ -34,6 +34,4 @@ Změna *v-/u- → o-* je součástí postupné fonologické změny češtiny 17.
 
 [v-hertu-kalen](/slovnik/v-hertu-kalen), [herstuk](/slovnik/herstuk)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

@@ -7,7 +7,7 @@ tags:
   - mechanicke
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/svarcvaldky.htm"
-lastModified: "Wed, 26 Apr 2017 13:42:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:48.951Z"
 tldr: 'Lidové hodiny z německého Schwarzwaldu vyráběné od poloviny 17. století — typologie podle rozměrů stroje (Sorg, Jockele, Schottenwerk, Normalwerk, Achttage) a vliv na českou produkci včetně chomutovské firmy Kienzle.'
@@ -72,7 +72,7 @@ crossRefs:
 
 To všechno jsou názvy pro hodiny, které se začaly vyrábět v půli 17. století na jihozápadě Německa v oblasti Černého lesa. Jejich výroba se později dále šířila, třeba i do Čech. Dokonce se i uvádí, že "zdejší průmysl vznikl poté, co sem hodiny s dřevěným krokovým ústrojím přinesli cestovatelé z Čech" (John Hunter, str.70) V 19.století se stal Schwarzwald vedoucím světovým hodinářským centrem. Výroba (zejména tradičních kukaček) pokračuje dodnes.
 
-V Čechách švarcvaldky vyráběla v letech 1887–1940 firma J. Kienzle, továrna na hodiny, Chomutov. V roce 1946 byl název továrny změněn na Chronotechna, výrobní zařízení přestěhováno do Šternberka. Dnes již výroba nepokračuje.Přesto lze říci, že švarcvaldky významnou měrou ovlivnily hodinářskou výrobu v Čechách.
+V Čechách švarcvaldky vyráběla v letech 1887–1940 firma J. Kienzle, továrna na hodiny, Chomutov. V roce 1946 byl název továrny změněn na Chronotechna, výrobní zařízení přestěhováno do Šternberka. Dnes již výroba nepokračuje. Přesto lze říci, že švarcvaldky významnou měrou ovlivnily hodinářskou výrobu v Čechách.
 
 **NA STRÁNKÁCH O ŠVARCVALDKÁCH SE TAKÉ JEŠTĚ PRACUJE. A jak vidíte, je tu práce dost.**
 

@@ -6,7 +6,7 @@ rok: 2011
 typ: sezona
 misto: "Věžní muzejíčko Soběslav"
 originalUrl: "https://hodinarium.eu/vez_provoz2011.htm"
-lastModified: "Sun, 23 Apr 2017 14:24:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:33.395Z"
 ---
@@ -31,7 +31,7 @@ scrapedAt: "2026-04-27T17:36:33.395Z"
 > Hlavní a nejzajímavější exponát, který pochází z doby legendárního "[mistra Hanuše](http://www.orloj.eu/cs/mistr_hanus.htm)", dříve považovaného za autora Pražského orloje.
 
 - **[Věžní hodiny Julius Hiemann](/sbirka/karta/inv-A001-vezni-hiemann-1884)** ze saského Lipska z roku **1884** nabízí srovnání technologií po 400 letech.
-- **[Věžní komplet ze zámku Býchory](/sbirka/karta/inv-A002-vezni-prokes-1868-soubor)**, který obsahuje čtvrťový **stroj zhotovený soboteckým hodinářem Prokešem v roce 1868.** Komplet doplňují cimbály ulité v slévárně Anny,dcery Karla Bellmanna, a unikátní **zvonicí stroj,** který svým zvoněním na hlavní cimbál ohlašoval začátek a konec pracovní doby a přestávky na oběd na pile nedaleko zámku Býchory.
+- **[Věžní komplet ze zámku Býchory](/sbirka/karta/inv-A002-vezni-prokes-1868-soubor)**, který obsahuje čtvrťový **stroj zhotovený soboteckým hodinářem Prokešem v roce 1868.** Komplet doplňují cimbály ulité v slévárně Anny, dcery Karla Bellmanna, a unikátní **zvonicí stroj,** který svým zvoněním na hlavní cimbál ohlašoval začátek a konec pracovní doby a přestávky na oběd na pile nedaleko zámku Býchory.
 - Ve věži je v normálním provozu [**stroj Elektročas z rolu 1959**](/virtualni-muzeum/vez-elektrocas1959).
 - **[Sestava rozvodů](/sbirka/karta/inv-A002-vezni-prokes-1868-soubor)** pro 3 číselníky ze zvoničky Svinky. Datováno před rok 1902.
 - **Několik výstavek** - švarcvaldky, elektromechanické hodiny, hodiny z bakelitu, práce klientů soběslavské Rolničky, různé typy sluneční hodin, například [**polarizační sluneční hodiny**](/konstrukce/slunecni-polarizacni) atd.

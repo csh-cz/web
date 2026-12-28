@@ -69,6 +69,4 @@ vodotěsnost — uživatel ji musí odšroubovat než vytáhne.
 > „Dalekosáhlého významu byl vynález natahování hodin kapesních korunkou. Nestalo se tak pojednou, nýbrž postupně. Různé pokusy jsou známy již s počátku 19. století, avšak první praktický způsob pochází z roku 1840 od firmy Bréguet v Paříži."
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, kapitola o moderních kapesních hodinkách.
 
-## Obrázky
-
-*(zatím chybí — návrh: foto korunky moderní mechanické hodinky + řez korunka-závitek-ratchet)*
+<!-- Obrázky: zatím chybí — návrh: foto korunky moderní mechanické hodinky + řez korunka-závitek-ratchet -->

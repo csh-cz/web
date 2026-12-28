@@ -7,7 +7,7 @@ tags:
   - elektricke
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/elektricke2.htm"
-lastModified: "2026-12-26"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:40.599Z"
 tldr: 'Mechanické stroje, kde elektromagnetický impulz dodává energii přímo do oscilátoru (kyvadla či setrvačky). Vyšší přesnost než klasický kotvový krok, ilustrovaná na hodinách ATO, Bulle, Elchron Polná a Pulsynetic.'
@@ -23,7 +23,7 @@ cca padesátá léta minulého století.
 
 **Hodiny s impulzem do setrvačky, mechanicky spínané,** **s jednostranným postrčením hodinového stroje.**![elektrické hodiny Elchron Polná (po roce 1947) — celkový pohled na hodiny s impulzem do setrvačky, mechanicky spínané, jednostranné postrčení hodinového stroje](/img/elektrika/elchron1.jpg)
 
-Datování hodin je poněkud nepřesné. Vychází ze štítku Elchron Polná, tedy ze jména družstva, které vzniklo jistě po roce 1947 po přesunutí výroby firmy J Kulhavého z Prahy do Polné. Firma J. Kulhavý se dlouho před 2. světovou válkou zabývala hodinářskou výrobou. V 30. letech zakoupila patent od IBM na výrobu elektrických hodin, které v několika typech vyráběla. Výroba byla po válce obnovena, a pak patrně převedena do Polné ??![elektrické hodiny Elchron Polná — pohled na mechanismus s 4,5V bateriovým napájením, kontakt spínaný přímo na hřídeli setrvačky, postrčení rohatky hodinového stroje pružinou na setrvačce](/img/elektrika/elchron2.jpg)
+Datování hodin je poněkud nepřesné. Vychází ze štítku Elchron Polná, tedy ze jména družstva, které vzniklo jistě po roce 1947 po přesunutí výroby firmy J Kulhavého z Prahy do Polné. Firma J. Kulhavý se dlouho před 2. světovou válkou zabývala hodinářskou výrobou. V 30. letech zakoupila patent od IBM na výrobu elektrických hodin, které v několika typech vyráběla. Výroba byla po válce obnovena, a pak patrně převedena do Polné?![elektrické hodiny Elchron Polná — pohled na mechanismus s 4,5V bateriovým napájením, kontakt spínaný přímo na hřídeli setrvačky, postrčení rohatky hodinového stroje pružinou na setrvačce](/img/elektrika/elchron2.jpg)
 
 Hodiny jdou na 4,5 voltovou baterii a jsou spínané přímo kontaktem na hřídeli setrvačky. Rovněž postrčení rohatky hodinového stroje provádí pružina na setrvačce v jednom směru. Při návratu [setrvačkové](/slovnik/setrvacka) pružiny je rohatka zastavena brzdící pružinou. Celý systém působí velmi jednoduše a je i v současné době v chodu.
 

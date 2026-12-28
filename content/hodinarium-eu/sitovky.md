@@ -5,7 +5,7 @@ slug: "sitovky"
 category: "konstrukce"
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/sitovky.htm"
-lastModified: "Wed, 26 Apr 2017 20:53:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:42.366Z"
 tags:
@@ -14,7 +14,7 @@ tldr: 'Princip synchronního motoru odvozujícího frekvenci od kmitočtu sítě
 ---
 **Hodiny, které jdou, ale netikají.**
 
-Elektrické hodiny se synchronním motorem a hodiny odvozované od frekvence sítě.Hodiny které jdou, ale netikají. Oni vlastně nejdou, protože tikání je zvuk, který doprovází funkci kroku. Bez kroku nelze jít. Jednotka času je odvozena z kmitočtu elektrické sítě. Proto hodiny síťovky. Síťovky v mechanickém provedení pohání trvale synchronní elektromotor. Převodová [soukolí](/slovnik/soukoli) se otáčejí plynule. Mají-li hodiny vteřinovou ručičku, můžeme plynulý pohyb snadno pozorovat. (V elektronické podobě se síť jako časový normál používala například u prvních digitálních budíků. V tomto případě elektronika počítá počet kmitů sítě, přepočte ho na čas a digitálně zobrazuje.)
+Elektrické hodiny se synchronním motorem a hodiny odvozované od frekvence sítě. Hodiny které jdou, ale netikají. Oni vlastně nejdou, protože tikání je zvuk, který doprovází funkci kroku. Bez kroku nelze jít. Jednotka času je odvozena z kmitočtu elektrické sítě. Proto hodiny síťovky. Síťovky v mechanickém provedení pohání trvale synchronní elektromotor. Převodová [soukolí](/slovnik/soukoli) se otáčejí plynule. Mají-li hodiny vteřinovou ručičku, můžeme plynulý pohyb snadno pozorovat. (V elektronické podobě se síť jako časový normál používala například u prvních digitálních budíků. V tomto případě elektronika počítá počet kmitů sítě, přepočte ho na čas a digitálně zobrazuje.)
 
 Časovýnormál je snadno dostupný. Hodiny jsou ovšem závislé na nepřerušované dodávce elektrického. Po výpadku některé motory samovolně nastartují a ukazují tak chybný časový údaj. Naopak výhodou pohonu synchronním motorem je to, že časový normál a zdroj energie jedno jsou. To vede i ke konstrukcím kombinujícím hodiny s jiným spotřebičem. Časté je použití jako spínací hodiny. Jsou ovšem i kombinace s lampičkou, případně s elektrickým budíkem.
 
@@ -53,4 +53,4 @@ Hodiny mohou mluvit z reproduktoru třeba i hlasem vašeho "oblíbeného politik
 
 [![Hodiny Rufa rok 1956 - sysnchronní motor na 220 V](/img/elektrika/rufa3_n.jpg)](/img/elektrika/rufa3.jpg)[![Hodiny Rufa rok 1956 - doplněn reproduktorem](/img/elektrika/rufa5_n.jpg)](/img/elektrika/rufa5.jpg)
 
-Náznak historie výrobce **Rufa Sprechanlagen, Dietze & Co Küps,Ofr.** najdete na firemní stránce [www.rufa.de](https://rufa.de/). V současné době má firma poněkud jiný výrobní program. Informace o výrobě hodin jsme zatím nenašli. Něco k tématu je i na stránkách **[rádiomusea](http://www.radiomuseum.org/dsp_hersteller_detail.cfm?company_id=8549)**.
+Náznak historie výrobce **Rufa Sprechanlagen, Dietze & Co Küps, Ofr.** najdete na firemní stránce [www.rufa.de](https://rufa.de/). V současné době má firma poněkud jiný výrobní program. Informace o výrobě hodin jsme zatím nenašli. Něco k tématu je i na stránkách **[rádiomusea](http://www.radiomuseum.org/dsp_hersteller_detail.cfm?company_id=8549)**.

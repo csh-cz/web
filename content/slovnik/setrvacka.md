@@ -151,6 +151,4 @@ Doporučená sekundární literatura: Tardy *La Pendule Française*,
 Daniels *Watchmaking*, FH (Fédération de l'industrie horlogère
 suisse) technical bulletins.)
 
-## Obrázky
-
-*(zatím chybí — návrh: kompenzační bimetalová setrvačka, ilustrace z Sauniera 1887; foto Glucydur setrvačka Lange 31 vs silikonová Patek Pulsomax)*
+<!-- Obrázky: zatím chybí — návrh: kompenzační bimetalová setrvačka, ilustrace z Sauniera 1887; foto Glucydur setrvačka Lange 31 vs silikonová Patek Pulsomax -->

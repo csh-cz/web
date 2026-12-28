@@ -50,6 +50,4 @@ Sušický cituje slovo **polární výška** ve smyslu výška nebeského pólu 
 > „Štíhlé, přes 20 metrů vysoké jehlany, zvané gnomony, jako první pomůcky k určování času."
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-## Obrázky
-
-*(zatím chybí — návrh: foto gnómonu / ukazováku z dochovaných slunečních hodin)*
+<!-- Obrázky: zatím chybí — návrh: foto gnómonu / ukazováku z dochovaných slunečních hodin -->

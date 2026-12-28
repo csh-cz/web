@@ -29,6 +29,4 @@ Etym. lat. *sol* (slunce) + *sistere* (zastavit) = "kdy se slunce zastaví" (na 
 
 [declinatio-solis](/slovnik/declinatio-solis), [linea-poledni](/slovnik/linea-poledni)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

@@ -25,12 +25,12 @@ references:
     rok: 1614
     type: kniha
     url: "https://books.google.cz/books?id=9aLaDLc6-dYC"
-    note: 'Praha, dědicové Caspar Kargesius (tisk). Latinská básnická topografie Ústí nad Labem od ústeckého radního a poety laureata. Primární popis ústeckého radničního i bratrského orloje (kniha VI, str. 108–110 = sekce „Curiae laus"). Bibliografický záznam: Knihověda AV ČR BCBT41494 (https://bcbt.lib.cas.cz/records/2e8f5c6f-dd9f-48e6-868f-5118a7d32af0). Tři známé exempláře (Litoměřice Biskupství — knihovna I Q/88; 2× Strahovská knihovna EB XIV 50 a AO XVI 56). Digitalizát Google Books, plný PDF stažen do Zotero (Z42QAZSS).'
+    note: 'Praha, dědicové Caspar Kargesius (tisk). Latinská básnická topografie Ústí nad Labem od ústeckého radního a poety laureata. Primární popis ústeckého radničního i bratrského orloje (kniha VI, str. 108–110 = sekce „Curiae laus"). Bibliografický záznam: Knihověda AV ČR BCBT41494 (https://bcbt.lib.cas.cz/records/2e8f5c6f-dd9f-48e6-868f-5118a7d32af0). Tři známé exempláře (Litoměřice Biskupství — knihovna I Q/88; 2× Strahovská knihovna EB XIV 50 a AO XVI 56). Digitalizát Google Books.'
   - title: "Geschichte der Königlichen Freistadt Aussig"
     autor: "Friedrich Sonnewend"
     rok: 1855
     type: kniha
-    note: '2. vydání. Praha / Litoměřice: Carl Wilhelm Medau. Autor v titulu označen jako „protokollierter Registrand und Chronist der Stadt Böhmisch-Leipa". Klíčové strany 188–191. Zotero FSHTBV2S. Exemplář s razítkem „Archiv der Stadt Aussig 18. 9. 1899".'
+    note: '2. vydání. Praha / Litoměřice: Carl Wilhelm Medau. Autor v titulu označen jako „protokollierter Registrand und Chronist der Stadt Böhmisch-Leipa". Klíčové strany 188–191. Exemplář s razítkem „Archiv der Stadt Aussig 18. 9. 1899".'
   - title: 'Allgemeine Deutsche Ausstellung für Gewerbe, Industrie und Landwirthschaft Aussig 1903 — sekce „Alt-Aussig"'
     rok: 1903
     type: archiv
@@ -40,11 +40,11 @@ references:
     rok: 1903
     type: kniha
     url: "https://ceskadigitalniknihovna.cz/view/uuid:e8df0d64-d64b-450e-a559-19e2eef849f6?source=svkul"
-    note: 'Místopisná publikace vydaná jako průvodce k expoziční sekci „Alt-Aussig" Všeobecné německé výstavy 1903 v Ústí n. L. (viz výše). Cituje Tichtenbauma 1614 (s. 9) ke vzhledu radničního orloje a popisuje osud zvonu Brikcího v městském muzeu (s. 10). Plný OCR text stažitelný z [SVKUL Kramerius](https://kramerius.knihovnauk.cz/) přes klientské API (např. s. 9 = uuid:2d494c38-9c4a-11e6-b170-001b63bd97ba). Zotero Q8GQLHQE.'
+    note: 'Místopisná publikace vydaná jako průvodce k expoziční sekci „Alt-Aussig" Všeobecné německé výstavy 1903 v Ústí n. L. (viz výše). Cituje Tichtenbauma 1614 (s. 9) ke vzhledu radničního orloje a popisuje osud zvonu Brikcího v městském muzeu (s. 10). Plný OCR text stažitelný z [SVKUL Kramerius](https://kramerius.knihovnauk.cz/) přes klientské API (např. s. 9 = uuid:2d494c38-9c4a-11e6-b170-001b63bd97ba).'
   - title: "Protokol o slyšení mistra Josepha Fischera ohledně opravy městských hodin (Stadt Uhr Aussig)"
     autor: "Joseph Fischer, Uhrmacher Meister (Aussig); Anwaldschaft města Ústí n. L."
     type: archiv
-    note: 'Rukopisný dvojlist v kurentu, hlavička „Königl. Stadt Aussig am 6. [měsíc/rok dosud nečitelné]", odkaz na Konferenz Protocoll Sub. Acta Pol. 978. Předmět: oprava městských hodin. Cenové odhady podali dva ústečtí mistři — Joseph Fischer a Karl Kauffenbühl; Fischerův byl nejlevnější (45 zl.), město pak s ním cenu sjednalo přímo na 40 zl. Wiener Währung, aby se vyhnulo licitaci. Podpisy: Anwald, Schubert, Joseph Fi[e]scher. Datace podle písma a slovní zásoby (Wiener Währung) přelom 18./19. století. Plný HTR přepis přes Transkribus (model The Text Titan I ter, kolekce „Aussig" colId 2417023, docId 16468522). Zotero RXVE6SL9.'
+    note: 'Rukopisný dvojlist v kurentu, hlavička „Königl. Stadt Aussig am 6. [měsíc/rok dosud nečitelné]", odkaz na Konferenz Protocoll Sub. Acta Pol. 978. Předmět: oprava městských hodin. Cenové odhady podali dva ústečtí mistři — Joseph Fischer a Karl Kauffenbühl; Fischerův byl nejlevnější (45 zl.), město pak s ním cenu sjednalo přímo na 40 zl. Wiener Währung, aby se vyhnulo licitaci. Podpisy: Anwald, Schubert, Joseph Fi[e]scher. Datace podle písma a slovní zásoby (Wiener Währung) přelom 18./19. století. Plný HTR přepis přes Transkribus (model The Text Titan I ter, kolekce „Aussig" colId 2417023, docId 16468522).'
   - title: "Ústí nad Labem: historie a památky"
     autor: "Tomáš Velinský, Michaela Hrubá, Václav Houfek, Kristina Kaiserová, Martin Veselý, Petr Hrubý"
     rok: 2007
@@ -172,7 +172,7 @@ Příběh, který protokol zaznamenává:
 Pro Ústí nad Labem to znamená přírůstek hned několika nových znalostí:
 
 - **„Stadt Uhr"** je v dobové městské administrativě termín pro **městské hodiny — tj. radniční stroj**. Vazba protokolu k radničnímu orloji 1591, dříve hypotetická, je teď **doložena přímo dobovou terminologií**.
-- **Karl Kauffenbühl** se objevuje jako **druhý ústecký měšťanský hodinářský mistr** — dosud v repu nedoložená osoba. Jeho vztah k orloji je nepřímý: vedle Fischera podal vlastní cenový odhad na opravu městských hodin, ten však byl dražší než Fischerův (nejlevnější, 45 zl.). K samotné veřejné licitaci nakonec nedošlo — město jí chtělo předejít a sjednalo cenu přímo s Fischerem (40 zl.). Není doloženo, že by Kauffenbühl orloj kdy opravoval či vyrobil; figuruje jen jako neúspěšný uchazeč o zakázku.
+- **Karl Kauffenbühl** se objevuje jako **druhý ústecký měšťanský hodinářský mistr** — v soupisu hodinářů dosud nedoložená osoba. Jeho vztah k orloji je nepřímý: vedle Fischera podal vlastní cenový odhad na opravu městských hodin, ten však byl dražší než Fischerův (nejlevnější, 45 zl.). K samotné veřejné licitaci nakonec nedošlo — město jí chtělo předejít a sjednalo cenu přímo s Fischerem (40 zl.). Není doloženo, že by Kauffenbühl orloj kdy opravoval či vyrobil; figuruje jen jako neúspěšný uchazeč o zakázku.
 - **Schubert** je třetí podpis (původně jsme tipovali rychtáře/*Schultheiss*) — v kontextu protokolu spíš městský úředník (možná *Stadtschreiber* nebo radní).
 
 > **Datace zůstává otevřená.** Hlavička uvádí den (6.), ale měsíc a rok nejsou v OCR rozpoznatelné a vyžadují prozkoumání originálu nebo dohledání protokolu *Sub. Acta Pol. 978* v ústeckém archivu. Sonnewend zaznamenává na orloji letopočet **1774 + J. J. N. Anno** jako rok hlavní opravy — to zůstává atraktivní kandidát pro dataci Fischerova protokolu, ale úředně-protokolární jazyk *„Wiener Währung"* a typografie kurentu mohou ukazovat spíš na **přelom 18./19. století**.
@@ -198,7 +198,7 @@ Toto vědomí ztráty vlastně **stálo za vznikem výstavy 1903**: u příleži
 3. **Souvislost Fischerovy smlouvy s opravou 1774 (J. J. N. Anno)** — ověřit datací rukopisu (viz bod #2)
 4. **Karl Kauffenbühl** — druhý ústecký hodinářský mistr, neúspěšný uchazeč o opravu městských hodin (dražší odhad než Fischer); identifikovat v matrikách a mistrovských listinách
 5. **Osud dřevěného „Räderwerku"** zaznamenaného Sonnewendem 1855 na půdě nové radnice
-6. ~~Osud zvonu Brikcího z Cymberka~~ ✅ **Vyřešeno (2026-06):** zvon (poplašný zvonek, 1579, Praha, znak města + nápis „Miesto Austi nad Labem") se dochoval a je **ve sbírkách Muzea města Ústí nad Labem** — viz [fotka na Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%C3%9Ast%C3%AD_nad_Labem_radnice_zvon.JPG) a publikace Velinský et al. 2007. Datace **1579** (Marianova 1574 byla chybná).
+6. **Osud zvonu Brikcího z Cymberka** — vyřešeno v červnu 2026: zvon (poplašný zvonek, 1579, Praha, znak města + nápis „Miesto Austi nad Labem") se dochoval a je **ve sbírkách Muzea města Ústí nad Labem** — viz [fotka na Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%C3%9Ast%C3%AD_nad_Labem_radnice_zvon.JPG) a publikace Velinský et al. 2007. Datace **1579** (Marianova 1574 byla chybná).
 7. **Druhý ústecký orloj (dům bratrstva 1613)** — kdy a za jakých okolností zanikl, případně zda se z něho něco dochovalo
 
 *Pokud k jakékoli z těchto otázek máte další informace, kontaktujte [Český spolek horologický](/o-hodinariu).*

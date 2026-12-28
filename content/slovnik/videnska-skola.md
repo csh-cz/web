@@ -81,6 +81,4 @@ průmyslovou výrobu. Vídenské dílny ekonomicky nemohly konkurovat
 > „Wiener Kalk → vídeňské vápno." *(používané pro leštění hodinkových součástí)*
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882, heslo Wien–.
 
-## Obrázky
-
-*(zatím chybí — návrh: vídeňský sloupkový regulátor 1830; rámová kyvadlovka 1870; smaltový číselník detail)*
+<!-- Obrázky: zatím chybí — návrh: vídeňský sloupkový regulátor 1830; rámová kyvadlovka 1870; smaltový číselník detail -->

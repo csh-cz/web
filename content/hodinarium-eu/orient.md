@@ -9,7 +9,7 @@ tags:
   - svet
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/orient.htm"
-lastModified: "Wed, 24 Feb 2021 13:07:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:24.375Z"
 tldr: 'Analýza číselníku víceletých kalendářních hodinek na principu 28letého slunečního cyklu — týž princip stoletých kalendářů na orlojích. Doplněno o stejnou indikaci v sovětských hodinkách Raketa a varování před padělky.'
@@ -26,7 +26,7 @@ Celý cyklus je založen na tom, že v roce je 52 týdnů po sedmi dnech plus je
 
 Protože v přestupném roce pokračuje řada dnů v týdnu i 29. února (bez ohledu na to, že si myslíme, že je vložen tento den, nebo je přestupný den vložen již 23. únor), je třeba 29.2. nastavit číselník let o jedno políčko dál na pole označené "\*".
 
-Kalendářní systém se běžně používá tak, že nastaví číslo roku proti běžnému (nebo zkoumanému) měsíci. Tím se nastaví stupnice dnů v týdnu nad tabulku pořadových čísel dnů v týdnu.Zatím se domnívám, že kalendářní systém není ovládán strojkem hodinek. Tedy zobrazení čísla dne samostatným ukazatelem odvozeným od chodu stroje patrně s víceletým kalendářem nesouvisí. Přeskočení neexistujících dní na konci měsíce je asi třeba provést ručně. V přestupném roce je třeba nastavovat číslo odlišně označeného roku pod inverzně zapsané měsíce leden a únor. Pod další měsíce je třeba použít pole s hvězdičkou. To je daň za to, že k vložení přestupného dne dochází v průběhu roku.
+Kalendářní systém se běžně používá tak, že nastaví číslo roku proti běžnému (nebo zkoumanému) měsíci. Tím se nastaví stupnice dnů v týdnu nad tabulku pořadových čísel dnů v týdnu. Zatím se domnívám, že kalendářní systém není ovládán strojkem hodinek. Tedy zobrazení čísla dne samostatným ukazatelem odvozeným od chodu stroje patrně s víceletým kalendářem nesouvisí. Přeskočení neexistujících dní na konci měsíce je asi třeba provést ručně. V přestupném roce je třeba nastavovat číslo odlišně označeného roku pod inverzně zapsané měsíce leden a únor. Pod další měsíce je třeba použít pole s hvězdičkou. To je daň za to, že k vložení přestupného dne dochází v průběhu roku.
 
 Otázkou také je, zda je možné použít kalendářní systém i pro jiné roky než ty, které jsou na stupnici. Možné to je, i když s určitými obtížemi způsobenými výjimkami gregoriánského kalendáře, které poměrně jednoduchý víceletý kalendář hodinek Orient neřeší.
 

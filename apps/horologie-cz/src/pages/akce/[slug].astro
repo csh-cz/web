@@ -122,11 +122,6 @@ const eventJsonLd = {
           Tato akce zatím čeká na fotografie. Pokud máš snímky z této akce,
           pošli nám je na <a href="mailto:info@orloj.eu">info@orloj.eu</a>.
         </p>
-        <p class="poznamka">
-          Pro správce: fotografie se přidávají do
-          <code>apps/horologie-cz/public/img/akce/{a.slug}/</code> a doplňují
-          do pole <code>fotky</code> v <code>src/data/akce.ts</code>.
-        </p>
       </section>
     )}
 
@@ -267,20 +262,6 @@ const eventJsonLd = {
   .placeholder-block p {
     color: var(--color-text);
     margin: 0 0 1rem;
-  }
-  .placeholder-block .poznamka {
-    font-size: 0.85rem;
-    color: var(--color-text-muted);
-    font-style: italic;
-  }
-  .placeholder-block code {
-    font-family: ui-monospace, monospace;
-    font-size: 0.8rem;
-    background: var(--color-bg-deep);
-    padding: 0.1em 0.4em;
-    border-radius: 2px;
-    border: 1px solid color-mix(in srgb, var(--color-brass) 18%, transparent);
-    color: var(--color-brass-bright);
   }
 
   .akce-nav {

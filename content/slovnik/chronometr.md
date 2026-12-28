@@ -73,6 +73,4 @@ V češtině 19. století Šumavský 1851 razil ražený purismus **„časoměr
 > „**Chronometrová certifikace** (od 1973 norma ISO 3159) vyžaduje, aby strojek splnil přísné požadavky na denní chyby chodu v pěti polohách a třech teplotách. **Moderní švýcarský chronometr (COSC) musí mít denní chybu -4 až +6 sekund**; staré lodní chronometry Earnshawova typu dosahovaly v ideálních podmínkách ±1 sekunda za den. Pro porovnání: běžné hodinky bez chronometrové certifikace mají chybu typicky ±20 až ±30 sekund denně."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. *Chronometr*, kritéria přesnosti).
 
-## Obrázky
-
-*(zatím chybí — návrh: schéma chronometrového kroku s pérovým detentem ze Sushického 1900, foto Harrisonova H4 z muzea Greenwich)*
+<!-- Obrázky: zatím chybí — návrh: schéma chronometrového kroku s pérovým detentem ze Sushického 1900, foto Harrisonova H4 z muzea Greenwich -->

@@ -72,6 +72,4 @@ desítkami exemplářů (různá období, různé typy).
 > „[1840] začal tam Lorenc Bob vyráběti stroje mosazné, zprvu jednodenní a později i osmidenní podle vzoru vídeňského."
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-## Obrázky
-
-*(zatím chybí — návrh: Lackschilduhr 1820 dial + Kuckucksuhr Ketterer styl + foto Hodinária švarcvaldská kolekce)*
+<!-- Obrázky: zatím chybí — návrh: Lackschilduhr 1820 dial + Kuckucksuhr Ketterer styl + foto Hodinária švarcvaldská kolekce -->

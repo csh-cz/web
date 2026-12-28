@@ -83,7 +83,7 @@ galerie:
     - src: "/img/historie_spolku/plus020.jpg"
       popisek: "Věžní stroj s kontrolním číselníkem"
 originalUrl: "https://hodinarium.eu/spolek.htm"
-lastModified: "2026-12-27"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:08.086Z"
 popis: "Historie a poslání Českého spolku horologického, který vznikl ze sdružení Virtuální muzeum hodin, s fotogalerií z činnosti."
@@ -145,7 +145,7 @@ Spolek se schází **jednou měsíčně, mimo letní prázdniny** (červenec a s
 - **2017 až 2025 Rozšiřování Hodinária v Děčíně jak v oblasti věžních strojů tak v oblasti elektrických a elektronických hodin včetně vlastních konstrukcí na bázi esp8266, ....**
 - **2025 VYNUCENÁ ZMĚNA NÁZVU WEBU. muzeumhodin.info zaniklo a je nahrazeno webem hodinarium.eu**
 
-**Za tu dobu bylo dosaženo mnoha úspěchů. Jmenujme jen například: formulování nových názorů na historii Pražského orloje, nové pohledy na jeho techniku, znovuobjevení rukopisu Erbena z roku 1866, jeho přepis a publikování na webu, vlastní stavba orlojů (Skála, Volf, Landa, Havlíček, ... ) , rozpoznání Steinichova Eclipsoskopu, sestavení jeho technického popisu a vytvoření jeho repliky a PC modelu... a jistě jsem na další důležité události zapomněl.....**
+**Za tu dobu bylo dosaženo mnoha úspěchů. Jmenujme jen například: formulování nových názorů na historii Pražského orloje, nové pohledy na jeho techniku, znovuobjevení rukopisu Erbena z roku 1866, jeho přepis a publikování na webu, vlastní stavba orlojů (Skála, Volf, Landa, Havlíček, …), rozpoznání Steinichova Eclipsoskopu, sestavení jeho technického popisu a vytvoření jeho repliky a PC modelu... a jistě jsem na další důležité události zapomněl.....**
 
 **![Prototyp nového služebního vozidla shluku. (Bohužel předčasně objeveno serverem www.plesk.zde.cz)](/img/ujete/vozidlo4.jpg)**
 

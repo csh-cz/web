@@ -55,6 +55,4 @@ Dnes velmi vzácné. V moderní češtině: **vykloubit se**, **uvolnit se**, **
 
 [volovo](/slovnik/volovo), [vyhloditi](/slovnik/vyhloditi)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

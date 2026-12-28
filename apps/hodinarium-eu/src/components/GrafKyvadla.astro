@@ -37,7 +37,7 @@ const cislo = (n: number) => n.toFixed(1).replace('.', ',');
     <path class="krivka" d={start.d} />
     <circle class="minimum" cx={start.min.x} cy={start.min.y} r="5" />
   </svg>
-  <figcaption role="status" data-popis>{start.popis}</figcaption>
+  <figcaption aria-live="polite" data-popis>{start.popis}</figcaption>
 </figure>
 
 <style>

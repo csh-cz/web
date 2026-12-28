@@ -18,7 +18,7 @@ varianty:
     note: 'Špatný 1882: „Verlöthen spájiti, zapájiti".'
 prekladyDe:
   - term: Löthen
-    zdroj: 'Špatný 1882 (W6VEJ854): „Löthen spájeti."'
+    zdroj: 'Špatný 1882: „Löthen spájeti."'
   - term: Hartlöthen
     note: 'DE — tvrdé pájení (stříbrná nebo mosazná pajka, T ≈ 600–900 °C). Špatný: „Hartlöthen spájeti na tvrdo".'
   - term: Weichlöthen

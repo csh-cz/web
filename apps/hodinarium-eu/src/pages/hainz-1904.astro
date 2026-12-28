@@ -146,35 +146,35 @@ const mistaCZ = [...new Set(hainz1904.filter((z) => z.zeme === 'CZ').map((z) => 
     <div class="hainz-stat-grid">
       <div>
         <h3 class="lokace-list-h">Podle typu objektu</h3>
-        <ul class="hainz-stat-list" role="group" aria-label="Podle typu objektu">
+        <div class="hainz-stat-list" role="group" aria-label="Podle typu objektu">
           {katStat.map((k) => (
-            <li class="hainz-stat-row" role="button" tabindex="0" data-dim="typ" data-val={k.k}>
+            <div class="hainz-stat-row" role="button" tabindex="0" data-dim="typ" data-val={k.k}>
               <span class="hainz-filtr-tecka" style={`--pin-barva: ${k.barva}`} aria-hidden="true"></span>
               {k.label}
               <strong>{k.n}</strong>
-            </li>
+            </div>
           ))}
-        </ul>
+        </div>
       </div>
       <div>
         <h3 class="lokace-list-h">Podle dnešních zemí (počet hodin)</h3>
-        <ul class="hainz-stat-list" role="group" aria-label="Podle dnešních zemí (počet hodin)">
+        <div class="hainz-stat-list" role="group" aria-label="Podle dnešních zemí (počet hodin)">
           {zemeStat.map(([cc, n]) => (
-            <li class="hainz-stat-row" role="button" tabindex="0" data-dim="zeme" data-val={cc}>
+            <div class="hainz-stat-row" role="button" tabindex="0" data-dim="zeme" data-val={cc}>
               {ZEME_NAZVY[cc] || cc} <strong>{n}</strong>
-            </li>
+            </div>
           ))}
-        </ul>
+        </div>
       </div>
       <div>
         <h3 class="lokace-list-h">Podle korunních zemí (stav 1904)</h3>
-        <ul class="hainz-stat-list" role="group" aria-label="Podle korunních zemí (stav 1904)">
+        <div class="hainz-stat-list" role="group" aria-label="Podle korunních zemí (stav 1904)">
           {zeme1904Stat.map(([zeme, n]) => (
-            <li class="hainz-stat-row" role="button" tabindex="0" data-dim="zeme1904" data-val={zeme}>
+            <div class="hainz-stat-row" role="button" tabindex="0" data-dim="zeme1904" data-val={zeme}>
               {zeme} <strong>{n}</strong>
-            </li>
+            </div>
           ))}
-        </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -842,12 +842,12 @@ const mistaCZ = [...new Set(hainz1904.filter((z) => z.zeme === 'CZ').map((z) => 
     gap: 0.3rem;
     color: var(--color-text-soft);
   }
-  .hainz-stat-list li {
+  .hainz-stat-list .hainz-stat-row {
     display: flex;
     align-items: baseline;
     gap: 0.45rem;
   }
-  .hainz-stat-list li strong {
+  .hainz-stat-list .hainz-stat-row strong {
     margin-left: auto;
     color: var(--color-brass-bright);
     font-variant-numeric: tabular-nums;

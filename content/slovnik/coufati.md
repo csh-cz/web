@@ -54,6 +54,4 @@ Germanismus typický pro hodinářské lexikum. V moderní češtině *couvat* z
 
 [majlit](/slovnik/majlit), [bludit](/slovnik/bludit)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

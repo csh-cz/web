@@ -45,7 +45,7 @@ jména výrobce + města + (volitelně) roku umožňuje přesnou identifikaci
  (proto **safírové průhledy** v dnu pouzdra — aby tu signaturu
  bylo vidět).
 
-**Datovací úroveň signatury:** často **přesnější** než frontmatter
+**Datovací úroveň signatury:** často **přesnější** než údaj
 „datace" v evidenční kartě, protože reflektuje konkrétní rok výroby
 (ne odhad „přelom století"). Při restaurování či inventarizaci se
 dodá: **přesný přepis** signatury (s majuskulemi, interpunkcí,
@@ -71,6 +71,4 @@ databází (např. Sotheby's archív, *Patek Philippe Provenance*).
 > „Nejstarší nalezené Prokešovy hodiny s tímto krokem pochází ze zámku Býchory, signatura nese datum 1868 a v současné době se nachází v děčínském Hodináriu."
 > — KNESPL, David. *Robertův krok – oprava chybného označení hodinového kroku.* Zpravodaj SPSH 38/2023.
 
-## Obrázky
-
-*(zatím chybí — návrh: foto reliéfní signatury Thondel 1919 + číselníková signatura Patek + můstková signatura Lange L901)*
+<!-- Obrázky: zatím chybí — návrh: foto reliéfní signatury Thondel 1919 + číselníková signatura Patek + můstková signatura Lange L901 -->

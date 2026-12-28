@@ -12,7 +12,7 @@ varianty:
     note: 'Synonymum — méně technický registr.'
 prekladyDe:
   - term: Verglasen
-    zdroj: 'Špatný 1882 (W6VEJ854): „Verglasen zasklili; Verglast zasklený."'
+    zdroj: 'Špatný 1882: „Verglasen zasklili; Verglast zasklený."'
   - term: Verglasung
     genus: f
     zdroj: 'Špatný 1882: „Verglasung f. zasklení; Verglasung des Uhrkastens zasklení skříně na hodiny."'

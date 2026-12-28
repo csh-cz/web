@@ -60,6 +60,4 @@ Tedy isochronismus setrvačky **závisí především na geometrii vlásku**. Te
 > „V roce 1860 uveřejnil francouzský inženýr Eduard Phillips svoje znamenitá studia o vláskové křivce, kterou možno docíliti isochronismu malých i velkých kyvů setrvačky."
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-## Obrázky
-
-*(zatím chybí — návrh: graf doby kyvu vs. amplituda pro kyvadlo, schéma cykloidních vodítek)*
+<!-- Obrázky: zatím chybí — návrh: graf doby kyvu vs. amplituda pro kyvadlo, schéma cykloidních vodítek -->

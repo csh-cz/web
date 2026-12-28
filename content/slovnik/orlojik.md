@@ -24,6 +24,4 @@ V moderním lexiku: **stolní astronomické hodiny** nebo **přenosný astronomi
 
 [orlojnik](/slovnik/orlojnik)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

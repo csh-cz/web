@@ -4,7 +4,7 @@ author: "Petr Král"
 slug: "vodni"
 category: "zajimavosti"
 originalUrl: "https://hodinarium.eu/vodni.htm"
-lastModified: "2026-12-27"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:52.721Z"
 tags:
@@ -25,7 +25,7 @@ Jednoduchost principu vodních hodin na jedné straně a síla tekoucí vody na 
 
 I dnes se můžeme setkat s novými vodními hodinami. Nemají však za úkol primárně měřit čas. Těžko by také dosáhly běžně požadované přesnost. Jsou to spíše sochařsky ztvárněné artefakty. Ozvláštňují některé exteriéry i interiéry. Okouzlují nás tekoucí vodou a oživují tak představu plynoucího času.
 
-Na této a dalších stránkách uvidíte několik ukázek nádherných děl sochařů či architektů i bláznivých nápadů stavitelů vodních hodin. Na stránce jsou například fotografie hodin z dílny sochaře Elmsteinera z Rakouska.Dále si pak můžete prohlédnout:
+Na této a dalších stránkách uvidíte několik ukázek nádherných děl sochařů či architektů i bláznivých nápadů stavitelů vodních hodin. Na stránce jsou například fotografie hodin z dílny sochaře Elmsteinera z Rakouska. Dále si pak můžete prohlédnout:
 
 - **[Velmi zajímavé "vodní hodiny" ve foyer kongresové haly hotelu Holiday Inn Brno.](/virtualni-muzeum/vlachynsky)** Hodiny vyrobilo pasířství Matys v roce 2001 podle návrhu **ing. arch. Vlachynského a ing. arch. Foretníka** **\- [Atelier 90](http://www.atelier90.cz/)**.
 - **[Hodiny protékajícího času - Bernard Gitton](/virtualni-muzeum/vodni-b-gitton)**

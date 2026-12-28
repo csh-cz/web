@@ -51,6 +51,4 @@ Veškerý dnešní mechanismus hodin (analogový i digitální) je pouze **simul
 > „Convenvečer a noc rozděliti ještě na menší časové díly a tu použito bylo nejdříve délky stínu slunečního. Za tím účelem stavěny byly ve starověku na veřejných místech štíhlé, přes 20 metrů vysoké jehlany, zvané gnomony, jako první pomůcky k určování času."
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, úvod k historii.
 
-## Obrázky
-
-*(zatím chybí — návrh: foto stěnných slunečních hodin, schéma konstrukce horizontálních hodin)*
+<!-- Obrázky: zatím chybí — návrh: foto stěnných slunečních hodin, schéma konstrukce horizontálních hodin -->

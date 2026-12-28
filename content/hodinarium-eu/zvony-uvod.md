@@ -8,7 +8,7 @@ tags:
   - sobeslav
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: https://hodinarium.eu/zvony_uvod.htm
-lastModified: Sun, 23 Apr 2017 16:06:00 GMT
+lastModified: "2026-12-28"
 sourceCharset: windows-1250
 scrapedAt: 2026-04-27T17:36:38.565Z
 ---
@@ -31,7 +31,7 @@ Díky zapůjčování dalších exponátů zvonařské techniky se daří expozi
 
 ![kozipatro - zvonařská expozice](/img/vez/zvony/f/kozipatro.jpg)
 
-V další části se představuje zvonařská technologie. Přesto, že v roce 2011 je část práce zvonařské dílny vystavena v Knihkupectví U sv. Víta v Soběslavi (Výstava "I zvony mají duši"), zůstává dost exponátů i ve věži a to i přesto , že Věžní muzejíčko bylo přestěováno do Hodinária v Děčíně.  Jedná se zejména o licí formy v různém stádiu vzniku. Expozice je doplněna počítačovou prezentací fotografií z vlastního odlévání zvonů.
+V další části se představuje zvonařská technologie. Přesto, že v roce 2011 je část práce zvonařské dílny vystavena v Knihkupectví U sv. Víta v Soběslavi (Výstava "I zvony mají duši"), zůstává dost exponátů i ve věži a to i přesto, že Věžní muzejíčko bylo přestěováno do Hodinária v Děčíně.  Jedná se zejména o licí formy v různém stádiu vzniku. Expozice je doplněna počítačovou prezentací fotografií z vlastního odlévání zvonů.
 
 Soubor fotografií zvonů od pana Stanislava Marušáka je nyní také vystaven v Hodináriu
 

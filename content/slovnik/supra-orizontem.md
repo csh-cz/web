@@ -28,6 +28,4 @@ Lat. *supra* (nad) / *sub* (pod) + *horizon* (obzor). V moderní češtině: **n
 
 [declinatio-solis](/slovnik/declinatio-solis), [spacium-orloje](/slovnik/spacium-orloje)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

@@ -31,6 +31,4 @@ Toto cs heslo cílí na **český / orlojový** úzus (Táborský 1570 — *poč
 
 [italské hodiny](/slovnik/italske-hodiny) (it. perspektiva — Arnaldi, Ungerer; 6h varianta) · [hodiny-polouorlojni](/slovnik/hodiny-polouorlojni) · [hodiny-planetni](/slovnik/hodiny-planetni)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

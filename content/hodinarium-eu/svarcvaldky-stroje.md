@@ -7,14 +7,14 @@ tags:
   - mechanicke
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/svarcvaldky_stroje.htm"
-lastModified: "2026-12-27"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:49.846Z"
 tldr: 'Vývoj černoleských mechanismů od celodřevěného soukolí přes polodřevěné po mosazné, s typickými konstrukčními variantami pohonu, ozubení a uspořádání jicí a bicí části rámu.'
 ---
 ## Doba dřevěná, polodřevěná, mosazná a trochu i železná
 
-Švarcvaldek se vyrobilo neuvěřitelně mnoho,odhaduje se, že více než milión kusů. Typické bylo použití nejdostupnějšího materiálu - dřeva. Přestože se jednalo mnohdy o lidovou výrobu v malých dílnách, základní součásti se od 18. století vyráběly průmyslově. Tím si lze vysvětlit rozmanitost schrán na jedné straně a určitou neměnnost používaných strojů na straně druhé. A právě strojům se chceme v této kapitole věnovat.
+Švarcvaldek se vyrobilo neuvěřitelně mnoho, odhaduje se, že více než milión kusů. Typické bylo použití nejdostupnějšího materiálu - dřeva. Přestože se jednalo mnohdy o lidovou výrobu v malých dílnách, základní součásti se od 18. století vyráběly průmyslově. Tím si lze vysvětlit rozmanitost schrán na jedné straně a určitou neměnnost používaných strojů na straně druhé. A právě strojům se chceme v této kapitole věnovat.
 
 Od nejstarších dob do nedaleké minulosti měly švarcvaldky dřevěný rám stroje. Teprve současná výroba kukaček přešla na rám kovový. Pro sběratele má dřevěný rám dvě hlavní nevýhody. Bývá napaden parazity. Restaurování proto vyžaduje použití technologií používaných spíše pro opravy nábytku. Druhou nevýhodou je to, že rám špatně snáší suché prostředí "panelákových" bytů. Dochází k rozesýchání dřeva, ke zkřížení konstrukce a tím k obtížím chodu.
 
@@ -37,22 +37,18 @@ Celodřevěné, trochu nepřesně datované, hodiny jsou [**zde**](/konstrukce/s
 Polodřevěné hodiny (možná kolem roku 1825), stroje uspořádány za sebou.
 Bicí palička udeří zdola na rozdíl od druhého stroje, kde dopadá shora.
 
-<<<<<<<<
 
 ![polodřevěné švarcvaldky se stroji uspořádanými vedle sebe, doplněné kukačkou (ze které zde téměř nic není vidět)](/img/svarcvald/sw_d2.jpg)
 
 Polodřevěné hodiny, stroje uspořádány vedle sebe.
 Tento stroj je doplněn kukačkou, ze které zde ovšem téměř nic není vidět.
-\>>>>>>>>
 
 ![polodřevěný švarcvaldský stroj v dřevěném rámu, pohled ze strany](/img/svarcvald/sw_d3.jpg)
 
 Rám s výškou 135 mm
 Jiná délka kyvadla znamená jiné převodové poměry ozubených kol.
 Přesto stroj vypadá velmi podobně.
-\>>>>>>>>
 
-<<<<<<<<
 
 Asi dnes nejběžnější **"škoťáky**, neboli **šotské hodiny".** Stroje uspořádány vedle sebe.
 Výška 92 mm. (měřena mezi základnami)
@@ -72,19 +68,16 @@ Na obrázku vpravo viditelný jen horní distanční sloupek, ostatní chybí. P
 
 Více fotografií tohoto typu hodin po restaurování si můžete prohlédnout [**zde**](/konstrukce/svarcvaldky-stroje2)
 
-\>>>>>>>>
 
 ![pérové švarcvaldky s „normálním" uspořádáním strojů — bicí palička dopadá shora (možná Kienzle, 30. léta 20. století)](/img/svarcvald/s-lak2det7.jpg)
 
 Pérové švarcvaldky s "normálním" uspořádáním strojů.
 Bicí palička však dopadá shora.
-Možná KIENZLE, 30. léta 20. století ?
-<<<<<<<<
+Možná KIENZLE, 30. léta 20. století?
 
 ![vzácné pérové švarcvaldky se stroji stranově obrácenými — při pohledu od číselníku jicí stroj vpravo, bicí vlevo](/img/svarcvald/sw_d6.jpg)
 
 Poměrně vzácné **pérové švarcvaldky se stroji stranově obrácenými.** Při pohledu od číselníku je jicí stroj vpravo, bicí vlevo.
-\>>>>>>>>
 
 Pérové stroje nejsou příliš časté. O to víc překvapí drobné variace v provedení. První padne do oka například potřeba různých natahovacích klíčků. Některé natahovací trny jsou 3 mm, jiné 4,5 mm. Všimněte si, že jicí stroj je uložen na pravé straně a má jedno vložené kolo navíc. Prohození strojů není příliš používané. U jiných pérových strojů je uspořádání, řekněme klasické. Pozoruhodné je i to, že osa pérovníku musela být zúžena, aby se vložené kolo vešlo.
 

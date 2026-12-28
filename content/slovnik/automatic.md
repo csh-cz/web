@@ -83,6 +83,4 @@ přidaný odpor.
 > „mechanické hodinky se samonátahem | kalibr ETA 2671"
 > — BÖHM, Ondřej a KNESPL, David. *Eterna. Návrat manufaktury.* HodinyKlenoty 2015, popis 1948 Legacy.
 
-## Obrázky
-
-*(zatím chybí — návrh: srovnání full-rotor × mikro-rotor × periferní rotor; foto Eterna 5-ball-bearing rotor)*
+<!-- Obrázky: zatím chybí — návrh: srovnání full-rotor × mikro-rotor × periferní rotor; foto Eterna 5-ball-bearing rotor -->

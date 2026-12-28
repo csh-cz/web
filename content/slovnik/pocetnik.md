@@ -60,6 +60,4 @@ Sladkovský přidává: **početník čtvrťový** má jen 6–7 zubů (bije nej
 > „**Početníkový bicí stroj je dokonalejší a používá se u všech kvalitních hodin a hodinek s repetičním ústrojím.** Synchronizace početníku s hodinovou ručkou (prostřednictvím stupnice na hodinovém kole) zajišťuje, že odbití vždy odpovídá skutečné poloze ručky — i po předchozí poruše nebo přestavení ručky."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. 5 *Bicí stroj*, vlastnosti početníkového systému).
 
-## Obrázky
-
-*(zatím chybí — návrh: schéma početníku se stupnicí, foto z věžních hodin)*
+<!-- Obrázky: zatím chybí — návrh: schéma početníku se stupnicí, foto z věžních hodin -->

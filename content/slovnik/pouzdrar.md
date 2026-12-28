@@ -64,6 +64,4 @@ Sladkovský 1947 dokumentuje **švýcarský přechod ke specializaci**:
 > „V La Chaux-des-Fonds vyvinula se hlavně speciální výroba hodinkových pouzder, která zásobí celou řadu švýcarských továren potřebnými pouzdry v každém provedení."
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-## Obrázky
-
-*(zatím chybí — návrh: foto smaltovaného pouzdra 18. století z UPM Praha; současné case workshop)*
+<!-- Obrázky: zatím chybí — návrh: foto smaltovaného pouzdra 18. století z UPM Praha; současné case workshop -->

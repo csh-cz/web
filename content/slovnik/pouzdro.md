@@ -67,6 +67,4 @@ Sladkovský 1947 dokumentuje **chronologii materiálů**:
 > „Po počátečním hledání se preferovaným materiálem stal právě titan. Nejdříve to firma zkoušela se zlatem, platinou a stříbrem, nakonec však převážila funkce nad exkluzivitou."
 > — KNESPL, David. *Ochs und Junior. Důsledná jednoduchost.* HodinyKlenoty 2014.
 
-## Obrázky
-
-*(zatím chybí — návrh: rozkreslené pouzdro s popsanými částmi (carrure, fond, lunette, lugs); foto historicky smaltovaného pouzdra)*
+<!-- Obrázky: zatím chybí — návrh: rozkreslené pouzdro s popsanými částmi (carrure, fond, lunette, lugs); foto historicky smaltovaného pouzdra -->

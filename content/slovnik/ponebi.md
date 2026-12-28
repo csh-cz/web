@@ -26,6 +26,4 @@ V moderní češtině: **patro** nebo **podlaží**. Slovo *ponebí* je archaick
 
 [rynk](/slovnik/rynk)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

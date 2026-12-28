@@ -18,7 +18,7 @@ tldr: 'Bibliografický rozcestník k tématu měření času, hodin a hodinářs
 ## O čase obecně
 
 - Bláhová, Marie - **Historická chronologie** - Libri, Praha 2001
-- Klíma,Vladimír - **Kalendář mění tvář** (Vnímání času v proměnách staletí) - Votobia, Olomouc 1998
+- Klíma, Vladimír - **Kalendář mění tvář** (Vnímání času v proměnách staletí) - Votobia, Olomouc 1998
 - Kotulová, Eva - **Kalendář aneb kniha o věčnosti a času** - Svoboda, Praha 1978
 - Nordmann, Charles - **Náš pán a velitel čas** - Šolc a Šimáček, Praha 1926
 - Pleskotová, Petra - **Tajemný rozměr čas** - O hodinách, hodinkách a měření času vůbec - Albatros 1979

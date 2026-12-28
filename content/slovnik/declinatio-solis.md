@@ -28,6 +28,4 @@ Lat. *declinare* = odklánět se. V moderní češtině: **deklinace** (zachová
 
 [solsticium](/slovnik/solsticium), [supra-orizontem](/slovnik/supra-orizontem)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

@@ -25,6 +25,4 @@ Etymologicky *umění* = od *uměti* (= dovedně provádět). Středověký rozd
 
 [cech-hodinarsky](/slovnik/cech-hodinarsky), [orlojnik](/slovnik/orlojnik)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

@@ -74,6 +74,4 @@ Tj. Táborský zavádí svůj nový technický termín **„herštuk"** (z DE *H
 
 [puška (orlojní)](/slovnik/puska-orloje) (Táborského tradiční synonymum) · [kstudle](/slovnik/kstudle) (drobné ložisko) · [kalení](/slovnik/kaleni) (technologie kalení v hertu)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

@@ -16,7 +16,7 @@ varianty:
     note: 'Po kalení musí typicky následovat [popouštění](/slovnik/popousteni), které sníží křehkost na úkor maximální tvrdosti.'
 prekladyDe:
   - term: Härten
-    zdroj: 'Špatný 1882: „Härten kaliti; das H. kalení" (W6VEJ854).'
+    zdroj: 'Špatný 1882: „Härten kaliti; das H. kalení".'
   - term: Härtung
     genus: f
     zdroj: 'Špatný 1882: „Härtung f. kalení" — substantivum.'

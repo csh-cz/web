@@ -83,6 +83,4 @@ ale **základní astronomický koncept** ekvivalentu nultého poledníku:
 > Standardní novodobý popis: „Mechanické hodinky se samonátahem | kalibr X | hodiny, minuty, vteřinovka, GMT, datum"
 > — KNESPL, David. *HodinyKlenoty* časopisové reviews 2014–2015.
 
-## Obrázky
-
-*(zatím chybí — návrh: srovnání caller × traveler × world-timer schéma; foto Rolex GMT-Master „Pepsi")*
+<!-- Obrázky: zatím chybí — návrh: srovnání caller × traveler × world-timer schéma; foto Rolex GMT-Master „Pepsi" -->

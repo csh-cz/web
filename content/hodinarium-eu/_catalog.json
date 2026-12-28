@@ -301,9 +301,9 @@
     "thumbnail": null,
     "excerpt": "V hodinářském slovníku je „Big Ben\" jedním z nejčastěji nesprávně používaných termínů. Big Ben není věž, ani hodinový stroj — je to velký zvon (∅ 2,7 m, hmotnost 13,76 t), na který se vykazuje hodinové bití. Vlastní h…",
     "year": 1834,
-    "lastModified": "2026-12-26T00:00:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
-    "wordCount": 1829,
+    "wordCount": 1812,
     "tags": [
       "vezni",
       "westminster",
@@ -718,9 +718,9 @@
     "thumbnail": "/img/vodni/reichental_1.jpg",
     "excerpt": "Vodní hodiny se objevily na scéně již v počátcích měření času v Egyptě a na Dálném východě. K velké dokonalosti je pak dovedli Řekové. Vodní hodiny poskytly možnost určení času i době či místě, kde Slunce nesvítí a ne…",
     "year": null,
-    "lastModified": "2026-12-27T00:00:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 1,
-    "wordCount": 488,
+    "wordCount": 489,
     "tags": [
       "vodni"
     ]
@@ -1061,7 +1061,7 @@
   },
   {
     "slug": "svarcvaldky-17stol",
-    "title": "Doba dřevěná - švarcvaldky v 17. století ??",
+    "title": "Doba dřevěná - švarcvaldky v 17. století?",
     "category": "konstrukce",
     "thumbnail": "/img/svarcvald/17stol5.jpg",
     "excerpt": "Asi nejstarší švarcvaldky, co se objevily v poslední době na portálu www.allegro.pl, jsou tyto nádherné \"klášterní\" hodiny údajně z roku cca 1650. I když se jedná pouze o neúplné hodiny, dražba začínala na ceně 10 000…",
@@ -1367,9 +1367,9 @@
     "thumbnail": null,
     "excerpt": "Smyslem projektu Hodinária Děčín bylo vybudovat expozici elektromechanických hodin (exponáty doplněné informačními panely), která ukazuje hlavní etapy použití elektřiny ke zlepšení přesnosti měření času. V instalaci j…",
     "year": null,
-    "lastModified": null,
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
-    "wordCount": 912,
+    "wordCount": 904,
     "tags": [
       "elektricke",
       "popularizace"
@@ -1477,7 +1477,7 @@
     "year": null,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 11,
-    "wordCount": 2183,
+    "wordCount": 2185,
     "tags": [
       "vezni",
       "evropa",
@@ -1658,9 +1658,9 @@
     "thumbnail": "/img/decin/IBM/stroj.jpg",
     "excerpt": "Elektronika je stále výkonnější a levnější. I elektronické hodiny jsou stále přesnější, případně synchronizované dle DCF 77, GPS, sítě mobilních operátorů nebo z Internetu. Pomalu ztrácí význam řešit sítě jednotného č…",
     "year": null,
-    "lastModified": "2026-12-27T00:00:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 5,
-    "wordCount": 1001,
+    "wordCount": 1002,
     "tags": [
       "jednotny-cas",
       "ntp-rizeno",
@@ -2368,9 +2368,9 @@
     "thumbnail": "/img/elektrika/elchron1.jpg",
     "excerpt": "Druhou skupinou mechanických elektrifikovaných hodin jsou hodiny s impulzem dodávaným do oscilátoru. Může se jednat o kyvadlové hodiny, například hodiny ATO nebo hodiny Bulle. Elektromagnetický popud může být dodáván …",
     "year": 1925,
-    "lastModified": "2026-12-26T00:00:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 3,
-    "wordCount": 448,
+    "wordCount": 447,
     "tags": [
       "elektricke"
     ]
@@ -2677,7 +2677,7 @@
     "year": null,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 7,
-    "wordCount": 1663,
+    "wordCount": 1664,
     "tags": [
       "jednotny-cas",
       "ntp-rizeno",
@@ -2755,7 +2755,7 @@
     "year": null,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 7,
-    "wordCount": 3390,
+    "wordCount": 3391,
     "tags": [
       "synchronni",
       "jednotny-cas",
@@ -2817,12 +2817,12 @@
   },
   {
     "slug": "kardasova-recice",
-    "title": "Jsou v Kardašově Řečici hodiny mistra Hanuše ??",
+    "title": "Jsou v Kardašově Řečici hodiny mistra Hanuše?",
     "category": "virtualni-muzeum",
     "thumbnail": "/img/vez/KR_stroj.jpg",
     "excerpt": "V letech roce 1493-4 udělal pro město Jindřichův Hradec hodiny Jan Růže - mistr Hanuš, se kterým se dlouho spojoval vznik Staroměstského orloje. Stará radnice v Jindřichově Hradci se poprvé připomíná r. 1493, kdy na n…",
     "year": 1493,
-    "lastModified": "2019-07-23T14:50:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 7,
     "wordCount": 972,
     "tags": [
@@ -2840,9 +2840,9 @@
     "thumbnail": null,
     "excerpt": "V roce 1891 se v Praze konala Zemská jubilejní výstava království Českého — největší cs průmyslová přehlídka 19. století, sto let po jubilejní výstavě 1791. Hodinářskou sekci v pravém křídle paláce průmyslového popsal…",
     "year": 1400,
-    "lastModified": "2026-05-18T02:00:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
-    "wordCount": 1227,
+    "wordCount": 1221,
     "tags": [
       "vezni",
       "kapesni",
@@ -2955,9 +2955,9 @@
     "thumbnail": "/img/elektrika/Kappa/Kappa1.jpg",
     "excerpt": "Kappa Orologi Industriali (případně Kappa Time Systems) byla italská firma specializovaná na výrobu přesných hodinových systémů jednotného času, zejména určených pro námořní a průmyslové použití. Po mnoho let byla zná…",
     "year": null,
-    "lastModified": "2026-12-27T00:00:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 4,
-    "wordCount": 935,
+    "wordCount": 937,
     "tags": [
       "synchronni",
       "jednotny-cas",
@@ -3342,7 +3342,7 @@
     "thumbnail": "/img/papiraky/sklober.jpg",
     "excerpt": "Do lahví se stavěly miniaturní lodě. Na webu digitron.cz jsou k vidění reklamní hodiny vestavěné do láhve. Nejde o láhve ledajaké. Z korespondence s autory a současně výrobci vím, že přípravné činnosti před výrobou js…",
     "year": null,
-    "lastModified": "2017-04-26T14:02:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 3,
     "wordCount": 80,
     "tags": [
@@ -3492,9 +3492,9 @@
     "thumbnail": "/img/zajimavosti/litinove-vezni-hodiny/fig1-krivoklat-bozek.jpg",
     "excerpt": "V první třetině 19. století vzniklo v českých zemích něco mimořádného i z evropského pohledu — sériová výroba kompletně litinových věžních hodin. Místo konvenční konstrukce z kovaného železa a bronzu se z litiny odlév…",
     "year": 1648,
-    "lastModified": "2026-12-27T00:00:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 1,
-    "wordCount": 1381,
+    "wordCount": 1343,
     "tags": [
       "vezni",
       "mechanicke",
@@ -4683,9 +4683,9 @@
     "thumbnail": "/img/pichacky/fronta2.jpg",
     "excerpt": "Ještě nedávno většina zaměstnanců začínala svou pracovní směnu \"odpíchnutím\" příchodu. Na snímku fronty zaměstnanců před píchačkami IBM v USA. Elektronické kontrolní hodiny či různé čipy se používají dodnes. Obvykle m…",
     "year": 1888,
-    "lastModified": "2026-12-26T00:00:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 9,
-    "wordCount": 1325,
+    "wordCount": 1324,
     "tags": [
       "mechanicke",
       "pichacky"
@@ -5446,7 +5446,7 @@
     "year": null,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 1,
-    "wordCount": 668
+    "wordCount": 669
   },
   {
     "slug": "podebrady2",
@@ -5488,9 +5488,9 @@
     "thumbnail": "/img/pragotron/C%2030.jpg",
     "excerpt": "Popis některých historických podružných hodin firmy PRAGOTRON od jednoho ze sběratelských nadšenců. Následující část sepsal pan Michal Klíč . Dokazuje tak, že i podružné hodiny se dají sbírat.",
     "year": 1988,
-    "lastModified": "2026-12-27T00:00:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 6,
-    "wordCount": 1554
+    "wordCount": 1563
   },
   {
     "slug": "prazsky-orloj-ciferniky-2018",
@@ -5517,7 +5517,7 @@
     "year": 1410,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
-    "wordCount": 1419,
+    "wordCount": 1415,
     "tags": [
       "prazsky-orloj",
       "restaurovane",
@@ -5962,11 +5962,11 @@
     "title": "Síťovky",
     "category": "konstrukce",
     "thumbnail": "/img/elektrika/metamec/metamec_001.jpg",
-    "excerpt": "Elektrické hodiny se synchronním motorem a hodiny odvozované od frekvence sítě.Hodiny které jdou, ale netikají. Oni vlastně nejdou, protože tikání je zvuk, který doprovází funkci kroku. Bez kroku nelze jít. Jednotka č…",
+    "excerpt": "Elektrické hodiny se synchronním motorem a hodiny odvozované od frekvence sítě. Hodiny které jdou, ale netikají. Oni vlastně nejdou, protože tikání je zvuk, který doprovází funkci kroku. Bez kroku nelze jít. Jednotka …",
     "year": null,
-    "lastModified": "2017-04-26T20:53:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 9,
-    "wordCount": 625,
+    "wordCount": 627,
     "tags": [
       "sitovky"
     ]
@@ -6339,7 +6339,7 @@
     "year": 1818,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
-    "wordCount": 1861,
+    "wordCount": 1851,
     "tags": [
       "vezni",
       "krok-benoit-robert",
@@ -6958,9 +6958,9 @@
     "thumbnail": "/img/svarcvald/vraky.jpg",
     "excerpt": "Švarcvaldky - Schwarzwald Uhren - Hodiny z Černého lesa - Black Forest Clock - Polodřeváky - Selské hodiny - Selky - Německé hodiny - Šotské hodiny - Škoťáky - Sorg - Jockele - Lidové hodiny - Kukačky. . . . .",
     "year": 1790,
-    "lastModified": "2017-04-26T13:42:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 1,
-    "wordCount": 461,
+    "wordCount": 462,
     "tags": [
       "mechanicke"
     ]
@@ -6970,11 +6970,11 @@
     "title": "Švarcvaldky - stroje v 19. a 20 století",
     "category": "konstrukce",
     "thumbnail": "/img/svarcvald/technologie.jpg",
-    "excerpt": "Švarcvaldek se vyrobilo neuvěřitelně mnoho,odhaduje se, že více než milión kusů. Typické bylo použití nejdostupnějšího materiálu - dřeva. Přestože se jednalo mnohdy o lidovou výrobu v malých dílnách, základní součásti…",
+    "excerpt": "Švarcvaldek se vyrobilo neuvěřitelně mnoho, odhaduje se, že více než milión kusů. Typické bylo použití nejdostupnějšího materiálu - dřeva. Přestože se jednalo mnohdy o lidovou výrobu v malých dílnách, základní součást…",
     "year": null,
-    "lastModified": "2026-12-27T00:00:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 14,
-    "wordCount": 989,
+    "wordCount": 982,
     "tags": [
       "mechanicke"
     ]
@@ -7020,7 +7020,7 @@
     "year": 1570,
     "lastModified": null,
     "imageCount": 4,
-    "wordCount": 4420,
+    "wordCount": 4394,
     "tags": [
       "praha",
       "prazsky-orloj",
@@ -7115,9 +7115,9 @@
     "thumbnail": "/img/decin/Patek/f/foto_0001.jpg",
     "excerpt": "Torzo starého hodinového stroje v nálezovém stavu dokládá, jak vypadá stroj před restaurováním. Není to však nějaký anonymní vrak. Je to stroj, který má svůj původ a svou historii. Původně byl umístěn na věži zámku v …",
     "year": 1694,
-    "lastModified": "2017-04-26T13:50:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 4,
-    "wordCount": 267,
+    "wordCount": 266,
     "tags": [
       "vezni",
       "nalezovy",
@@ -7260,7 +7260,7 @@
     "year": 1591,
     "lastModified": null,
     "imageCount": 6,
-    "wordCount": 2824,
+    "wordCount": 2827,
     "tags": [
       "vezni",
       "mechanicke",
@@ -8056,9 +8056,9 @@
     "thumbnail": "/img/Orient/orientceu07005wx_dial.jpg",
     "excerpt": "Orient Watch Co., Ltd., japonský výrobce hodinek, vyrábí víceleté kalendářní hodinky již mnoho let. Dávají vám okamžité odpovědi na otázky například „jaký je datum příštího pátku?”. Kalendář je založen na dávno známém…",
     "year": null,
-    "lastModified": "2021-02-24T13:07:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 2,
-    "wordCount": 787,
+    "wordCount": 788,
     "tags": [
       "naramkove",
       "mechanicke",
@@ -8236,14 +8236,14 @@
   },
   {
     "slug": "gobelin",
-    "title": "Vyšívané květinové hodiny - hodiny jedna báseň ??",
+    "title": "Vyšívané květinové hodiny - hodiny jedna báseň?",
     "category": "virtualni-muzeum",
     "thumbnail": "/img/ujete/gobelin.jpg",
-    "excerpt": "Trpaslík a jeho rýč- prý že je to leda kýč, jak ale odpovědět na otázku - co jsou hodiny vyšívané na zakázku ?",
+    "excerpt": "Trpaslík a jeho rýč- prý že je to leda kýč, jak ale odpovědět na otázku - co jsou hodiny vyšívané na zakázku?",
     "year": null,
-    "lastModified": "2026-12-27T00:00:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 7,
-    "wordCount": 29,
+    "wordCount": 27,
     "tags": [
       "vysivane",
       "kuriozita"
@@ -8479,9 +8479,9 @@
     "thumbnail": "/img/vez/cimbaly/cimbaly_vez_zdola.jpg",
     "excerpt": "Zvonařská expozice Věžního muzejíčka je logickým důsledkem existence muzejíčka ve věži. Jednak proto, že zvony k naší věži patří již nejméně 800 let a jednak proto, že zvony zřetelně nesou stopy po minulém vývoji. Ve …",
     "year": 1650,
-    "lastModified": "2017-04-23T16:06:00.000Z",
+    "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 4,
-    "wordCount": 415,
+    "wordCount": 414,
     "tags": [
       "sobeslav"
     ]

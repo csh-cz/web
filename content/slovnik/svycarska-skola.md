@@ -90,6 +90,4 @@ hugenotská perzekuce ve Francii.
 > „Po delším pobytu ve Francii a Švýcarsku pana Václava Krečmera, hodináře, později výrobníka věžních hodin, měl on dne 26. ledna 1871 v průmyslové jednotě v Praze českou přednášku o hodinářském průmyslu ve Francii a Švýcarsku."
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882, předmluva.
 
-## Obrázky
-
-*(zatím chybí — návrh: mapa švýcarských hodinářských regionů; Patek Philippe Genève signature; Geneva Seal hallmark)*
+<!-- Obrázky: zatím chybí — návrh: mapa švýcarských hodinářských regionů; Patek Philippe Genève signature; Geneva Seal hallmark -->

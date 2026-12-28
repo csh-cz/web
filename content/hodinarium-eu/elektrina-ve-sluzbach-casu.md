@@ -6,7 +6,7 @@ tags:
   - elektricke
   - popularizace
 originalUrl: "https://hodinarium-eu.pages.dev/zajimavosti/elektrina-ve-sluzbach-casu"
-lastModified: null
+lastModified: "2026-12-28"
 sourceCharset: "utf-8"
 scrapedAt: "2026-05-01T00:00:00.000Z"
 manualEdit: true
@@ -63,4 +63,4 @@ Stále se hledaly cesty, jak synchronizovaný systém pokrýt co největší úz
 
 Synchronizaci času dnes nabízí i **internet** (NTP servery) a navigační družicové systémy. I počet věžních hodin synchronizovaných GPS signálem stále roste — pohyb mechanického přesného stroje Elektročas z roku 1959, řízeného rukama orlojníka v děčínském zámku, je možné synchronizovat GPS signálem z kosmu pomocí korekčního zařízení.
 
-*Text byl původně zpracován jako úvodní informační panel expozice elektromechanických hodin v Hodináriu Děčín (2017). Pro publikaci na webu lehce upraveno; OCR transkripce panelů je k dispozici v `zdroje/panely/transkripce.md`.*
+*Text byl původně zpracován jako úvodní informační panel expozice elektromechanických hodin v Hodináriu Děčín (2017). Pro publikaci na webu lehce upraveno.*

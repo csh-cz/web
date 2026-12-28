@@ -32,6 +32,4 @@ references:
 
 [zodiak](/slovnik/zodiak), [grad-zodiakalni](/slovnik/grad-zodiakalni)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

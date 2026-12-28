@@ -54,6 +54,4 @@ Funkce posůvky **při bití**: kolo s posůvkou se otáčí synchronně s úder
 > „**Posůvka pracuje v synchronizaci s úderem kladívka — za jeden cyklus posune početník o jeden zub a tím zaznamená dokončený úder.** Po posledním úderu spadne posůvka do mezery za posledním zubem početníku, čímž se uvolní zastavovací mechanismus a stroj se vrátí do klidové polohy. **Přesnost časování mezi úderem kladívka a posunem početníku je kritická** — opožděný posun by způsobil přebytečný úder, předčasný by stroj zastavil dříve."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. 5 *Bicí stroj*, časování posůvky).
 
-## Obrázky
-
-*(zatím chybí — návrh: srovnávací schéma srdcovka × posůvka, popis čtvrťové posůvky)*
+<!-- Obrázky: zatím chybí — návrh: srovnávací schéma srdcovka × posůvka, popis čtvrťové posůvky -->

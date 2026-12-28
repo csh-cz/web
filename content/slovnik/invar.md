@@ -56,6 +56,4 @@ Pro vlásky se proto vyvinuly speciální slitiny (Elinvar, později Nivarox, mo
 > „U starších výrobků bývá to kyvadlo rtuťové nebo roštové, v novější době zhotovují se kyvadlové tyče z nikloocele nebo křemene."
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, modernizace přesných hodin.
 
-## Obrázky
-
-*(zatím chybí — návrh: foto invarového kyvadla z přesného regulátoru, srovnání s roštovou konstrukcí)*
+<!-- Obrázky: zatím chybí — návrh: foto invarového kyvadla z přesného regulátoru, srovnání s roštovou konstrukcí -->

@@ -75,6 +75,4 @@ Sladkovský 1947 dokumentuje historii vynálezu:
 > „Eterna pro Porsche Design Indicator vytvořila naprosto unikátní kalibr 6036, který zobrazuje čas měřený chronografem digitálním způsobem pomocí několika nezávislých kotoučků a je schopen měřit časové intervaly až do rozmezí deseti hodin."
 > — BÖHM, Ondřej a KNESPL, David. *Eterna. Návrat manufaktury.* HodinyKlenoty 2015.
 
-## Obrázky
-
-*(zatím chybí — návrh: schéma sloupkové kolo + fly-back mechanism; foto Patek 5170 dial)*
+<!-- Obrázky: zatím chybí — návrh: schéma sloupkové kolo + fly-back mechanism; foto Patek 5170 dial -->

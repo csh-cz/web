@@ -33,6 +33,4 @@ Z latinského *sphaera* ("koule, nebe"); v 16. století běžně psané s grafé
 
 [okolek](/slovnik/okolek), [pukla](/slovnik/pukla), [pravidlo](/slovnik/pravidlo-orloje), [zodiak](/slovnik/zodiak)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

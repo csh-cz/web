@@ -56,6 +56,4 @@ V moderní češtině *tepati* zachováno jen v obecných významech (puls tepe,
 
 [zvon-orloje](/slovnik/zvon-orloje), [kladivko-orloje](/slovnik/kladivko-orloje)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

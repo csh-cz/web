@@ -29,7 +29,7 @@ používá:
 Také **NEROZLIŠ kyvadlo od setrvačky** — obojí pod heslem „kyvadlo"
 (Pendel, Unruhe, Perpendikel, Metronom všechno smícháno).
 
-### Tabulka klíčových archaismů (\~30 z 36 v glosar.yaml)
+### Tabulka klíčových archaismů (\~30 z 36)
 
 | Šumavský 1851 (cs archaismus) | Moderní cs ekvivalent | de |
 | --- | --- | --- |
@@ -125,32 +125,23 @@ Důvody:
 Většina hesel slovníku má cross-link na
 Šumavského ekvivalent v sekci „Reference".
 
-**Kompletní inventář (36 termínů):**
-`~/.claude/skills/horologicka-terminologie/reference/glosar.yaml`
-— pro každý termín strukturovaný YAML záznam s cs, de, en, fr,
-poznámkami a referencemi.
-
 ## Reference
 
 > Slovníky pre-Špatný hodinářské terminologie pro 1. polovinu 19.
 > století. Šumavského _Česko-německý slovník_ (1851) je primárním
-> zdrojem pro 36 archaismů zachycených v glosar.yaml.
+> zdrojem pro 36 archaismů v našem glosáři.
 > — ŠUMAVSKÝ, Josef Franta. _Česko-německý slovník._ Praha: V komisí
-> J. G. Calve, 1851. Digitální rekonstrukce dostupná v Zotero
-> [klíč `JVVP4JT8`].
+> J. G. Calve, 1851.
 
 > „Šumavský 1851 NEMÁ slovo „krok" v hodinářském smyslu ani „setrvačka"
 > — Špatný 1882 byl primárním tvůrcem moderní české hodinářské
 > terminologie."
-> — Pozn. v `~/.claude/skills/horologicka-terminologie/reference/k-overeni.md`,
-> sekce 11 (Šumavský 1851 — VYŘEŠENO 2026-05-08).
+> — Redakční poznámka ke slovníku.
 
 > „Šumavský 1851 má TŘI synonyma pro hodinovou ručičku: rafika,
 > rafije (dvouhláska), ručička. Etymologie „rafije" pravděpodobně
 > z arabského _rāfi'ah_ (zvedat) přes evropský arabský vliv 13.–14.
 > století."
-> — Glosar entry `rafika-rafije-1851`.
+> — Redakční poznámka ke slovníku.
 
-## Obrázky
-
-_(zatím chybí — návrh: skenovaná stránka Šumavského 1851 s heslem „Pendel" nebo „Hemmung"; comparative table cz/de archaismy)_
+<!-- Obrázky: zatím chybí — návrh: skenovaná stránka Šumavského 1851 s heslem „Pendel" nebo „Hemmung"; comparative table cz/de archaismy -->

@@ -53,6 +53,4 @@ Pozor na terminologickou vícenásobnost: **stupnice obecně** = jakákoliv kali
 > „**Stupnice je u repetičního ústrojí v podobě šnečí (spirálové) křivky** — tzv. snail (limaçon). Šnečí profil dává plynulou změnu počtu úderů a umožňuje **přesnou indikaci hodin, čtvrtí a minut** u kvalitních repetičních hodinek (grande sonnerie, minutová repetice). **Geometrie šneka je daná matematickou křivkou — nejde jen o estetický prvek**."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. *Bicí stroj*, šnečí stupnice u repetic).
 
-## Obrázky
-
-*(zatím chybí — návrh: schéma 12schůdové stupnice s početníkem, čtvrťová 4-schůdová stupnice)*
+<!-- Obrázky: zatím chybí — návrh: schéma 12schůdové stupnice s početníkem, čtvrťová 4-schůdová stupnice -->

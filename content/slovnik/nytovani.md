@@ -15,7 +15,7 @@ varianty:
     note: 'Špatný 1882: „Vernieten zanýtovati něco; das Vernieten zanýtování."'
 prekladyDe:
   - term: Nieten
-    zdroj: 'Špatný 1882 (W6VEJ854).'
+    zdroj: 'Špatný 1882.'
   - term: Annieten
     note: 'Špatný 1882: „Annieten přinýtovati" — spojit nýtem dva díly.'
   - term: Vernieten

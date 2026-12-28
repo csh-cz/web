@@ -32,6 +32,4 @@ Slovo etymologicky souvisí s *pravit* (řídit, ukazovat) — *pravidlo* tedy u
 
 [sphera](/slovnik/sphera), [ruka-orloje](/slovnik/ruka-orloje)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

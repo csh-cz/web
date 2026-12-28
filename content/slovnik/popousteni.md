@@ -13,7 +13,7 @@ varianty:
     doloženo: 'Špatný 1882'
 prekladyDe:
   - term: Anlassen
-    zdroj: 'Špatný 1882: „Anlassen napustiti, napouštění" (W6VEJ854).'
+    zdroj: 'Špatný 1882: „Anlassen napustiti, napouštění".'
   - term: Anlauflassen
     note: 'DE moderní specifický termín pro popouštění s vědomým vytvořením teplotního oxidu (popouštěcí barvy).'
 prekladyEn:

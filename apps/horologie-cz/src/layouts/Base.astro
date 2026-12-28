@@ -25,7 +25,7 @@ const canonical = canonicalUrl(Astro.url.pathname, site);
 
 function ogSlugFromPath(path: string): string {
   const p = path.replace(/\/$/, '').replace(/^\//, '');
-  if (p === '' || p === 'index') return 'home';
+  if (p === '' || p === 'index' || p === '404') return 'home';
   if (p.startsWith('clanky/')) return p.slice('clanky/'.length);
   return p.split('/')[0];
 }
@@ -201,7 +201,7 @@ const orgJsonLd = isHome ? {
       <div class="max-w-5xl mx-auto px-6 py-10 text-sm text-[var(--color-text-muted)]">
         <div class="footer-grid">
           <div>
-            <h3 class="footer-h">Spolek</h3>
+            <h2 class="footer-h">Spolek</h2>
             <ul>
               <li><a href="/">O spolku</a></li>
               <li><a href="/akce">Akce</a></li>
@@ -212,21 +212,21 @@ const orgJsonLd = isHome ? {
             </ul>
           </div>
           <div>
-            <h3 class="footer-h">Sesterské weby</h3>
+            <h2 class="footer-h">Sesterské weby</h2>
             <ul>
               <li><a href={SISTER_HODINARIUM} target="_blank" rel="noopener">Hodinárium</a></li>
               <li><a href="https://orloj.eu" target="_blank" rel="noopener">Orloj.eu</a></li>
             </ul>
           </div>
           <div>
-            <h3 class="footer-h">Sociální sítě</h3>
+            <h2 class="footer-h">Sociální sítě</h2>
             <ul>
               <li><a href="https://www.facebook.com/Hodin%C3%A1rium-%C4%8Cesk%C3%BD-spolek-horologick%C3%BD-169939123371944" target="_blank" rel="noopener">Facebook</a></li>
               <li><a href="https://www.youtube.com/@muzeum_veznich_hodin" target="_blank" rel="noopener">YouTube</a></li>
             </ul>
           </div>
           <div>
-            <h3 class="footer-h">Kontakt</h3>
+            <h2 class="footer-h">Kontakt</h2>
             <ul>
               <li><a href="mailto:info@orloj.eu">info@orloj.eu</a></li>
               <li><a href="tel:+420603502735">+420 603 502 735</a></li>

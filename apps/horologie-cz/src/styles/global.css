@@ -192,6 +192,7 @@ summary::-webkit-details-marker { display: none; }
   color: var(--color-copper);
   font-weight: 500;
   margin: 0 0 1rem;
+  line-height: 1.3;
 }
 
 .footer-grid ul {

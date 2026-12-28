@@ -57,6 +57,4 @@ Pro **bicí stroj typu I (závěrkový)** Sladkovský pro stejnou funkci použí
 > „**Srdcový tvar vačky vyplývá ze požadavku, aby existoval jediný stabilní bod, do kterého pružinou tlačený dotek vždy spadne.** Matematicky odpovídá srdcovka kardioidní křivce s jediným zákmitem — proto se v chronografech používá k resetu sekundovky na nulu. **Přesnost provedení srdcového profilu určuje přesnost návratu na nulu** (typicky ±2°)."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. *Chronograf*, srdcovka jako návratný mechanismus).
 
-## Obrázky
-
-*(zatím chybí — návrh: schéma srdcovky v bicím stroji typu I, kontrast s posůvkou typu II)*
+<!-- Obrázky: zatím chybí — návrh: schéma srdcovky v bicím stroji typu I, kontrast s posůvkou typu II -->

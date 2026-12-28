@@ -15,7 +15,7 @@ varianty:
     note: 'Špatný 1882: „galvanische Vergoldung galvanické pozlacení" — moderní metoda od 19. století (Elkington 1840), elektrochemické nanášení zlata.'
 prekladyDe:
   - term: Vergolden
-    zdroj: 'Špatný 1882 (W6VEJ854): „Vergolden zlatili, pozlatití."'
+    zdroj: 'Špatný 1882: „Vergolden zlatili, pozlatití."'
   - term: Vergoldung
     genus: f
     zdroj: 'Špatný 1882: „Vergoldung f. pozlacení, zlacení."'

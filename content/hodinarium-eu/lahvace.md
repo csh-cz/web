@@ -8,7 +8,7 @@ tags:
   - stolni
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: "https://hodinarium.eu/lahvace.htm"
-lastModified: "Wed, 26 Apr 2017 14:02:00 GMT"
+lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:56.954Z"
 tldr: 'Reklamní hodinová kuriozita po vzoru lodí v lahvích — hodinový strojek vestavěný do skleněné nádoby s pivovarským etiketem. Obtížnou součástí přípravy je dostat ven původní obsah lahve.'
@@ -17,4 +17,4 @@ Do lahví se stavěly miniaturní lodě. Na webu [**digitron.cz**](http://www.di
 
 ![reklamní hodiny v pivní láhvi — pivovar Bernard (Berthold), miniaturní hodinový strojek vestavěný do skleněné nádoby s etiketou](/img/papiraky/sklober.jpg)![reklamní hodiny v pivní láhvi — pivovar Berentzen / Baltic, hodiny vestavěné do skleněné nádoby](/img/papiraky/sklobal.jpg)![reklamní hodiny v lahvi whisky Johnnie Walker — hodinový strojek vestavěný do skleněné lahve s etiketou](/img/papiraky/sklojohn.jpg)
 
-Web [**www.digitron.cz**](http://www.digitron.cz/) má novou grafiku a určitě stojí za shlédnutí, i když je víc o výpočetní technice než o hodinách. Ovšem o hodinách je taky. O hodinách digitronových i o hodinách v láhvi.)
+Web [**www.digitron.cz**](http://www.digitron.cz/) má novou grafiku a určitě stojí za zhlédnutí, i když je víc o výpočetní technice než o hodinách. Ovšem o hodinách je taky. O hodinách digitronových i o hodinách v láhvi.)

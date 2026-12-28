@@ -75,7 +75,7 @@ poslednRevize: 2026-05-18
 
 Termín „kolíčkový krok" v české literatuře **polysémně označuje dvě konstrukčně různé skupiny kroků**. Rozdíl spočívá v tom, **kde jsou kolíčky umístěny**:
 
-| | Varianta A — *věžní typ* | Varianta B — *hodinkový typ* |
+| Vlastnost | Varianta A — *věžní typ* | Varianta B — *hodinkový typ* |
 |---|---|---|
 | **Kolíčky** | na krokovém kole | na paletách kotvy |
 | **Krokové kolo** | plochá deska s kolmo vsazenými kolíčky | tvarované zuby (špičaté nebo zahrocené) |

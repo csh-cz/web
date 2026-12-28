@@ -15,7 +15,7 @@ tags:
 tldr: 'Westminster Great Clock (1859) byl v době vzniku nejpřesnějším strojem světa — chyba zřídka přesahovala sekundu za týden. Klíčem byl Denisonův dvojitý třícípý gravitační krok (1852); v Čechách jej aplikoval Romuald Božek u Holuba/Daňka v Karlíně.'
 manualEdit: true
 originalUrl: "https://hodinarium-eu.pages.dev/zajimavosti/big-ben-denisonuv-gravitacni-krok"
-lastModified: "2026-12-26"
+lastModified: "2026-12-28"
 sourceCharset: "utf-8"
 scrapedAt: "2026-05-17T05:30:00.000Z"
 references:
@@ -25,7 +25,7 @@ references:
     author: "Edmund Beckett, Baron Grimthorpe"
     year: 1874
     type: kniha
-    note: "GRIMTHORPE, Edmund Beckett. *A Rudimentary Treatise on Clocks, Watches and Bells*. London, 6. vyd. 1874 (1. vyd. 1860, 8. vyd. 1903). Public domain; Zotero WUZTDSFQ."
+    note: "GRIMTHORPE, Edmund Beckett. *A Rudimentary Treatise on Clocks, Watches and Bells*. London, 6. vyd. 1874 (1. vyd. 1860, 8. vyd. 1903). Public domain."
   - key: lange-1923
     title: "Konstruktionsgrundsätze für Denisons Schwerkraft-Hemmung"
     author: "W. Lange"
@@ -141,7 +141,7 @@ Romuald Božek navrhl a sám sestrojil věžní hodiny s **modifikovaným Deniso
 
 Tato dílenská kombinace **Božek → Holub → Daněk** se ukázala jako velmi produktivní — během 60. let 19. století Karlínská strojírna postavila několik dalších věžních hodin s gravitačním krokem (mj. opravy a doplňky [Staroměstského orloje](/zajimavosti/prazsky-orloj-restaurovani-2018) 1864–66 — kde Holub opravoval hodinový stroj).
 
-Detail Božkovy modifikace Denisonova kroku popisuje **Heisler (2007)** v *Rekonstrukce Pražského orloje v 19. století* — Božek pravděpodobně **prostřední pár ramen** ze čtyř (jak u Denisona) **redukoval na jediný pár**, čímž si zachoval funkci, ale zjednodušil výrobu (jen tři, ne šest ramen). Tato úprava je doložena v Božkově korespondenci s pražskými mechaniky doby a v jeho dochovaných stavebních denících (Inventář NTM, fond Josef a Romuald Božek, [ZK5ARYU9](https://www.zotero.org/)).
+Detail Božkovy modifikace Denisonova kroku popisuje **Heisler (2007)** v *Rekonstrukce Pražského orloje v 19. století* — Božek pravděpodobně **prostřední pár ramen** ze čtyř (jak u Denisona) **redukoval na jediný pár**, čímž si zachoval funkci, ale zjednodušil výrobu (jen tři, ne šest ramen). Tato úprava je doložena v Božkově korespondenci s pražskými mechaniky doby a v jeho dochovaných stavebních denících (Inventář NTM, fond Josef a Romuald Božek).
 
 ## Terminologie „Big Ben" — co znamená co
 
@@ -160,15 +160,15 @@ Mimo Westminster Great Clock se v anglickém i severoamerickém tisku **„Big B
 
 ## Reference (vybrané)
 
-- **Denison, E. B.** *A Rudimentary Treatise on Clock and Watchmaking: with a chapter on church clocks; and an account of the proceedings respecting the great Westminster clock*. London, John Weale, **1850**. 1. vydání. (Zotero `983BSK34`)
-- **Denison [Beckett], E. — Lord Grimthorpe**. *A Rudimentary Treatise on Clocks, Watches and Bells*. London, Crosby Lockwood, **1903**. 8. vydání. Public domain via Project Gutenberg eBook #17576. (Zotero `4UW7HPWB`)
-- **Eichelberger, W. S.** *Clocks-Ancient and Modern*. The Smithsonian Report **1907**, s. 731 a násl. Popis Denisonova kroku Fig. 6 + datová zpráva o přesnosti Westminster z Greenwich. (Zotero `USLKNUMZ`)
-- **Frank, M. R.** *A Brief History of the Great Clock at Westminster Palace: Its Concept, Construction, the Great Accident and Recent Refurbishment*. **2008**. (Zotero `HUEC9ULK`)
-- **Frank, M. R.** *The Evolution of Tower Clock Movements and Their Design over the Past 1000 Years*. NAWCC bulletin / online, **2013**. (Zotero `HLAQ5V8P`)
-- **Benson, J. W.** *A Few Notes on Church & Turret Clocks*. London, **1863**. (Zotero `7D5UC346`) — soudobý anglický pohled na praktické nasazení gravitačního kroku.
-- **Lange, W.** *Konstruktionsgrundsätze für Denisons Schwerkraft-Hemmung*. *Deutsche Uhrmacher-Zeitung*, **1923**. (Zotero `XS7G7WGK`) — německá konstrukční přehled.
+- **Denison, E. B.** *A Rudimentary Treatise on Clock and Watchmaking: with a chapter on church clocks; and an account of the proceedings respecting the great Westminster clock*. London, John Weale, **1850**. 1. vydání.
+- **Denison [Beckett], E. — Lord Grimthorpe**. *A Rudimentary Treatise on Clocks, Watches and Bells*. London, Crosby Lockwood, **1903**. 8. vydání. Public domain via Project Gutenberg eBook #17576.
+- **Eichelberger, W. S.** *Clocks-Ancient and Modern*. The Smithsonian Report **1907**, s. 731 a násl. Popis Denisonova kroku Fig. 6 + datová zpráva o přesnosti Westminster z Greenwich.
+- **Frank, M. R.** *A Brief History of the Great Clock at Westminster Palace: Its Concept, Construction, the Great Accident and Recent Refurbishment*. **2008**.
+- **Frank, M. R.** *The Evolution of Tower Clock Movements and Their Design over the Past 1000 Years*. NAWCC bulletin / online, **2013**.
+- **Benson, J. W.** *A Few Notes on Church & Turret Clocks*. London, **1863**. — soudobý anglický pohled na praktické nasazení gravitačního kroku.
+- **Lange, W.** *Konstruktionsgrundsätze für Denisons Schwerkraft-Hemmung*. *Deutsche Uhrmacher-Zeitung*, **1923**. — německá konstrukční přehled.
 - **McKay, C.** *Big Ben: The Great Clock and the Bells at the Palace of Westminster*. Oxford, OUP **2010**. Standardní moderní monografie.
-- **Heisler, M.** *Rekonstrukce Pražského orloje v 19. století*. In: *Rozpravy Národního technického muzea v Praze* 203 (Dějiny vědy a techniky 15), Praha **2007**. (Zotero `GIS8JWBH`)
+- **Heisler, M.** *Rekonstrukce Pražského orloje v 19. století*. In: *Rozpravy Národního technického muzea v Praze* 203 (Dějiny vědy a techniky 15), Praha **2007**.
 
 ## Související
 

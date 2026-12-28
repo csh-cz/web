@@ -31,7 +31,7 @@ tldr: 'Rozcestník institucionálních sbírek (NTM, UPM, TM Brno, Šternberk, P
 - [www.expozicecasu.cz](http://www.expozicecasu.cz/)**Expozice času Šternberk**
     Prohlídková trasa Expozice času v sobě zahrnuje 10 místností, které jsou vybaveny především hodinářskými exponáty ze sbírek Vlastivědného muzea v Olomouci, Národního technického muzea v Praze, Židovského muzea v Praze a Obuvnického muzea Zlín. Charakter Expozice času má široký záběr od vesmírného času k atomovým hodinám a nejmodernějším metodám měření času. Návštěvníkům tato ojedinělá expozice osvětlí mj. proces vzniku vesmíru a času, představí rozdílnost kalendářů a času v různých kulturách různých dob a popíše vývoj nejstarších hodin a principy měření času.
 - [www.muzeum-polna.cz](http://www.muzeum-polna.cz/) **Městské muzeum Polná**
-    Muzeum již od konce 90. let nabízí návštěvníkům shlédnutí expozice hodin, kde je vystaveno na 200 kusů historických hodin. Expozice se v průběhu času doplňuje a v roce 2013 se chystá vydání katalogu a při té příležitosti bude v letních měsících instalována v dalším sále výstava hodin "Jak fungují hodinové stroje".
+    Muzeum již od konce 90. let nabízí návštěvníkům zhlédnutí expozice hodin, kde je vystaveno na 200 kusů historických hodin. Expozice se v průběhu času doplňuje a v roce 2013 se chystá vydání katalogu a při té příležitosti bude v letních měsících instalována v dalším sále výstava hodin "Jak fungují hodinové stroje".
 
 - tourism.olomouc.eu/tourism/information-centre/exhibitions-at-the-town-hall
     **Expozice Olomouckého orloje**

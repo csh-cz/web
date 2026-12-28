@@ -65,6 +65,4 @@ Synonyma:
 > „**Materiál hnacího pera prošel historickým vývojem od kalené uhlíkové oceli (do počátku 20. století) k slitinám typu Nivaflex** (kobalt-nikl-chrom-železo, od 1948), které jsou téměř nezničitelné, antimagnetické a nelámou se. **Tloušťka, šířka a délka pera určují celkový moment a dobu chodu** — typické pero pro náramkové hodinky má tloušťku 0,1–0,15 mm, šířku 1–2 mm a délku 30–60 cm."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. *Hnací ústrojí*, materiál a dimenze pera).
 
-## Obrázky
-
-*(zatím chybí — návrh: schéma perovníku s pérem v rozloženém stavu, ilustrace remontoiru ze Sushického 1900 nebo Sladkovského 1947)*
+<!-- Obrázky: zatím chybí — návrh: schéma perovníku s pérem v rozloženém stavu, ilustrace remontoiru ze Sushického 1900 nebo Sladkovského 1947 -->

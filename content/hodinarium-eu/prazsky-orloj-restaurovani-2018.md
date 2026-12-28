@@ -29,7 +29,7 @@ Závěrečná zpráva akademického sochaře **Petra Skály** z **prosince 2018*
 
 ## Skálovo restaurování 2018 — čtyři okruhy zásahů
 
-Závěrečná zpráva (NKIEQQ6E v zoterové knihovně) strukturuje práce do čtyř funkčních celků. Každý měl vlastní restaurátorský záměr, schválený Národním památkovým ústavem a Ministerstvem kultury.
+Závěrečná zpráva strukturuje práce do čtyř funkčních celků. Každý měl vlastní restaurátorský záměr, schválený Národním památkovým ústavem a Ministerstvem kultury.
 
 ### 1. Hlavní hodinový stroj se skříní
 

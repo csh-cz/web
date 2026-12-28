@@ -301,6 +301,4 @@ Tento rozpor s pozdějším územ 14.–19. století (kdy oba ab-occasu splynuly
 
 [hodiny celé / česká hodina](/slovnik/hodiny-celeorloje) (cs paralelní termín) · [hodiny polouorlojní](/slovnik/hodiny-polouorlojni) (středoevropský 12h systém — protiklad) · [hodiny planetní](/slovnik/hodiny-planetni) (temporální nestejné hodiny — předchůdce) · [číselník](/slovnik/ciselnik) (Pražský orloj — čtyřiadvacetník)
 
-## Obrázky
-
-*(zatím chybí — k doplnění: čtyřiadvacetník Pražského orloje, Torre dell'Orologio Benátky, 6hodinový ciferník na italské fasádě — z Wikimedia Commons s plnou atribucí dle skill obrazky §6.1)*
+<!-- Obrázky: zatím chybí — k doplnění: čtyřiadvacetník Pražského orloje, Torre dell'Orologio Benátky, 6hodinový ciferník na italské fasádě — z Wikimedia Commons s plnou atribucí dle skill obrazky §6.1 -->

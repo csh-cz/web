@@ -55,6 +55,4 @@ Sladkovský popisuje uspořádání: kolo má 12 nestejně širokých zářezů 
 > „**Závěrkový bicí stroj je nejjednodušší typ — soukolí běží do té doby, než zapadací raménko zapadne do dalšího zářezu závěrkového kola.** Tato jednoduchost vede ke spolehlivosti, ale za cenu nemožnosti repetice. **Pozdější vynález početníku se stupnicí odstranil tuto nevýhodu** — bicí stroj při každém spuštění odbije přesný počet úderů odpovídající aktuální poloze stupnice, nezávisle na předchozím cyklu."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. 5 *Bicí stroj*, srovnání typu I a II).
 
-## Obrázky
-
-*(zatím chybí — návrh: schéma závěrkového kola s 12 mezerami, foto z věžních hodin)*
+<!-- Obrázky: zatím chybí — návrh: schéma závěrkového kola s 12 mezerami, foto z věžních hodin -->

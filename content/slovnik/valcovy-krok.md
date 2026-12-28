@@ -36,7 +36,7 @@ varianty:
     doloženo: "Sušický 1900, s. 272"
   - term: chod válcový
     status: archaic
-    note: '19. století; v této době se „krok„ obvykle nazýval „chod" (Cylindergang → chod válcový).'
+    note: '19. století; v této době se „krok" obvykle nazýval „chod" (Cylindergang → chod válcový).'
     doloženo: "Špatný 1882, s. 8"
 pribuzne:
   - krok

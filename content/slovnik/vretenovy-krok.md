@@ -31,7 +31,7 @@ varianty:
     doloženo: "Sušický 1900, s. 125–135"
   - term: chod vřetenový
     status: archaic
-    note: '19. st.; tehdy se „krok„ obvykle nazýval „chod".'
+    note: '19. st.; tehdy se „krok" obvykle nazýval „chod".'
 pribuzne:
   - krok
   - krokove-kolo

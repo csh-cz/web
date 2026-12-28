@@ -30,6 +30,4 @@ V moderním orlojnictví: **počtový kruh** nebo **prstenec hodin**. Slovo *vob
 
 [sphera](/slovnik/sphera), [hodiny-celeorloje](/slovnik/hodiny-celeorloje)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

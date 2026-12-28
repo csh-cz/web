@@ -15,7 +15,7 @@ varianty:
     note: 'Procesuální forma — akt čištění (Skála 2019: „Důkladné očištění od nátěrů a poté nitroředidlem").'
 prekladyDe:
   - term: Reinigen
-    zdroj: 'Špatný 1882 (W6VEJ854): „Reinigen čistiti, ciditi."'
+    zdroj: 'Špatný 1882: „Reinigen čistiti, ciditi."'
   - term: Reinigung
     genus: f
     zdroj: 'Špatný 1882: „Reinigung f. čistění, cídění; R. der Uhr č. hodin."'

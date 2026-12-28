@@ -54,6 +54,4 @@ Sušický cituje vzácně doložené **cymbálové orloje** (například původn
 > „**U věžních hodin se cymbál (zvon) zavěšuje na pevnou konstrukci, aby kladívko mohlo úderem rozezvučet pouze samotný zvon, nikoli celou konstrukci.** Tlumení vibrací konstrukce by ubíralo zvuku jasnost a dosah. **Kladívko nesmí na zvon přilehnout** — po úderu musí okamžitě odskočit, jinak by zvon dále neznel."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. 5 *Bicí stroj*, zavěšení a buzení cymbálu).
 
-## Obrázky
-
-*(zatím chybí — návrh: foto cymbálu věžních hodin v Hodináriu, foto pražského orloje cymbál)*
+<!-- Obrázky: zatím chybí — návrh: foto cymbálu věžních hodin v Hodináriu, foto pražského orloje cymbál -->

@@ -266,7 +266,7 @@ const personJsonLd = hasType(hodinar, 'osoba')
       {/* Veřejná „profil je stub" hláška: pokud MDX neexistuje,
           NEBO pokud existuje jen kvůli CMS s frontmatter `isStub: true`. */}
       {(!hasFull || medailon?.data.isStub) && (
-        <aside class="hodinar-stub-note">
+        <div class="hodinar-stub-note">
           <p>
             <strong>Tento medailon zatím čeká na svůj příběh.</strong>
             Sbíráme archivní prameny, podrobnosti o dílně a typologii zachovaných
@@ -274,7 +274,7 @@ const personJsonLd = hasType(hodinar, 'osoba')
             <a href="mailto:info@orloj.eu?subject=Doplnění medailonu hodináře">ozvěte&nbsp;se nám</a> — každý
             střípek se počítá.
           </p>
-        </aside>
+        </div>
       )}
 
       {(kartySbirky.length > 0 || soupisRecords.length > 0) && (
@@ -287,7 +287,7 @@ const personJsonLd = hasType(hodinar, 'osoba')
               <table class="stroje-table">
                 <thead>
                   <tr>
-                    <th class="stroje-col-thumb" aria-label="Náhled" />
+                    <th class="stroje-col-thumb"><span class="th-skryty">Náhled</span></th>
                     <th class="stroje-col-inv">Inv. č.</th>
                     <th class="stroje-col-datace">Datace</th>
                     <th class="stroje-col-title">Exponát</th>
@@ -323,7 +323,7 @@ const personJsonLd = hasType(hodinar, 'osoba')
               <table class="stroje-table">
                 <thead>
                   <tr>
-                    <th class="stroje-col-thumb" aria-label="Náhled" />
+                    <th class="stroje-col-thumb"><span class="th-skryty">Náhled</span></th>
                     <th class="stroje-col-rok">Rok</th>
                     <th class="stroje-col-title">Lokalita</th>
                     <th class="stroje-col-budova">Budova</th>

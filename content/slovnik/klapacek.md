@@ -25,6 +25,4 @@ Specifický prvek pražského orloje, nedoložený u jiných věžních hodin. F
 
 [palice-orloje](/slovnik/palice-orloje), [sphera](/slovnik/sphera)
 
-## Obrázky
-
-*(zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901)*
+<!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

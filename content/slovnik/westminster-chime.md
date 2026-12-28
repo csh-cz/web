@@ -87,6 +87,4 @@ v anglosaské literatuře — viz Hawkins R. *Big Ben. The Great Clock and the B
 > „**Westminsterský úder vyžaduje samostatný zvonicí stroj s vlastním pohonem** — bicí stroj odbíjí pouze počet hodin, zvonicí stroj hraje čtvrťové fráze. Synchronizace mezi oběma stroji je řízena spouštěcími palci na střídném kole. **U menších věžních hodin se používá zjednodušená varianta** — namísto čtyř cymbálů jen dva tóny (vyšší pro čtvrtě, nižší pro celé hodiny)."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. 5 *Bicí stroj*, Westminster a její konstrukce).
 
-## Obrázky
-
-*(zatím chybí — návrh: foto 4 cymbálů Big Benu; notová zápis Westminster chime; pendule Patek Grandmaster Chime)*
+<!-- Obrázky: zatím chybí — návrh: foto 4 cymbálů Big Benu; notová zápis Westminster chime; pendule Patek Grandmaster Chime -->
