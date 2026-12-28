@@ -17,7 +17,7 @@ tldr: 'Návrh slovenského korespondenta ČSH na eliptickou 24hodinovou stupnici
 ---
 \- vizualizace celodenního AM/PM času s astronomickými prvky- úsporné zobrazení nejen pro děje v časové kompresi
 
-Těší nás*, že náš Český spolek horologický má i zahraniční členy-korespondenty. Z dílny jednoho z nich, pana Mazana ze Slovenska, uvidíte návrh netradičního zobrazení celodenního hodinového času na 24-hodinové analogové stupnici pomocí symbolů.. Prezentaci ve formě Flash Player Movie v rámci své diplomové práce vytvořil pan Erik Macháč. Technologie Flash již nebude od roku 2021 podporována, proto je prezentace zde zrušena.*
+Těší nás*, že náš Český spolek horologický má i zahraniční členy-korespondenty. Z dílny jednoho z nich, pana Mazana ze Slovenska, uvidíte návrh netradičního zobrazení celodenního hodinového času na 24-hodinové analogové stupnici pomocí symbolů. Prezentaci ve formě Flash Player Movie v rámci své diplomové práce vytvořil pan Erik Macháč. Technologie Flash již nebude od roku 2021 podporována, proto je prezentace zde zrušena.*
 
 Dejme již slovo autorovi:
 
@@ -27,7 +27,7 @@ Dejme již slovo autorovi:
 
 ***Ondrej M a z a n***
 
-Pan Ondrej Mazan navrhl časovou symboliku, která kombinuje analogové a digitální zobrazení času s dalšímu údaji. "Oko" pana Mazana ukazuje dobu východu a západu Slunce a tedy podíl noci a dne v různé zeměpisné poloze a v různé části roku. V konkrétní prezentaci se zobrazuje ještě datum, den v týdnu, čas východu a západu Slunce a celosvětově jednotný [internetový čas](/zajimavosti/decimalky#internetový-zavináčový-čas---zavinac-aneb-jeden-svět---jeden-čas).
+Pan Ondrej Mazan navrhl časovou symboliku, která kombinuje analogové a digitální zobrazení času s dalšímu údaji. "Oko" pana Mazana ukazuje dobu východu a západu Slunce a tedy podíl noci a dne v různé zeměpisné poloze a v různé části roku. V konkrétní prezentaci se zobrazuje ještě datum, den v týdnu, čas východu a západu Slunce a celosvětově jednotný [internetový čas](/zajimavosti/decimalky#internetový-zavináčový-čas-aneb-jeden-svět---jeden-čas).
 
 Je sice trochu otázka, co vlastně sluneční (respektive "noční" sluneční) symbol má ukazovat. Místní pásmový čas, nebo pravý sluneční čas? Přikláním se k názoru, že má být zobrazen místní pásmový čas i přesto, že Slunce je vlivem zeměpisné polohy, polohy Země vůči Slunci či nedejbože letnímu času, někde jinde. Při vnímání času jsme "všudypřítomným" pásmovým časem ovlivněni.
 

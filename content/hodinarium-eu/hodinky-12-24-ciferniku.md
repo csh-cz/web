@@ -31,7 +31,7 @@ Tak i některé jiné věžní hodiny mají číselník rozdělen na 24 hodin. V
 
 Poněkud odlišný je číselník hodin v Hampton-courtském paláci v Anglii. Hodiny byly vyrobené roku 1540 Nicholasem Oursainem. Číselník je sice také rozdělen na 24 hodin, ovšem očíslování je dvakrát 12. Dvanáctka se nachází nahoře i dole. Dost podivné. To jsou holt ti Angličani.
 
-Nezapomeňte si všimnout, že i na snímku hodiny ukazují správný čas, respektive čas vašeko počítače..
+Nezapomeňte si všimnout, že i na snímku hodiny ukazují správný čas, respektive čas vašeho počítače.
 
 I na děkanském kostele Nanebevzetí Panny Marie v Havlíčkově Brodě je 24 hodinový číselník. Respektive jsou tam jak 12 hodinový tak 24 hodnový číselník umístěné v rohu věže ve kterém je uložen i stroj. Poměrně neobvyklé uspořádání. Fotografie věže i hodinového stroje a další informace na samostatné stránce zde.
 

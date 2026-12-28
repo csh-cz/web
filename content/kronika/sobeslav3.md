@@ -65,7 +65,7 @@ bez blesku to má jinou atmosféru
 
 mladší bratříček je taky pěkný
 
-dvoumetrové ručky, ale jenom 3..
+dvoumetrové ručky, ale jenom 3.
 stejně by se sem už nevešly
 
 ještě jeden pohled na stroj i prostor

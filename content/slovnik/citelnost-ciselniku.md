@@ -199,7 +199,7 @@ Benson dále upozorňuje, že **hodinová ručka má srdcový tvar konce** (= š
 
 ## Antide Janvier (1811) — francouzská venkovská minimalistická tradice
 
-Pro venkovské obce vznikl ve Francii samostatný oborový spisek **půl století před** Bensonem a Božkem. **Antide Janvier** (1751–1835), jeden z nejvýznamnějších francouzských hodinářů přelomu 18. a 19. století, vydal *Essai sur les horloges publiques, pour les communes de la campagne* (Paris 1811). Dílo má strukturu **Avertissement** + **Avant-propos** + **Chapitre Premier** (o požadované přesnosti) + **Chapitre II** (o konstrukci) + dodatky s tabulkami + **P.S.**.
+Pro venkovské obce vznikl ve Francii samostatný oborový spisek **půl století před** Bensonem a Božkem. **Antide Janvier** (1751–1835), jeden z nejvýznamnějších francouzských hodinářů přelomu 18. a 19. století, vydal *Essai sur les horloges publiques, pour les communes de la campagne* (Paris 1811). Dílo má strukturu **Avertissement** + **Avant-propos** + **Chapitre Premier** (o požadované přesnosti) + **Chapitre II** (o konstrukci) + dodatky s tabulkami + **P.S.**
 
 Janvier formuluje radikálně **minimalistickou** koncepci ciferníku pro malé kostelní hodiny — z důvodu finančního omezení venkovských zadavatelů, ale i z principu úspornosti. Jeho zásady stojí v ostrém kontrastu s pozdějším funkcionalismem Božka a Bensona, kteří se naopak snaží **maximalizovat informaci** přenášenou ciferníkem (dvě ručky tvarem odlišené, jasné členění minut).
 

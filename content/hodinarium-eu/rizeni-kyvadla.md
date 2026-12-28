@@ -84,7 +84,7 @@ Kyvadlo často nemá přesně symetrický chod – tzv. „kulhá”. To znamen�
 
 Pokud je ale rozdíl výrazný (např. 5 ms mezi směry), dochází k mírnému rozptylu v měření, protože infra čidlo nemusí reagovat zcela přesně v každém směru (např. kvůli různé odrazivosti odrazivé plochy při různém osvětlení).
 
-(Na obrázku je záznam měření na značně kulhajícím metronomu..)
+(Na obrázku je záznam měření na značně kulhajícím metronomu.)
 
 ### **Budoucí možné rozšíření**
 

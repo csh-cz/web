@@ -29,8 +29,6 @@ Pro co největší bezpečnost je mechanismus zámku vyroben velmi kvalitně a m
 
 Exponát Hodinária je funkční časový zámek Thomas Fox Mechanical Time Over Lock zakoupený od anglické firmy [Safe and Vault Company Ltd](http://www.safeandvaultcompany.co.uk/). Zámek používá dva kvalitní švýcarské strojky s maximální dobou zpoždění 144 hodin (6 dní). Čtyřnásobný časový zámek na velkých trezorových dveřích vidíte na obrázku dole. Uznáte sami, že násilné otevření trezorových dveří by bylo dosti problematické. Více opět na prvním z uvedených odkazů.
 
-##
-
 [![čtyřnásobný časový zámek](/img/decin/casove_zamky/f/trezorove_dvere.jpg)](/img/decin/casove_zamky/f/trezorove_dvere.jpg)
 
 ## Odkazy

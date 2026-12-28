@@ -44,8 +44,8 @@ Myšlenka použití rotačního displeje již našla pokračovatele. Můžete je
 **Některé další zajímavé linky:**
 
 1. www.bobblick.com/techref/projects/propclock/propclock.html
-2. www.graffagnino.net/frankie/projects/propeller\_clock/
-3. www.graffagnino.net/frankie/projects/propeller\_clock/index.php
+2. www.graffagnino.net/frankie/projects/propeller_clock/
+3. www.graffagnino.net/frankie/projects/propeller_clock/index.php
 4. www.luberth.com/analog.htm
 5. hackedgadgets.com/2006/06/29/nixie-propeller-clock/
 

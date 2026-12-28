@@ -36,8 +36,6 @@ Hodiny jsou vyrobeny 3D tiskem ve dvou variantách a jsou ovládané elektroniko
 - Další nastavení hodin je dostupné na vnitřním webu.
 - Nouzově mohou hodiny jít i bez nastavení vnitřního času, případně lze do hodin přenést čas třeba z telefonu. (Nastavení nouzového času platí do vypnutí hodin.)
 
-##
-
 ## Návod k obsluze
 
 ## Počáteční rychlé připojení k internetu
