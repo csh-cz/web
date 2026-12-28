@@ -637,6 +637,9 @@ async function main() {
   const horologiePages: OgPage[] = [
     { slug: 'home', title: 'Český spolek horologický', description: 'IČO 26573008 · Sdružení obdivovatelů hodin', siteLabel: 'horologie.cz' },
     { slug: 'akce', title: 'Akce spolku', description: 'Vernisáže, výstavy, restaurátorské reportáže a setkání', siteLabel: 'horologie.cz' },
+    { slug: 'schuze', title: 'Členské schůze ČSH', description: 'Program a témata členských schůzí spolku', siteLabel: 'horologie.cz' },
+    { slug: 'spolky', title: 'Horologické spolky a nadšenci', description: 'Spolky a partneři, se kterými udržujeme kontakt, v Česku i ve světě', siteLabel: 'horologie.cz' },
+    { slug: 'en', title: 'Czech Horology Society', description: 'Society of clock and tower-clock enthusiasts based in Czechia', siteLabel: 'horologie.cz' },
     { slug: 'prispevky', title: 'Příspěvky na členských schůzích', description: 'Prezentace, přednášky a referáty členů spolku', siteLabel: 'horologie.cz' },
     { slug: 'dokumenty', title: 'Dokumenty', description: 'Stanovy, hospodaření, zápisy ze schůzí', siteLabel: 'horologie.cz' },
     { slug: 'sponzoring', title: 'Sponzoring', description: 'Podpořte Český spolek horologický a Hodinárium Děčín', siteLabel: 'horologie.cz' },

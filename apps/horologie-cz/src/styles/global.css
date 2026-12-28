@@ -374,3 +374,6 @@ a[href*="openstreetmap.org"]:hover::after {
   a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.85em; font-style: italic; }
   p, li { orphans: 3; widows: 3; }
 }
+
+/* Dlouhé adresy a složená slova v odkazech nesmí roztáhnout stránku na mobilu. */
+main a { overflow-wrap: anywhere; }

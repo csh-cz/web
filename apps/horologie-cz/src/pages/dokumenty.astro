@@ -259,6 +259,13 @@ const zapisy = all.filter((e) => e.id.startsWith('zapis')).sort((a, b) => b.id.l
     border-top: 1px solid color-mix(in srgb, var(--color-brass) 8%, transparent);
   }
   .hospodareni-table .ta-right { text-align: right; }
+  .hospodareni-table a { white-space: nowrap; }
+  @media (max-width: 600px) {
+    .hospodareni-table { display: block; overflow-x: auto; }
+    .hospodareni-table th,
+    .hospodareni-table td { padding: 0.6rem 0.65rem; }
+    .hospodareni-table th { letter-spacing: 0.08em; }
+  }
   .row-rok {
     font-feature-settings: "lnum";
     font-weight: 500;

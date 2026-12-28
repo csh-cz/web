@@ -2035,6 +2035,12 @@ main { overflow-wrap: break-word; }
   border-radius: 2px;
 }
 .hricka-prevod input[type='number'] { width: 4.5rem; }
+@media (max-width: 400px) {
+  .hricka-prevod fieldset { flex-wrap: wrap; min-width: 0; }
+  .hricka-prevod input[type='number'] { width: 3.75rem; }
+  .hricka-prevod label:has(select) { flex-wrap: wrap; }
+  .hricka-prevod select { max-width: 100%; }
+}
 .hricka-prevod input:invalid { border-color: var(--color-stav-bad); }
 .hricka-sipka { color: var(--color-brass); }
 .hricka-vysledek { font-variant-numeric: tabular-nums lining-nums; }

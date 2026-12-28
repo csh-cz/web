@@ -259,14 +259,15 @@ for (const p of items) {
     margin: 0.5rem 0 0;
     border-top: 1px dashed color-mix(in srgb, var(--color-brass) 12%, transparent);
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 0.45rem;
     column-gap: 1.5rem;
   }
   @media (min-width: 720px) {
-    .placemarks-list { grid-template-columns: repeat(2, 1fr); }
+    .placemarks-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
   .placemarks-list li {
+    overflow-wrap: anywhere;
     font-size: 0.9rem;
     line-height: 1.4;
     color: var(--color-text);
