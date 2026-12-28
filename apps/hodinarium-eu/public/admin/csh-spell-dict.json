@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T14:55:51.202Z",
+  "generatedAt": "2026-12-28T17:29:38.110Z",
   "description": "Custom slovník pro CSH spell-checker. Kanonické cs formy + jména hodinářů + aliasy (de/en variant). Mergne se s base cs_CZ Hunspell dict v browseru.",
   "sources": {
     "slovnik": 246,
@@ -703,7 +703,7 @@
     "klatovské",
     "Klatovy",
     "klecovy",
-    "klečový",
+    "klecový",
     "Klein",
     "Klementina",
     "Klementinum",
