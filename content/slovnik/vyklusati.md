@@ -5,11 +5,11 @@ kategorie: mechanika
 varianty:
   - term: vyklusati
     status: archaic
-    note: 'Staročes. sloveso (Táborský 1570) — uvolnit se, vykloubit se, vypadnout ze svého místa. Etymologicky souvisí s „klouzat" / „klusati".'
+    note: 'Staročes. sloveso (Táborský 1570) — uvolnit se, vykloubit se, vypadnout ze svého místa. Etymologicky souvisí s „klouzat“ / „klusati“.'
     doloženo: 'Táborský 1570'
   - term: vyklusalo
     status: archaic
-    note: 'Tvar minulého času (Táborský 1570: „volovo … to bylo vyklusalo").'
+    note: 'Tvar minulého času (Táborský 1570: „volovo … to bylo vyklusalo“).'
   - term: vykloubit se
     status: preferred
     note: 'Moderní cs ekvivalent.'

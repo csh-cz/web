@@ -26,7 +26,7 @@ prekladyFr:
 varianty:
   - term: anglický kotvový krok
     status: preferred
-    note: 'Cs odborné označení. Anglický „lever escapement" se v cs překládá jako „kotvový krok", ne „páčkový" (Martínek 1964).'
+    note: 'Cs odborné označení. Anglický „lever escapement“ se v cs překládá jako „kotvový krok“, ne „páčkový“ (Martínek 1964).'
     doloženo: "Martínek 1964, terminologie kapitoly Kotvové kroky"
   - term: volný anglický kotvový krok
     status: admitted
@@ -52,7 +52,7 @@ crossRefs:
 references:
   - bibKey: martinekZakladyHodinarstvi1964
     title: "Martínek J., Řehoř V., *Základy hodinářství*. SPN Praha 1964."
-    note: 'Cs terminologie kotvových kroků — „anglický" / „švýcarský" / „jen kotvový". Termín páčkový krok v textu nevyskytuje.'
+    note: 'Cs terminologie kotvových kroků — „anglický“ / „švýcarský“ / „jen kotvový“. Termín páčkový krok v textu nevyskytuje.'
     key: martinek-1964
     zoteroKey: ENIN3P86
   - bibKey: susickyHodinarstviProPraktickou1900
@@ -84,11 +84,11 @@ references:
 
 ## Výklad
 
-**První volný (detached) kotvový krok** pro kapesní hodinky, který sestrojil **Thomas Mudge** (1715–1794) ve Velké Británii **kolem 1755** (Království hodin uvádí „kolem 1760"). Klíčový rys: **setrvačka je v kontaktu s krokem pouze v okamžiku popudu a odjištění** — mezitím kýve **volně**, bez tření o krokový mechanismus.
+**První volný (detached) kotvový krok** pro kapesní hodinky, který sestrojil **Thomas Mudge** (1715–1794) ve Velké Británii **kolem 1755** (Království hodin uvádí „kolem 1760“). Klíčový rys: **setrvačka je v kontaktu s krokem pouze v okamžiku popudu a odjištění** — mezitím kýve **volně**, bez tření o krokový mechanismus.
 
 **Rozdíl proti modernímu švýcarskému kroku** (Berner FHS): zuby krokového kola jsou **ostré (špičaté)**, popud nese **plně paleta**. U švýcarského kroku je popud **sdílen mezi paletou a šikmou plochou zubu** — to umožňuje větší účinnost. Úprava zubů z anglické do švýcarské formy proběhla v 19. století (Robin, Lange aj.).
 
-**Terminologická poznámka**: anglické *„lever escapement"* (= páčkový krok) se v české odborné literatuře **překládá jako „kotvový krok"**, ne doslovně jako „páčkový" (Martínek 1964; Sušický 1900). Termín *kotvový* odkazuje na tvar paletkové součásti (= kotva s vidlicí), který je v cs hodinářské tradici dominantní.
+**Terminologická poznámka**: anglické *„lever escapement“* (= páčkový krok) se v české odborné literatuře **překládá jako „kotvový krok“**, ne doslovně jako „páčkový“ (Martínek 1964; Sušický 1900). Termín *kotvový* odkazuje na tvar paletkové součásti (= kotva s vidlicí), který je v cs hodinářské tradici dominantní.
 
 Mudge řešení původně nepublikoval ani sériově nevyráběl — pravděpodobně považoval krok za příliš složitý pro masovou výrobu. Prosadil se až **po Mudgově smrti** zásluhou jeho žáků; v 19. století se stal **standardem v britské hodinkářské tradici**.
 

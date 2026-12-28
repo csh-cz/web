@@ -5,20 +5,20 @@ kategorie: profese
 varianty:
   - term: čištění
     status: preferred
-    note: 'Moderní cs odborný termín. Špatný 1882 systematicky pokrývá: „Reinigen čistiti, ciditi; Reinigung f. čistění, cídění; R. der Uhr č. hodin." Klíčový restaurátorský úkon — typicky první krok po [demontáži](/slovnik/demontaz).'
+    note: 'Moderní cs odborný termín. Špatný 1882 systematicky pokrývá: „Reinigen čistiti, ciditi; Reinigung f. čistění, cídění; R. der Uhr č. hodin.“ Klíčový restaurátorský úkon — typicky první krok po [demontáži](/slovnik/demontaz).'
     doloženo: 'Špatný 1882; Boukal 1958 Opravy hodinek; Skála 2019 Markvartice'
   - term: cídění
     status: archaic
-    note: 'Synonymum (Špatný 1882: „Reinigung f. čistění, cídění"). Etymologie z „cídit" (= leštit, čistit kovy). V moderní cs hodinářské literatuře ustoupilo „čištění".'
+    note: 'Synonymum (Špatný 1882: „Reinigung f. čistění, cídění“). Etymologie z „cídit“ (= leštit, čistit kovy). V moderní cs hodinářské literatuře ustoupilo „čištění“.'
   - term: očištění
     status: preferred
-    note: 'Procesuální forma — akt čištění (Skála 2019: „Důkladné očištění od nátěrů a poté nitroředidlem").'
+    note: 'Procesuální forma — akt čištění (Skála 2019: „Důkladné očištění od nátěrů a poté nitroředidlem“).'
 prekladyDe:
   - term: Reinigen
-    zdroj: 'Špatný 1882: „Reinigen čistiti, ciditi."'
+    zdroj: 'Špatný 1882: „Reinigen čistiti, ciditi.“'
   - term: Reinigung
     genus: f
-    zdroj: 'Špatný 1882: „Reinigung f. čistění, cídění; R. der Uhr č. hodin."'
+    zdroj: 'Špatný 1882: „Reinigung f. čistění, cídění; R. der Uhr č. hodin.“'
 prekladyEn:
   - term: cleaning
     zdroj: 'Mezinárodní termín (Berner FHS).'
@@ -26,7 +26,7 @@ prekladyFr:
   - term: nettoyage
     genus: m
     zdroj: 'Mezinárodní termín (Berner FHS).'
-definice: 'Restaurátorský a údržbový úkon — odstranění **nečistot, prachového depozitu, koroze, pozdějších nátěrů, ztuhlého oleje a mastnoty** z povrchů hodinového stroje. **Typicky první krok** restaurátorského zásahu po [demontáži](/slovnik/demontaz) (Skála 2019). Špatný 1882 zavádí specifickou frázi „**Reinigung der Uhr — čistění hodin**" jako vžitý hodinářský úkon. V moderním restaurátorství zahrnuje mechanické (kartáčování, oklepávání), chemické (rozpouštědla, ultrazvuková lázeň) i jemnější metody (paprsek demineralizované vody, mikrokuličkování křemičitým pískem).'
+definice: 'Restaurátorský a údržbový úkon — odstranění **nečistot, prachového depozitu, koroze, pozdějších nátěrů, ztuhlého oleje a mastnoty** z povrchů hodinového stroje. **Typicky první krok** restaurátorského zásahu po [demontáži](/slovnik/demontaz) (Skála 2019). Špatný 1882 zavádí specifickou frázi „**Reinigung der Uhr — čistění hodin**“ jako vžitý hodinářský úkon. V moderním restaurátorství zahrnuje mechanické (kartáčování, oklepávání), chemické (rozpouštědla, ultrazvuková lázeň) i jemnější metody (paprsek demineralizované vody, mikrokuličkování křemičitým pískem).'
 pribuzne:
   - demontaz
   - restaurovani
@@ -34,8 +34,8 @@ pribuzne:
 references:
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    citace: '„Reinigen čistiti, ciditi. Reinigung f. čistění, cídění; R. der Uhr č. hodin."'
-    note: 'Špatný explicitně uvádí frázi „R. der Uhr — č. hodin" jako vžitý hodinářský úkon, ne jen obecné čištění.'
+    citace: '„Reinigen čistiti, ciditi. Reinigung f. čistění, cídění; R. der Uhr č. hodin.“'
+    note: 'Špatný explicitně uvádí frázi „R. der Uhr — č. hodin“ jako vžitý hodinářský úkon, ne jen obecné čištění.'
     key: spatny-1882
     zoteroKey: W6VEJ854
   - bibKey: boukalOpravyHodinekUrceno1958
@@ -45,7 +45,7 @@ references:
     zoteroKey: KQVUX5CB
   - bibKey: skalaZaverecnaZpravaRestaurovani2019
     title: 'Skála P., *Závěrečná zpráva o restaurování věžních hodin kostela sv. Jiljí v Markvarticích*. 2019.'
-    citace: '„Důkladné očištění od nátěrů a poté nitroředidlem. Po vyschnutí byla napuštěna čistou napouštěcí fermeží."'
+    citace: '„Důkladné očištění od nátěrů a poté nitroředidlem. Po vyschnutí byla napuštěna čistou napouštěcí fermeží.“'
     note: 'Restaurátorský postup pro dřevěné komponenty (sochy apoštolů) — chemické čištění + finální napuštění fermeží.'
     key: skala-2019
     zoteroKey: 2JSQST94
@@ -53,7 +53,7 @@ references:
 
 ## Výklad
 
-**Čištění** je základní restaurátorský a údržbový úkon — odstranění **nečistot, prachového depozitu, koroze, pozdějších nátěrů, ztuhlého oleje a mastnoty** z povrchů hodinového stroje. Špatný 1882 zavádí explicitně **frázi „Reinigung der Uhr — čistění hodin"** jako vžitý hodinářský úkon, ne jen obecné čištění.
+**Čištění** je základní restaurátorský a údržbový úkon — odstranění **nečistot, prachového depozitu, koroze, pozdějších nátěrů, ztuhlého oleje a mastnoty** z povrchů hodinového stroje. Špatný 1882 zavádí explicitně **frázi „Reinigung der Uhr — čistění hodin“** jako vžitý hodinářský úkon, ne jen obecné čištění.
 
 ### Typické situace, kdy se čistí
 
@@ -83,7 +83,7 @@ references:
 
 ### Skála — čištění historických věžních strojů
 
-Skála 2019 pro Markvartice popisuje: *„Důkladné očištění od nátěrů a poté nitroředidlem. Po vyschnutí byla napuštěna čistou napouštěcí fermeží."*
+Skála 2019 pro Markvartice popisuje: *„Důkladné očištění od nátěrů a poté nitroředidlem. Po vyschnutí byla napuštěna čistou napouštěcí fermeží.“*
 
 Tj. **dvojfázové** čištění:
 1. Mechanické a chemické odstranění starých nátěrů (silně rozpouštědlo)
@@ -93,12 +93,12 @@ Po vyschnutí se dřevěné komponenty (sochy apoštolů u Pražského orloje) *
 
 ### Riziko nadměrného čištění
 
-V restaurátorské praxi platí pravidlo **„méně je více"**: nadměrné čištění může:
+V restaurátorské praxi platí pravidlo **„méně je více“**: nadměrné čištění může:
 - Odstranit **originální patinu** (esteticky cennou, dokládá stáří)
 - Poškodit **měkké povrchy** (zlacení, smaltovaný číselník, malované dřevo)
 - Otevřít **mikrotrhliny** pro vlhkost a další degradaci
 
-Klimszová & Chalupová 2021 (FKR) pro model olomouckého orloje: *„Hlavním cílem restaurování však bylo očištění všech částí předmětu a zároveň zachování a prezentování co nejvíce autentické podoby díla divákovi."* — tj. čištění s ohledem na **zachování autenticity**, ne na maximální „nový" vzhled.
+Klimszová & Chalupová 2021 (FKR) pro model olomouckého orloje: *„Hlavním cílem restaurování však bylo očištění všech částí předmětu a zároveň zachování a prezentování co nejvíce autentické podoby díla divákovi.“* — tj. čištění s ohledem na **zachování autenticity**, ne na maximální „nový“ vzhled.
 
 ## Příbuzné termíny
 

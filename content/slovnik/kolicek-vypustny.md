@@ -13,7 +13,7 @@ varianty:
     note: 'Inverzní slovosled — bez sémantického rozdílu, rovnocenné.'
   - term: kolíček
     status: admitted
-    note: 'Krátká forma v kontextu, kde je význam zřejmý („kolíček na hlavním kole zvonicího stroje" — Skála 2013).'
+    note: 'Krátká forma v kontextu, kde je význam zřejmý („kolíček na hlavním kole zvonicího stroje“ — Skála 2013).'
     doloženo: 'Skála 2013'
   - term: spouštěcí palec
     status: admitted
@@ -24,10 +24,10 @@ prekladyDe:
     genus: m
   - term: Hebestift
     genus: m
-    note: 'Obecnější DE termín pro „zvedací kolíček".'
+    note: 'Obecnější DE termín pro „zvedací kolíček“.'
 prekladyEn:
   - term: lifting pin
-    zdroj: 'Berner, *Illustrated Professional Dictionary of Horology* (heslo „pin"); také „release pin"'
+    zdroj: 'Berner, *Illustrated Professional Dictionary of Horology* (heslo „pin“); také „release pin“'
   - term: release pin
 prekladyFr:
   - term: cheville de levée
@@ -72,9 +72,9 @@ references:
 
 Skála 2013 zachycuje **tři fáze evoluce vypouštění** Pražského orloje:
 
-- **Do 1629**: bicí stroj byl umístěn shora ve věži, vypouštění probíhalo **„úderem palice"** — primitivní mechanismus, kdy padající palice úderem vyrazila zámek.
-- **Od 1629** (přemístění bicího stroje dolů k orloji): zavedeno **„vypouštění s náběhem, prováděné kolíčkem na hlavním kole zvonicího stroje"** — modernější princip s plynulým zvednutím páky.
-- **Od 1865**: změněno na **„kolíky na slunečním kole"** — vypouštění napojené přímo na hodinovou ručku (sluneční kolo se otočí 1× za den), s adekvátně upraveným uchycením zapadacího raménka.
+- **Do 1629**: bicí stroj byl umístěn shora ve věži, vypouštění probíhalo **„úderem palice“** — primitivní mechanismus, kdy padající palice úderem vyrazila zámek.
+- **Od 1629** (přemístění bicího stroje dolů k orloji): zavedeno **„vypouštění s náběhem, prováděné kolíčkem na hlavním kole zvonicího stroje“** — modernější princip s plynulým zvednutím páky.
+- **Od 1865**: změněno na **„kolíky na slunečním kole“** — vypouštění napojené přímo na hodinovou ručku (sluneční kolo se otočí 1× za den), s adekvátně upraveným uchycením zapadacího raménka.
 
 ### Počet kolíčků
 
@@ -88,10 +88,10 @@ Skála 2013 zachycuje **tři fáze evoluce vypouštění** Pražského orloje:
 
 ## Reference
 
-> „[Signálový stroj má] … 14 — perovník; 15 — vypouštěcí páčka; 16 — **vypouštěcí kolíček**; 17 — vačka."
+> „[Signálový stroj má] … 14 — perovník; 15 — vypouštěcí páčka; 16 — **vypouštěcí kolíček**; 17 — vačka.“
 > — BUREŠ, Josef. *Hodinové stroje III.* SPN, Praha 1974 (popis sériového signálového stroje).
 
-> „**Spouštěcí palec** ručkového pastorku pomalu zdvihá spouštěcí páku, která svým druhým ramenem nadzdvihuje zapadací páku."
+> „**Spouštěcí palec** ručkového pastorku pomalu zdvihá spouštěcí páku, která svým druhým ramenem nadzdvihuje zapadací páku.“
 > — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 93–94 (kapesní hodiny, funkční analogie).
 
 > „Když byl bicí stroj přemístěn z věže k orloji (pravděpodobně v roce 1629), bylo vypouštění na palici změněno na **vypouštění s náběhem, prováděné kolíčkem na hlavním kole zvonicího stroje**. V roce 1865 pak bylo (v důsledku změny způsobu vypouštění — nově **kolíky na slunečním kole**) změněno uchycení zapadacího raménka a raménko je nyní upevněno na dlouhém vodorovném rameni otočně uloženém na střední svislé plotně rámu."

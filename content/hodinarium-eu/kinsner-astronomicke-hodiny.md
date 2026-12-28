@@ -175,7 +175,7 @@ Nejvíce zdokumentovaný kus dodal Kinšner v roce 1897 **do prezidia sněmovny 
 
 Tisk obecně psal o orloji **pochvalně** a vzbuzoval tím i zájem mezi poslanci. Zdůrazňovala se *„důmyslnost snaživého živnostníka, jehož práce by si zasloužila podpory”*. Po více než roce provozu vystavil **K. Erhard, c. k. inspektor budovy říšské rady**, na Kinšnerovu žádost potvrzení (Vídeň, 28. května 1898):
 
-> *„K Vašemu dotazu ze dne 6. května 1898 sděluji Vám, že astronomické hodiny, které jste pro presidium vys. sněmovny poslanců rakouské rady říšské dne 21. března 1897 dodal, od té doby bezvadně jsou v činnosti. Jest mi potěšením, že mohu Vám to sděliti."*
+> *„K Vašemu dotazu ze dne 6. května 1898 sděluji Vám, že astronomické hodiny, které jste pro presidium vys. sněmovny poslanců rakouské rady říšské dne 21. března 1897 dodal, od té doby bezvadně jsou v činnosti. Jest mi potěšením, že mohu Vám to sděliti.“*
 >
 > *— K. Erhard, c. k. inspektor budovy říšské rady*
 

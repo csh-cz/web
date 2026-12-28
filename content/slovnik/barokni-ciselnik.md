@@ -5,7 +5,7 @@ kategorie: mechanika
 varianty:
   - term: barokní číselník
     status: preferred
-    note: 'Moderní cs odborný termín pro typ věžního číselníku **dominantní v Evropě 17.–18. století**, s charakteristickým schématem: dvě soustředné stupnice (vnější hodinová I–XII + vnitřní čtvrťová I–IIII) a dvě „prohozené" ručky (delší hodinová + kratší minutová).'
+    note: 'Moderní cs odborný termín pro typ věžního číselníku **dominantní v Evropě 17.–18. století**, s charakteristickým schématem: dvě soustředné stupnice (vnější hodinová I–XII + vnitřní čtvrťová I–IIII) a dvě „prohozené“ ručky (delší hodinová + kratší minutová).'
     doloženo: 'Skála 2005; NPÚ MIS Markvartice 2017; NPÚ Jičín 2016'
   - term: dvojkruhový věžní číselník
     status: admitted
@@ -17,7 +17,7 @@ prekladyDe:
   - term: barockes Turmuhrzifferblatt
     note: 'DE popisný termín.'
   - term: doppelte konzentrische Stundenanzeige
-    note: 'DE popisný — „dvojitá soustředná stupnice hodin".'
+    note: 'DE popisný — „dvojitá soustředná stupnice hodin“.'
 prekladyEn:
   - term: baroque tower clock dial
     note: 'Anglosaská hodinářská tradice.'
@@ -37,11 +37,11 @@ references:
     key: skala-2005
   - bibKey: npuMisMarkvartice2017
     title: 'NPÚ ÚOP Josefov, *Návrh na prohlášení věžních hodin kostela sv. Jiljí v Markvarticích za kulturní památku*. 24. 1. 2017.'
-    citace: '„Hodinová ručka byla větší, dosahovala ke středům cifer I–XII vyznačeným po obvodu ciferníku, a menší ručka minutová dosahovala jen k cifrám I–IIII menšího minutového ciferníku vyznačeného uvnitř ciferníku hodinového. Ručky a cifry byly pravděpodobně zlaceny."'
+    citace: '„Hodinová ručka byla větší, dosahovala ke středům cifer I–XII vyznačeným po obvodu ciferníku, a menší ručka minutová dosahovala jen k cifrám I–IIII menšího minutového ciferníku vyznačeného uvnitř ciferníku hodinového. Ručky a cifry byly pravděpodobně zlaceny.“'
     key: npu-markvartice
   - bibKey: knesplRomualdBozekNeue2024
     title: 'Božek R., *Nové městské hodiny (Die neue Stadtuhr)*. 1859 (ed. Knespl 2024).'
-    citace: '„Snadné a pohodlné odečítání času je vlastním účelem všech hodin a proto nejdůležitějším prvkem na vnější straně každých hodin zejména věžních nebo pouličních, jsou jejich číselníky. … Čím více se číslice prodlužují, tím kratší, a tedy méně viditelná je hodinová ručka což je rozhodně špatně."'
+    citace: '„Snadné a pohodlné odečítání času je vlastním účelem všech hodin a proto nejdůležitějším prvkem na vnější straně každých hodin zejména věžních nebo pouličních, jsou jejich číselníky. … Čím více se číslice prodlužují, tím kratší, a tedy méně viditelná je hodinová ručka což je rozhodně špatně.“'
     note: 'Klíčové cs pravidlo design věžních ciferníků 19. století — vysvětluje logiku barokního schématu z hlediska čitelnosti z dálky.'
     key: bozek-1859
     zoteroKey: 99WRKNS4
@@ -58,7 +58,7 @@ references:
 Typický barokní věžní ciferník má **dvě soustředné stupnice**:
 
 1. **Vnější velký kruh** (po obvodu ciferníku) — **římské číslice I–XII** pro hodiny
-2. **Vnitřní menší kruh** (uprostřed ciferníku) — **římské číslice I–IIII** pro 4 čtvrtě jedné hodiny (= „minutový" ciferník v barokním pojetí)
+2. **Vnitřní menší kruh** (uprostřed ciferníku) — **římské číslice I–IIII** pro 4 čtvrtě jedné hodiny (= „minutový“ ciferník v barokním pojetí)
 
 Tomu odpovídají **dvě prohozené ručky proti dnešnímu zvyku**. NPÚ MIS Markvartice 2017 a NPÚ Jičín 2016 popisují schéma identicky:
 
@@ -69,11 +69,11 @@ Tomu odpovídají **dvě prohozené ručky proti dnešnímu zvyku**. NPÚ MIS Ma
 > — NPÚ. *Návrh na prohlášení Markvartice / Jičín za kulturní památku.*
 > 2016, 2017.
 
-## Proč jsou ručky „prohozené" — čtyři důvody
+## Proč jsou ručky „prohozené“ — čtyři důvody
 
 Dnešní pozorovatel je matoucí: na barokním ciferníku je **hodinová ručka delší než minutová**, opačně proti všem moderním hodinám. Důvodů je několik a vzájemně se posilují:
 
-**1. Hodina je důležitější informace než minuta.** V 17.–18. století byl občanský život strukturován hodinami (a kostelní zvon odbíjel hodiny + čtvrti). **Přesná minuta byla irelevantní** pro většinu denních aktivit — důležité bylo „za půl hodiny" nebo „kolem 3. odpolední", ne „v 15:23". Číselník to vizuálně odráží: ručka, která má největší pozornost, musí ukazovat nejdůležitější údaj — a tím je **hodina**, ne minuta.
+**1. Hodina je důležitější informace než minuta.** V 17.–18. století byl občanský život strukturován hodinami (a kostelní zvon odbíjel hodiny + čtvrti). **Přesná minuta byla irelevantní** pro většinu denních aktivit — důležité bylo „za půl hodiny“ nebo „kolem 3. odpolední“, ne „v 15:23“. Číselník to vizuálně odráží: ručka, která má největší pozornost, musí ukazovat nejdůležitější údaj — a tím je **hodina**, ne minuta.
 
 **2. Architektonika ciferníku — každá ručka má vlastní stupnici.** Vnější kruh (hodinový) je velký a daleko od středu; vnitřní kruh (čtvrťový) je menší a blíže ke středu. **Délka ručky musí odpovídat své stupnici**:
 - Hodinová ručka dlouhá → dosahuje na vnější obvodový hodinový kruh
@@ -94,7 +94,7 @@ Není to estetická volba, ale **funkční konvence**. Konečky obou ručiček m
 
 Božkův argument se přímo vztahuje k barokní logice: hodinová ručka **musí** být dlouhá a robustní, jinak utopuje v ornamentu ciferníku. Detailní pojednání o pravidlech čitelnosti viz hlavní heslo [číselník](/slovnik/ciselnik) (sekce *Teorie čitelnosti dle Romualda Božka*).
 
-**4. Kognitivní jednoduchost pro málo gramotnou populaci.** Do konce 18. století byla **většina obyvatel negramotná** — uměli rozeznat polohu ručky vůči hodinovým značkám, ale **neuměli číst číslice** ani sledovat dvě ručky současně. Jeden velký ukazatel (= hodinová ručka) byl **kognitivně snazší** než kombinace „dvě ručky, nezaměňovat, hodinová kratší/tlustější, minutová delší/tenčí". Barokní řešení (dlouhá hodinová + krátká minutová) **redukuje minutu na sekundární — nepovinný — údaj**. Dokud nevíte, jak číst minutu, můžete ignorovat tu krátkou ručku.
+**4. Kognitivní jednoduchost pro málo gramotnou populaci.** Do konce 18. století byla **většina obyvatel negramotná** — uměli rozeznat polohu ručky vůči hodinovým značkám, ale **neuměli číst číslice** ani sledovat dvě ručky současně. Jeden velký ukazatel (= hodinová ručka) byl **kognitivně snazší** než kombinace „dvě ručky, nezaměňovat, hodinová kratší/tlustější, minutová delší/tenčí“. Barokní řešení (dlouhá hodinová + krátká minutová) **redukuje minutu na sekundární — nepovinný — údaj**. Dokud nevíte, jak číst minutu, můžete ignorovat tu krátkou ručku.
 
 ## Místo barokního číselníku ve vývojové linii
 
@@ -193,7 +193,7 @@ V protestantské oblasti severní Evropy (Anglie, Nizozemí) se přechod na mode
 ## Typografie a ornamentální detail barokního ciferníku
 
 - **Římské číslice** dominují (slavnostně, monumentálně)
-- **„IIII" pro 4** (ne IV) — viz hlavní heslo [číselník](/slovnik/ciselnik) sekce o římských číslicích
+- **„IIII“ pro 4** (ne IV) — viz hlavní heslo [číselník](/slovnik/ciselnik) sekce o římských číslicích
 - **Hodinová stupnice na vnějším kruhu** — někdy s **dotted leaders** mezi cifry
 - **Vnitřní čtvrťový ciferník** s I, II, III, IIII v 4 polohách (90° intervaly)
 - **Zlacené cifry a ručky** — typické pro reprezentativní městské hodiny; venkovské černé na bílém pozadí

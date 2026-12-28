@@ -29,15 +29,15 @@ prekladyFr:
 varianty:
   - term: Grahamův krok
     status: preferred
-    note: 'Moderní cs (Bureš 1965, Martínek 1964, Sušický 1900 — „krok Grahamův").'
+    note: 'Moderní cs (Bureš 1965, Martínek 1964, Sušický 1900 — „krok Grahamův“).'
   - term: krok Grahamův
     status: admitted
     note: "Inverze slovního pořadí (Sušický 1900, Království hodin)."
     doloženo: "Sušický 1900; Království hodin"
   - term: klidový kotvový krok
     status: admitted
-    note: 'Obecný cs popisný termín; Bureš 1965 zařazuje Grahamův do skupiny „kroky klidové".'
-    doloženo: 'Bureš 1965, s. 1435 („b — krok Grahamův (obr. 29) ze skupiny kroků klidových")'
+    note: 'Obecný cs popisný termín; Bureš 1965 zařazuje Grahamův do skupiny „kroky klidové“.'
+    doloženo: 'Bureš 1965, s. 1435 („b — krok Grahamův (obr. 29) ze skupiny kroků klidových“)'
   - term: deadbeat krok
     status: admitted
     note: "Anglicismus, v moderní cs textech přípustný."
@@ -59,7 +59,7 @@ references:
     zoteroKey: V4C6HXI4
   - bibKey: buresHodinoveStroje1965
     title: "Bureš J., *Hodinové stroje I*. SPN Praha 1965."
-    pages: 's. 1435–1591 (sekce „Grahamův krok" včetně obr. 29–31)'
+    pages: 's. 1435–1591 (sekce „Grahamův krok“ včetně obr. 29–31)'
     key: bures-1965
     zoteroKey: G8KJDSAC
   - bibKey: kralovstviHodin

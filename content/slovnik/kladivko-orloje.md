@@ -5,7 +5,7 @@ kategorie: bici
 varianty:
   - term: kladivo
     status: archaic
-    note: 'Staročes. orlojový termín (Táborský 1570) pro vnější úderník na zvon ve věži. Funkčně totéž co moderní [kladívko](/slovnik/kladivko); rozdíl je v měřítku (zvon kostelní × cymbál interiérový) a v terminologii (Táborského deminutiv „kladivko" pro vnitřní spouštěcí — viz [palice](/slovnik/palice-orloje)).'
+    note: 'Staročes. orlojový termín (Táborský 1570) pro vnější úderník na zvon ve věži. Funkčně totéž co moderní [kladívko](/slovnik/kladivko); rozdíl je v měřítku (zvon kostelní × cymbál interiérový) a v terminologii (Táborského deminutiv „kladivko“ pro vnitřní spouštěcí — viz [palice](/slovnik/palice-orloje)).'
     doloženo: 'Táborský 1570'
 redirectTo: kladivko
 definice: 'Staročeský orlojový termín (Táborský 1570) pro **vnější úderník na zvon ve věži**. **V moderní češtině se nepoužívá** — používá se [kladívko](/slovnik/kladivko) (jednotně pro úderník na cymbál i zvon). Táborský explicitně rozlišuje *kladivo* (vnější úderník) od *palice* (vnitřní spouštěcí prvek) — viz [palice (orlojní)](/slovnik/palice-orloje).'
@@ -24,7 +24,7 @@ references:
 
 ## Kontext
 
-**„Kladivo"** v hodinářském smyslu je staročeský termín (Táborský 1570) pro vnější úderník na zvon ve věži. Táborský důsledně rozlišuje:
+**„Kladivo“** v hodinářském smyslu je staročeský termín (Táborský 1570) pro vnější úderník na zvon ve věži. Táborský důsledně rozlišuje:
 
 - **kladivo** = vnější úderník na velký kostelní zvon ve věži
 - **[palice](/slovnik/palice-orloje)** = vnitřní spouštěcí prvek bicího ústrojí

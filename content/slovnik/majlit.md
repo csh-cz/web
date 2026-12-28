@@ -12,7 +12,7 @@ varianty:
     note: 'Derivativní forma — zkazit, popřehazovat (přesnost hodin).'
   - term: nemajlit
     status: archaic
-    note: 'Negativní forma (Táborský: „aby hodiny … nemajlily" = aby chodily přesně).'
+    note: 'Negativní forma (Táborský: „aby hodiny … nemajlily“ = aby chodily přesně).'
   - term: majlení
     status: archaic
     note: 'Substantivum — chybný chod, odchylka.'
@@ -35,7 +35,7 @@ prekladyEn:
 prekladyFr:
   - term: marcher mal
     zdroj: 'FR — jít špatně (o hodinách)'
-definice: 'Sloveso: chybit, jít nesprávně, ukazovat odchylně (o hodinách). Z něm. *fehlen* (= chybět, mýlit se). Táborský: „aby hodiny … dobře bily a nemajlily."'
+definice: 'Sloveso: chybit, jít nesprávně, ukazovat odchylně (o hodinách). Z něm. *fehlen* (= chybět, mýlit se). Táborský: „aby hodiny … dobře bily a nemajlily.“'
 pribuzne:
   - bludit
   - coufati

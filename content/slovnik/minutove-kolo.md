@@ -6,18 +6,18 @@ kategorie: mechanika
 varianty:
   - term: minutové kolo
     status: preferred
-    note: 'Primární cs odborný termín — v Sladkovském 1947 doložen 14× (jako „kolo minutové", označení A v převodových vzorcích). Martínek–Řehoř 1964 totéž.'
-    doloženo: 'Sladkovský 1947, kap. „Hodiny strojové" (14×); Martínek–Řehoř 1964, obr. 46'
+    note: 'Primární cs odborný termín — v Sladkovském 1947 doložen 14× (jako „kolo minutové“, označení A v převodových vzorcích). Martínek–Řehoř 1964 totéž.'
+    doloženo: 'Sladkovský 1947, kap. „Hodiny strojové“ (14×); Martínek–Řehoř 1964, obr. 46'
   - term: centrální kolo
     status: admitted
-    note: 'Berner anglicky „centre wheel", obvykle umístěné v centru stroje, nese centrální hřídel.'
+    note: 'Berner anglicky „centre wheel“, obvykle umístěné v centru stroje, nese centrální hřídel.'
   - term: kolo minutové
     status: preferred
     note: 'Inverzní slovosled — Sladkovský 1947 i Martínek–Řehoř 1964 střídavě.'
 prekladyDe:
   - term: Centrumrad
     genus: n
-    zdroj: 'Berner, *Illustriertes Fachlexikon der Uhrmacherei* (heslo „centre wheel" → Centrumrad)'
+    zdroj: 'Berner, *Illustriertes Fachlexikon der Uhrmacherei* (heslo „centre wheel“ → Centrumrad)'
   - term: Zentrumrad
     genus: n
     zdroj: 'Berner — moderní pravopis'
@@ -26,7 +26,7 @@ prekladyDe:
     zdroj: 'Špatný 1882 (Minute → minuta; v ekosystému Minutenrad)'
 prekladyEn:
   - term: centre wheel
-    zdroj: 'Berner, *Illustrated Professional Dictionary of Horology* (heslo „large", II. centre wheel)'
+    zdroj: 'Berner, *Illustrated Professional Dictionary of Horology* (heslo „large“, II. centre wheel)'
   - term: center wheel
     zdroj: 'Berner (US varianta)'
 prekladyFr:
@@ -60,7 +60,7 @@ references:
   - key: berner
     title: 'Illustrated Professional Dictionary of Horology'
     citace: 'centre wheel (US: center wheel): the wheel, usually located in the centre of the movement. The centre wheel carries the cannon pinion.'
-    note: 'dictionary.fhs.swiss (heslo „large" ID 1723).'
+    note: 'dictionary.fhs.swiss (heslo „large“ ID 1723).'
 ---
 
 ## Výklad
@@ -88,11 +88,11 @@ kde **A = minutové kolo**, B = mezitimní, C = krokové, *b/c* = příslušné 
 
 ## Reference
 
-> „**Minutové kolo se otáčí jednou za hodinu** a na jeho ose je upevněna minutová ručka. **Je to kolo centrální, kolem něhož se uspořádává celé soukolí jicí.** Z minutového kola jde převod jednak na ručkové soukolí (motion work), jednak na další kolo jicího soukolí (mezilehlé)."
+> „**Minutové kolo se otáčí jednou za hodinu** a na jeho ose je upevněna minutová ručka. **Je to kolo centrální, kolem něhož se uspořádává celé soukolí jicí.** Z minutového kola jde převod jednak na ručkové soukolí (motion work), jednak na další kolo jicího soukolí (mezilehlé).“
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. 3 *Soukolí*, role minutového kola).
 
-> „Kolik kyvů vykoná za 1 minutu kyvadlo hodin nástěnných, u kterých soukolí jicí má následující počet zubů: **Kolo minutové A = 72**, mezitimní B = 66, pastorek mezitimní b = 6, kolo stupni C = 36, pastorek stupni c = 6."
+> „Kolik kyvů vykoná za 1 minutu kyvadlo hodin nástěnných, u kterých soukolí jicí má následující počet zubů: **Kolo minutové A = 72**, mezitimní B = 66, pastorek mezitimní b = 6, kolo stupni C = 36, pastorek stupni c = 6.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-> „**centre wheel** (US: center wheel): the wheel, usually located in the centre of the movement. The centre wheel carries the cannon pinion."
-> — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „large" ID 1723).
+> „**centre wheel** (US: center wheel): the wheel, usually located in the centre of the movement. The centre wheel carries the cannon pinion.“
+> — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „large“ ID 1723).

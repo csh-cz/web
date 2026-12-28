@@ -43,7 +43,7 @@ Vidlice (něm. *Anker*, fr. *ancre à fourchette*, en. *pallet fork* nebo *lever
 
 Funkce ve dvou krocích:
 
-1. **Palety vidlice** (vstupní a výstupní, typicky z umělého rubínu) zachycují postupně zuby [krokového kola](/slovnik/krokove-kolo). Při každém zachycení a uvolnění jeden zub „proklouzne" — odtud anglický termín *escapement* = únikový mechanismus
+1. **Palety vidlice** (vstupní a výstupní, typicky z umělého rubínu) zachycují postupně zuby [krokového kola](/slovnik/krokove-kolo). Při každém zachycení a uvolnění jeden zub „proklouzne“ — odtud anglický termín *escapement* = únikový mechanismus
 2. **Vlastní vidlice** (druhý konec ramene) tlačí na **safírovou tříhrannou paletku** osazenou na ose [setrvačky](/slovnik/setrvacka), čímž jí předává krátký mechanický impuls, který obnovuje její amplitudu kmitu
 
 ## Geometrie a komponenty

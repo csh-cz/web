@@ -69,7 +69,7 @@ references:
     year: 2001
     type: odkaz
     note: 'Jiná konstrukce: hodiny ze dvou plechovek s korkovým plovákem a ručičkou. Veletrh nápadů učitelů fyziky 6, Olomouc.'
-  - title: 'YouTube: hledání „water clock" — galerie videí'
+  - title: 'YouTube: hledání „water clock“ — galerie videí'
     url: "https://www.youtube.com/results?search_query=water+clock"
     type: odkaz
     note: 'Mnoho vodních hodin v pohybu.'

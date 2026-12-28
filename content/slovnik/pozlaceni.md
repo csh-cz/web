@@ -5,20 +5,20 @@ kategorie: profese
 varianty:
   - term: pozlacení
     status: preferred
-    note: 'Moderní cs odborný termín pro nanesení tenké vrstvy zlata na povrch jiného kovu (mosaz, měď, stříbro) — pro estetické nebo ochranné účely. Špatný 1882: „Vergolden zlatili, pozlatití; Vergoldung f. pozlacení, zlacení; galvanische Vergoldung galvanické pozlacení."'
+    note: 'Moderní cs odborný termín pro nanesení tenké vrstvy zlata na povrch jiného kovu (mosaz, měď, stříbro) — pro estetické nebo ochranné účely. Špatný 1882: „Vergolden zlatili, pozlatití; Vergoldung f. pozlacení, zlacení; galvanische Vergoldung galvanické pozlacení.“'
     doloženo: 'Špatný 1882; Skála (restaurátorské zprávy 2018, 2019, 2021)'
   - term: zlacení
     status: admitted
-    note: 'Synonymum (Špatný 1882: „Vergoldung f. pozlacení, zlacení"). Procesuálnější forma.'
+    note: 'Synonymum (Špatný 1882: „Vergoldung f. pozlacení, zlacení“). Procesuálnější forma.'
   - term: galvanické pozlacení
     status: preferred
-    note: 'Špatný 1882: „galvanische Vergoldung galvanické pozlacení" — moderní metoda od 19. století (Elkington 1840), elektrochemické nanášení zlata.'
+    note: 'Špatný 1882: „galvanische Vergoldung galvanické pozlacení“ — moderní metoda od 19. století (Elkington 1840), elektrochemické nanášení zlata.'
 prekladyDe:
   - term: Vergolden
-    zdroj: 'Špatný 1882: „Vergolden zlatili, pozlatití."'
+    zdroj: 'Špatný 1882: „Vergolden zlatili, pozlatití.“'
   - term: Vergoldung
     genus: f
-    zdroj: 'Špatný 1882: „Vergoldung f. pozlacení, zlacení."'
+    zdroj: 'Špatný 1882: „Vergoldung f. pozlacení, zlacení.“'
   - term: galvanische Vergoldung
     note: 'Galvanické pozlacení — elektrochemická metoda.'
 prekladyEn:
@@ -30,20 +30,20 @@ prekladyFr:
   - term: dorure
     genus: f
     zdroj: 'Mezinárodní restaurátorský termín.'
-definice: 'Nanesení tenké vrstvy zlata na povrch jiného kovu (mosaz, měď, stříbro, ocel) — pro estetické nebo ochranné účely. V hodinářství se pozlacuje **astroláb a indikátory** orlojů (Pražský orloj, Olomoucký orloj), **sluneční a měsíční ručka** (Táborský 1570: „vsazená jest ruka pozlacená"), **číselníky** kvalitních hodinek a **dekorativní prvky pouzder**. Historicky se používala technologie **ohnivého pozlacení** (amalgam zlata se rtutí, vypaří se zahřátím — toxické, zakázané od 20. století); moderní standard je **galvanické pozlacení** (Špatný 1882: „galvanische Vergoldung"), které využívá elektrochemické nanášení v lázni se zlatým elektrolytem.'
+definice: 'Nanesení tenké vrstvy zlata na povrch jiného kovu (mosaz, měď, stříbro, ocel) — pro estetické nebo ochranné účely. V hodinářství se pozlacuje **astroláb a indikátory** orlojů (Pražský orloj, Olomoucký orloj), **sluneční a měsíční ručka** (Táborský 1570: „vsazená jest ruka pozlacená“), **číselníky** kvalitních hodinek a **dekorativní prvky pouzder**. Historicky se používala technologie **ohnivého pozlacení** (amalgam zlata se rtutí, vypaří se zahřátím — toxické, zakázané od 20. století); moderní standard je **galvanické pozlacení** (Špatný 1882: „galvanische Vergoldung“), které využívá elektrochemické nanášení v lázni se zlatým elektrolytem.'
 pribuzne:
   - ruka-orloje
   - cisteni
 references:
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    citace: '„Vergolden zlatili, pozlatití. Vergoldung f. pozlacení, zlacení. Galvanisch galvanický; galvanische Vergoldung galvanické pozlacení. Galvanisiren galvanisovati. Galvanisirung f. galvanisování."'
+    citace: '„Vergolden zlatili, pozlatití. Vergoldung f. pozlacení, zlacení. Galvanisch galvanický; galvanische Vergoldung galvanické pozlacení. Galvanisiren galvanisovati. Galvanisirung f. galvanisování.“'
     note: 'Špatný 1882 už dokumentuje obě technologie — klasické pozlacení i moderní galvanické (Elkington patent 1840).'
     key: spatny-1882
     zoteroKey: W6VEJ854
   - bibKey: taborskyzklokotskehoryZpravaStaromestskemOrloji1570
     title: 'Táborský J., *Zpráva o Staroměstském orloji*. 1570.'
-    citace: '„Vsazená jest ruka pozlacená, kteráž ukazuje na počet hodin."'
+    citace: '„Vsazená jest ruka pozlacená, kteráž ukazuje na počet hodin.“'
     note: 'Doložení pozlacení sluneční ručky Pražského orloje 16. století — pravděpodobně ohnivé pozlacení (rtuťový amalgam).'
     key: taborsky-1570
   - bibKey: skalaZaverecnaZpravaRestaurovani2018
@@ -58,7 +58,7 @@ references:
 **Pozlacení** je nanesení **tenké vrstvy zlata** na povrch jiného kovu (mosaz, měď, stříbro, ocel) pro **estetické nebo ochranné účely**. V hodinářství je tradiční technologie pro:
 
 - **Astroláb a indikátory** velkých orlojů (Pražský, Olomoucký, Strasbourg)
-- **Sluneční a měsíční ručky** orlojů — Táborský 1570: *„vsazená jest ruka pozlacená"*
+- **Sluneční a měsíční ručky** orlojů — Táborský 1570: *„vsazená jest ruka pozlacená“*
 - **Číselníky** kvalitních hodinek (typicky 18karátové zlato)
 - **Pouzdra** zlatých hodinek a dekorativní prvky
 
@@ -79,7 +79,7 @@ references:
 2. Předmět zahřátý ohněm na 350 °C
 3. Rtuť odpaří (toxický výpar), zlato zůstává na povrchu
 
-**Problém**: rtuťové výpary jsou silně toxické (Minamata, otrava centrálního nervového systému). Pozlatičství 18.–19. století (např. v Pražském hradě) mělo velmi krátkou životnost — *„zlatníci si nedožili padesát"*. Od poloviny 20. století **zakázáno** ve vyspělých zemích.
+**Problém**: rtuťové výpary jsou silně toxické (Minamata, otrava centrálního nervového systému). Pozlatičství 18.–19. století (např. v Pražském hradě) mělo velmi krátkou životnost — *„zlatníci si nedožili padesát“*. Od poloviny 20. století **zakázáno** ve vyspělých zemích.
 
 ### Galvanické pozlacení (moderní standard)
 

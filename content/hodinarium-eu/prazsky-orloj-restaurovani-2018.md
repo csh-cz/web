@@ -41,7 +41,7 @@ Hlavní [jicí stroj](/slovnik/krok) v dřevěné skříni je středověkého p�
 
 Skála ve zprávě k tomu poznamenává:
 
-> „U složitějších věžních strojů (orloje, astronomické hodiny) ukazovací stroj zahrnuje mnohonásobné výstupy — kromě běžných ručiček i indikátor astronomického data, fází měsíce, znamení zvěrokruhu, kalendářů, planetních pohybů. Seřízení záběru ozubení vyžaduje individuální posouzení pro každý výstup."
+> „U složitějších věžních strojů (orloje, astronomické hodiny) ukazovací stroj zahrnuje mnohonásobné výstupy — kromě běžných ručiček i indikátor astronomického data, fází měsíce, znamení zvěrokruhu, kalendářů, planetních pohybů. Seřízení záběru ozubení vyžaduje individuální posouzení pro každý výstup.“
 > — SKÁLA, Petr. *Závěrečná zpráva o restaurování stroje a příslušenství Pražského orloje a věžních hodin na věži Staroměstské radnice.* Prosinec 2018.
 
 ### 2. Podružné stroje za číselníky

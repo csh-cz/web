@@ -27,10 +27,10 @@ pribuzne:
 - **Lupe** / **konvexní sklo** — vypouklé pro lupový efekt nad datem
 
 Pro montáž do pouzdra:
-- **Falz auf Glas** → „úžlabí, žlábek na sklíčko" — drážka v obroučku
+- **Falz auf Glas** → „úžlabí, žlábek na sklíčko“ — drážka v obroučku
  pouzdra, do které sklíčko zaskočí
 - **Glasreifen** → obroučku okolo skla
-- *Einspringen des Glasreifens* → „zaskočení obroučku na sklíčko" —
+- *Einspringen des Glasreifens* → „zaskočení obroučku na sklíčko“ —
  kompresivní montáž
 
 **Materiály** (chronologicky):
@@ -51,16 +51,16 @@ Pro montáž do pouzdra:
 
 ## Reference
 
-> „Cylinderglas n. sklíčko navalcovky."
+> „Cylinderglas n. sklíčko navalcovky.“
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882, heslo Cylinder-.
 
-> „Falz f. drážka; auf Glas úžlabí, žlábek na sklíčko."
+> „Falz f. drážka; auf Glas úžlabí, žlábek na sklíčko.“
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882, heslo Falz.
 
-> „das Einspringen des Glasreifens → zaskočení o broučku na sklíčko."
+> „das Einspringen des Glasreifens → zaskočení o broučku na sklíčko.“
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882.
 
-> „safírové sklo a průhled" *(standardní popis kvalitních mechanických hodinek)*
+> „safírové sklo a průhled“ *(standardní popis kvalitních mechanických hodinek)*
 > — KNESPL, David. *Marco Lang. Saský patriot.* HodinyKlenoty 2014, popis kalibrů Lange.
 
 <!-- Obrázky: zatím chybí — návrh: srovnání plexi vs safír po 5 letech nošení; macro detail Verneuil safírového skla -->

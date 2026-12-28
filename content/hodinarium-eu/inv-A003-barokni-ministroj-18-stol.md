@@ -67,7 +67,7 @@ Kola jsou železná, s výjimkou nepůvodního mosazného krokového kola a mezi
 
 ## Historie hodin
 
-V Městském muzeu ve Zlatých Horách je uložen obsáhlý spis **Stavebně historický průzkum farního kostela Nanebevzetí Panny Marie ve Zlatých Horách** autorů N. Gyryczkové a A. Grůzy z roku 1999. Elaborát podává komplexní historickou analýzu založenou na studiu archivních pramenů uložených v Zemském archivu v Opavě, jeho pobočce v Olomouci a v Okresním archivu v Jeseníku. K hodinovému stroji se zde však nachází pouze jediná informace: „… 15. srpna 1880 odpoledne udeřil blesk a poškodil západní stěnu kostela a číselník hodin." První nepřímé zmínky o kostele jsou z roku 1339 a opět z let 1376–1377.
+V Městském muzeu ve Zlatých Horách je uložen obsáhlý spis **Stavebně historický průzkum farního kostela Nanebevzetí Panny Marie ve Zlatých Horách** autorů N. Gyryczkové a A. Grůzy z roku 1999. Elaborát podává komplexní historickou analýzu založenou na studiu archivních pramenů uložených v Zemském archivu v Opavě, jeho pobočce v Olomouci a v Okresním archivu v Jeseníku. K hodinovému stroji se zde však nachází pouze jediná informace: „… 15. srpna 1880 odpoledne udeřil blesk a poškodil západní stěnu kostela a číselník hodin.“ První nepřímé zmínky o kostele jsou z roku 1339 a opět z let 1376–1377.
 
 ![Kostel Nanebevzetí Panny Marie ve Zlatých Horách](/img/vez/ZlateHory/kostel_Zlate_Hory.jpg)
 

@@ -45,4 +45,4 @@ Tento exponát představuje surrerwerk v **elektrické verzi**, která je směs�
 
 ![Ozubené kolo s kolíky — pohled 2](/img/decin_surrerwerk/s2.jpg)
 
-*Podrobný text převzat z článku **Petra Krále** „Neobvyklý bicí elektrický stroj Brillié" (hodinarium.eu). Text k expozici: Český spolek horologický.*
+*Podrobný text převzat z článku **Petra Krále** „Neobvyklý bicí elektrický stroj Brillié“ (hodinarium.eu). Text k expozici: Český spolek horologický.*

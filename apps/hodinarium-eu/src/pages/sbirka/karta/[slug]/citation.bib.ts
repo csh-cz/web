@@ -5,7 +5,7 @@
  *
  * Entry type: @misc — generic non-article. BibTeX nemá dedicated
  * entry pro sbírkový předmět, @misc je standardní fallback (s `note`
- * doplňujícím sémantiku „Sbírkový předmět; inv. č. …").
+ * doplňujícím sémantiku „Sbírkový předmět; inv. č. …“).
  *
  * Content-Type: `application/x-bibtex`. Disposition `attachment`
  * pro download flow v prohlížeči.

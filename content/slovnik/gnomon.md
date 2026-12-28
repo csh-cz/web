@@ -26,7 +26,7 @@ pribuzne:
 
 ## Výklad
 
-V hodinářské terminologii (Sušický 1900) je gnómon označován českým termínem **ukazovák** (od „ukazovati"), případně popisně **tyčinka kovová**. Termín gnómon je u Sladkovského vázán k **antickým monumentálním tyčím** přes 20 m vysokým, které sloužily nejen k měření času, ale i jako orientační body, kompasy a vědecké pomůcky:
+V hodinářské terminologii (Sušický 1900) je gnómon označován českým termínem **ukazovák** (od „ukazovati“), případně popisně **tyčinka kovová**. Termín gnómon je u Sladkovského vázán k **antickým monumentálním tyčím** přes 20 m vysokým, které sloužily nejen k měření času, ale i jako orientační body, kompasy a vědecké pomůcky:
 
 > „Za tím účelem stavěny byly ve starověku na veřejných místech štíhlé, přes 20 metrů vysoké jehlany, zvané gnomony, jako první pomůcky k určování času. … S počátku délka a později i směr jich stínů sloužily ku měření uplynulé doby. Čtyřhranné tyto jehlany byly postaveny tak, že strany jejich označovaly zároveň strany světové."
 
@@ -36,7 +36,7 @@ Tedy gnómon je etymologicky a historicky **starší pojem** (řec. γνώμων
 
 Sušický cituje slovo **polární výška** ve smyslu výška nebeského pólu nad horizontem (= zeměpisná šířka):
 
-> „Aby pro určitou polární výšku byly sluneční hodiny správně zařízeny, třeba by ukazovák hodin měl rovnoběžný směr s osou světovou."
+> „Aby pro určitou polární výšku byly sluneční hodiny správně zařízeny, třeba by ukazovák hodin měl rovnoběžný směr s osou světovou.“
 
 ## Příbuzné termíny
 
@@ -44,10 +44,10 @@ Sušický cituje slovo **polární výška** ve smyslu výška nebeského pólu 
 
 ## Reference
 
-> „Ve středu horní části je tyčinka kovová čili ukazovák, jehož stín na přímky hodinové dopadající, vyznačuje tu neb onu hodinu denní."
+> „Ve středu horní části je tyčinka kovová čili ukazovák, jehož stín na přímky hodinové dopadající, vyznačuje tu neb onu hodinu denní.“
 > — SUŠICKÝ, V. R. *Hodinářství.* 1900.
 
-> „Štíhlé, přes 20 metrů vysoké jehlany, zvané gnomony, jako první pomůcky k určování času."
+> „Štíhlé, přes 20 metrů vysoké jehlany, zvané gnomony, jako první pomůcky k určování času.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
 <!-- Obrázky: zatím chybí — návrh: foto gnómonu / ukazováku z dochovaných slunečních hodin -->

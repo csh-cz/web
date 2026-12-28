@@ -10,7 +10,7 @@ varianty:
     doloženo: 'Táborský 1570'
   - term: tryblík
     status: archaic
-    note: 'Zdrobnělina, Táborský 1570: „tři tryblíkové, kteřížto ta tři kola vedou".'
+    note: 'Zdrobnělina, Táborský 1570: „tři tryblíkové, kteřížto ta tři kola vedou“.'
     doloženo: 'Táborský 1570'
   - term: tribus
     status: archaic
@@ -27,7 +27,7 @@ redirectTo: pastorek
 prekladyDe:
   - term: Trieb
     genus: m
-    zdroj: 'Berner, *Illustriertes Fachlexikon der Uhrmacherei*; Špatný 1882. Etymologie cs „trýbu" z DE *Trieb*.'
+    zdroj: 'Berner, *Illustriertes Fachlexikon der Uhrmacherei*; Špatný 1882. Etymologie cs „trýbu“ z DE *Trieb*.'
   - term: Ritzel
     genus: n
     zdroj: 'Berner — alternativní DE termín.'
@@ -58,11 +58,11 @@ references:
 
 ## Kontext
 
-**„Trýb"** (varianty *tryblík*, *tribus*) je staročeský termín z hodinářské terminologie 16. století, doložený především **Janem Táborským** v *Zprávě o Staroměstském orloji* (1570). Označuje **malé hnací kolo s ozubením** = pastorek. Slovo je přejato z německého **Trieb** (= pohon, hnací kolo); latinizovaná varianta *tribus* odráží humanistický úzus 16. století.
+**„Trýb“** (varianty *tryblík*, *tribus*) je staročeský termín z hodinářské terminologie 16. století, doložený především **Janem Táborským** v *Zprávě o Staroměstském orloji* (1570). Označuje **malé hnací kolo s ozubením** = pastorek. Slovo je přejato z německého **Trieb** (= pohon, hnací kolo); latinizovaná varianta *tribus* odráží humanistický úzus 16. století.
 
 Táborský popisuje pastorky pohánějící minutní chod orloje:
 
-> *„Druhé kolo dobře mnoho menší sedí nad ním s svým triblíkem; … tří tryblíkové, kteřížto ta tři kola vedou."*
+> *„Druhé kolo dobře mnoho menší sedí nad ním s svým triblíkem; … tří tryblíkové, kteřížto ta tři kola vedou.“*
 
 Od 19. století (Špatný 1882) se v hodinářské terminologii ustaluje moderní termín **[pastorek](/slovnik/pastorek)**. Toto heslo slouží jen jako **historická poznámka pro čtenáře pramenů 16.–18. století**.
 

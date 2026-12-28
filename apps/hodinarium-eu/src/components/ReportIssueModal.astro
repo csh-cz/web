@@ -1,13 +1,13 @@
 ---
 /**
- * Editor-only „Nahlásit problém" + „Upravit" — floating buttons + modal form.
+ * Editor-only „Nahlásit problém“ + „Upravit“ — floating buttons + modal form.
  *
  * Visible only when editor is authenticated (CF Access session). Hydrate
  * logic v Base.astro fetcheuje `/api/cms/auth/user` a pokud authenticated,
  * nastaví `body[data-editor-mode="true"]`. Tahle komponenta se na to
  * pověsí přes CSS (`body:not([data-editor-mode]) .fab-stack { display:none }`).
  *
- * **„Upravit" FAB renderuje SERVER-SIDE** (issue #36), nikoli přes JS inject.
+ * **„Upravit“ FAB renderuje SERVER-SIDE** (issue #36), nikoli přes JS inject.
  * Předtím Base.astro JS injektoval FAB až po fetch `/api/admin-session-status`
  * — pokud check selhal (cookie expired, race condition), FAB chyběl i pro
  * přihlášené editory. Statické renderování s data-cms-edit-url z Base props

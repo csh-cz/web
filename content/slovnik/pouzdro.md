@@ -58,13 +58,13 @@ Sladkovský 1947 dokumentuje **chronologii materiálů**:
 
 ## Reference
 
-> „Gehäuse n. pouzdro. Kapsel f. pouzdro."
+> „Gehäuse n. pouzdro. Kapsel f. pouzdro.“
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch für Uhr- und Gehäusemacher.* 1882.
 
-> „V této i pozdější době zhotovená a nádherně vyzdobená pouzdra v barevné malbě zdobí dnes sbírky musejní. Milovníci starožitných hodin naleznou v Uměleckoprůmyslovém museu v Praze malou sbírku těchto skvostných uměleckých památek."
+> „V této i pozdější době zhotovená a nádherně vyzdobená pouzdra v barevné malbě zdobí dnes sbírky musejní. Milovníci starožitných hodin naleznou v Uměleckoprůmyslovém museu v Praze malou sbírku těchto skvostných uměleckých památek.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, kapitola o stříbrných a zlatých kapesních hodinkách 16.–17. století.
 
-> „Po počátečním hledání se preferovaným materiálem stal právě titan. Nejdříve to firma zkoušela se zlatem, platinou a stříbrem, nakonec však převážila funkce nad exkluzivitou."
+> „Po počátečním hledání se preferovaným materiálem stal právě titan. Nejdříve to firma zkoušela se zlatem, platinou a stříbrem, nakonec však převážila funkce nad exkluzivitou.“
 > — KNESPL, David. *Ochs und Junior. Důsledná jednoduchost.* HodinyKlenoty 2014.
 
 <!-- Obrázky: zatím chybí — návrh: rozkreslené pouzdro s popsanými částmi (carrure, fond, lunette, lugs); foto historicky smaltovaného pouzdra -->

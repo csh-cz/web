@@ -9,7 +9,7 @@ varianty:
     doloženo: 'Táborský 1570'
   - term: zfalšován
     status: archaic
-    note: 'Pasivní tvar (Táborský: „byl ten stroj … zfalšován").'
+    note: 'Pasivní tvar (Táborský: „byl ten stroj … zfalšován“).'
   - term: zkazit
     status: preferred
     note: 'Moderní cs ekvivalent.'
@@ -32,7 +32,7 @@ prekladyEn:
 prekladyFr:
   - term: bâcler
     zdroj: 'FR — zfušovat / udělat ledabyle'
-definice: 'Sloveso: udělat falešně, zkazit pokus o opravu, sestavit chybně. Táborský pohrdlivě o stavu orloje po předchozí nekompetentní opravě: „byl ten stroj … zfalšován".'
+definice: 'Sloveso: udělat falešně, zkazit pokus o opravu, sestavit chybně. Táborský pohrdlivě o stavu orloje po předchozí nekompetentní opravě: „byl ten stroj … zfalšován“.'
 pribuzne:
   - zmotrchati
   - majlit

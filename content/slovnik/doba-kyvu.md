@@ -9,7 +9,7 @@ varianty:
     doloženo: 'MR 1964; Hajn 1953'
   - term: perioda
     status: admitted
-    note: 'Mezinárodní fyzikální termín — synonymum k „doba kyvu" v širším smyslu.'
+    note: 'Mezinárodní fyzikální termín — synonymum k „doba kyvu“ v širším smyslu.'
   - term: čas kyvu
     status: admitted
     note: 'Hovorové synonymum.'
@@ -35,7 +35,7 @@ prekladyFr:
   - term: durée d''oscillation
     genus: f
     zdroj: 'FR popisný.'
-definice: 'Perioda jednoho úplného kmitu (kyvu) oscilátoru — čas mezi dvěma průchody nulovou polohou **stejným směrem**, případně mezi dvěma stejnými fázemi pohybu. **Klíčový parametr** oscilátoru. Pro **kyvadlo** se počítá podle rovnice T = 2π·√(L/g) (kde L je [aktivní délka kyvadla](/slovnik/kyvadlo), g tíhové zrychlení). Pro **setrvačku** T = 2π·√(J/D) (kde J je moment setrvačnosti, D direkční moment vlásku). Typické hodnoty: vteřinové kyvadlo má T = 2 s (1 s tam, 1 s zpět); hodinková setrvačka 21 600 bph má T ≈ 0,333 s. **Doba kyvu se prodlužuje s rostoucí [amplitudou](/slovnik/amplituda)** ([cirkulární chyba](/slovnik/cirkularni-chyba)). Pojem **„půldoba kyvu"** (T/2) označuje čas jedné polovinou pohybu — od úvrati do úvrati.'
+definice: 'Perioda jednoho úplného kmitu (kyvu) oscilátoru — čas mezi dvěma průchody nulovou polohou **stejným směrem**, případně mezi dvěma stejnými fázemi pohybu. **Klíčový parametr** oscilátoru. Pro **kyvadlo** se počítá podle rovnice T = 2π·√(L/g) (kde L je [aktivní délka kyvadla](/slovnik/kyvadlo), g tíhové zrychlení). Pro **setrvačku** T = 2π·√(J/D) (kde J je moment setrvačnosti, D direkční moment vlásku). Typické hodnoty: vteřinové kyvadlo má T = 2 s (1 s tam, 1 s zpět); hodinková setrvačka 21 600 bph má T ≈ 0,333 s. **Doba kyvu se prodlužuje s rostoucí [amplitudou](/slovnik/amplituda)** ([cirkulární chyba](/slovnik/cirkularni-chyba)). Pojem **„půldoba kyvu“** (T/2) označuje čas jedné polovinou pohybu — od úvrati do úvrati.'
 pribuzne:
   - kyvadlo
   - setrvacka
@@ -46,8 +46,8 @@ references:
   - bibKey: martinekZakladyHodinarstvi1964
     title: 'Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964, s. 18.'
     pages: "18"
-    citace: '„Doba kyvu se prodlužuje (hodiny se zpožďují), a to tím více, čím více se zvětšuje amplituda."'
-    note: 'MR explicitně mluví o „době kyvu" jako standardním termínu. Souvislost s cirkulární chybou.'
+    citace: '„Doba kyvu se prodlužuje (hodiny se zpožďují), a to tím více, čím více se zvětšuje amplituda.“'
+    note: 'MR explicitně mluví o „době kyvu“ jako standardním termínu. Souvislost s cirkulární chybou.'
     key: mr-1964
     zoteroKey: LXZWE6KE
   - bibKey: miroslavhajnZakladyJemneMechaniky1953
@@ -59,8 +59,8 @@ references:
   - bibKey: buresHodinoveStroje1965
     title: 'Bureš J., *Hodinové stroje I*. SPN, Praha 1965, s. 52.'
     pages: "52"
-    citace: '„Činnou délku fyzického kyvadla tvoří vzdálenost od bodu otáčení (tj. závěsu) do středního bodu kyvu. Střední bod kyvu se nachází u kyvadla fyzického uprostřed mezi středem (těžištěm) čočky a těžištěm kyvadla."'
-    note: 'Bureš definuje „činnou délku kyvadla" L pro výpočet doby kyvu T = 2π√(L/g).'
+    citace: '„Činnou délku fyzického kyvadla tvoří vzdálenost od bodu otáčení (tj. závěsu) do středního bodu kyvu. Střední bod kyvu se nachází u kyvadla fyzického uprostřed mezi středem (těžištěm) čočky a těžištěm kyvadla.“'
+    note: 'Bureš definuje „činnou délku kyvadla“ L pro výpočet doby kyvu T = 2π√(L/g).'
     key: bures-1965
 ---
 

@@ -5,7 +5,7 @@ kategorie: mechanika
 varianty:
   - term: puška
     status: archaic
-    note: 'Staročes. orlojový termín (Táborský 1570) pro dutý hřídel / souosé pouzdro indikátorů. Mimo orlojový kontext v moderní cs nevyskytuje (slovo „puška" má dnes jen význam střelné zbraně).'
+    note: 'Staročes. orlojový termín (Táborský 1570) pro dutý hřídel / souosé pouzdro indikátorů. Mimo orlojový kontext v moderní cs nevyskytuje (slovo „puška“ má dnes jen význam střelné zbraně).'
     doloženo: 'Táborský 1570'
   - term: pouzdro hřídele
     status: preferred
@@ -32,7 +32,7 @@ prekladyFr:
   - term: douille
     genus: f
     zdroj: 'FR — pouzdro'
-definice: 'Dutý hřídel / souosé pouzdro nesoucí indikátory (slunce, měsíc, zodiak) na společné ose. Táborský pokládá *pušku* za klíčový a nejvíce „tajemný" konstrukční prvek Staroměstského orloje.'
+definice: 'Dutý hřídel / souosé pouzdro nesoucí indikátory (slunce, měsíc, zodiak) na společné ose. Táborský pokládá *pušku* za klíčový a nejvíce „tajemný“ konstrukční prvek Staroměstského orloje.'
 pribuzne:
   - herstuk
   - kstudle
@@ -47,7 +47,7 @@ references:
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Heslo Hülse — DE odpovídající moderní cs „pouzdro hřídele"; pro souosé pouzdro typu Táborského pušky se v moderní cs užívá „dutá trubka" či „pouzdro".'
+    note: 'Heslo Hülse — DE odpovídající moderní cs „pouzdro hřídele“; pro souosé pouzdro typu Táborského pušky se v moderní cs užívá „dutá trubka“ či „pouzdro“.'
     key: spatny-1882
 ---
 
@@ -59,14 +59,14 @@ V moderním orlojnictví: **pouzdro souosých hřídelů** (něm. *Hülsen*). Pr
 
 Táborský 1570 explicitně používá oba termíny synonymně:
 
-> *„Toť jest ta puška, o kteréž sem slajchal rozprávku, že by v ní všecka tajnost orloje toho byla zavřína. **Já ji pak jmenuji herštukem** a jsou ti herštukové tři."*
+> *„Toť jest ta puška, o kteréž sem slajchal rozprávku, že by v ní všecka tajnost orloje toho byla zavřína. **Já ji pak jmenuji herštukem** a jsou ti herštukové tři.“*
 
-Tj. Táborský zavádí termín **„herštuk"** (z DE *Härtstück* = kalený díl) jako vlastní synonymum k „pušce" (původně mu předaný termín z ústní tradice). V moderním lexiku se rozlišení udržuje:
+Tj. Táborský zavádí termín **„herštuk“** (z DE *Härtstück* = kalený díl) jako vlastní synonymum k „pušce“ (původně mu předaný termín z ústní tradice). V moderním lexiku se rozlišení udržuje:
 
 - **Puška** = obecně souosé pouzdro indikátorů (dutá trubka)
 - **[Herštuk](/slovnik/herstuk)** = specificky **kalené ložiskové pouzdro** pro čep hřídele (kalená pánev)
 
-Táborského „herštuk" pokrývá oba významy — moderní úzus je rozliší. Viz [herštuk](/slovnik/herstuk) pro kalenou variantu.
+Táborského „herštuk“ pokrývá oba významy — moderní úzus je rozliší. Viz [herštuk](/slovnik/herstuk) pro kalenou variantu.
 
 ## Příbuzné termíny
 

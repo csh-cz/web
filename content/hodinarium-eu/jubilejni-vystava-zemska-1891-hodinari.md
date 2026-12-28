@@ -21,7 +21,7 @@ scrapedAt: "2026-05-18T02:00:00.000Z"
 
 V roce **1891** se v Praze konala **Zemská jubilejní výstava království Českého** — největší cs průmyslová přehlídka 19. století, sto let po jubilejní výstavě 1791. Hodinářskou sekci v pravém křídle paláce průmyslového popsal dobový katalog výstavy:
 
-> „Výroba hodin zastoupena byla zdařile v pravém křídle paláce průmyslového, kde množství přesných a krásně pracovaných výrobků toho druhu kupilo se kolem velkolepé exposice věžních hodin Hainzových."
+> „Výroba hodin zastoupena byla zdařile v pravém křídle paláce průmyslového, kde množství přesných a krásně pracovaných výrobků toho druhu kupilo se kolem velkolepé exposice věžních hodin Hainzových.“
 > — *Jubilejní výstava zemská království Českého v Praze 1891.* Hodinářský oddíl. [Google Books `S9tvQy_8o8EC`]
 
 Tento jediný dochovaný popis hodinářské sekce poskytuje **vzácný snímek české hodinářské scény** koncem 19. století — 17 jmen s konkrétními exponáty, doložené roky aktivity a typologie produkce.
@@ -30,7 +30,7 @@ Tento jediný dochovaný popis hodinářské sekce poskytuje **vzácný snímek 
 
 Katalog uvádí klíčový kvantitativní údaj:
 
-> „Kdežto v Čechách pracovali před sto lety jen 124 mistři hodinářští, přestoupil nyní počet jejich již 1000."
+> „Kdežto v Čechách pracovali před sto lety jen 124 mistři hodinářští, přestoupil nyní počet jejich již 1000.“
 
 To dokumentuje **osminásobný růst počtu hodinářů v Čechách mezi lety 1791 a 1891** — odraz urbanizace, zámožnosti měšťanstva, masového rozšíření hodinek v 19. století a rozšíření výroby věžních hodin do malých obcí (kostely, radnice, školy, továrny).
 
@@ -44,7 +44,7 @@ To dokumentuje **osminásobný růst počtu hodinářů v Čechách mezi lety 17
 
 **[Karel Suchý a synové](/hodinari/karel-suchy-a-synove)** (dvorní dodavatelé) — luxusní segment:
 
-> „Dvorní dodavatelé továrníci Karel Suchý a synové vystavili efektní měsíční opakovací hodiny v gotickém slohu, jakož i roční hodiny."
+> „Dvorní dodavatelé továrníci Karel Suchý a synové vystavili efektní měsíční opakovací hodiny v gotickém slohu, jakož i roční hodiny.“
 
 **[G. Becker, Broumov](/hodinari/g-becker-broumov)** — masová výroba budíků (továrník).
 
@@ -52,16 +52,16 @@ To dokumentuje **osminásobný růst počtu hodinářů v Čechách mezi lety 17
 
 | Hodinář | Lokalita | Exponát |
 |---|---|---|
-| **[Jan Mareš](/hodinari/jan-mares)** | Poděbrady | „čtvrťovým strojem pro věžní hodiny" |
-| **[Karel Adamec](/hodinari/karel-adamec)** | Čáslav | „dva čistě provedené vzorné stroje věžní" |
+| **[Jan Mareš](/hodinari/jan-mares)** | Poděbrady | „čtvrťovým strojem pro věžní hodiny“ |
+| **[Karel Adamec](/hodinari/karel-adamec)** | Čáslav | „dva čistě provedené vzorné stroje věžní“ |
 
 Pro oba je rok **1891 nejstarší jistá datace zralé dílny** — Mareše dosud v soupisu věžních hodin máme od roku 1886 (Slověč), Adamec až od 1910 (Čáslav).
 
 ### Astronomické a komplikované hodiny
 
-> „Veškeru čest činily původci Bart. Štěpánovskému z Kolína veliké astronomické hodiny se zařízením vyrovnávacím v kyvadle."
+> „Veškeru čest činily původci Bart. Štěpánovskému z Kolína veliké astronomické hodiny se zařízením vyrovnávacím v kyvadle.“
 
-> „Nemenší pochvaly zasluhuje chronometr technika Č. Achta z Chomutova."
+> „Nemenší pochvaly zasluhuje chronometr technika Č. Achta z Chomutova.“
 
 ### Pendlovky a stojací hodiny
 
@@ -88,7 +88,7 @@ Skupina hodinářů ze středních Čech vystavila **hodiny natahované jednou z
 
 **[V. Hrdý, Nová Paka](/hodinari/vaclav-hrdy-nova-paka)** — pozoruhodný exponát:
 
-> „Památný orloj na staroměstské radnici v Praze pochází z druhé polovice 15. století [...] a jest vesměs práce česká. Mistrně napodobil jej v malém měřítku na výstavě V. Hrdý z Nové Paky."
+> „Památný orloj na staroměstské radnici v Praze pochází z druhé polovice 15. století [...] a jest vesměs práce česká. Mistrně napodobil jej v malém měřítku na výstavě V. Hrdý z Nové Paky.“
 
 Šlo o **funkční zmenšeninu [Pražského orloje](/zajimavosti/prazsky-orloj-restaurovani-2018)** — typický salonní exponát vystavený jako poklona staročeské tradici.
 
@@ -96,7 +96,7 @@ Skupina hodinářů ze středních Čech vystavila **hodiny natahované jednou z
 
 Katalog dále poznamenává o struktuře výroby:
 
-> „Kyvadlové hodiny v Čechách vyráběné těšily se druhdy dobré pověsti, a z dřevěných hodin toho druhu seznali hodinářství obyvatelé jižního Německa. Kvůli láci poklesla však tato výroba. V oboru ostatním brávají se součásti pro zboží horší jakosti ze Švýcarska, kdežto lepší zboží v tuzemsku se vyrábí."
+> „Kyvadlové hodiny v Čechách vyráběné těšily se druhdy dobré pověsti, a z dřevěných hodin toho druhu seznali hodinářství obyvatelé jižního Německa. Kvůli láci poklesla však tato výroba. V oboru ostatním brávají se součásti pro zboží horší jakosti ze Švýcarska, kdežto lepší zboží v tuzemsku se vyrábí.“
 
 Dva důležité technologické postoje této doby:
 
@@ -109,15 +109,15 @@ Tento popis odpovídá **typickému stavu středoevropského hodinářství kole
 
 Dobový katalog 1891 ve svém úvodu uvádí tradiční legendu:
 
-> „První hodiny se závažím sestavil benediktinský mnich Gerbert okolo r. 990, který později vstoupil na stolec papežský jako Sylvestr II."
+> „První hodiny se závažím sestavil benediktinský mnich Gerbert okolo r. 990, který později vstoupil na stolec papežský jako Sylvestr II.“
 
 **Toto je vyvrácená legenda**, která se v 19. století běžně traduje v populární a popularizační literatuře. Moderní výzkum (Lynn White Jr., John North, *God's Clockmaker* 2005, Nosonovsky 2024) ukazuje, že:
 
 - **Gerbert d'Aurillac** (papež Silvestr II., 999–1003) byl matematik a astronom; je doloženo, že **propagoval astroláb** (přivezl ze Španělska) a sestrojoval **vodní hodiny**, ne mechanické
 - **První mechanické hodiny se závažím a krokem** v Evropě se objevují **až ve 13. století** (cca 1270–1290), pravděpodobně v Itálii nebo Anglii — viz [Pražský orloj — restaurování 2018](/zajimavosti/prazsky-orloj-restaurovani-2018) (kontext středověkého hodinářství) a Nosonovsky *Early Renaissance Concepts of Time and the Invention of Mechanical Clocks* (2024)
-- **Gerbertovi je legenda přisouzena nesprávně** — typický příklad **anachronistické projekce** vrcholné mechaniky 13.–14. století do raného středověku, založené na Gerbertově pověsti „mnicha-vědce"
+- **Gerbertovi je legenda přisouzena nesprávně** — typický příklad **anachronistické projekce** vrcholné mechaniky 13.–14. století do raného středověku, založené na Gerbertově pověsti „mnicha-vědce“
 
-Stejně dobový katalog mylně uvádí „První kapesní hodiny sestrojil Norimberčan Petr Hele 1542" — **Peter Henlein** († 1542) skutečně vyráběl raně mechanické přenosné hodiny (tzv. „Norimberská vejce"), ale šlo o **stolní hodiny s pružinovým pohonem**, ne kapesní hodinky v moderním smyslu.
+Stejně dobový katalog mylně uvádí „První kapesní hodiny sestrojil Norimberčan Petr Hele 1542“ — **Peter Henlein** († 1542) skutečně vyráběl raně mechanické přenosné hodiny (tzv. „Norimberská vejce“), ale šlo o **stolní hodiny s pružinovým pohonem**, ne kapesní hodinky v moderním smyslu.
 
 ## Význam výstavy 1891
 

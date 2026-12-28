@@ -6,17 +6,17 @@ kategorie: mechanika
 varianty:
   - term: mezilehlé kolo
     status: preferred
-    note: 'Primární cs odborný termín — Martínek–Řehoř 1964 systematicky („mezilehlé kolo Z₃" v obr. 46 hlavního soukolí).'
+    note: 'Primární cs odborný termín — Martínek–Řehoř 1964 systematicky („mezilehlé kolo Z₃“ v obr. 46 hlavního soukolí).'
     doloženo: 'Martínek–Řehoř 1964, s. 67, obr. 46'
   - term: kolo mezitimní
     status: preferred
     note: 'Forma užívaná Sladkovským 1947 (14× v učebnici, označení B v převodových vzorcích).'
-    doloženo: 'Sladkovský 1947 („Kolo mezitimní B = 60")'
+    doloženo: 'Sladkovský 1947 („Kolo mezitimní B = 60“)'
   - term: mezitimní kolo
     status: admitted
   - term: třetí kolo
     status: admitted
-    note: 'Z anglické konvence „third wheel" (Berner) — 3. kolo počítáno od pohonu (1. = barrel, 2. = centre, 3. = third).'
+    note: 'Z anglické konvence „third wheel“ (Berner) — 3. kolo počítáno od pohonu (1. = barrel, 2. = centre, 3. = third).'
 prekladyDe:
   - term: Zwischenrad
     genus: n
@@ -26,9 +26,9 @@ prekladyDe:
     zdroj: 'Alternativní DE termín (Mittel- = středový)'
 prekladyEn:
   - term: third wheel
-    zdroj: 'Berner, *Illustrated Professional Dictionary of Horology* (heslo „mobile" — going train: centre, third, fourth, escape)'
+    zdroj: 'Berner, *Illustrated Professional Dictionary of Horology* (heslo „mobile“ — going train: centre, third, fourth, escape)'
   - term: intermediate wheel
-    zdroj: 'Berner — užíváno pro bicí stroj (heslo „week" II.: „in a strike train, the wheel between the barrel and the pin wheel")'
+    zdroj: 'Berner — užíváno pro bicí stroj (heslo „week“ II.: „in a strike train, the wheel between the barrel and the pin wheel“)'
 prekladyFr:
   - term: roue moyenne
     genus: f
@@ -56,7 +56,7 @@ references:
     pages: '67 (obr. 46)'
     zoteroKey: LXZWE6KE
   - key: berner-mobile
-    title: 'Berner — heslo „mobile" (going train)'
+    title: 'Berner — heslo „mobile“ (going train)'
     citace: 'going train: centre pinion, centre wheel, third wheel and pinion, fourth wheel and pinion, and escape pinion.'
     note: 'dictionary.fhs.swiss (ID 2228)'
 ---
@@ -79,9 +79,9 @@ Typické počty zubů:
 
 ### Polysémie u Bernera
 
-Berner rozlišuje **dva významy „intermediate wheel"**:
+Berner rozlišuje **dva významy „intermediate wheel“**:
 1. **going train (jicí soukolí)** — naše **mezilehlé kolo / třetí kolo** (synonymum *third wheel*).
-2. **strike train (bicí stroj)** — *„the wheel between the barrel and the pin wheel"* — to je ale jiné kolo, mezilehlé v BICÍM stroji, nikoli v jicím. V češtině v bicím kontextu spíše „[náběžné kolo](/slovnik/nabezne-kolo)" nebo „mezilehlé bicí kolo".
+2. **strike train (bicí stroj)** — *„the wheel between the barrel and the pin wheel“* — to je ale jiné kolo, mezilehlé v BICÍM stroji, nikoli v jicím. V češtině v bicím kontextu spíše „[náběžné kolo](/slovnik/nabezne-kolo)“ nebo „mezilehlé bicí kolo“.
 
 ## Příbuzné termíny
 
@@ -89,14 +89,14 @@ Berner rozlišuje **dva významy „intermediate wheel"**:
 
 ## Reference
 
-> „**Mezilehlé kolo (třetí kolo) je v jicím soukolí mezi kolem minutovým a kolem vteřinovým.** Jeho úkolem je převést pohyb minutového kola tak, aby vteřinové kolo se otáčelo jednou za minutu. **Mezilehlé kolo samotné se otáčí podle převodu — u běžných hodin přibližně 1× za 8 minut.**"
+> „**Mezilehlé kolo (třetí kolo) je v jicím soukolí mezi kolem minutovým a kolem vteřinovým.** Jeho úkolem je převést pohyb minutového kola tak, aby vteřinové kolo se otáčelo jednou za minutu. **Mezilehlé kolo samotné se otáčí podle převodu — u běžných hodin přibližně 1× za 8 minut.**“
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. 3 *Soukolí*, pozice mezilehlého kola v jicí kaskádě).
 
-> „Pro hodinky: **kolo mezitimní B = 60–75**, pastorek mezitimní b = 8–10."
+> „Pro hodinky: **kolo mezitimní B = 60–75**, pastorek mezitimní b = 8–10.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947 (typové soustavy hlavního soukolí).
 
-> „Běžné uspořádání hlavního soukolí: hnací — minutové kolo Z₂ — **mezilehlé kolo Z₃** — vteřinové kolo Z₄ — krokové kolo Z₅."
+> „Běžné uspořádání hlavního soukolí: hnací — minutové kolo Z₂ — **mezilehlé kolo Z₃** — vteřinové kolo Z₄ — krokové kolo Z₅.“
 > — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 67, obr. 46.
 
-> „**going train**: centre pinion, centre wheel, **third wheel and pinion**, fourth wheel and pinion, and escape pinion."
-> — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „mobile" ID 2228).
+> „**going train**: centre pinion, centre wheel, **third wheel and pinion**, fourth wheel and pinion, and escape pinion.“
+> — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „mobile“ ID 2228).

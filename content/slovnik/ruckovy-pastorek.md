@@ -14,11 +14,11 @@ prekladyDe:
 prekladyEn:
   - term: motion-work pinion
   - term: cannon pinion
-    note: 'V Berner terminologii „cannon pinion" — viz [minutová trubka](/slovnik/minutova-trubka). Funkčně totéž; v cs užíváme „ručkový pastorek" pro motion-work komponentu.'
+    note: 'V Berner terminologii „cannon pinion“ — viz [minutová trubka](/slovnik/minutova-trubka). Funkčně totéž; v cs užíváme „ručkový pastorek“ pro motion-work komponentu.'
 prekladyFr:
   - term: pignon de minuterie
     genus: m
-definice: 'První element [ručkového soukolí (motion work)](/slovnik/ruckove-soukoli) — pastorek pevně nebo třením spojený s minutovým hřídelem; nese **minutovou ručku** a zabírá do [střídného kola](/slovnik/stridne-kolo) (které pak přes střídný pastorek pohání [hodinové kolo](/slovnik/hodinove-kolo)). Berner přibližně odpovídá konceptu „cannon pinion" — viz [minutová trubka](/slovnik/minutova-trubka).'
+definice: 'První element [ručkového soukolí (motion work)](/slovnik/ruckove-soukoli) — pastorek pevně nebo třením spojený s minutovým hřídelem; nese **minutovou ručku** a zabírá do [střídného kola](/slovnik/stridne-kolo) (které pak přes střídný pastorek pohání [hodinové kolo](/slovnik/hodinove-kolo)). Berner přibližně odpovídá konceptu „cannon pinion“ — viz [minutová trubka](/slovnik/minutova-trubka).'
 pribuzne:
   - pastorek
   - minutova-trubka
@@ -76,8 +76,8 @@ V mnoha konstrukcích jde fyzicky o **jednu a tutéž součást**, jen popsanou 
 
 ## Reference
 
-> „**II. skupina** (ručkové soukolí): **1 pastorek ručkový**, 2 střídné kolo, 3 pastorek střídného kola, 4 hodinové kolo."
+> „**II. skupina** (ručkové soukolí): **1 pastorek ručkový**, 2 střídné kolo, 3 pastorek střídného kola, 4 hodinové kolo.“
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 152, obr. 42.
 
-> „**Ručkové soukolí** se skládá z **ručkového pastorku**, střídného kola s pastorkem a hodinového kola, tedy ze dvou záběrových dvojic."
+> „**Ručkové soukolí** se skládá z **ručkového pastorku**, střídného kola s pastorkem a hodinového kola, tedy ze dvou záběrových dvojic.“
 > — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 75, kap. 6.

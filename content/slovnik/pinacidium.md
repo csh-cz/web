@@ -5,7 +5,7 @@ kategorie: mechanika
 varianty:
   - term: pinacidium
     status: archaic
-    note: 'Latinský odborný termín (z řec. πινακίδιον „destička"). U Šlajera 1681 v popisu lůžka Měsíce: provrtaný výstupek vyčnívající z reguly, jenž drží osu měsíčního diferenciálu.'
+    note: 'Latinský odborný termín (z řec. πινακίδιον „destička“). U Šlajera 1681 v popisu lůžka Měsíce: provrtaný výstupek vyčnívající z reguly, jenž drží osu měsíčního diferenciálu.'
     doloženo: 'Balbín (Šlajer) 1681'
   - term: záměrná destička
     status: preferred

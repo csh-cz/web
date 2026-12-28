@@ -47,9 +47,9 @@ Trojí typ podle granularity:
  (= 30 min) + 8 vysokých = 21 úderů. Trvá až 30 sekund.
 
 **Aktivace:**
-- **Repetirstückchen** (Špatný 1882: „spoušť opakovací") — tlačítko
+- **Repetirstückchen** (Špatný 1882: „spoušť opakovací“) — tlačítko
  na pouzdru
-- **Repetirschnürchen** (Špatný: „šňůrka opakovací") — vytahovací
+- **Repetirschnürchen** (Špatný: „šňůrka opakovací“) — vytahovací
  šňůrka na boku pouzdra (starší typ)
 
 ## Příbuzné termíny
@@ -59,13 +59,13 @@ Trojí typ podle granularity:
 
 ## Reference
 
-> „Repetiruhr f. opakovací hodiny, opakovačky. Repetirwerk n. opakovací stroj. Repetiren opakovati; das R. opakování; die Uhr r. lassen nechati hodiny opakovat. Repetirstückchen n. spoušť opakovací. Repetirschnürchen n. šňůrka opakovací."
+> „Repetiruhr f. opakovací hodiny, opakovačky. Repetirwerk n. opakovací stroj. Repetiren opakovati; das R. opakování; die Uhr r. lassen nechati hodiny opakovat. Repetirstückchen n. spoušť opakovací. Repetirschnürchen n. šňůrka opakovací.“
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882, hesla Repet–.
 
-> „Grande sonnerie vynalezl v roce 1859 Henri Golay v Bruselu. Jest to bicí stroj, který samočinně bije hodiny a čtvrtě, stisknutím spouště opakovací bije pak hodiny, čtvrtě a minuty."
+> „Grande sonnerie vynalezl v roce 1859 Henri Golay v Bruselu. Jest to bicí stroj, který samočinně bije hodiny a čtvrtě, stisknutím spouště opakovací bije pak hodiny, čtvrtě a minuty.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-> „Střediskem výroby lepších druhů hodin, zvláště složitých, opakovaček, chronografů a chronometrů, jest Ženeva."
+> „Střediskem výroby lepších druhů hodin, zvláště složitých, opakovaček, chronografů a chronometrů, jest Ženeva.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, kapitola švýcarský průmysl 19. století.
 
 <!-- Obrázky: zatím chybí — návrh: schéma minute repeater mechanism — racks, snail, gongs -->

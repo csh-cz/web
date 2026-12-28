@@ -9,9 +9,9 @@ varianty:
     doloženo: 'Himmler 2006'
   - term: nátahový válec
     status: admitted
-    note: 'Synonymum, Himmler 2006 jej střídá s „nátahovým bubnem".'
+    note: 'Synonymum, Himmler 2006 jej střídá s „nátahovým bubnem“.'
 redirectTo: lanovy-buben
-definice: 'Synonymum k termínu [lanový buben](/slovnik/lanovy-buben) — válcová součást věžního hodinového stroje, na kterou se navíjí lano nesoucí závaží. V současné restaurátorské literatuře (Skála 2018+) převažuje **„lanový buben"**.'
+definice: 'Synonymum k termínu [lanový buben](/slovnik/lanovy-buben) — válcová součást věžního hodinového stroje, na kterou se navíjí lano nesoucí závaží. V současné restaurátorské literatuře (Skála 2018+) převažuje **„lanový buben“**.'
 pribuzne:
   - lanovy-buben
   - zavazi
@@ -21,15 +21,15 @@ references:
   - key: himmler-2006
     title: 'Věžní hodinové stroje ve sbírce Vlastivědného muzea v Olomouci'
     citace: 'Tři nátahové bubny pro jicí stroj a bicí stroje čtvrtí a celých hodin jsou umístěny podélně.'
-    note: 'Himmler užívá střídavě „nátahový buben" a „nátahový válec".'
+    note: 'Himmler užívá střídavě „nátahový buben“ a „nátahový válec“.'
     zoteroKey: BB7EQHPE
 ---
 
 ## Kontext
 
-**„Nátahový buben"** (alt. *nátahový válec*) je přípustné synonymum k termínu [**lanový buben**](/slovnik/lanovy-buben). Užívá je například Himmler 2006 v popisu věžních strojů sbírky VMO Olomouc. V současné české restaurátorské praxi (Skála 2018+) se však ustaluje **„lanový buben"** jako primární termín.
+**„Nátahový buben“** (alt. *nátahový válec*) je přípustné synonymum k termínu [**lanový buben**](/slovnik/lanovy-buben). Užívá je například Himmler 2006 v popisu věžních strojů sbírky VMO Olomouc. V současné české restaurátorské praxi (Skála 2018+) se však ustaluje **„lanový buben“** jako primární termín.
 
-Plný výklad — historie, materiály, terminologie napříč jazyky (Berner *drum* / *tambour* / *Trommel*), staročeské synonyma a polysémie s „bubínkem" pera (Berner *barrel* / *Federhaus*) — viz **[lanový buben](/slovnik/lanovy-buben)**.
+Plný výklad — historie, materiály, terminologie napříč jazyky (Berner *drum* / *tambour* / *Trommel*), staročeské synonyma a polysémie s „bubínkem“ pera (Berner *barrel* / *Federhaus*) — viz **[lanový buben](/slovnik/lanovy-buben)**.
 
 ## Příbuzné termíny
 

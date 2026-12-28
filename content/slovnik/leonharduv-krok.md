@@ -32,7 +32,7 @@ references:
   - bibKey: kralovstviHodin
     title: "Království hodin — Slovníček"
     url: "https://kralovstvihodin.cz/slovnicek/"
-    note: "„krok kotvový leonhardův — volný kotvový Grahamův krok v modifikaci německého hodináře F. Leonharda se segmentovými zakřivenými paletami."
+    note: "„krok kotvový leonhardův — volný kotvový Grahamův krok v modifikaci německého hodináře F. Leonharda se segmentovými zakřivenými paletami.“"
     key: kh-leonharduv
   - bibKey: buresHodinoveStroje1965
     title: "Bureš J., *Hodinové stroje I*. SPN, Praha 1965."

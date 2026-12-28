@@ -30,7 +30,7 @@ Materiál palety:
 - **Tradiční**: ocelová paleta v mosazné kotvě (klasické věžní stroje)
 - **Přesné hodinky**: **rubínová paleta** (pallet jewel) — vsazený drahokam, snižuje opotřebení a tření; standardní v kotvových hodinkách 19.–20. století
 
-Šumavský 1851 nemá samostatné heslo „paleta" — používá obecné slovo „ozub" nebo opisuje funkčně. Špatný 1882 zavedl **„ozub kotvičný"** (`Ankerlappen`) jako specializovaný termín. Moderní cs převzala francouzské **„paleta"** (z fr. *palette*).
+Šumavský 1851 nemá samostatné heslo „paleta“ — používá obecné slovo „ozub“ nebo opisuje funkčně. Špatný 1882 zavedl **„ozub kotvičný“** (`Ankerlappen`) jako specializovaný termín. Moderní cs převzala francouzské **„paleta“** (z fr. *palette*).
 
 **Úhly palety:**
 - **Úhel zdvihu** (popudu) — úhel, o nějž se kolo otočí během impulzu (zub klouže po popudné ploše)
@@ -42,16 +42,16 @@ Materiál palety:
 
 ## Reference
 
-> „palety vcházejíci s vydutou a vycházejíci plochou rovnou..."
+> „palety vcházejíci s vydutou a vycházejíci plochou rovnou...“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, sekce o kotvovém kroku.
 
-> „úhel klidu rovná se 1° až 2°" + „palety a rovná se 0,35 rozdělení."
+> „úhel klidu rovná se 1° až 2°“ + „palety a rovná se 0,35 rozdělení.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, geometrie kroku.
 
-> „Ankerlappen → ozub kotvičný; Ankerlappenstein → kamínek ozubový; Ankerschräge → úkos kotvičný."
+> „Ankerlappen → ozub kotvičný; Ankerlappenstein → kamínek ozubový; Ankerschräge → úkos kotvičný.“
 > — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882.
 
-> „**V ramenech [krátkoramenné kotvy] jsou profrézovány drážky pro palety, které jsou do drážek vsazeny a přitaženy ocelovou destičkou a dvěma šroubky. Toto řešení usnadňuje i opravu kroku** — vychozené plochy popudu můžeme přebrousit a paletu vysunout."
+> „**V ramenech [krátkoramenné kotvy] jsou profrézovány drážky pro palety, které jsou do drážek vsazeny a přitaženy ocelovou destičkou a dvěma šroubky. Toto řešení usnadňuje i opravu kroku** — vychozené plochy popudu můžeme přebrousit a paletu vysunout.“
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 179.
 
 <!-- Obrázky: zatím chybí — návrh: schéma palet kotvy ze Sladkovského 1947 nebo Sauniera 1887 -->

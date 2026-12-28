@@ -12,7 +12,7 @@ prekladyEn:
 prekladyFr:
   - term: horloger
     genus: m
-definice: "Řemeslník zhotovující, opravující a udržující hodiny. Cechovní mistr v 16.–19. století; po průmyslové revoluci se profese rozpadla na **výrobní specialisty** (manufaktura) a **opraváře/servisera** (městští hodináři). Dnes v ČR akreditován učební obor „Hodinář\"; v restaurátorství samostatný subobor (zámecké, kostelní hodiny)."
+definice: "Řemeslník zhotovující, opravující a udržující hodiny. Cechovní mistr v 16.–19. století; po průmyslové revoluci se profese rozpadla na **výrobní specialisty** (manufaktura) a **opraváře/servisera** (městští hodináři). Dnes v ČR akreditován učební obor „Hodinář“; v restaurátorství samostatný subobor (zámecké, kostelní hodiny)."
 pribuzne:
   - pouzdrar
   - prazska-skola
@@ -54,13 +54,13 @@ hodinářských **odborných škol**:
 
 ## Reference
 
-> „Uhrmacher m. hodinář. Uhrmacherindustrie f. průmysl hodinářský, hodinářství. Uhrmacherinnung f. cech hodinářský, pořádek hodinářský."
+> „Uhrmacher m. hodinář. Uhrmacherindustrie f. průmysl hodinářský, hodinářství. Uhrmacherinnung f. cech hodinářský, pořádek hodinářský.“
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882, hesla Uhrmacher–.
 
-> „Slovník pro hodináře a pouzdráře hodinářské. Sestavil František Špatný, činný člen jednoty ku povzbuzení průmyslu v Čechách. Vydán nákladem společenstva hodinářského v Praze a jednotlivých členů řečeného společenstva."
+> „Slovník pro hodináře a pouzdráře hodinářské. Sestavil František Špatný, činný člen jednoty ku povzbuzení průmyslu v Čechách. Vydán nákladem společenstva hodinářského v Praze a jednotlivých členů řečeného společenstva.“
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch für Uhr- und Gehäusemacher.* 1882, titulní list.
 
-> „abychom vychovali zdatné mistry cechu hodinářského"
+> „abychom vychovali zdatné mistry cechu hodinářského“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, předmluva.
 
 <!-- Obrázky: zatím chybí — návrh: dobová litografie hodinářské dílny 19. století; foto současného restaurátora při práci -->

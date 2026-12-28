@@ -63,7 +63,7 @@ export const spolky: Spolek[] = [
     zeme: 'DE',
     popis:
       'Spolek pečující o astronomický orloj v rostockém Mariánském kostele. '
-      + 'Pořadatel mezinárodních symposií „Mittelalterliche astronomische Großuhren".',
+      + 'Pořadatel mezinárodních symposií „Mittelalterliche astronomische Großuhren“.',
     web: 'http://www.astronomischeuhr.de/',
     typ: 'spolek',
     spoluprace: true,
@@ -162,7 +162,7 @@ export const kontakty: KontaktUdalost[] = [
     partnerSlug: 'astronomische-uhr-rostock',
     popis:
       'Účast čtyř členů spolku (Knespl, Baudisch, Skála, Himmler) na VII. mezinárodním '
-      + 'symposiu „Mittelalterliche astronomische Großuhren" v rostocké St.-Marien-Kirche. '
+      + 'symposiu „Mittelalterliche astronomische Großuhren“ v rostocké St.-Marien-Kirche. '
       + 'David Knespl tam přednesl referát Petra Skály o Pražském orloji. Při této příležitosti '
       + 'jsme navázali plodné přátelství s Deutsche Gesellschaft für Chronometrie.',
     akceSlug: 'rostock-2022',
@@ -184,9 +184,9 @@ export const kontakty: KontaktUdalost[] = [
     smer: 'spolecne',
     partner: 'Vlastivědné muzeum v Olomouci',
     popis:
-      'Výstava „Olomoucký orloj — 500 let od první písemné zmínky". '
+      'Výstava „Olomoucký orloj — 500 let od první písemné zmínky“. '
       + 'Radim Himmler byl kurátorem výstavy a autorem monografie '
-      + '„Olomoucký orloj: historie v obrazech a faktech" (VMO 2019, '
+      + '„Olomoucký orloj: historie v obrazech a faktech“ (VMO 2019, '
       + 'ISBN 978-80-85037-96-8). Knespl a Šimek vytvořili repliku '
       + 'číselníkového patra dle Fischerova zobrazení z 1805, '
       + 'Marušák a Král počítačový emulátor renesanční verze orloje. '

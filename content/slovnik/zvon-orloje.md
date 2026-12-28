@@ -8,7 +8,7 @@ varianty:
     note: 'Velký bicí zvon na věži orloje — odbíjí hodiny silným úderem kladiva. Klíčový rozdíl proti [cymbálu](/slovnik/cymbal) (menší zvonek interiérového stroje): zvon je velký kostelní zvon zavěšený ve věžovém patře.'
   - term: zvonec
     status: archaic
-    note: 'Staročes. termín (Táborský 1570) pro signální zvonek (Vorschlag) zvonící krátký signál chvíli před vlastním bitím. V moderní praxi nahrazen termíny „signální zvonek" / „předbicí zvonek".'
+    note: 'Staročes. termín (Táborský 1570) pro signální zvonek (Vorschlag) zvonící krátký signál chvíli před vlastním bitím. V moderní praxi nahrazen termíny „signální zvonek“ / „předbicí zvonek“.'
     doloženo: 'Táborský 1570'
   - term: zvoneček
     status: admitted

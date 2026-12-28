@@ -51,12 +51,12 @@ references:
   - key: berner
     title: 'Illustrated Professional Dictionary of Horology / Dictionnaire professionnel illustré de l''horlogerie'
     citace: 'pinion n. pignon n. m. Trieb m. Toothed wheel of small diameter, generally driven by a wheel of larger diameter. The teeth of a pinion are called leaves.'
-    note: 'dictionary.fhs.swiss (heslo „pinion")'
+    note: 'dictionary.fhs.swiss (heslo „pinion“)'
 ---
 
 ## Výklad
 
-**Pastorek** je malé ozubené kolo s **6 až 14 zuby** (zuby pastorku se historicky nazývaly **„cévy"** — *leaves* / *Triebstöcke*; u starých strojů byly skutečně cévovité — kulaté kolíky v cévové kleci), které zabírá do většího ozubeného kola soukolí. Funguje jako **hnací člen převodu**: za jedno otočení pastorku se větší kolo otočí o úhel odpovídající poměru zubů (pastorek 8 zubů × kolo 64 zubů → kolo se otočí 1× za 8 otoček pastorku).
+**Pastorek** je malé ozubené kolo s **6 až 14 zuby** (zuby pastorku se historicky nazývaly **„cévy“** — *leaves* / *Triebstöcke*; u starých strojů byly skutečně cévovité — kulaté kolíky v cévové kleci), které zabírá do většího ozubeného kola soukolí. Funguje jako **hnací člen převodu**: za jedno otočení pastorku se větší kolo otočí o úhel odpovídající poměru zubů (pastorek 8 zubů × kolo 64 zubů → kolo se otočí 1× za 8 otoček pastorku).
 
 ### Funkce v hodinovém stroji
 
@@ -66,11 +66,11 @@ Každé hodinové soukolí obsahuje **kaskádu pastorků** — výstup z bubnu (
 
 - **Mosazný pastorek** s frézovanými zuby — standard moderních strojů od 19. století.
 - **Ocelový pastorek** — pro velké namáhání (hlavní převody věžních strojů).
-- **Cévový pastorek** — historický (16.–18. stol.), kulaté ocelové kolíky zalisované mezi dvě kovové plotničky. Skála 2013 popisuje cévy „pevně aretované rohatkou" v Pražském orloji. Dnes restaurátorská kuriozita.
+- **Cévový pastorek** — historický (16.–18. stol.), kulaté ocelové kolíky zalisované mezi dvě kovové plotničky. Skála 2013 popisuje cévy „pevně aretované rohatkou“ v Pražském orloji. Dnes restaurátorská kuriozita.
 
-### Historický český termín „trýb"
+### Historický český termín „trýb“
 
-V starší české hodinářské terminologii (Táborský 1570) se používal termín **[trýb](/slovnik/tryb)** (s variantami *tryblík*, *tribus*) — etymologicky z DE *Trieb*. V 19. století (Špatný 1882) byl nahrazen termínem „pastorek".
+V starší české hodinářské terminologii (Táborský 1570) se používal termín **[trýb](/slovnik/tryb)** (s variantami *tryblík*, *tribus*) — etymologicky z DE *Trieb*. V 19. století (Špatný 1882) byl nahrazen termínem „pastorek“.
 
 ## Příbuzné termíny
 
@@ -81,14 +81,14 @@ V starší české hodinářské terminologii (Táborský 1570) se používal te
 > „**Pastorek je malé ozubené kolo s počtem zubů obvykle 6 až 14.** V hodinovém stroji jsou pastorky **vždy hnanými členy převodu** — větší ozubené kolo pohání menší pastorek. **Pastorek musí být přesně koncentrický s hřídelí a jeho zuby musí mít přesný profil** (cykloidní nebo modifikovaný evolventní), neboť každá nepřesnost převodu se projeví **přímo v chodu hodin**."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. 3 *Soukolí*, geometrie a požadavky na pastorky).
 
-> „**Trieb** — pastorek."
+> „**Trieb** — pastorek.“
 > — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882.
 
-> „V praksi stanovíme výšku klenutí kola, pohánějícího **pastorek o 6 nebo 7 zubech 0,45 rozdělení, pro 8 až 10zubý pastorek 0,5 rozdělení a pro 12 a 14zubý pastorek 0,55 a 0,57 rozdělení**. **Šířka zubu pastorku rovná se 1/6 rozdělení**."
+> „V praksi stanovíme výšku klenutí kola, pohánějícího **pastorek o 6 nebo 7 zubech 0,45 rozdělení, pro 8 až 10zubý pastorek 0,5 rozdělení a pro 12 a 14zubý pastorek 0,55 a 0,57 rozdělení**. **Šířka zubu pastorku rovná se 1/6 rozdělení**.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947 (heslo doloženo 105×).
 
-> „U hlavního soukolí je každé ozubené kolo hnací, kdežto **pastorek je hnaný**. Ozubené kolo bývá obvykle **mosazné**, **pastorek ocelový (obvykle kalený)**. Kalená leštěná ocel má při styku s tvrdou mosazí výhodné třecí podmínky."
+> „U hlavního soukolí je každé ozubené kolo hnací, kdežto **pastorek je hnaný**. Ozubené kolo bývá obvykle **mosazné**, **pastorek ocelový (obvykle kalený)**. Kalená leštěná ocel má při styku s tvrdou mosazí výhodné třecí podmínky.“
 > — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964.
 
-> „**pinion** n. **pignon** n. m. **Trieb** m. Toothed wheel of small diameter, generally driven by a wheel of larger diameter. The teeth of a pinion are called leaves."
-> — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „pinion").
+> „**pinion** n. **pignon** n. m. **Trieb** m. Toothed wheel of small diameter, generally driven by a wheel of larger diameter. The teeth of a pinion are called leaves.“
+> — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „pinion“).

@@ -48,7 +48,7 @@ Správně jdoucí podružné hodiny se přepojí samočinně při dosažení sv�
 
 Během jedné hodiny lze tak vyrovnat 10 minut předběhnutí nebo 15 minut zpoždění. Pokud je odchylka velká a interval přepnutí leží v době, kdy jsou vysílány stejné impulzy po obou vodičích, k seřízení nedojde.
 
-Kuriózní bylo, že získané hodiny byly přestavěny tak, že vodič A byl trvale připojen na přepínací kontakt a hodiny byly připojeny na normální dvoudrátový rozvod. Patrně původní ústředna IBM byla nahrazena „Elektročasem" a ve všech hodinách přepojili dráty.
+Kuriózní bylo, že získané hodiny byly přestavěny tak, že vodič A byl trvale připojen na přepínací kontakt a hodiny byly připojeny na normální dvoudrátový rozvod. Patrně původní ústředna IBM byla nahrazena „Elektročasem“ a ve všech hodinách přepojili dráty.
 
 ## Hlavní hodiny IBM — třídrátový systém
 

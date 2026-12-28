@@ -29,7 +29,7 @@ Hodiny jdou na 4,5 voltovou baterii a jsou spínané přímo kontaktem na hříd
 
 **Ruský budík SLAVA**
 
-**![ruský budík SLAVA — elektronický budík s impulzem do setrvačky, popud obousměrný; vahadla setrvačky s permanentním magnetem a nemagnetickou protiváhou kmitají nad i pod cívkou elektromagnetu, elektronika s jedním tranzistorem, klasický „Vágnerův kladívkový" zvonek](/img/elektrika/slava.jpg)** **Hodiny s impulzem do setrvačky, spínaní elektronicky, popud obousměrný.**
+**![ruský budík SLAVA — elektronický budík s impulzem do setrvačky, popud obousměrný; vahadla setrvačky s permanentním magnetem a nemagnetickou protiváhou kmitají nad i pod cívkou elektromagnetu, elektronika s jedním tranzistorem, klasický „Vágnerův kladívkový“ zvonek](/img/elektrika/slava.jpg)** **Hodiny s impulzem do setrvačky, spínaní elektronicky, popud obousměrný.**
 
 Detail tohoto "kroku" je zde uveden jako ukázka novějšího řešení. Nad i pod cívkou elektromagnetu kmitají vahadla setrvačky s permanentním magnetem a nemagnetickou protiváhou. Krokové kolo je střídavě postrkováno z obou stran. Elektronika je realizována obvodem s jedním tranzistorem.
 

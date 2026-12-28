@@ -41,7 +41,7 @@ const categoryLabelsForClient = Object.fromEntries(
       </button>
     </div>
     <!-- Audit C3 (a11y 2026-05-08): listbox NEMÁ aria-live, jinak SR čte všech
-         12 výsledků pokaždé. Krátké shrnutí počtu („8 výsledků") jde do
+         12 výsledků pokaždé. Krátké shrnutí počtu („8 výsledků“) jde do
          samostatného visually-hidden status nodu níže. -->
     <div id="search-results" class="search-results" role="listbox" aria-label="Výsledky vyhledávání">
       <p class="search-hint">
@@ -337,6 +337,7 @@ const categoryLabelsForClient = Object.fromEntries(
 
 <script is:inline define:vars={{ cdnBase: cdnUrl('/img/'), categoryLabels: categoryLabelsForClient }}>
   let fuse = null;
+  let catalogData = null; // řádky ze search-data.json (stahují se jednou)
   let activeIdx = -1;
   let lastResults = [];
   let mode = 'semantic';  // 'semantic' (server, primární) | 'keyword' (Fuse, instant, fallback)
@@ -354,14 +355,54 @@ const categoryLabelsForClient = Object.fromEntries(
     if (!query) {
       statusEl.textContent = '';
     } else if (count === 0) {
-      statusEl.textContent = `Žádný výsledek pro „${query}"`;
+      statusEl.textContent = `Žádný výsledek pro „${query}“`;
     } else {
-      statusEl.textContent = `${count} ${count === 1 ? 'výsledek' : count < 5 ? 'výsledky' : 'výsledků'} pro „${query}"`;
+      statusEl.textContent = `${count} ${count === 1 ? 'výsledek' : count < 5 ? 'výsledky' : 'výsledků'} pro „${query}“`;
     }
   }
   const tabs = document.querySelectorAll('.search-mode-tab');
 
   // categoryLabels předány z frontmatter přes define:vars — jediný zdroj pravdy.
+
+  // Data se stahují až s prvním hledáním (src/pages/search-data.json.ts).
+  async function ensureCatalog() {
+    if (catalogData) return catalogData;
+    const res = await fetch('/search-data.json');
+    if (!res.ok) throw new Error(`search-data.json: ${res.status}`);
+    catalogData = await res.json();
+    return catalogData;
+  }
+
+  // Inventární číslo („A199“, „inv. č. P102“, i bez nul navíc) → přesná shoda
+  // podle adresy karty. Sémantické ani přibližné hledání čísla nerozliší.
+  const invKey = (letters, digits) => letters.toLowerCase() + Number(digits);
+  async function findByInventoryNumber(q) {
+    const m = /^(?:inv\.?\s*)?(?:č\.?\s*)?([a-z]{0,2})\s?(\d{1,4})$/i.exec(q);
+    if (!m) return [];
+    const wanted = invKey(m[1], m[2]);
+    try {
+      return (await ensureCatalog())
+        .filter((e) => {
+          const s = /^inv-([a-z]*)(\d+)/i.exec(e.s);
+          return s && invKey(s[1], s[2]) === wanted;
+        })
+        .map((item) => mapFuseResult({ item }));
+    } catch (err) {
+      console.warn('Inventory number lookup failed:', err);
+      return [];
+    }
+  }
+
+  // Přesné shody podle inventárního čísla první, zbytek bez opakování.
+  const withExact = (exact, items) => [
+    ...exact,
+    ...items.filter((it) => !exact.some((x) => x.href === it.href)),
+  ];
+
+  async function searchKeyword(q) {
+    const f = await ensureFuse();
+    return withExact(await findByInventoryNumber(q), f.search(q).map(mapFuseResult));
+  }
 
   async function ensureFuse() {
     if (fuse) return fuse;
@@ -370,10 +411,7 @@ const categoryLabelsForClient = Object.fromEntries(
     // `import('fuse.js')` by na produkci selhal ("Failed to resolve module
     // specifier 'fuse.js'"). Verze pinnutá na fuse.js z package.json (7.3.0).
     const Fuse = (await import('https://cdn.jsdelivr.net/npm/fuse.js@7.3.0/dist/fuse.mjs')).default;
-    // Data se stahují až s prvním hledáním (src/pages/search-data.json.ts).
-    const res = await fetch('/search-data.json');
-    if (!res.ok) throw new Error(`search-data.json: ${res.status}`);
-    fuse = new Fuse(await res.json(), {
+    fuse = new Fuse(await ensureCatalog(), {
       keys: [
         { name: 't', weight: 2 },     // title (nejvyšší priorita)
         { name: 'e', weight: 1 },     // excerpt
@@ -472,7 +510,7 @@ const categoryLabelsForClient = Object.fromEntries(
     const cat = categoryLabels[item.c] ?? '';
     const year = item.y ? ' · ' + item.y : '';
     const newCats = ['sbirka','konstrukce','projekty','virtualni-muzeum','muzea','zajimavosti'];
-    const href = newCats.includes(item.c) ? `/${item.c}/${item.s}` : `/clanky/${item.s}`;
+    const href = /^inv-/.test(item.s) ? `/sbirka/karta/${item.s}` : newCats.includes(item.c) ? `/${item.c}/${item.s}` : `/clanky/${item.s}`;
     return {
       title: item.t,
       titleHtml,
@@ -482,6 +520,12 @@ const categoryLabelsForClient = Object.fromEntries(
       href,
       thumb: item.th,
     };
+  }
+
+  // Karty nemají shrnutí, popis se skládá ze štítků. Vnitřní označení
+  // („hlavni-sal“) se vynechají, zůstanou čitelné údaje („Sál věžních hodin“).
+  function popisZTagu(tags) {
+    return (tags ?? []).filter((t) => !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(t)).slice(0, 5).join(' · ');
   }
 
   // Mapovač Semantic API odpovědi → unified shape.
@@ -499,7 +543,7 @@ const categoryLabelsForClient = Object.fromEntries(
     const metaParts = [collLabel, catLabel, r.year].filter(Boolean);
     return {
       title: r.title,
-      excerpt: (r.summary || '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/[*`]|\\(?=")/g, '') || (r.tags?.length ? r.tags.slice(0, 5).join(' · ') : ''),
+      excerpt: (r.summary || '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/[*`]|\\(?=")/g, '') || popisZTagu(r.tags),
       meta: metaParts.join(' · '),
       href: r.url,
       // Index vrací cestu /img/…, soubory jsou ale na CDN
@@ -518,8 +562,7 @@ const categoryLabelsForClient = Object.fromEntries(
       t.classList.toggle('is-active', active);
       t.setAttribute('aria-selected', active ? 'true' : 'false');
     });
-    const f = await ensureFuse();
-    const items = f.search(q).map(mapFuseResult);
+    const items = await searchKeyword(q);
     activeIdx = items.length > 0 ? 0 : -1;
     render(q, items, banner ? { mode: 'fulltext', fallbackReason: banner } : {});
   }
@@ -560,7 +603,9 @@ const categoryLabelsForClient = Object.fromEntries(
       return;
     }
 
-    const items = (data.results ?? []).map(mapSemanticResult);
+    const exact = await findByInventoryNumber(q);
+    if (input.value.trim() !== q) return; // mezitím se dotaz změnil
+    const items = withExact(exact, (data.results ?? []).map(mapSemanticResult));
     activeIdx = items.length > 0 ? 0 : -1;
     render(q, items, { mode: data.mode, fallbackReason: data.fallback_reason });
   }
@@ -577,8 +622,7 @@ const categoryLabelsForClient = Object.fromEntries(
     }
     if (mode === 'keyword') {
       timer = setTimeout(async () => {
-        const f = await ensureFuse();
-        const items = f.search(q).map(mapFuseResult);
+        const items = await searchKeyword(q);
         activeIdx = items.length > 0 ? 0 : -1;
         render(q, items);
       }, 80);
@@ -606,8 +650,7 @@ const categoryLabelsForClient = Object.fromEntries(
       if (mode === 'semantic') {
         runSemantic(q);
       } else {
-        ensureFuse().then((f) => {
-          const items = f.search(q).map(mapFuseResult);
+        searchKeyword(q).then((items) => {
           activeIdx = items.length > 0 ? 0 : -1;
           render(q, items);
         });

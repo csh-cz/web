@@ -42,7 +42,7 @@ tradice + středoevropské obchodní pozice.
 **Moderní fáze** (od 1860):
 
 - **Václav Krečmer** — výrobník věžních hodin, autor přednášky
- „o hodinářském průmyslu ve Francii a Švýcarsku" v Průmyslové
+ „o hodinářském průmyslu ve Francii a Švýcarsku“ v Průmyslové
  jednotě 1871. Inspirace pro Špatného slovník.
 - **František Špatný** (1882) — Německo-český slovník pro hodináře a
  pouzdráře, vydán pražským hodinářským společenstvem.
@@ -66,13 +66,13 @@ tradice + středoevropské obchodní pozice.
 
 ## Reference
 
-> „Na prvním místě stojí pražský orloj, který zámečník Jan Růže v roce 1480 zhotovil a Jan Táborský z Klokotské Hory, společně s Danielem Skřivanem, v roce 1552 zdokonalil."
+> „Na prvním místě stojí pražský orloj, který zámečník Jan Růže v roce 1480 zhotovil a Jan Táborský z Klokotské Hory, společně s Danielem Skřivanem, v roce 1552 zdokonalil.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-> „Z císařských hodinářů zdomácněl v Novém městě Kunrát Steffenbauer, rodem Švýcar. R. 1605 přijal měšťanské právo… Od císaře Rudolfa obdržel privilegium na slévání cymbálů."
+> „Z císařských hodinářů zdomácněl v Novém městě Kunrát Steffenbauer, rodem Švýcar. R. 1605 přijal měšťanské právo… Od císaře Rudolfa obdržel privilegium na slévání cymbálů.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-> „Po delším pobytu ve Francii a Švýcarsku pana Václava Krečmera, hodináře, později výrobníka věžních hodin, měl on dne 26. ledna 1871 v průmyslové jednotě v Praze českou přednášku o hodinářském průmyslu ve Francii a Švýcarsku."
+> „Po delším pobytu ve Francii a Švýcarsku pana Václava Krečmera, hodináře, později výrobníka věžních hodin, měl on dne 26. ledna 1871 v průmyslové jednotě v Praze českou přednášku o hodinářském průmyslu ve Francii a Švýcarsku.“
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882, předmluva (geneze slovníku).
 
 <!-- Obrázky: zatím chybí — návrh: Pražský orloj historický + foto Sladkovského učebnice 1947 -->

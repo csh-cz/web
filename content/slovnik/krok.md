@@ -47,7 +47,7 @@ Krok je **centrálním pojmem hodinářské konstrukce** — přesnost hodin je 
 2. **Popud** — během průchodu nulou kyvadla / setrvačky paleta klouže po šikmé ploše zubu, předává energii oscilátoru
 3. **Pád** — paleta uvolní zub, soukolí se otočí o jeden zub až do další klidové polohy
 
-V češtině termín **„krok"** razil Špatný 1882 (před tím se používaly kalky z němčiny: „hák anglický" pro anglický kotvový krok, „spravovací stroj v hodinkách" pro Hemmung obecně, viz Šumavský 1851). Etymologicky pravděpodobně z analogie pravidelného kráčení.
+V češtině termín **„krok“** razil Špatný 1882 (před tím se používaly kalky z němčiny: „hák anglický“ pro anglický kotvový krok, „spravovací stroj v hodinkách“ pro Hemmung obecně, viz Šumavský 1851). Etymologicky pravděpodobně z analogie pravidelného kráčení.
 
 ## Rozdělení kroků (Bureš 1965)
 
@@ -59,7 +59,7 @@ Hodinářská učebnice **Bureš J., *Hodinové stroje I*** (SPN, Praha 1965, s.
 | **Klidové kroky** | Kotva při překyvu **nevrací zub zpět**, krokové kolo zůstává v klidu. | Grahamův, Brocotův kolíčkový, Amantův kolíčkový |
 | **Volné kroky** | Regulátor přichází do styku s krokovým kolem **jen v okamžiku impulsu**, dále kýve volně. | chronometrový (Le Roy, Earnshaw), volný kotvový (Mudge), válečkový |
 
-V opravářské praxi se podle Bureše ve vratných krocích setkáme s pěti typy (v.k., sloupkový, černoleský, kolíčkový, kotoučkový — *„částečně vratný"*). U klidových přidává **dvojí druh kotvy** (Grahamova × Amantova). Kuriozity řadí do skupin **diferenciálních** a **zarážkových** (přímé i nepřímé).
+V opravářské praxi se podle Bureše ve vratných krocích setkáme s pěti typy (v.k., sloupkový, černoleský, kolíčkový, kotoučkový — *„částečně vratný“*). U klidových přidává **dvojí druh kotvy** (Grahamova × Amantova). Kuriozity řadí do skupin **diferenciálních** a **zarážkových** (přímé i nepřímé).
 
 ## Hlavní typy kroků (chronologicky)
 - **vřetenový krok** (~13. stol., anonymně)
@@ -80,16 +80,16 @@ V opravářské praxi se podle Bureše ve vratných krocích setkáme s pěti ty
 > „Kroky dělíme na několik skupin: podle provedení krokového kola a kotvy, podle přenosu síly na regulátor, nebo podle vynálezce. Vžité je rozdělení podle toho, jak se chová krokové kolo při překyvu kyvadla. … Podle zmíněného hlediska, jak se chová krokové kolo při překyvu kyvadla, dělíme kroky do tří základních skupin: 1. kroky vratné, 2. kroky klidové, 3. kroky volné."
 > — BUREŠ, Josef. *Hodinové stroje I — pro 1. ročník odborných učilišť a učňovských škol, učební obor 0463 hodinář, hodinářka.* Státní pedagogické nakladatelství, Praha 1965, s. 97.
 
-> „Robertův krok je klidový kotvový krok s kolíčkovým krokovým kolem a se středově umístěnou kotvou."
+> „Robertův krok je klidový kotvový krok s kolíčkovým krokovým kolem a se středově umístěnou kotvou.“
 > — KNESPL, David. *Robertův krok – oprava chybného označení hodinového kroku.* Zpravodaj Společnosti přátel starožitných hodin, 38/2023, s. 10.
 
 > „Robertem Hookem 1676 vynalezený anglický zvratný krok, který londýnský hodinář William Clement v roce 1680 do hodinářství zavedl. Jiří Graham, rovněž londýnský hodinář, narozený 1673 v Horsgillu, zemřel 1751 v Londýně, přeměnil tento krok v roce 1720 tím způsobem, že zvratné plochy kotvy upravil na plochy klidu a kolo stupni nechal zabírati směrem opačným."
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, kapitola o krocích.
 
-> „spravovací stroj v hodinkách" → die Hemmung
+> „spravovací stroj v hodinkách“ → die Hemmung
 > — ŠUMAVSKÝ, Josef Franta. *Česko-německý slovník.* 1851, heslo Spravov-ací.
 
-> „Hemmung, f. zadrženi, zastaweni." (= ne hodinářský termín v 1846, jen obecné „zastavení")
+> „Hemmung, f. zadrženi, zastaweni.“ (= ne hodinářský termín v 1846, jen obecné „zastavení“)
 > — ŠUMAVSKÝ, Josef Franta. *Deutsch-böhmisches Wörterbuch.* 1844, A–J. [archive.org `bub_gb_3ehJAAAAcAAJ`]
 
 <!-- Obrázky: zatím chybí — k doplnění z Dietzschold 1894 Tafel 4 -->

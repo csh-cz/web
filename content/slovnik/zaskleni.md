@@ -5,17 +5,17 @@ kategorie: profese
 varianty:
   - term: zasklení
     status: preferred
-    note: 'Moderní cs odborný termín pro **nasazení skleněné výplně** do skříně hodin (typicky kolem číselníku nebo víka pouzdra). Špatný 1882 specificky pokrývá: „Verglasen zasklili; Verglasung des Uhrkastens zasklení skříně na hodiny."'
+    note: 'Moderní cs odborný termín pro **nasazení skleněné výplně** do skříně hodin (typicky kolem číselníku nebo víka pouzdra). Špatný 1882 specificky pokrývá: „Verglasen zasklili; Verglasung des Uhrkastens zasklení skříně na hodiny.“'
     doloženo: 'Špatný 1882'
   - term: prosklení
     status: admitted
     note: 'Synonymum — méně technický registr.'
 prekladyDe:
   - term: Verglasen
-    zdroj: 'Špatný 1882: „Verglasen zasklili; Verglast zasklený."'
+    zdroj: 'Špatný 1882: „Verglasen zasklili; Verglast zasklený.“'
   - term: Verglasung
     genus: f
-    zdroj: 'Špatný 1882: „Verglasung f. zasklení; Verglasung des Uhrkastens zasklení skříně na hodiny."'
+    zdroj: 'Špatný 1882: „Verglasung f. zasklení; Verglasung des Uhrkastens zasklení skříně na hodiny.“'
 prekladyEn:
   - term: glazing
     zdroj: 'Mezinárodní termín.'
@@ -23,7 +23,7 @@ prekladyFr:
   - term: vitrage
     genus: m
     zdroj: 'Mezinárodní termín.'
-definice: 'Nasazení **skleněné výplně** do skříně hodin — typicky kolem **číselníku** (ochranný kruhový plát před ručkami), do **dvířek pouzdra** (přední či zadní okna stojacích hodin), nebo do **víka kapesního nebo náramkového pouzdra** (sklíčko). Špatný 1882 specificky pokrývá tuto restaurátorskou/výrobní operaci jako „**Verglasung des Uhrkastens — zasklení skříně na hodiny**". V restaurátorské praxi je zasklení častou součástí oprav historických hodin (rozbité sklíčko, prasklý kryt číselníku); důležitá je volba **vhodného typu skla** podle stáří originálu.'
+definice: 'Nasazení **skleněné výplně** do skříně hodin — typicky kolem **číselníku** (ochranný kruhový plát před ručkami), do **dvířek pouzdra** (přední či zadní okna stojacích hodin), nebo do **víka kapesního nebo náramkového pouzdra** (sklíčko). Špatný 1882 specificky pokrývá tuto restaurátorskou/výrobní operaci jako „**Verglasung des Uhrkastens — zasklení skříně na hodiny**“. V restaurátorské praxi je zasklení častou součástí oprav historických hodin (rozbité sklíčko, prasklý kryt číselníku); důležitá je volba **vhodného typu skla** podle stáří originálu.'
 pribuzne:
   - sklicko
   - pouzdro
@@ -31,7 +31,7 @@ pribuzne:
 references:
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    citace: '„Verglasen zasklili. Verglast zasklený. Verglasung f. zasklení; Verglasung des Uhrkastens zasklení skříně na hodiny."'
+    citace: '„Verglasen zasklili. Verglast zasklený. Verglasung f. zasklení; Verglasung des Uhrkastens zasklení skříně na hodiny.“'
     note: 'Špatný explicitně rozlišuje sloveso (Verglasen — zasklít), přídavné jméno (Verglast — zasklený) a substantivum (Verglasung — zasklení).'
     key: spatny-1882
     zoteroKey: W6VEJ854
@@ -39,7 +39,7 @@ references:
 
 ## Výklad
 
-**Zasklení** je nasazení **skleněné výplně** do skříně hodin. V hodinářství jde o operaci kombinující řemeslo **hodinářské** (sestava skla v rámu) a **sklenářské** (řezání skla na míru). Špatný 1882 specificky pokrývá tuto operaci jako **„Verglasung des Uhrkastens — zasklení skříně na hodiny"** — jednoslovná fráze označující kompletní zasklení skříně.
+**Zasklení** je nasazení **skleněné výplně** do skříně hodin. V hodinářství jde o operaci kombinující řemeslo **hodinářské** (sestava skla v rámu) a **sklenářské** (řezání skla na míru). Špatný 1882 specificky pokrývá tuto operaci jako **„Verglasung des Uhrkastens — zasklení skříně na hodiny“** — jednoslovná fráze označující kompletní zasklení skříně.
 
 ### Typy zasklení v hodinářství
 

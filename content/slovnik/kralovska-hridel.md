@@ -29,7 +29,7 @@ references:
     note: "Skála 1996 popisuje rozvod královské hřídele na zámku Poděbrady — Janatovo specifické řešení s axiálním ložiskem ze dvou koleček odvalujících se po kruhové podložce."
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Hesla Königswelle, Hauptwelle — DE odpovídající moderní cs „královské hřídeli" jako hlavní rozvodový hřídel věžního stroje.'
+    note: 'Hesla Königswelle, Hauptwelle — DE odpovídající moderní cs „královské hřídeli“ jako hlavní rozvodový hřídel věžního stroje.'
     key: spatny-1882
 ---
 
@@ -61,7 +61,7 @@ U **vícecíferníkových věží** (radniční, zámecké, kostelní typicky 3�
 
 Janatovo specifické řešení v zámku Poděbrady (1870, [Skála 1996](/soupis-veznich-hodin/skala-realizace-podebrady-zamek)):
 
-> *„Typické pro rozvody točivého momentu je uložení těžké svislé královské hřídele rozvodu k ciferníkům na **axiální ložisko sestavené ze dvou koleček odvalujících se po kruhové podložce**."*
+> *„Typické pro rozvody točivého momentu je uložení těžké svislé královské hřídele rozvodu k ciferníkům na **axiální ložisko sestavené ze dvou koleček odvalujících se po kruhové podložce**.“*
 
 Detail je **významný pro restaurátory** — když je stroj demontován pro restaurování, je třeba zachovat originální konstrukci ložisek (nikoli zaměnit za moderní valivá).
 

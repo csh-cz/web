@@ -52,7 +52,7 @@ references:
   - bibKey: kralovstviHodin
     title: "Království hodin — Slovníček"
     url: "https://kralovstvihodin.cz/slovnicek/"
-    note: 'Heslo „motorek krokový" — související komponenta.'
+    note: 'Heslo „motorek krokový“ — související komponenta.'
     key: kh-elektronicky
   - bibKey: buresHodinoveStrojeIII1974
     title: "Bureš J., *Hodinové stroje III*. SPN, Praha 1974."

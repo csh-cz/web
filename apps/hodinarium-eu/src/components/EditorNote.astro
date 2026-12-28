@@ -58,7 +58,7 @@ const defaultTitle: Record<string, string> = {
 const heading = title ?? defaultTitle[level];
 
 // Default noteKey: slugify s transliterací diakritiky.
-// Bez transliterace by „Pozor — nejistota" → „pozor--nejistota" a každý
+// Bez transliterace by „Pozor — nejistota“ → „pozor--nejistota“ a každý
 // dvě default-info notes na téže stránce by sdílely stejný klíč
 // (kolize v JS resolve regex). Lepší volat noteKey explicitně, ale
 // fallback musí být injektivní v běžných případech.

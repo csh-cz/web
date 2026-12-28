@@ -12,10 +12,10 @@ varianty:
     note: 'Italský technický termín v moderní gnomonice (Arnaldi 2006/2007 — *Le ore italiane. Origine e declino…*).'
   - term: alla romana
     status: admitted
-    note: 'Italské synonymum — „po římsku" (jihoitalský úzus, zejména v bývalém Papežském státu a v Neapolském království).'
+    note: 'Italské synonymum — „po římsku“ (jihoitalský úzus, zejména v bývalém Papežském státu a v Neapolském království).'
   - term: all''italiana
     status: admitted
-    note: 'Italské synonymum — „po italsku" (severo- a středoitalský úzus).'
+    note: 'Italské synonymum — „po italsku“ (severo- a středoitalský úzus).'
   - term: ore da campanile
     status: admitted
     note: 'Italský termín pro **variantu** ze 17. století — 24. hodina **půl hodiny po západu Slunce** (konec soumraku, signál Ave Maria). Doloženo Vimercato 1565, Scanavacca 1688, Figatelli 1675; jako pevné pravidlo od cca 1670 (Arnaldi 2007).'
@@ -24,40 +24,40 @@ varianty:
     note: 'Latinský termín ze 14.–16. století; označuje totéž ab-occasu počítání ve východní části Říše (Boemia, Slezsko, Rakousy). Bilfinger 1892 cituje pramen rozlišující *italský* (počítání od východu Slunce) a *český* (počítání od západu Slunce). Viz [hodiny celé / česká hodina](/slovnik/hodiny-celeorloje).'
   - term: italsko-boemská hodina
     status: admitted
-    note: 'Souborný moderní badatelský termín pro 24hodinový ab-occasu systém — používáno Ungererem 1926 („heures italiennes ou bohémiennes"), v cs literatuře Šolc 2009 jako „staročeský či italský čas".'
+    note: 'Souborný moderní badatelský termín pro 24hodinový ab-occasu systém — používáno Ungererem 1926 („heures italiennes ou bohémiennes“), v cs literatuře Šolc 2009 jako „staročeský či italský čas“.'
   - term: sistema orario a 6 ore
     status: preferred
     note: 'Italský termín pro **variantu** zavedenou papežem Klimentem VII. (kolem 1537): odbíjení 1–6 čtyřikrát denně (Arnaldi 2006, cit. Ranieri 1887). Užíváno zejména v Papežském státě a Neapolském království; Ungerer 1926 zaznamenává přežívání do počátku 20. století. Český ekvivalent NEEXISTUJE.'
 prekladyDe:
   - term: italische Stunden
     genus: f
-    zdroj: 'DE — italské hodiny (Bilfinger 1892, „italische Zählung").'
+    zdroj: 'DE — italské hodiny (Bilfinger 1892, „italische Zählung“).'
   - term: böhmische Stunden
     genus: f
     zdroj: 'DE — české hodiny (Bilfinger 1892 — paralelní termín pro tutéž 24h ab-occasu metodu v Čechách).'
   - term: Stunden ab occasu
     genus: f
-    zdroj: 'DE latinizující — „hodiny od západu Slunce" (Bach 1985 v kontextu de Dondiho astraria).'
+    zdroj: 'DE latinizující — „hodiny od západu Slunce“ (Bach 1985 v kontextu de Dondiho astraria).'
 prekladyEn:
   - term: Italian hours
-    zdroj: 'EN — italské hodiny (Álvarez 2015, „Italian clock" of Rialto, Venice).'
+    zdroj: 'EN — italské hodiny (Álvarez 2015, „Italian clock“ of Rialto, Venice).'
   - term: Bohemian hours
     zdroj: 'EN — české hodiny (paralelní úzus v anglické historiografii).'
   - term: hours from sunset
-    zdroj: 'EN deskriptivní — „hodiny od západu Slunce".'
+    zdroj: 'EN deskriptivní — „hodiny od západu Slunce“.'
 prekladyFr:
   - term: heures italiennes
     genus: f
-    zdroj: 'FR — italské hodiny (Ungerer 1926, *Les horloges d''édifice*: „heures italiennes ou bohémiennes").'
+    zdroj: 'FR — italské hodiny (Ungerer 1926, *Les horloges d''édifice*: „heures italiennes ou bohémiennes“).'
   - term: heures bohémiennes
     genus: f
     zdroj: 'FR — české hodiny (Ungerer 1926 — synonymum k italským).'
   - term: heures ab occasu
     genus: f
-    zdroj: 'FR latinizující — „hodiny od západu Slunce".'
+    zdroj: 'FR latinizující — „hodiny od západu Slunce“.'
   - term: heures à la française
     genus: f
-    zdroj: 'FR — protiklad: rovnodenné hodiny od půlnoci/poledne. Tímto pojmem Italové (např. Quirinal 1846) označovali přechod od italských ke „francouzským" hodinám.'
+    zdroj: 'FR — protiklad: rovnodenné hodiny od půlnoci/poledne. Tímto pojmem Italové (např. Quirinal 1846) označovali přechod od italských ke „francouzským“ hodinám.'
 definice: 'Italský **24hodinový systém počítaný od západu Slunce** (it. *ora italica*, lat. *hora ab occasu Solis*). Den začíná v okamžiku západu Slunce předchozího dne; 24. hodina nastává opět při západu Slunce (resp. ve variantě *da campanile* půl hodiny po západu, při skončení soumraku a signálu Ave Maria). Užíván v **Itálii** od pol. 14. století (1335 Milán, věž S. Gottardo — první orloj s číselníkem 24 hodin) do napoleonských válek; v Římě (Quirinal) do roku 1846; v jednotlivých kostelech jižní Itálie a Sicílie přežívá do konce 19. století (Modica 1891 — poslední doložený sluneční ciferník). **Paralelní úzus v Čechách, Slezsku a Rakousech** (lat. *hora bohemica*) — odtud souborný termín *heures italiennes ou bohémiennes* (Ungerer 1926); Pražský orloj zobrazuje 24hodinový staročeský čas dodnes (vnější otáčející se prstenec s gotickými číslicemi). **Varianta 6hodinová** (it. *sistema orario a 6 ore*) — odbíjení 1–6 čtyřikrát denně, zavedená papežem Klimentem VII. (doloženo 1537 v Bologni, Ranieri *Diario*); rozšířená v Papežském státě a Neapolském království, pozorovatelná na věžních ciferníkách dodnes.'
 pribuzne:
   - hodiny-celeorloje
@@ -80,7 +80,7 @@ references:
   - bibKey: arnaldiOreItalianeOrigine2006
     title: 'Arnaldi M., *Le ore italiane (prima parte)*, 2006, pozn. 5 cit. Ranieri 1887.'
     pages: "pozn. 5 (cit. Ranieri 1887)"
-    citace: '„(Clemente VII) sostituire il suono delle ventiquattro ore con quattro gruppi di sole sei ore. … Se comenzò a rebatere le orre, che in prima se rebateano in 24 orre [...] e fu Papa Clemento 7 che messò questa usanza quando el vene a Bologna." — Jacopo RANIERI, *Diario*, ed. 1887, k roku 1537.'
+    citace: '„(Clemente VII) sostituire il suono delle ventiquattro ore con quattro gruppi di sole sei ore. … Se comenzò a rebatere le orre, che in prima se rebateano in 24 orre [...] e fu Papa Clemento 7 che messò questa usanza quando el vene a Bologna.“ — Jacopo RANIERI, *Diario*, ed. 1887, k roku 1537.'
     note: 'Klíčové doložení původu varianty *sistema orario a 6 ore* — zavedeno papežem Klimentem VII. během jeho návštěvy Bologně 1537. Ranieri (Diario boloňské kroniky) zaznamenal moment přechodu z 24 úderů na 4× po 6.'
     key: arnaldi-clemente-7
     zoteroKey: E74B4P5A
@@ -98,12 +98,12 @@ references:
     zoteroKey: TF5QAS76
   - bibKey: solcEvropskeAstronomickeOrloje2009
     title: 'Šolc M., *Evropské astronomické orloje*. 2009.'
-    citace: '„Babylónský čas od východu Slunce, staročeský či italský čas od západu Slunce předchozího dne (24 hodin, orlojní hodiny)."'
+    citace: '„Babylónský čas od východu Slunce, staročeský či italský čas od západu Slunce předchozího dne (24 hodin, orlojní hodiny).“'
     note: 'Cs odborné shrnutí (zdroj plně dostupný DML-CZ). Šolc řadí staročeský a italský čas do téže kategorie *ab occasu* — to ale **přebírá Horský 1988 a Ungerer 1926** bez nezávislého ověření. Pro primární doklad sjednocení viz Bilfinger 1892 a Ungerer 1926 přímo.'
     key: solc-2009
   - bibKey: krizek600LetPrazskeho2009
     title: 'Křížek M., *600 let Pražského orloje*. 2009.'
-    citace: '„Italské hodiny, kterým se u nás říkalo „staročeské". Den se dělil na 24 hodin, ale 0 či 24 hodin bylo v okamžiku západu Slunce. V tu chvíli orloj skutečně odbíjel 24 úderů. Na orloji je proto umístěn vnější ciferník, zvaný „čtyřiadvacetník", který se musel během roku natáčet, pokud se chtělo zachovat pravidlo, aby Slunce bylo na orloji vždy v poledne nejvýš."'
+    citace: '„Italské hodiny, kterým se u nás říkalo „staročeské“. Den se dělil na 24 hodin, ale 0 či 24 hodin bylo v okamžiku západu Slunce. V tu chvíli orloj skutečně odbíjel 24 úderů. Na orloji je proto umístěn vnější ciferník, zvaný „čtyřiadvacetník“, který se musel během roku natáčet, pokud se chtělo zachovat pravidlo, aby Slunce bylo na orloji vždy v poledne nejvýš."'
     note: 'Cs popis čtyřiadvacetníku Pražského orloje. **Pozn. ke kritičnosti**: Křížek (matematik AV ČR) přebírá popis z Horského 1988 bez nezávislého ověření v exponátu — pro primární popis viz Horský 1988 přímo.'
     key: krizek-2009
   - bibKey: hadravovaZazemiStaromestskehoOrloje2009
@@ -114,7 +114,7 @@ references:
   - bibKey: drabekOlomouckyOrloj1957
     title: 'Drábek J., *Olomoucký orloj*. Olomouc 1957.'
     citace: '„Německé hodiny po dvanácti hodinách od půlnoci do poledne a od poledne do půlnoci namísto staršího způsobu počítání, kdy první hodina se začínala po západu slunce. Protože se doba západu slunce během roku mění, býval hodinový stroj upravován, kdykoli se začátek první hodiny odchyloval od západu slunce o čtvrt nebo více hodiny. Toto počítání se nazývalo hodinami českými a bylo nyní vytlačováno modernějšími hodinami německými."'
-    note: 'Doložení přechodu z „českých" (= italských ab occasu) na „německé" (= polouorlojní) hodiny na Olomouckém orloji (Fabricius 1572–1575). Mechanika musela být upravována kvůli sezónnímu posunu západu Slunce.'
+    note: 'Doložení přechodu z „českých“ (= italských ab occasu) na „německé“ (= polouorlojní) hodiny na Olomouckém orloji (Fabricius 1572–1575). Mechanika musela být upravována kvůli sezónnímu posunu západu Slunce.'
     key: drabek-1957
   - bibKey: bachAstrariumGiovanniDondi1985
     title: 'Bach H., *Das Astrarium des Giovanni de Dondi*. 1985.'
@@ -124,8 +124,8 @@ references:
     zoteroKey: RHZE4FWC
   - bibKey: alvarezRoleMechanicalClock2015
     title: 'Álvarez V. P., *The role of the mechanical clock in medieval science*. 2015.'
-    citace: '„Italian clock in the Rialto Place, Venice, Italy. The reckoning of the twenty-four hour day begins at the sunset."'
-    note: 'Moderní EN akademická paralela — explicitní označení „Italian clock" pro Torre dell''Orologio na náměstí San Marco (kde se 24hodinový ciferník otáčí proti směru hodinových ručiček, podle italské ab-occasu tradice).'
+    citace: '„Italian clock in the Rialto Place, Venice, Italy. The reckoning of the twenty-four hour day begins at the sunset.“'
+    note: 'Moderní EN akademická paralela — explicitní označení „Italian clock“ pro Torre dell''Orologio na náměstí San Marco (kde se 24hodinový ciferník otáčí proti směru hodinových ručiček, podle italské ab-occasu tradice).'
     key: alvarez-2015
 ---
 
@@ -169,7 +169,7 @@ Alfred Ungerer v *Les horloges d'édifice* (1926) explicitně používá souborn
 
 Šolc 2009 a Křížek 2009 to v cs literatuře potvrzují:
 
-> „Italské hodiny, kterým se u nás říkalo **„staročeské"**. Den se
+> „Italské hodiny, kterým se u nás říkalo **„staročeské“**. Den se
 > dělil na 24 hodin, ale 0 či 24 hodin bylo v okamžiku západu Slunce."
 > — KŘÍŽEK, M. *600 let Pražského orloje*. 2009.
 
@@ -191,13 +191,13 @@ Bach 1985 popisuje stejnou výzvu pro de Dondiho **astrarium** (Padova 1364):
 > bei Sonnenuntergang zu beginnen."
 > — BACH, H. *Das Astrarium des Giovanni de Dondi*. 1985.
 
-Na Pražském orloji tuto sezónní úpravu řeší **otáčející se vnější prstenec** (čtyřiadvacetník) s gotickými číslicemi 1–24, který se ručně/mechanicky posouvá tak, aby okamžik západu Slunce odpovídal položení „24". Tento konstrukční prvek je dnes vzácný — viz [číselník](/slovnik/ciselnik) a Křížek 2009.
+Na Pražském orloji tuto sezónní úpravu řeší **otáčející se vnější prstenec** (čtyřiadvacetník) s gotickými číslicemi 1–24, který se ručně/mechanicky posouvá tak, aby okamžik západu Slunce odpovídal položení „24“. Tento konstrukční prvek je dnes vzácný — viz [číselník](/slovnik/ciselnik) a Křížek 2009.
 
 ### Varianta *da campanile* — posun o půl hodiny
 
 Od **17. století** se v Itálii prosadila varianta, v níž 24. hodina **nastává půl hodiny po západu Slunce** (= konec soumraku, signál *Ave Maria*). Arnaldi 2007 dokumentuje vznik této úpravy:
 
-- **1565 Vimercato** — zaznamenává, že věže odbíjejí 24. hodinu **„tanto più tardi"** po západu
+- **1565 Vimercato** — zaznamenává, že věže odbíjejí 24. hodinu **„tanto più tardi“** po západu
 - **1670 Itálie** — variant *da campanile* se stává pevným pravidlem; sluneční hodiny začínají být kresleny s touto úpravou (první doložený zachovaný: **Cavona, Verbania 1695**)
 - **1750 ASB** — papežský přenosný sluneční ciferník *ore italiche della campana* (foto Arnaldi 2007)
 
@@ -250,7 +250,7 @@ Ungerer 1926 dokumentuje přežívání systému do 20. století:
 
 - **Papežský stát** (Řím, Lazio, Marche, Romagna, Umbria)
 - **Neapolské království** (jižní Itálie, Sicílie)
-- Lokálně **Toskánsko** (kde se ještě v r. 1926 říkalo „alle ventiquattro" pro konec pracovního dne — Ungerer 1926)
+- Lokálně **Toskánsko** (kde se ještě v r. 1926 říkalo „alle ventiquattro“ pro konec pracovního dne — Ungerer 1926)
 
 Dochované veřejné 6hodinové ciferníky dnes na fasádách kostelů, kampanil a paláců (např. **Chiesa del Gesù Nuovo** v Neapoli, **Quirinal** v Římě před přechodem 1846, řada lokalit v Marche a v Lazio).
 

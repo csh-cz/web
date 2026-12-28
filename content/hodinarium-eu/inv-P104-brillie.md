@@ -65,4 +65,4 @@ Dobové reklamní cedule uvádějí, že elektrické hodiny Brillié bylo možn�
 - [O restaurování varianty se sekundovým kyvadlem](http://web.archive.org/web/20191122123049/http://www.antiquity.in/brillie-1.html)
 - [Synchronizace hodin Brillié pomocí DCF 77 (PDF)](http://f5mna.free.fr/h_mere%20Dossier/SYNCHRONISATION%20HORLOGE%20BRILLIE%20LE%20RETOUR%20VERSION%202.pdf)
 
-*Podrobný text a fotografie převzaty z článku **Petra Krále** „Mateční hodiny Brillié" (hodinarium.eu). Text k expozici (Panel 1, Hodinárium Děčín, 2017): Český spolek horologický. Foto: archiv ČSH / Petr Král.*
+*Podrobný text a fotografie převzaty z článku **Petra Krále** „Mateční hodiny Brillié“ (hodinarium.eu). Text k expozici (Panel 1, Hodinárium Děčín, 2017): Český spolek horologický. Foto: archiv ČSH / Petr Král.*

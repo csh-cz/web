@@ -6,7 +6,7 @@ kategorie: mechanika
 varianty:
   - term: minutová trubka
     status: preferred
-    note: 'Primární cs odborný termín — Špatný 1882 („Minutenrohr → trubka minutová"). Dutý pastorek nasunutý na centrálním hřídeli, který nese minutovou ručku.'
+    note: 'Primární cs odborný termín — Špatný 1882 („Minutenrohr → trubka minutová“). Dutý pastorek nasunutý na centrálním hřídeli, který nese minutovou ručku.'
     doloženo: 'Špatný 1882'
   - term: trubka minutová
     status: preferred
@@ -23,7 +23,7 @@ prekladyDe:
     zdroj: 'Berner; Špatný 1882 (Minutenrohr → trubka minutová)'
 prekladyEn:
   - term: cannon pinion
-    zdroj: 'Berner, *Illustrated Professional Dictionary of Horology* (heslo „cannon pinion")'
+    zdroj: 'Berner, *Illustrated Professional Dictionary of Horology* (heslo „cannon pinion“)'
   - term: cannon-pinion
 prekladyFr:
   - term: chaussée
@@ -51,7 +51,7 @@ references:
   - key: berner
     title: 'Illustrated Professional Dictionary of Horology'
     citace: 'cannon pinion: pinion that drives the motion work. It is made to complete 1 revolution per hour and is driven by the centre arbor.'
-    note: 'dictionary.fhs.swiss (heslo „cannon pinion" ID 642).'
+    note: 'dictionary.fhs.swiss (heslo „cannon pinion“ ID 642).'
 ---
 
 ## Výklad
@@ -72,7 +72,7 @@ Berner rozlišuje dvě konstrukční varianty:
 
 1. **Cannon pinion with hand setting arbor** *(s nastavovacím hřídelem)* — centrální pastorek má **uvnitř vyvrtanou díru**, kterou prochází hřídel s ručkou; třecí spojení mezi nimi. Užíváno u **klíčem natahovaných hodinek** a **budíků**, kde se ručky přestavují zvláštním klíčem zezadu.
 
-2. **Snap-on cannon pinion** *(zaklapávací)* — minutová trubka je dutá a běží volně na centrálním hřídeli; její stěna má v drážce **zúžení** vytvářející „ridge" zevnitř, který se třením opírá o **kuželovitou část hřídele**. Standardní u moderních korunkou natahovaných hodinek.
+2. **Snap-on cannon pinion** *(zaklapávací)* — minutová trubka je dutá a běží volně na centrálním hřídeli; její stěna má v drážce **zúžení** vytvářející „ridge“ zevnitř, který se třením opírá o **kuželovitou část hřídele**. Standardní u moderních korunkou natahovaných hodinek.
 
 ### Vztah k ostatním součástem (Martínek–Řehoř 1964)
 
@@ -88,11 +88,11 @@ Berner rozlišuje dvě konstrukční varianty:
 > „**Minutová trubka (minutový pastorek) je dutý pastorek na centrálním hřídeli, který nese minutovou ručku.** Spojení s hřídelí je třecí — proto lze ručky **přestavovat**, aniž by se zastavilo jicí soukolí. **Tření musí být dostatečně silné, aby spolehlivě přenášelo hnací moment, ale dostatečně malé, aby umožnilo přestavování bez nadměrného odporu.** Třecí síla se nastavuje stiskem pružného kroužku nebo zúžením stěny trubky."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. 3 *Soukolí*, třecí spojka minutové trubky).
 
-> „**Minutenrohr** — trubka minutová."
+> „**Minutenrohr** — trubka minutová.“
 > — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882.
 
-> „Spojka umístěna na minutovém pastorku (při běžném uspořádání hlavního soukolí), ručkový pastorek je hnacím orgánem. **Jakmile začneme přestavovat ručky, stane se hnacím orgánem střídné kolo a ručkový pastorek je hnaný.**"
+> „Spojka umístěna na minutovém pastorku (při běžném uspořádání hlavního soukolí), ručkový pastorek je hnacím orgánem. **Jakmile začneme přestavovat ručky, stane se hnacím orgánem střídné kolo a ručkový pastorek je hnaný.**“
 > — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 75.
 
-> „**cannon pinion**: pinion that drives the motion work. It is made to complete 1 revolution per hour and is driven by the centre arbor."
-> — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „cannon pinion" ID 642).
+> „**cannon pinion**: pinion that drives the motion work. It is made to complete 1 revolution per hour and is driven by the centre arbor.“
+> — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „cannon pinion“ ID 642).

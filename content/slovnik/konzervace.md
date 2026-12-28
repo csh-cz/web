@@ -11,14 +11,14 @@ varianty:
     status: preferred
   - term: konzervování
     status: admitted
-    note: 'Procesuální forma — „konzervování" = akt konzervace.'
+    note: 'Procesuální forma — „konzervování“ = akt konzervace.'
 prekladyDe:
   - term: Konservierung
     genus: f
     zdroj: 'Komzak 2017 (Uhrenstube Aschau) — užíváno ekvivalentně s Erhaltung.'
   - term: Erhaltung
     genus: f
-    zdroj: 'Komzak 2017: „die weitgehende Erhaltung des Originalzustandes" (cíl konzervace).'
+    zdroj: 'Komzak 2017: „die weitgehende Erhaltung des Originalzustandes“ (cíl konzervace).'
 prekladyEn:
   - term: conservation
     zdroj: 'Mezinárodní ICOM-CC standard.'
@@ -46,7 +46,7 @@ references:
   - bibKey: komzakZehnJahreUhrenstube
     title: 'Komzak K., *Zehn Jahre Uhrenstube Aschau*. 2017.'
     citace: '„Ein wesentliches Merkmal der Museumsphilosophie der Uhrenstube Aschau besteht darin, dass… in erster Linie das Werk der Uhr… in seiner technischen, handwerklichen und gestalterischen Vielfalt gezeigt wird. Ziel der Restaurierung und Instandsetzung der Uhren ist neben deren Funktionsfähigkeit die weitgehende Erhaltung des Originalzustandes, ihrer Authentizität, des Zustandes in situ."'
-    note: 'DE most: Erhaltung des Originalzustandes = cs „konzervace originálního stavu". Klíčová zásada muzejní filozofie hodinářských sbírek.'
+    note: 'DE most: Erhaltung des Originalzustandes = cs „konzervace originálního stavu“. Klíčová zásada muzejní filozofie hodinářských sbírek.'
     key: komzak-2017
     zoteroKey: P3I7CCYQ
 ---
@@ -84,7 +84,7 @@ V praxi je hodinový stroj často **konzervován** (např. originální klečov�
 
 ### Specifika hodin
 
-Hodinový stroj má **funkční charakter** — pokud je konzervován bez restaurování, **přestává fungovat** (zastavený stroj). Některé muzejní instituce (Uhrenstube Aschau — Komzak 2017) volí cestu **„konzervace originálního stavu in situ"** — stroj zůstává v původní lokaci, ale nedotčen restaurátorským zásahem. To je etická volba: **autentický stav vs funkčnost**.
+Hodinový stroj má **funkční charakter** — pokud je konzervován bez restaurování, **přestává fungovat** (zastavený stroj). Některé muzejní instituce (Uhrenstube Aschau — Komzak 2017) volí cestu **„konzervace originálního stavu in situ“** — stroj zůstává v původní lokaci, ale nedotčen restaurátorským zásahem. To je etická volba: **autentický stav vs funkčnost**.
 
 V cs praxi (Petr Skála) je dominantní přístup **restaurování s funkčním cílem** — historický stroj je uveden do provozu pro pokračující používání, ale s maximální péčí o originální díly.
 

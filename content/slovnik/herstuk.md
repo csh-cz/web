@@ -9,7 +9,7 @@ varianty:
     doloženo: 'Táborský 1570'
   - term: herštukové
     status: archaic
-    note: 'Mn. číslo (Táborský: „herštukové, v kterých čepové … jdou").'
+    note: 'Mn. číslo (Táborský: „herštukové, v kterých čepové … jdou“).'
   - term: kalené ložisko
     status: preferred
     note: 'Moderní cs popisný — kalená lůžková pánev.'
@@ -51,7 +51,7 @@ references:
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Hesla Härtung, Lagerschale — DE odpovídající Táborského „herštuku" jako kalené ložisko hodinového čepu. V moderní cs: kalené ložisko / pánev čepu.'
+    note: 'Hesla Härtung, Lagerschale — DE odpovídající Táborského „herštuku“ jako kalené ložisko hodinového čepu. V moderní cs: kalené ložisko / pánev čepu.'
     key: spatny-1882
 ---
 
@@ -61,11 +61,11 @@ Germanismus typický pro hodinářské lexikum 16. století. V moderní češtin
 
 ### Herštuk = puška (Táborského synonymie)
 
-Táborský 1570 zavádí pojem „herštuk" jako **vlastní synonymum** k tradičnímu termínu **[puška](/slovnik/puska-orloje)** (původně z ústní tradice o Staroměstském orloji):
+Táborský 1570 zavádí pojem „herštuk“ jako **vlastní synonymum** k tradičnímu termínu **[puška](/slovnik/puska-orloje)** (původně z ústní tradice o Staroměstském orloji):
 
-> *„Toť jest ta puška, o kteréž sem slajchal rozprávku, že by v ní všecka tajnost orloje toho byla zavřína. **Já ji pak jmenuji herštukem** a jsou ti herštukové tři."*
+> *„Toť jest ta puška, o kteréž sem slajchal rozprávku, že by v ní všecka tajnost orloje toho byla zavřína. **Já ji pak jmenuji herštukem** a jsou ti herštukové tři.“*
 
-Tj. Táborský zavádí svůj nový technický termín **„herštuk"** (z DE *Härtstück* = kalený díl) pro tutéž součást, kterou tradičně označoval „pušku". Důvod záměny: **„herštuk"** vystihuje **technologii** (kalené ložisko), zatímco **„puška"** spíše **tvar** (dutá trubka). V moderním úzu se rozlišuje:
+Tj. Táborský zavádí svůj nový technický termín **„herštuk“** (z DE *Härtstück* = kalený díl) pro tutéž součást, kterou tradičně označoval „pušku“. Důvod záměny: **„herštuk“** vystihuje **technologii** (kalené ložisko), zatímco **„puška“** spíše **tvar** (dutá trubka). V moderním úzu se rozlišuje:
 
 - **[Puška (orlojní)](/slovnik/puska-orloje)** = obecně souosé pouzdro indikátorů
 - **Herštuk** = specificky **kalené ložiskové pouzdro** (kalená pánev čepu)

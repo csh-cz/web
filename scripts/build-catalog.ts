@@ -158,7 +158,8 @@ function extractExcerpt(body: string): string {
 }
 
 function extractYear(title: string, body: string): number | null {
-  const text = `${title} ${body.slice(0, 2000)}`;
+  // Bez kódů v adresách: „C%2030.jpg“ (mezera + 30) by se četlo jako rok 2030.
+  const text = `${title} ${body.slice(0, 2000).replace(/%[0-9A-F]{2}/gi, ' ')}`;
   // Prioritizuj 4-místná čísla v rozumném rozmezí
   const matches = [...text.matchAll(/\b(1[3-9]\d\d|20[0-3]\d)\b/g)].map((m) => parseInt(m[1], 10));
   if (matches.length === 0) return null;

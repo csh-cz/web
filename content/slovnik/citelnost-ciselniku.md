@@ -13,7 +13,7 @@ varianty:
 prekladyDe:
   - term: Lesbarkeit des Zifferblatts
     genus: f
-    zdroj: 'DE doslovný — „čitelnost ciferníku".'
+    zdroj: 'DE doslovný — „čitelnost ciferníku“.'
   - term: Zifferblatt-Gestaltung
     genus: f
     zdroj: 'DE — návrh ciferníku.'
@@ -34,7 +34,7 @@ pribuzne:
 references:
   - bibKey: knesplRomualdBozekNeue2024
     title: 'Božek R., *Nové městské hodiny (Die neue Stadtuhr)*. 1859 (ed. Knespl 2024).'
-    citace: '„Snadné a pohodlné odečítání času je vlastním účelem všech hodin a proto nejdůležitějším prvkem na vnější straně každých hodin zejména věžních nebo pouličních, jsou jejich číselníky."'
+    citace: '„Snadné a pohodlné odečítání času je vlastním účelem všech hodin a proto nejdůležitějším prvkem na vnější straně každých hodin zejména věžních nebo pouličních, jsou jejich číselníky.“'
     note: 'Klíčový programový text — Božkův funkcionalistický manifest o ciferníku jako primárním rozhraní mezi hodinami a uživatelem.'
     key: bozek-1859
     zoteroKey: 99WRKNS4
@@ -65,13 +65,13 @@ references:
     zoteroKey: H5WNHDZ7
   - bibKey: havrnekDesignKyvadlovychHodin2009
     title: 'Havrnek J., *Design kyvadlových hodin*. Diplomová práce ČVUT FS, Praha 2009.'
-    citace: '„Druhá část sdělovače hodin – ciferník je navržen jako plochý kruhový talíř. Tento tvar umožňuje pohodlné odečítání údaje o aktuálním čase z velmi širokého pozorovacího úhlu, aniž by přitom docházelo k vizuálnímu zkreslení údajů."'
+    citace: '„Druhá část sdělovače hodin – ciferník je navržen jako plochý kruhový talíř. Tento tvar umožňuje pohodlné odečítání údaje o aktuálním čase z velmi širokého pozorovacího úhlu, aniž by přitom docházelo k vizuálnímu zkreslení údajů.“'
     note: 'Plochý kruhový talíř ciferníku — funkcionální zdůvodnění tradiční formy.'
     key: havrnek-2009-tvar
     zoteroKey: H5WNHDZ7
   - bibKey: havrnekDesignKyvadlovychHodin2009
     title: 'Havrnek J., *Design kyvadlových hodin*. Diplomová práce ČVUT FS, Praha 2009.'
-    citace: '„S dobrou funkcí číselníku hodin souvisí také jeho barevnost. Značky i rafičky musí být snadno a rychle odlišitelné od pozadí tvořeného číselníkem."'
+    citace: '„S dobrou funkcí číselníku hodin souvisí také jeho barevnost. Značky i rafičky musí být snadno a rychle odlišitelné od pozadí tvořeného číselníkem.“'
     note: 'Barevnost ciferníku jako součást funkce. Kontrast značek a ručiček vůči pozadí.'
     key: havrnek-2009-barevnost
     zoteroKey: H5WNHDZ7
@@ -82,7 +82,7 @@ references:
     zoteroKey: MXKNWN3U
   - bibKey: mckayTurretClockKeepers1999
     title: 'McKay, *The turret clock keeper''s handbook*. 1999.'
-    note: '„Turret Clock Terminology" — glossář ciferníkových termínů; údržbové instrukce pro správce věžních hodin.'
+    note: '„Turret Clock Terminology“ — glossář ciferníkových termínů; údržbové instrukce pro správce věžních hodin.'
     key: mckay-1999
     zoteroKey: 6CWV6YDW
 ---
@@ -158,8 +158,8 @@ Pozlacené ručky a číslice se na slunci ztrácejí:
 
 ### 5. Konkrétní příklady špatného designu v Praze
 
-- **Sv. Štěpán** (po rekonstrukci): „co se týče nevhodnosti a nečitelnosti ještě horší než ten předchozí"
-- **Sv. Jindřich**: „kromě neobratných gotických číslic měl uvnitř také **zlatou hvězdu s hustými paprsky sahajícími až k číslicím**"
+- **Sv. Štěpán** (po rekonstrukci): „co se týče nevhodnosti a nečitelnosti ještě horší než ten předchozí“
+- **Sv. Jindřich**: „kromě neobratných gotických číslic měl uvnitř také **zlatou hvězdu s hustými paprsky sahajícími až k číslicím**“
 
 ### 6. Pozitivní příklad — průhledný číselník na Staroměstské radnici
 
@@ -225,7 +225,7 @@ Pařížská stopa ≈ 32,5 cm; 3–4 pieds = cca **97–130 cm** průměru. To 
 
 Pro stroj Janvier definuje **dosažitelnou přesnost**, ne ideální:
 
-> „**la quantité de deux minutes de variation en dix jours.**"
+> „**la quantité de deux minutes de variation en dix jours.**“
 > — Janvier 1811
 
 Tj. ± 12 sekund denně — pro venkovský úzus pohodlně postačující, ale řádově horší než přesnost závěsných hodin v interiéru. Janvier tím ospravedlňuje absenci minutové ručky: **mechanika nemá takovou přesnost**, aby měla smysl indikace na minuty.
@@ -313,7 +313,7 @@ Sjednocením Božka 1859, Bensona 1863, Skály 2005 a Havrnka 2009 vychází **k
 | **Plochý kruhový tvar** | (impl.) | ✓ | – | ✓ |
 | **Zvýraznění hlavních bodů** | – | – | – | ✓ |
 
-Tj. **Božek je nejkomplexnější** ze všech čtyř autorů (pokryl všechny zásady kromě „hodinová blíže k ploše", což je technická observace o souosých hřídelích). **Skála** přidává klíčový **technický** kritérium pro restaurátora, **Havrnek** rozšiřuje o **moderní designérský** úhel pohledu.
+Tj. **Božek je nejkomplexnější** ze všech čtyř autorů (pokryl všechny zásady kromě „hodinová blíže k ploše“, což je technická observace o souosých hřídelích). **Skála** přidává klíčový **technický** kritérium pro restaurátora, **Havrnek** rozšiřuje o **moderní designérský** úhel pohledu.
 
 ## Příbuzné termíny
 

@@ -11,7 +11,7 @@ varianty:
     status: archaic
   - term: kštudlička
     status: archaic
-    note: 'Deminutiv (Táborský: „přinítována kštudlička").'
+    note: 'Deminutiv (Táborský: „přinítována kštudlička“).'
   - term: lůžko (ložisko)
     status: preferred
     note: 'Moderní cs strojírenský ekvivalent — viz [hřídel](/slovnik/hridel).'
@@ -54,7 +54,7 @@ references:
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Hesla Lager, Lagerschale — DE odpovídající Táborského „kštudli" jako drobné ložisko hodinového hřídele.'
+    note: 'Hesla Lager, Lagerschale — DE odpovídající Táborského „kštudli“ jako drobné ložisko hodinového hřídele.'
     key: spatny-1882
 ---
 

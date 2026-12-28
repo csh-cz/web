@@ -24,7 +24,7 @@ prekladyDe:
     genus: f
     zdroj: 'DE specificky pro vnitřní podsvícení.'
   - term: durchscheinendes Zifferblatt
-    note: 'DE — „průsvitný číselník" (Hainz 1865/66).'
+    note: 'DE — „průsvitný číselník“ (Hainz 1865/66).'
 prekladyEn:
   - term: dial illumination
     zdroj: 'EN technický termín.'
@@ -46,22 +46,22 @@ pribuzne:
 references:
   - bibKey: knesplJanProkesHodinar2018
     title: 'Knespl D., *Jan Prokeš, hodinář ze Sobotky. 200 let od narození*. Zpravodaj Společnosti přátel starožitných hodin. 2018.'
-    citace: '„Na soboteckou radniční věž umístil roku 1860, údajně jako první v Rakousku, hodiny s průsvitným podsvíceným číselníkem, aby vážení měšťané viděli, v kolik jdou z hospody domů."'
+    citace: '„Na soboteckou radniční věž umístil roku 1860, údajně jako první v Rakousku, hodiny s průsvitným podsvíceným číselníkem, aby vážení měšťané viděli, v kolik jdou z hospody domů.“'
     note: 'Klíčové cs doložení Prokešovy priority — průsvitný podsvícený číselník 1860, 5 let před Hainzem na Pražském orloji.'
     key: knespl-2018-prokes
   - bibKey: erbenPrazskyOrloj
     title: 'Erben K. J. (et al.), *Zpráva o starobylém orloji pražském*.'
-    citace: '„Zřízení pak těchto nočních hodin průsvitných svěřených panu Hainzovi samému, kterýž se byl již léta 1856, když v radě městské byla řeč, aby ty hodiny byly obnoveny, za to přimlouval aby se k nim také přidělati dal ciferník času středního, jenž by v noci byl osvětlován."'
+    citace: '„Zřízení pak těchto nočních hodin průsvitných svěřených panu Hainzovi samému, kterýž se byl již léta 1856, když v radě městské byla řeč, aby ty hodiny byly obnoveny, za to přimlouval aby se k nim také přidělati dal ciferník času středního, jenž by v noci byl osvětlován.“'
     note: 'Hainz navrhoval průsvitné podsvícení od 1856, realizoval v rámci velké opravy Pražského orloje 1865/66.'
     key: erben-orloj
   - bibKey: f.x.j.m.Chvalozpev1866
     title: 'F. X. J. M., *Chvalozpěv*. 1866 (strofa 11).'
-    citace: '„Přidány dva ciferniky nově / Z obou radnice výklenku stran / Plynem osvícený v noční době / By se na ně ve tmách ohled bral. / By noční dobou čas zvěstovaly / Tak zevrubně, jako když je den / V noci účel pěstovaly…"'
+    citace: '„Přidány dva ciferniky nově / Z obou radnice výklenku stran / Plynem osvícený v noční době / By se na ně ve tmách ohled bral. / By noční dobou čas zvěstovaly / Tak zevrubně, jako když je den / V noci účel pěstovaly…“'
     note: 'Dobová óda zaznamenala přidání průsvitných ciferníků k Pražskému orloji s plynovým osvětlením.'
     key: chvalozpev-1866
   - bibKey: krecmer1883
     title: 'Krečmer V., přednáška 1883 (Staroměstská vodárenská věž — efemeridní plynový automat).'
-    note: 'Krečmer ve své přednášce 1883 popsal vlastní vodárenský plynový automat (rok instalace 1883), který ovládal pouliční plynové osvětlení podle astronomických efemeridních tabulek — 10 230 operací ročně. Svůj dřívější orlojní automat 1866 zde označil za „pouhý experiment".'
+    note: 'Krečmer ve své přednášce 1883 popsal vlastní vodárenský plynový automat (rok instalace 1883), který ovládal pouliční plynové osvětlení podle astronomických efemeridních tabulek — 10 230 operací ročně. Svůj dřívější orlojní automat 1866 zde označil za „pouhý experiment“.'
     key: krecmer-1883
   - bibKey: poswapinski
     title: 'Poswapinski, *Zegarmistrzostwo, część 5: Zegary wieżove*.'
@@ -87,7 +87,7 @@ Plný technický přehled způsobů osvětlení viz článek [Svítící hodiny]
 | **1854** | Big Ben, Westminsterské opatství (Londýn) | August Pugin (návrh ciferníku) | **312 ks opálového skla** v kovové konstrukci |
 | **1860** | **Sobotka — radniční věž** | Jan Prokeš (Sobotka) | **Údajně jako první v Rakousku** — průsvitný podsvícený číselník (Knespl 2018) |
 | **1865/66** | **Pražský orloj** — boční číselníky | **Ludvík Hainz** (Praha) | Průsvitné ciferníky, plynové hořáky zezadu; **Hainz se přimlouval o osvětlení už od 1856** |
-| **1866** | **Pražský orloj** — automatizace zapalování | **Václav Krečmer** (Praha) | Jednodušší plynový automat na orloji (sám Krečmer 1883 označoval za „pouhý experiment") |
+| **1866** | **Pražský orloj** — automatizace zapalování | **Václav Krečmer** (Praha) | Jednodušší plynový automat na orloji (sám Krečmer 1883 označoval za „pouhý experiment“) |
 | **1883** | **Staroměstská vodárna** — Krečmerův hodinový stroj | **Václav Krečmer** | **Efemeridní plynový automat** — 10 230 operací ročně, zhasínal/zapínal plyn podle skutečného východu/západu slunce (unikátní v Evropě) |
 | **30. léta 20. st.** | Textilana Liberec — štítové hodiny | Siemens-Halske | Malba a nástřik na skle, prosvětlení systémem **Siemens-Schuckert** |
 
@@ -119,14 +119,14 @@ Hainz tedy průsvitné podsvícení **navrhoval od roku 1856** a realizoval **v 
 
 ### Krečmerův plynový automat 1866 — automatizace zapalování
 
-Když Hainzovy průsvitné ciferníky vyžadovaly noční zapínání/zhasínání plynu, mladý hodinář **Václav Krečmer** (1844–1918) zkonstruoval jednoduchý plynový automat. Sám Krečmer ve své přednášce 1883 toto rané dílo označoval za **„pouhý experiment"** ve srovnání se svým pozdějším vodárenským efemeridním automatem. Není to tedy příspěvek ke konstrukci ciferníku samotnému, ale ke **konstrukci jeho ovládání**.
+Když Hainzovy průsvitné ciferníky vyžadovaly noční zapínání/zhasínání plynu, mladý hodinář **Václav Krečmer** (1844–1918) zkonstruoval jednoduchý plynový automat. Sám Krečmer ve své přednášce 1883 toto rané dílo označoval za **„pouhý experiment“** ve srovnání se svým pozdějším vodárenským efemeridním automatem. Není to tedy příspěvek ke konstrukci ciferníku samotnému, ale ke **konstrukci jeho ovládání**.
 
 ### Krečmerův efemeridní plynový automat 1883 — vrchol cs hodinářské automatizace 19. století
 
 Instalovaný k vlastnímu Krečmerovu stroji ve **Staroměstské vodárenské věži** (1879/1880, viz [karta soupisu](/soupis-veznich-hodin/1883-praha-staromestska-vodarna-krecmer-plynovy-automat)):
 
 - Ovládal pouliční plynové osvětlení **podle astronomických efemeridních tabulek** (jiný čas zhasnutí každý den dle skutečného slunce)
-- **Roční nastavení** přes „hvězdové kolo" (Jahresrad)
+- **Roční nastavení** přes „hvězdové kolo“ (Jahresrad)
 - Otevíral půlnoční plynový kohout, natahoval kladívka, zapaloval plyn pro 4 ciferníky perkusním hříšníkem
 - **10 230 operací ročně**; ušetřil 1 095 nebezpečných výstupů na věž
 - Krečmer ve stejné přednášce diskutoval i o paralelní technologii pneumatických pařížských hodin (jeden zdroj — 4 500 ciferníků)
@@ -135,7 +135,7 @@ Krečmerův 1883 automat byl **unikátní v Evropě** — distribuovaným, auton
 
 ### Vývoj po krátkém období plynu
 
-Po krátkém období plynového osvětlení Pražského orloje (a postupně se vzdalujícím dobovým úzu) ciferníky **přestaly svítit** — Z. Horský v *Pražském orloji* uvádí: „Dnes ciferníky večer a v noci nesvítí a je to tak lépe." Obnoveno až **2008** (LED + soumrakový spínač).
+Po krátkém období plynového osvětlení Pražského orloje (a postupně se vzdalujícím dobovým úzu) ciferníky **přestaly svítit** — Z. Horský v *Pražském orloji* uvádí: „Dnes ciferníky večer a v noci nesvítí a je to tak lépe.“ Obnoveno až **2008** (LED + soumrakový spínač).
 
 ## Typologie způsobů osvětlení
 
@@ -145,7 +145,7 @@ Plný přehled v článku [Svítící hodiny](/zajimavosti/svitici); zde základ
 
 1. **Reflektory na zemi nebo sloupech** osvětlující celou věž (nejhezčí, nehyzdí konstrukci)
 2. **Reflektory pod číselníky** (nejhorší — odraz od pozlacení, ruší pohled)
-3. **Reflektory nad číselníky** (přijatelné, ale „tykadla na věži")
+3. **Reflektory nad číselníky** (přijatelné, ale „tykadla na věži“)
 4. **Reflektory vedle číselníků**
 5. **Žárovka v ručičkové ose / ze středu** (kuriózní, neosvědčilo se; cit. Poswapinski)
 

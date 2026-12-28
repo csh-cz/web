@@ -9,7 +9,7 @@ varianty:
     doloženo: 'Táborský 1570'
   - term: blud
     status: archaic
-    note: 'Substantivum — odchylka, chyba ukazování (Táborský 1570: „blud spher").'
+    note: 'Substantivum — odchylka, chyba ukazování (Táborský 1570: „blud spher“).'
     doloženo: 'Táborský 1570'
   - term: blud spher
     status: archaic
@@ -20,7 +20,7 @@ varianty:
     note: 'Moderní cs ekvivalent — systematická odchylka ukazování od skutečného času (Bureš, MR).'
   - term: chyba chodu
     status: preferred
-    note: 'Synonymum k „odchylka chodu"; v restaurátorské literatuře běžné.'
+    note: 'Synonymum k „odchylka chodu“; v restaurátorské literatuře běžné.'
 prekladyDe:
   - term: Gangabweichung
     genus: f
@@ -40,7 +40,7 @@ prekladyFr:
   - term: déviation
     genus: f
     zdroj: 'FR — odchylka'
-definice: 'Sloveso: ukazovat odchylně, jít chybně (o hodinách / astronomickém číselníku). „Blud spher" = chyba v ukazování polohy slunce a měsíce.'
+definice: 'Sloveso: ukazovat odchylně, jít chybně (o hodinách / astronomickém číselníku). „Blud spher“ = chyba v ukazování polohy slunce a měsíce.'
 pribuzne:
   - majlit
   - isochronismus
@@ -53,7 +53,7 @@ references:
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Hesla Gangabweichung, Anzeigefehler — DE odpovídající Táborského „bludu" jako systematická chyba chodu nebo ukazování. V moderní cs: „odchylka chodu", „chyba chodu".'
+    note: 'Hesla Gangabweichung, Anzeigefehler — DE odpovídající Táborského „bludu“ jako systematická chyba chodu nebo ukazování. V moderní cs: „odchylka chodu“, „chyba chodu“.'
     key: spatny-1882
 ---
 

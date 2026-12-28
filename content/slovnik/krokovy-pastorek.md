@@ -6,13 +6,13 @@ kategorie: mechanika
 varianty:
   - term: krokový pastorek
     status: preferred
-    note: 'Bureš 1965 „pastorek krokového kola" (s. 152 tabulka, I. skupina č. 6 — poslední element jicí kaskády).'
+    note: 'Bureš 1965 „pastorek krokového kola“ (s. 152 tabulka, I. skupina č. 6 — poslední element jicí kaskády).'
     doloženo: 'Bureš 1965, s. 152'
   - term: pastorek krokového kola
     status: preferred
   - term: stupníkový pastorek
     status: archaic
-    note: 'Sladkovský 1947 „pastorek stupní d" (od „stupníku" = krokového kola). Termín ustoupil za moderní „krokový pastorek".'
+    note: 'Sladkovský 1947 „pastorek stupní d“ (od „stupníku“ = krokového kola). Termín ustoupil za moderní „krokový pastorek“.'
     doloženo: 'Sladkovský 1947'
   - term: pastorek stupní
     status: archaic
@@ -22,7 +22,7 @@ prekladyDe:
     genus: m
 prekladyEn:
   - term: escape pinion
-    zdroj: 'Berner (heslo „mobile" — going train: ... and escape pinion)'
+    zdroj: 'Berner (heslo „mobile“ — going train: ... and escape pinion)'
 prekladyFr:
   - term: pignon d''échappement
     genus: m
@@ -55,7 +55,7 @@ Krokový pastorek je obvykle **nejmenší** pastorek v hodinkovém stroji:
 - Hodinky kapesní/náramkové: **d = 6 nebo 7 zubů**
 - Kolo, do kterého zabírá: krokové kolo s **D = 15 zuby** (převod 2,1:1 až 2,5:1)
 
-Bureš 1965 zdůrazňuje, že **„nejmenší počet zubů u pastorku může být 6, ale i tak se již značně odchylujeme od pravidel správného ozubení"** — krokový pastorek je proto kritický bod přesnosti soukolí.
+Bureš 1965 zdůrazňuje, že **„nejmenší počet zubů u pastorku může být 6, ale i tak se již značně odchylujeme od pravidel správného ozubení“** — krokový pastorek je proto kritický bod přesnosti soukolí.
 
 ### Pozice v kaskádě
 
@@ -67,9 +67,9 @@ Bureš 1965 zdůrazňuje, že **„nejmenší počet zubů u pastorku může bý
                     [krokové kolo + krokový pastorek]  →  brzděno KROKEM
 ```
 
-### Staročeský termín „stupníkový"
+### Staročeský termín „stupníkový“
 
-Sladkovský 1947 používal **„pastorek stupní"** od „stupníku" (= krokového kola, jeden ze starších cs termínů). V učebnici Bureše 1965 se ustaluje moderní **„krokový pastorek"**. Viz též [krok](/slovnik/krok), [krokové kolo](/slovnik/krokove-kolo) — staročes. „stupník" vs moderní „krokové kolo".
+Sladkovský 1947 používal **„pastorek stupní“** od „stupníku“ (= krokového kola, jeden ze starších cs termínů). V učebnici Bureše 1965 se ustaluje moderní **„krokový pastorek“**. Viz též [krok](/slovnik/krok), [krokové kolo](/slovnik/krokove-kolo) — staročes. „stupník“ vs moderní „krokové kolo“.
 
 ## Příbuzné termíny
 
@@ -77,8 +77,8 @@ Sladkovský 1947 používal **„pastorek stupní"** od „stupníku" (= krokov�
 
 ## Reference
 
-> „**I. skupina**: 1 minutové kolo, 2 pastorek mezilehlého kola, 3 mezilehlé kolo, 4 pastorek sekundového kola, 5 sekundové kolo, **6 pastorek krokového kola**."
+> „**I. skupina**: 1 minutové kolo, 2 pastorek mezilehlého kola, 3 mezilehlé kolo, 4 pastorek sekundového kola, 5 sekundové kolo, **6 pastorek krokového kola**.“
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 152, obr. 42.
 
-> „kolo stupni D = 15, **pastorek stupni d = 6**."
+> „kolo stupni D = 15, **pastorek stupni d = 6**.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.

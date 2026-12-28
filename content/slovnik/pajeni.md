@@ -9,23 +9,23 @@ varianty:
     doloženo: 'Špatný 1882; Hajn 1953'
   - term: spájení
     status: preferred
-    note: 'Špatný 1882: „Löthen spájeti; Löthung f. spájení". Synonymum k pájení, časté v 19.–20. století (Sušický, Sladkovský).'
+    note: 'Špatný 1882: „Löthen spájeti; Löthung f. spájení“. Synonymum k pájení, časté v 19.–20. století (Sušický, Sladkovský).'
   - term: připájení
     status: admitted
-    note: 'Špatný 1882: „Anlöthen připájeti" — spájení jedné součásti k jiné (např. zub k mosaznému kolu).'
+    note: 'Špatný 1882: „Anlöthen připájeti“ — spájení jedné součásti k jiné (např. zub k mosaznému kolu).'
   - term: zapájení
     status: admitted
-    note: 'Špatný 1882: „Verlöthen spájiti, zapájiti".'
+    note: 'Špatný 1882: „Verlöthen spájiti, zapájiti“.'
 prekladyDe:
   - term: Löthen
-    zdroj: 'Špatný 1882: „Löthen spájeti."'
+    zdroj: 'Špatný 1882: „Löthen spájeti.“'
   - term: Hartlöthen
-    note: 'DE — tvrdé pájení (stříbrná nebo mosazná pajka, T ≈ 600–900 °C). Špatný: „Hartlöthen spájeti na tvrdo".'
+    note: 'DE — tvrdé pájení (stříbrná nebo mosazná pajka, T ≈ 600–900 °C). Špatný: „Hartlöthen spájeti na tvrdo“.'
   - term: Weichlöthen
-    note: 'DE — měkké pájení (cínová pajka, T ≈ 180–250 °C). Špatný: „Weichlöthen spájeti na měkko".'
+    note: 'DE — měkké pájení (cínová pajka, T ≈ 180–250 °C). Špatný: „Weichlöthen spájeti na měkko“.'
   - term: Loth
     genus: n
-    zdroj: 'Špatný: „Loth n. pajka" — substantivum pro pájecí slitinu.'
+    zdroj: 'Špatný: „Loth n. pajka“ — substantivum pro pájecí slitinu.'
 prekladyEn:
   - term: soldering
     zdroj: 'EN — měkké pájení (T < 450 °C).'
@@ -89,7 +89,7 @@ V hodinářství se rozlišují **dva základní typy** podle teploty pajky:
 
 ### Pájka × pajka
 
-Špatný 1882 i moderní cs literatura používá tvar **„pajka"** (substantivum) — nejde o pravopisnou chybu, ale **odbornou variantu** (analogická k „dráha → trať"). Tvar „pájka" se v moderní hovorové češtině objevuje, ale **odborně se preferuje „pajka"** (Špatný 1882, Hajn 1953).
+Špatný 1882 i moderní cs literatura používá tvar **„pajka“** (substantivum) — nejde o pravopisnou chybu, ale **odbornou variantu** (analogická k „dráha → trať“). Tvar „pájka“ se v moderní hovorové češtině objevuje, ale **odborně se preferuje „pajka“** (Špatný 1882, Hajn 1953).
 
 ### Pomůcky pro pájení (Špatný 1882)
 

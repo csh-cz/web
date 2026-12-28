@@ -13,13 +13,13 @@ varianty:
     note: 'Inverzní slovosled.'
   - term: kolo hlavní
     status: preferred
-    note: 'Synonymum užívané zejména u věžních hodin (Táborský 1570: „kolo veliké, jenž slove hlavní"); Sladkovský 1947 též „hlavní kolo".'
+    note: 'Synonymum užívané zejména u věžních hodin (Táborský 1570: „kolo veliké, jenž slove hlavní“); Sladkovský 1947 též „hlavní kolo“.'
     doloženo: 'Táborský 1570; Sladkovský 1947'
   - term: hlavní kolo
     status: preferred
   - term: drive wheel
     status: admitted
-    note: 'Berner univerzálně pro „barrel" (= soudek pera u hodinek) i „great wheel" (= velké hnací kolo u věžních hodin).'
+    note: 'Berner univerzálně pro „barrel“ (= soudek pera u hodinek) i „great wheel“ (= velké hnací kolo u věžních hodin).'
 prekladyDe:
   - term: Hauptrad
     genus: n
@@ -31,7 +31,7 @@ prekladyDe:
     genus: n
 prekladyEn:
   - term: drive wheel
-    zdroj: 'Berner, *Illustrated Professional Dictionary of Horology* (heslo „mobile" — drive wheel: the barrel)'
+    zdroj: 'Berner, *Illustrated Professional Dictionary of Horology* (heslo „mobile“ — drive wheel: the barrel)'
   - term: great wheel
     zdroj: 'Standardní EN termín u věžních hodin'
   - term: main wheel
@@ -42,7 +42,7 @@ prekladyFr:
   - term: grande roue
     genus: f
     note: 'U věžních hodin'
-definice: 'První kolo [jicího soukolí](/slovnik/jici-stroj), pevně spojené s hřídelem pohonu — u věžních hodin s [lanovým bubnem](/slovnik/lanovy-buben) [závaží](/slovnik/zavazi), u hodinek s [perovníkem](/slovnik/perovnik) (bubínkem pera). U Táborského 1570 „kolo veliké, jenž slove hlavní". Předává hnací moment přes pastorek na [minutové kolo](/slovnik/minutove-kolo) (druhé v kaskádě).'
+definice: 'První kolo [jicího soukolí](/slovnik/jici-stroj), pevně spojené s hřídelem pohonu — u věžních hodin s [lanovým bubnem](/slovnik/lanovy-buben) [závaží](/slovnik/zavazi), u hodinek s [perovníkem](/slovnik/perovnik) (bubínkem pera). U Táborského 1570 „kolo veliké, jenž slove hlavní“. Předává hnací moment přes pastorek na [minutové kolo](/slovnik/minutove-kolo) (druhé v kaskádě).'
 pribuzne:
   - jici-stroj
   - soukoli
@@ -64,7 +64,7 @@ references:
     pages: '67'
     zoteroKey: LXZWE6KE
   - key: berner-mobile
-    title: 'Berner — heslo „mobile"'
+    title: 'Berner — heslo „mobile“'
     citace: 'drive wheel: the barrel.'
     note: 'dictionary.fhs.swiss (ID 2228) — Berner identifikuje drive wheel u hodinek jako barrel (= perovník).'
 ---
@@ -73,7 +73,7 @@ references:
 
 **Hnací kolo** (synonymně *kolo hlavní*; Berner *drive wheel* / *great wheel*) je **první kolo** [jicího soukolí](/slovnik/jici-stroj) pevně spojené s **hřídelem pohonu**:
 
-- U **věžních hodin** sedí na **hřídeli [lanového bubnu](/slovnik/lanovy-buben)** se závažím (= „kolo veliké" u Táborského 1570). Hřídel = [královská hřídel](/slovnik/kralovska-hridel) u staročes. orlojů.
+- U **věžních hodin** sedí na **hřídeli [lanového bubnu](/slovnik/lanovy-buben)** se závažím (= „kolo veliké“ u Táborského 1570). Hřídel = [královská hřídel](/slovnik/kralovska-hridel) u staročes. orlojů.
 - U **hodinek a stojanových hodin** je hnacím kolem zub na **[perovníku](/slovnik/perovnik)** (bubínek s perem).
 
 ### Funkce
@@ -99,11 +99,11 @@ Hnací kolo přijímá moment pohonu (závaží přes lano, nebo pero) a předá
 > „**Hnací kolo (kolo hlavní) je první ozubené kolo soukolí, pevně spojené s hnacím ústrojím** — u věžních hodin s hřídelí lanového bubnu, u hodin a hodinek s perovníkem. **Má největší počet zubů z celého soukolí** a otáčí se nejpomaleji. Jeho úkolem je převést pomalý velký moment hnacího ústrojí na rychlejší pohyb dalších kol jicí kaskády."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. 3 *Soukolí*, hnací kolo a doba chodu).
 
-> „Jedno **kolo veliké, jenž slove hlavní**, na jehožto hřídeli sedí vál neb rumpál a na něm visí váha."
+> „Jedno **kolo veliké, jenž slove hlavní**, na jehožto hřídeli sedí vál neb rumpál a na něm visí váha.“
 > — TÁBORSKÝ Z KLOKOTSKÉ HORY, Jan. *Zpráva o Staroměstském orloji.* 1570 (popis pohonu).
 
-> „**Hnací kolo Z₁** je první v kaskádě hlavního soukolí. U strojů s krátkou dobou chodu zabírá hnací kolo přímo do minutového pastorku."
+> „**Hnací kolo Z₁** je první v kaskádě hlavního soukolí. U strojů s krátkou dobou chodu zabírá hnací kolo přímo do minutového pastorku.“
 > — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 67.
 
-> „**drive wheel**: the barrel."
-> — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „mobile" ID 2228).
+> „**drive wheel**: the barrel.“
+> — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „mobile“ ID 2228).

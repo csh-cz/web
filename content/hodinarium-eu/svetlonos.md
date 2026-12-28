@@ -11,7 +11,7 @@ originalUrl: "https://hodinarium.eu/svetlonos.htm"
 lastModified: "2026-12-28"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:16.426Z"
-tldr: 'Čtyřmetrová socha v Sezimově Ústí coby horizontální sluneční hodiny — diskuze o pravém slunečním čase, časové rovnici a korekcích vůči SEČ ve sporu o „správnost" údaje.'
+tldr: 'Čtyřmetrová socha v Sezimově Ústí coby horizontální sluneční hodiny — diskuze o pravém slunečním čase, časové rovnici a korekcích vůči SEČ ve sporu o „správnost“ údaje.'
 ---
 ![Socha Strážce času v Sezimově Ústí jako horizontální sluneční hodiny — stín ukazuje 10:50 (snímek 12. 3. 2007 v 11:03), nachází se před čárou rovníku, odpovídá místnímu pravému slunečnímu času](/img/slunecni/svetlonos.jpg)
 

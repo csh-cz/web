@@ -5,10 +5,10 @@ kategorie: mechanika
 varianty:
   - term: rumpál
     status: archaic
-    note: 'V hodinářské češtině se nepoužívá. Historicky doložen Táborským 1570 jako synonymum k „válu". V obecné češtině zachován ve významu „naviják" (i lodní). V hodinařině dnes [lanový buben](/slovnik/lanovy-buben).'
+    note: 'V hodinářské češtině se nepoužívá. Historicky doložen Táborským 1570 jako synonymum k „válu“. V obecné češtině zachován ve významu „naviják“ (i lodní). V hodinařině dnes [lanový buben](/slovnik/lanovy-buben).'
     doloženo: 'Táborský 1570'
 redirectTo: lanovy-buben
-definice: 'Staročeské synonymum k [válu](/slovnik/val) (Táborský 1570). **V moderní hodinářské češtině se nepoužívá** — viz [lanový buben](/slovnik/lanovy-buben). V obecné češtině zachováno ve významu „naviják".'
+definice: 'Staročeské synonymum k [válu](/slovnik/val) (Táborský 1570). **V moderní hodinářské češtině se nepoužívá** — viz [lanový buben](/slovnik/lanovy-buben). V obecné češtině zachováno ve významu „naviják“.'
 pribuzne:
   - lanovy-buben
   - val
@@ -23,7 +23,7 @@ references:
 
 ## Kontext
 
-**„Rumpál"** je staročeské pojmenování pro válec hnacího hřídele se závažím, doložené **jediným hodinářským pramenem** — pojednáním Jana Táborského z Klokotské hory o Staroměstském orloji (1570), kde se vyskytuje střídavě s [válem](/slovnik/val) (*„vál neb rumpál"*).
+**„Rumpál“** je staročeské pojmenování pro válec hnacího hřídele se závažím, doložené **jediným hodinářským pramenem** — pojednáním Jana Táborského z Klokotské hory o Staroměstském orloji (1570), kde se vyskytuje střídavě s [válem](/slovnik/val) (*„vál neb rumpál“*).
 
 Po 16. století se z hodinářské terminologie vytratil. **V obecné češtině zachován** pro mechanický **naviják / kapstan** (lodní rumpál, dílenský naviják), v hodinařině jej plně nahradil **[lanový / nátahový buben](/slovnik/natahovy-buben)**.
 

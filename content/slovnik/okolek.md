@@ -24,7 +24,7 @@ references:
 
 ## Výklad
 
-V moderním orlojnictví: **počtový kruh** nebo **prstenec hodin**. Slovo *vobruč* (s protetickým *v-* místo *u-*) je typický pravopisný rys 16. století (Táborský i jiní). Benjamin Šlajer (1681) tentýž díl latinsky nazývá *limbus* („lem, obruba") — odtud v některých překladech zavádějící „hodinový lem".
+V moderním orlojnictví: **počtový kruh** nebo **prstenec hodin**. Slovo *vobruč* (s protetickým *v-* místo *u-*) je typický pravopisný rys 16. století (Táborský i jiní). Benjamin Šlajer (1681) tentýž díl latinsky nazývá *limbus* („lem, obruba“) — odtud v některých překladech zavádějící „hodinový lem“.
 
 ## Příbuzné termíny
 

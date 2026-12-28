@@ -44,7 +44,7 @@ references:
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Heslo Schlagen — DE odpovídající moderní cs „bíti" / „odbíjet"; Táborského „tepati" je staročes. ekvivalent.'
+    note: 'Heslo Schlagen — DE odpovídající moderní cs „bíti“ / „odbíjet“; Táborského „tepati“ je staročes. ekvivalent.'
     key: spatny-1882
 ---
 

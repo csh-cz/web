@@ -19,14 +19,14 @@ termíny **odráží stav před Špatným 1882**, kdy český jazyk ještě
 neměl ustálenou hodinářskou terminologii a Šumavský **kalkoval z**
 **němčiny** vlastními výtvory.
 
-**Klíčový fakt:** Šumavský 1851 **NEMÁ** slovo **„krok"** v
-hodinářském smyslu (objevuje se až u Špatného 1882). Místo „krok"
+**Klíčový fakt:** Šumavský 1851 **NEMÁ** slovo **„krok“** v
+hodinářském smyslu (objevuje se až u Špatného 1882). Místo „krok“
 používá:
 
-- **„hák anglický"** = englischer Haken (= moderní kotvový krok)
-- **„spravovací stroj v hodinkách"** = die Hemmung (= moderní krok obecně)
+- **„hák anglický“** = englischer Haken (= moderní kotvový krok)
+- **„spravovací stroj v hodinkách“** = die Hemmung (= moderní krok obecně)
 
-Také **NEROZLIŠ kyvadlo od setrvačky** — obojí pod heslem „kyvadlo"
+Také **NEROZLIŠ kyvadlo od setrvačky** — obojí pod heslem „kyvadlo“
 (Pendel, Unruhe, Perpendikel, Metronom všechno smícháno).
 
 ### Tabulka klíčových archaismů (\~30 z 36)
@@ -75,24 +75,24 @@ Také **NEROZLIŠ kyvadlo od setrvačky** — obojí pod heslem „kyvadlo"
 #### **časoměr** = chronometr / metronom
 
 Šumavského český purismus pro chronometr **i hudební metronom** —
-oba pod jedním slovem, sjednocujícím „přesný měřič času". Etymologie:
-**čas + měr** (= měřítko). Moderní cs „chronometr" je fonetický kalk
-z řec. χρονόμετρον. Šumavského „časoměr" se neujalo, ale derivované
-„časoměřičství" zachováno (souběžné se „chronometrie").
+oba pod jedním slovem, sjednocujícím „přesný měřič času“. Etymologie:
+**čas + měr** (= měřítko). Moderní cs „chronometr“ je fonetický kalk
+z řec. χρονόμετρον. Šumavského „časoměr“ se neujalo, ale derivované
+„časoměřičství“ zachováno (souběžné se „chronometrie“).
 
 #### **kolostroj** = soukolí
 
-Doslovně **„stroj z kol"** (kalk z německého _Räderwerk_). Šumavský
-1851 razí „kolostroj" pro celý hodinový stroj. **Špatný 1882**
-přechází na **„soukolí"** (z „spolu" + „kolí" = sjednocené kola), což
-moderní cs zachovává. **„Kolostroj"** se neujalo, ale lze ho potkat
+Doslovně **„stroj z kol“** (kalk z německého _Räderwerk_). Šumavský
+1851 razí „kolostroj“ pro celý hodinový stroj. **Špatný 1882**
+přechází na **„soukolí“** (z „spolu“ + „kolí“ = sjednocené kola), což
+moderní cs zachovává. **„Kolostroj“** se neujalo, ale lze ho potkat
 v dobových technických textech 1850–1880.
 
 #### **pršící hodiny** = přesýpací
 
-Šumavského krásný archaismus z **„prš"** (drobný déšť, sypání).
-Sand padá jako prachový déšť → „pršící hodiny". Moderní cs
-„přesýpací" nebo „písečné" — ani jedno nereflektuje původní
+Šumavského krásný archaismus z **„prš“** (drobný déšť, sypání).
+Sand padá jako prachový déšť → „pršící hodiny“. Moderní cs
+„přesýpací“ nebo „písečné“ — ani jedno nereflektuje původní
 poetiku. Pršící hodiny zůstávají v Šumavském jako **hapax** —
 neobjeví se v Špatném 1882 ani v moderní cs.
 
@@ -101,8 +101,8 @@ neobjeví se v Špatném 1882 ani v moderní cs.
 Z 36 Šumavského hesel se v moderní cs **plně udrželo** jen **2**:
 
 - **rafika** / **rafije** — zachováno jako alternativní synonymum
- „ručičky" (zejména v poezii a archaicky stylizovaných textech;
- „rafije" je v RomanReichl typografii)
+ „ručičky“ (zejména v poezii a archaicky stylizovaných textech;
+ „rafije“ je v RomanReichl typografii)
 - **hodinařit** (sloveso) — zachováno (ač řidčeji)
 
 **Většina** (časoměr, čísliště, číslovník, čepima, kolostroj,
@@ -112,10 +112,10 @@ Důvody:
 
 1. **Špatný 1882** vyhrál jako autoritativní cs/de hodinářský
  slovník, vstoupil do cechovní organizace
-2. **Sušický 1900** kodifikoval v učebnici „krok", „setrvačka",
- „soukolí" — moderní termíny (u „ciferník/číselník" ještě střídá oba tvary)
-3. **Sladkovský 1947** dále upevnil moderní cs (u „číselníku"
- pivotní obrat — Sladkovský 1933 ho užívá 16×, „ciferník" 0×)
+2. **Sušický 1900** kodifikoval v učebnici „krok“, „setrvačka“,
+ „soukolí“ — moderní termíny (u „ciferník/číselník“ ještě střídá oba tvary)
+3. **Sladkovský 1947** dále upevnil moderní cs (u „číselníku“
+ pivotní obrat — Sladkovský 1933 ho užívá 16×, „ciferník“ 0×)
 
 Šumavského termíny ale zůstávají **cenné pro filolologickou**
 **archeologii** a interpretaci dobových textů 1830–1880.
@@ -123,7 +123,7 @@ Důvody:
 ## Příbuzné termíny
 
 Většina hesel slovníku má cross-link na
-Šumavského ekvivalent v sekci „Reference".
+Šumavského ekvivalent v sekci „Reference“.
 
 ## Reference
 
@@ -133,15 +133,15 @@ Většina hesel slovníku má cross-link na
 > — ŠUMAVSKÝ, Josef Franta. _Česko-německý slovník._ Praha: V komisí
 > J. G. Calve, 1851.
 
-> „Šumavský 1851 NEMÁ slovo „krok" v hodinářském smyslu ani „setrvačka"
+> „Šumavský 1851 NEMÁ slovo „krok“ v hodinářském smyslu ani „setrvačka“
 > — Špatný 1882 byl primárním tvůrcem moderní české hodinářské
 > terminologie."
 > — Redakční poznámka ke slovníku.
 
 > „Šumavský 1851 má TŘI synonyma pro hodinovou ručičku: rafika,
-> rafije (dvouhláska), ručička. Etymologie „rafije" pravděpodobně
+> rafije (dvouhláska), ručička. Etymologie „rafije“ pravděpodobně
 > z arabského _rāfi'ah_ (zvedat) přes evropský arabský vliv 13.–14.
 > století."
 > — Redakční poznámka ke slovníku.
 
-<!-- Obrázky: zatím chybí — návrh: skenovaná stránka Šumavského 1851 s heslem „Pendel" nebo „Hemmung"; comparative table cz/de archaismy -->
+<!-- Obrázky: zatím chybí — návrh: skenovaná stránka Šumavského 1851 s heslem „Pendel“ nebo „Hemmung“; comparative table cz/de archaismy -->

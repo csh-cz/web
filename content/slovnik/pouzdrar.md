@@ -21,13 +21,13 @@ pribuzne:
 ## Výklad
 
 Špatný 1882 ve svém slovníku **explicitně oslovuje obě řemesla** v
-podtitulu: „**Wörterbuch für Uhr- und Gehäusemacher**" — slovník je
+podtitulu: „**Wörterbuch für Uhr- und Gehäusemacher**“ — slovník je
 sestaven nejen pro hodináře, ale i pro pouzdráře, **kteří
 v Čechách měli vlastní cechovní strukturu**.
 
 Mezi **přispěvateli vydání** (1882) figuruje:
 
-> „pan Václav Sommer, **pouzdrář hodinářský**… 5 zl."
+> „pan Václav Sommer, **pouzdrář hodinářský**… 5 zl.“
 > *(seznam dárců na vydání slovníku)*
 
 To dokládá, že pouzdrářství bylo v Čechách **etablovaná samostatná
@@ -55,13 +55,13 @@ Sladkovský 1947 dokumentuje **švýcarský přechod ke specializaci**:
 
 ## Reference
 
-> „Wörterbuch für Uhr- und Gehäusemacher / Slovník pro hodináře a pouzdráře hodinářské."
+> „Wörterbuch für Uhr- und Gehäusemacher / Slovník pro hodináře a pouzdráře hodinářské.“
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882, podtitul.
 
-> „pan Václav Sommer, pouzdrář hodinářský… 5 zl."
+> „pan Václav Sommer, pouzdrář hodinářský… 5 zl.“
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882, seznam dárců.
 
-> „V La Chaux-des-Fonds vyvinula se hlavně speciální výroba hodinkových pouzder, která zásobí celou řadu švýcarských továren potřebnými pouzdry v každém provedení."
+> „V La Chaux-des-Fonds vyvinula se hlavně speciální výroba hodinkových pouzder, která zásobí celou řadu švýcarských továren potřebnými pouzdry v každém provedení.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
 <!-- Obrázky: zatím chybí — návrh: foto smaltovaného pouzdra 18. století z UPM Praha; současné case workshop -->

@@ -5,9 +5,9 @@ kategorie: mechanika
 varianty:
   - term: vřeteno
     status: archaic
-    note: 'Staročes. termín (Táborský 1570) — **explicitně synonymní s [hřídelíkem](/slovnik/hridelik-orloje)**: „čípek vřetena aneb hřídeliku". Označuje drobnou osu malých indikátorů orloje. Pozor: nezaměňovat s moderním **vřetenovým krokem** (typ kroku 13.–17. století — viz [vřetenový krok](/slovnik/vretenovy-krok)).'
+    note: 'Staročes. termín (Táborský 1570) — **explicitně synonymní s [hřídelíkem](/slovnik/hridelik-orloje)**: „čípek vřetena aneb hřídeliku“. Označuje drobnou osu malých indikátorů orloje. Pozor: nezaměňovat s moderním **vřetenovým krokem** (typ kroku 13.–17. století — viz [vřetenový krok](/slovnik/vretenovy-krok)).'
     doloženo: 'Táborský 1570'
-definice: 'Disambiguation: termín „vřeteno" má v hodinářském úzu **dva nesouvisející významy**: (1) **U Táborského 1570** označuje *vřeteno aneb hřídelík* — drobnou osu malých indikátorů orloje (synonymum [hřídelík](/slovnik/hridelik-orloje)). (2) **V moderním hodinářském lexiku** označuje *vřeteno vřetenového kroku* — vrtulovitě uspořádaný hřídel s dvěma širokými paletami, který tvoří krok středověkých a barokních hodin 13.–17. století (viz [vřetenový krok](/slovnik/vretenovy-krok)). Oba významy jsou nesouvisející — pouze sdílejí staré české slovo *vřeteno* (= drobná otáčející se osa).'
+definice: 'Disambiguation: termín „vřeteno“ má v hodinářském úzu **dva nesouvisející významy**: (1) **U Táborského 1570** označuje *vřeteno aneb hřídelík* — drobnou osu malých indikátorů orloje (synonymum [hřídelík](/slovnik/hridelik-orloje)). (2) **V moderním hodinářském lexiku** označuje *vřeteno vřetenového kroku* — vrtulovitě uspořádaný hřídel s dvěma širokými paletami, který tvoří krok středověkých a barokních hodin 13.–17. století (viz [vřetenový krok](/slovnik/vretenovy-krok)). Oba významy jsou nesouvisející — pouze sdílejí staré české slovo *vřeteno* (= drobná otáčející se osa).'
 pribuzne:
   - hridelik-orloje
   - hridel
@@ -23,13 +23,13 @@ references:
 
 ## Disambiguation
 
-Termín **„vřeteno"** má v hodinářském úzu **dva nesouvisející významy** — slovo se historicky používá pro různé typy „drobné otáčející se osy".
+Termín **„vřeteno“** má v hodinářském úzu **dva nesouvisející významy** — slovo se historicky používá pro různé typy „drobné otáčející se osy“.
 
 ### Význam 1: Vřeteno = hřídelík (Táborský 1570) — archaický
 
 V pojednání **Jana Táborského z Klokotské Hory** o Staroměstském orloji (1570):
 
-> *„Čípek vřetena aneb hřídeliku, na kterémž sedí měsíc."*
+> *„Čípek vřetena aneb hřídeliku, na kterémž sedí měsíc.“*
 
 Tj. Táborský používá **vřeteno** a **[hřídelík](/slovnik/hridelik-orloje)** jako **synonyma** pro drobnou osu malého indikátoru. V moderní češtině se v tomto smyslu termín **nepoužívá** — viz hlavní heslo [hřídel](/slovnik/hridel) (resp. [hřídelík (orlojní)](/slovnik/hridelik-orloje) jako redirect).
 

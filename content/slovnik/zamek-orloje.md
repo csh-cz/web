@@ -11,7 +11,7 @@ varianty:
     status: archaic
   - term: zástavka bicího stroje
     status: preferred
-    note: 'Moderní cs odpovídá funkčně Bureš/MR „zapadací páka" + „závěrkové kolo" (jejich kombinace).'
+    note: 'Moderní cs odpovídá funkčně Bureš/MR „zapadací páka“ + „závěrkové kolo“ (jejich kombinace).'
   - term: závěrkové ústrojí
     status: preferred
     note: 'Souhrnný cs termín pro uzamykací mechanismus bicího stroje — buď s [kolem závěrkovým](/slovnik/kolo-zaverkove) (typ I), nebo s [početníkem](/slovnik/pocetnik) (typ II).'
@@ -48,7 +48,7 @@ references:
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Hesla Schloss-, Sperrung — DE odpovídající Táborského „zámek" jako uzamykací ústrojí bicího stroje. Moderní mechanika nahradila staročes. „zámek" specifickými prvky — viz [kolo závěrkové](/slovnik/kolo-zaverkove) a [početník](/slovnik/pocetnik).'
+    note: 'Hesla Schloss-, Sperrung — DE odpovídající Táborského „zámek“ jako uzamykací ústrojí bicího stroje. Moderní mechanika nahradila staročes. „zámek“ specifickými prvky — viz [kolo závěrkové](/slovnik/kolo-zaverkove) a [početník](/slovnik/pocetnik).'
     key: spatny-1882
 ---
 

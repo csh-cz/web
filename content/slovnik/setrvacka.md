@@ -17,16 +17,16 @@ varianty:
     doloženo: "Krečmer 1878 (deminutivní tvar)"
   - term: balancka
     status: admitted
-    note: 'Ústní odborný žargon; v tištěné literatuře nedoložená. Anglicismus „balanc" se v cs nepoužívá vůbec.'
+    note: 'Ústní odborný žargon; v tištěné literatuře nedoložená. Anglicismus „balanc“ se v cs nepoužívá vůbec.'
   - term: nepokoj
     status: archaic
-    doloženo: 'Špatný 1882 (kalk z DE Unruhe = doslovně „nepokoj")'
+    doloženo: 'Špatný 1882 (kalk z DE Unruhe = doslovně „nepokoj“)'
   - term: váhadlo
     status: archaic
     doloženo: "Špatný 1882 (z DE Balancier)"
   - term: lihýř
     status: archaic
-    note: 'Žargonový termín 19. století (Sušický 1900). **POZOR — terminologický překryv**: [lihýř](/slovnik/lihyr) má v moderním cs hodinářském úzu specifický význam **vahadlový oscilátor (foliot) — předchůdce kyvadla u věžních strojů 13.–17. století**, NE setrvačku. Použití „lihýř = setrvačka" je zastaralé (Sušický) a v moderním kontextu zavádějící.'
+    note: 'Žargonový termín 19. století (Sušický 1900). **POZOR — terminologický překryv**: [lihýř](/slovnik/lihyr) má v moderním cs hodinářském úzu specifický význam **vahadlový oscilátor (foliot) — předchůdce kyvadla u věžních strojů 13.–17. století**, NE setrvačku. Použití „lihýř = setrvačka“ je zastaralé (Sušický) a v moderním kontextu zavádějící.'
 prekladyEn:
   - term: balance
   - term: balance wheel
@@ -61,9 +61,9 @@ kde *m* je hmotnost, *G* tíha setrvačky a *ρ* poloměr setrvačnosti (vzdále
 
 Praktický důsledek pro restaurátora: **dvě setrvačky stejného průměru a stejné tíhy nemusí mít stejný moment setrvačnosti**. Setrvačka s tlustými raménky a tenkou obroučkou má menší poloměr setrvačnosti než stejně těžká setrvačka s tenkými raménky a tlustou obroučkou — proto se přesné setrvačky konstruují jako **kolo s tenkými raménky a hutnou obroučkou** (případně s nálitky na obvodu), aby maximalizovaly moment setrvačnosti při minimální celkové hmotě.
 
-Klíčové: **moderní cs úzus je výhradně „setrvačka"**. Anglické *balance* / *balance wheel* je standardní překlad pro zahraniční literaturu, ale **v české odborné literatuře se nepoužívá** — fulltext napříč 8 učebnicemi (Sušický 1900, Špatný 1882, Sladkovský 1947, Hajn 1953, Boukal 1958, Martínek & Řehoř 1964, Bureš 1974) ho jako cs slovo nedoložil. V ústním odborném žargonu se občas vyskytuje deminutivní *balancka*, ale ne v tištěné literatuře.
+Klíčové: **moderní cs úzus je výhradně „setrvačka“**. Anglické *balance* / *balance wheel* je standardní překlad pro zahraniční literaturu, ale **v české odborné literatuře se nepoužívá** — fulltext napříč 8 učebnicemi (Sušický 1900, Špatný 1882, Sladkovský 1947, Hajn 1953, Boukal 1958, Martínek & Řehoř 1964, Bureš 1974) ho jako cs slovo nedoložil. V ústním odborném žargonu se občas vyskytuje deminutivní *balancka*, ale ne v tištěné literatuře.
 
-Špatný 1882 dokumentuje historické cs varianty **„nepokoj"** (kalk z DE *Unruhe* = doslovně „nepokoj") a **„váhadlo"** (z DE *Balancier*), **„lihýř"** byl v 19. století žargonový termín — všechny dnes vzácné, ale validní v dobových citacích. Krečmer 1878 používá deminutiv **„setrváček"**. Šumavský 1851 setrvačku jako samostatný pojem ještě neměl — slučoval ji pod „kyvadlo".
+Špatný 1882 dokumentuje historické cs varianty **„nepokoj“** (kalk z DE *Unruhe* = doslovně „nepokoj“) a **„váhadlo“** (z DE *Balancier*), **„lihýř“** byl v 19. století žargonový termín — všechny dnes vzácné, ale validní v dobových citacích. Krečmer 1878 používá deminutiv **„setrváček“**. Šumavský 1851 setrvačku jako samostatný pojem ještě neměl — slučoval ji pod „kyvadlo“.
 
 ## Příbuzné termíny
 
@@ -74,13 +74,13 @@ Klíčové: **moderní cs úzus je výhradně „setrvačka"**. Anglické *balan
 > „**Moment setrvačnosti J je dán vztahem J = m·ρ² = G·ρ²/g**, kde *m* je hmota setrvačky, *G* její tíha, *g* tíhové zrychlení a *ρ* poloměr setrvačnosti. **Dvě setrvačky stejného průměru a stejné tíhy nemusí mít přesto stejný moment setrvačnosti** — setrvačka s tlustými raménky a tenkou obroučkou má menší poloměr setrvačnosti než setrvačka s tenkými raménky a tlustou obroučkou (tedy větší poloměr setrvačnosti)."
 > — BUREŠ, Josef. *Hodinové stroje III.* SPN, Praha 1974. *(klíčový praktický důsledek pro restaurátora — nelze hodnotit setrvačku jen podle průměru a hmotnosti)*
 
-> „Unruhe → nepokoj, váhadlo; Unruhefeder → váhadlová zpruha"
+> „Unruhe → nepokoj, váhadlo; Unruhefeder → váhadlová zpruha“
 > — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882.
 
-> „Kompensační setrvačka — z ocele nebo z invaru s proužkem mosazným"
+> „Kompensační setrvačka — z ocele nebo z invaru s proužkem mosazným“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-> „Kývadl-iště, kývadl-o → ... die Unruhe bei der Uhr, Perpendikel, Metronom, Pendel."
+> „Kývadl-iště, kývadl-o → ... die Unruhe bei der Uhr, Perpendikel, Metronom, Pendel.“
 > — ŠUMAVSKÝ, Josef Franta. *Česko-německý slovník.* 1851. *(historický kontext: Šumavský NEROZLIŠ kyvadlo od setrvačky)*
 
 ### Moderní materiály (po Sladkovském 1947)
@@ -119,9 +119,9 @@ vlásků** (~90 % světových mechanických hodinek používá Nivarox vlásky).
 
 **ULYSSE NARDIN Freak** (2001) — první komerční hodinky s **silikonovým
 krokovým kolem**. Po něm:
-- **Silicium vlásek** — Patek Philippe „Spiromax" (2005), Rolex
- „Syloxi" (2014), Omega „Si14" (2008)
-- **Silikonová setrvačka** — Patek Philippe „Pulsomax" (2008)
+- **Silicium vlásek** — Patek Philippe „Spiromax“ (2005), Rolex
+ „Syloxi“ (2014), Omega „Si14“ (2008)
+- **Silikonová setrvačka** — Patek Philippe „Pulsomax“ (2008)
 
 **Vlastnosti silikonu (Si):**
 - **Antimagnetický** (důležité pro NSM, MRI)
@@ -137,12 +137,12 @@ Nevýhody: **křehkost** (silikon je tvrdý ale láme se), **drahá** výroba
 **5. Carbon nanotubes / grafén** (experimentální, 2020+):
 
 Některé luxury manufaktury experimentují s **uhlíkovými setrvačkami**
-(ULYSSE NARDIN „InnoVision" konceptové projekty). Zatím nedostala se
+(ULYSSE NARDIN „InnoVision“ konceptové projekty). Zatím nedostala se
 do běžné výroby — překážkou je **proces výroby** (ne samotný materiál).
 
 **Reference (moderní materiály):**
 
-> „Kompensační setrvačka — z ocele nebo z invaru s proužkem mosazným."
+> „Kompensační setrvačka — z ocele nebo z invaru s proužkem mosazným.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947. *(stav 1947 — bimetalická vrcholná forma; Glucydur a Nivarox v cs literatuře toho roku ještě neuvedeny)*
 
 (Pro modernější materiály — Glucydur, Nivarox, silikon — primární

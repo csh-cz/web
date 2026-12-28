@@ -31,7 +31,7 @@ Cymbál (od německého **Cymbel** přes pozdně­latinský *cymbalum*; v praxi 
 
 Sušického 1900 zmiňuje slévání cymbálů jako součást středověkého řemesla: pražský hodinář Steffenbauer obdržel od císaře Rudolfa II. **privilegium na slévání cymbálů** (Sladkovský 1947 cituje archivní záznam), což dokumentuje, že cymbály věžních hodin byly tehdy slévány samotnými hodináři, nikoliv jen zvonaři.
 
-Sušický cituje vzácně doložené **cymbálové orloje** (například původní pražský orloj, kde „při stroji hodinovém byl též hrací stroj cymbálový"), což jsou vícezvonové sestavy umožňující melodické bití.
+Sušický cituje vzácně doložené **cymbálové orloje** (například původní pražský orloj, kde „při stroji hodinovém byl též hrací stroj cymbálový“), což jsou vícezvonové sestavy umožňující melodické bití.
 
 ## Příbuzné termíny
 
@@ -39,13 +39,13 @@ Sušický cituje vzácně doložené **cymbálové orloje** (například původn
 
 ## Reference
 
-> „Glocke f. zvon; das Glöcklein zvonec, zvoneček, cimbál. Glockenfuss m. noha cimbálu, noha zvonečku. Glockenspiel n. zvonkostroj, hravé zvonečky, hra zvonku. Glockenstiel m. nožka cimbálu, zvonku. Glockenträger m. podpora zvonku, podpora cimbálu."
+> „Glocke f. zvon; das Glöcklein zvonec, zvoneček, cimbál. Glockenfuss m. noha cimbálu, noha zvonečku. Glockenspiel n. zvonkostroj, hravé zvonečky, hra zvonku. Glockenstiel m. nožka cimbálu, zvonku. Glockenträger m. podpora zvonku, podpora cimbálu.“
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882, heslo Glock–.
 
-> „Při stroji hodinovém byl též hrací stroj cymbálový."
+> „Při stroji hodinovém byl též hrací stroj cymbálový.“
 > — SUŠICKÝ, V. R. *Hodinářství.* 1900, popis pražského orloje.
 
-> „Od císaře Rudolfa obdržel privilegium na slévání cymbálů."
+> „Od císaře Rudolfa obdržel privilegium na slévání cymbálů.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, kapitola pražští hodináři.
 
 > „**Cymbál (zvon bicího stroje) je vyroben ze zvonoviny — slitiny mědi a cínu v poměru asi 78 : 22**, která dává jasný a dlouhý tón. **Tvar zvonu (poměr výšky k průměru, tloušťka stěny u věnce a u koruny) určuje výšku základního tónu a jeho harmonické složky.** Pro hodinové cymbály se obvykle volí tón mezi C³ a F³ pro hlavní hodiny, vyšší tóny (G³ a výše) pro čtvrtě."

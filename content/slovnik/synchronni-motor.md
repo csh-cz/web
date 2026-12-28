@@ -54,7 +54,7 @@ Provozovatel evropské synchronní sítě (ENTSO-E) garantuje:
 
 - **Krátkodobou stabilitu**: ±0,2 Hz okamžitě (max. ±200 ms za den)
 - **Dlouhodobou integraci**: kumulovaná chyba synchronního času sítě **nepřesáhne ±20 sekund** za týden
-- **Reset**: dispatcher provádí kompenzaci frekvenčním biásem (±0,01 Hz) tak, aby kumulovaná chyba „synchronního času" sítě byla průměrně nulová
+- **Reset**: dispatcher provádí kompenzaci frekvenčním biásem (±0,01 Hz) tak, aby kumulovaná chyba „synchronního času“ sítě byla průměrně nulová
 
 To znamená, že **každé hodiny napájené přímo ze sítě s synchronním motorem mají měsíční chybu řádově ±10–20 sekund** — což pro běžnou domácí ani institucionální aplikaci stačí. Pro vyšší přesnost (telekomunikace, observatoře) se vyvinuly **krystaly** (od 30. let) a [atomové hodiny](https://en.wikipedia.org/wiki/Atomic_clock) (od 50. let).
 
@@ -62,7 +62,7 @@ To znamená, že **každé hodiny napájené přímo ze sítě s synchronním mo
 
 Hlavní výrobce: **[Pragotron](/hodinari/pragotron)** (Prahatron) — síťové hodiny 50.–80. let pro institucionální, kancelářské a domácí použití.
 
-V síti **jednotného času** (sekundární hodiny řízené centrálním master clock) se synchronní motor uplatnil okrajově — většinou byly použité **impulsní mechanismy** (Bodet, Brillié, Mobatime). Synchronní motor zde figuruje jako pohon centrálních „master" hodin, kde precizní frekvence sítě určuje rytmus impulsů.
+V síti **jednotného času** (sekundární hodiny řízené centrálním master clock) se synchronní motor uplatnil okrajově — většinou byly použité **impulsní mechanismy** (Bodet, Brillié, Mobatime). Synchronní motor zde figuruje jako pohon centrálních „master“ hodin, kde precizní frekvence sítě určuje rytmus impulsů.
 
 ## Související
 

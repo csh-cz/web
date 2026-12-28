@@ -10,7 +10,7 @@ scrapedAt: "2026-04-27T17:36:54.545Z"
 tags:
   - vodni
   - kuriozita
-tldr: 'Zahradní zavlažovací spínač FLORABEST v analogové a digitální variantě jako kuriózní zástupce „vodních minutek" — setrvačkový stroj odolávající tlaku 6 bar uzavírá ventil v intervalu 5 až 120 minut.'
+tldr: 'Zahradní zavlažovací spínač FLORABEST v analogové a digitální variantě jako kuriózní zástupce „vodních minutek“ — setrvačkový stroj odolávající tlaku 6 bar uzavírá ventil v intervalu 5 až 120 minut.'
 ---
 ::photo{src="/img/ujete/vodni.jpg" alt="Zaplavená ulice při povodni v roce 2002"}
 

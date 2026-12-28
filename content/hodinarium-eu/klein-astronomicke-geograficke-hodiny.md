@@ -81,7 +81,7 @@ references:
     rok: 2014
     type: clanek
     note: "Dějiny a současnost 26/2014, č. 3, s. 27."
-  - title: 'Die „Geographische Universal-Zeig und Schlaguhr" von Johann Baptist Homann und die kleinen Globen von Sichelbarth und Doppelmayr'
+  - title: 'Die „Geographische Universal-Zeig und Schlaguhr“ von Johann Baptist Homann und die kleinen Globen von Sichelbarth und Doppelmayr'
     autor: "Wolfram Dolz"
     rok: 2003
     type: clanek
@@ -93,9 +93,9 @@ references:
     note: "Praha, 1933."
 ---
 
-> *„Pařízek, Patrik. Astronomické a geografické hodiny Johanna Kleina. Rozpravy NTM: Z dějin geodézie a kartografie. Praha: Národní technické muzeum, 2016, s. 291–298."*
+> *„Pařízek, Patrik. Astronomické a geografické hodiny Johanna Kleina. Rozpravy NTM: Z dějin geodézie a kartografie. Praha: Národní technické muzeum, 2016, s. 291–298.“*
 
-> *„Koperníkovské a tychonské planetní hodiny jsou spolu se dvěma geografickými hodinami bezesporu nejvýznamnějšími životními díly pátera Johanna Kleina, významného technika, jež za svůj život zkonstruoval pro hvězdárnu v Klementinu řadu přístrojů."*
+> *„Koperníkovské a tychonské planetní hodiny jsou spolu se dvěma geografickými hodinami bezesporu nejvýznamnějšími životními díly pátera Johanna Kleina, významného technika, jež za svůj život zkonstruoval pro hvězdárnu v Klementinu řadu přístrojů.“*
 >
 > — Patrik Pařízek (2016, s. 291)
 
@@ -155,7 +155,7 @@ Existují **originální Kleinovy plánové výkresy** (No I, No II) ukazující
 
 ## Koperníkovské planetní hodiny (1752)
 
-Druhý z dvojice — **pendant** k tychonským hodinám — demonstruje **Koperníkův heliocentrický systém** (Slunce ve středu, kartuše *„Planetare ad Systema Copernici"*). Dochovaný v Klementinu (NK ČR).
+Druhý z dvojice — **pendant** k tychonským hodinám — demonstruje **Koperníkův heliocentrický systém** (Slunce ve středu, kartuše *„Planetare ad Systema Copernici“*). Dochovaný v Klementinu (NK ČR).
 
 ### Konstrukce
 
@@ -188,7 +188,7 @@ Hodiny s centrální **modrou glóbovou polokoulí** ukazující denní/noční 
 
 ### Inspirace a autorství glóbu
 
-Inspirací byla **Homannova rytina** *„Geographische Universal-Zeig und Schlaguhr"* (Norimberk 1705), případně její realizace od **Zachariase Landtecka** (Norimberk). Detailní analýzu komparativního původu provedl Wolfram **Dolz** (2003).
+Inspirací byla **Homannova rytina** *„Geographische Universal-Zeig und Schlaguhr“* (Norimberk 1705), případně její realizace od **Zachariase Landtecka** (Norimberk). Detailní analýzu komparativního původu provedl Wolfram **Dolz** (2003).
 
 **Porcelánovou polokouli** pro pražský exemplář vyrobil **Ignatz Sichelbarth** (1708–1780), český jezuita působící v Pekingu jako císařský dvorní malíř. Sichelbarth roku 1743 podnikl cestu do Číny, od roku 1768 byl císařským hlavním dvorním malířem a ředitelem císařské dvorní akademie v Pekingu a roku 1778 byl jmenován **mandarínem**.
 
@@ -200,7 +200,7 @@ Inspirací byla **Homannova rytina** *„Geographische Universal-Zeig und Schlag
 
 - **Dekorativně bohatší** — polský orel, litevský jezdec, kurfiřtská čepice
 - **Osmidenní stroj** (pražský má jen jednodenní)
-- **Regulace „Tardius / Citius"** (pomaleji / rychleji)
+- **Regulace „Tardius / Citius“** (pomaleji / rychleji)
 - **Glóbus barevně malovaný** (pražský je modrý)
 - Oblast **Terra Esonis Incognita** vyznačena (na klementinských geografických hodinách není)
 
@@ -220,9 +220,9 @@ Pařízek (2016) hodnotí stav strojů jako **neutěšený**:
 
 ## Inspirace v Norimberku: Homann & Landteck (1705)
 
-> *„Geographische Universal-Zeig und Schlag-Uhr"* — **Johann Baptist Homann** & **Zacharias Landteck**, Norimberk 1705
+> *„Geographische Universal-Zeig und Schlag-Uhr“* — **Johann Baptist Homann** & **Zacharias Landteck**, Norimberk 1705
 
-Dobový leták ke „Geographische Universal-Zeig und Schlag-Uhr" obsahuje *„Bericht von Nutzen und Gebrauch dieser Uhr"* (popis nauk a užití). Norimberská geografická hodina s polární projekcí Země a otáčejícím se denním/nočním sektorem je **typologickým vzorem** pro Kleinovy stroje. Exemplář se dochoval v **Musée international d'horlogerie de La Chaux-de-Fonds** (inv. č. I-779).
+Dobový leták ke „Geographische Universal-Zeig und Schlag-Uhr“ obsahuje *„Bericht von Nutzen und Gebrauch dieser Uhr“* (popis nauk a užití). Norimberská geografická hodina s polární projekcí Země a otáčejícím se denním/nočním sektorem je **typologickým vzorem** pro Kleinovy stroje. Exemplář se dochoval v **Musée international d'horlogerie de La Chaux-de-Fonds** (inv. č. I-779).
 
 ## Závěr
 

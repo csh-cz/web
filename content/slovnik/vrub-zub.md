@@ -10,15 +10,15 @@ varianty:
     doloženo: 'Špatný 1882 (Zahn = zub); Sušický 1900; Sladkovský 1947; Bureš 1965; Skála 2013'
   - term: vrub
     status: archaic
-    note: 'Staročeský termín, Táborský 1570 jej užívá zaměnitelně se „zubem". Dnes zachován pro zářez/vrub na hraně (truhlářství), v hodinářském úzu nahrazen termínem „zub".'
+    note: 'Staročeský termín, Táborský 1570 jej užívá zaměnitelně se „zubem“. Dnes zachován pro zářez/vrub na hraně (truhlářství), v hodinářském úzu nahrazen termínem „zub“.'
     doloženo: 'Táborský 1570'
   - term: vroubek
     status: archaic
-    note: 'Zdrobnělina k „vrubu" (Táborský 1570).'
+    note: 'Zdrobnělina k „vrubu“ (Táborský 1570).'
     doloženo: 'Táborský 1570'
   - term: zoubek
     status: admitted
-    note: 'Zdrobnělina k „zubu", v hodinářském úzu pro malé zuby krokového kola nebo pastorku.'
+    note: 'Zdrobnělina k „zubu“, v hodinářském úzu pro malé zuby krokového kola nebo pastorku.'
 prekladyDe:
   - term: Zahn
     genus: m
@@ -35,7 +35,7 @@ prekladyFr:
     zdroj: 'Berner, *Dictionnaire professionnel illustré de l''horlogerie*'
   - term: coche
     genus: f
-definice: 'Výstupek na obvodu ozubeného kola nebo [pastorku](/slovnik/pastorek), který zabírá do mezery (= vrub v původním smyslu) protilehlého kola a tím přenáší rotační pohyb. **Moderní cs odborný termín je „zub"**; staročeské „vrub" / „vroubek" jsou doloženy Táborským 1570.'
+definice: 'Výstupek na obvodu ozubeného kola nebo [pastorku](/slovnik/pastorek), který zabírá do mezery (= vrub v původním smyslu) protilehlého kola a tím přenáší rotační pohyb. **Moderní cs odborný termín je „zub“**; staročeské „vrub“ / „vroubek“ jsou doloženy Táborským 1570.'
 pribuzne:
   - pastorek
   - krokove-kolo
@@ -55,11 +55,11 @@ references:
 
 ### Terminologický posun
 
-V staročeské hodinářské terminologii (Táborský 1570) byly **„vrub"** (vroubek) a **„zub"** synonyma — vrub původně označoval **zářez** (mezeru mezi zuby), zub **výstupek** (mezi zářezy), ale Táborský je užívá zaměnitelně:
+V staročeské hodinářské terminologii (Táborský 1570) byly **„vrub“** (vroubek) a **„zub“** synonyma — vrub původně označoval **zářez** (mezeru mezi zuby), zub **výstupek** (mezi zářezy), ale Táborský je užívá zaměnitelně:
 
-> *„Kolo kalendářovo veliké má v kraji svém **365 vroubkův neb zubův**."*
+> *„Kolo kalendářovo veliké má v kraji svém **365 vroubkův neb zubův**.“*
 
-V moderní hodinářské češtině (od Špatného 1882) se ustaluje termín **„zub"** výhradně pro výstupek. Slovo „vrub" se v hodinařině již nepoužívá, ale zachovalo se v jiných řemeslech (truhlářství: vrub na pase, vroubkování; klempířství: vrubovat plech).
+V moderní hodinářské češtině (od Špatného 1882) se ustaluje termín **„zub“** výhradně pro výstupek. Slovo „vrub“ se v hodinařině již nepoužívá, ale zachovalo se v jiných řemeslech (truhlářství: vrub na pase, vroubkování; klempířství: vrubovat plech).
 
 ### Typy zubů v hodinovém stroji
 
@@ -70,8 +70,8 @@ V moderní hodinářské češtině (od Špatného 1882) se ustaluje termín **�
 
 ### Zdrobněliny
 
-- **„Vroubek"** (Táborský 1570) — zdrobnělina k „vrubu", staročeská.
-- **„Zoubek"** — zdrobnělina k „zubu", v hodinářském úzu pro malé zuby krokového kola nebo pastorku.
+- **„Vroubek“** (Táborský 1570) — zdrobnělina k „vrubu“, staročeská.
+- **„Zoubek“** — zdrobnělina k „zubu“, v hodinářském úzu pro malé zuby krokového kola nebo pastorku.
 
 ## Příbuzné termíny
 
@@ -79,8 +79,8 @@ V moderní hodinářské češtině (od Špatného 1882) se ustaluje termín **�
 
 ## Reference
 
-> „Kolo kalendářovo veliké má v kraji svém **365 vroubkův neb zubův**."
+> „Kolo kalendářovo veliké má v kraji svém **365 vroubkův neb zubův**.“
 > — TÁBORSKÝ Z KLOKOTSKÉ HORY, Jan. *Zpráva o Staroměstském orloji.* 1570. Rukopis AHMP, fond 3, sign. 1867.
 
-> „**tooth** n. **dent** n. f. **Zahn** m."
+> „**tooth** n. **dent** n. f. **Zahn** m.“
 > — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss.

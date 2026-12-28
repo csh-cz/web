@@ -20,7 +20,7 @@ Od nejstarších dob do nedaleké minulosti měly švarcvaldky dřevěný rám s
 
 Vyráběné stroje se lišily velikostí rámu, velikostí [kyvadla](/slovnik/kyvadlo) a tím jiným poměrem ozubení, dále bicím zařízením, [budíkem](/konstrukce/budiky1#provedení-u-švarcvaldek) či kukačkou. Neměnila se však základní koncepce stroje. Jicí stroj s typickým kyvadlovým černoleským krokem má pouze 3 kola hlavního [soukolí](/slovnik/soukoli) (hnací kolo, mezilehlé kolo a krokové kolo). Převod na ručičky je odvozen přímo od hnacího kola. Na stejné hřídeli je nasazeno "střídné" kolo s pastorkem zabírající do hodinového i minutového kola. Výjimku tvoří pouze pérový stroj, který pro zmenšení počtu otáček pérovníku, má jedno mezilehlé kolo navíc.
 
-V průběhu 18. a 19. století se podstatně měnila technologie výroby ozubených kol.![vývoj výroby ozubených kol švarcvaldek — stejné minutové kolo ve třech technologiích („doba dřevěná", „doba polodřevěná", „doba mosazná"), hnací kolo pro šňůrový pohon a hodinová kola; celodřevěné kolo (1. zleva) má jeden zub plombován železnou plombou](/img/svarcvald/technologie.jpg) Nejstarší hodiny měly zcela dřevěná kola. Později zůstal dřevěný pouze náboj (často s železným trnem ložiska). Lucernový pastorek měl nadále dřevěná čela. Ozubená kola byla mosazná. Ještě později byla celá kolečka mosazná nadále s lucernovým pastorkem. Trochu s humorem nazýváme jednotlivé způsoby výroby převodů "**doba dřevěná**", "**doba polodřevěná**" a "**doba mosazná**".
+V průběhu 18. a 19. století se podstatně měnila technologie výroby ozubených kol.![vývoj výroby ozubených kol švarcvaldek — stejné minutové kolo ve třech technologiích („doba dřevěná“, „doba polodřevěná“, „doba mosazná“), hnací kolo pro šňůrový pohon a hodinová kola; celodřevěné kolo (1. zleva) má jeden zub plombován železnou plombou](/img/svarcvald/technologie.jpg) Nejstarší hodiny měly zcela dřevěná kola. Později zůstal dřevěný pouze náboj (často s železným trnem ložiska). Lucernový pastorek měl nadále dřevěná čela. Ozubená kola byla mosazná. Ještě později byla celá kolečka mosazná nadále s lucernovým pastorkem. Trochu s humorem nazýváme jednotlivé způsoby výroby převodů "**doba dřevěná**", "**doba polodřevěná**" a "**doba mosazná**".
 
 Obrázek ukazuje ve spodní části stejnou součástku - minutové kolo - ve všech zmíněných technologiích. Na obrázku jsou také hnací kolo pro šňůrový pohon a hodinová kola a krokové kolo bez hřídele.
 
@@ -54,7 +54,7 @@ Asi dnes nejběžnější **"škoťáky**, neboli **šotské hodiny".** Stroje u
 Výška 92 mm. (měřena mezi základnami)
 Půlové bití.
 
-![nejběžnější „škoťáky" / šotské hodiny — stroje uspořádány vedle sebe, výška rámu 92 mm, půlové bití](/img/svarcvald/sw_d4.jpg)
+![nejběžnější „škoťáky“ / šotské hodiny — stroje uspořádány vedle sebe, výška rámu 92 mm, půlové bití](/img/svarcvald/sw_d4.jpg)
 
 ::photo{src="/img/svarcvald/stroj_kyvadlo_za_deskou1.jpg" alt="Švarcvaldský stroj s kyvadlem za zadní deskou, jicí a bicí stroj uspořádané za sebou" class="img-standalone"}
 
@@ -69,7 +69,7 @@ Na obrázku vpravo viditelný jen horní distanční sloupek, ostatní chybí. P
 Více fotografií tohoto typu hodin po restaurování si můžete prohlédnout [**zde**](/konstrukce/svarcvaldky-stroje2)
 
 
-![pérové švarcvaldky s „normálním" uspořádáním strojů — bicí palička dopadá shora (možná Kienzle, 30. léta 20. století)](/img/svarcvald/s-lak2det7.jpg)
+![pérové švarcvaldky s „normálním“ uspořádáním strojů — bicí palička dopadá shora (možná Kienzle, 30. léta 20. století)](/img/svarcvald/s-lak2det7.jpg)
 
 Pérové švarcvaldky s "normálním" uspořádáním strojů.
 Bicí palička však dopadá shora.

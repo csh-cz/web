@@ -112,7 +112,7 @@ export function kronikaTypLabel(typ: string | undefined): string {
  *
  * Schema používá technické slugy kvůli stabilitě URL filtrů a JSON
  * exportu. UI label musí být čitelný — ne `replace(/_/g, ' ')` quick
- * hack (ten `znicene` zobrazoval doslova jako „znicene", nikoli „zničeno").
+ * hack (ten `znicene` zobrazoval doslova jako „znicene“, nikoli „zničeno“).
  *
  * Audit: docs/design-followups-hodinarium-2026-05-08.md FU1.4.
  *

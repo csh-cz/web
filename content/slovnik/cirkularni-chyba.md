@@ -13,7 +13,7 @@ prekladyDe:
     zdroj: 'DE standardní (Berner FHS).'
   - term: Kreisfehler
     genus: m
-    zdroj: 'DE alternativní — doslovný „kruhová chyba".'
+    zdroj: 'DE alternativní — doslovný „kruhová chyba“.'
 prekladyEn:
   - term: circular error
     zdroj: 'Berner FHS; mezinárodní fyzikální termín.'
@@ -37,7 +37,7 @@ references:
     zoteroKey: LXZWE6KE
   - bibKey: miroslavhajnZakladyJemneMechaniky1953
     title: 'Hajn M., *Základy jemné mechaniky a hodinářství*. 1953.'
-    citace: '„Doba kyvu kyvadla rovnice (55) je zvýšena o ϕ²/52520 své hodnoty, tedy kyvadlo kývající s amplitudou ϕ stupňů se denně zpožďuje o R = 1,65·ϕ² s/d (rovnice 72)."'
+    citace: '„Doba kyvu kyvadla rovnice (55) je zvýšena o ϕ²/52520 své hodnoty, tedy kyvadlo kývající s amplitudou ϕ stupňů se denně zpožďuje o R = 1,65·ϕ² s/d (rovnice 72).“'
     note: 'Hajn odvozuje vzorec cirkulární chyby z přesnějšího Taylor row pro sin(ϕ/2) ≈ ϕ/2 − ϕ³/48 a numericky vyčísluje pro hodinářské hodnoty.'
     key: hajn-1953
     zoteroKey: 9MK4QIHS

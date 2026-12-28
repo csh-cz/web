@@ -6,7 +6,7 @@ kategorie: bici
 varianty:
   - term: náběžné kolo
     status: preferred
-    note: 'Primární cs odborný termín — Martínek–Řehoř 1964 systematicky (obr. 86 „Bicí stroj půlový", s. 93).'
+    note: 'Primární cs odborný termín — Martínek–Řehoř 1964 systematicky (obr. 86 „Bicí stroj půlový“, s. 93).'
     doloženo: 'Martínek–Řehoř 1964, s. 93, obr. 86'
   - term: kolo náběžné
     status: preferred
@@ -14,13 +14,13 @@ varianty:
 prekladyDe:
   - term: Auflaufrad
     genus: n
-    note: 'Odpovídá funkci „rozběhu" bicího stroje.'
+    note: 'Odpovídá funkci „rozběhu“ bicího stroje.'
   - term: Stiftenrad
     genus: n
     note: 'V kontextu pin-and-cam systému (alternativa).'
 prekladyEn:
   - term: pin wheel
-    note: 'Berner — heslo „week" II.: „in a strike train, the wheel between the barrel and the pin wheel" — implicitně pin wheel = klíčové kolo bicího soukolí'
+    note: 'Berner — heslo „week“ II.: „in a strike train, the wheel between the barrel and the pin wheel“ — implicitně pin wheel = klíčové kolo bicího soukolí'
     zdroj: 'Berner; běžný EN termín'
   - term: lift wheel
     note: 'Alternativní EN termín; ne vždy přesné.'
@@ -87,7 +87,7 @@ Celkový převod 60–100 (podle konstrukce [větrníku](/slovnik/vetrnik)) se r
 > „**Bicí stroj se spouští v určitých intervalech a po každém spuštění odbije přesně daný počet úderů.** Náběžné kolo s náběžným kolíkem zajišťuje **zastavení soukolí v základní poloze** po dokončení odbíjení; vačka pak určuje rytmus a počet úderů. Spolu se závěrkovým kolem (u typu I) nebo početníkem (u typu II) tvoří uzamykací ústrojí bicího stroje."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. 5 *Bicí stroj*, funkce náběžného kola).
 
-> „Rozložení tohoto převodu na dva dílčí převody (**podávací kolo — náběžný pastorek**, **náběžné kolo — pastorek větrníku**) může být libovolné. Přitom však dílčí převodový poměr mezi podávacím kolem a náběžným pastorkem musí být **vždy celé číslo**, aby byla **poloha náběžného kolíku** dodržena."
+> „Rozložení tohoto převodu na dva dílčí převody (**podávací kolo — náběžný pastorek**, **náběžné kolo — pastorek větrníku**) může být libovolné. Přitom však dílčí převodový poměr mezi podávacím kolem a náběžným pastorkem musí být **vždy celé číslo**, aby byla **poloha náběžného kolíku** dodržena.“
 > — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 93, obr. 86.
 
 > „Spouštěcí palec ručkového pastorku pomalu zdvihá spouštěcí páku, která svým druhým ramenem nadzdvihuje zapadací páku, až její kolík vystoupí ze zářezu vačky. Tím jsou **vačka a náběžné kolo uvolněny**. Takto uvolněné soukolí se však pootočí pouze o dráhu, která odpovídá **1/3 otáčky náběžného kola**, neboť **náběžný kolík** narazí na zdvižené druhé rameno spouštěcí páky."

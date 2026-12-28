@@ -73,7 +73,7 @@ V Československu byl distribuovaný čas standardem v institucích od 50. let:
 
 ## Rozvod více číselníků
 
-Věžní stroje s mechanickým rozvodem od **královské hřídele** (vertikálního táhla od stroje k číselníkům) nejsou technicky „podružné hodiny" — všechny číselníky sdílí **stejný stroj přes mechanický převod**, ne přes elektrický impuls.
+Věžní stroje s mechanickým rozvodem od **královské hřídele** (vertikálního táhla od stroje k číselníkům) nejsou technicky „podružné hodiny“ — všechny číselníky sdílí **stejný stroj přes mechanický převod**, ne přes elektrický impuls.
 
 **Rozdíl mezi:**
 

@@ -35,11 +35,11 @@ Kompletní mechanism (korunka + závitek + ratchet) se ustálil kolem
 chronometrů a kapesních repeticí, kvůli tradici).
 
 Špatný 1882 dokumentuje terminologickou **trojici** v cs ekvivalentech:
-- **Krone** → „koruna" (obecně)
-- **Bügelkrone** → „korunka natahovací" (s diminutivním tvarem pro
+- **Krone** → „koruna“ (obecně)
+- **Bügelkrone** → „korunka natahovací“ (s diminutivním tvarem pro
  kapesní hodinky)
-- **Couronne** (fr půjčené přes Švýcarsko) → „korunka"
-- **Remontoirkrone** → „korunka natahovací" (=remontorky)
+- **Couronne** (fr půjčené přes Švýcarsko) → „korunka“
+- **Remontoirkrone** → „korunka natahovací“ (=remontorky)
 
 **Funkce v moderní hodinkce:**
 1. **Pozice 0** (zatlačená) — natahování pera
@@ -60,13 +60,13 @@ vodotěsnost — uživatel ji musí odšroubovat než vytáhne.
 
 ## Reference
 
-> „Krone f. (bei Remontoiruhren) koruna. Bügelkrone f. korunka natahovací. Couronne f. korunka. Remontoirkrone f. korunka natahovací."
+> „Krone f. (bei Remontoiruhren) koruna. Bügelkrone f. korunka natahovací. Couronne f. korunka. Remontoirkrone f. korunka natahovací.“
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882, hesla Bügel-, Couronne, Krone, Remontoir-.
 
-> „Remontoiruhr f. remontorky, hodinky bez klíčku k natahování."
+> „Remontoiruhr f. remontorky, hodinky bez klíčku k natahování.“
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882, heslo Remontoiruhr.
 
-> „Dalekosáhlého významu byl vynález natahování hodin kapesních korunkou. Nestalo se tak pojednou, nýbrž postupně. Různé pokusy jsou známy již s počátku 19. století, avšak první praktický způsob pochází z roku 1840 od firmy Bréguet v Paříži."
+> „Dalekosáhlého významu byl vynález natahování hodin kapesních korunkou. Nestalo se tak pojednou, nýbrž postupně. Různé pokusy jsou známy již s počátku 19. století, avšak první praktický způsob pochází z roku 1840 od firmy Bréguet v Paříži.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, kapitola o moderních kapesních hodinkách.
 
 <!-- Obrázky: zatím chybí — návrh: foto korunky moderní mechanické hodinky + řez korunka-závitek-ratchet -->

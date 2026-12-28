@@ -29,7 +29,7 @@ prekladyFr:
   - term: marche arrière
     genus: f
     zdroj: 'FR — zpětný chod'
-definice: 'Sloveso: couvnout, vrátit se zpět. Z něm. *zaufen* (= odhánět zpět). Táborský používá pro popis vad orloje, kdy ručička „couvla skoro o hodinu" — ukazatel se vrátil zpět místo aby pokračoval.'
+definice: 'Sloveso: couvnout, vrátit se zpět. Z něm. *zaufen* (= odhánět zpět). Táborský používá pro popis vad orloje, kdy ručička „couvla skoro o hodinu“ — ukazatel se vrátil zpět místo aby pokračoval.'
 pribuzne:
   - majlit
   - bludit
@@ -42,7 +42,7 @@ references:
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Hesla Rücklauf, Zurücklaufen — DE odpovídající Táborského „coufnout" jako technická porucha (ukazatel se vrátí zpět).'
+    note: 'Hesla Rücklauf, Zurücklaufen — DE odpovídající Táborského „coufnout“ jako technická porucha (ukazatel se vrátí zpět).'
     key: spatny-1882
 ---
 

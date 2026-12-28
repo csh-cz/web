@@ -53,7 +53,7 @@ references:
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Hesla Hebenagel, Auslösenocken — DE odpovídající Táborského „worff" jako spouštěcí kolík v boku rotujícího kola.'
+    note: 'Hesla Hebenagel, Auslösenocken — DE odpovídající Táborského „worff“ jako spouštěcí kolík v boku rotujícího kola.'
     key: spatny-1882
 ---
 

@@ -6,11 +6,11 @@ kategorie: mechanika
 varianty:
   - term: ručkové soukolí
     status: preferred
-    note: 'Primární cs odborný termín — Martínek–Řehoř 1964 systematicky (samostatná kapitola 6 „Ručkové soukolí", obr. 66–68). Doloženo 9×.'
+    note: 'Primární cs odborný termín — Martínek–Řehoř 1964 systematicky (samostatná kapitola 6 „Ručkové soukolí“, obr. 66–68). Doloženo 9×.'
     doloženo: 'Martínek–Řehoř 1964, kap. 6, s. 75'
   - term: rafičkový stroj
     status: archaic
-    note: 'Špatný 1882 překládá DE „Zeigerwerk" jako „ručičkový stroj, rafičkový s." (= staročes. rafička = ručička). Dnes ustoupil termínu „ručkové soukolí".'
+    note: 'Špatný 1882 překládá DE „Zeigerwerk“ jako „ručičkový stroj, rafičkový s.“ (= staročes. rafička = ručička). Dnes ustoupil termínu „ručkové soukolí“.'
     doloženo: 'Špatný 1882 (heslo Zeigerwerk)'
   - term: ručičkový stroj
     status: archaic
@@ -22,10 +22,10 @@ varianty:
 prekladyDe:
   - term: Zeigerwerk
     genus: n
-    zdroj: 'Berner *Zeigerwerk* (ID 2218): „In der Uhr das Räderwerk, das unter dem Zifferblatt angeordnet ist und die Drehung des Minutenzeigers auf den Stundenzeiger überträgt." Doslovné mapování Zeigerwerk = minuterie = motion work. Špatný 1882: Zeigerwerk → ručičkový/rafičkový stroj.'
+    zdroj: 'Berner *Zeigerwerk* (ID 2218): „In der Uhr das Räderwerk, das unter dem Zifferblatt angeordnet ist und die Drehung des Minutenzeigers auf den Stundenzeiger überträgt.“ Doslovné mapování Zeigerwerk = minuterie = motion work. Špatný 1882: Zeigerwerk → ručičkový/rafičkový stroj.'
 prekladyEn:
   - term: motion work
-    zdroj: 'Berner, *Illustrated Professional Dictionary of Horology* (heslo „mobile": „motion work: cannon pinion, minute wheel and pinion, and hour wheel")'
+    zdroj: 'Berner, *Illustrated Professional Dictionary of Horology* (heslo „mobile“: „motion work: cannon pinion, minute wheel and pinion, and hour wheel“)'
 prekladyFr:
   - term: minuterie
     genus: f
@@ -57,13 +57,13 @@ references:
     pages: '75, kap. 6, obr. 66–68'
     zoteroKey: LXZWE6KE
   - key: berner-mobile
-    title: 'Berner — heslo „mobile" / „Drehteil"'
+    title: 'Berner — heslo „mobile“ / „Drehteil“'
     citace: 'motion work: cannon pinion, minute wheel and pinion, and hour wheel. (DE: Zeigerwerkorgane: Minutenrohr, Wechselrad und -trieb, Stundenrad.)'
     note: 'dictionary.fhs.swiss (ID 2228) — totožná trojice komponent jako Martínek-Řehoř 1964 kap. 6.'
   - key: berner-zeigerwerk
-    title: 'Berner — heslo „Zeigerwerk"'
+    title: 'Berner — heslo „Zeigerwerk“'
     citace: 'Zeigerwerk n. minuterie n. f. motion work n. In der Uhr das Räderwerk, das unter dem Zifferblatt angeordnet ist und die Drehung des Minutenzeigers auf den Stundenzeiger überträgt.'
-    note: 'dictionary.fhs.swiss (ID 2218) — explicitní mapování DE Zeigerwerk ↔ FR minuterie ↔ EN motion work. POZOR: Berner Zeigerwerk je užší termín než cs „ukazovací stroj" (= věžní distribuční ústrojí).'
+    note: 'dictionary.fhs.swiss (ID 2218) — explicitní mapování DE Zeigerwerk ↔ FR minuterie ↔ EN motion work. POZOR: Berner Zeigerwerk je užší termín než cs „ukazovací stroj“ (= věžní distribuční ústrojí).'
 ---
 
 ## Výklad
@@ -99,12 +99,12 @@ Detail viz [minutová trubka](/slovnik/minutova-trubka).
 **Ručkové soukolí** je úzký koncept pro **dvouručkovou indikaci minut–hodin**. Pro širší konstrukce existují tyto nadřazené pojmy:
 
 - **[Ukazovací stroj](/slovnik/ukazovaci-stroj)** — u věžních hodin obecnější celek, který distribuuje pohyb na **vícero ručkových výstupů** (= 2–4 číselníky na různých stranách věže) nebo dále k astronomickým indikátorům.
-- **[Astronomické soukolí](/slovnik/astronomicke-soukoli)** — u orlojů a astronomických hodin — pohon astrolábu, ekliptiky, kalendária, planet, fází Měsíce. „Ručka" je v tomto kontextu nepřesné označení.
-- **Kadratura** (FR *cadrature*) — celý mechanismus „za číselníkem" včetně **komplikací** (chronograf, kalendář, fáze měsíce, repetice). Ručkové soukolí je jen jeho základní vrstvou.
+- **[Astronomické soukolí](/slovnik/astronomicke-soukoli)** — u orlojů a astronomických hodin — pohon astrolábu, ekliptiky, kalendária, planet, fází Měsíce. „Ručka“ je v tomto kontextu nepřesné označení.
+- **Kadratura** (FR *cadrature*) — celý mechanismus „za číselníkem“ včetně **komplikací** (chronograf, kalendář, fáze měsíce, repetice). Ručkové soukolí je jen jeho základní vrstvou.
 
 ### Staročeské synonyma
 
-Špatný 1882 překládá DE *Zeigerwerk* jako **„ručičkový stroj"** nebo **„rafičkový stroj"** — odvozeno od *rafička* (= ručička). Tento termín v moderní hodinařině ustoupil za **„ručkové soukolí"** (Martínek–Řehoř 1964). „Rafička" zůstává v astronomickém kontextu Pražského orloje (viz [rafije](/slovnik/rafije)).
+Špatný 1882 překládá DE *Zeigerwerk* jako **„ručičkový stroj“** nebo **„rafičkový stroj“** — odvozeno od *rafička* (= ručička). Tento termín v moderní hodinařině ustoupil za **„ručkové soukolí“** (Martínek–Řehoř 1964). „Rafička“ zůstává v astronomickém kontextu Pražského orloje (viz [rafije](/slovnik/rafije)).
 
 ## Příbuzné termíny
 
@@ -112,18 +112,18 @@ Detail viz [minutová trubka](/slovnik/minutova-trubka).
 
 ## Reference
 
-> „**Zeigerwerk** — ručičkový stroj, rafičkový s."
+> „**Zeigerwerk** — ručičkový stroj, rafičkový s.“
 > — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882.
 
-> „**Ručkové soukolí** se skládá z ručkového pastorku, střídného kola s pastorkem a hodinového kola, tedy ze dvou záběrových dvojic. Minutová ručka se upevňuje buď na ručkový pastorek, nebo přímo na prodloužený minutový hřídel. Hodinová ručka je nasazena na trubku hodinového kola."
+> „**Ručkové soukolí** se skládá z ručkového pastorku, střídného kola s pastorkem a hodinového kola, tedy ze dvou záběrových dvojic. Minutová ručka se upevňuje buď na ručkový pastorek, nebo přímo na prodloužený minutový hřídel. Hodinová ručka je nasazena na trubku hodinového kola.“
 > — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 75, kap. 6, obr. 66–68.
 
-> „**motion work**: cannon pinion, minute wheel and pinion, and hour wheel."
-> *DE: „**Zeigerwerkorgane**: Minutenrohr, Wechselrad und -trieb, Stundenrad."*
-> — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „mobile / Drehteil" ID 2228) — totožná trojice komponent jako Martínek-Řehoř 1964 kap. 6.
+> „**motion work**: cannon pinion, minute wheel and pinion, and hour wheel.“
+> *DE: „**Zeigerwerkorgane**: Minutenrohr, Wechselrad und -trieb, Stundenrad.“*
+> — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „mobile / Drehteil“ ID 2228) — totožná trojice komponent jako Martínek-Řehoř 1964 kap. 6.
 
-> „**Zeigerwerk** n. **minuterie** n. f. **motion work** n. In der Uhr das **Räderwerk, das unter dem Zifferblatt angeordnet ist und die Drehung des Minutenzeigers auf den Stundenzeiger überträgt**."
-> — BERNER, G.-A. *Illustriertes Fachlexikon der Uhrmacherei.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „Zeigerwerk" ID 2218) — explicitní mapování DE Zeigerwerk ↔ FR minuterie ↔ EN motion work. **POZOR**: Berner *Zeigerwerk* je užší termín než cs „[ukazovací stroj](/slovnik/ukazovaci-stroj)" (= věžní distribuční ústrojí).
+> „**Zeigerwerk** n. **minuterie** n. f. **motion work** n. In der Uhr das **Räderwerk, das unter dem Zifferblatt angeordnet ist und die Drehung des Minutenzeigers auf den Stundenzeiger überträgt**.“
+> — BERNER, G.-A. *Illustriertes Fachlexikon der Uhrmacherei.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „Zeigerwerk“ ID 2218) — explicitní mapování DE Zeigerwerk ↔ FR minuterie ↔ EN motion work. **POZOR**: Berner *Zeigerwerk* je užší termín než cs „[ukazovací stroj](/slovnik/ukazovaci-stroj)“ (= věžní distribuční ústrojí).
 
 > „**Ručkové soukolí (motion work) odbočuje z hřídele minutového kola a tvoří převod 12 : 1 pro pohon hodinové ručky.** Skládá se ze tří kol: minutová trubka (cannon pinion), střídné kolo s pastorkem a hodinové kolo. **Přenos energie z jicího soukolí na ručkové vždy probíhá přes třecí spojku** — typicky na minutovém pastorku — aby bylo možné ručky přestavovat bez zastavení stroje."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. 3 *Soukolí*, ručkové soukolí a třecí spojka).

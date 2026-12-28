@@ -80,9 +80,9 @@ references:
     note: "Polná: Městské muzeum, 2013, 59 s."
 ---
 
-> *„Pařízek, Patrik. Mechanické automatofonické nástroje ve sbírkách Muzea Českého krasu. Český kras XL/2014. Beroun: Muzeum Českého krasu, 2015."*
+> *„Pařízek, Patrik. Mechanické automatofonické nástroje ve sbírkách Muzea Českého krasu. Český kras XL/2014. Beroun: Muzeum Českého krasu, 2015.“*
 
-Článek shrnuje výstavu **„Svět mechanické hudby aneb zlaté časy automatofonů"** zahájenou v listopadu **2014** v Muzeu Českého krasu v Berouně. Autorem textu i kurátorem výstavy je [Patrik Pařízek](/hodinari/patrik-parizek); většina exponátů pochází z muzejního depozitáře. Plný text přebíráme s laskavým svolením autora — abychom jeho přehled samočinných hudebních nástrojů zpřístupnili širšímu publiku.
+Článek shrnuje výstavu **„Svět mechanické hudby aneb zlaté časy automatofonů“** zahájenou v listopadu **2014** v Muzeu Českého krasu v Berouně. Autorem textu i kurátorem výstavy je [Patrik Pařízek](/hodinari/patrik-parizek); většina exponátů pochází z muzejního depozitáře. Plný text přebíráme s laskavým svolením autora — abychom jeho přehled samočinných hudebních nástrojů zpřístupnili širšímu publiku.
 
 ## Úvod
 
@@ -104,11 +104,11 @@ Kolovrátky se v Evropě rozšířily v první polovině 18. století. Zpočátk
 
 Konstrukce běžného flašinetu je velice jednoduchá. Při otáčení klikou je do měchu nasáván vzduch. Zároveň se otáčí válec s kolíčky, které otvírají jednotlivé klapky, kterými do píšťal proudí stlačený vzduch. Na jednom válci bývalo natlučeno až **osm melodií**, repertoár bylo tedy možné obměňovat.
 
-Pro žebrání s kolovrátkem bylo nutno získat od okresního úřadu **licenci s oprávněním pro „hru na kolovrátek"**. Uvedeno bylo jméno i popis žebrajícího a dále předpisy, které bylo nutno dodržovat. Například nebylo povoleno bráti s sebou děti.
+Pro žebrání s kolovrátkem bylo nutno získat od okresního úřadu **licenci s oprávněním pro „hru na kolovrátek“**. Uvedeno bylo jméno i popis žebrajícího a dále předpisy, které bylo nutno dodržovat. Například nebylo povoleno bráti s sebou děti.
 
-Nedílnou součástí poutí, jarmarků a dalších slavností byly i **kramářské písně**. Dokázaly posluchače vyděsit, dojmout, naštvat i rozesmát. Často byly doprovázeny malovanými obrazy, zpěvem a právě i flašinetovou hrou. Oposlouchané hrací válce flašinetů se nechávaly „přetloukat" na nové skladby, aby zajistily svým majitelům příliv dalšího výdělku. V tom jim pomáhal také prodej tištěných písniček, které si zájemci kupovali na památku, aby oblíbené texty nezapomněli.
+Nedílnou součástí poutí, jarmarků a dalších slavností byly i **kramářské písně**. Dokázaly posluchače vyděsit, dojmout, naštvat i rozesmát. Často byly doprovázeny malovanými obrazy, zpěvem a právě i flašinetovou hrou. Oposlouchané hrací válce flašinetů se nechávaly „přetloukat“ na nové skladby, aby zajistily svým majitelům příliv dalšího výdělku. V tom jim pomáhal také prodej tištěných písniček, které si zájemci kupovali na památku, aby oblíbené texty nezapomněli.
 
-## Ptačí kolovrátky („serinety")
+## Ptačí kolovrátky („serinety“)
 
 Jsou malé mechanické hudební nástroje podobné flašinetům. Jejich poslechem se **kanárci, papoušci i kosi** dokázali naučit konkrétní skladby. Známy jsou od poloviny 18. století. Jejich výroba přetrvala v Nancy, Paříži i Mirecourtu až do počátku dvacátého století.
 
@@ -134,7 +134,7 @@ Ve výrobě nadále pokračovali jejich synové **Anton Olbrich mladší (1821�
 
 Koncem 18. století se ustaluje **nový typ hrací skříňky**. Mechanismus je velice podobný hracím hřebíčkovým, avšak místo pevného válečku s kolíčky je v něm uchycen **kotouč s proraženými zoubky**, který je možno lehce vyměnit.
 
-Patent pro výrobu vlastnili Angličan **Ellis Parr** a Němec **Paul Lochmann**, kteří v posledním desetiletí devatenáctého století již vedli rozvíjející se továrnu v **Lipsku**, kde dle Parra zpočátku pracovalo „120 rukou" (dnes už nám zbývá odhadovat, zda myslel 60 nebo 120 zaměstnanců).
+Patent pro výrobu vlastnili Angličan **Ellis Parr** a Němec **Paul Lochmann**, kteří v posledním desetiletí devatenáctého století již vedli rozvíjející se továrnu v **Lipsku**, kde dle Parra zpočátku pracovalo „120 rukou“ (dnes už nám zbývá odhadovat, zda myslel 60 nebo 120 zaměstnanců).
 
 Vyladěné zoubky hřebene v každé skříňce rozkmitávaly drápky otáčejícího se plechového kotouče. Pohon zůstával nadále pérový. Výroba se velmi brzy přizpůsobila požadavkům trhu — od levných typů podobných hračkám až po **luxusní kousky doplněné dalšími perkusními nástroji**. Ty se často stávaly spolu s **mincovními automaty** vybavením hostinců a tančíren.
 
@@ -156,7 +156,7 @@ Nejznámější typy vyráběla továrna **Otty Bergmanna**, který se zprvu vě
 
 ## Orchestriony
 
-Počátky výroby orchestrionů, mechanických automatických „orchestrů", je možné hledat na **úsvitu 19. století**. Tehdy však vznikaly pod rukama různých akustiků a vynálezců jako solitérní kusy s vysokou pořizovací cenou.
+Počátky výroby orchestrionů, mechanických automatických „orchestrů“, je možné hledat na **úsvitu 19. století**. Tehdy však vznikaly pod rukama různých akustiků a vynálezců jako solitérní kusy s vysokou pořizovací cenou.
 
 **Zlatý věk** orchestrionů sledujeme na **přelomu 19. a 20. století**. Vkusně zdobené skříně různých tvarů i velikostí byly doplňovány množstvím hudebních nástrojů, jež dokázaly po spuštění, často po vhození mince, vzbudit dojem celého orchestru, který dokázal reprodukovat několik písní. Hudební nástroje ovládala mechanika, která snímala z hracího válce přes zatlučené hřebíčky jednotlivé tóny. Na hrací válec bylo zaznamenáno i **devět skladeb**. Nejčastěji si je jako lákadlo i pro vidinu snadného zisku pořizovali provozovatelé **hostinců, tančíren a kaváren**.
 

@@ -18,7 +18,7 @@ export interface Krok {
   /** Skupina pro řazení v indexu */
   skupina: 'rane' | 'klasicke' | 'presne' | 'volne' | 'elektricke' | 'elektronicke';
   /** Bibliografické reference. Vykreslí se v /kroky/<slug> jako sekce
-   *  „Literatura a odkazy".
+   *  „Literatura a odkazy“.
    *  - `bibKey` → CSL položka v Zotero (preferováno) → ISO 690 přes citeproc-js
    *  - `title` (+ `url`/`note`) fallback pro položky mimo Zotero
    *    (historické patenty, aukční katalogy, …)  */
@@ -30,13 +30,13 @@ export interface Krok {
     note?: string;
   }>;
   /** Obrazové prameny — historické výkresy, patenty, fotky exemplářů.
-   *  Zobrazí se v /kroky/<slug> v sekci „Obrazové prameny" pod
+   *  Zobrazí se v /kroky/<slug> v sekci „Obrazové prameny“ pod
    *  charakteristikou. Každý obrázek MUSÍ mít credit (autor/zdroj/licence). */
   images?: Array<{
     src: string;
     alt: string;
     caption?: string;
-    /** Autor / zdroj / licence — povinný. Pravidlo „vždy zdroj a copyright". */
+    /** Autor / zdroj / licence — povinný. Pravidlo „vždy zdroj a copyright“. */
     credit: string;
   }>;
 }
@@ -134,7 +134,7 @@ export const kroky: Krok[] = [
     shrnuti:
       'Klidový kotvový krok s kolíčkovým krokovým kolem a se středově umístěnou kotvou — kombinace Grahamova kroku (kotva) a kolíčkového kroku (kolíčky místo zubů). Patent 1852, představen 1855 na pařížské světové výstavě.',
     charakteristika:
-      'V dobové francouzské literatuře (Gros, Saunier, Revue chronométrique) kritizován jako kompromis, který spojuje slabiny obou výchozích řešení — kotva je stejně náročná na výrobu jako Grahamova, kolíčkové kolo více práce než ploché kolo, kolíky špatně drží olej. Existuje i převrácená varianta od A.-L. Vérité (1806–1887). V Čechách krok výhradně používal Jan Prokeš ze Sobotky od roku 1868 (po vypršení patentu) — pravděpodobně se s ním seznámil na pařížské výstavě 1867. Nejstarší dochovaný exemplář pochází ze zámku Býchory (1868), dnes vystavený v expozici Hodinária. V odborné literatuře dříve označován jako „krok Roberta de Sancerre" — Sancerre je však místo původu, ne příjmení; správně Robertův krok podle Léona Émile Adolphe Roberta ze Sancerre. Otázka původu je nicméně otevřená: Curt Dietzschold ho v knize Die Turmuhren (1894) označuje jako „Älterer Stiftengang" (starší kolíčkový krok) a v práci Simona Stampfera o věžních hodinách na radnici ve Lvově je týž mechanismus zobrazen už roku 1839, tedy 13 let před Robertovým patentem. V principu jde o kombinaci Grahamova kroku (kotva) a Amantova kolíčkového kroku, oba dostupné už v první polovině 18. století — Robertův patent z 1852 možná jen formálně registroval konstrukci, kterou hodináři používali nezávisle už dříve. Hlavní praktický problém: kolíčky musí být v krokovém kole absolutně rovnoměrně osazené, jinak se mění dopad na pravou a levou paletu — typický příklad obtížného ladění je věžní stroj L. Prokeše z Jičína (1905) na zámku Milíčeves, kde výrobce řešil nepřesnost vrtání individuálním zeslabováním palet a opilováním kolíčků.',
+      'V dobové francouzské literatuře (Gros, Saunier, Revue chronométrique) kritizován jako kompromis, který spojuje slabiny obou výchozích řešení — kotva je stejně náročná na výrobu jako Grahamova, kolíčkové kolo více práce než ploché kolo, kolíky špatně drží olej. Existuje i převrácená varianta od A.-L. Vérité (1806–1887). V Čechách krok výhradně používal Jan Prokeš ze Sobotky od roku 1868 (po vypršení patentu) — pravděpodobně se s ním seznámil na pařížské výstavě 1867. Nejstarší dochovaný exemplář pochází ze zámku Býchory (1868), dnes vystavený v expozici Hodinária. V odborné literatuře dříve označován jako „krok Roberta de Sancerre“ — Sancerre je však místo původu, ne příjmení; správně Robertův krok podle Léona Émile Adolphe Roberta ze Sancerre. Otázka původu je nicméně otevřená: Curt Dietzschold ho v knize Die Turmuhren (1894) označuje jako „Älterer Stiftengang“ (starší kolíčkový krok) a v práci Simona Stampfera o věžních hodinách na radnici ve Lvově je týž mechanismus zobrazen už roku 1839, tedy 13 let před Robertovým patentem. V principu jde o kombinaci Grahamova kroku (kotva) a Amantova kolíčkového kroku, oba dostupné už v první polovině 18. století — Robertův patent z 1852 možná jen formálně registroval konstrukci, kterou hodináři používali nezávisle už dříve. Hlavní praktický problém: kolíčky musí být v krokovém kole absolutně rovnoměrně osazené, jinak se mění dopad na pravou a levou paletu — typický příklad obtížného ladění je věžní stroj L. Prokeše z Jičína (1905) na zámku Milíčeves, kde výrobce řešil nepřesnost vrtání individuálním zeslabováním palet a opilováním kolíčků.',
     relatedSlugs: [
       'bychory_prokes1',
       'inv-A002-vezni-prokes-1868-soubor',
@@ -145,7 +145,7 @@ export const kroky: Krok[] = [
     /**
      * Reference z autorské studie Knespl 2023 (Zpravodaj SPSH 38, s. 10–13).
      * Ten článek je primární zdroj nápravy zavádějícího názvu „krok Roberta
-     * de Sancerre" a jeho poznámkový aparát mapuje historické prameny:
+     * de Sancerre“ a jeho poznámkový aparát mapuje historické prameny:
      * patent 1852, dobové kritiky (Gros 1913, Saunier 1887, Revue chronométrique
      * 1857), Michalovu kompilaci 1980/1987 která chybu zavedla do české
      * literatury, plus české kontexty (Klementinum, Frič Paměti, Raabs).
@@ -153,10 +153,10 @@ export const kroky: Krok[] = [
     references: [
       { bibKey: 'knesplRobertuvKrokOprava2023' },
       { bibKey: 'knesplJanProkesHodinar2018', note: 'Pozn. 1 — biografie Jana Prokeše ze Sobotky (1818–1890), hlavního českého uživatele kroku.' },
-      { bibKey: 'michalHodinyOdGnomonu1980', pages: '87', note: 'Pozn. 2 — první vydání, zde poprvé v češtině označení „krok Roberta de Sancerre" (chybné).' },
+      { bibKey: 'michalHodinyOdGnomonu1980', pages: '87', note: 'Pozn. 2 — první vydání, zde poprvé v češtině označení „krok Roberta de Sancerre“ (chybné).' },
       { bibKey: 'michalHodinyOdGnomonu1987', pages: '78', note: 'Pozn. 3 — druhé vydání, chyba převzata.' },
-      { bibKey: 'grosEchappementsDhorlogesMontres1913', pages: '70–71', note: 'Pozn. 4–5 — primární popis kroku z roku 1913, zdroj francouzského „Robert de Sancerre".' },
-      { bibKey: 'saunierTreatiseModernHorology1887', pages: '564', note: 'Pozn. 6 — anglická kritika kroku, autor neuveden („provincial clockmaker").' },
+      { bibKey: 'grosEchappementsDhorlogesMontres1913', pages: '70–71', note: 'Pozn. 4–5 — primární popis kroku z roku 1913, zdroj francouzského „Robert de Sancerre“.' },
+      { bibKey: 'saunierTreatiseModernHorology1887', pages: '564', note: 'Pozn. 6 — anglická kritika kroku, autor neuveden („provincial clockmaker“).' },
       {
         title: 'BENOIT, François Célestin a Léon Émile Adolphe ROBERT. Échappements de pendules. Patent č. 1BB13653. Paříž, 22. července 1852.',
         url: 'https://archives.inpi.fr/ark:55749/1ef04195dae2698ab7af0050568c1d46',
@@ -171,8 +171,8 @@ export const kroky: Krok[] = [
         note: 'Pozn. 12 — nesignovaný věžní stroj získaný v aukci 2022 (dnes Hodinárium Děčín, inv. č. 31).',
       },
       { bibKey: 'bonninDescriptionVilleSancerre1999', note: 'Pozn. 13 — kronika města Sancerre, údaje o Robertovi (zemřel před 1876).' },
-      // Doplňkové prameny k otázce „Älterer Stiftengang" (mimo poznámkový aparát Knespl 2023)
-      { bibKey: 'dietzscholdTurmuhrenMitEinschluss1984', note: 'Tafel 4, Fig. 51 — krok zde popsán jako „Älterer Stiftengang" (starší kolíčkový krok); 1984 reprint německého originálu z Weimaru 1894.' },
+      // Doplňkové prameny k otázce „Älterer Stiftengang“ (mimo poznámkový aparát Knespl 2023)
+      { bibKey: 'dietzscholdTurmuhrenMitEinschluss1984', note: 'Tafel 4, Fig. 51 — krok zde popsán jako „Älterer Stiftengang“ (starší kolíčkový krok); 1984 reprint německého originálu z Weimaru 1894.' },
       { bibKey: 'dietzscholdHemmungenUhrenIhre1905', note: 'Standardní práce o hodinových krocích, dostupná na Internet Archive.' },
       {
         title: 'STAMPFER, Simon. Pojednání o vylepšení věžních hodin a nových hodinách na radnici ve Lvově. 1839.',
@@ -182,8 +182,8 @@ export const kroky: Krok[] = [
     images: [
       {
         src: '/img/kroky/robertuv-krok/dietzschold-1894-fig51.png',
-        alt: 'Dietzschold 1894, Tafel 4, Fig. 51 — výkres označený „Älterer Stiftengang"',
-        caption: 'Curt Dietzschold v knize Die Turmuhren (1894) označuje tento krok jako „Älterer Stiftengang" — starší kolíčkový krok. Tabule IV, obr. 51.',
+        alt: 'Dietzschold 1894, Tafel 4, Fig. 51 — výkres označený „Älterer Stiftengang“',
+        caption: 'Curt Dietzschold v knize Die Turmuhren (1894) označuje tento krok jako „Älterer Stiftengang“ — starší kolíčkový krok. Tabule IV, obr. 51.',
         credit: 'Reprodukce: DIETZSCHOLD, Curt. Die Turmuhren. Weimar 1894 (repr. Leipzig 1984), Tafel 4, Fig. 51. Public domain (autor † 1916).',
       },
       {
@@ -305,7 +305,7 @@ export const kroky: Krok[] = [
     vynalezce: 'John Harrison',
     rok: '~1725',
     shrnuti:
-      'Vratný krok s „kopavým" pohybem palet podobným zadním nohám kobylky. Velmi pravidelný, bez tření, bez maziva. Náročný na regulaci, nikdy se rozšířeně nepoužíval. Použit v Harrisonových hodinách Brocklesby Park (1722).',
+      'Vratný krok s „kopavým“ pohybem palet podobným zadním nohám kobylky. Velmi pravidelný, bez tření, bez maziva. Náročný na regulaci, nikdy se rozšířeně nepoužíval. Použit v Harrisonových hodinách Brocklesby Park (1722).',
     charakteristika:
       'Pružinou držené palety, drobné komponenty, citlivost na nárazy. Historicky významný — Harrisonův přínos k chronometrii.',
     relatedSlugs: [],
@@ -450,7 +450,7 @@ export const kroky: Krok[] = [
     shrnuti:
       'Moderní standard pro hodinky — volný kotvový krok s lopatkovými zuby krokového kola. Vychází z anglického kotvového kroku Thomase Mudgeho (~1755). Popud sdílen mezi paletou a šikmou plochou zubu.',
     charakteristika:
-      '~99 % mechanických náramkových hodinek 20.–21. st. (Patek Philippe, Rolex, Omega, Seiko). V cs literatuře (Martínek 1964) označován prostě „švýcarský krok", nikoli páčkový. Co-axial varianta Daniels 1975 / Omega 1999.',
+      '~99 % mechanických náramkových hodinek 20.–21. st. (Patek Philippe, Rolex, Omega, Seiko). V cs literatuře (Martínek 1964) označován prostě „švýcarský krok“, nikoli páčkový. Co-axial varianta Daniels 1975 / Omega 1999.',
     relatedSlugs: [],
     skupina: 'volne',
   },

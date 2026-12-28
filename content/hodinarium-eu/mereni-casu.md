@@ -79,7 +79,7 @@ Jestliže tedy doba zemské rotace (siderický den) činí 23 h 56 min 4,1 s st�
 
 **Siderický rok** je doba mezi dvěma po sobě následujícími stejnými postaveními Slunce mezi hvězdami (365,2564 středních slunečních dnů). Oproti tropickému roku vztaženému na jarní bod, který postupuje proti směru oběhu Země a zkracuje tak dobu jejího oběhu, je siderický rok delší přibližně o 20 min (tropický rok je 365,2422 středních slunečních dnů).
 
-## „MOST" mezi slunečním a hvězdným časem
+## „MOST“ mezi slunečním a hvězdným časem
 
 Denní život je určován hodinovým úhlem Slunce a nikoli hodinovým úhlem jarního bodu.
 

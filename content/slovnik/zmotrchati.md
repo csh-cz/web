@@ -5,11 +5,11 @@ kategorie: mechanika
 varianty:
   - term: zmotrchati
     status: archaic
-    note: 'Staročes. sloveso (Táborský 1570) — zamotat, popřehazovat, dát do nepořádku. Etymologicky z „motati" + „trchati" (zachvátit).'
+    note: 'Staročes. sloveso (Táborský 1570) — zamotat, popřehazovat, dát do nepořádku. Etymologicky z „motati“ + „trchati“ (zachvátit).'
     doloženo: 'Táborský 1570'
   - term: zamotrchán
     status: archaic
-    note: 'Pasivní tvar (Táborský: „provázky zamotrchán").'
+    note: 'Pasivní tvar (Táborský: „provázky zamotrchán“).'
   - term: zamotat
     status: preferred
     note: 'Moderní cs ekvivalent.'
@@ -29,7 +29,7 @@ prekladyEn:
 prekladyFr:
   - term: emmêler
     zdroj: 'FR — zamotat'
-definice: 'Sloveso: zamotat, popřehazovat, dát do nepořádku. U Táborského konkrétně o spouštěcích strúnách (drátech) orloje, které předchozí opravář promíchal: „provázky zamotrchán".'
+definice: 'Sloveso: zamotat, popřehazovat, dát do nepořádku. U Táborského konkrétně o spouštěcích strúnách (drátech) orloje, které předchozí opravář promíchal: „provázky zamotrchán“.'
 pribuzne:
   - struna-orloje
   - zfalsovati

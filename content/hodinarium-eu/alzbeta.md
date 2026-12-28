@@ -42,7 +42,7 @@ Reléový řadič Alžběty
 
 Mechanismus ovládání polohy čtecí fotobuňky.
 
-![skleněný kotouč Alžběty se šesti zvukovými stopami pro desítky sekund — stopy pro 10, 20, 30, 40, 50 a slovo „přesně"](/img/alzbeta/f/Alzbeta5.jpg)
+![skleněný kotouč Alžběty se šesti zvukovými stopami pro desítky sekund — stopy pro 10, 20, 30, 40, 50 a slovo „přesně“](/img/alzbeta/f/Alzbeta5.jpg)
 
 Na kotouči šest zvukových stop, tedy stopy pro desítky sekund, konkrétně pro 10,20,30,40,50 a slovo "přesně".
 

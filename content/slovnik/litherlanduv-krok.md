@@ -26,7 +26,7 @@ pribuzne:
   - krok
   - earnshawuv-krok
   - kotvovy-krok
-definice: 'Britský chronometrický krok odvozený z klasické konstrukce kotvového kroku s ostrozubým krokovým kolem. Sestrojil Peter Litherland (1756–1804) v Liverpoolu kolem 1791. V britské hodinkářské tradici 19. století často používaný „lacinější" konstrukcí chronometru než klasický Earnshawův.'
+definice: 'Britský chronometrický krok odvozený z klasické konstrukce kotvového kroku s ostrozubým krokovým kolem. Sestrojil Peter Litherland (1756–1804) v Liverpoolu kolem 1791. V britské hodinkářské tradici 19. století často používaný „lacinější“ konstrukcí chronometru než klasický Earnshawův.'
 crossRefs:
   kroky:
     - litherlanduv-krok

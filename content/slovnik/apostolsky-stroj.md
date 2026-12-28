@@ -52,12 +52,12 @@ references:
 1. **Klidový stav** — stroj stojí, apoštolové schováni za okenicemi.
 2. **Spouštění** — v okamžiku spuštění bicího stroje se současně spouští i apoštolský stroj.
 3. **Otáčení figurek** — figurky postupně procházejí dvěma okny (postup vlevo a vpravo); každá figurka se v okně chvilku zastaví, otočí se a pokračuje dál.
-4. **Zastavení** — Skála 2018 popisuje „**raménko blokující zastavení apoštolského stroje po jedné otáčce a umožňující zastavení až po dvou otáčkách**" — tj. mechanismus, který zajišťuje, aby všech 12 apoštolů prošlo okny (= dva pruhy po 6 figurkách).
+4. **Zastavení** — Skála 2018 popisuje „**raménko blokující zastavení apoštolského stroje po jedné otáčce a umožňující zastavení až po dvou otáčkách**“ — tj. mechanismus, který zajišťuje, aby všech 12 apoštolů prošlo okny (= dva pruhy po 6 figurkách).
 
 ### Pohon
 
 Apoštolský stroj má **vlastní [lanový buben](/slovnik/lanovy-buben) se závažím** — stejně jako bicí stroj. Skála 2018 explicitně:
-> *„U lanových bubnů apoštolského a bicího stroje [konkrétní mechanické] problémy nejsou."*
+> *„U lanových bubnů apoštolského a bicího stroje [konkrétní mechanické] problémy nejsou.“*
 
 ### Historie na Pražském orloji
 
@@ -67,7 +67,7 @@ Apoštolský stroj má **vlastní [lanový buben](/slovnik/lanovy-buben) se záv
 
 ### Vztah k širším konceptům
 
-Apoštolský stroj patří do širší kategorie **[figurkového aparátu](/slovnik/tatrmani-aparat)** (= „tatrmani" v staré češtině), který zahrnuje všechny mechanické figurky orlojů, věžních a stojanových hodin. U Pražského orloje jsou kromě apoštolů ještě:
+Apoštolský stroj patří do širší kategorie **[figurkového aparátu](/slovnik/tatrmani-aparat)** (= „tatrmani“ v staré češtině), který zahrnuje všechny mechanické figurky orlojů, věžních a stojanových hodin. U Pražského orloje jsou kromě apoštolů ještě:
 - 4 alegorické postavy po stranách astrolábu (Marnivost, Lakomec, Smrt, Turek) — ty se pohybují **synchronně s apoštoly**, ale nejsou poháněny apoštolským strojem, nýbrž přes spojku.
 - Kohout v horní části — kýve hlavou a kokrhá po skončení procesí.
 
@@ -77,14 +77,14 @@ Apoštolský stroj patří do širší kategorie **[figurkového aparátu](/slov
 
 ## Reference
 
-> „Raménko blokující zastavení **apoštolského stroje po jedné otáčce a umožňující zastavení až po dvou otáčkách** bylo vyrovnáno a jeho kluzná horní část upravena do správného tvaru umožňujícího spolehlivou funkci."
+> „Raménko blokující zastavení **apoštolského stroje po jedné otáčce a umožňující zastavení až po dvou otáčkách** bylo vyrovnáno a jeho kluzná horní část upravena do správného tvaru umožňujícího spolehlivou funkci.“
 > — SKÁLA, Petr. *Závěrečná zpráva o restaurování stroje a příslušenství Pražského orloje a věžních hodin na věži Staroměstské radnice.* 2018.
 
-> „U **lanových bubnů apoštolského a bicího stroje** tyto problémy nejsou."
+> „U **lanových bubnů apoštolského a bicího stroje** tyto problémy nejsou.“
 > — SKÁLA, Petr. *Závěrečná zpráva o restaurování věžních hodin kostela sv. Jiljí v Markvarticích.* 2019.
 
 > „**Pohon pohyblivých figur (Apostelwerk, Figurenwerk)** se ve středověkých a barokních orlojech řešil jako samostatné soukolí s vlastním pohonem (závaží nebo péro), spouštěné jicím nebo bicím strojem v určených okamžicích. **Větrník reguluje rychlost otáčení figurek**, aby pohyb byl plynulý a estetický, nikoli rychlý a mechanicky tvrdý."
 > — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964 (kap. *Bicí stroj a figurkové aparáty*).
 
-> „Spielwerk → hrací stroj, zvonkohra; **Figurenwerk** → figurkový aparát, „tatrmani"; Apostelwerk (historicky doloženo v německy psaných popisech Pražského orloje) → apoštolský stroj."
+> „Spielwerk → hrací stroj, zvonkohra; **Figurenwerk** → figurkový aparát, „tatrmani“; Apostelwerk (historicky doloženo v německy psaných popisech Pražského orloje) → apoštolský stroj."
 > — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882, hesla Spiel-, Figuren-, Apostel-. *(DE most pro cs orlojní terminologii pohyblivých figur.)*

@@ -22,6 +22,6 @@ karta:
   stav: "funkční"
 ---
 
-Hodiny jsou osazené digitrony vlastní výroby firmy Dalibor Farný. Indikace je řízena zabudovaným mikropočítačem, který přijímá časovou informaci z místní počítačové sítě — na tu je třeba je při uvedení do provozu naprogramovat. Občasné mrknutí displeje způsobuje funkce „čištění elektrod".
+Hodiny jsou osazené digitrony vlastní výroby firmy Dalibor Farný. Indikace je řízena zabudovaným mikropočítačem, který přijímá časovou informaci z místní počítačové sítě — na tu je třeba je při uvedení do provozu naprogramovat. Občasné mrknutí displeje způsobuje funkce „čištění elektrod“.
 
 Model nese označení **Puri** podle svého čistého, moderního a elegantního designu a vyznačuje se spolehlivým chodem.

@@ -86,7 +86,7 @@ references:
     note: "Praha, 1994, s. 16."
 ---
 
-> *„Pařízek, Patrik. Historické hodiny jako médium paměti a zdroj komunikace (1/2). Zpravodaj Společnosti přátel starožitných hodin 39/2024."*
+> *„Pařízek, Patrik. Historické hodiny jako médium paměti a zdroj komunikace (1/2). Zpravodaj Společnosti přátel starožitných hodin 39/2024.“*
 
 Bývá nepsaným pravidlem, že o historických hodinách uvažujeme a píšeme na podkladu rozboru umělecko-řemeslného a technického, případně historiografie nebo archivního výzkumu. **Mohou v přeneseném smyslu mluvit i hodiny samotné? Co sdělí a nakolik výmluvné to bude? Dokáží obstát před tradičně vnímanými paměťovými nosiči?**
 
@@ -136,15 +136,15 @@ Jak tedy dochází k přizpůsobování biologického rytmu vnitřních hodin č
 
 Rytmus a tempo aktivit člověka je tak silné, že se odráží **v domácnosti, blízkém okolí i celém městě** (Adhitya 2017).
 
-### Hudební záznam: válec, hřeben, Mozartovy „uječené píšťalky"
+### Hudební záznam: válec, hřeben, Mozartovy „uječené píšťalky“
 
 Opomenout bychom neměli ani zprostředkování záznamu hudebního. Volený nosič — **dřevěný nebo mosazný válec** — překrývá rytá síť pro jednodušší rozložení škály použitelných tónů. Ten, opatřen kolíčky, ovládá hrací mechanismus zvonkohry, vzduchový systém píšťal nebo hroty ocelového hřebene.
 
 Do hodin tak byly zapsány vážné i žertovné melodie pro zamyšlení i rozveselení jejich uživatelů. **Hudbu pro hrací hodiny komponovali například C. P. E. Bach, W. A. Mozart, J. Haydn, L. v. Beethoven.** Záznamy vznikaly na konkrétní objednávky, vždy ve spolupráci s hudebníky. Měly však i své limity, jak svědčí Mozart v dopise choti Constanze ze 3. října 1790:
 
-> *„Práce mi neutíká. Kdyby to bylo pro velké hodiny, které by zněly jako varhany, byl bych tím potěšen. Je to ale pro stroj s malými uječenými píšťalkami, které zní na můj vkus rozladěně a trochu dětinsky."*
+> *„Práce mi neutíká. Kdyby to bylo pro velké hodiny, které by zněly jako varhany, byl bych tím potěšen. Je to ale pro stroj s malými uječenými píšťalkami, které zní na můj vkus rozladěně a trochu dětinsky.“*
 
-Autorský hudební záznam však mohou deformovat následky módních, společenských i politických proměn, kdy jsou prováděny úpravy nebo kompletní náhrady zápisů **bez vypovídající zálohy dat**. Následkem těchto úprav je pak možné slyšet **barokní hodiny zpívat „Hej, Slované!"** (Tomášik 1834).
+Autorský hudební záznam však mohou deformovat následky módních, společenských i politických proměn, kdy jsou prováděny úpravy nebo kompletní náhrady zápisů **bez vypovídající zálohy dat**. Následkem těchto úprav je pak možné slyšet **barokní hodiny zpívat „Hej, Slované!“** (Tomášik 1834).
 
 ### Bicí systémy
 
@@ -162,16 +162,16 @@ Samotnému způsobu rytí je přikládána mimořádná pozornost, protože je p
 
 Textový záznam má i další podoby. Některé jsou duchovní:
 
-> *„Probuď se člověče k životu čilému, toliko přítomnost dána ti k dobrému."*
+> *„Probuď se člověče k životu čilému, toliko přítomnost dána ti k dobrému.“*
 >
 > — zlacený zápis v klasicistním medailonu
 
 Patrik uvádí další příklady veřejných hodin:
 
-- *„Kterou hodinu nevíš"* (Radnice v Havlíčkově Brodě)
-- *„Bděte, neb nevíte dne ani hodiny"* (dům čp. 1, Sedlec)
-- *„Která bude moje poslední"* (Kostel sv. Jiří, Horní Heřmanice)
-- *„Čas letí, nevrací se, tvé dílo ho přetrvá…"* (zámek Rataje nad Sázavou)
+- *„Kterou hodinu nevíš“* (Radnice v Havlíčkově Brodě)
+- *„Bděte, neb nevíte dne ani hodiny“* (dům čp. 1, Sedlec)
+- *„Která bude moje poslední“* (Kostel sv. Jiří, Horní Heřmanice)
+- *„Čas letí, nevrací se, tvé dílo ho přetrvá…“* (zámek Rataje nad Sázavou)
 
 ### Skryté zápisy konstruktéra
 
@@ -179,7 +179,7 @@ Objevujeme i zápisy, **které jsou běžnému pozorovateli skryté**. Vysokou m
 
 Mosazné plotny s otvory pro uložení kol jsou nejvýmluvnějším záznamem o mechanické kvalitě hodin. Už samotné plánování konstruktéra, jež se projeví **stopami od záběrového kružítka** při rozměřování, sděluje, že se jedná o unikátní kus a stroj nevznikl dle šablony.
 
-Časté jsou i značky a jména opravářů umístěné uvnitř pérovníků. Některé záznamy se objeví až při úplné demontáži — například označení kol písmenem **„g" (Gangwerk)** prozradí, že je stroj dodatečně smontován s použitím cizích dílů.
+Časté jsou i značky a jména opravářů umístěné uvnitř pérovníků. Některé záznamy se objeví až při úplné demontáži — například označení kol písmenem **„g“ (Gangwerk)** prozradí, že je stroj dodatečně smontován s použitím cizích dílů.
 
 ### Štítky obchodníků a evidence v 19. století
 
@@ -193,9 +193,9 @@ Předměty v majetku šlechty bývaly číslovány vypalováním, malbou nebo pe
 
 Neblahý vliv měla na historicky cenné předměty **vlna konfiskací po druhé světové válce**. Předměty, jež prošly rukou třídící komise ze zástupců **Národní kulturní komise** (zákon 137/1946 Sb.) a Národního pozemkového fondu, byly opatřeny visačkami nebo štítky a označeny zkratkou místa a očíslovány dle sestavených inventářů. Uhlíková (2004, s. 100) cituje protokol:
 
-> *„Inspektor Svoboda žádá, aby byly řádně lepeny vignety na inventáře, ježto se mnohdy stává, že tyto se odlepí, smetou a pak se neví, odkud který kus pochází. Referent Chaloupka k tomu podotýká, že lepením vignet na nábytek dáváme se nebezpečí zničení politury…"*
+> *„Inspektor Svoboda žádá, aby byly řádně lepeny vignety na inventáře, ježto se mnohdy stává, že tyto se odlepí, smetou a pak se neví, odkud který kus pochází. Referent Chaloupka k tomu podotýká, že lepením vignet na nábytek dáváme se nebezpečí zničení politury…“*
 
-Ničení politury však povětšinou členy komise netrápilo a v případech, kdy došly „vignety", se neostýchali použít **kousky nastříhané kobercové pásky nebo náplasti**. Takto provedený záznam ublíží kvalitě předmětu, stane se permanentním a jeho úplné vymazání se mnohdy vůbec nepodaří. Síla tohoto konkrétního sdělení nikterak předmět nezhodnocuje.
+Ničení politury však povětšinou členy komise netrápilo a v případech, kdy došly „vignety“, se neostýchali použít **kousky nastříhané kobercové pásky nebo náplasti**. Takto provedený záznam ublíží kvalitě předmětu, stane se permanentním a jeho úplné vymazání se mnohdy vůbec nepodaří. Síla tohoto konkrétního sdělení nikterak předmět nezhodnocuje.
 
 Kromě nich nalézáme i další záznamy na konfiskovaných předmětech v podobě **malovaných křížků**. Na úkor předmětů je to právě na dobře viditelných místech — u hodin na bočních profilových lištách, ale klidně i na předním skle vedle nalepené viněty. Dle významnosti se užívaly **tři barvy** (Votýpka 1995, s. 234):
 

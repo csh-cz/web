@@ -6,19 +6,19 @@ kategorie: bici
 varianty:
   - term: zdvižné kolo
     status: preferred
-    note: 'Primární cs odborný termín — Martínek–Řehoř 1964 (obr. 86 „Bicí stroj půlový", s. 93). Sladkovský 1947 alternativně „kolo spodní" s kolíčky zdvižnými.'
+    note: 'Primární cs odborný termín — Martínek–Řehoř 1964 (obr. 86 „Bicí stroj půlový“, s. 93). Sladkovský 1947 alternativně „kolo spodní“ s kolíčky zdvižnými.'
     doloženo: 'Martínek–Řehoř 1964, s. 93, obr. 86; Sladkovský 1947'
   - term: kolo zdvižné
     status: preferred
     note: 'Inverzní slovosled.'
   - term: kolo se zdvižnými kolíky
     status: admitted
-    note: 'Popisná forma. Sladkovský 1947: „kolíčků zdvižných kola spodního".'
+    note: 'Popisná forma. Sladkovský 1947: „kolíčků zdvižných kola spodního“.'
     doloženo: 'Sladkovský 1947'
 prekladyDe:
   - term: Hebrad
     genus: n
-    note: 'Doslovný překlad „zdvižné kolo"'
+    note: 'Doslovný překlad „zdvižné kolo“'
   - term: Hammerrad
     genus: n
     note: 'Synonymum (kladívkové kolo)'
@@ -29,10 +29,10 @@ prekladyEn:
 prekladyFr:
   - term: roue de levée
     genus: f
-    note: 'FR popisná forma; v Berner kontextu „angle de levée"'
+    note: 'FR popisná forma; v Berner kontextu „angle de levée“'
   - term: roue de marteau
     genus: f
-definice: 'Kolo [bicího stroje](/slovnik/bici-stroj), které nese po obvodu **zdvižné kolíky** (případně palce nebo vačky), které při otáčení zvedají [kladívko](/slovnik/kladivko) do horní polohy a po vychýlení ho uvolní k volnému dopadu na [cimbál](/slovnik/cymbal) nebo zvon. Tvoří **pracovní část bicího ústrojí** — bez něj by se kladívko nikdy nezvedlo. Sladkovský 1947 popisuje analogicky „kolo spodní s kolíčky zdvižnými".'
+definice: 'Kolo [bicího stroje](/slovnik/bici-stroj), které nese po obvodu **zdvižné kolíky** (případně palce nebo vačky), které při otáčení zvedají [kladívko](/slovnik/kladivko) do horní polohy a po vychýlení ho uvolní k volnému dopadu na [cimbál](/slovnik/cymbal) nebo zvon. Tvoří **pracovní část bicího ústrojí** — bez něj by se kladívko nikdy nezvedlo. Sladkovský 1947 popisuje analogicky „kolo spodní s kolíčky zdvižnými“.'
 pribuzne:
   - bici-stroj
   - nabezne-kolo
@@ -60,7 +60,7 @@ references:
 
 ### Konstrukční varianty
 
-1. **Kolíčkové** (Sladkovský 1947: „kolíčky zdvižné kola spodního") — po obvodu kola jsou pevně zalisované **válcové kolíky**, které postupně zachytávají za rameno kladívka a zvedají ho. Po překročení vrchního bodu kladívko spadne. Klasická konstrukce u **starších věžních strojů**.
+1. **Kolíčkové** (Sladkovský 1947: „kolíčky zdvižné kola spodního“) — po obvodu kola jsou pevně zalisované **válcové kolíky**, které postupně zachytávají za rameno kladívka a zvedají ho. Po překročení vrchního bodu kladívko spadne. Klasická konstrukce u **starších věžních strojů**.
 
 2. **Vačkové** (s tvarovaným profilem) — místo kolíčků má kolo **vačkový profil** s pozvolným stoupáním a strmým spadem. Plynulejší pohyb, méně rázové opotřebení. Modernější varianta.
 
@@ -89,8 +89,8 @@ U **zvonkohry s víctónovou melodií** (Westminster chime, vlastní motivy) je 
 > „**Zdvižné kolo nese po obvodu kolíky (palce), které postupně zvedají kladívko a po překročení vrchního bodu jej uvolňují k volnému dopadu na zvon.** Počet kolíků na obvodu určuje **počet úderů na jednu otáčku** zdvižného kola — z toho se počítá převod od náběžného kola tak, aby bylo dosaženo žádaného počtu úderů v cyklu odbíjení."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. 5 *Bicí stroj*, zdvižné kolo a počet kolíků).
 
-> „pastorek větrníku | náběžné kolo | náběžný kolík | zapadací páka | spouštěcí páka | **vačka s podávacím kolíkem** | **zdvižné kolo** | páka kladívka | dorazový kolík | **zdvižný kolík** | přísadní kolo."
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 93, obr. 86 *„Bicí stroj půlový (základní poloha)"*.
+> „pastorek větrníku | náběžné kolo | náběžný kolík | zapadací páka | spouštěcí páka | **vačka s podávacím kolíkem** | **zdvižné kolo** | páka kladívka | dorazový kolík | **zdvižný kolík** | přísadní kolo.“
+> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 93, obr. 86 *„Bicí stroj půlový (základní poloha)“*.
 
-> „Třetí raménko zasahuje do **kolíčků zdvižných kola spodního** a na jeho druhém konci je upevněno kladívko."
+> „Třetí raménko zasahuje do **kolíčků zdvižných kola spodního** a na jeho druhém konci je upevněno kladívko.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947 (popis bicího stroje typu I).

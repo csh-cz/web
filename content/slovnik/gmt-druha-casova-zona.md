@@ -24,7 +24,7 @@ pribuzne:
 Termín **GMT** = **Greenwich Mean Time**, historický referenční čas
 nultého poledníku v Greenwich (Anglie). Po roce 1972 nahrazen **UTC**
 (Coordinated Universal Time, atomová stupnice), ale v hodinářské
-nomenklatuře zůstává **„GMT"** (značkový tag, Rolex GMT-Master 1955).
+nomenklatuře zůstává **„GMT“** (značkový tag, Rolex GMT-Master 1955).
 
 **Vznik komplikace** je svázaný s **letectvím**:
 
@@ -40,10 +40,10 @@ nomenklatuře zůstává **„GMT"** (značkový tag, Rolex GMT-Master 1955).
 1. **Caller GMT** (older, ETA 2893) — 24-h ručka **synchronizovaná**
  s 12-h, **ale nezávisle nastavitelná**. Lokální čas se nastavuje
  normálně, druhá zóna posunutím 24-h ručky.
- Vhodné pro **„volajícího" v jiné zóně** (ví, kolik je tam, ale
+ Vhodné pro **„volajícího“ v jiné zóně** (ví, kolik je tam, ale
  sám necestuje).
 
-2. **Traveler GMT / „True GMT"** (Rolex 3185, Glashütte Original) —
+2. **Traveler GMT / „True GMT“** (Rolex 3185, Glashütte Original) —
  **hodinová ručka** je nezávislá (skok po 1 h), 24-h drží **home
  time**. Při příletu uživatel posune hodinovou ručku na lokální čas
  (bez ovlivnění minut) → 24-h ukazuje **původní home time**.
@@ -55,7 +55,7 @@ nomenklatuře zůstává **„GMT"** (značkový tag, Rolex GMT-Master 1955).
 
 **Standardní layout:**
 - **24-h marker** v pozici 0/24 (horní polovina = noc, dolní = den)
-- **Dvoubarevný bezel** (Rolex „Pepsi" červeno-modrý, „Batman" modro-černý) —
+- **Dvoubarevný bezel** (Rolex „Pepsi“ červeno-modrý, „Batman“ modro-černý) —
  vizuální oddělení noci a dne
 - **Subdial 6 h** s druhou zónou (alternativní layout, Glashütte
  Original Senator Cosmopolite)
@@ -77,10 +77,10 @@ ale **základní astronomický koncept** ekvivalentu nultého poledníku:
 > poznamená."
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-> „Royal KonTiki Chronograph GMT s vlastním manufakturním chronografem na bázi kalibru Eterna 39"
+> „Royal KonTiki Chronograph GMT s vlastním manufakturním chronografem na bázi kalibru Eterna 39“
 > — BÖHM, Ondřej a KNESPL, David. *Eterna. Návrat manufaktury.* HodinyKlenoty 2015.
 
-> Standardní novodobý popis: „Mechanické hodinky se samonátahem | kalibr X | hodiny, minuty, vteřinovka, GMT, datum"
+> Standardní novodobý popis: „Mechanické hodinky se samonátahem | kalibr X | hodiny, minuty, vteřinovka, GMT, datum“
 > — KNESPL, David. *HodinyKlenoty* časopisové reviews 2014–2015.
 
-<!-- Obrázky: zatím chybí — návrh: srovnání caller × traveler × world-timer schéma; foto Rolex GMT-Master „Pepsi" -->
+<!-- Obrázky: zatím chybí — návrh: srovnání caller × traveler × world-timer schéma; foto Rolex GMT-Master „Pepsi“ -->

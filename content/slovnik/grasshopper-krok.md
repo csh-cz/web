@@ -38,7 +38,7 @@ pribuzne:
   - krok
   - kyvadlo
   - kotva
-definice: 'Vratný krok, který funguje velmi pravidelně, bez trhání a tření, s výhodou nepotřebuje mazání. Palety mají „kopavý" pohyb podobný zadním nohám kobylky — odtud anglický název grasshopper. Vynalezl John Harrison kolem 1725. Náročný na regulaci, nikdy se rozšířeně nepoužíval, ale historicky významný jako Harrisonův přínos k chronometrii.'
+definice: 'Vratný krok, který funguje velmi pravidelně, bez trhání a tření, s výhodou nepotřebuje mazání. Palety mají „kopavý“ pohyb podobný zadním nohám kobylky — odtud anglický název grasshopper. Vynalezl John Harrison kolem 1725. Náročný na regulaci, nikdy se rozšířeně nepoužíval, ale historicky významný jako Harrisonův přínos k chronometrii.'
 crossRefs:
   kroky:
     - grasshopper-krok
@@ -51,7 +51,7 @@ references:
     key: berner-fhs
   - bibKey: buresHodinoveStroje1965
     title: "Bureš J., *Hodinové stroje I*. SPN, Praha 1965."
-    note: 'Grasshopper-krok jako extrémní příklad bezfrikčního kroku — palety nejsou v trvalém kontaktu s krokovým kolem, ale fungují jako pružinou napjaté „kopající" páky.'
+    note: 'Grasshopper-krok jako extrémní příklad bezfrikčního kroku — palety nejsou v trvalém kontaktu s krokovým kolem, ale fungují jako pružinou napjaté „kopající“ páky.'
     key: bures-1965
   - bibKey: martinekZakladyHodinarstvi1964
     title: "Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964."
@@ -67,7 +67,7 @@ references:
 
 **Vratný krok** vynalezený **Johnem Harrisonem** (1693–1776) kolem **1725**. Harrison byl anglický samouk-hodinář, později slavný díky řešení **problému stanovení zeměpisné délky** mořským chronometrem (H1–H5, 1730–1759).
 
-**Klíčový rys**: palety mají **„kopavý" pohyb** podobný zadním nohám kobylky (anglicky *grasshopper*) — odtud název. Palety jsou drženy slabou pružinou v poloze tečnově ke krokovému kolu; když zub dopadne, paleta **„kopne"** zpět, předá popud a vrátí se do klidové polohy.
+**Klíčový rys**: palety mají **„kopavý“ pohyb** podobný zadním nohám kobylky (anglicky *grasshopper*) — odtud název. Palety jsou drženy slabou pružinou v poloze tečnově ke krokovému kolu; když zub dopadne, paleta **„kopne“** zpět, předá popud a vrátí se do klidové polohy.
 
 **Výhody**:
 - **Velmi pravidelný** chod (téměř bez trhání)

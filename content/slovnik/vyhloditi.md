@@ -12,7 +12,7 @@ varianty:
     note: 'Přídavné jméno — vybroušený opotřebením.'
   - term: vyjeden
     status: archaic
-    note: 'Synonymum — Táborský 1570: „vyjedli neb vychodili náramně velmi".'
+    note: 'Synonymum — Táborský 1570: „vyjedli neb vychodili náramně velmi“.'
   - term: vychozen
     status: archaic
     note: 'Synonymum — opotřebovaný chůzí (rotace) hřídele.'
@@ -24,7 +24,7 @@ varianty:
     note: 'Konkrétní moderní cs označení pro mechanické opotřebení.'
   - term: vyběhlý
     status: admitted
-    note: 'Žargonový moderní cs — typicky o čepu („čep vyběhl z lůžka").'
+    note: 'Žargonový moderní cs — typicky o čepu („čep vyběhl z lůžka“).'
 prekladyDe:
   - term: abgenutzt
     zdroj: 'DE — opotřebený'
@@ -38,7 +38,7 @@ prekladyEn:
 prekladyFr:
   - term: usé
     zdroj: 'FR — opotřebený'
-definice: 'Slovesa popisující opotřebení hodinářských součástí: čep nebo herštuk se „vyhlodal" = vybrousil tahem rotujícího hřídele do nepoužitelného stavu. Synonyma: *vyjeden*, *vychozen* (opotřebovaný).'
+definice: 'Slovesa popisující opotřebení hodinářských součástí: čep nebo herštuk se „vyhlodal“ = vybrousil tahem rotujícího hřídele do nepoužitelného stavu. Synonyma: *vyjeden*, *vychozen* (opotřebovaný).'
 pribuzne:
   - v-hertu-kalen
   - hridel

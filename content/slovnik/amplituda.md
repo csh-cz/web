@@ -5,15 +5,15 @@ kategorie: mechanika
 varianty:
   - term: amplituda
     status: preferred
-    note: 'Moderní cs odborný termín (Martínek-Řehoř 1964, kap. 1, s. 12): „Výchylka oscilátoru ze střední polohy do úvrati (tj. krajní polohy) se nazývá amplituda." Hajn 1953 ji systematicky používá s matematickým aparátem (53× výskytů).'
+    note: 'Moderní cs odborný termín (Martínek-Řehoř 1964, kap. 1, s. 12): „Výchylka oscilátoru ze střední polohy do úvrati (tj. krajní polohy) se nazývá amplituda.“ Hajn 1953 ji systematicky používá s matematickým aparátem (53× výskytů).'
     doloženo: 'MR 1964 s. 12; Hajn 1953; Boukal 1958'
   - term: rozkyv
     status: admitted
-    note: 'Synonymum pro amplitudu specificky u setrvačky (Boukal 1958: „Rozkyv setrvačky (amplituda) je kyv setrvačky z jedné úvratě do druhé").'
+    note: 'Synonymum pro amplitudu specificky u setrvačky (Boukal 1958: „Rozkyv setrvačky (amplituda) je kyv setrvačky z jedné úvratě do druhé“).'
     doloženo: 'Boukal 1958, s. 119'
   - term: rozkmit
     status: admitted
-    note: 'Boukal 1958: „Další důležitá vlastnost setrvačky je její rozkmit (rozkyv) čili amplituda" — všechny tři jsou ekvivalentní u setrvačky.'
+    note: 'Boukal 1958: „Další důležitá vlastnost setrvačky je její rozkmit (rozkyv) čili amplituda“ — všechny tři jsou ekvivalentní u setrvačky.'
     doloženo: 'Boukal 1958, s. 157'
   - term: úhlová výchylka
     status: admitted
@@ -24,7 +24,7 @@ prekladyDe:
     zdroj: 'Mezinárodní vědecký termín (latinsko-řecký kořen).'
   - term: Schwingungsweite
     genus: f
-    zdroj: 'DE doslovný — „šíře kmitu".'
+    zdroj: 'DE doslovný — „šíře kmitu“.'
 prekladyEn:
   - term: amplitude
     zdroj: 'Berner FHS; mezinárodní vědecký termín.'
@@ -43,27 +43,27 @@ references:
   - bibKey: martinekZakladyHodinarstvi1964
     title: 'Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964, s. 12.'
     pages: "12"
-    citace: '„Mechanický oscilátor je těleso, na které působí síla (tzv. vratná síla) vracející hmotu oscilátoru stále do jedné polohy (tzv. střední polohy či nulové polohy). Výchylka oscilátoru ze střední polohy do úvrati (tj. krajní polohy) se nazývá amplituda. Je to např. úhel α na obr. 4, 5, 6."'
+    citace: '„Mechanický oscilátor je těleso, na které působí síla (tzv. vratná síla) vracející hmotu oscilátoru stále do jedné polohy (tzv. střední polohy či nulové polohy). Výchylka oscilátoru ze střední polohy do úvrati (tj. krajní polohy) se nazývá amplituda. Je to např. úhel α na obr. 4, 5, 6.“'
     note: 'Klíčová definice — explicitně definuje amplitudu jako úhlovou výchylku oscilátoru.'
     key: mr-1964
     zoteroKey: LXZWE6KE
   - bibKey: martinekZakladyHodinarstvi1964
     title: 'Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964, s. 18.'
     pages: "18"
-    citace: '„Ve skutečnosti se doba kyvu prodlužuje (hodiny se zpožďují), a to tím více, čím více se zvětšuje amplituda. Tuto tzv. cirkulární chybu můžeme pro určitou základní amplitudu kyvadla odstranit, a to změnou polohy čočky (pomocí regulační matice)."'
+    citace: '„Ve skutečnosti se doba kyvu prodlužuje (hodiny se zpožďují), a to tím více, čím více se zvětšuje amplituda. Tuto tzv. cirkulární chybu můžeme pro určitou základní amplitudu kyvadla odstranit, a to změnou polohy čočky (pomocí regulační matice).“'
     note: 'Cirkulární chyba — souvislost mezi amplitudou a denním zpožděním kyvadlových hodin. Tabulka 1 (s. 19): základní amplituda × úchylka chodu v sekundách za den.'
     key: mr-1964-cirkular
     zoteroKey: LXZWE6KE
   - bibKey: miroslavhajnZakladyJemneMechaniky1953
     title: 'Hajn M., *Základy jemné mechaniky a hodinářství*. 1953.'
     citace: '„Doba kyvu kyvadla rovnice (55) je zvýšena o ϕ²/52520 své hodnoty, tedy kyvadlo kývající s amplitudou ϕ stupňů se denně zpožďuje o 86400·ϕ²/52520 čili o R = 1,65·ϕ² s/d (rovnice 72). … Vadí však to, že amplituda nám kolísá, nechť jsou hodiny sebe dokonalejší. Je-li toto kolísání o q%, mění se amplituda v mezích Φ(1±q/100)."'
-    note: 'Matematický aparát pro amplitudu — denní zpoždění hodin v závislosti na amplitudě (rovnice 72) + kolísání amplitudy (rovnice 73: ΔR = 0,033·q·ϕ² s/d). 53 výskytů „amplituda" v textu.'
+    note: 'Matematický aparát pro amplitudu — denní zpoždění hodin v závislosti na amplitudě (rovnice 72) + kolísání amplitudy (rovnice 73: ΔR = 0,033·q·ϕ² s/d). 53 výskytů „amplituda“ v textu.'
     key: hajn-1953
     zoteroKey: 9MK4QIHS
   - bibKey: boukalOpravyHodinekUrceno1958
     title: 'Boukal J., *Opravy hodinek*. SPN 1958, s. 119, 157.'
     pages: "119, 157"
-    citace: '„Rozkyv setrvačky (amplituda) je kyv setrvačky z jedné úvratě do druhé čili z jednoho mrtvého bodu do druhého. U různých kroků je i rozkyv různý. … U válečkového kroku činí rozkyv 240 až 270°, u kroků kotvových až 330°. … Další důležitá vlastnost setrvačky je její rozkmit (rozkyv) čili amplituda."'
+    citace: '„Rozkyv setrvačky (amplituda) je kyv setrvačky z jedné úvratě do druhé čili z jednoho mrtvého bodu do druhého. U různých kroků je i rozkyv různý. … U válečkového kroku činí rozkyv 240 až 270°, u kroků kotvových až 330°. … Další důležitá vlastnost setrvačky je její rozkmit (rozkyv) čili amplituda.“'
     note: 'Synonymie rozkyv = rozkmit = amplituda u setrvačky; typické hodnoty pro různé kroky.'
     key: boukal-1958
     zoteroKey: KQVUX5CB
@@ -113,7 +113,7 @@ Martínek-Řehoř 1964 (obr. 12) zavádějí pojem **bodu rovnodobosti** — amp
 
 ### Synonyma u setrvačky
 
-Boukal 1958 explicitně uvádí synonymie: **rozkyv = rozkmit = amplituda** u setrvačky. V hodinkové literatuře se „rozkyv" používá ekvivalentně, ale „amplituda" je odbornější termín z fyziky kmitání.
+Boukal 1958 explicitně uvádí synonymie: **rozkyv = rozkmit = amplituda** u setrvačky. V hodinkové literatuře se „rozkyv“ používá ekvivalentně, ale „amplituda“ je odbornější termín z fyziky kmitání.
 
 ## Příbuzné termíny
 

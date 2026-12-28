@@ -11,7 +11,7 @@ varianty:
     status: preferred
   - term: paleta vycházející
     status: archaic
-    note: 'Sladkovský 1947 ji označuje větou „palety vcházejíci a vycházejíci"; v modernějším úzu (Bureš 1965) se ustálila „výstupní".'
+    note: 'Sladkovský 1947 ji označuje větou „palety vcházejíci a vycházejíci“; v modernějším úzu (Bureš 1965) se ustálila „výstupní“.'
     doloženo: 'Sladkovský 1947'
 prekladyDe:
   - term: Ausgangspalette
@@ -19,7 +19,7 @@ prekladyDe:
     zdroj: 'Sladkovský 1947; Martínek–Řehoř 1968 *Mechanische Uhren*'
 prekladyEn:
   - term: exit pallet
-    zdroj: 'Berner, *Illustrated Professional Dictionary of Horology* (heslo „pallet stone": „b is the exit pallet")'
+    zdroj: 'Berner, *Illustrated Professional Dictionary of Horology* (heslo „pallet stone“: „b is the exit pallet“)'
   - term: discharging pallet
     zdroj: 'Berner — alternativní (archaičtější) anglosaský termín'
 prekladyFr:
@@ -42,19 +42,19 @@ references:
   - key: berner
     title: "Illustrated Professional Dictionary of Horology"
     citace: "a is the entry pallet and b is the exit pallet (discharging pallet)."
-    note: 'dictionary.fhs.swiss (heslo „pallet stone" ID 2453).'
+    note: 'dictionary.fhs.swiss (heslo „pallet stone“ ID 2453).'
 ---
 
 ## Výklad
 
 **Paleta výstupní** (pravá paleta kotvy, v Berneru *exit pallet* / *discharging pallet* / *palette de sortie*) je druhá ze dvou kontaktních ploch kotvy. U klasického kotvového a [Grahamova kroku](/kroky/grahamuv-krok) má oproti palete vstupní:
 
-- **Rovnou plochu zdvihu** (Sladkovský 1947: „vycházejíci plochou rovnou") — popudná plocha je rovinná, nikoli vydutá.
+- **Rovnou plochu zdvihu** (Sladkovský 1947: „vycházejíci plochou rovnou“) — popudná plocha je rovinná, nikoli vydutá.
 - **Záchytnou plochu** — symetrický kruhový oblouk soustředný s osou kotvy.
 
 Paleta výstupní převezme zachycení zubu **po skončení popudu na palete vstupní** — po fázi [odpadu](/slovnik/odpad) na ni dopadne další zub krokového kola a začíná nový [záchyt](/slovnik/zachyt). Cyklus se tak střídá: vstupní paleta zachycuje → popud → odpad → výstupní paleta zachycuje → popud → odpad → vstupní paleta zachycuje...
 
-Anglosaská tradice používá vedle *exit pallet* i archaický **„discharging pallet"** (= vypouštěcí paleta), který Berner uvádí jako synonymum.
+Anglosaská tradice používá vedle *exit pallet* i archaický **„discharging pallet“** (= vypouštěcí paleta), který Berner uvádí jako synonymum.
 
 ## Příbuzné termíny
 
@@ -62,11 +62,11 @@ Anglosaská tradice používá vedle *exit pallet* i archaický **„discharging
 
 ## Reference
 
-> „palety vcházejíci s vydutou a vycházejíci plochou rovnou…"
+> „palety vcházejíci s vydutou a vycházejíci plochou rovnou…“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-> „a is the entry pallet and b is the **exit pallet (discharging pallet)**."
-> — BERNER, G.-A. *Illustrated Professional Dictionary of Horology* (heslo „pallet stone" ID 2453).
+> „a is the entry pallet and b is the **exit pallet (discharging pallet)**.“
+> — BERNER, G.-A. *Illustrated Professional Dictionary of Horology* (heslo „pallet stone“ ID 2453).
 
 > „**Výstupní paleta zachycuje druhý zub krokového kola a má rovinnou popudnou plochu** (na rozdíl od vstupní palety s vydutou plochou). Diagnostické pravidlo pro restaurátora: **při příliš velké záběrové vzdálenosti zůstane vstupní paleta trčet na zubu krokového kola, kdežto u výstupní paleta odpadá zub více než má.** Příliš malá záběrová vzdálenost vyvolá obrácený jev. **Druhá paleta se chová vždy obráceně** — z toho lze poznat, kterým směrem upravit záběr."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 180 (záběrová vzdálenost a chování palet).

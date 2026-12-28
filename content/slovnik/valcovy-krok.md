@@ -24,19 +24,19 @@ prekladyFr:
 varianty:
   - term: válcový krok
     status: preferred
-    note: 'Preferovaný moderní cs termín. Doloženo u Sušického 1900 („krok válcový čili cylindrový").'
+    note: 'Preferovaný moderní cs termín. Doloženo u Sušického 1900 („krok válcový čili cylindrový“).'
     doloženo: "Sušický 1900, s. 272"
   - term: válečkový krok
     status: admitted
-    note: 'Bureš 1965 používá variantu „Válečkový krok (cylindrový)".'
+    note: 'Bureš 1965 používá variantu „Válečkový krok (cylindrový)“.'
     doloženo: "Bureš 1965, s. 1651"
   - term: cylindrický krok
     status: admitted
-    note: 'Mezinárodní varianta s latinským kořenem; u Sušického 1900 jako synonymum primárního „válcového".'
+    note: 'Mezinárodní varianta s latinským kořenem; u Sušického 1900 jako synonymum primárního „válcového“.'
     doloženo: "Sušický 1900, s. 272"
   - term: chod válcový
     status: archaic
-    note: '19. století; v této době se „krok" obvykle nazýval „chod" (Cylindergang → chod válcový).'
+    note: '19. století; v této době se „krok“ obvykle nazýval „chod“ (Cylindergang → chod válcový).'
     doloženo: "Špatný 1882, s. 8"
 pribuzne:
   - krok
@@ -57,7 +57,7 @@ references:
   - bibKey: buresHodinoveStroje1965
     title: "Bureš J., *Hodinové stroje I* (učební text pro 1. ročník OU a UŠ). SPN Praha 1965."
     pages: "s. 1651–1660"
-    note: 'Hlavička sekce „Válečkový krok (cylindrový)".'
+    note: 'Hlavička sekce „Válečkový krok (cylindrový)“.'
     key: bures-1965
     zoteroKey: G8KJDSAC
   - bibKey: spatnyNemeckoceskySlovnikPro1882

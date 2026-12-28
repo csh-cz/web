@@ -30,15 +30,15 @@ Vlastnosti:
  - Moderně: **stavítko** (`stopwork`) — omezuje použitelný rozsah na rovnoměrnější část křivky
  - Pro nejpřesnější regulátory a věžní hodiny: **remontoir** — pomocné péro mezi hlavním pohonem a krokem se napíná v krátkých intervalech (Leibniz)
 
-Sušický 1900 popisuje **remontoirní princip** doslovně: „tak že nestejná síla hlavního péra nemá na soukolí žádný škodlivý vliv" — pomocné péro se napíná „po oběhnutí" hlavního péra a teprve to bezprostředně pohání krok. Tím je síla na krok konstantní.
+Sušický 1900 popisuje **remontoirní princip** doslovně: „tak že nestejná síla hlavního péra nemá na soukolí žádný škodlivý vliv“ — pomocné péro se napíná „po oběhnutí“ hlavního péra a teprve to bezprostředně pohání krok. Tím je síla na krok konstantní.
 
 Synonyma:
-- **„hlavní péro"** (Sušický 1900) — primární pohonné péro (na rozdíl od pomocného v remontoiru)
-- **„tažné péro"** (Sladkovský 1947) — moderní cs primární
-- **„p. hodinní"** (Šumavský 1851 — Uhrfeder)
-- **„p. bicí"** (Sušický 1900 — Schlagfeder, pro bicí soukolí)
+- **„hlavní péro“** (Sušický 1900) — primární pohonné péro (na rozdíl od pomocného v remontoiru)
+- **„tažné péro“** (Sladkovský 1947) — moderní cs primární
+- **„p. hodinní“** (Šumavský 1851 — Uhrfeder)
+- **„p. bicí“** (Sušický 1900 — Schlagfeder, pro bicí soukolí)
 
-Špatný 1882 razil **„zpruha"** jako české synonymum pro pružinu obecně (Feder); v hodinářském kontextu zůstalo **„péro"** (kvůli tradici).
+Špatný 1882 razil **„zpruha“** jako české synonymum pro pružinu obecně (Feder); v hodinářském kontextu zůstalo **„péro“** (kvůli tradici).
 
 **Komponenty:**
 - **Růže** (Sušický 1900) — vnitřní konec péra zachycený háčkem v duši perovníku
@@ -53,10 +53,10 @@ Synonyma:
 > „...soukolí jedině bezprostředním účinkem hlavního péra, nýbrž děje se to zvláštním pérem, které napne po oběhnutí zase hlavní péro do jistého stupně. Toto napjetí jest jen nepatrné a proto účinkuje i druhé péro stejnomerně na soukolí, tak že nestejná síla hlavního péra nemá na soukolí žádný škodlivý vliv."
 > — SUŠICKÝ, V. R. *Hodinářství.* 1900, kapitola o remontoiru.
 
-> „Feder → zpruha; Zugfeder → tažná zpruha; Spiralfeder → spirálová zpruha; Auslösungsfeder → spouštěcí zpruha."
+> „Feder → zpruha; Zugfeder → tažná zpruha; Spiralfeder → spirálová zpruha; Auslösungsfeder → spouštěcí zpruha.“
 > — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882.
 
-> „p. hodinní → Uhrfeder; bicí p. → Schlagfeder; p. vlasové → Haarfeder."
+> „p. hodinní → Uhrfeder; bicí p. → Schlagfeder; p. vlasové → Haarfeder.“
 > — ŠUMAVSKÝ, Josef Franta. *Česko-německý slovník.* 1851, heslo Pero.
 
 > „**Hnací pero (mainspring, Zugfeder) je svinutá ocelová pružina v perovníku, jejíž rozvíjení dodává soukolí potřebnou energii.** Tah pera však není konstantní — **plně natažené pero má tah o 30–50 % větší než pero těsně před vyběhnutím**. Tato nerovnoměrnost ovlivňuje přesnost chodu hodin. Pro vyrovnání se používal historicky **šnek se řetízkem** (Hooke, 17. století), později **maltézské stavítko** (omezuje rozsah natažení na rovnoměrnější střední úsek)."

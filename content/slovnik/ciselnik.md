@@ -69,7 +69,7 @@ crossRefs:
 
 **Jedna ručička je starší než dvě.** Mnoho starších věžních hodin mělo pouze **hodinovou ručičku**. Minutová ručička se rozšířila až později — po zlepšení přesnosti hodinových strojů a po společenské poptávce po jemnějším časovém dělení. U starého číselníku proto **absence minutové ručičky není primitivnost**, ale odpovídá jiné kultuře času: důležitá byla hodina, půlhodina, případně čtvrthodina, nikoli přesná minuta. Pro věžní hodiny je dodnes **akustická čtvrť** (odbíjení čtvrťovým bicím strojem) často významnější než vizuální minutové dělení — viz [bicí stroj](/slovnik/bici-stroj) a [čtvrťové bití](/slovnik/ctvrtove-biti).
 
-**Veřejná autorita času.** Věžní hodiny vyjadřují, **kdo má právo určovat veřejný čas**. Na radnici město, na kostele církev, na nádraží dopravní systém, na továrně průmyslový režim práce. Číselník proto **není neutrální** — je to **veřejná norma času**, která říká, podle jakého rytmu má obec žít. Tato městsko-institucionální dimenze vysvětluje, proč v 19. století byla podsvícení Pražského orloje („**Hainz se přimlouval od 1856**", *Zpráva o starobylém orloji*) a Krečmerova **automatizace zapalování plynu** (1866, 1883) tak významné — šlo nejen o pohodlí občanů, ale o městskou reprezentaci modernity.
+**Veřejná autorita času.** Věžní hodiny vyjadřují, **kdo má právo určovat veřejný čas**. Na radnici město, na kostele církev, na nádraží dopravní systém, na továrně průmyslový režim práce. Číselník proto **není neutrální** — je to **veřejná norma času**, která říká, podle jakého rytmu má obec žít. Tato městsko-institucionální dimenze vysvětluje, proč v 19. století byla podsvícení Pražského orloje („**Hainz se přimlouval od 1856**“, *Zpráva o starobylém orloji*) a Krečmerova **automatizace zapalování plynu** (1866, 1883) tak významné — šlo nejen o pohodlí občanů, ale o městskou reprezentaci modernity.
 
 ## Číselník jako astronomický obraz světa — krátké shrnutí
 
@@ -79,9 +79,9 @@ Klíčovou cs monografií zůstává **Horský 1988** *Pražský orloj* (Panoram
 
 Plný výklad — typologie A–D, stereografická projekce, Pražský orloj jako vzorový případ typu A, italská varianta s 4 soustřednými kruhy, čtyřiadvacetník, kalendárium, čtyři druhy zobrazeného času, **kritické rámování Šolc/Křížek vs Horský/Skála a rozdíl kosmologie × kosmografie** — viz heslo [**astronomický číselník**](/slovnik/astronomicky-ciselnik).
 
-## Číselník jako kosmologický „čas různého druhu"
+## Číselník jako kosmologický „čas různého druhu“
 
-Na starých číselnících **„čas" neznamená dnešní rovnoměrný středoevropský čas**. Historicky existovalo více souběžných systémů:
+Na starých číselnících **„čas“ neznamená dnešní rovnoměrný středoevropský čas**. Historicky existovalo více souběžných systémů:
 
 | Systém | Definice | Kde |
 |---|---|---|
@@ -89,7 +89,7 @@ Na starých číselnících **„čas" neznamená dnešní rovnoměrný středoe
 | **Temporální hodiny** | Denní část a noc dělená každá na 12 částí; **délka hodiny kolísá podle ročního období** | Antika, středověk klášterní praxe |
 | **Italské hodiny** | Počítání hodin **od západu Slunce** (24h cyklus); varianta *da campanile* od r. 1670 + půl hodiny; **6hodinová varianta** (Kliment VII., 1537) 4× 1–6 za den | Itálie, Středozemí do 18. stol. (Řím-Quirinal do 1846); viz [italské hodiny](/slovnik/italske-hodiny) |
 | **Babylonské hodiny** | Počítání **od východu Slunce** | Astronomie + některé orloje |
-| **Staročeské hodiny** | 24hodinový cyklus, počítaný od **západu Slunce** (= [italské hodiny](/slovnik/italske-hodiny); Ungerer 1926 *„heures italiennes ou bohémiennes"*) | Čechy do 18. století; viz [hodiny celé / česká hodina](/slovnik/hodiny-celeorloje) |
+| **Staročeské hodiny** | 24hodinový cyklus, počítaný od **západu Slunce** (= [italské hodiny](/slovnik/italske-hodiny); Ungerer 1926 *„heures italiennes ou bohémiennes“*) | Čechy do 18. století; viz [hodiny celé / česká hodina](/slovnik/hodiny-celeorloje) |
 | **Kanonické hodiny** | Liturgický čas modliteb (matutinum, primae, tercie, sexta, nona, vesper, completorium) | Kláštery, kostely |
 
 **Pražský orloj** historicky používal několik systémů současně — **dvě stupnice na téže ploše** (staročeský 24h + středoevropský 12h). Tj. když vidíte starý ciferník, je dobrá otázka: **jaký čas vlastně zobrazuje?**
@@ -103,7 +103,7 @@ Na štítu **Židovské radnice** v Praze (proti Staronové synagoze) se nacház
 **Tři zásadní zvláštnosti:**
 
 1. **Číselník s hebrejskými písmeny ve významu číslic** — místo I–XII jsou znaky א (1, alef), ב (2, bet), … יב (12, jod+bet — sečtení 10+2). Hebrejská číselná soustava nemá nulu a hodnota se získává sečtením znaků (analogicky římským).
-2. **Ručičky se otáčejí proti směru hodinových ručiček** — zrcadlově! Odpovídá tomu, že hebrejský text se **čte zprava doleva**. Z hlediska západního pozorovatele „ručička jde pozpátku".
+2. **Ručičky se otáčejí proti směru hodinových ručiček** — zrcadlově! Odpovídá tomu, že hebrejský text se **čte zprava doleva**. Z hlediska západního pozorovatele „ručička jde pozpátku“.
 3. **Menší ručička ukazuje minuty, větší hodiny** — prohozené proti běžnému zvyku.
 
 > „Tak jako se hebrejský text čte zprava doleva, tak se ručičky těchto
@@ -122,7 +122,7 @@ Věžní ciferník **není jen technický prvek** — je to **součást fasády*
 
 ### Konstrukční typy číselníku (chronologicky)
 
-**Terminologická poznámka:** dnes je preferovaný cs termín *číselník* (etymologicky z *číslo* + sufix *-ník* — čistě cs neologismus). Forma *ciferník* je archaismus, kalk z německého *Zifferblatt* přes románské *cifra* (původně arabsky *ṣifr* = „nula").
+**Terminologická poznámka:** dnes je preferovaný cs termín *číselník* (etymologicky z *číslo* + sufix *-ník* — čistě cs neologismus). Forma *ciferník* je archaismus, kalk z německého *Zifferblatt* přes románské *cifra* (původně arabsky *ṣifr* = „nula“).
 
 Audit korpusu cs hodinářské literatury (full-text grep PDFů, 2026-05-14) ukazuje **jasný posun preference v průběhu 20. století**:
 
@@ -154,12 +154,12 @@ Schéma cifer na barokních číselnících bývá **dvojí** — hodinová stup
 
 **Konstrukční typy číselníku** dále (chronologicky):
 
-- **Barokní kovaný plechový** (17.–18. století) — viz samostatná sekce „Barokní číselník" níže — kovaný železný rám potažený plechem, ručně malované cifry, ručky tepané ve fantazijních tvarech (trojlístek, lilie, šíp), **prohozené velikosti ručiček** vůči dnešnímu zvyku
+- **Barokní kovaný plechový** (17.–18. století) — viz samostatná sekce „Barokní číselník“ níže — kovaný železný rám potažený plechem, ručně malované cifry, ručky tepané ve fantazijních tvarech (trojlístek, lilie, šíp), **prohozené velikosti ručiček** vůči dnešnímu zvyku
 - **Klasicistní litinový/plechový** (1. polovina 19. století) — odlévaný litinový rám nebo válcovaný plech, standardizované římské číslice, jednodušší ručky
 - **Smaltovaný** (od 2. poloviny 19. století) — bílý smaltový povrch, černé číslice; typický pro pozdně 19. století (Hainz, Krečmer, Prokeš)
-- **Skleněný průsvitný (lit-from-behind)** (od poloviny 19. století) — opálové, matné nebo leptané sklo s vnitřním zdrojem světla. Nejstarší dochované příklady: **Big Ben** (Westminsterské opatství 1854, **312 ks opálového skla**, August Pugin), **Sobotka — Prokešovy radniční hodiny 1860** (viz „Osvětlení číselníku" níže), **Pražský orloj** boční číselníky po opravě **1865/66** (matné sklo, plynové hořáky). Ve 20. století elektrifikace + leptané sklo: textilana Liberec Siemens-Halske 30. léta
+- **Skleněný průsvitný (lit-from-behind)** (od poloviny 19. století) — opálové, matné nebo leptané sklo s vnitřním zdrojem světla. Nejstarší dochované příklady: **Big Ben** (Westminsterské opatství 1854, **312 ks opálového skla**, August Pugin), **Sobotka — Prokešovy radniční hodiny 1860** (viz „Osvětlení číselníku“ níže), **Pražský orloj** boční číselníky po opravě **1865/66** (matné sklo, plynové hořáky). Ve 20. století elektrifikace + leptané sklo: textilana Liberec Siemens-Halske 30. léta
 
-**U strojů v interiéru** (radnice, škola) je číselník často **vsazený do atiky** nebo **trojúhelníkového štítu** flankovaného pilastry — typicky kraslická radnice, nebo „segmentový štít" Kristiánov-Liberec (NPÚ MIS 1737276 popisuje **„černý ciferník věžních hodin s bílými rafijemi a číslicemi, obklopený bohatou štukovou ornamentikou s florálními motivy**"). Mechanismus stroje sedí v podkroví, číselník je s ním propojen **kovovým táhlem** (typicky vertikálním nebo lomeným přes vidlici).
+**U strojů v interiéru** (radnice, škola) je číselník často **vsazený do atiky** nebo **trojúhelníkového štítu** flankovaného pilastry — typicky kraslická radnice, nebo „segmentový štít“ Kristiánov-Liberec (NPÚ MIS 1737276 popisuje **„černý ciferník věžních hodin s bílými rafijemi a číslicemi, obklopený bohatou štukovou ornamentikou s florálními motivy**“). Mechanismus stroje sedí v podkroví, číselník je s ním propojen **kovovým táhlem** (typicky vertikálním nebo lomeným přes vidlici).
 
 ## Kontrolní číselník
 
@@ -167,7 +167,7 @@ Vedle vnějšího veřejného číselníku, který čtou kolemjdoucí z náměst
 
 ::photo{src="/img/slovnik/ciselnik/kontrolni-ciselnik-skala.jpg" alt="Malovaný oválný kontrolní číselník na hodinovém stroji — vnitřní římské hodinové číslice, vnější arabská minutová stupnice, zlacená ručka a malovaný vavřínový věnec" author="Petr Skála" authorUrl="/hodinari/petr-skala" license="© Petr Skála"}
 
-Kontrolní číselník je poháněn **přímo ze [soukolí](/slovnik/soukoli) jicího stroje** (typicky ze středového kola nebo [královské hřídele](/slovnik/kralovska-hridel)), takže ukazuje „pravý" čas mechanismu **nezávisle na vnějším rozvodu**. To je podstatné: k vnějším lícím vede [ukazovací stroj](/slovnik/ukazovaci-stroj) dlouhým táhlem přes vidlice a úhlové převody, kde vzniká vůle a drobné zpoždění; kontrolní číselník naproti tomu sedí u zdroje pohybu, a je proto **referencí pro seřízení** všech vnějších číselníků najednou.
+Kontrolní číselník je poháněn **přímo ze [soukolí](/slovnik/soukoli) jicího stroje** (typicky ze středového kola nebo [královské hřídele](/slovnik/kralovska-hridel)), takže ukazuje „pravý“ čas mechanismu **nezávisle na vnějším rozvodu**. To je podstatné: k vnějším lícím vede [ukazovací stroj](/slovnik/ukazovaci-stroj) dlouhým táhlem přes vidlice a úhlové převody, kde vzniká vůle a drobné zpoždění; kontrolní číselník naproti tomu sedí u zdroje pohybu, a je proto **referencí pro seřízení** všech vnějších číselníků najednou.
 
 Protože je v interiéru a v zorném poli obsluhy, býval kontrolní číselník často **bohatě malovaný** — drobné umělecké dílo strojovny. Patří k nim oválné ciferníky s **vavřínovým věncem** a dvojí stupnicí (vnitřní římské hodiny + vnější arabská minutová stupnice), jako na fotografii výše. Mimořádným příkladem je kontrolní číselník **Velké svatovítské věže** s namalovaným **habsburským dvouhlavým orlem** (Petr Neumann, kolem 1688) — viz [karta soupisu](/soupis-veznich-hodin/skala-realizace-svaty-vit).
 
@@ -178,10 +178,10 @@ Protože je v interiéru a v zorném poli obsluhy, býval kontrolní číselník
 **Barokní typ věžního číselníku** dominantní v Evropě 17.–18. století má charakteristické schéma:
 
 - **Dvě soustředné stupnice**: vnější římské cifry I–XII (hodiny) + vnitřní římské cifry I–IIII (čtvrtě)
-- **Dvě „prohozené" ručky** proti dnešnímu zvyku: **delší hodinová** + **kratší minutová**
+- **Dvě „prohozené“ ručky** proti dnešnímu zvyku: **delší hodinová** + **kratší minutová**
 - V Čechách dochovaný např. v Jičíně (sv. Ignác), Markvarticích (sv. Jiljí), Borotíně (zámek)
 
-Důvody „prohození" ručiček: (1) hodina = primární údaj, minuta sekundární; (2) každá ručka odpovídá své stupnici; (3) čitelnost z 20–100 m; (4) kognitivní jednoduchost pro málo gramotnou populaci 17.–18. století.
+Důvody „prohození“ ručiček: (1) hodina = primární údaj, minuta sekundární; (2) každá ručka odpovídá své stupnici; (3) čitelnost z 20–100 m; (4) kognitivní jednoduchost pro málo gramotnou populaci 17.–18. století.
 
 ::photo{src="/img/slovnik/ciselnik/barokni-ciselnik-skala.jpg" alt="Barokní věžní číselník — černá deska se zlatými římskými číslicemi ve dvou soustředných kruzích (vnější hodinový I–XII, vnitřní čtvrťový) a zdobenými zlacenými ručkami" author="Petr Skála" authorUrl="/hodinari/petr-skala" license="© Petr Skála"}
 
@@ -224,7 +224,7 @@ Některé německé věžní hodiny řešily přesnost **bez minutové ručky** 
 > von 1932 nicht unglücklich konstruiert wäre."
 > — MOSEL. *Die Astronomische Uhr im St.-Paulus-Dom in Münster.*
 
-Hodinová ručka „neplynule schleicht" jako dnes — **trhavě poskakuje** každou minutu, jako vteřinová ručka moderních hodinek. Na ciferníku s jemným dělením 2×12 hodin (= 1440 minutových značek po obvodu) **stačí jediná ručka** k odečtení času na minutu přesně. Toto řešení odpovídá raně novověké preferenci jedné ručky a vysvětluje, proč **většina starých kostelních hodin minutovou ručku nepotřebovala**.
+Hodinová ručka „neplynule schleicht“ jako dnes — **trhavě poskakuje** každou minutu, jako vteřinová ručka moderních hodinek. Na ciferníku s jemným dělením 2×12 hodin (= 1440 minutových značek po obvodu) **stačí jediná ručka** k odečtení času na minutu přesně. Toto řešení odpovídá raně novověké preferenci jedné ručky a vysvětluje, proč **většina starých kostelních hodin minutovou ručku nepotřebovala**.
 
 ## Britská tradice — Benson 1863 a pravidla designu
 
@@ -254,7 +254,7 @@ Souběžně Wagner *Description d'une horloge publique en fer fondu* (1822, Pari
 
 ## Pražský orloj v německém popisu — Kaulich 1866
 
-Hugo **Kaulich** v *Erklärung und Beschreibung der Kunstuhr am altstädter Rathause in Prag* (1866) popisuje **vrstvenou typografii** pražského orloje — souběžné stupnice „českých" 24h hodin a „německých" 12h:
+Hugo **Kaulich** v *Erklärung und Beschreibung der Kunstuhr am altstädter Rathause in Prag* (1866) popisuje **vrstvenou typografii** pražského orloje — souběžné stupnice „českých“ 24h hodin a „německých“ 12h:
 
 > „Dieser **Stundenzeiger**, der also zu gleicher Zeit die **böhmischen
 > und die deutschen Stunden** angibt, schleicht nicht, wie bei unseren
@@ -280,23 +280,23 @@ Dva detaily významné pro pochopení orlojního ciferníku:
 
 | Učebnice | Co o ciferníku říká |
 |---|---|
-| **Sušický 1900** | „Registrátor času, ukazuje uplynulý čas na **číselníku** hodin" (definice ciferníku jako funkce ze 4 dílčích strojů). Užívá střídavě *číselník* / *ciferník* (audit: 4× / 6×). Popis kontrolních a sympatetických hodin („otáčí se papírový ciferník") |
+| **Sušický 1900** | „Registrátor času, ukazuje uplynulý čas na **číselníku** hodin“ (definice ciferníku jako funkce ze 4 dílčích strojů). Užívá střídavě *číselník* / *ciferník* (audit: 4× / 6×). Popis kontrolních a sympatetických hodin („otáčí se papírový ciferník“) |
 | **Sladkovský 1947** | **Číselník výhradně** (16× / 0×). Kapitoly o bicím stroji s vazbou na čtvrťovou stupnici |
 | **Hajn 1953** | **Číselník výhradně** (38× / 0×). Detail rozdělení moderní hodinky pod číselník (ručkové soukolí, hodinová a minutová ručka) |
-| **Boukal 1958** | **Číselník výhradně** (80× / 0×). Samostatná kapitola **„VIII. Číselník"** (str. 37) v obsahu opravárenské učebnice — postup snímání, čištění, smaltování, oprava |
+| **Boukal 1958** | **Číselník výhradně** (80× / 0×). Samostatná kapitola **„VIII. Číselník“** (str. 37) v obsahu opravárenské učebnice — postup snímání, čištění, smaltování, oprava |
 | **Martínek+Řehoř 1964** + DE edice *Mechanische Uhren* 1968 | Modernizující standardní termín *číselník* + systematický popis konstrukčních prvků hodinového stroje |
 | **Bureš 1974** | **Číselník výhradně** (10× / 0×). Učební text pro učební obor 0463 Hodinář — fixace moderního cs úzu |
 
-Po komparativní analýze: **žádný cs autor 1900–1974 nemá samostatnou kapitolu „číselník věžních hodin"** — věž je pojímána jako exteriér konkrétní stavby, ne jako téma per se. Detail o ciferníku pochází z NPÚ MIS památkových dokumentů a Knesplových studií.
+Po komparativní analýze: **žádný cs autor 1900–1974 nemá samostatnou kapitolu „číselník věžních hodin“** — věž je pojímána jako exteriér konkrétní stavby, ne jako téma per se. Detail o ciferníku pochází z NPÚ MIS památkových dokumentů a Knesplových studií.
 
 ### Německé prameny
 
 | Pramen | Co o ciferníku říká |
 |---|---|
-| **Bilfinger 1892** *Die mittelalterlichen Horen und die modernen Stunden* | „**Věžní hodiny 16. století** v pravidle pouze **čárkou mezi jednotlivými hodinami** označovaly půlhodiny. O minutách nebo dokonce sekundách nebyla řeč." — kulturně-historický kontext vzniku minutové ručky |
+| **Bilfinger 1892** *Die mittelalterlichen Horen und die modernen Stunden* | „**Věžní hodiny 16. století** v pravidle pouze **čárkou mezi jednotlivými hodinami** označovaly půlhodiny. O minutách nebo dokonce sekundách nebyla řeč.“ — kulturně-historický kontext vzniku minutové ručky |
 | **Mosel** *Die Astronomische Uhr im St.-Paulus-Dom in Münster* | 2×12 hodin ciferník od 1535/1540, **hodinová ručka skáče po minutách**, minutová zbytečná |
 | **Schukowski 2009** *Uhren in Kirchen aus hansischer Zeit* | Stralsundská Nikolaikirche: starší typ ciferníku s **temporálními i ekvinokčními hodinami** současně |
-| **Kaulich 1866** *Erklärung der Kunstuhr am altstädter Rathause in Prag* | Pražský orloj německýma očima — vrstvený ciferník, **červené „německé" hodiny I–XII** vedle „českého" zlatého 24h kruhu |
+| **Kaulich 1866** *Erklärung der Kunstuhr am altstädter Rathause in Prag* | Pražský orloj německýma očima — vrstvený ciferník, **červené „německé“ hodiny I–XII** vedle „českého“ zlatého 24h kruhu |
 | **Dietzschold 1894** *Die Turmuhren* | Praktická příručka pro velkohodináře — viz Himmler 2006 |
 | **Seebass 1846** *Praktische Anweisung zur Behandlung und Reparatur der Thurmuhren* | Příručka pro mechaniky, hodináře, **kasteláni a věžníky** — instrukce o pohledu na ciferník zvenčí (z věže) i pro orientaci v jeho mechanických propojeních |
 | **Schulte 1902** *Lexikon der Uhrmacherkunst* | Encyklopedická hesla o ciferníku a jeho komponentách |
@@ -306,19 +306,19 @@ Po komparativní analýze: **žádný cs autor 1900–1974 nemá samostatnou kap
 
 | Pramen | Co o ciferníku říká |
 |---|---|
-| **Berthoud 1763** *Essai sur l'horlogerie* / 1802 *Histoire de la mesure du temps* | Foundational FR text, alphabetický slovník „pieces qui composent les Horloges" (str. 295 + appendix); detailní popisy planétaire a astronomických ciferníků |
-| **Janvier 1811** *Essai sur les horloges publiques pour les communes de la campagne* | **Venkovské veřejné hodiny** — finanční omezení obcí + minimální čitelnost; nejstarší explicit „pro vesnice" |
+| **Berthoud 1763** *Essai sur l'horlogerie* / 1802 *Histoire de la mesure du temps* | Foundational FR text, alphabetický slovník „pieces qui composent les Horloges“ (str. 295 + appendix); detailní popisy planétaire a astronomických ciferníků |
+| **Janvier 1811** *Essai sur les horloges publiques pour les communes de la campagne* | **Venkovské veřejné hodiny** — finanční omezení obcí + minimální čitelnost; nejstarší explicit „pro vesnice“ |
 | **Wagner 1822** *Description d'une horloge publique en fer fondu* | Litinové rámy veřejných hodin — technologická modernizace tradiční kovaní |
 | **Saunier 1887** *Traité d'horlogerie moderne* | Standardní reference 19. století — detailní popis konstrukce hodinek a hodin pro praxi i učení |
 | **Sasaki 2004** *The astronomical clock with Temporal Hour Dial in Old Paris Observatory* | Specifický příklad starého pařížského observatorního ciferníku s **temporálními (proměnlivými) hodinami** |
-| **Souchier 2019** *Science et techniques au service du public — La synchronisation des horloges parisiennes au XIXe siècle* | „pour la grande majorité des habitants, il suffit que **toutes les horloges publiques marquent la même minute et sonnent en même temps**" — **přechod od individuálních místních ciferníků k veřejné synchronizaci** (= moderní představa standardního času) |
+| **Souchier 2019** *Science et techniques au service du public — La synchronisation des horloges parisiennes au XIXe siècle* | „pour la grande majorité des habitants, il suffit que **toutes les horloges publiques marquent la même minute et sonnent en même temps**“ — **přechod od individuálních místních ciferníků k veřejné synchronizaci** (= moderní představa standardního času) |
 
 ### Britská pojednání o věžních hodinách
 
 | Pramen | Co o ciferníku říká |
 |---|---|
-| **Benson 1863** *A Few Notes on Church & Turret Clocks: Addressed to Architects, the Clergy, & Others Interested in Procuring Them* | **Praktická pravidla pro design ciferníku** — „dial and hands sufficiently bold to render them visible at a distance"; **srdcový tvar hodinové ručky** vs. **tupý hrot minutové** (Knespl interpret: paralelní k Božkovi 1859) |
-| **McKay 1999** *The turret clock keeper's handbook* | „Turret Clock Terminology", glossář ciferníkových termínů; údržbové instrukce pro správce |
+| **Benson 1863** *A Few Notes on Church & Turret Clocks: Addressed to Architects, the Clergy, & Others Interested in Procuring Them* | **Praktická pravidla pro design ciferníku** — „dial and hands sufficiently bold to render them visible at a distance“; **srdcový tvar hodinové ručky** vs. **tupý hrot minutové** (Knespl interpret: paralelní k Božkovi 1859) |
+| **McKay 1999** *The turret clock keeper's handbook* | „Turret Clock Terminology“, glossář ciferníkových termínů; údržbové instrukce pro správce |
 | **Snyder 2021** *A King's Treasury Could Not Compare* | Medievalní hodiny **kombinovaly hourly + calendrical + astronomical + religious time in a single device** — antropologická interpretace ciferníku |
 
 ### Bibliografická literatura pro další studium
@@ -344,12 +344,12 @@ Z Himmlerovy bibliografie 2006 a dalších:
 | Středověká věž + novověký stroj + novodobý číselník | Většina cs venkovských kostelů |
 | Gotický stroj + barokní číselník | (vzácné, ale doloženo u kostelních hodin po 1650) |
 | Původní číselník + pozdější minutová ručička | Standardní situace 18. → 19. století |
-| Historizující číselník 19. století napodobující středověk | „Velký Bratrský orloj" stylizace |
+| Historizující číselník 19. století napodobující středověk | „Velký Bratrský orloj“ stylizace |
 | Elektrifikovaný / synchronizovaný mechanismus za starým číselníkem | Velenice 2009; mnoho radnic po 1950 |
 
-**Číselník je tedy palimpsest** — nese stopy různých epoch. NPÚ Jičín 2016 explicitně konstatuje toto rozlišení: „Stroj zachován, **dožilé jsou pouze ciferníky**." Tj. stroj jednoho stáří, ciferníky jiného. Naopak NPÚ Markvartice pro stroj 1. pol. 19. století říká: „Ciferníky byly **původně pravděpodobně barokního typu**" — pozdější přemalby a opravy zakryly původní barokní schéma.
+**Číselník je tedy palimpsest** — nese stopy různých epoch. NPÚ Jičín 2016 explicitně konstatuje toto rozlišení: „Stroj zachován, **dožilé jsou pouze ciferníky**.“ Tj. stroj jednoho stáří, ciferníky jiného. Naopak NPÚ Markvartice pro stroj 1. pol. 19. století říká: „Ciferníky byly **původně pravděpodobně barokního typu**“ — pozdější přemalby a opravy zakryly původní barokní schéma.
 
-**„Nepřesnosti" číselníku jsou často záměrné nebo pochopitelné.** Staré číselníky někdy nemají rovnoměrné mezery, přesné typografické proporce nebo dokonale geometrické členění. Nemusí to být chyba — důvody:
+**„Nepřesnosti“ číselníku jsou často záměrné nebo pochopitelné.** Staré číselníky někdy nemají rovnoměrné mezery, přesné typografické proporce nebo dokonale geometrické členění. Nemusí to být chyba — důvody:
 
 - **Ruční výroba** (kovářská kresba bez šablony)
 - **Přizpůsobení architektuře** (asymetrický štít, omezená šířka)
@@ -370,7 +370,7 @@ Zavedení minutové ručičky je kulturně zajímavé: ukazuje **přechod od mě
 > ciferníku hodinového**."
 > — NPÚ. *Návrh na prohlášení Jičín sv. Ignác.* 2016.
 
-Toto **rozdělení na dva soustředné ciferníky** (vnější hodinový + vnitřní minutový do 4) je barokní řešení — bicí čtvrťový stroj je primární, „minuty" jsou interpolace mezi čtvrtěmi. **Moderní 60minutový vnější kruh** (s plnou stupnicí 0–59) je až produkt pozdního 19. století, kdy se po regulační reformě 1891 přesnost rozšířila na minuty napříč pravidly železniční dopravy.
+Toto **rozdělení na dva soustředné ciferníky** (vnější hodinový + vnitřní minutový do 4) je barokní řešení — bicí čtvrťový stroj je primární, „minuty“ jsou interpolace mezi čtvrtěmi. **Moderní 60minutový vnější kruh** (s plnou stupnicí 0–59) je až produkt pozdního 19. století, kdy se po regulační reformě 1891 přesnost rozšířila na minuty napříč pravidly železniční dopravy.
 
 **Římské vs arabské číslice** mají různé funkce. Římské působí **slavnostně, monumentálně, tradičně** — typicky pro hlavní hodinovou stupnici. Arabské jsou **praktičtější pro minuty, datumy, kalendářní údaje nebo pomocné stupnice**. Pražský orloj kombinuje oboje současně (viz výše) — **číselník jako vícevrstvá informační grafika**.
 
@@ -386,20 +386,20 @@ Ručička **není jen ukazatel**. U astronomických hodin může mít podobu:
 | Měsíc | Lunární cyklus, fáze |
 | Hvězda | Astronomická / hvězdná stupnice |
 | Drak | Pohyb uzlů (uzlové body měsíční dráhy) |
-| Ruka (rafije s rukou) | Středoevropský čas (Pražský orloj — „rafije s rukou") |
+| Ruka (rafije s rukou) | Středoevropský čas (Pražský orloj — „rafije s rukou“) |
 | Kopí / šíp | Standardní (větší = hodinová) |
-| Trojlístek | Barokní ozdobný (Jičín — „kostry ruček železné tepané ve **tvaru trojlístku**") |
+| Trojlístek | Barokní ozdobný (Jičín — „kostry ruček železné tepané ve **tvaru trojlístku**“) |
 | Paprsek | Modernizující varianta, často pozlacená |
 
-U běžných věžních hodin bývá **hodinová ručička robustnější a ornamentálnější** než minutová. Někdy má ručička tvar, který **z dálky pomáhá rozeznat**, která je hodinová a která minutová (viz Božkova zásada „diferenciace tvarů ručiček" v sekci níže).
+U běžných věžních hodin bývá **hodinová ručička robustnější a ornamentálnější** než minutová. Někdy má ručička tvar, který **z dálky pomáhá rozeznat**, která je hodinová a která minutová (viz Božkova zásada „diferenciace tvarů ručiček“ v sekci níže).
 
-**Současný stav historických číselníků:** často přepalované, opakovaně přemalovávané, ručky zkorodované. NPÚ Jičín konstatuje: „dožilé jsou pouze ciferníky" — tj. stroj zachován, ale číselníky vyžadují restaurátorský zásah. Při restaurování se preferuje **návrat k původnímu schématu** (Hrádek nad Nisou 2006–2018: čtyři číselníky „nově natřeny a opatřeny římskými číslicemi dle původního vzoru").
+**Současný stav historických číselníků:** často přepalované, opakovaně přemalovávané, ručky zkorodované. NPÚ Jičín konstatuje: „dožilé jsou pouze ciferníky“ — tj. stroj zachován, ale číselníky vyžadují restaurátorský zásah. Při restaurování se preferuje **návrat k původnímu schématu** (Hrádek nad Nisou 2006–2018: čtyři číselníky „nově natřeny a opatřeny římskými číslicemi dle původního vzoru“).
 
 ## Osvětlení číselníku — krátké shrnutí
 
 > **Plné heslo:** [osvětlení číselníku](/slovnik/osvetleni-ciselniku) — kompletní chronologie podsvícených číselníků (Big Ben 1854, Prokeš Sobotka 1860, Hainz Pražský orloj 1865/66, Krečmer efemeridní automat 1883), typologie způsobů osvětlení, ovládání
 
-**Podsvícení** (lit-from-behind, DE *Hinterleuchtung*) je technika ze 2. poloviny 19. století, motivovaná **noční čitelností** veřejných hodin. **Jan Prokeš** v Sobotce 1860 — „údajně jako první v Rakousku" (Knespl 2018). **Ludvík Hainz** na Pražském orloji 1865/66 (návrh už od 1856). **Václav Krečmer** 1883 — efemeridní plynový automat (vodárenská věž, 10 230 operací ročně) byl **unikátní v Evropě**.
+**Podsvícení** (lit-from-behind, DE *Hinterleuchtung*) je technika ze 2. poloviny 19. století, motivovaná **noční čitelností** veřejných hodin. **Jan Prokeš** v Sobotce 1860 — „údajně jako první v Rakousku“ (Knespl 2018). **Ludvík Hainz** na Pražském orloji 1865/66 (návrh už od 1856). **Václav Krečmer** 1883 — efemeridní plynový automat (vodárenská věž, 10 230 operací ročně) byl **unikátní v Evropě**.
 
 Plný přehled typologie (vnější vs vnitřní osvětlení, opálové sklo, soumrakový spínač, astronomické ovládání) viz **[osvětlení číselníku](/slovnik/osvetleni-ciselniku)**.
 
@@ -409,7 +409,7 @@ Na číselnících věžních hodin se **římská čtyřka tradičně píše II
 
 **1. Tradice aditivního zápisu.** Římské číslice byly původně aditivní: I, II, III, IIII, V, VI, VII, VIII, VIIII, X, … Subtraktivní princip (IV, IX, XL) se prosadil později a nikdy nebyl plně univerzální — Koloseum např. systematicky používá IIII místo IV, ale zároveň XL pro 40 (44 = XLIIII). V starších 24hodinových číselnících byly běžné formy XIIII, XVIIII, XXIIII.
 
-**2. Vizuální vyvážení číselníku.** Na 12hodinovém číselníku tvoří IIII přirozenou protiváhu VIII (oba znaky vizuálně „masivní"). Tři skupiny po čtyřech znacích vytvářejí symetrickou kompozici:
+**2. Vizuální vyvážení číselníku.** Na 12hodinovém číselníku tvoří IIII přirozenou protiváhu VIII (oba znaky vizuálně „masivní“). Tři skupiny po čtyřech znacích vytvářejí symetrickou kompozici:
 
 | Skupina | Znaky |
 |---|---|
@@ -419,7 +419,7 @@ Na číselnících věžních hodin se **římská čtyřka tradičně píše II
 
 **3. Čitelnost na radiálním číselníku.** Číslice jsou typicky orientované paprskovitě ke středu. Při natočení / horším osvětlení / poškození se zápis IV snáze plete s VI; IIII tuto záměnu vylučuje.
 
-**4. Řemeslná praktičnost.** Kované, smaltované nebo malované číslice se snadněji opakují stejným tahem „I" — výsledný rytmus je pravidelnější, dílenská reprodukce jednodušší.
+**4. Řemeslná praktičnost.** Kované, smaltované nebo malované číslice se snadněji opakují stejným tahem „I“ — výsledný rytmus je pravidelnější, dílenská reprodukce jednodušší.
 
 **5. Hodinářská konvence.** *Seiko Museum* dokumentuje IIII u mechanických věžních hodin **před cca 17. stoletím**; v moderní hodinářské literatuře se forma drží jako kontinuální tradice.
 
@@ -451,7 +451,7 @@ Na číselnících věžních hodin se **římská čtyřka tradičně píše II
 > polohy jasně viditelných ruček."
 > — BOŽEK, Romuald. *Die neue Stadtuhr / Nové městské hodiny.* 1859 (ed. Knespl 2024).
 
-Paralelní pravidla formuluje **J. W. Benson** v *A Few Notes on Church & Turret Clocks* (London 1863) — hodinová ručka má *„heart shape"*, minutová končí *„blunt point"*. **Petr Skála** 2005 přidává 5 technických pravidel pro rozpoznání ručiček (viz [barokní číselník](/slovnik/barokni-ciselnik)). **Jakub Havrnek** 2009 (diplomová práce ČVUT FS) přináší moderní designérský pohled — kruhový talíř ciferníku jako ergonomické řešení širokého pozorovacího úhlu.
+Paralelní pravidla formuluje **J. W. Benson** v *A Few Notes on Church & Turret Clocks* (London 1863) — hodinová ručka má *„heart shape“*, minutová končí *„blunt point“*. **Petr Skála** 2005 přidává 5 technických pravidel pro rozpoznání ručiček (viz [barokní číselník](/slovnik/barokni-ciselnik)). **Jakub Havrnek** 2009 (diplomová práce ČVUT FS) přináší moderní designérský pohled — kruhový talíř ciferníku jako ergonomické řešení širokého pozorovacího úhlu.
 
 Plné rozpracování všech zdrojů viz **[čitelnost číselníku](/slovnik/citelnost-ciselniku)**.
 
@@ -462,7 +462,7 @@ Plné rozpracování všech zdrojů viz **[čitelnost číselníku](/slovnik/cit
 > ruček jsou kované, plochy ruček železné tepané ve tvaru trojlístku."
 > — NPÚ. *Návrh na prohlášení věžních hodin kostela sv. Ignáce z Loyoly v Jičíně za kulturní památku.* 2016.
 
-> „Registrátor času, ukazuje uplynulý čas na **číselníku** hodin."
+> „Registrátor času, ukazuje uplynulý čas na **číselníku** hodin.“
 > — SUŠICKÝ, V. R. *Hodinářství.* 1900.
 > (Sušický 1900 v plném textu střídá *číselník* (4×) a *ciferník* (6×) jako rovnocenná synonyma; v této definici užívá *číselník*.)
 
@@ -531,7 +531,7 @@ Plné rozpracování všech zdrojů viz **[čitelnost číselníku](/slovnik/cit
 > Národní listy, roč. 23, č. 23, 27. 1. 1883, s. 3.
 > (Krečmerova přednáška o vodárenském efemeridním automatu 1883;
 > zmínka o jeho ranějším automatu na Pražském orloji **1866** jako
-> „pouhém experimentu".)
+> „pouhém experimentu“.)
 
 > *Fondation de la Haute Horlogerie* — encyklopedické heslo *Roman
 > numeral IIII on dials*. Diskutuje původ aditivní formy IIII, vizuální

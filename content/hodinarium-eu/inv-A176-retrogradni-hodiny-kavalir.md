@@ -10,7 +10,7 @@ sourceCharset: "utf-8"
 scrapedAt: "2026-05-21T00:00:00.000Z"
 manualEdit: true
 author: "Český spolek horologický"
-tldr: '„Chronulátor" — pět sovětských ručkových voltmetrů řízených Arduinem (RTC DS3231) zobrazuje den, hodiny, minuty, sekundy a teplotu.'
+tldr: '„Chronulátor“ — pět sovětských ručkových voltmetrů řízených Arduinem (RTC DS3231) zobrazuje den, hodiny, minuty, sekundy a teplotu.'
 references:
   - title: "Retrográdní hodiny — podrobný popis konstrukce"
     url: "https://bastlirna.hwkitchen.cz/retrogradni-hodiny/"
@@ -34,7 +34,7 @@ karta:
   rokVyroby: "2016"
 ---
 
-![Retrográdní hodiny „chronulátor" konstrukce Kavalír](/img/decin/chronulator/ret1.jpg)
+![Retrográdní hodiny „chronulátor“ konstrukce Kavalír](/img/decin/chronulator/ret1.jpg)
 
 Slovem **chronulátor** se označují hodiny, které čas ukazují pomocí soustavy ručkových voltmetrů. Nejjednodušší chronulátor má dva voltmetry — jeden ukazuje hodiny, druhý minuty. Možností je ovšem více. Tento exponát byl do Hodinária zařazen v průběhu roku 2016.
 

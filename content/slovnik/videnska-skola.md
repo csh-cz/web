@@ -42,7 +42,7 @@ Sladkovský 1947 popisuje **specifické typy a chronologii**:
 
 **Konstrukčně specifické:**
 
-- **„Vídeňský chod"** (Wiener Gang) — variant kotvového kroku se
+- **„Vídeňský chod“** (Wiener Gang) — variant kotvového kroku se
  zvláštní geometrií zubů krokového kola
 - **Závažový pohon** se dvěma nebo třemi řetízky (nátahy 1× týdně,
  bicí stroj samostatně)
@@ -51,7 +51,7 @@ Sladkovský 1947 popisuje **specifické typy a chronologii**:
 
 **Konec tradice:**
 
-> „Způsob výroby zůstal však až do úplného zaniknutí zcela primitivní."
+> „Způsob výroby zůstal však až do úplného zaniknutí zcela primitivní.“
 
 Tj. vídenské mistrovství zůstalo **manufakturní** (řemeslné) i v době,
 kdy švarcvaldsko a švýcarsko-uvolnilo přechod na sériovou
@@ -62,7 +62,7 @@ průmyslovou výrobu. Vídenské dílny ekonomicky nemohly konkurovat
 
 - **Schwarzwald 1840** přebírá vídeňský vzor mosazných strojů
 - **Pražská cechovní organizace** modeluje vídeňské zvyklosti
-- **České nástěnné kyvadlovky** 1880–1920 jsou často „vídeňského typu"
+- **České nástěnné kyvadlovky** 1880–1920 jsou často „vídeňského typu“
  i když vyráběné u nás (Prokeš, Lenzkirch importy, atd.)
 
 ## Příbuzné termíny
@@ -75,10 +75,10 @@ průmyslovou výrobu. Vídenské dílny ekonomicky nemohly konkurovat
 > „Od počátku 19. století až do let devadesátých byly sice velmi oblíbeny vídeňské hodiny sloupkové, pak rámové, nato kyvadlovky závažové. Způsob výroby zůstal však až do úplného zaniknutí zcela primitivní. Mistři s málo dělníky, zato ale s více učedníky, zhotovovali ručně jednodenní jicí, půlové a čtvrťové hodiny."
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-> „[1840] začal tam Lorenc Bob vyráběti stroje mosazné, zprvu jednodenní a později i osmidenní podle vzoru vídeňského."
+> „[1840] začal tam Lorenc Bob vyráběti stroje mosazné, zprvu jednodenní a později i osmidenní podle vzoru vídeňského.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, popis Schwarzwald přechodu k mosazi.
 
-> „Wiener Kalk → vídeňské vápno." *(používané pro leštění hodinkových součástí)*
+> „Wiener Kalk → vídeňské vápno.“ *(používané pro leštění hodinkových součástí)*
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882, heslo Wien–.
 
 <!-- Obrázky: zatím chybí — návrh: vídeňský sloupkový regulátor 1830; rámová kyvadlovka 1870; smaltový číselník detail -->

@@ -26,7 +26,7 @@ prekladyFr:
   - term: démultiplication de remontage
     genus: f
     zdroj: 'FR popisný — redukce při natahování'
-definice: 'Pákový převod / mechanismus s vyšším převodovým poměrem, který usnadňuje natahování závaží. Z něm. *Heber* (= zdviž, páka). Táborský sám hever vymyslil a zapsal: „vymyslil sem kolo heverní … aby pacholík natáhne sám".'
+definice: 'Pákový převod / mechanismus s vyšším převodovým poměrem, který usnadňuje natahování závaží. Z něm. *Heber* (= zdviž, páka). Táborský sám hever vymyslil a zapsal: „vymyslil sem kolo heverní … aby pacholík natáhne sám“.'
 pribuzne:
   - rumpal
   - vaha-orloje
@@ -50,7 +50,7 @@ Princip — natahování těžkého závaží přes redukční převod — se po
 
 ### Konstrukční princip
 
-Hever Táborského 1570 řešil praktický problém: závaží Staroměstského orloje vážila stovky kg a jejich ruční zvednutí po laně k vyššímu patru věže by vyžadovalo extrémní sílu. **Redukční převod (typicky 1 : 10 až 1 : 20)** umožnil natahování jedním člověkem („pacholík natáhne sám") za cenu desetinásobně delší dráhy otáčení kliky.
+Hever Táborského 1570 řešil praktický problém: závaží Staroměstského orloje vážila stovky kg a jejich ruční zvednutí po laně k vyššímu patru věže by vyžadovalo extrémní sílu. **Redukční převod (typicky 1 : 10 až 1 : 20)** umožnil natahování jedním člověkem („pacholík natáhne sám“) za cenu desetinásobně delší dráhy otáčení kliky.
 
 Moderní ekvivalent u věžních hodin: **elektrický motor s šnekovým převodem** (Skála 2018+), který automatizuje to, co Táborského hever řešil mechanicky. Princip převodu do pomala (force advantage) zůstává.
 

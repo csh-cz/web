@@ -1,10 +1,10 @@
 /**
  * Milníky dějin měření času a vývoje hodinařiny — pro Časovou osu.
  *
- * Koncept „Řeka času": dva proudy událostí kolem centrální osy.
+ * Koncept „Řeka času“: dva proudy událostí kolem centrální osy.
  *   - oblast: 'svet'        → světový kontext (levý proud)
  *   - oblast: 'ceske-zeme'  → české země (pravý proud)
- * Český proud se „připojuje" až od konce 14. století (Zhořelec 1377,
+ * Český proud se „připojuje“ až od konce 14. století (Zhořelec 1377,
  * pražský orloj 1410) — divák vidí, jak se domácí hodinářství zapojuje
  * do světového příběhu.
  *
@@ -28,7 +28,7 @@ export interface Milnik {
   id: string;
   /** Řadicí rok (záporný = př. n. l.). */
   rok: number;
-  /** Lidský zápis roku (např. „kolem 1300", „3. tis. př. n. l."). */
+  /** Lidský zápis roku (např. „kolem 1300“, „3. tis. př. n. l.“). */
   rokText?: string;
   epocha: Epocha;
   oblast: Oblast;
@@ -58,12 +58,12 @@ export interface Milnik {
    * zobrazí formátovanou citaci; jinak fallback na `zdroj`.
    */
   bibKey?: string;
-  /** Krátká citace zobrazená u milníku, fallback když chybí bibKey („Autor rok — Titul"). */
+  /** Krátká citace zobrazená u milníku, fallback když chybí bibKey („Autor rok — Titul“). */
   zdroj?: string;
   /** Lokální Zotero item key (editorský, nerenderuje se). */
   zoteroKey?: string;
 
-  /** Override Font Awesome ikony (bez prefixu, např. „sun"). Default dle kategorie. */
+  /** Override Font Awesome ikony (bez prefixu, např. „sun“). Default dle kategorie. */
   ikona?: string;
 }
 
@@ -313,7 +313,7 @@ export const milniky: Milnik[] = [
     ikona: 'gears',
     titulek: 'Rtuťové hodiny v Libros del Saber de Astronomia',
     popis:
-      'Alfonso X. nechal v Toledu sepsat kompendium „Libros del Saber de Astronomia" (1276–1277); ' +
+      'Alfonso X. nechal v Toledu sepsat kompendium „Libros del Saber de Astronomia“ (1276–1277); ' +
       'čtvrtá kniha popisuje hybridní stroj se závažím a regulátorem z rtuťových komůrek — most mezi ' +
       'antickými vodními hodinami a prvními evropskými lihýřovými hodinami, které se objeví o pár let později.',
     bibKey: 'dohrn-vanrossumHistoryHourClocks1996',
@@ -347,7 +347,7 @@ export const milniky: Milnik[] = [
     ikona: 'compass',
     titulek: 'Petrus Peregrinus a magnetické perpetuum mobile',
     popis:
-      'Pikardský vojenský inženýr Pierre de Maricourt v dopise „Epistola de magnete" navrhuje ' +
+      'Pikardský vojenský inženýr Pierre de Maricourt v dopise „Epistola de magnete“ navrhuje ' +
       'řízení hvězdné rotace magnetickou koulí, která by — paralelně s nebeskou osou a bez tření — ' +
       'opisovala přesně jeden otáčku za den. Z konstrukčního pohledu utopie, ale jeden z prvních ' +
       'evropských zápasů s problémem rovnoměrného pohonu astronomických simulátorů — předehra ' +
@@ -363,11 +363,11 @@ export const milniky: Milnik[] = [
     oblast: 'svet',
     kategorie: 'vynalez',
     ikona: 'scroll',
-    titulek: 'Robertus Anglicus: „artifices horologiorum"',
+    titulek: 'Robertus Anglicus: „artifices horologiorum“',
     popis:
-      'V komentáři ke Sacroboscovu astronomickému učebnímu textu „De sphera" si Robertus Anglicus ' +
+      'V komentáři ke Sacroboscovu astronomickému učebnímu textu „De sphera“ si Robertus Anglicus ' +
       'stěžuje, že žádné dosavadní hodiny nezvládají rovnoměrnou rotaci odpovídající rovnodennému ' +
-      'kruhu — a popisuje skupinu „artifices horologiorum", která se o to marně pokouší. První ' +
+      'kruhu — a popisuje skupinu „artifices horologiorum“, která se o to marně pokouší. První ' +
       'explicitní zmínka o evropských hodinářích jako profesní skupině usilující o mechanický pohon ' +
       'a klíčový terminus ante quem non pro vynález mechanického kroku.',
     bibKey: 'dohrn-vanrossumHistoryHourClocks1996',
@@ -381,10 +381,10 @@ export const milniky: Milnik[] = [
     oblast: 'svet',
     kategorie: 'system',
     ikona: 'feather',
-    titulek: 'Jean de Meun: „orloges" v Roman de la Rose',
+    titulek: 'Jean de Meun: „orloges“ v Roman de la Rose',
     popis:
       'V druhé části Roman de la Rose (skládané mezi roky 1275–1280) Jean de Meun vyjmenovává ' +
-      '„orloges" mezi hudebními nástroji a obdivuje jejich důmyslné soukolí, které „nikdy neumdlévá". ' +
+      '„orloges“ mezi hudebními nástroji a obdivuje jejich důmyslné soukolí, které „nikdy neumdlévá“. ' +
       'Nejstarší literární doklad, že mechanické hodiny začínaly v latinské Evropě budit pozornost ' +
       'jako sociální novinka — dvě desetiletí před rozjezdem stavby věžních hodin.',
     bibKey: 'dohrn-vanrossumHistoryHourClocks1996',
@@ -417,7 +417,7 @@ export const milniky: Milnik[] = [
     popis:
       'V anglickém Dunstable vznikly patrně první mechanické věžní hodiny s lihýřem a vahadlem — ' +
       'počátek éry věžního hodinářství. Snahu sestrojit takové „kolo, které by se pohybovalo přesně ' +
-      'podle nebeské sféry", zaznamenal už roku 1271 anglický astronom Robertus Anglicus v komentáři ' +
+      'podle nebeské sféry“, zaznamenal už roku 1271 anglický astronom Robertus Anglicus v komentáři ' +
       'ke Sacroboscovu De sphera.',
     krok: 'vretenovy-krok',
     zdroj: 'Nosonovsky 2024 — Early Renaissance Concepts of Time and the Invention of Mechanical Clocks',
@@ -435,7 +435,7 @@ export const milniky: Milnik[] = [
     titulek: 'Orvieto — nejstarší doložené městské hodiny',
     popis:
       'Riformagioni (zápisy městské rady) z let 1307–1308 ukládají daň na opravu „ariolagium sive ' +
-      'campanile" v radniční věži a roku 1308 najímají správce hodin. Podle Dohrna nejstarší doložená ' +
+      'campanile“ v radniční věži a roku 1308 najímají správce hodin. Podle Dohrna nejstarší doložená ' +
       'městská veřejná hodina v Evropě — předchůdce vlny italských věžních strojů poloviny 14. století.',
     slovnik: 'bici-stroj',
     bibKey: 'dohrn-vanrossumHistoryHourClocks1996',
@@ -452,7 +452,7 @@ export const milniky: Milnik[] = [
     popis:
       'Opat kláštera v St Albans navrhl kolem roku 1330 jeden z nejsložitějších astronomických orlojů ' +
       'středověku — s astrolábovým číselníkem, ukazatelem mořského přílivu, oválnými soukolími pro pohyb Slunce ' +
-      'a Měsíce a vlastním krokem se dvěma „strob" koly a srpovými paletami („semicirculus") namísto obvyklého ' +
+      'a Měsíce a vlastním krokem se dvěma „strob“ koly a srpovými paletami („semicirculus“) namísto obvyklého ' +
       'vřetenového kroku — a popsal jej v traktátu Tractatus Horologii Astronomici. Stroj byl vysoký jako člověk.',
     slovnik: 'orloj',
     bibKey: 'northGodsClockmakerRichard2005',
@@ -469,8 +469,8 @@ export const milniky: Milnik[] = [
     titulek: 'Heinrich Seuse: Horologium Sapientiae',
     popis:
       'Dominikán z Kostnice Heinrich Seuse (Suso) staví celou svou nábožensky-didaktickou knihu ' +
-      'kolem obrazu hodin: text dělí na „24 materiae", v prologu Boží moudrost zaznívá z hodin „okrášlených ' +
-      'překrásnými růžemi a libozvučnými cimbály". První velký kulturně-spirituální text, který přijímá ' +
+      'kolem obrazu hodin: text dělí na „24 materiae“, v prologu Boží moudrost zaznívá z hodin „okrášlených ' +
+      'překrásnými růžemi a libozvučnými cimbály“. První velký kulturně-spirituální text, který přijímá ' +
       'nové dělení dne na 24 rovných hodin jako přirozený rámec života — předzvěst kulturní hegemonie ' +
       'mechanického času.',
     bibKey: 'dohrn-vanrossumHistoryHourClocks1996',
@@ -488,7 +488,7 @@ export const milniky: Milnik[] = [
     popis:
       'Kronikář Galvano Fiamma popsal roku 1336 u kostela San Gottardo v Miláně věžní hodiny, jejichž ' +
       'velké kladivo odbíjelo na zvon 24× podle 24 rovných hodin dne i noci — nejstarší písemná zmínka ' +
-      'o veřejných bicích hodinách. Starší milánský bicí stroj „da maglio" u Sant’Eustorgia (1309) ještě ' +
+      'o veřejných bicích hodinách. Starší milánský bicí stroj „da maglio“ u Sant’Eustorgia (1309) ještě ' +
       'neměl ciferník.',
     slovnik: 'bici-stroj',
     bibKey: 'arnaldiOreItalianeOrigine2006',
@@ -505,7 +505,7 @@ export const milniky: Milnik[] = [
     titulek: 'Přesýpací hodiny v Lorenzettiho fresce',
     popis:
       'Nejstarší středověký doklad přesýpacích hodin: žena s velkou sklenicí písku se objevuje ' +
-      've fresce Ambrogia Lorenzettiho „Allegoria del Buon Governo" (Siena, 1338) jako symbol ' +
+      've fresce Ambrogia Lorenzettiho „Allegoria del Buon Governo“ (Siena, 1338) jako symbol ' +
       'Umírněnosti. Druhý raný doklad přidává Tomaso da Modena, jehož freska kardinála Williama ' +
       'z Anglie v dominikánské kapitulní síni v Trevisu (1352) ukazuje přesýpací hodiny na polici ' +
       'u stolu — znamení, že už byly v polovině 14. století běžnou pomůckou souběžně s mechanickými hodinami.',
@@ -541,7 +541,7 @@ export const milniky: Milnik[] = [
     popis:
       'Padovský lékař a astronom Jacopo de\' Dondi (1290–1359) sestrojil věžní orloj instalovaný ' +
       'roku 1344 v Torre dei Signori paláce Palazzo del Capitanio v Padově; podle něj získala ' +
-      'rodina přídomek „dall\'Orologio". Jeho syn Giovanni se v roce 1349 stal dvorním lékařem ' +
+      'rodina přídomek „dall\'Orologio“. Jeho syn Giovanni se v roce 1349 stal dvorním lékařem ' +
       'Karla IV. v Praze a o dvacet let později dokončil slavné padovské astrarium.',
     slovnik: 'orloj',
     bibKey: 'nosonovskyEarlyRenaissanceConcepts2024',
@@ -558,7 +558,7 @@ export const milniky: Milnik[] = [
     titulek: 'Londýn, St Paul\'s — Walter the Orgoner',
     popis:
       'V londýnské katedrále sv. Pavla postavil hodinář a varhanář Walter the Orgoner velký věžní ' +
-      'stroj s ciferníkem, andělem a klaněním Tří králů. Typický „varhanářský" most ke stavbě hodin: ' +
+      'stroj s ciferníkem, andělem a klaněním Tří králů. Typický „varhanářský“ most ke stavbě hodin: ' +
       'mechanika tažených zvonových sad a bicích strojů u varhan dala technickou základnu pro nové ' +
       'monumentální orloje.',
     bibKey: 'dohrn-vanrossumHistoryHourClocks1996',
@@ -577,7 +577,7 @@ export const milniky: Milnik[] = [
       'V pražské císařské kanceláři vydal Karel IV. dne 21. prosince 1349 listinu, jíž padovského ' +
       'lékaře Giovanniho Dondiho — pozdějšího autora slavného padovského astraria (1364) — přijímá ' +
       'za svého „medicum et familiarem nostrum domesticum et propinquum, cum tribus equis et duobus ' +
-      'familiaribus" (dvorního lékaře a familiáře se třemi koňmi a dvěma služebníky), s osvobozením ' +
+      'familiaribus“ (dvorního lékaře a familiáře se třemi koňmi a dvěma služebníky), s osvobozením ' +
       'od mýta v celé říši. Giovanni byl synem padovského lékaře Jacopa Dondi, autora padovského ' +
       'radničního orloje 1344. Pražský dvůr měl tak od konce 40. let 14. století přímou vazbu na ' +
       'padovskou hodinářskou školu — to vysvětluje, proč Arnoštova mansionářská statuta o pět let ' +
@@ -635,7 +635,7 @@ export const milniky: Milnik[] = [
       'Arcibiskup Arnošt z Pardubic vydal 22. prosince 1354 pro kapitulu mansionářů u sv. Víta Statuta ' +
       'Dominorum Pragensium Mansionarium, jejichž jeden článek je první pražskou zmínkou o mechanických ' +
       'hodinách: „Etsi aliquis ex Mansionariis ultra secundum pulsum horologii steterit foris domum, ' +
-      'ad ipsam eadem nocte non intromittatur, vel intromissus per Precentorem condigne puniatur." ' +
+      'ad ipsam eadem nocte non intromittatur, vel intromissus per Precentorem condigne puniatur.“ ' +
       '(Kdo z mansionářů by zůstal venku déle než do druhého zvonění hodin, té noci do domu nesmí, ' +
       'anebo je-li vpuštěn, ať je precentorem náležitě potrestán.) Pražské hodiny tak byly v provozu ' +
       'už generaci před staroměstským orlojem.',
@@ -655,8 +655,8 @@ export const milniky: Milnik[] = [
     popis:
       'Roku 1355 získali měšťané Aire-sur-la-Lys povolení k instalaci pracovního zvonu (Werkglocke), ' +
       'který by ohlašoval začátek a konec práce textilních dělníků odděleně od kanonických hodin církve. ' +
-      'U Jacquese Le Goffa proslulý doklad „měšťanského času" — měřeného a sekulárního, oddělujícího se ' +
-      'od „církevního času".',
+      'U Jacquese Le Goffa proslulý doklad „měšťanského času“ — měřeného a sekulárního, oddělujícího se ' +
+      'od „církevního času“.',
     slovnik: 'odbijeni',
     bibKey: 'dohrn-vanrossumHistoryHourClocks1996',
     zdroj: 'Dohrn-van Rossum 1996 — History of the Hour',
@@ -673,11 +673,11 @@ export const milniky: Milnik[] = [
       'Statuta post visitationem Arnesti cum reformatione ecclesiae Pragensis (1358/1359) jsou výsledkem ' +
       'kanonické vizitace arcibiskupa Arnošta z Pardubic. Jeden článek vytýká tumbariovi sv. Vojtěcha ' +
       '(kanovníkovi katedrální kapituly) zanedbávání svátostí — *„specialiter dicitur, quod uxor quondam ' +
-      'magistri horologii per negligentiam vestram decesisset sine sacra unctione."* (Říká se zejména, ' +
+      'magistri horologii per negligentiam vestram decesisset sine sacra unctione.“* (Říká se zejména, ' +
       'že manželka mistra hodin zemřela jeho nedbalostí bez posledního pomazání.) Hodinář bydlel patrně ' +
-      'na Pražském hradě nebo poblíž — šlo tedy o hradního hodináře. Slůvko „quondam" je dvojznačné: ' +
-      'může znamenat „někdejší [zesnulá] manželka [žijícího] mistra Martina" (Rosického výklad), nebo ' +
-      '„manželka [zemřelého] dřívějšího mistra" — pak by před Martinem (doložen 1361) působil v Praze ' +
+      'na Pražském hradě nebo poblíž — šlo tedy o hradního hodináře. Slůvko „quondam“ je dvojznačné: ' +
+      'může znamenat „někdejší [zesnulá] manželka [žijícího] mistra Martina“ (Rosického výklad), nebo ' +
+      '„manželka [zemřelého] dřívějšího mistra“ — pak by před Martinem (doložen 1361) působil v Praze ' +
       'ještě starší, nám neznámý hodinář, snad už kolem roku 1350.',
     slovnik: 'orlojnik',
     bibKey: 'rosickyStaromestskyOrlojPraze1923',
@@ -690,12 +690,12 @@ export const milniky: Milnik[] = [
     epocha: 'stredovek',
     oblast: 'ceske-zeme',
     kategorie: 'monument',
-    titulek: 'Klenba chóru sv. Víta dokončena „ve 12. hodině orloje"',
+    titulek: 'Klenba chóru sv. Víta dokončena „ve 12. hodině orloje“',
     popis:
       'Kronika tzv. Beneše Minority (dnes řazená k Benešovi Krabicovi z Weitmile, resp. jejímu ' +
       'pokračování) zaznamenává k roku 1385 dokončení klenby chóru katedrály sv. Víta a datuje ' +
       'je podle orloje: „Anno MCCCLXXXV in die sancte Margarethe XII hora horologii completa est ' +
-      'testudo chori ecclesie Pragensis infra solempnia missarum." (Léta 1385, o svátku / v předvečer ' +
+      'testudo chori ecclesie Pragensis infra solempnia missarum.“ (Léta 1385, o svátku / v předvečer ' +
       'sv. Markéty, ve dvanácté hodině orloje byla za slavných mší dokončena klenba chóru kostela ' +
       'pražského.) Je to další z řady raných dokladů orloje na Pražském hradě — po mansionářských ' +
       'statutech (1354) a hradním hodináři doloženém ve vizitačních statutech (1358/59). Téhož roku ' +
@@ -717,7 +717,7 @@ export const milniky: Milnik[] = [
     popis:
       '**Jan Mráz** — kněz, vikář kanovníka Václava z Radče a oltářník u oltáře sv. Kříže v katedrále — pobíral ' +
       'podle účtů svatovítské kapituly k rokům **1403 a 1411** plat orlojníka *„de registro orlogii pro salario ' +
-      'suo"* a je výslovně uveden jako *orlogista*. Patří tak k mála jmenovitě doloženým raným správcům orloje ' +
+      'suo“* a je výslovně uveden jako *orlogista*. Patří tak k mála jmenovitě doloženým raným správcům orloje ' +
       'na Pražském hradě, generaci po císařském orlojníkovi Martinovi (1361). Archivní záznam objevila teprve ' +
       'M. Maříková (2007). Pozor na záměnu: nejde o stejnojmenného olomouckého biskupa ani o Jana orlojníka ' +
       'z domu U Sedmi švábů v Platnéřské (ten měl dceru, kdežto Mráz jako duchovní potomky mít nemohl). Že by ' +
@@ -752,11 +752,11 @@ export const milniky: Milnik[] = [
     titulek: 'Horologium commune u Dondiho — nejstarší popis vřetenového stroje',
     popis:
       'V první části Dondiho traktátu Tractatus astrarii má druhá kapitola „De inpositione communis horrologii ' +
-      'in casamento inferiori" stylem i obsahem zvláštní postavení: Dondi tu na fol. 3a–3d odbočuje od popisu ' +
-      'astronomického stroje a stručně popisuje pohon — „commune horrologium" o devíti kolech s vřetenovým ' +
-      'krokem („frenum cum corona"), který do dolní kostry vsadil. Sám přitom přiznává, že popisuje jen letmo, ' +
-      '„quoniam compositio ejus multiformis et comunis est" — protože konstrukce je rozmanitá a všeobecně ' +
-      'známá — a několikrát odkáže „eo penitus modo quo facere solent communia horrologia componentes". ' +
+      'in casamento inferiori“ stylem i obsahem zvláštní postavení: Dondi tu na fol. 3a–3d odbočuje od popisu ' +
+      'astronomického stroje a stručně popisuje pohon — „commune horrologium“ o devíti kolech s vřetenovým ' +
+      'krokem („frenum cum corona“), který do dolní kostry vsadil. Sám přitom přiznává, že popisuje jen letmo, ' +
+      '„quoniam compositio ejus multiformis et comunis est“ — protože konstrukce je rozmanitá a všeobecně ' +
+      'známá — a několikrát odkáže „eo penitus modo quo facere solent communia horrologia componentes“. ' +
       'Pasáž je nejstarším dochovaným popisem konstrukce běžných mechanických hodin své doby a vůbec ' +
       'první svědectví o vřetenovém kroku v textu, který se nevěnuje jen samotnému hodinovému řemeslu. ' +
       'Je v původní redakci Dondiho autografu Padua D 39 (verze A, Biblioteca Capitolare Vescovile), ' +
@@ -777,10 +777,10 @@ export const milniky: Milnik[] = [
     titulek: 'Henri de Vick — orloj královského paláce v Paříži',
     popis:
       'Karel V. Francouzský pověřil hodináře Henriho de Vicka, aby roku 1370 vystavěl pro pařížský ' +
-      'královský palác věžní hodiny s lihýřovým krokem („Horloge du Palais") — součást širokého ' +
+      'královský palác věžní hodiny s lihýřovým krokem („Horloge du Palais“) — součást širokého ' +
       'panovnického programu, do kterého patří i hodiny ve Vincennes (1359), Sens (1375), Avignon ' +
       '(1374–75), Beauté-sur-Marne (1377) či Montargis (1380). Pravidelný úder Vickových hodin ' +
-      'inspiroval kolem roku 1380 Froissartovu alegorii „Orloge amoureus".',
+      'inspiroval kolem roku 1380 Froissartovu alegorii „Orloge amoureus“.',
     krok: 'vretenovy-krok',
     bibKey: 'nosonovskyEarlyRenaissanceConcepts2024',
     zdroj: 'Nosonovsky 2024 — Early Renaissance Concepts of Time and the Invention of Mechanical Clocks',
@@ -793,7 +793,7 @@ export const milniky: Milnik[] = [
     oblast: 'svet',
     kategorie: 'system',
     ikona: 'envelope-open-text',
-    titulek: 'Bernabò Visconti — první hodinové „hour passes"',
+    titulek: 'Bernabò Visconti — první hodinové „hour passes“',
     popis:
       'Milánský signor Bernabò Visconti začíná na svou korespondenci zapisovat hodinu odeslání ' +
       'podle nového veřejného úderu. Po něm následuje Ottobono Terzi v Reggio nell\'Emilia (1408) ' +
@@ -859,12 +859,12 @@ export const milniky: Milnik[] = [
     oblast: 'svet',
     kategorie: 'system',
     ikona: 'feather',
-    titulek: 'Tortelli: hodiny jako „nový vynález"',
+    titulek: 'Tortelli: hodiny jako „nový vynález“',
     popis:
       'Italský humanista Giovanni Tortelli ve svém výčtu novodobých vynálezů uvádí, že úderové ' +
-      'hodiny jsou skutečnou „nova invento": „nejen ukazují a značí hodinu pro náš zrak, ale také ' +
-      'jejich zvon oznamuje hodinu uším těch, kteří jsou daleko nebo zůstali doma." Slovo „je to ' +
-      'nový vynález" — sto padesát let po pařížské diskusi z roku 1271 — dobře zachycuje, jak ' +
+      'hodiny jsou skutečnou „nova invento“: „nejen ukazují a značí hodinu pro náš zrak, ale také ' +
+      'jejich zvon oznamuje hodinu uším těch, kteří jsou daleko nebo zůstali doma.“ Slovo „je to ' +
+      'nový vynález“ — sto padesát let po pařížské diskusi z roku 1271 — dobře zachycuje, jak ' +
       'pozdně mechanické hodiny dospěly k veřejné kulturní samozřejmosti.',
     bibKey: 'dohrn-vanrossumHistoryHourClocks1996',
     zdroj: 'Dohrn-van Rossum 1996 — History of the Hour, kap. 4',
@@ -883,7 +883,7 @@ export const milniky: Milnik[] = [
       'K roku 1368 je v Opavě doložen městský orloj a hodinář povolaný k jeho stavbě (respektive ' +
       'správě) z Vratislavi — nejstarší dosud doložená zmínka o věžním orloji v zemích Koruny české. ' +
       'Záznam je nepřímým, ale silným důkazem, že Vratislav (Wrocław) měla v 60. letech 14. století ' +
-      'už ustálenou hodinářskou dílnu schopnou „exportu" mistrů do okolí. Opava tehdy patřila k ' +
+      'už ustálenou hodinářskou dílnu schopnou „exportu“ mistrů do okolí. Opava tehdy patřila k ' +
       'Opavskému knížectví v rámci Slezska — politicky součásti Zemí koruny české od roku 1335 ' +
       '(Trenčínská a Vyšehradská smlouva, kterou se Kazimír III. Veliký Polský vzdal nároků na ' +
       'Slezsko); slezské země zůstaly českou korunní zemí až do roku 1742, kdy byly z větší části ' +
@@ -921,7 +921,7 @@ export const milniky: Milnik[] = [
     kategorie: 'monument',
     titulek: 'Nejstarší zmínka o orloji ve Zhořelci',
     popis:
-      'Zhořelecké radní účty z července 1377 zmiňují „domus Orleyste" — jedna z nejstarších ' +
+      'Zhořelecké radní účty z července 1377 zmiňují „domus Orleyste“ — jedna z nejstarších ' +
       'dochovaných zmínek o věžních hodinách v zemích Koruny české. Roku 1381 následuje zápis o jejich opravě. ' +
       'Zhořelec patřil k Horní Lužici, která byla součástí Zemí koruny české od roku 1319/1329 ' +
       '(Jan Lucemburský) až do bitvy na Bílé hoře, respektive Pražského míru roku 1635, kdy byla ' +
@@ -941,9 +941,9 @@ export const milniky: Milnik[] = [
     titulek: 'Zhořelecký Seigermeister — opravář městských hodin',
     popis:
       'Zhořelecké radní účty z 1. července 1380 zachycují konkrétní výplatu „magistro horologii 1 sch. ' +
-      'et 2 gr. pro reformacione horologii" — mistru hodinářskému jeden kopu a 2 groše za opravu ' +
+      'et 2 gr. pro reformacione horologii“ — mistru hodinářskému jeden kopu a 2 groše za opravu ' +
       'hodin. Tytéž účty z let 1380–1410 dokumentují další zhořelecké hodináře (Seigermeistere), ' +
-      'mj. **Nyclase Winthera** zvaného „aldyn seigermeister" (= starý hodinář), **Štěpána** a ' +
+      'mj. **Nyclase Winthera** zvaného „aldyn seigermeister“ (= starý hodinář), **Štěpána** a ' +
       '**Petra**. Jedná se o nejstarší souvisle dokumentované jmenovitě hodinářské řemeslo v zemích ' +
       'Koruny české. Zhořelec patřil k Horní Lužici, součásti Koruny od r. 1319/1329 do Pražského ' +
       'míru 1635.',
@@ -961,11 +961,11 @@ export const milniky: Milnik[] = [
     kategorie: 'osobnost',
     titulek: 'Pražský hodinář Martin',
     popis:
-      'Nejstarší jmenovitě doložený pražský hodinář — Martin „horologista, orlogiator, magister orlogii", ' +
-      'titulovaný také jako „Orologiator imperatoris" (= dvorní hodinář Karla IV.). Roku 1361 koupil dům ' +
+      'Nejstarší jmenovitě doložený pražský hodinář — Martin „horologista, orlogiator, magister orlogii“, ' +
+      'titulovaný také jako „Orologiator imperatoris“ (= dvorní hodinář Karla IV.). Roku 1361 koupil dům ' +
       'č. 39/I a další dům v Plathnergasse od malíře Jaxy. 1362 prodal dům ve Valentinerově ulici zámečníkovi ' +
       'Tomášovi, který také vyráběl hodiny. Roku 1379 ho zachycuje soudní akt pražské konsistoře ve sporu ' +
-      's kanovníkem Janem Tostem. Zemřel před rokem 1403, kdy se jeho dům uvádí jako „olim Martini Horologistae".',
+      's kanovníkem Janem Tostem. Zemřel před rokem 1403, kdy se jeho dům uvádí jako „olim Martini Horologistae“.',
     zdroj: 'Tomek — Základy starého místopisu Pražského, Rejstřík osobních jmen, s. 92; Tadra 1896 — Soudní akta konsistoře pražské III, s. 343; Fischer 1966 — Die Uhrmacher in Böhmen und Mähren',
     bibKey: 'tadraSoudniAktaKonsistore',
     zoteroKey: 'CGCLGE2L',
@@ -992,9 +992,9 @@ export const milniky: Milnik[] = [
     epocha: 'stredovek',
     oblast: 'ceske-zeme',
     kategorie: 'osobnost',
-    titulek: 'Olomoucký „rector orologii" Mikuláš',
+    titulek: 'Olomoucký „rector orologii“ Mikuláš',
     popis:
-      'K roku 1392 se v Olomouci uvádí „rector orologii Mikuláš" — raný správce městských hodin na Moravě.',
+      'K roku 1392 se v Olomouci uvádí „rector orologii Mikuláš“ — raný správce městských hodin na Moravě.',
     slovnik: 'orlojnik',
     zdroj: 'Drábek 1957 — Olomoucký orloj',
     bibKey: 'drabekOlomouckyOrloj1957',
@@ -1061,7 +1061,7 @@ export const milniky: Milnik[] = [
     titulek: 'První kremelské věžní hodiny v Moskvě',
     popis:
       'Mnich Lazar postavil pro velkoknížete Vasilije I. Dmitrijeviče v moskevském Kremlu věžní ' +
-      'stroj, který „kladivem odbíjí hodiny dne i noci". Symbolický dotek vlny pořizování městských ' +
+      'stroj, který „kladivem odbíjí hodiny dne i noci“. Symbolický dotek vlny pořizování městských ' +
       'hodin východního okraje latinské Evropy — současně s Santiagem de Compostela (1395) ' +
       'a janovskou kolonií v Caffě na Krymu (1375).',
     bibKey: 'dohrn-vanrossumHistoryHourClocks1996',
@@ -1076,7 +1076,7 @@ export const milniky: Milnik[] = [
     kategorie: 'osobnost',
     titulek: 'Albertus horologista, corrector Staroměstského orloje',
     popis:
-      'Pražský měšťan Albertus horologista („corrector orlogii", „orlojnik") doložený mezi roky ' +
+      'Pražský měšťan Albertus horologista („corrector orlogii“, „orlojnik“) doložený mezi roky ' +
       '1400 a 1420 jako správce hodin (corrector horologii) na věži staroměstské radnice. Patřil ' +
       'k nejmajetnějším pražským měšťanům — vlastnil současně až čtyři domy a držel hypotekární ' +
       'pohledávky na řadě dalších, k jeho domu patřily i lázně. Po smrti hodináře Jana se stal ' +
@@ -1084,7 +1084,7 @@ export const milniky: Milnik[] = [
       'orloje připravil půdu nástupci Mikuláši z Kadaně (dvorní hodinář Václava IV., konstruktér ' +
       'Staroměstského orloje 1410).',
     slovnik: 'orlojnik',
-    zdroj: 'Tomek — Základy starého místopisu Pražského, Rejstřík osobních jmen, s. 2 („Albertus horologista, corrector orlogii, orlojnik: 1400–1420"); Pátková 2008 — Berní knihy Starého Města Pražského 1427–1434, s. 283 („Albertus horologista, balneum eius")',
+    zdroj: 'Tomek — Základy starého místopisu Pražského, Rejstřík osobních jmen, s. 2 („Albertus horologista, corrector orlogii, orlojnik: 1400–1420“); Pátková 2008 — Berní knihy Starého Města Pražského 1427–1434, s. 283 („Albertus horologista, balneum eius“)',
     bibKey: 'tadraSoudniAktaKonsistore',
     zoteroKey: 'CGCLGE2L',
   },
@@ -1106,13 +1106,13 @@ export const milniky: Milnik[] = [
       '1988); listina z 1410 jeho účast však přímo nedokládá a jméno spolupracujícího astronoma ' +
       'v ní není uvedeno. Originál listiny se nedochoval; zachoval se opis pořízený radničním ' +
       'písařem roku 1628 v rámci konvolutu „Zpráva o Staroměstském orloji a další písemnosti ' +
-      'spojené s orlojem" (1587–1642), uloženého dnes v Archivu hlavního města Prahy ve Sbírce ' +
+      'spojené s orlojem“ (1587–1642), uloženého dnes v Archivu hlavního města Prahy ve Sbírce ' +
       'úředních knih a rukopisů pod signaturou 7916. Opis objevil a edičně zpracoval Stanislav ' +
       'Macháček (1962). Jedná se o nejstarší astronomický orloj na světě, který je dodnes v chodu.',
     clanek: 'muzeum-kadan-orloj',
     slovnik: 'orloj',
     externalUrl: 'https://orloj.eu',
-    zdroj: 'Macháček, Stanislav: „Nález nové zprávy o vzniku orloje na Starém Městě v Praze", Časopis Společnosti přátel starožitností 70 (1962), s. 159–161; týž: „Nález zprávy o vytvoření orloje Starého Města r. 1410", Zprávy Komise pro dějiny přírodních, lékařských a technických věd ČSAV 1962, č. 10. Primární pramen: opis z roku 1628 v Archivu hlavního města Prahy, Sbírka úředních knih a rukopisů, sign. 7916 (Zpráva o Staroměstském orloji a další písemnosti, 1587–1642). K atribuci Jana Šindela srov. Horský, Zdeněk: Pražský orloj. Praha: Panorama, 1988 (Edice Pragensia).',
+    zdroj: 'Macháček, Stanislav: „Nález nové zprávy o vzniku orloje na Starém Městě v Praze“, Časopis Společnosti přátel starožitností 70 (1962), s. 159–161; týž: „Nález zprávy o vytvoření orloje Starého Města r. 1410“, Zprávy Komise pro dějiny přírodních, lékařských a technických věd ČSAV 1962, č. 10. Primární pramen: opis z roku 1628 v Archivu hlavního města Prahy, Sbírka úředních knih a rukopisů, sign. 7916 (Zpráva o Staroměstském orloji a další písemnosti, 1587–1642). K atribuci Jana Šindela srov. Horský, Zdeněk: Pražský orloj. Praha: Panorama, 1988 (Edice Pragensia).',
     bibKey: 'machacekNalezNoveZpravy1962',
     zoteroKey: 'T6CF9YYH',
   },
@@ -1141,10 +1141,10 @@ export const milniky: Milnik[] = [
     popis:
       'Roku 1415 přebírá pražský hodinář Albert (corrector Staroměstského orloje) — staroměstská ' +
       'kniha trhových (stm. 86) zachycuje, jak „Martinus de Vnyhowa filiaster olim Alberti ' +
-      'horlogistze publicat" (Martin z Uničova/Mährisch Neustadt, Albertův nevlastní syn či zeť, ' +
+      'horlogistze publicat“ (Martin z Uničova/Mährisch Neustadt, Albertův nevlastní syn či zeť, ' +
       'veřejně přebírá jeho dům). Albertova dílna včetně přilehlých lázní (stuba balnealis, doloženo ' +
       'k 1417) tak přechází na moravsko-pražskou rodinu. K roku 1424 (stm. 231) je Martin uveden ' +
-      'jako „Martini horologista" — pokračovatel řemesla. Doklad mezigeneračního přenosu pražského ' +
+      'jako „Martini horologista“ — pokračovatel řemesla. Doklad mezigeneračního přenosu pražského ' +
       'hodinářství i propojení mezi Prahou a moravským Uničovem.',
     slovnik: 'orlojnik',
     zdroj: 'Tomek — Základy starého místopisu Pražského I, Staré Město Pražské, s. 46 (stm. 74, 86; 1415); s. 58 (stm. 87 + 158, 1417); s. 46 (stm. 231, 1424)',
@@ -1165,7 +1165,7 @@ export const milniky: Milnik[] = [
       'činných v období mezi vznikem Staroměstského orloje (1410) a jeho generální opravou mistra ' +
       'Hanuše z Růže (kolem 1490).',
     slovnik: 'orlojnik',
-    zdroj: 'Tomek — Základy starého místopisu Pražského, Rejstřík osobních jmen, s. 162 („Wenceslaus horologista 1433 št. 166 č. 654c, 1436 st. 167")',
+    zdroj: 'Tomek — Základy starého místopisu Pražského, Rejstřík osobních jmen, s. 162 („Wenceslaus horologista 1433 št. 166 č. 654c, 1436 st. 167“)',
     bibKey: 'tadraSoudniAktaKonsistore',
     zoteroKey: 'CGCLGE2L',
   },
@@ -1180,8 +1180,8 @@ export const milniky: Milnik[] = [
     popis:
       'Mistr hodinář **Jeroným** (Jeronimus) horologista získává staroměstské měšťanství kolem ' +
       'poloviny 15. století. Jeho přijetí zaznamenává městská kniha staroměstské Prahy do dne *„feria V ' +
-      'post Nativitatis Mariae"* (čtvrtek po Narození Panny Marie), za purkmistrování Jana Pražáka ' +
-      '(„Johanne Prazak mag. civ."). Jeden z řady pražských hodinářů 15. století zapsaných v ' +
+      'post Nativitatis Mariae“* (čtvrtek po Narození Panny Marie), za purkmistrování Jana Pražáka ' +
+      '(„Johanne Prazak mag. civ.“). Jeden z řady pražských hodinářů 15. století zapsaných v ' +
       'měšťanských matrikách (společně s Vítem pekařem, Jakubem pekařem a dalšími).',
     slovnik: 'orlojnik',
     zdroj: 'Teige — Seznamy měšťanů Pražských I,3, Staré Město 1438–1490, s. 133',
@@ -1235,8 +1235,8 @@ export const milniky: Milnik[] = [
     popis:
       'Norimberský zámečník Peter Henlein (~1485–1542), doložený 1509 v cechu zámečníků, patřil ' +
       'k prvním výrobcům malých pérových hodin přenosných na osobě. Mýtus o Henleinovi jako vynálezci ' +
-      '„Norimberského vejce" je filologické nedorozumění z Fischartova překladu Rabelaise (1571); ' +
-      'pružinový pohon s usňovkou byl totiž zdokonalen už kolem roku 1430 („Burgundské hodiny" ' +
+      '„Norimberského vejce“ je filologické nedorozumění z Fischartova překladu Rabelaise (1571); ' +
+      'pružinový pohon s usňovkou byl totiž zdokonalen už kolem roku 1430 („Burgundské hodiny“ ' +
       'v Germánském národním muzeu).',
     zdroj: 'Dietzschold 1905 — Die Hemmungen der Uhren',
     bibKey: 'dietzscholdHemmungenUhrenIhre1905',
@@ -1299,7 +1299,7 @@ export const milniky: Milnik[] = [
     titulek: 'Jan Táborský: Zpráva o pražském orloji',
     popis:
       'Pražský orlojník Jan Táborský z Klokotské Hory sepsal roku 1570 obšírnou „Zprávu o orloji ' +
-      'pražském" — nejstarší český detailní popis stroje staroměstského orloje a klíčový pramen ' +
+      'pražském“ — nejstarší český detailní popis stroje staroměstského orloje a klíčový pramen ' +
       'jeho dějin. V edici Josefa Teigeho vyšla teprve roku 1901.',
     slovnik: 'orlojnik',
     externalUrl: 'https://orloj.eu',
@@ -1335,7 +1335,7 @@ export const milniky: Milnik[] = [
     titulek: 'Litoměřický orloj — třígenerační dílo Frejlichů',
     popis:
       'Ve středu po sv. Lucii 1575 město Litoměřice uzavřelo s Pavlem Frejlichem smlouvu na orloj ' +
-      '„jako v Praze na Starým Městě a ještě mnohem nad pražský způsobnější", za 400 kop míšenských. ' +
+      '„jako v Praze na Starým Městě a ještě mnohem nad pražský způsobnější“, za 400 kop míšenských. ' +
       'Pavel stroj v roce 1578 dodal, ale do věže se ho už nepodařilo instalovat. Starší syn Vavřinec ' +
       '— hodinář a zvonař — přijel zakázku zkontrolovat, ale k dokončení nedošlo: záhy sám zemřel. ' +
       'Roku 1598 se proto s doporučením Matouše Ornyse z Lindperka úkolu chopil mladší bratr Adam ' +
@@ -1359,17 +1359,17 @@ export const milniky: Milnik[] = [
     popis:
       'Ústecká renesanční radnice prošla v poslední třetině 16. století dlouhou stavební úpravou ' +
       '— doložen řezaný strop zasedacího sálu (1574), zvon Brikcího z Cymberka (1579), malba ' +
-      '„grüne Stube" (1589) a dokončení („Verfertigung") roku 1591 (Sonnewend). Do tohoto ' +
+      '„grüne Stube“ (1589) a dokončení („Verfertigung“) roku 1591 (Sonnewend). Do tohoto ' +
       'reprezentativního programu typologicky patří i osazení velkého radničního orloje. ' +
       'Latinská topografie ústeckého radního a poeta laureata Johanna Augustina Tichtenbauma ' +
       '(1614) popisuje stroj jako plnohodnotný astronomický orloj: bil každou čtvrti hodiny, pod ' +
       'ciferníkem hýbal figurální automat rukama i ústy a stroj ukazoval pohyb planet a Měsíce. ' +
-      'Tichtenbaum zároveň rozlišuje ústecké hodiny na „české" (radniční, počítané podle ' +
-      'staroměstské 24hodinové tradice) a „německé" (na domě bratrstva Božího Těla z roku 1613, ' +
+      'Tichtenbaum zároveň rozlišuje ústecké hodiny na „české“ (radniční, počítané podle ' +
+      'staroměstské 24hodinové tradice) a „německé“ (na domě bratrstva Božího Těla z roku 1613, ' +
       '12hodinové) — radniční orloj tak typologicky patří k české škole, příbuzné Staroměstskému ' +
       'pražskému orloji. Pozdější topografie Sonnewenda (1855) zaznamenala na fasádě radnice ' +
-      'letopočet 1591 se zkratkou G. W. (patrně pobožná invokace „Gott walte" — „Bůh opatruj") ' +
-      'a letopočet 1774 s J. J. N. Anno („In Iesu Nomine, Anno…" — „Ve jménu Ježíšově, léta páně"), ' +
+      'letopočet 1591 se zkratkou G. W. (patrně pobožná invokace „Gott walte“ — „Bůh opatruj“) ' +
+      'a letopočet 1774 s J. J. N. Anno („In Iesu Nomine, Anno…“ — „Ve jménu Ježíšově, léta páně“), ' +
       'spojované s hlavní opravou budovy. Jméno autora orloje, jeho dílny ani přesný rok vyhotovení ' +
       'se nedochovaly. V roce 1846 byla celá renesanční radnice stržena a orloj s ní zanikl.',
     clanek: 'ustecky-orloj-1591',
@@ -1449,7 +1449,7 @@ export const milniky: Milnik[] = [
     titulek: 'Barokní obnova staroměstského orloje',
     popis:
       'Roku 1629 dala městská rada orloj po letech nečinnosti opravit; nápis „Senatus Populusque ' +
-      'Pragensis horologium hoc renovatum" zdobil průčelí až do roku 1787.',
+      'Pragensis horologium hoc renovatum“ zdobil průčelí až do roku 1787.',
     externalUrl: 'https://orloj.eu',
     zdroj: 'Rosický 1923 — Staroměstský Orloj v Praze',
     bibKey: 'rosickyStaromestskyOrlojPraze1923',
@@ -1533,14 +1533,14 @@ export const milniky: Milnik[] = [
     titulek: 'Balbínova kapitola o orloji — první tištěná práce o pražském orloji',
     popis:
       'V Liber III. Decadis I. Miscellaneorum historicorum Regni Bohemiae (Praha 1681) jezuita Bohuslav ' +
-      'Balbín otiskl v kapitole „Admirandum, et rarum opus, Horologium" první samostatnou tištěnou ' +
+      'Balbín otiskl v kapitole „Admirandum, et rarum opus, Horologium“ první samostatnou tištěnou ' +
       'studii o staroměstském orloji. Text je de facto zkráceným latinským přepisem Táborského ' +
-      '„Zprávy o orloji pražském" (1570), doplněným o technický popis stroje od Balbínova ' +
+      '„Zprávy o orloji pražském“ (1570), doplněným o technický popis stroje od Balbínova ' +
       'řádového spolubratra Benjamina Šlajera (Schleyer, †1684), matematika klementinské koleje. ' +
       'Tištěnou formou tak orloj poprvé vstoupil do evropské učené literatury.',
     clanek: 'balbin-1681-admirandum-horologium',
     externalUrl: 'https://orloj.eu',
-    zdroj: 'Balbín, Bohuslav: Liber III. Decadis I. Miscellaneorum historicorum Regni Bohemiae, cap. „Admirandum, et rarum opus, Horologium". Praha: Georgius Czernoch, 1681.',
+    zdroj: 'Balbín, Bohuslav: Liber III. Decadis I. Miscellaneorum historicorum Regni Bohemiae, cap. „Admirandum, et rarum opus, Horologium“. Praha: Georgius Czernoch, 1681.',
     bibKey: 'balbinAdmirandumRarumOpus1681',
   },
   {
@@ -1570,13 +1570,13 @@ export const milniky: Milnik[] = [
     popis:
       'Andrea Gabriel Teicher, rodák z Oseka, vydal roku 1735 v Praze (Königs-Hof, tiskárna Mathia ' +
       'Adam Höger) v němčině popis staroměstského orloje spojený s praktickým návodem pro orlojníka ' +
-      '(„Unterricht für denjenigen, der die Uhr richtet"). Postupně vykládá pohyblivý český kruh, ' +
+      '(„Unterricht für denjenigen, der die Uhr richtet“). Postupně vykládá pohyblivý český kruh, ' +
       'dvojí německý kruh, sluneční dráhu se třemi kruhy (Cancri, Aequator, Capricorni), zemský ' +
       'glóbus uprostřed s nápisem Praga, světlou a tmavou polovinu číselníku (s Crepusculum a ' +
-      'Aurora), sluneční i měsíční ručku, planetární („židovské") hodiny, planetární tabuli na zdi ' +
+      'Aurora), sluneční i měsíční ručku, planetární („židovské“) hodiny, planetární tabuli na zdi ' +
       'a kalendářovou desku pod orlojem. Knihu doprovází skládaná mědirytinová tabule s Figurou I ' +
       '(astronomický číselník) a Figurou II (zvěrokruh s ručkami), kterou ryl pražský rytec Hiller ' +
-      '(„Hiller Sculp. Pragae"); planetní tabuli má v textu jako dřevořez.',
+      '(„Hiller Sculp. Pragae“); planetní tabuli má v textu jako dřevořez.',
     clanek: 'teicher-1735-popis-orloje',
     externalUrl: 'https://orloj.eu',
     zdroj: 'Teicher 1735 — Beschreibung des Kunst-reichen Uhr-Wercks',
@@ -1865,7 +1865,7 @@ export const milniky: Milnik[] = [
     popis:
       'Pražský hodinář Václav Krečmer (1844–1918) se prvně objevuje při obnově staroměstského orloje ' +
       '1865–66, kdy pracoval v Daňkově karlínské strojírně pod vedením Jana Holuba. Po studiích ve ' +
-      'Švýcarsku a ve Francii si roku 1869 založil vlastní dílnu, programovou statí „O hodinářství" 1878 ' +
+      'Švýcarsku a ve Francii si roku 1869 založil vlastní dílnu, programovou statí „O hodinářství“ 1878 ' +
       'vstoupil do oborové diskuze, roku 1891 dodal pro Jubilejní výstavu samočinný hybostroj petřínské ' +
       'panoramy (cena 1892) a roku 1910 soutěžil s Hainzem o pražské elektrické hodiny.',
     hodinar: 'vaclav-krecmer',
@@ -1898,7 +1898,7 @@ export const milniky: Milnik[] = [
     titulek: 'Sušického učebnice hodinářství',
     popis:
       'Roku 1900 vyšla Sušického příručka „Hodinářství. Pro praktickou potřebu hodinářů a škol ' +
-      'odborných" — odborná literatura pro vznikající hodinářské školství.',
+      'odborných“ — odborná literatura pro vznikající hodinářské školství.',
     slovnik: 'krok',
     zdroj: 'Sušický 1900 — Hodinářství',
     bibKey: 'susickyHodinarstviProPraktickou1900',

@@ -5,7 +5,7 @@ kategorie: mechanika
 prekladyDe:
   - term: Virgelgang
     genus: m
-    zdroj: 'DE — Berner FHS ID 1248 („virgule escapement", 1750)'
+    zdroj: 'DE — Berner FHS ID 1248 („virgule escapement“, 1750)'
   - term: Virgelhemmung
     genus: f
     zdroj: "DE varianta"
@@ -13,7 +13,7 @@ prekladyEn:
   - term: virgule escapement
     zdroj: "EN — Berner FHS ID 1248 (1750)"
   - term: dash escapement
-    zdroj: 'EN popisný překlad „čárkový" (Berner: virgule = comma/dash)'
+    zdroj: 'EN popisný překlad „čárkový“ (Berner: virgule = comma/dash)'
 prekladyFr:
   - term: échappement à virgule
     genus: m
@@ -24,7 +24,7 @@ prekladyFr:
 varianty:
   - term: čárkový krok
     status: preferred
-    note: 'Cs forma — překlad z FR virgule („čárka").'
+    note: 'Cs forma — překlad z FR virgule („čárka“).'
   - term: krok čárkový
     status: admitted
     note: "Inverze (Království hodin)."
@@ -35,7 +35,7 @@ pribuzne:
   - krok
   - setrvacka
   - valcovy-krok
-definice: 'Klidový krok pro kvalitní kapesní hodinky 18. století, využívající popudné raménko ve tvaru čárky (FR „virgule") na hřídeli setrvačky. Vynalezli Jean-André Lepaute a Jean-Antoine Lépine ~1750; dvojitou verzi (double-virgule) Pierre-Auguste Caron de Beaumarchais ~1752. Nepřímý vývoj válcového kroku, nakonec vytlačen anglickým a švýcarským páčkovým krokem.'
+definice: 'Klidový krok pro kvalitní kapesní hodinky 18. století, využívající popudné raménko ve tvaru čárky (FR „virgule“) na hřídeli setrvačky. Vynalezli Jean-André Lepaute a Jean-Antoine Lépine ~1750; dvojitou verzi (double-virgule) Pierre-Auguste Caron de Beaumarchais ~1752. Nepřímý vývoj válcového kroku, nakonec vytlačen anglickým a švýcarským páčkovým krokem.'
 crossRefs:
   kroky:
     - carkovy-krok
@@ -62,13 +62,13 @@ references:
 
 ## Výklad
 
-**Klidový krok** pro kvalitní kapesní hodinky 18. století. Název pochází z **francouzského „virgule" = čárka** — popudné raménko na hřídeli setrvačky má tvar **čárky (zahnuté zakroucené formy)**. Setrvačka dostává popud při vstupu zubu krokového kola do čárkového výřezu.
+**Klidový krok** pro kvalitní kapesní hodinky 18. století. Název pochází z **francouzského „virgule“ = čárka** — popudné raménko na hřídeli setrvačky má tvar **čárky (zahnuté zakroucené formy)**. Setrvačka dostává popud při vstupu zubu krokového kola do čárkového výřezu.
 
-**Vznik:** Berner FHS ID 1248 uvádí *„virgule escapement (1750): invention attributed to Jean-André Lepaute and Jean-Antoine Lépine."* Crucially:
+**Vznik:** Berner FHS ID 1248 uvádí *„virgule escapement (1750): invention attributed to Jean-André Lepaute and Jean-Antoine Lépine.“* Crucially:
 - **Jean-André Lepaute** (1720–1787) — pařížský královský hodinář, spoluautor *Encyclopédie* (heslo o hodinářství)
 - **Jean-Antoine Lépine** (1720–1814) — pařížský mistr, vynálezce moderního Lépine-kalibru
 
-**Dvojitá varianta** (*double-virgule escapement*, 1752): zdokonalení připisované **Pierre-Auguste Caronovi de Beaumarchais** (1732–1799) — později slavný dramatik (*Lazebník sevillský*). Berner FHS poznamenává, že vynález byl Académie royale des sciences připsán Beaumarchaisovi *„k újmě Jean-André Lepaute, který si na něj rovněž činil nárok."*
+**Dvojitá varianta** (*double-virgule escapement*, 1752): zdokonalení připisované **Pierre-Auguste Caronovi de Beaumarchais** (1732–1799) — později slavný dramatik (*Lazebník sevillský*). Berner FHS poznamenává, že vynález byl Académie royale des sciences připsán Beaumarchaisovi *„k újmě Jean-André Lepaute, který si na něj rovněž činil nárok.“*
 
 Čárkový krok se používal v **kvalitních kapesních hodinkách 18. století** (Paříž, Ženeva). V 19. století byl postupně **vytlačen** anglickým a švýcarským páčkovým krokem, které měly lepší účinnost a robustnost.
 

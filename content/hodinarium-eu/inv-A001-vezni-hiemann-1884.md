@@ -67,7 +67,7 @@ Hodiny sloužily na věži až do osmdesátých let minulého století, kdy byly
 
 K hodinám se dochovaly dvě zajímavé zprávy: jedna pochází od studentů Jiřího Payna a Miroslava Čaška, kteří v létě roku 1977 stroj opravovali, druhou sepsal tehdejší pražský orlojník pan Zámečník, který posuzoval stav hodin a doporučil jejich výměnu.
 
-Nepotřebný stroj, o který nejevilo zájem ani místní muzeum, zakoupili členové občanského sdružení „Virtuální muzeum hodin o. s.". Po vyčištění a nezbytných opravách byl zapůjčen do nově vznikajícího „Věžního muzejíčka" ve věži v Soběslavi a později převezen do Hodinária v Děčíně — to už se sdružení jmenovalo Český spolek horologický. Pro ukázkový chod v expozici byl stroj doplněn neautentickými cimbály a závažími; kdo v jejich odbíjení uslyší přijíždějící vlak, nebude daleko od pravdy.
+Nepotřebný stroj, o který nejevilo zájem ani místní muzeum, zakoupili členové občanského sdružení „Virtuální muzeum hodin o. s.“. Po vyčištění a nezbytných opravách byl zapůjčen do nově vznikajícího „Věžního muzejíčka“ ve věži v Soběslavi a později převezen do Hodinária v Děčíně — to už se sdružení jmenovalo Český spolek horologický. Pro ukázkový chod v expozici byl stroj doplněn neautentickými cimbály a závažími; kdo v jejich odbíjení uslyší přijíždějící vlak, nebude daleko od pravdy.
 
 ## Několik fotografií z instalace hodin
 

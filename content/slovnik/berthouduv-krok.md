@@ -49,7 +49,7 @@ references:
   - bibKey: kralovstviHodin
     title: "Království hodin — Slovníček"
     url: "https://kralovstvihodin.cz/slovnicek/"
-    note: "„krok chronometrický berthoudův — volný chronometrický krok Ferdinanda Berthouda (1727–1807), odvozený principiálně z poznatků francouzského hodináře Le Roye."
+    note: "„krok chronometrický berthoudův — volný chronometrický krok Ferdinanda Berthouda (1727–1807), odvozený principiálně z poznatků francouzského hodináře Le Roye.“"
     key: kh-berthouduv
   - bibKey: buresHodinoveStroje1965
     title: "Bureš J., *Hodinové stroje I*. SPN, Praha 1965."
@@ -69,7 +69,7 @@ references:
 
 **Francouzská čepová verze volného zarážkového kroku** pro mořské chronometry. Zástavka (*detent*) je na **otočném čepu (pivot)** místo pružiny — krok je tak **robustnější** vůči nárazům a vibracím, ale **výrobně náročnější** než pružinová Earnshawova verze.
 
-Vynálezcem je **Ferdinand Berthoud** (1727–1807), pařížský královský chronometrista. Berthoud čerpal z předchozího vývoje **Pierre Le Roya** (1717–1785), který v 60. letech 18. století položil teoretické základy chronometrického kroku — zejména koncept „volné setrvačky". Berthoud Le Royovy myšlenky **zhmotnil** ve funkčním krokovém ústrojí pro Francouzskou marine.
+Vynálezcem je **Ferdinand Berthoud** (1727–1807), pařížský královský chronometrista. Berthoud čerpal z předchozího vývoje **Pierre Le Roya** (1717–1785), který v 60. letech 18. století položil teoretické základy chronometrického kroku — zejména koncept „volné setrvačky“. Berthoud Le Royovy myšlenky **zhmotnil** ve funkčním krokovém ústrojí pro Francouzskou marine.
 
 Souběžně s Berthoudem vyvíjel **Thomas Earnshaw** v Anglii **pružinovou** variantu (1782). Earnshawova verze nakonec převládla díky **jednodušší výrobě** a stala se světovým standardem. Berthoudův čepový krok zůstal **francouzskou specialitou** a používal se po 19. století hlavně v sběratelských a vědeckých chronometrech.
 

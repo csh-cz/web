@@ -21,13 +21,13 @@ pribuzne:
 
 ## Výklad
 
-Termín **„regulátor"** má v hodinářství dva smysly:
+Termín **„regulátor“** má v hodinářství dva smysly:
 
 ### 1. Regulátor jako součást konstrukce
 
 Sušický 1900 popisuje funkční schéma hodin v 5 kompolentech, kde **regulátor je 5. funkční jednotka**:
 
-> „...Regulátor čili řidič určuje periody kroku čili onu dobu, za kterou se má soukolí o nějaký počet zubů otočiti."
+> „...Regulátor čili řidič určuje periody kroku čili onu dobu, za kterou se má soukolí o nějaký počet zubů otočiti.“
 
 Tedy regulátor = **oscilátor** (kyvadlo, setrvačka, lihýř), který svou konstantní dobou kyvu udává časovou normu pro krok.
 
@@ -40,7 +40,7 @@ V tomto smyslu zahrnuje:
 
 ### 2. Regulátor jako typ hodin
 
-Sušický 1900: **„regulátory hvězdářské s kompenzačními kyvadly"** — speciální stojací (skříňové) hodiny s nejvyšší přesností:
+Sušický 1900: **„regulátory hvězdářské s kompenzačními kyvadly“** — speciální stojací (skříňové) hodiny s nejvyšší přesností:
 
 - **Kyvadlo**: vteřinové (1 m), kompenzační (roštové Graham 1721, rtuťové, později invarové Guillaume 1900)
 - **Krok**: Grahamův (klidový) — minimální tření, žádný zpětný pohyb
@@ -49,13 +49,13 @@ Sušický 1900: **„regulátory hvězdářské s kompenzačními kyvadly"** —
 - **Číselník**: typicky odděleně sekundový (centrální vteřinová ručka)
 
 Sušický 1900 dokládá:
-> „Regulátory onoho jsou dosud postaveny **na hvězdárně pražské** a **na invalidovně v Karlině** a pracují dosud velmi přesně."
+> „Regulátory onoho jsou dosud postaveny **na hvězdárně pražské** a **na invalidovně v Karlině** a pracují dosud velmi přesně.“
 
 Tj. v 1900 byly v Praze (Klementinum) a Karlíně (vojenská invalidovna) instalované regulátory, které sloužily jako **referenční etalony času** pro civilní i vojenské účely. Klementinská hvězdárna byla **oficiálním zdrojem pravého pražského času**.
 
-### 3. Šumavského „spravovák" 1851
+### 3. Šumavského „spravovák“ 1851
 
-Šumavský 1851 razil cs purismus **„spravovák"** (Regulator) — slovo se neujalo, moderní cs zachovala fonetický „regulátor" / „regulator" (latinský původ, mezinárodní).
+Šumavský 1851 razil cs purismus **„spravovák“** (Regulator) — slovo se neujalo, moderní cs zachovala fonetický „regulátor“ / „regulator“ (latinský původ, mezinárodní).
 
 ### Specifické typy regulátorů
 
@@ -69,19 +69,19 @@ Tj. v 1900 byly v Praze (Klementinum) a Karlíně (vojenská invalidovna) instal
 
 ## Reference
 
-> „Regulátor čili řidič určuje periody kroku čili onu dobu, za kterou se má soukolí o nějaký počet zubů otočiti."
+> „Regulátor čili řidič určuje periody kroku čili onu dobu, za kterou se má soukolí o nějaký počet zubů otočiti.“
 > — SUŠICKÝ, V. R. *Hodinářství.* 1900, kapitola o funkčních jednotkách.
 
-> „Regulátory onoho jsou dosud postaveny na hvězdárně pražské a na invalidovně v Karlině a pracují dosud velmi přesně."
+> „Regulátory onoho jsou dosud postaveny na hvězdárně pražské a na invalidovně v Karlině a pracují dosud velmi přesně.“
 > — SUŠICKÝ, V. R. *Hodinářství.* 1900.
 
-> „Spravovák → Regulator"
+> „Spravovák → Regulator“
 > — ŠUMAVSKÝ, Josef Franta. *Česko-německý slovník.* 1851, heslo Spravov-ací.
 
-> „**Regulátor chodu je nejdůležitějším orgánem hodinového stroje. Jeho úkolem je pravidelnými kyvy rozměřovat čas — je tedy vlastním měřidlem času.** Úkolem kroku je uvolňovat soukolí hodinového stroje v rytmu kyvů regulátoru a udělovat regulátoru zase impulsy z hnacího ústrojí."
+> „**Regulátor chodu je nejdůležitějším orgánem hodinového stroje. Jeho úkolem je pravidelnými kyvy rozměřovat čas — je tedy vlastním měřidlem času.** Úkolem kroku je uvolňovat soukolí hodinového stroje v rytmu kyvů regulátoru a udělovat regulátoru zase impulsy z hnacího ústrojí.“
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 49 + 83 (kap. 2 *Regulátor chodu*).
 
-> „**Regulátor chodu udržuje pravidelné zahrazování soukolí krokem, dodává stroji přesnost a pravidelnost chodu.**"
+> „**Regulátor chodu udržuje pravidelné zahrazování soukolí krokem, dodává stroji přesnost a pravidelnost chodu.**“
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 80.
 
 > „Pod pojmem **regulace hodin** si představujeme úpravu těch částí hodin, které mají vliv na přesnost chodu stroje. U kyvadlových hodin je to hlavně kyvadlo a u setrvačkových strojů setrvačka a vlásek, tedy **regulátor chodu**. **Regulátor chodu není však jediným mechanismem, na němž závisí přesnost chodu hodin**, neboť sám je pod vlivem hnací síly pera nebo závaží, pod vlivem funkce kroku, teploty, tření a dalších činitelů."

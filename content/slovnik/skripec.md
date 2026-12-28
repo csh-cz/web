@@ -9,7 +9,7 @@ varianty:
     doloženo: 'Táborský 1570'
   - term: skřipeček
     status: archaic
-    note: 'Deminutiv (Táborský 1570: „skřípečkové železní malí").'
+    note: 'Deminutiv (Táborský 1570: „skřípečkové železní malí“).'
   - term: třmen
     status: preferred
     note: 'Moderní cs strojírenský ekvivalent.'
@@ -51,7 +51,7 @@ references:
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Hesla Klammer, Bügel — DE odpovídající Táborského „skřipci" jako úchytný element konstrukce orloje. V moderní cs: třmen / spona / úchyt.'
+    note: 'Hesla Klammer, Bügel — DE odpovídající Táborského „skřipci“ jako úchytný element konstrukce orloje. V moderní cs: třmen / spona / úchyt.'
     key: spatny-1882
 ---
 

@@ -6,7 +6,7 @@ kategorie: mechanika
 varianty:
   - term: střídné kolo
     status: preferred
-    note: 'Primární cs odborný termín — Špatný 1882 systematicky („Wechselrad → střídné kolo") + Sladkovský 1947 + Martínek-Řehoř 1964 (obr. 67–68).'
+    note: 'Primární cs odborný termín — Špatný 1882 systematicky („Wechselrad → střídné kolo“) + Sladkovský 1947 + Martínek-Řehoř 1964 (obr. 67–68).'
     doloženo: 'Špatný 1882; Sladkovský 1947; Martínek–Řehoř 1964'
   - term: kolo střídné
     status: preferred
@@ -17,13 +17,13 @@ prekladyDe:
     zdroj: 'Berner; Špatný 1882 (Wechselrad → střídné kolo; Wechselradstift → kolíček střídného kola; Wechselradtrieb → pastorek střídného kola)'
 prekladyEn:
   - term: minute wheel
-    zdroj: 'Berner, *Illustrated Professional Dictionary of Horology* (heslo „mobile" — motion work: cannon pinion, minute wheel and pinion, and hour wheel)'
+    zdroj: 'Berner, *Illustrated Professional Dictionary of Horology* (heslo „mobile“ — motion work: cannon pinion, minute wheel and pinion, and hour wheel)'
   - term: intermediate wheel of the motion work
     zdroj: 'Plnější popisná EN forma'
 prekladyFr:
   - term: roue de minuterie
     genus: f
-    zdroj: 'Berner, *Dictionnaire professionnel illustré de l''horlogerie*; FR „minuterie" = motion work'
+    zdroj: 'Berner, *Dictionnaire professionnel illustré de l''horlogerie*; FR „minuterie“ = motion work'
 definice: 'Mezilehlé kolo [ručkového soukolí (motion work)](/slovnik/soukoli) mezi [minutovou trubkou](/slovnik/minutova-trubka) a [hodinovým kolem](/slovnik/hodinove-kolo). Tvoří **převodovou redukci 12 : 1** — minutová trubka se otáčí 12× rychleji než hodinové kolo, takže střídné kolo (s vlastním pastorkem) zajišťuje, aby se hodinová ručka otočila jednou za 12 hodin, zatímco minutová ručka 12×.'
 pribuzne:
   - minutove-kolo
@@ -42,7 +42,7 @@ references:
     pages: '75'
     zoteroKey: LXZWE6KE
   - key: berner-mobile
-    title: 'Berner — heslo „mobile"'
+    title: 'Berner — heslo „mobile“'
     citace: 'motion work: cannon pinion, minute wheel and pinion, and hour wheel.'
     note: 'dictionary.fhs.swiss (ID 2228)'
 ---
@@ -72,7 +72,7 @@ minutová ručka  ←  [minutová trubka]  =hnaný=>  [střídné kolo + pastore
 
 Za **běžného provozu** je střídné kolo **hnané** (minutovou trubkou). Při **přestavování ruček** korunkou se obrátí role: ručky táhnou hodinové a střídné kolo, které pak tlačí na minutovou trubku → **střídné kolo se stane hnacím orgánem**, ručkový pastorek hnaným.
 
-Z toho důvodu je **stanovení tvaru zubů** záběru *ručkový pastorek — střídné kolo* podle Martínka–Řehoře 1964 *„poměrně složitá a dosud ne zcela vyjasněná záležitost"* — musí fungovat oběma směry s minimální vůlí.
+Z toho důvodu je **stanovení tvaru zubů** záběru *ručkový pastorek — střídné kolo* podle Martínka–Řehoře 1964 *„poměrně složitá a dosud ne zcela vyjasněná záležitost“* — musí fungovat oběma směry s minimální vůlí.
 
 ## Příbuzné termíny
 
@@ -83,11 +83,11 @@ Z toho důvodu je **stanovení tvaru zubů** záběru *ručkový pastorek — st
 > „**Střídné kolo s pastorkem tvoří v ručkovém soukolí převod 12 : 1** mezi minutovou trubkou a hodinovým kolem. **Při normálním chodu hodin je střídné kolo hnané minutovou trubkou; při přestavování ruček korunkou se však úloha obrátí** — hodinové kolo se stává hnacím a střídné kolo přenáší pohyb zpět na minutovou trubku. Z toho důvodu musí mít zuby ručkového pastorku a střídného kola tvar, který funguje **oběma směry s minimální vůlí**."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. 3 *Soukolí*, ručkové soukolí — reverzibilita).
 
-> „**Wechselrad** — střídné kolo. **Wechselradstift** — kolíček střídného kola. **Wechselradtrieb** — pastorek střídného kola. **Wechselkloben** — můstek kola střídného."
+> „**Wechselrad** — střídné kolo. **Wechselradstift** — kolíček střídného kola. **Wechselradtrieb** — pastorek střídného kola. **Wechselkloben** — můstek kola střídného.“
 > — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882.
 
-> „Ručkové soukolí: minutová ručka — třecí pružina — ručkový pastorek z₁ — **střídné kolo Z₂ s pastorkem z₂** — hodinové kolo Z₃ — hodinová ručka."
+> „Ručkové soukolí: minutová ručka — třecí pružina — ručkový pastorek z₁ — **střídné kolo Z₂ s pastorkem z₂** — hodinové kolo Z₃ — hodinová ručka.“
 > — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 75, obr. 67.
 
-> „**motion work**: cannon pinion, **minute wheel and pinion**, and hour wheel."
-> — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „mobile" ID 2228).
+> „**motion work**: cannon pinion, **minute wheel and pinion**, and hour wheel.“
+> — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „mobile“ ID 2228).

@@ -6,11 +6,11 @@ kategorie: bici
 varianty:
   - term: větrník
     status: preferred
-    note: 'Primární cs odborný termín (Sladkovský 1947, Bureš 1965, Martínek–Řehoř 1964, Skála 2013+). Pozor: ne „větřík" (= vánek). Větrník je **vzduchová brzda** s lopatkami.'
+    note: 'Primární cs odborný termín (Sladkovský 1947, Bureš 1965, Martínek–Řehoř 1964, Skála 2013+). Pozor: ne „větřík“ (= vánek). Větrník je **vzduchová brzda** s lopatkami.'
     doloženo: 'Sladkovský 1947; Bureš 1965; Martínek–Řehoř 1964'
   - term: větrober
     status: archaic
-    note: 'Špatný 1882 doložil paralelně s „větrníkem" jako synonymum (Windfang → větrník, větrober; Windfangsflügel → křídlo větroberu). Dnes ustoupil.'
+    note: 'Špatný 1882 doložil paralelně s „větrníkem“ jako synonymum (Windfang → větrník, větrober; Windfangsflügel → křídlo větroberu). Dnes ustoupil.'
     doloženo: 'Špatný 1882'
 prekladyDe:
   - term: Windfang
@@ -43,17 +43,17 @@ pribuzne:
 
 ## Výklad
 
-Větrník není měřicí součást — neudává čas, ale **moderuje rychlost** bicího soukolí. Bez větrníku by bicí stroj odbil 12 úderů během několika sekund; větrník zpomalí úhlovou rychlost na praktických ~1 úder/sekunda. Martínek–Řehoř 1964: *„Regulátor rychlosti udržuje rychlost odbíjení. Obvykle jej tvoří větrník."*
+Větrník není měřicí součást — neudává čas, ale **moderuje rychlost** bicího soukolí. Bez větrníku by bicí stroj odbil 12 úderů během několika sekund; větrník zpomalí úhlovou rychlost na praktických ~1 úder/sekunda. Martínek–Řehoř 1964: *„Regulátor rychlosti udržuje rychlost odbíjení. Obvykle jej tvoří větrník.“*
 
 ### Konstrukce
 
 Sladkovský 1947 popisuje větrník jako kombinaci **pastorku + lopatek**:
 
-> *„Z větrniku, který řídí rychlost úderů kladívka. Pozůstává obyčejně z **pastorku o 6 tyčinkách a ze dvou lehkých křídel**."*
+> *„Z větrniku, který řídí rychlost úderů kladívka. Pozůstává obyčejně z **pastorku o 6 tyčinkách a ze dvou lehkých křídel**.“*
 
 Bureš 1965 podrobněji:
 
-> *„Větrník, který řídí rychlost úderů kladívka při odbíjení hodin. Je **pastorkem, který je opatřen ztuha otáčivým křídlem**."*
+> *„Větrník, který řídí rychlost úderů kladívka při odbíjení hodin. Je **pastorkem, který je opatřen ztuha otáčivým křídlem**.“*
 
 Typické provedení: **2 plochá kovová křídla (lopatky)** připevněná na hřídeli s **6–8zubým pastorkem**. Lopatky obvykle **dvoukřídlé**, ale konstrukce s 3–4 křídly se vyskytuje u zvonkoher.
 
@@ -65,7 +65,7 @@ $$F_{\text{odpor}} \propto \rho \cdot v^2 \cdot A$$
 
 kde *ρ* = hustota vzduchu, *v* = obvodová rychlost lopatky, *A* = plocha lopatky. Vzhledem k *v ∝ ω·r*, je odpor **úměrný kvadrátu úhlové rychlosti**, takže větrník přirozeně **stabilizuje rychlost otáčení** — čím rychleji se točí, tím víc brzdí.
 
-Martínek–Řehoř 1964: *„Otáčky větrníku závisí na jeho rozměrech (zejména na **vnějším průměru**) a na hnací síle."*
+Martínek–Řehoř 1964: *„Otáčky větrníku závisí na jeho rozměrech (zejména na **vnějším průměru**) a na hnací síle.“*
 
 ### Převodové poměry (Martínek-Řehoř 1964)
 
@@ -101,11 +101,11 @@ Bureš 1965 (s. 240) uvádí konkrétní typovou soustavu pro **bicí stroj odb�
 
 ### Brzdění
 
-Vedle aerodynamického odporu se používá také **třecí brzda** — pero přitlačené na hřídel větrníku. Sušický 1900: *„Brzdění provádí se pérem."*
+Vedle aerodynamického odporu se používá také **třecí brzda** — pero přitlačené na hřídel větrníku. Sušický 1900: *„Brzdění provádí se pérem.“*
 
 Sušický popisuje neúspěšný pokus o **odstředivý větrník** (analogie Wattova regulátoru parního stroje):
 
-> *„Byl učiněn pokus opatřiti větrník pohyblivými pákami, které by se za silněji působící síly hnací od osy vzdalovaly, čímž by se docílilo umenšení rychlosti pohybu. Tímto zařízením se měl účinek řidiče zvětšiti; **avšak nelze to patřičně provésti**."*
+> *„Byl učiněn pokus opatřiti větrník pohyblivými pákami, které by se za silněji působící síly hnací od osy vzdalovaly, čímž by se docílilo umenšení rychlosti pohybu. Tímto zařízením se měl účinek řidiče zvětšiti; **avšak nelze to patřičně provésti**.“*
 
 V hodinařině se tedy odstředivý regulátor neujal.
 
@@ -113,7 +113,7 @@ V hodinařině se tedy odstředivý regulátor neujal.
 
 Bureš 1974 popisuje **specifické využití větrníku v remontoirním ústrojí** — kde větrník nevolá rychlost odbíjení, ale **brzdí periodické dotahování pružiny** krokového kola:
 
-> *„Krokové kolo, poháněné pružinou, se otáčí s válečkem Z, až **zub větrníku 9 proklouzne zářezem válečku**. Větrník se otočí o **půl otáčky** a kolo 7 v záběru s pastorkem 4 zvětší napětí pružiny. Při každé otáčce je tedy větrník dvakrát vypuštěn a pružina dvakrát dotažena."*
+> *„Krokové kolo, poháněné pružinou, se otáčí s válečkem Z, až **zub větrníku 9 proklouzne zářezem válečku**. Větrník se otočí o **půl otáčky** a kolo 7 v záběru s pastorkem 4 zvětší napětí pružiny. Při každé otáčce je tedy větrník dvakrát vypuštěn a pružina dvakrát dotažena.“*
 
 Tj. v remontoiru má větrník stejný **aerodynamický princip**, ale jiný cíl — **plynulé dotahování konstantní síly** pro krokové kolo, bez ohledu na proměnnou hnací sílu vstupního závaží.
 
@@ -132,22 +132,22 @@ Tj. v remontoiru má větrník stejný **aerodynamický princip**, ale jiný cí
 
 ## Reference
 
-> „Windfang m. větrník, větrober. Windfangsanker m. (bei Taschenrepetiruhren) vrtítko. Windfangsfeder f. zpruha větrníku. Windfangsflügel m. křídlo větroberu."
+> „Windfang m. větrník, větrober. Windfangsanker m. (bei Taschenrepetiruhren) vrtítko. Windfangsfeder f. zpruha větrníku. Windfangsflügel m. křídlo větroberu.“
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882, heslo Wind–.
 
-> „Z **větrniku, který řídí rychlost úderů kladívka**. Pozůstává obyčejně z pastorku o 6 tyčinkách a ze dvou lehkých křídel."
+> „Z **větrniku, který řídí rychlost úderů kladívka**. Pozůstává obyčejně z pastorku o 6 tyčinkách a ze dvou lehkých křídel.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-> „Brzdění provádí se pérem. Byl učiněn pokus opatřiti větrník pohyblivými pákami, které by se za silněji působící síly hnací od osy vzdalovaly, čímž by se docílilo umenšení rychlosti pohybu."
+> „Brzdění provádí se pérem. Byl učiněn pokus opatřiti větrník pohyblivými pákami, které by se za silněji působící síly hnací od osy vzdalovaly, čímž by se docílilo umenšení rychlosti pohybu.“
 > — SUŠICKÝ, V. R. *Hodinářství.* 1900.
 
-> „**Regulátor rychlosti udržuje rychlost odbíjení. Obvykle jej tvoří větrník.** Otáčky větrníku závisí na jeho rozměrech (zejména na vnějším průměru) a na hnací síle."
+> „**Regulátor rychlosti udržuje rychlost odbíjení. Obvykle jej tvoří větrník.** Otáčky větrníku závisí na jeho rozměrech (zejména na vnějším průměru) a na hnací síle.“
 > — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 93–94.
 
-> „**Větrník, který řídí rychlost úderů kladívka** při odbíjení hodin. Je pastorkem, který je opatřen ztuha otáčivým křídlem."
+> „**Větrník, který řídí rychlost úderů kladívka** při odbíjení hodin. Je pastorkem, který je opatřen ztuha otáčivým křídlem.“
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 234.
 
-> „Krokové kolo, poháněné pružinou, se otáčí s válečkem, až zub větrníku proklouzne zářezem válečku. **Větrník se otočí o půl otáčky** a kolo v záběru s pastorkem zvětší napětí pružiny. Při každé otáčce je tedy větrník dvakrát vypuštěn a pružina dvakrát dotažena."
+> „Krokové kolo, poháněné pružinou, se otáčí s válečkem, až zub větrníku proklouzne zářezem válečku. **Větrník se otočí o půl otáčky** a kolo v záběru s pastorkem zvětší napětí pružiny. Při každé otáčce je tedy větrník dvakrát vypuštěn a pružina dvakrát dotažena.“
 > — BUREŠ, Josef. *Hodinové stroje III.* SPN, Praha 1974, s. 127 (popis mechanického natahovacího ústrojí — remontoir).
 
 <!-- Obrázky: zatím chybí — návrh: foto větrníku věžních hodin z Hodinária, schéma z Sladkovského 1947 -->

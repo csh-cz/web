@@ -21,12 +21,12 @@ pribuzne:
 ## Výklad
 
 **Tóny:** 4 stupně (G♯, F♯, E, B v originální tonalitě), úprava
-melodie z árie Händelova *Mesiáše* („I Know That My Redeemer Liveth").
+melodie z árie Händelova *Mesiáše* („I Know That My Redeemer Liveth“).
 
 Sladkovský 1947 dokumentuje **konstrukční původ**:
 
 > „Sestrojen byl londýnským hodinářem Denisonem v r. 1864 pro věžní
-> hodiny paláce „Westminster" v Londýně, u kterých každý ze čtyř
+> hodiny paláce „Westminster“ v Londýně, u kterých každý ze čtyř
 > velkých číselníků měří v průměru 7,16 metru. Jest nazýván též
 > krokem westminsterovským."
 
@@ -74,7 +74,7 @@ zvonů.
 
 ## Reference
 
-> „Sestrojen byl londýnským hodinářem Denisonem v r. 1864 pro věžní hodiny paláce „Westminster" v Londýně, u kterých každý ze čtyř velkých číselníků měří v průměru 7,16 metru. Jest nazýván též krokem westminsterovským."
+> „Sestrojen byl londýnským hodinářem Denisonem v r. 1864 pro věžní hodiny paláce „Westminster“ v Londýně, u kterých každý ze čtyř velkých číselníků měří v průměru 7,16 metru. Jest nazýván též krokem westminsterovským."
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, popis 4-leg gravitational kroku.
 
 (Pro samotnou melodii ne-Sladkovský primární pramen v české horologii;

@@ -17,7 +17,7 @@ scrapedAt: "2026-04-27T17:36:37.648Z"
 
 - **1545 – smlouva s hodinářským mistrem Michalem z Českých Budějovic na postavení nových hodin a udělání sféry** *(jednoho číselníku??)***.** **Na nový stroj koupeno 96 liber železa** **Později přikoupeno od soběslavského kováře Kocourka ještě železo za 1 kopu 4 gr 2 d.** (Celkem tedy nakoupeno cca 80 kg železa, tedy přibližně polovina současné váhy stroje.)
 
-- **1675 - 1677 Předělávány hodiny z českého na německý čas a značně přestavěny nejprve hodinářem Václavem Partlem a později Němcem Janem Möltzerem, hodinářem z Jindřichova Hradce.** Stroj čtvrťového bití možná doplněn v tomto roce nebo až v roce 1707 ??.
+- **1675 - 1677 Předělávány hodiny z českého na německý čas a značně přestavěny nejprve hodinářem Václavem Partlem a později Němcem Janem Möltzerem, hodinářem z Jindřichova Hradce.** Stroj čtvrťového bití možná doplněn v tomto roce nebo až v roce 1707 (?).
 
 - **1707 - Další zásadní přestavba. Hodiny již měly [kyvadlo](/slovnik/kyvadlo) místo [lihýře](/slovnik/lihyr).** Není známo jaký byl použit krok. Není nalezen záznam o práci hodináře Johana Hönerem z Kraslic. **Hřídel krokového kola je však tímto hodinářem signována v roce 1743.** Je tedy pravděpodobné, že k přestavbě na kotvový krok došlo až v tomto roce.
 

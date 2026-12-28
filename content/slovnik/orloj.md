@@ -34,7 +34,7 @@ references:
 
 ## Výklad
 
-Etymologie z latinského *horologium* (= „hodinář / ukazatel hodin"), které samo pochází z řeckého *ὡρολόγιον* (čtenář hodin). Český termín *orloj* je dialektální zkomolenina, používaná především pro **monumentální veřejné astronomické hodiny** s figurálním a kalendářním aparátem.
+Etymologie z latinského *horologium* (= „hodinář / ukazatel hodin“), které samo pochází z řeckého *ὡρολόγιον* (čtenář hodin). Český termín *orloj* je dialektální zkomolenina, používaná především pro **monumentální veřejné astronomické hodiny** s figurálním a kalendářním aparátem.
 
 ## Rozdíl orloj × běžné hodiny
 

@@ -9,11 +9,11 @@ varianty:
     doloženo: 'Hajn 1953; Bureš 1965'
   - term: napouštění
     status: archaic
-    note: 'Staročes. termín (Špatný 1882: „Anlassen napustiti, napouštění") pro popouštění — etymologie z DE „anlassen" (= rozjet, spustit; metaforicky „uvolnit napětí v oceli").'
+    note: 'Staročes. termín (Špatný 1882: „Anlassen napustiti, napouštění“) pro popouštění — etymologie z DE „anlassen“ (= rozjet, spustit; metaforicky „uvolnit napětí v oceli“).'
     doloženo: 'Špatný 1882'
 prekladyDe:
   - term: Anlassen
-    zdroj: 'Špatný 1882: „Anlassen napustiti, napouštění".'
+    zdroj: 'Špatný 1882: „Anlassen napustiti, napouštění“.'
   - term: Anlauflassen
     note: 'DE moderní specifický termín pro popouštění s vědomým vytvořením teplotního oxidu (popouštěcí barvy).'
 prekladyEn:
@@ -34,8 +34,8 @@ pribuzne:
 references:
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    citace: '„Anlassen napustiti, napouštění."'
-    note: 'Staročes. termín „napouštění" — etymologie z DE „anlassen" (rozjet, spustit, uvolnit napětí). V moderní cs hodinářské literatuře (Hajn 1953, Bureš 1965) ustoupil „popouštění".'
+    citace: '„Anlassen napustiti, napouštění.“'
+    note: 'Staročes. termín „napouštění“ — etymologie z DE „anlassen“ (rozjet, spustit, uvolnit napětí). V moderní cs hodinářské literatuře (Hajn 1953, Bureš 1965) ustoupil „popouštění“.'
     key: spatny-1882
     zoteroKey: W6VEJ854
   - bibKey: miroslavhajnZakladyJemneMechaniky1953
@@ -45,7 +45,7 @@ references:
     zoteroKey: 9MK4QIHS
   - bibKey: buresHodinoveStroje1965
     title: 'Bureš J., *Hodinové stroje I*. SPN, Praha 1965.'
-    note: 'Kap. *Materiály*. Bureš specificky uvádí pro **dlouhoramennou kotvu**: „zhotovena obvykle z jednoho kusu oceli, zakalená a popuštěná" (s. 179) — kotva nesmí být pouze kalená, popouštění je nutné pro houževnatost.'
+    note: 'Kap. *Materiály*. Bureš specificky uvádí pro **dlouhoramennou kotvu**: „zhotovena obvykle z jednoho kusu oceli, zakalená a popuštěná“ (s. 179) — kotva nesmí být pouze kalená, popouštění je nutné pro houževnatost.'
     key: bures-1965
 ---
 
@@ -73,7 +73,7 @@ Při popouštění **vzniká na povrchu oceli barevný oxid** (tenká vrstva FeO
 | 260 | **červená hnědá** | tvrdé pružiny |
 | 280 | **fialová** | rovnoramenné palety |
 | 290 | **tmavě modrá** | pera, vlásky |
-| **300** | **„popouštěcí modrá"** | **modré šrouby** kvalitních hodinek |
+| **300** | **„popouštěcí modrá“** | **modré šrouby** kvalitních hodinek |
 | 350 | **šedá** | málo používané |
 
 **Restaurátor podle barvy** může odhadnout, jak byla původně součást popouštěna — důležité pro repliky a opravy historických strojů.
@@ -81,13 +81,13 @@ Při popouštění **vzniká na povrchu oceli barevný oxid** (tenká vrstva FeO
 ### Bureš 1965 — kotva musí být popouštěna
 
 Bureš (s. 179) specificky pro **dlouhoramennou kotvu**:
-> *„Dlouhoramenná kotva je zhotovena obvykle z jednoho kusu oceli, zakalená a popuštěná."*
+> *„Dlouhoramenná kotva je zhotovena obvykle z jednoho kusu oceli, zakalená a popuštěná.“*
 
 To je důležité pravidlo: **kotva nesmí být pouze kalená** — popouštění je nutné, jinak by se ramena při popudu palety rozštípala.
 
-### Staročes. „napouštění"
+### Staročes. „napouštění“
 
-Špatný 1882 překládá „Anlassen" jako **napouštění**. Tento staročes. termín se v moderní hodinářské literatuře (Hajn 1953, Bureš 1965) **nahradil „popouštěním"**, ale v dobových pramenech 19. století se vyskytuje.
+Špatný 1882 překládá „Anlassen“ jako **napouštění**. Tento staročes. termín se v moderní hodinářské literatuře (Hajn 1953, Bureš 1965) **nahradil „popouštěním“**, ale v dobových pramenech 19. století se vyskytuje.
 
 ## Příbuzné termíny
 

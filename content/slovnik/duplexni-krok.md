@@ -27,7 +27,7 @@ varianty:
     note: "Moderní cs."
   - term: krok duplexní
     status: admitted
-    note: 'Inverze (Sušický 1900: „krok dvojitý (duplexní)", Království hodin).'
+    note: 'Inverze (Sušický 1900: „krok dvojitý (duplexní)“, Království hodin).'
     doloženo: "Sušický 1900, s. 287"
   - term: dvoukolý duplexní krok
     status: admitted
@@ -47,7 +47,7 @@ references:
   - bibKey: susickyHodinarstviProPraktickou1900
     title: "Sušický V. R., *Hodinářství*. Praha 1900."
     pages: "s. 287 a dále"
-    note: 'Popis Dutertre 1724 (OCR „Duretre" = Dutertre).'
+    note: 'Popis Dutertre 1724 (OCR „Duretre“ = Dutertre).'
     key: susicky-1900
     zoteroKey: V4C6HXI4
   - bibKey: kralovstviHodin
@@ -73,11 +73,11 @@ references:
 
 **Klidový krok s dvojí řadou zubů**. Krokové kolo má **dvě řady zubů**: první v rovině obvodu (pro klidovou fázi — opírá se o kotoučkový jazýček na ose setrvačky), druhá kolmo k první jako **kolíčky vystupující ze stěny kola** (pro popud setrvačce). Setrvačka dostává **popud pouze v jednom směru kyvu** (každý druhý kyv); v druhém směru kyv probíhá volně bez kontaktu s krokem.
 
-První verze (**dvoukolá**) měla dvě samostatná krokoví kola na společné ose; vynalezl ji francouzský hodinář **Jean Baptiste Dutertre** kolem **1724** (Sušický 1900 uvádí 1724, Království hodin „kolem 1725"). Krátce poté **Pierre Le Roy** zjednodušil konstrukci na **jednokolý** typ — jedno kolo se dvěma řadami zubů.
+První verze (**dvoukolá**) měla dvě samostatná krokoví kola na společné ose; vynalezl ji francouzský hodinář **Jean Baptiste Dutertre** kolem **1724** (Sušický 1900 uvádí 1724, Království hodin „kolem 1725“). Krátce poté **Pierre Le Roy** zjednodušil konstrukci na **jednokolý** typ — jedno kolo se dvěma řadami zubů.
 
-Sušický 1900 (s. 287) oceňuje: *„Tento krok jest lepší kroku válcového, poněvadž je pravidelnější, a aby byl možný, třeba celé zařízení velmi dokonale provésti."* — duplexní krok je tedy přesnější, ale **náročnější na výrobu**. Proto se uplatnil hlavně ve **vyšších cenových kategoriích** kapesních hodinek 18.–19. století.
+Sušický 1900 (s. 287) oceňuje: *„Tento krok jest lepší kroku válcového, poněvadž je pravidelnější, a aby byl možný, třeba celé zařízení velmi dokonale provésti.“* — duplexní krok je tedy přesnější, ale **náročnější na výrobu**. Proto se uplatnil hlavně ve **vyšších cenových kategoriích** kapesních hodinek 18.–19. století.
 
-**Varianta seconde morte** (= „mrtvé sekundy") je modifikace, kde sekundová ručka **skáče po celých sekundách** (ne plynule). Setrvačka dostává popud při každém **čtvrtém kyvu**, takže má dvojnásobnou volnost mezi popudy. Tato varianta se objevila i v některých interiérových hodinách (pendulety).
+**Varianta seconde morte** (= „mrtvé sekundy“) je modifikace, kde sekundová ručka **skáče po celých sekundách** (ne plynule). Setrvačka dostává popud při každém **čtvrtém kyvu**, takže má dvojnásobnou volnost mezi popudy. Tato varianta se objevila i v některých interiérových hodinách (pendulety).
 
 ## Konstrukce a princip činnosti
 

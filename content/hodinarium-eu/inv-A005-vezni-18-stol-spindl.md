@@ -75,7 +75,7 @@ Během jednoho dne byl stroj snesen z věže v Budislavi, nakonzervován a vysta
 
 ![Zbytky nápisu na rámu (3)](/img/vez/Budislav/f/napis3.jpg)
 
-Nápis zůstává nezřetelný. Zdá se, že začíná textem „Tyto hodiny…" a končí číslicemi a textem: „…8%77 v Táboře". Znak vypadající jako % by mohl být den / měsíc, tedy 6 / 9. Zbytek nápisu většinou zničila koroze. Nápis vypadá jako zápis o opravě, protože hodiny v této podobě nemohly vzniknout až roku 1877.
+Nápis zůstává nezřetelný. Zdá se, že začíná textem „Tyto hodiny…“ a končí číslicemi a textem: „…8%77 v Táboře“. Znak vypadající jako % by mohl být den / měsíc, tedy 6 / 9. Zbytek nápisu většinou zničila koroze. Nápis vypadá jako zápis o opravě, protože hodiny v této podobě nemohly vzniknout až roku 1877.
 
 Při přesunu expozice do Hodinária v Děčíně byl stroj částečně restaurován. Odrezena byla menší kola a stroj byl vystaven na novém strojanu.
 

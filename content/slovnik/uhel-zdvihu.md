@@ -6,7 +6,7 @@ kategorie: mechanika
 varianty:
   - term: úhel zdvihu
     status: preferred
-    note: 'Standardní moderní termín (Sladkovský 1947, Bureš 1965). Pozn.: výjimečně přípustné použití slova „zdvih", jinak v hodinařině je pro fázi krokového ústrojí kanonické [popud](/slovnik/popud).'
+    note: 'Standardní moderní termín (Sladkovský 1947, Bureš 1965). Pozn.: výjimečně přípustné použití slova „zdvih“, jinak v hodinařině je pro fázi krokového ústrojí kanonické [popud](/slovnik/popud).'
     doloženo: 'Sladkovský 1947'
   - term: úhel popudu
     status: preferred
@@ -18,16 +18,16 @@ prekladyDe:
     zdroj: 'Sladkovský 1947; Martínek–Řehoř 1968 *Mechanische Uhren*'
   - term: Hebung
     genus: f
-    zdroj: 'Berner, *Illustriertes Fachlexikon der Uhrmacherei* (heslo „lift")'
+    zdroj: 'Berner, *Illustriertes Fachlexikon der Uhrmacherei* (heslo „lift“)'
 prekladyEn:
   - term: lift angle
-    zdroj: 'Berner, *Illustrated Professional Dictionary of Horology* („lift of the pallets")'
+    zdroj: 'Berner, *Illustrated Professional Dictionary of Horology* („lift of the pallets“)'
   - term: impulse angle
-    zdroj: 'Berner („impulse angle α")'
+    zdroj: 'Berner („impulse angle α“)'
 prekladyFr:
   - term: angle de levée
     genus: m
-    zdroj: 'Berner, *Dictionnaire professionnel illustré de l''horlogerie* (heslo „levée"); Gros 1913'
+    zdroj: 'Berner, *Dictionnaire professionnel illustré de l''horlogerie* (heslo „levée“); Gros 1913'
 definice: "Úhel, o který se kotva (resp. páčka u páčkového kroku) otočí během [popudu](/slovnik/popud) — od prvního dotyku zubu krokového kola s popudnou plochou palety do okamžiku jejího uvolnění. Souvisí s úhlem zdvihu setrvačky (přes vidličku a vodítko)."
 pribuzne:
   - popud
@@ -70,11 +70,11 @@ Pro Grahamův klidový krok bývá úhel zdvihu palety typicky **2°–3°** (He
 
 ## Reference
 
-> „**Lift of the pallets**: angle through which the lever travels during the impulse of an escape wheel tooth on the pallet."
+> „**Lift of the pallets**: angle through which the lever travels during the impulse of an escape wheel tooth on the pallet.“
 > — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo ID 1993).
 
 > „The **impulse angle** α is the angle through which the lever moves between the first contact of the tooth on the impulse face and the last contact. This angle varies between 8 and 10°. The angle through which the balance travels during the impulse is the **angle of lift of the balance**, which is between 30 and 40°."
-> — BERNER, G.-A. *Illustrated Professional Dictionary of Horology* (heslo „impulse" ID 1836).
+> — BERNER, G.-A. *Illustrated Professional Dictionary of Horology* (heslo „impulse“ ID 1836).
 
 > „**Úhel popudu (úhel zdvihu) je úhel, o nějž se kotva otočí během popudu.** U běžných kotvových kroků činí **5°**, u nejpřesnějších strojů zhruba stejně. **U hodin s dlouhým kyvadlem (vteřinovým) jsou úhly menší — 1° až 1°30'**, neboť dlouhé kyvadlo má malou amplitudu a širší úhel by zbytečně zvětšil ztrátu energie třením. **Všeobecně lze říci, že čím je provedení stroje přesnější, tím menší lze vytvářet úhel záchytu i popudu.**"
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 162 (úhly kotvového kroku podle přesnosti stroje).

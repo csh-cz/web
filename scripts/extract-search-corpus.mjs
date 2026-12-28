@@ -128,6 +128,13 @@ function buildTitle(collection, data, slug) {
   return slug;
 }
 
+/** Zobrazovaná jména hodinářů a stavy, ať se v popisu výsledku neukazují kódy. */
+const JMENA = Object.fromEntries(
+  [...readFileSync(join(ROOT, 'apps/hodinarium-eu/src/data/hodinari.ts'), 'utf8')
+    .matchAll(/slug: '([^']+)',\s*jmeno: '([^']+)'/g)].map((m) => [m[1], m[2]]),
+);
+const STAVY = { in_situ: 'in situ', preneseno: 'přeneseno', ztracene: 'ztracené', znicene: 'zničené' };
+
 /** Vytáhne summary podle kolekce — jiná pole pro různé schémata. */
 function extractSummary(collection, data) {
   if (collection === 'hodinari') return data.shrnuti ?? '';
@@ -136,9 +143,9 @@ function extractSummary(collection, data) {
     // aby search excerpt nebyl prázdný / matoucí.
     if (data.poznamka) return String(data.poznamka);
     const parts = [];
-    if (data.hodinar || data.hodinarText) parts.push(`Hodinář: ${data.hodinar || data.hodinarText}`);
+    if (data.hodinar || data.hodinarText) parts.push(`Hodinář: ${JMENA[data.hodinar] ?? data.hodinarText ?? data.hodinar}`);
     if (data.krok) parts.push(`krok ${data.krok}`);
-    if (data.stav && data.stav !== 'neznamy') parts.push(`stav: ${data.stav}`);
+    if (data.stav && data.stav !== 'neznamy') parts.push(`stav: ${STAVY[data.stav] ?? data.stav}`);
     if (data.rok) parts.push(`rok ${data.rok}`);
     return parts.join(', ') || 'Záznam v Soupisu věžních hodin';
   }

@@ -20,4 +20,4 @@ karta:
 
 Stolní **světové hodiny** v průhledném akrylátovém bloku. Quartzový strojek pohání centrální dvanáctihodinový číselník umístěný nad polární projekcí mapy severní polokoule; kolem něj je vnější 24hodinová stupnice a věnec s názvy světových měst a časových pásem (GMT — Londýn / Akkra, Brusel–Amsterdam–Paříž–Madrid–Berlín–Řím, Moskva–Rijád–Kuvajt, Teherán, Dubaj, Hongkong–Tchaj-pej–Manila, Tokio–Soul–Okinawa, New York–Washington, Mexico City–Chicago, Los Angeles–San Francisco a další, až po datovou hranici).
 
-Jde o **propagační hodiny letecké společnosti Thai Airways International** — na číselníku je logo orchideje s nápisem „Thai" a označení „Quartz".
+Jde o **propagační hodiny letecké společnosti Thai Airways International** — na číselníku je logo orchideje s nápisem „Thai“ a označení „Quartz“.

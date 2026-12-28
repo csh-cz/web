@@ -42,7 +42,7 @@ references:
     key: mr-1964
   - bibKey: martinekMechanischeUhren1968
     title: "Martínek B., Řehoř J., *Mechanische Uhren*. SNTL/DE překlad, Praha 1968."
-    note: 'Zentralrad / Minutenrad — most k DE/EN/FR terminologii (centre wheel, roue de centre). Pozn.: cs „centrální převodovka" je popisný úzus; primární odborný termín je [minutové kolo](/slovnik/minutove-kolo).'
+    note: 'Zentralrad / Minutenrad — most k DE/EN/FR terminologii (centre wheel, roue de centre). Pozn.: cs „centrální převodovka“ je popisný úzus; primární odborný termín je [minutové kolo](/slovnik/minutove-kolo).'
     key: mr-1968
 ---
 
@@ -53,7 +53,7 @@ references:
 - Otáčí se **přesně jednou za hodinu** (60 minut)
 - Na její osu je nasazena **minutová ručka**, která stejnou rychlostí obíhá číselník
 - Z ní se převodem **1 : 12** odvozuje hodinová ručka (osa hodinové ručky je obvykle dutá kolem osy centrálního kola)
-- Z ní se převodem **1 : 60** odvozuje sekundová ručka (pokud je středová) — nebo se sekundová ručka pohání samostatným kolem („malá sekundovka")
+- Z ní se převodem **1 : 60** odvozuje sekundová ručka (pokud je středová) — nebo se sekundová ručka pohání samostatným kolem („malá sekundovka“)
 
 ## Funkce v různých typech hodin
 
@@ -66,9 +66,9 @@ references:
 
 ## V Čechách — terminologická poznámka
 
-Český termín *centrální převodovka* je **používán okrajově** — častější je popis **„centrální (středové) kolo"** nebo **„kolo s minutovou ručkou"**. Anglický pojem *centre wheel* je v hodinářské literatuře (Reid 1859, Britten 1922) standardní, v české odborné literatuře (Sladkovský 1947, Hajn 1953, Bureš 1965) se používá popisně.
+Český termín *centrální převodovka* je **používán okrajově** — častější je popis **„centrální (středové) kolo“** nebo **„kolo s minutovou ručkou“**. Anglický pojem *centre wheel* je v hodinářské literatuře (Reid 1859, Britten 1922) standardní, v české odborné literatuře (Sladkovský 1947, Hajn 1953, Bureš 1965) se používá popisně.
 
-V kontextu **věžních hodin** a **orlojů** se mluví o **„hlavním kole minutové převodovky"** nebo prostě o **„minutovém kole"** (např. v restaurátorské dokumentaci Petra Skály).
+V kontextu **věžních hodin** a **orlojů** se mluví o **„hlavním kole minutové převodovky“** nebo prostě o **„minutovém kole“** (např. v restaurátorské dokumentaci Petra Skály).
 
 ## Související
 

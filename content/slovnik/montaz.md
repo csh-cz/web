@@ -16,7 +16,7 @@ prekladyDe:
     zdroj: 'Mezinárodní technický termín; Špatný 1882 nepokrývá (moderní pojem).'
   - term: Zusammenbau
     genus: m
-    zdroj: 'DE — doslova „spojení dohromady".'
+    zdroj: 'DE — doslova „spojení dohromady“.'
 prekladyEn:
   - term: assembly
     zdroj: 'Mezinárodní technický termín.'
@@ -37,7 +37,7 @@ pribuzne:
 references:
   - bibKey: skalaZaverecnaZpravaRestaurovani2019
     title: 'Skála P., *Závěrečná zpráva o restaurování věžních hodin kostela sv. Jiljí v Markvarticích*. 2019.'
-    citace: '„Stroj orloje byl po skončení restaurátorského zásahu zpětně namontován ve věži a uveden do zkušebního chodu."'
+    citace: '„Stroj orloje byl po skončení restaurátorského zásahu zpětně namontován ve věži a uveden do zkušebního chodu.“'
     key: skala-2019
     zoteroKey: 2JSQST94
   - bibKey: skalaZaverecnaZpravaRestaurovani2018
@@ -69,8 +69,8 @@ references:
 
 - **Originální díly do originálních pozic** — každý díl musel být při demontáži označen číslem; smysl otáčení kol, polohy paliček, orientace palet musí odpovídat originálu
 - **Klínové spoje** zachovat — u klečových rámů 14.–18. století (Pražský orloj, Olomoucký orloj, Markvartice) se rám nespojuje šrouby, ale klíny zatlučenými do drážek (Skála 2018)
-- **Žádný silový zásah** — pokud něco „nejde dohromady", **nikdy nesilou**; vždy najít chybu (špatné označení, opomenutý díl, deformace)
-- **Závaží/pera nasadit až po kontrole** — bez nich kontrolujeme volnost chodu „rukou"; až po ověření přidat hnací sílu
+- **Žádný silový zásah** — pokud něco „nejde dohromady“, **nikdy nesilou**; vždy najít chybu (špatné označení, opomenutý díl, deformace)
+- **Závaží/pera nasadit až po kontrole** — bez nich kontrolujeme volnost chodu „rukou“; až po ověření přidat hnací sílu
 
 ### Specifika věžních strojů
 

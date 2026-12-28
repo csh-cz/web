@@ -265,7 +265,7 @@ const personJsonLd = hasType(hodinar, 'osoba')
         <Content components={CSH_CONTENT_COMPONENTS} />
       )}
 
-      {/* Veřejná „profil je stub" hláška: pokud MDX neexistuje,
+      {/* Veřejná „profil je stub“ hláška: pokud MDX neexistuje,
           NEBO pokud existuje jen kvůli CMS s frontmatter `isStub: true`. */}
       {(!hasFull || medailon?.data.isStub) && (
         <div class="hodinar-stub-note">

@@ -3,7 +3,7 @@
  *
  * Soupis nejstarších doložených městských (a několika hradních) hodin
  * a orlojů v zemích Koruny české, vytěžený z autorovy Zotero kolekce
- * „Nejstarší hodiny v českých zemích". Každé město = nejstarší doložený
+ * „Nejstarší hodiny v českých zemích“. Každé město = nejstarší doložený
  * záznam o hodinách; u velkých center (Praha, Olomouc) i více datapointů.
  *
  * `presnost` rozlišuje sílu dokladu:
@@ -28,7 +28,7 @@ export interface NejstarsiHodiny {
   /** Krátký popis dokladu (co je k roku doloženo). */
   doklad: string;
   presnost: Presnost;
-  /** Krátká citace pramene („Autor rok — Titul" nebo „rkp." u archivní pozn.). */
+  /** Krátká citace pramene („Autor rok — Titul“ nebo „rkp.“ u archivní pozn.). */
   pramen: string;
   /** Lokální Zotero item key (editorský, nerenderuje se). */
   zoteroKey?: string;
@@ -77,7 +77,7 @@ export const nejstarsiHodiny: NejstarsiHodiny[] = [
     rokText: '1377',
     mesto: 'Zhořelec',
     region: 'luzice',
-    doklad: 'Zmínka „domus Orleyste" v radních účtech; roku 1381 první výslovné „horologium". Zhořelec patřil k Horní Lužici, součásti Zemí koruny české od r. 1319/1329 (Jan Lucemburský) do bitvy na Bílé hoře, resp. Pražského míru 1635, kdy byla Lužice postoupena Sasku.',
+    doklad: 'Zmínka „domus Orleyste“ v radních účtech; roku 1381 první výslovné „horologium“. Zhořelec patřil k Horní Lužici, součásti Zemí koruny české od r. 1319/1329 (Jan Lucemburský) do bitvy na Bílé hoře, resp. Pražského míru 1635, kdy byla Lužice postoupena Sasku.',
     presnost: 'dolozeno',
     pramen: 'Jecht 1910 — Codex diplomaticus Lusatiae Superioris',
     zoteroKey: 'N4BXBQSK',
@@ -88,7 +88,7 @@ export const nejstarsiHodiny: NejstarsiHodiny[] = [
     rokText: '1361–1403',
     mesto: 'Praha',
     region: 'cechy',
-    doklad: 'Nejstarší jmenovitě doložený pražský hodinář — Martin „horologista, orlogiator, magister orlogii", titulovaný „Orologiator imperatoris" (dvorní hodinář Karla IV.). 1361 koupil dům 39/I + dům v Plathnergasse od malíře Jaxy. 1379 doložen ve sporu s kanovníkem Janem Tostem. † před 1403.',
+    doklad: 'Nejstarší jmenovitě doložený pražský hodinář — Martin „horologista, orlogiator, magister orlogii“, titulovaný „Orologiator imperatoris“ (dvorní hodinář Karla IV.). 1361 koupil dům 39/I + dům v Plathnergasse od malíře Jaxy. 1379 doložen ve sporu s kanovníkem Janem Tostem. † před 1403.',
     presnost: 'dolozeno',
     pramen: 'Tomek — Základy starého místopisu Pražského, Rejstřík osobních jmen, s. 92; Tadra 1896 — Soudní akta III, s. 343; Fischer 1966',
     zoteroKey: 'CGCLGE2L',
@@ -110,7 +110,7 @@ export const nejstarsiHodiny: NejstarsiHodiny[] = [
     rokText: '1392',
     mesto: 'Olomouc',
     region: 'morava',
-    doklad: '„Rector orologii" Mikuláš — raný správce městských hodin na Moravě.',
+    doklad: '„Rector orologii“ Mikuláš — raný správce městských hodin na Moravě.',
     presnost: 'dolozeno',
     pramen: 'Drábek 1957 — Olomoucký orloj',
     zoteroKey: 'WXVBZHNE',
@@ -277,7 +277,7 @@ export const nejstarsiHodiny: NejstarsiHodiny[] = [
     rokText: '1591–1614 — † 1846',
     mesto: 'Ústí nad Labem',
     region: 'cechy',
-    doklad: 'Astronomický orloj na renesanční ústecké radnici (dokončení 1591 dle Sonnewenda, stržená 1846): bití na čtvrti, figurální automat (pohyb rukou a úst), ukazatel planet a Měsíce. Tichtenbaum (1614) jej zařazuje k „českým hodinám" (24hodinové počítání po staroměstském způsobu), na rozdíl od „německých" hodin na domě bratrstva Božího Těla (1613). Sonnewend (1855) zaznamenává na fasádě radnice letopočty 1591 (se zkratkou G. W., patrně pobožná invokace „Gott walte") a 1774 (J. J. N. Anno = In Iesu Nomine, „Ve jménu Ježíšově") — vážou se k zhotovení a opravě budovy. Autor stroje neznámý.',
+    doklad: 'Astronomický orloj na renesanční ústecké radnici (dokončení 1591 dle Sonnewenda, stržená 1846): bití na čtvrti, figurální automat (pohyb rukou a úst), ukazatel planet a Měsíce. Tichtenbaum (1614) jej zařazuje k „českým hodinám“ (24hodinové počítání po staroměstském způsobu), na rozdíl od „německých“ hodin na domě bratrstva Božího Těla (1613). Sonnewend (1855) zaznamenává na fasádě radnice letopočty 1591 (se zkratkou G. W., patrně pobožná invokace „Gott walte“) a 1774 (J. J. N. Anno = In Iesu Nomine, „Ve jménu Ježíšově“) — vážou se k zhotovení a opravě budovy. Autor stroje neznámý.',
     presnost: 'dolozeno',
     pramen: 'Tichtenbaum 1614 — Usta ad Albim delineata, cit. Marian 1903 (Alt-Aussig), s. 9; Sonnewend 1855 (Geschichte der königlichen Freistadt Aussig, 2. vyd.), s. 190–191',
     zoteroKey: 'PINZU39Z',
@@ -288,7 +288,7 @@ export const nejstarsiHodiny: NejstarsiHodiny[] = [
     rokText: '1575–1598',
     mesto: 'Litoměřice',
     region: 'cechy',
-    doklad: 'Smlouva ve středu po sv. Lucii 1575 mezi purkmistrem a Pavlem Frejlichem na orloj „jako v Praze na Starým Městě a ještě mnohem nad pražský způsobnější", za 400 kop míšenských. Stroj 1578 dodán, ale neinstalován; starší syn Vavřinec přijel zkontrolovat, ale záhy zemřel a k dokončení nedošlo. Roku 1598 zakázku na dokončení převzal mladší syn Adam Frejlich. Orloj sloužil ještě ve 30. letech 19. století, dnes nedochován.',
+    doklad: 'Smlouva ve středu po sv. Lucii 1575 mezi purkmistrem a Pavlem Frejlichem na orloj „jako v Praze na Starým Městě a ještě mnohem nad pražský způsobnější“, za 400 kop míšenských. Stroj 1578 dodán, ale neinstalován; starší syn Vavřinec přijel zkontrolovat, ale záhy zemřel a k dokončení nedošlo. Roku 1598 zakázku na dokončení převzal mladší syn Adam Frejlich. Orloj sloužil ještě ve 30. letech 19. století, dnes nedochován.',
     presnost: 'dolozeno',
     pramen: 'Archiv města Litoměřice, Pamětní kniha městských písařů 1570–1612, sig. I V B 1 a, fol. 48; Knespl 2024 (SOkA Litoměřice, IV D 2:3.5.1)',
     zoteroKey: '92N69QIX',

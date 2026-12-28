@@ -33,7 +33,7 @@ Sladkovský 1947 dokumentuje **rozvoj** od počátku 19. století:
  dřevo, Sasko sklářství)
 - **1740–1850** — **dřevěné stroje**, **lacquer šild** číselníky;
  **švarcvaldské obchodní karavany** rozvážely hodiny po Evropě
- (Holzuhrenträger), v ČR nazývané **„švarcvaldky"**
+ (Holzuhrenträger), v ČR nazývané **„švarcvaldky“**
 - **1805** — Michael Dorer v Furtwangenu zavádí mosazné kolo
 - **1840** — **Lorenz Bob** ve Furtwangenu začíná vyrábět **mosazné
  stroje** dle vídeňského vzoru
@@ -53,7 +53,7 @@ Sladkovský 1947 dokumentuje **rozvoj** od počátku 19. století:
  tažné péro, miniaturní
 
 V Čechách jsou švarcvaldky **významný importovaný produkt** —
-hodinarium-eu sbírka má samostatnou kategorii **„svarcvaldky"** s
+hodinarium-eu sbírka má samostatnou kategorii **„svarcvaldky“** s
 desítkami exemplářů (různá období, různé typy).
 
 ## Příbuzné termíny
@@ -63,13 +63,13 @@ desítkami exemplářů (různá období, různé typy).
 
 ## Reference
 
-> „Schwarzwalder Uhr → černoleské hodiny."
+> „Schwarzwalder Uhr → černoleské hodiny.“
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882, heslo Schwarzwald.
 
-> „V 19. století zkvétal průmysl hodinářský v Černolesí ustavičně. Všechny druhy velkých hodin byly tam vyráběny v nesčetných dílnách se 3—20 dělníky. V roce 1885 zaměstnáno bylo v 92 obcích 1.429 mistrů se 7.526 pomocníky výrobou hodin."
+> „V 19. století zkvétal průmysl hodinářský v Černolesí ustavičně. Všechny druhy velkých hodin byly tam vyráběny v nesčetných dílnách se 3—20 dělníky. V roce 1885 zaměstnáno bylo v 92 obcích 1.429 mistrů se 7.526 pomocníky výrobou hodin.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-> „[1840] začal tam Lorenc Bob vyráběti stroje mosazné, zprvu jednodenní a později i osmidenní podle vzoru vídeňského."
+> „[1840] začal tam Lorenc Bob vyráběti stroje mosazné, zprvu jednodenní a později i osmidenní podle vzoru vídeňského.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
 <!-- Obrázky: zatím chybí — návrh: Lackschilduhr 1820 dial + Kuckucksuhr Ketterer styl + foto Hodinária švarcvaldská kolekce -->

@@ -13,13 +13,13 @@ references:
     title: ''
     citace: ''
     pages: ''
-    note: 'Heslové *Raflje, rafika čes. stylus Griffel*: „starší tvar jest rafije ze řec.-lat. *grafion — stylus*, lat. *graphium — Griffel*; počát. souhláska odražena tak jako ve řec. střed. *rafis* na místě *grafis — penicillus*". MATZENAUER, Antonín. *Cizí slova ve slovanských řečech*. Brno: Matice moravská, 1870.'
+    note: 'Heslové *Raflje, rafika čes. stylus Griffel*: „starší tvar jest rafije ze řec.-lat. *grafion — stylus*, lat. *graphium — Griffel*; počát. souhláska odražena tak jako ve řec. střed. *rafis* na místě *grafis — penicillus*“. MATZENAUER, Antonín. *Cizí slova ve slovanských řečech*. Brno: Matice moravská, 1870.'
     key: matzenauer-1870
   - bibKey: taborskyzklokotskehoryZpravaStaromestskemOrloji1570
     title: ''
     citace: ''
     pages: ''
-    note: 'Středověká alternativa *rafije* — Táborský používá **ruka**: „Vsazená jest ruka pozlacená, kteráž ukazuje na počet hodin." Termín *rafije* ani *rafika* zde nezná.'
+    note: 'Středověká alternativa *rafije* — Táborský používá **ruka**: „Vsazená jest ruka pozlacená, kteráž ukazuje na počet hodin.“ Termín *rafije* ani *rafika* zde nezná.'
     key: taborsky-1570
 poslednRevize: ''
 ---
@@ -67,6 +67,6 @@ V Hodináriu volíme jednotně [**ručka**](/slovnik/ruka-orloje) napříč vše
 
 Slovo _rafije_ zachoval Jaroslav Seifert v básnickém obraze:
 
-> „Ať třeba sněží na rafije, náš únor patří do jara."
+> „Ať třeba sněží na rafije, náš únor patří do jara.“
 
 Pro hodináře je to dnes spíš poetická vzpomínka než pracovní termín.

@@ -40,7 +40,7 @@ references:
     key: bures-1965
   - bibKey: martinekZakladyHodinarstvi1964
     title: "Základy hodinářství"
-    note: 'Bicí mechanika podrobně (kap. *Bicí stroj*, obr. 86 *„Bicí stroj půlový"*); časování úderů, intervaly, vztah ke kroku.'
+    note: 'Bicí mechanika podrobně (kap. *Bicí stroj*, obr. 86 *„Bicí stroj půlový“*); časování úderů, intervaly, vztah ke kroku.'
     key: mr-1964
   - bibKey: martinekMechanischeUhren1968
     title: "Martínek B., Řehoř J., *Mechanische Uhren*. SNTL/DE překlad, Praha 1968."

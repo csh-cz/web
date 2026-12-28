@@ -16,7 +16,7 @@ varianty:
 prekladyDe:
   - term: Steigrad
     genus: n
-    zdroj: 'DE etymologický původ — Steigrad přesně odpovídá českému „krokové kolo" (Špatný 1882: Steigrad → kolo stupní; Sladkovský 1947)'
+    zdroj: 'DE etymologický původ — Steigrad přesně odpovídá českému „krokové kolo“ (Špatný 1882: Steigrad → kolo stupní; Sladkovský 1947)'
   - term: Hemmungsrad
     genus: n
     zdroj: 'DE moderní — krokové kolo (Berner FHS)'
@@ -39,16 +39,16 @@ references:
     citace: "Druhé kolo … s svým triblíkem, jenž slove štegrad."
     note: "Rukopis AHMP, fond 3 (Sbírka úředních knih a rukopisů), sign. 1867."
   - bibKey: teigeJanaTaborskehoKlokotske1901
-    note: 'Tištěná edice s úvodem (J. Teige, Praha 1901). Editor Teige v pozn. [4] explicitně uvádí: „Z něm. Steigrad".'
+    note: 'Tištěná edice s úvodem (J. Teige, Praha 1901). Editor Teige v pozn. [4] explicitně uvádí: „Z něm. Steigrad“.'
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Heslo Steigrad → kolo stupní; v 19. století „kolo stupní" / „stupník" (Sladkovský 1947), v moderní cs „krokové kolo" (Bureš 1965).'
+    note: 'Heslo Steigrad → kolo stupní; v 19. století „kolo stupní“ / „stupník“ (Sladkovský 1947), v moderní cs „krokové kolo“ (Bureš 1965).'
     key: spatny-1882
 ---
 
 ## Výklad
 
-Slovo je germanismus přejatý z hodinářské terminologie německých dílen 15.–16. století. V moderní češtině nahrazeno termínem **krokové kolo**. Editor Teige 1901 v pozn. [4] explicitně uvádí: „Z něm. Steigrad."
+Slovo je germanismus přejatý z hodinářské terminologie německých dílen 15.–16. století. V moderní češtině nahrazeno termínem **krokové kolo**. Editor Teige 1901 v pozn. [4] explicitně uvádí: „Z něm. Steigrad.“
 
 ## Příbuzné termíny
 

@@ -28,13 +28,13 @@ function surnameOf(jmeno: string): string {
 }
 
 /**
- * Display formát „Příjmení, Jméno suffix" pro listingy (snadnější skenování).
- *   „Jan Janata" → „Janata, Jan"
- *   „Jan Prokeš ml." → „Prokeš, Jan ml."
- *   „L. Hainz" → „Hainz, L." (iniciála zachována)
+ * Display formát „Příjmení, Jméno suffix“ pro listingy (snadnější skenování).
+ *   „Jan Janata“ → „Janata, Jan“
+ *   „Jan Prokeš ml.“ → „Prokeš, Jan ml.“
+ *   „L. Hainz“ → „Hainz, L.“ (iniciála zachována)
  * Zachované v natural form:
- *   Parentézy („Bisswangerové (rod …)"), kompozity („A + B"),
- *   lowercase start („dílna X"), akronym prefix („OPP Vyškov"), single-token.
+ *   Parentézy („Bisswangerové (rod …)“), kompozity („A + B“),
+ *   lowercase start („dílna X“), akronym prefix („OPP Vyškov“), single-token.
  */
 function lastFirst(jmeno: string): string {
   const trimmed = jmeno.trim();

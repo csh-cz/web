@@ -38,7 +38,7 @@ references:
   - bibKey: kralovstviHodin
     title: "Království hodin — Slovníček"
     url: "https://kralovstvihodin.cz/slovnicek/"
-    note: "„krok kotvový pružinový (systém riefler) — krok vynalezený mnichovským hodinářem Sigmundem Rieflerem, určen pro velmi přesné kyvadlové hodiny. Pochází z posledního desetiletí 19. století. Závěsné pružiny kyvadla jsou současně pružinami popudnými. Kotva kroku uložena na achátovém břitu."
+    note: "„krok kotvový pružinový (systém riefler) — krok vynalezený mnichovským hodinářem Sigmundem Rieflerem, určen pro velmi přesné kyvadlové hodiny. Pochází z posledního desetiletí 19. století. Závěsné pružiny kyvadla jsou současně pružinami popudnými. Kotva kroku uložena na achátovém břitu.“"
     key: kh-rieflerov
   - bibKey: buresHodinoveStroje1965
     title: "Bureš J., *Hodinové stroje I*. SPN, Praha 1965."

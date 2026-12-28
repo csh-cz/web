@@ -6,7 +6,7 @@ kategorie: mechanika
 varianty:
   - term: vačka
     status: preferred
-    note: 'Primární cs odborný termín — Martínek–Řehoř 1964 systematicky (obr. 86 „vačka s podávacím kolíkem", s. 93 a 37× v knize). Univerzální strojírenský termín převzatý do hodinařiny.'
+    note: 'Primární cs odborný termín — Martínek–Řehoř 1964 systematicky (obr. 86 „vačka s podávacím kolíkem“, s. 93 a 37× v knize). Univerzální strojírenský termín převzatý do hodinařiny.'
     doloženo: 'Martínek–Řehoř 1964, s. 93, obr. 86'
   - term: vačka s podávacím kolíkem
     status: preferred
@@ -15,13 +15,13 @@ varianty:
 prekladyDe:
   - term: Kurvenscheibe
     genus: f
-    zdroj: 'Berner, *Illustriertes Fachlexikon der Uhrmacherei* (heslo „cam" → Kurvenscheibe)'
+    zdroj: 'Berner, *Illustriertes Fachlexikon der Uhrmacherei* (heslo „cam“ → Kurvenscheibe)'
   - term: Nocken
     genus: m
     note: 'Obecný DE termín pro vačku/výstupek'
 prekladyEn:
   - term: cam
-    zdroj: 'Berner, *Illustrated Professional Dictionary of Horology* (heslo „cam" ID 535)'
+    zdroj: 'Berner, *Illustrated Professional Dictionary of Horology* (heslo „cam“ ID 535)'
 prekladyFr:
   - term: came
     genus: f
@@ -44,7 +44,7 @@ references:
   - key: berner-cam
     title: 'Illustrated Professional Dictionary of Horology'
     citace: 'cam n. came n. f. Kurvenscheibe f. In a machine, a part whose profile is calculated in such a way that it can be used to transmit or transform a movement. In general, cams are metal discs with defined profiles, whose function, as they rotate, is to transform a circular motion into a linear or other kind of motion.'
-    note: 'dictionary.fhs.swiss (heslo „cam" ID 535).'
+    note: 'dictionary.fhs.swiss (heslo „cam“ ID 535).'
 ---
 
 ## Výklad
@@ -58,7 +58,7 @@ references:
 - **[Srdcovka](/slovnik/srdcovka)** — speciální vačka tvaru srdce u bicích strojů typu I (s [kolem závěrkovým](/slovnik/kolo-zaverkove)), aretující polohu kola.
 
 #### Opakovací hodinky
-- **Snail** (závitová vačka) — Berner cituje 6 typů: hodinová, čtvrťová, půlčtvrťová, pětiminutová, minutová, perpetuální kalendářní. Při „dotaze" hodinek na čas (stisknutí spouště) snail vačka **odpočítá počet úderů** podle své okamžité polohy.
+- **Snail** (závitová vačka) — Berner cituje 6 typů: hodinová, čtvrťová, půlčtvrťová, pětiminutová, minutová, perpetuální kalendářní. Při „dotaze“ hodinek na čas (stisknutí spouště) snail vačka **odpočítá počet úderů** podle své okamžité polohy.
 
 #### Komplikace
 - **Vačka chronografu** (chronograph cam) — tvaru srdce, pro reset chronografových sekund.
@@ -71,9 +71,9 @@ references:
 
 ### Berner: kompletní geometrický popis
 
-Berner *(heslo „cam" ID 535)*:
+Berner *(heslo „cam“ ID 535)*:
 
-> *„In general, cams are metal discs with defined profiles, whose function, as they rotate, is to transform a circular motion into a linear or other kind of motion. Cams are used in almost all automated machine tools."*
+> *„In general, cams are metal discs with defined profiles, whose function, as they rotate, is to transform a circular motion into a linear or other kind of motion. Cams are used in almost all automated machine tools.“*
 
 V hodinářském stroji jde tedy o jeden z **nejuniverzálnějších mechanických prvků** — najdeme ho v každém bicím stroji, opakovací hodinkách, chronografu, kalendářní komplikaci, i v gravitačním kroku.
 
@@ -83,8 +83,8 @@ V hodinářském stroji jde tedy o jeden z **nejuniverzálnějších mechanický
 
 ## Reference
 
-> „Popíšeme si činnost při odbíjení celých hodin. Spouštěcí palec ručkového pastorku pomalu zdvihá spouštěcí páku, která svým druhým ramenem nadzdvihuje zapadací páku, **až její kolík vystoupí ze zářezu vačky**. Tím jsou **vačka a náběžné kolo uvolněny**."
+> „Popíšeme si činnost při odbíjení celých hodin. Spouštěcí palec ručkového pastorku pomalu zdvihá spouštěcí páku, která svým druhým ramenem nadzdvihuje zapadací páku, **až její kolík vystoupí ze zářezu vačky**. Tím jsou **vačka a náběžné kolo uvolněny**.“
 > — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 93–94, obr. 86.
 
 > „**cam** n. **came** n. f. **Kurvenscheibe** f. In a machine, a part whose profile is calculated in such a way that it can be used to transmit or transform a movement. In general, cams are metal discs with defined profiles, whose function, as they rotate, is to transform a circular motion into a linear or other kind of motion."
-> — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „cam" ID 535).
+> — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „cam“ ID 535).

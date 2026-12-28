@@ -33,11 +33,11 @@ Sušický 1900 popisuje **4 základní typy** kompenzace podle umístění:
 3. **Na tyči kyvadlové** — roštové kyvadlo (5 ocel + 4 mosaz)
 4. **Na čočce** — modernější varianta
 
-> „Aby se vyrovnal vliv teploty, … musí býti postaráno o zvláštní zařízení kyvadla, kterému se říká kompenzace t. j. vyrovnání. Kompensací má se předejiti všem změnám kyvadla, aby se jeho délka neměnila teplem."
+> „Aby se vyrovnal vliv teploty, … musí býti postaráno o zvláštní zařízení kyvadla, kterému se říká kompenzace t. j. vyrovnání. Kompensací má se předejiti všem změnám kyvadla, aby se jeho délka neměnila teplem.“
 
 Klíčové vynálezy:
 - **George Graham 1721** — rtuťové kyvadlo (rtuť v nádobě se roztáhne nahoru, zatímco tyč dolů; doba kyvu konstantní)
-- **George Graham 1721** — roštové kompensační kyvadlo (Sladkovský: „v roce 1721 rtuťové a roštové kompensační kyvadlo")
+- **George Graham 1721** — roštové kompensační kyvadlo (Sladkovský: „v roce 1721 rtuťové a roštové kompensační kyvadlo“)
 - **John Harrison 1726** — gridiron pendulum (rošt) — předchozí Grahamova konstrukce
 - **John Arnold 1780** — kompensační (bimetalová) setrvačka pro chronometry
 - **Charles Édouard Guillaume 1896** — slitina **invar** (nikl-ocel), eliminuje potřebu mechanické kompenzace pro běžné chody
@@ -45,7 +45,7 @@ Klíčové vynálezy:
 **Setrvačka kompensační** (Sušický 1900, Sladkovský 1947): obroučky setrvačky jsou **bimetalové** (ocel zevně + mosaz uvnitř, nebo opačně). Při zahřátí se obroučky více zaoblí dovnitř → setrvačný moment klesne → doba kyvu se zkrátí, čímž se vyrovná zpomalení vlivem prodloužení vlásku.
 
 **Praktická úprava kompenzace** (Sladkovský 1947):
-> „Jdou-li hodiny ve vyšší teplotě pozdě, je to důkazem, že kompensace je nedostatečnou a že třeba zinkovou trubku prodloužiti."
+> „Jdou-li hodiny ve vyšší teplotě pozdě, je to důkazem, že kompensace je nedostatečnou a že třeba zinkovou trubku prodloužiti.“
 
 ## Příbuzné termíny
 
@@ -53,16 +53,16 @@ Klíčové vynálezy:
 
 ## Reference
 
-> „Aby se vyrovnal vliv teploty, tak jako je u hodin věžních, musí býti postaráno o zvláštní zařízení kyvadla, kterému se říká kompenzace t. j. vyrovnání."
+> „Aby se vyrovnal vliv teploty, tak jako je u hodin věžních, musí býti postaráno o zvláštní zařízení kyvadla, kterému se říká kompenzace t. j. vyrovnání.“
 > — SUŠICKÝ, V. R. *Hodinářství.* 1900, kapitola Kompenzace.
 
-> „Kromě tohoto důležitého vynálezu podařilo se ještě Grahamovi sestrojiti v roce 1721 rtuťové a roštové kompensační kyvadlo, čímž i vliv různé teploty na chod hodin byl z valné části vyrovnán."
+> „Kromě tohoto důležitého vynálezu podařilo se ještě Grahamovi sestrojiti v roce 1721 rtuťové a roštové kompensační kyvadlo, čímž i vliv různé teploty na chod hodin byl z valné části vyrovnán.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-> „U kapesních hodin a lodních chronometrů vyrovnává vliv různé teploty setrvačka kompensační, sestrojená ze dvou kovů o nestejném koefficientu roztaživosti, ocele a mosazi."
+> „U kapesních hodin a lodních chronometrů vyrovnává vliv různé teploty setrvačka kompensační, sestrojená ze dvou kovů o nestejném koefficientu roztaživosti, ocele a mosazi.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-> „Compensation f. vyrovnání, kompensace. Compensationspendel m. kyvadlo vyrovnávací."
+> „Compensation f. vyrovnání, kompensace. Compensationspendel m. kyvadlo vyrovnávací.“
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882.
 
 <!-- Obrázky: zatím chybí — návrh: schéma roštového kyvadla z Sladkovského 1947, foto kompensační setrvačky -->

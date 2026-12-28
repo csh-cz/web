@@ -9,7 +9,7 @@ varianty:
     doloženo: 'Táborský 1570'
   - term: palčík
     status: archaic
-    note: 'Deminutiv k „palec" — drobnější verze spouštěcího prvku.'
+    note: 'Deminutiv k „palec“ — drobnější verze spouštěcího prvku.'
   - term: spouštěcí palec
     status: preferred
     note: 'Moderní cs ekvivalent (Bureš, MR 1964) — viz [palec](/slovnik/palec).'
@@ -48,7 +48,7 @@ references:
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Heslo Hebenagel (= zvedací kolík) — DE odpovídající Táborského „palice" jako spouštěcí palec staročes. orlojového bicího ústrojí.'
+    note: 'Heslo Hebenagel (= zvedací kolík) — DE odpovídající Táborského „palice“ jako spouštěcí palec staročes. orlojového bicího ústrojí.'
     key: spatny-1882
 ---
 

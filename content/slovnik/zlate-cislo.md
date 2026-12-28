@@ -32,11 +32,11 @@ pribuzne:
 isStub: true
 references:
   - bibKey: taborskyzklokotskehoryZpravaStaromestskemOrloji1570
-    note: 'TÁBORSKÝ, Jan. *Zpráva o orloji pražském* (1570). Mezi novými indikátory uvádí „zlatý počet".'
+    note: 'TÁBORSKÝ, Jan. *Zpráva o orloji pražském* (1570). Mezi novými indikátory uvádí „zlatý počet“.'
   - bibKey: teigeJanaTaborskehoKlokotske1901
     note: 'Tištěná edice Táborského (J. Teige, Praha 1901).'
   - bibKey: balbinAdmirandumRarumOpus1681
-    note: 'BALBÍN, B. (Šlajer). *Admirandum… Horologium*. Praha 1681. — Mezi funkcemi orloje uvádí „aureus numerus".'
+    note: 'BALBÍN, B. (Šlajer). *Admirandum… Horologium*. Praha 1681. — Mezi funkcemi orloje uvádí „aureus numerus“.'
 ---
 
 ## Výklad

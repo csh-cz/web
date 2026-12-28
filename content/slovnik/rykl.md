@@ -9,7 +9,7 @@ varianty:
     doloženo: 'Táborský 1570'
   - term: ryklík
     status: archaic
-    note: 'Deminutiv k „rykl".'
+    note: 'Deminutiv k „rykl“.'
   - term: spouštěcí západka
     status: preferred
     note: 'Moderní cs ekvivalent — viz [spoušť](/slovnik/spoust) + [raménko (zapadací)](/slovnik/ramenko).'
@@ -49,7 +49,7 @@ references:
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Hesla Rückel-, Auslösehebel — DE odpovídající Táborského „ryklu" jako spouštěcí páka bicího stroje. V moderní cs: spouštěcí západka / spouštěcí páka.'
+    note: 'Hesla Rückel-, Auslösehebel — DE odpovídající Táborského „ryklu“ jako spouštěcí páka bicího stroje. V moderní cs: spouštěcí západka / spouštěcí páka.'
     key: spatny-1882
 ---
 

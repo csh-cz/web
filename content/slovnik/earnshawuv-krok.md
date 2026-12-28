@@ -52,12 +52,12 @@ references:
   - bibKey: kralovstviHodin
     title: "Království hodin — Slovníček"
     url: "https://kralovstvihodin.cz/slovnicek/"
-    note: "„krok chronometrický earnshawův — krok Thomase Earnshawa (1749–1814) patřící do skupiny volných zarážkových kroků."
+    note: "„krok chronometrický earnshawův — krok Thomase Earnshawa (1749–1814) patřící do skupiny volných zarážkových kroků.“"
     key: kh-earnshawuv
   - bibKey: bernerFHS
     title: "Berner G.-A., *Illustrated Professional Dictionary of Horology*."
     pages: "ID 1248 — detent escapement"
-    note: "„A delicate escapement used in chronometers. It is composed of a wheel with pointed teeth that rest on a jewel called the locking stone (ruby). This jewel is carried by the detent leaf, to which the detent spring is attached."
+    note: "„A delicate escapement used in chronometers. It is composed of a wheel with pointed teeth that rest on a jewel called the locking stone (ruby). This jewel is carried by the detent leaf, to which the detent spring is attached.“"
     url: "https://dictionary.fhs.swiss/?l=en"
     key: berner-fhs
   - bibKey: buresHodinoveStroje1965
@@ -81,7 +81,7 @@ references:
 1. **Odjištění** — paleta na setrvačce vychýlí pružinovou zástavku (*detent spring*), což uvolní zub krokového kola
 2. **Popud** — uvolněný zub předá popud impulsní paletě setrvačky
 
-Mezi popudy je setrvačka **bez jakéhokoli kontaktu** s krokovým ústrojím — odtud *„volný"* krok. Toto je rozdíl od **klidových (deadbeat) kroků** (Graham, válcový), kde setrvačka tře o krok během celé klidové fáze.
+Mezi popudy je setrvačka **bez jakéhokoli kontaktu** s krokovým ústrojím — odtud *„volný“* krok. Toto je rozdíl od **klidových (deadbeat) kroků** (Graham, válcový), kde setrvačka tře o krok během celé klidové fáze.
 
 **Pružinová** verze (Earnshaw) je odlišná od **čepové** verze (Berthoud) — pružina je výrobně jednodušší, ale citlivější na nárazy. Earnshawova verze se však ujala jako **standard pro mořské chronometry** 19.–20. století díky robustnosti a snadné výrobě.
 

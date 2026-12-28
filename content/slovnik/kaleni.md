@@ -9,17 +9,17 @@ varianty:
     doloženo: 'Špatný 1882 (Härten kaliti); Hajn 1953 Základy jemné mechaniky; Bureš 1965'
   - term: v hertu kalení
     status: archaic
-    note: 'Staročes. obrat (Táborský 1570): „čepové nebyli voceloví, než toliko v hertu kalení" — kalení čepu v ohni výhně.'
+    note: 'Staročes. obrat (Táborský 1570): „čepové nebyli voceloví, než toliko v hertu kalení“ — kalení čepu v ohni výhně.'
     doloženo: 'Táborský 1570'
   - term: zakalená ocel
     status: preferred
     note: 'Po kalení musí typicky následovat [popouštění](/slovnik/popousteni), které sníží křehkost na úkor maximální tvrdosti.'
 prekladyDe:
   - term: Härten
-    zdroj: 'Špatný 1882: „Härten kaliti; das H. kalení".'
+    zdroj: 'Špatný 1882: „Härten kaliti; das H. kalení“.'
   - term: Härtung
     genus: f
-    zdroj: 'Špatný 1882: „Härtung f. kalení" — substantivum.'
+    zdroj: 'Špatný 1882: „Härtung f. kalení“ — substantivum.'
 prekladyEn:
   - term: hardening
     zdroj: 'Mezinárodní strojírenský termín; Berner FHS.'
@@ -29,7 +29,7 @@ prekladyFr:
   - term: trempe
     genus: f
     zdroj: 'Mezinárodní strojírenský termín.'
-definice: 'Tepelná úprava oceli zahřátím na austenitizační teplotu (typicky 800–950 °C podle druhu oceli) a následným rychlým ochlazením (voda, olej, vzduch) pro získání **martenzitické struktury** — tvrdý a otěruvzdorný, ale **křehký materiál**. Po kalení v hodinářství vždy následuje [popouštění](/slovnik/popousteni), které sníží napětí a křehkost. Kalí se zejména **palety** kotvy, **čepy** hřídelí, **zuby krokového kola** a **pružiny**. U staročes. orlojů (Táborský 1570) kalení v „hertu" (ohni výhně) bylo jediná dostupná technologie; čepy nebyly z plné oceli, ale z měkčího materiálu „v hertu kalené" (povrchové zakalení).'
+definice: 'Tepelná úprava oceli zahřátím na austenitizační teplotu (typicky 800–950 °C podle druhu oceli) a následným rychlým ochlazením (voda, olej, vzduch) pro získání **martenzitické struktury** — tvrdý a otěruvzdorný, ale **křehký materiál**. Po kalení v hodinářství vždy následuje [popouštění](/slovnik/popousteni), které sníží napětí a křehkost. Kalí se zejména **palety** kotvy, **čepy** hřídelí, **zuby krokového kola** a **pružiny**. U staročes. orlojů (Táborský 1570) kalení v „hertu“ (ohni výhně) bylo jediná dostupná technologie; čepy nebyly z plné oceli, ale z měkčího materiálu „v hertu kalené“ (povrchové zakalení).'
 pribuzne:
   - popousteni
   - kotva
@@ -40,14 +40,14 @@ pribuzne:
 references:
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    citace: '„Hart tvrdý. Härte f. tvrdost. Härten kaliti; das H. kalení. Härtlich natvrdlý, přitvrdlý. Hartloth n. tvrdá pajka. Hartlöthen spájeti na tvrdo. Härtung f. kalení."'
+    citace: '„Hart tvrdý. Härte f. tvrdost. Härten kaliti; das H. kalení. Härtlich natvrdlý, přitvrdlý. Hartloth n. tvrdá pajka. Hartlöthen spájeti na tvrdo. Härtung f. kalení.“'
     note: 'Špatný systematicky pokrývá celou rodinu Härt- — kalení, tvrdost, tvrdá pajka, spájení na tvrdo.'
     key: spatny-1882
     zoteroKey: W6VEJ854
   - bibKey: taborskyzklokotskehoryZpravaStaromestskemOrloji1570
     title: 'Táborský J., *Zpráva o Staroměstském orloji*. 1570.'
-    citace: '„Herštukové, v kterých čepové hřídelní kola minutního jdou … čepové nebyli voceloví, než toliko v hertu kalení."'
-    note: 'Staročes. terminologie — „v hertu" (= v ohni výhně) kalený. Technologický kontext 16. století: čep neměl být z plné oceli, stačilo povrchové zakalení.'
+    citace: '„Herštukové, v kterých čepové hřídelní kola minutního jdou … čepové nebyli voceloví, než toliko v hertu kalení.“'
+    note: 'Staročes. terminologie — „v hertu“ (= v ohni výhně) kalený. Technologický kontext 16. století: čep neměl být z plné oceli, stačilo povrchové zakalení.'
     key: taborsky-1570
   - bibKey: miroslavhajnZakladyJemneMechaniky1953
     title: 'Hajn M., *Základy jemné mechaniky a hodinářství*. 1953.'
@@ -72,22 +72,22 @@ references:
 - **Vlásek setrvačky** — speciální pružinová ocel (Nivarox kalená)
 - **Pera** (Zugfeder) — patentovaná pružinová ocel
 
-### Staročes. kalení „v hertu"
+### Staročes. kalení „v hertu“
 
-Táborský 1570 popisuje, že **čepy Staroměstského orloje nejsou z plné oceli**, ale jen z měkčí oceli „**v hertu kalené**" — tj. povrchově zakalené v ohni výhně (hert = výheň). To byla v 16. století standardní technologie pro hodinářské čepy, dříve než se začala vyrábět plnotvarová kalená ocel.
+Táborský 1570 popisuje, že **čepy Staroměstského orloje nejsou z plné oceli**, ale jen z měkčí oceli „**v hertu kalené**“ — tj. povrchově zakalené v ohni výhně (hert = výheň). To byla v 16. století standardní technologie pro hodinářské čepy, dříve než se začala vyrábět plnotvarová kalená ocel.
 
 ### Kalení × popouštění — vždy dvojice
 
-**Pouze zakalená ocel je nepoužitelná** pro hodinářské součásti — je tak křehká, že se při sebemenším namáhání rozštípne. Proto se po kalení **vždy provádí [popouštění](/slovnik/popousteni)** (Špatný 1882: „Anlassen napustiti, napouštění"), které:
+**Pouze zakalená ocel je nepoužitelná** pro hodinářské součásti — je tak křehká, že se při sebemenším namáhání rozštípne. Proto se po kalení **vždy provádí [popouštění](/slovnik/popousteni)** (Špatný 1882: „Anlassen napustiti, napouštění“), které:
 
 1. Sníží vnitřní napětí oceli
 2. Snižuje tvrdost o ~10 % (z HRC 60-65 na HRC 50-55)
 3. **Výrazně sníží křehkost** — ocel zachovává tvrdost, ale je houževnatá
 4. Mění **barevný oxid na povrchu** — restaurátor podle barvy odhadne teplotu popouštění (slámová žlutá = 220 °C, hnědá = 250, fialová = 280, modrá = 300)
 
-### Charakteristická hodinářská barva — „popouštěcí modrá"
+### Charakteristická hodinářská barva — „popouštěcí modrá“
 
-Kalené a popouštěné hodinářské pružiny a šrouby mají charakteristickou **modrou barvu povrchu** (teplotní oxid při ~300 °C) — viditelné u kvalitních hodinek (Patek Philippe, A. Lange & Söhne) jako esteticky cenný prvek. V hodinářské literatuře se mluví o „**modrých šroubech**" (blued screws) jako znaku vysoké kvality.
+Kalené a popouštěné hodinářské pružiny a šrouby mají charakteristickou **modrou barvu povrchu** (teplotní oxid při ~300 °C) — viditelné u kvalitních hodinek (Patek Philippe, A. Lange & Söhne) jako esteticky cenný prvek. V hodinářské literatuře se mluví o „**modrých šroubech**“ (blued screws) jako znaku vysoké kvality.
 
 ## Příbuzné termíny
 

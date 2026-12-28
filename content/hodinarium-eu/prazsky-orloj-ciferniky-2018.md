@@ -32,7 +32,7 @@ Když se na hodinách objevily první ciferníky, byly buď:
 - **Otáčivé s pevnou ručkou** — kotouč rotuje za nehybnou ručkou
 - **Pevné s jednou ručkou otáčející se 1× za den** — stupnice římskými ciframi **I–XXIIII**
 
-> „Ručka v principu napodobovala pohyb stínu sloupu slunečních hodin nebo také schematicky pohyb slunce po obloze."
+> „Ručka v principu napodobovala pohyb stínu sloupu slunečních hodin nebo také schematicky pohyb slunce po obloze.“
 > — SKÁLA, Petr. *Hodinové ciferníky věže Staroměstské radnice*. 13. 3. 2018.
 
 Až do druhé poloviny 17. století stačila na ukazování času **jediná ručka hodinová**. Po nástupu **Ferdinanda I.** na český trůn se začalo používat dělení dne na tzv. **německé** nebo [poloorlojní hodiny](/slovnik/hodiny-polouorlojni) (2 × 12), což ovlivnilo i vzhled ciferníků — velká hodinová ručka obíhala 2× za den po 12hodinovém ciferníku.
@@ -125,7 +125,7 @@ Skála 2018 explicitně **opravuje časté chybné tvrzení** o autorovi:
 
 Tj. **autor je Ferdinand Londensperger** (Landesberger), klíčová pražská hodinářská osobnost konce 18. století, **týž autor jako dochované hodiny zámku Dobříš (1791)** (viz [karta Dobříš](/soupis-veznich-hodin/1791-dobris-landesberger-f) a [medailon hodináře](/hodinari/ferdinand-landesberger)). Skála 2018 tuto atribuci dokládá:
 
-- Listina z magistrátní paměti uvádí jméno *„Ferdinanda Landenbergera"*
+- Listina z magistrátní paměti uvádí jméno *„Ferdinanda Landenbergera“*
 - Stylové ručky původních ciferníků (z Grollových a Fridrichových fotografií) **odpovídají ručkám zámku Dobříš 1791** od stejného hodináře
 
 ### Ikonografie ciferníků 1787–konec 19. století
@@ -185,4 +185,4 @@ Tvar ručiček odpovídá i nejasnému zobrazení na fotografiích a Morstadtov�
 
 Sladkovský, *Učebnice odborné nauky hodinářské*, s. 31 (Sladkovský 1947 — pro datum narození Jana Londenspergera 1790).
 
-Erben, K. J. — citát z literatury o Pražském orloji (zdroj Erbenova omylu o atribuci 1787 ciferníků „Janovi").
+Erben, K. J. — citát z literatury o Pražském orloji (zdroj Erbenova omylu o atribuci 1787 ciferníků „Janovi“).

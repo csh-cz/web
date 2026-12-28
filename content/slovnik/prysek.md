@@ -19,7 +19,7 @@ references:
 
 ## Výklad
 
-Hapax legomenon (jediný doklad v textu). V moderní češtině: **vidlice** (pro tvar), **nekonečný šroub** (pro Táborského konkrétní převod). Editor Teige 1901 v pozn. [7] explicitně dodává: „Míněn tu nekonečný šroub." Slovo *prysek* mimo Táborského textu není doloženo.
+Hapax legomenon (jediný doklad v textu). V moderní češtině: **vidlice** (pro tvar), **nekonečný šroub** (pro Táborského konkrétní převod). Editor Teige 1901 v pozn. [7] explicitně dodává: „Míněn tu nekonečný šroub.“ Slovo *prysek* mimo Táborského textu není doloženo.
 
 ## Příbuzné termíny
 

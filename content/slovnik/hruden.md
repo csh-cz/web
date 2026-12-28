@@ -20,7 +20,7 @@ references:
 
 ## Výklad
 
-Teigeho ed. pozn. [2]: „Takový rok, v němž se 13 nových měsíců nahodí." V moderní češtině zachováno *hroudný měsíc* (= prosinec) ale ne ve smyslu embolického roku — Táborského užití je specifické pro astronomický kalendář.
+Teigeho ed. pozn. [2]: „Takový rok, v němž se 13 nových měsíců nahodí.“ V moderní češtině zachováno *hroudný měsíc* (= prosinec) ale ne ve smyslu embolického roku — Táborského užití je specifické pro astronomický kalendář.
 
 ## Příbuzné termíny
 

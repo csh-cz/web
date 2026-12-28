@@ -47,4 +47,4 @@ Na zadní straně tohoto stroje je uveden datum prodeje a následných oprav.
 
 ## A na závěr lahůdka. Hodiny s “návodem na použití“, který je napsaný na zadní straně stroje.
 
-![švarcvaldský budík s „návodem na použití" — celkový pohled na číselník](/img/budiky1/budik_schw15.jpg)![švarcvaldský budík s „návodem na použití" — pohled zezadu se ručně psaným návodem na stroji](/img/budiky1/budik_schw16.jpg)![švarcvaldský budík s „návodem na použití" — detail mechanismu](/img/budiky1/budik_schw18.jpg)![švarcvaldský budík s „návodem na použití" — detail ručně psaného návodu na zadní straně stroje](/img/budiky1/budik_schw17.jpg)
+![švarcvaldský budík s „návodem na použití“ — celkový pohled na číselník](/img/budiky1/budik_schw15.jpg)![švarcvaldský budík s „návodem na použití“ — pohled zezadu se ručně psaným návodem na stroji](/img/budiky1/budik_schw16.jpg)![švarcvaldský budík s „návodem na použití“ — detail mechanismu](/img/budiky1/budik_schw18.jpg)![švarcvaldský budík s „návodem na použití“ — detail ručně psaného návodu na zadní straně stroje](/img/budiky1/budik_schw17.jpg)

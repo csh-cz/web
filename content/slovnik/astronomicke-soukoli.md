@@ -13,7 +13,7 @@ varianty:
     note: 'Plnější forma — zdůrazňuje rozdíl proti [ručkovému soukolí](/slovnik/ruckove-soukoli) (pouhé minuty/hodiny).'
   - term: orlojní ukazovací soukolí
     status: admitted
-    note: 'Užší varianta pro orloje (≠ astronomické hodiny v interiéru, kde se užívá „astronomické").'
+    note: 'Užší varianta pro orloje (≠ astronomické hodiny v interiéru, kde se užívá „astronomické“).'
 prekladyDe:
   - term: astronomisches Anzeigewerk
     genus: n
@@ -29,7 +29,7 @@ prekladyFr:
   - term: cadrature astronomique
     genus: f
     note: 'V kontextu cadrature = celý mechanismus za číselníkem'
-definice: '**Rozšířený ukazovací celek** u orlojů a astronomických hodin, který nad rámec [ručkového soukolí](/slovnik/ruckove-soukoli) (minuty + hodiny) pohání také **astronomické indikátory**: sluneční a měsíční ručku, ekliptiku, znamení zvěrokruhu, kalendář, fáze Měsíce, případně planety. Termín „ručkové soukolí" je v tomto kontextu **nepřesný** — astronomické ukazatele nejsou „ručky" v běžném smyslu.'
+definice: '**Rozšířený ukazovací celek** u orlojů a astronomických hodin, který nad rámec [ručkového soukolí](/slovnik/ruckove-soukoli) (minuty + hodiny) pohání také **astronomické indikátory**: sluneční a měsíční ručku, ekliptiku, znamení zvěrokruhu, kalendář, fáze Měsíce, případně planety. Termín „ručkové soukolí“ je v tomto kontextu **nepřesný** — astronomické ukazatele nejsou „ručky“ v běžném smyslu.'
 pribuzne:
   - ukazovaci-stroj
   - ruckove-soukoli
@@ -50,7 +50,7 @@ references:
 
 **Astronomické soukolí** je rozšířený ukazovací celek u **orlojů, astronomických hodin a komplikovaných věžních hodin**, který nad rámec běžného [ručkového soukolí](/slovnik/ruckove-soukoli) (pouhý převod minut na hodiny) pohání také **astronomické indikátory**.
 
-### Proč nestačí „ručkové soukolí"
+### Proč nestačí „ručkové soukolí“
 
 Termín **[ručkové soukolí](/slovnik/ruckove-soukoli)** (Martínek–Řehoř 1964) je v učebnicích vyhrazen pro **dvouručkovou indikaci minut–hodin** s redukcí 12 : 1. U orloje ale jde o víc:
 
@@ -61,23 +61,23 @@ Termín **[ručkové soukolí](/slovnik/ruckove-soukoli)** (Martínek–Řehoř 
 - **Fáze Měsíce** — koule, plovoucí indikátor nebo otáčející se disk.
 - **Planety** *(historicky)* — Strasbourg, Lyon, Praha mají různé řešení; planetní indikátory s vlastními převody pro Merkur (88 dní), Venuši (224 dní), Mars (687 dní), Jupiter (12 let), Saturn (29 let).
 
-Žádný z těchto pohybů není „ručkový" v běžném smyslu — proto je **„astronomické soukolí"** přesnější obecný termín. Restaurátorské zprávy Petra Skály (2018 Pražský orloj, 2013 *Nepřesnosti v konstrukci původního astrolábu*) používají variantně **„ukazovací stroj"** v širokém významu, zahrnujícím i astronomické indikátory.
+Žádný z těchto pohybů není „ručkový“ v běžném smyslu — proto je **„astronomické soukolí“** přesnější obecný termín. Restaurátorské zprávy Petra Skály (2018 Pražský orloj, 2013 *Nepřesnosti v konstrukci původního astrolábu*) používají variantně **„ukazovací stroj“** v širokém významu, zahrnujícím i astronomické indikátory.
 
 ### Konstrukce u Pražského orloje (Skála 2018)
 
 Skála popisuje propojení astronomického soukolí s jicím:
 
-> *„Úprava umožňuje v dostatečné míře regulovat **záběr ozubení kol ukazovacího stroje do zubů pastorku na hlavní hřídeli jicího stroje**. Ovlivňuje také ve svislém směru polohu rafijí a kolmost jejich hřídelí vzhledem k rovině astrolábu."*
+> *„Úprava umožňuje v dostatečné míře regulovat **záběr ozubení kol ukazovacího stroje do zubů pastorku na hlavní hřídeli jicího stroje**. Ovlivňuje také ve svislém směru polohu rafijí a kolmost jejich hřídelí vzhledem k rovině astrolábu.“*
 
 Pražský orloj má **mezilehlé kolo jicího stroje** jako spojku, ze které se odbírá pohon pro astronomické indikátory: sluneční, měsíční, ekliptiky a kalendária. Všechna tato astronomická soukolí mají vlastní převody s **astronomicky určenými poměry** (každý indikátor má svou specifickou periodu).
 
 ### Vztah ke kadratuře
 
-V FR/EN terminologii se používá **kadratura** (*cadrature*) jako souhrnný termín pro „vše za číselníkem" včetně komplikací. Astronomické soukolí v tomto smyslu odpovídá *„cadrature astronomique"* — část kadratury vyhrazená astronomickým komplikacím.
+V FR/EN terminologii se používá **kadratura** (*cadrature*) jako souhrnný termín pro „vše za číselníkem“ včetně komplikací. Astronomické soukolí v tomto smyslu odpovídá *„cadrature astronomique“* — část kadratury vyhrazená astronomickým komplikacím.
 
 ### Vztah k astronomickým hodinám interiérovým
 
-U **interiérových astronomických hodin** (např. nástěnné regulátory s astronomickou indikací) se používá analogická konstrukce, ale v menším měřítku. Často se v cs literatuře užívá také **„astronomická komplikace"** (analogicky k chronografové komplikaci hodinkářské).
+U **interiérových astronomických hodin** (např. nástěnné regulátory s astronomickou indikací) se používá analogická konstrukce, ale v menším měřítku. Často se v cs literatuře užívá také **„astronomická komplikace“** (analogicky k chronografové komplikaci hodinkářské).
 
 ## Příbuzné termíny
 
@@ -85,5 +85,5 @@ U **interiérových astronomických hodin** (např. nástěnné regulátory s as
 
 ## Reference
 
-> „Úprava umožňuje v dostatečné míře regulovat **záběr ozubení kol ukazovacího stroje do zubů pastorku na hlavní hřídeli jicího stroje**. Ovlivňuje také ve svislém směru **polohu rafijí a kolmost jejich hřídelí vzhledem k rovině astrolábu**."
+> „Úprava umožňuje v dostatečné míře regulovat **záběr ozubení kol ukazovacího stroje do zubů pastorku na hlavní hřídeli jicího stroje**. Ovlivňuje také ve svislém směru **polohu rafijí a kolmost jejich hřídelí vzhledem k rovině astrolábu**.“
 > — SKÁLA, Petr. *Závěrečná zpráva o restaurování stroje a příslušenství Pražského orloje a věžních hodin na věži Staroměstské radnice.* 2018.

@@ -81,7 +81,7 @@ references:
     note: "Cheshire, 2020, s. 38."
 ---
 
-> *„Pařízek, Patrik. Historické hodiny jako médium paměti a zdroj komunikace (2/2). Zpravodaj Společnosti přátel starožitných hodin 40/2025."*
+> *„Pařízek, Patrik. Historické hodiny jako médium paměti a zdroj komunikace (2/2). Zpravodaj Společnosti přátel starožitných hodin 40/2025.“*
 
 **Mohou v přeneseném smyslu historické hodiny mluvit? Co sdělují a nakolik výmluvné to je? Obstojí před tradičně vnímanými paměťovými nosiči?**
 
@@ -103,11 +103,11 @@ Dle četnosti se nejprve věnujme nejpočetnějším případům — **sechlým 
 
 **Sílu zápisu má i prostředí vlhké**, kdy přírodní materiál bobtná, kroutí se a ovládají jej plísně a houby. Na kovech vznikají korozivní mapy, na bronzu nazelenalá patina, konstrukční prvky ztrácejí funkčnost.
 
-V opačné rovině se projevuje i **přehnaná péče** o předmět, jež může poškodit nebo úplně vymazat záznamy o činnosti nábytkáře nebo cizeléra. V dílnách restaurátorů se objevují hodiny nejen poškozené špatnými povětrnostními vlivy, ale i takové, na jejichž poškození se podílela přímo ruka člověka. V domácnostech bývaly rukou hospodyní pečlivě z hodin smývány mnohavrstvé černé šelakové politury až na „kost". Opakovaným leštěním stříbřených číselníků prosvitla podkladová mosaz nebo se smyly či vypadly černé asfaltové výplně gravírovaných zápisů.
+V opačné rovině se projevuje i **přehnaná péče** o předmět, jež může poškodit nebo úplně vymazat záznamy o činnosti nábytkáře nebo cizeléra. V dílnách restaurátorů se objevují hodiny nejen poškozené špatnými povětrnostními vlivy, ale i takové, na jejichž poškození se podílela přímo ruka člověka. V domácnostech bývaly rukou hospodyní pečlivě z hodin smývány mnohavrstvé černé šelakové politury až na „kost“. Opakovaným leštěním stříbřených číselníků prosvitla podkladová mosaz nebo se smyly či vypadly černé asfaltové výplně gravírovaných zápisů.
 
 ### Pád jako rozhodující milník
 
-> *„Ve dne tiché, v mrtvé noci těžké jako sestupující kroky, zní schodišťovou halou, a sdělují u každých dveří — Po celý čas, kdykoli."*
+> *„Ve dne tiché, v mrtvé noci těžké jako sestupující kroky, zní schodišťovou halou, a sdělují u každých dveří — Po celý čas, kdykoli.“*
 >
 > — Henry Wadsworth Longfellow, *Old Clock on the Stairs* (1890, volně přeloženo)
 
@@ -115,9 +115,9 @@ V domech konzervativních Angličanů nalézáme **podlahové hodiny** dle tradi
 
 **Pád předmětu a jeho nevyhnutelná destrukce se stává rozhodujícím milníkem jeho života.** Symbolika destrukce hodin se objevuje od 1. poloviny 16. století ve spojení s tématem smrti (Holbein, *Stará dáma z cyklu Tanec smrti*, asi 1526; Hollar, *Zbraně smrti*, 1651; Hogarth, *The Bathos*, 1808). Baroko jimi ukazuje konec určité éry, počátek chaosu. V době romantismu nacházíme rozbité hodiny v beletrii, kde souvisí s lidskými osudy a dějinnými událostmi.
 
-S rozvojem kinematografie se akt jejich rozbití posouvá do roviny grotesky (Chaplin, *The Pawnshop*, 1916; Lloyd, *Safety Last!*, 1923). V relaci k tomu nám novinové sloupky 21. století naopak předkládají, že hmota jejich skříně či těžká závaží mohou být hrozbou — známe i reálné případy, kdy se doslova staly zbraní. Britský *Daily Telegraph* 12. července 2004 referoval o uvězněném vojákovi: *„Nečekaný útok na zkušeného vojáka. Uvězněný 20 minut pod svými hodinami ztratil mnoho krve…"*
+S rozvojem kinematografie se akt jejich rozbití posouvá do roviny grotesky (Chaplin, *The Pawnshop*, 1916; Lloyd, *Safety Last!*, 1923). V relaci k tomu nám novinové sloupky 21. století naopak předkládají, že hmota jejich skříně či těžká závaží mohou být hrozbou — známe i reálné případy, kdy se doslova staly zbraní. Britský *Daily Telegraph* 12. července 2004 referoval o uvězněném vojákovi: *„Nečekaný útok na zkušeného vojáka. Uvězněný 20 minut pod svými hodinami ztratil mnoho krve…“*
 
-> *„Kdy jsou hodiny na schodech nebezpečné? Když se rozejdou a udeří jednou…"*
+> *„Kdy jsou hodiny na schodech nebezpečné? Když se rozejdou a udeří jednou…“*
 >
 > — žertovný nápis na krabičce od sirek
 
@@ -141,7 +141,7 @@ V souvislosti s jejich umístěním v kajutě na palubě zaoceánského parníku
 
 Synchronizace hodin zakládala funkčnost dalších přidružených systémů, především navigačních. Aby ukazovaly všechny číselníky při plavbě lodi v pravé poledne 12:00, musely být **vždy 30 min před a 30 min po půlnoci synchronizovány**. Pokud loď plula na západ, čas se posouval 2× celkem o asi 47 minut. Aby nebyli pasažéři zmateni, bývaly po tuto dobu prostory s číselníky uzamčeny nebo bylo ztlumeno osvětlení.
 
-> *„Upozornili mne, že dojde k posunutí času. I přesto jsem požádal, že v salonku setrvám, abych si tedy nařídil hodinky."*
+> *„Upozornili mne, že dojde k posunutí času. I přesto jsem požádal, že v salonku setrvám, abych si tedy nařídil hodinky.“*
 
 A. Barkworth však netušil, že bude po 25 minut sledovat zastavené hodiny, **protože systém neuměl posouvat ručky zpět**. Rozběhnutí hodin už nesledoval, protože se loď střetla s ledovcem. Pravděpodobným poškozením jedněch matečních hodin začala polovina ciferníků ukazovat špatně a postupnými zkraty se úplně rozešly. Někteří cestující měli své hodinky nastavené i s rozdílem 60 minut. **Dodnes tedy není jasné, kdo měl správný čas.**
 
@@ -151,15 +151,15 @@ Další živel ničí plameny. K této konfrontaci dnes dochází díky preventi
 
 S četnými požáry se potýkali již hodináři při výrobě a nemuselo to být nutně kvůli práci s výhní. Americký hodinář **Chauncey Jerome** vzpomíná (1860):
 
-> *„V dubnu 1845 začala jedna z mých dílen v Bristolu hořet kvůli klukovi hrajícím si se sirkami (…) Přišli jsme o 50–70 tisíc strojků, z nichž většina už byla skoro hotova. (…) Otevřenými okny jsme jich množství zachránili…"*
+> *„V dubnu 1845 začala jedna z mých dílen v Bristolu hořet kvůli klukovi hrajícím si se sirkami (…) Přišli jsme o 50–70 tisíc strojků, z nichž většina už byla skoro hotova. (…) Otevřenými okny jsme jich množství zachránili…“*
 
 Jerome stroje s bristolským označením později použil a opatřil číselníky s adresou **New Haven**. Vzniklá duální realita těchto přeživších artefaktů významně posílila jejich sběratelskou a historickou hodnotu.
 
-### Výbuch v Halifaxu (1917) a Junghans „CRISPI"
+### Výbuch v Halifaxu (1917) a Junghans „CRISPI“
 
 Belgická loď Imo se **6. 12. 1917** srazila s francouzskou muniční lodí Mont-Blanc. Následovala největší ohlušující exploze v kanadské historii, která vzala Halifaxu **2 000 lidských životů** a zranila 10 000. Svědky nejničivější události se staly četné časoměrné přístroje. V **9:04** se zastavily hodiny na radnici a dodnes v této pozici slouží za památník obětem. Ztratily funkci praktickou na úkor posílení historické a pamětní.
 
-Na Princess court se tlakovou vlnou roztrhaly hodiny firmy **Junghans, model 1758 „CRISPI" z roku 1899**. Následně možná ještě podlehly vlně tsunami. Přesně 100 let odpočívaly, sesypány do kartonové krabice. Svou umělecko-řemeslnou a technickou hodnotu získaly opět po zásahu nového majitele. Nyní mohou svými záznamy promlouvat v mnoha rovinách (Joiner 2017).
+Na Princess court se tlakovou vlnou roztrhaly hodiny firmy **Junghans, model 1758 „CRISPI“ z roku 1899**. Následně možná ještě podlehly vlně tsunami. Přesně 100 let odpočívaly, sesypány do kartonové krabice. Svou umělecko-řemeslnou a technickou hodnotu získaly opět po zásahu nového majitele. Nyní mohou svými záznamy promlouvat v mnoha rovinách (Joiner 2017).
 
 ### Hirošima a Nagasaki — Seikosha 11:02
 
@@ -189,7 +189,7 @@ Historický předmět nám zde přímo vypovídá, že Ferreira nemohl být za j
 
 Toto zjištění vrhá negativní světlo na následující události, protože hodiny ztratily funkci praktickou už roku **2010**, kdy proběhl poslední pokus o jejich opravu. Dále fungovaly spíše za umělecko-řemeslný artefakt.
 
-V politické realitě začaly hodiny hrát úlohu **oběti teroristického útoku**. Zvýšily svou hodnotu významnosti a na maximum stoupla hodnota četnosti. Po nabídce pomoci od hodinářské firmy **Audemars Piguet** se vláda rozhodla využít událost k revitalizaci diplomatických vztahů se zahraničím. Na základě četných jednání se Švýcarskem je ohledala v květnu 2023 delegace nejlepších hodinářů a v lednu 2024 došlo k oficiálnímu předání. Hodinářská velmoc se dokonce zaručila, že ponese veškeré náklady spojené s opravou unikátu **„nevyčíslitelné hodnoty"**. Restaurování má přiznávat vandalský skutek, aby se napevno staly památníkem teroristického útoku.
+V politické realitě začaly hodiny hrát úlohu **oběti teroristického útoku**. Zvýšily svou hodnotu významnosti a na maximum stoupla hodnota četnosti. Po nabídce pomoci od hodinářské firmy **Audemars Piguet** se vláda rozhodla využít událost k revitalizaci diplomatických vztahů se zahraničím. Na základě četných jednání se Švýcarskem je ohledala v květnu 2023 delegace nejlepších hodinářů a v lednu 2024 došlo k oficiálnímu předání. Hodinářská velmoc se dokonce zaručila, že ponese veškeré náklady spojené s opravou unikátu **„nevyčíslitelné hodnoty“**. Restaurování má přiznávat vandalský skutek, aby se napevno staly památníkem teroristického útoku.
 
 ## Význam hodnoty škody v komunikaci artefaktu
 

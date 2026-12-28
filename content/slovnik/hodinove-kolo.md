@@ -6,7 +6,7 @@ kategorie: mechanika
 varianty:
   - term: hodinové kolo
     status: preferred
-    note: 'Primární cs odborný termín — Špatný 1882 systematicky („Stundenrad → hodinové kolo") + Sladkovský 1947 + Martínek-Řehoř 1964.'
+    note: 'Primární cs odborný termín — Špatný 1882 systematicky („Stundenrad → hodinové kolo“) + Sladkovský 1947 + Martínek-Řehoř 1964.'
     doloženo: 'Špatný 1882; Sladkovský 1947; Martínek–Řehoř 1964'
   - term: kolo hodinové
     status: preferred
@@ -17,7 +17,7 @@ prekladyDe:
     zdroj: 'Berner; Špatný 1882 (Stundenrad → hodinové kolo; Stundenradfeder → zpružka kola hodinového; Stundenrohr → trubka hodinová)'
 prekladyEn:
   - term: hour wheel
-    zdroj: 'Berner, *Illustrated Professional Dictionary of Horology* (heslo „pipe": „hour wheel: in a watch, the wheel bearing the hour hand")'
+    zdroj: 'Berner, *Illustrated Professional Dictionary of Horology* (heslo „pipe“: „hour wheel: in a watch, the wheel bearing the hour hand“)'
 prekladyFr:
   - term: roue des heures
     genus: f
@@ -42,9 +42,9 @@ references:
     pages: '75 (obr. 67)'
     zoteroKey: LXZWE6KE
   - key: berner-pipe
-    title: 'Berner — heslo „pipe"'
+    title: 'Berner — heslo „pipe“'
     citace: 'hour wheel: in a watch, the wheel bearing the hour hand; a is the pipe of the hour-wheel and b is the hour wheel itself.'
-    note: 'dictionary.fhs.swiss (heslo „pipe" ID 544)'
+    note: 'dictionary.fhs.swiss (heslo „pipe“ ID 544)'
 ---
 
 ## Výklad
@@ -76,7 +76,7 @@ Trubka hodinová sedí volně na minutové trubce (která je sama dutá a sedí 
 ### Variantní typy
 
 - **24hodinové stroje** — hodinové kolo se otáčí **1× za 24 h**, převod ze střídného pastorku je 24:1 (= 2× pomalejší než běžné). Užíváno u astronomických hodin, vojenských a námořních (např. [24h stupnice Pražského orloje](/slovnik/hodiny-celeorloje)).
-- **Springbox** — u kapesních hodinek je hodinové kolo občas opatřeno **zpružkou** (Špatný 1882: „Stundenradfeder am Stundenrad"), která zajišťuje, aby hodinová ručka nepřeskakovala při otřesech.
+- **Springbox** — u kapesních hodinek je hodinové kolo občas opatřeno **zpružkou** (Špatný 1882: „Stundenradfeder am Stundenrad“), která zajišťuje, aby hodinová ručka nepřeskakovala při otřesech.
 
 ## Příbuzné termíny
 
@@ -87,11 +87,11 @@ Trubka hodinová sedí volně na minutové trubce (která je sama dutá a sedí 
 > „**Hodinové kolo je posledním kolem ručkového soukolí (motion work) a nese hodinovou ručku.** Otáčí se jednou za 12 hodin (případně za 24 hodin u 24hodinových strojů). Konstrukčně je to dutá trubka s ozubeným kolem, která sedí volně koaxiálně na minutové trubce — tím je zajištěno, že **hodinová a minutová ručka sdílejí stejnou osu**."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. 3 *Soukolí*, ručkové soukolí).
 
-> „**Stundenrad** — hodinové kolo. **Stundenradfeder** (am Stundenrad) — zpružka kola hodinového. **Stundenrohr** — trubka hodinová."
+> „**Stundenrad** — hodinové kolo. **Stundenradfeder** (am Stundenrad) — zpružka kola hodinového. **Stundenrohr** — trubka hodinová.“
 > — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882.
 
-> „Ručkové soukolí: minutová ručka — třecí pružina — ručkový pastorek z₁ — střídné kolo Z₂ s pastorkem z₂ — **hodinové kolo Z₃** — hodinová ručka."
+> „Ručkové soukolí: minutová ručka — třecí pružina — ručkový pastorek z₁ — střídné kolo Z₂ s pastorkem z₂ — **hodinové kolo Z₃** — hodinová ručka.“
 > — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 75, obr. 67.
 
-> „**hour wheel**: in a watch, the wheel bearing the hour hand; **a** is the pipe of the hour-wheel and **b** is the hour wheel itself."
-> — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „pipe" ID 544).
+> „**hour wheel**: in a watch, the wheel bearing the hour hand; **a** is the pipe of the hour-wheel and **b** is the hour wheel itself.“
+> — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „pipe“ ID 544).

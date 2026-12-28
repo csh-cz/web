@@ -16,7 +16,7 @@ prekladyDe:
     zdroj: 'Mezinárodní technický termín (převzato i v DE).'
   - term: Auseinandernahme
     genus: f
-    zdroj: 'DE technický — doslova „rozebrání".'
+    zdroj: 'DE technický — doslova „rozebrání“.'
 prekladyEn:
   - term: disassembly
     zdroj: 'Mezinárodní technický termín.'
@@ -35,12 +35,12 @@ pribuzne:
 references:
   - bibKey: skalaZaverecnaZpravaRestaurovani2019
     title: 'Skála P., *Závěrečná zpráva o restaurování věžních hodin kostela sv. Jiljí v Markvarticích*. 2019.'
-    citace: '„Orloj byl zastaven 8. ledna 2018 a následovala demontáž… 4. Demontáž a restaurování dřevěných soch na líci orloje. Dřevěné sochy na líci orloje byly demontovány a odvezeny do ateliéru."'
+    citace: '„Orloj byl zastaven 8. ledna 2018 a následovala demontáž… 4. Demontáž a restaurování dřevěných soch na líci orloje. Dřevěné sochy na líci orloje byly demontovány a odvezeny do ateliéru.“'
     key: skala-2019
     zoteroKey: 2JSQST94
   - bibKey: skalaZaverecnaZpravaRestaurovani2018
     title: 'Skála P., *Závěrečná zpráva o restaurování stroje a příslušenství Pražského orloje*. 2018.'
-    citace: '„Astroláb – demontáž všech částí kromě základní desky."'
+    citace: '„Astroláb – demontáž všech částí kromě základní desky.“'
     note: 'Astroláb pražského orloje má dvojvrstvý plech (zadní + přední s rytinami) — demontáž vyžaduje speciální postup pro zachování originální měděné rytiny.'
     key: skala-2018
     zoteroKey: NKIEQQ6E
@@ -64,7 +64,7 @@ Petr Skála ve svých restaurátorských zprávách (2018, 2019, 2021) demontá�
 2. **Označení dílů** — každý díl při demontáži označen číslem pro zpětnou montáž ve správné poloze
 3. **Klínové spoje** zachovat — u středověkých a barokních strojů se rámy spojovaly **klíny**, ne šrouby; klín se neutluče, vyrazí se opačným klínem nebo speciálním přípravkem (Bureš 1965, Skála 2018)
 4. **Originální čepy a kameny** — chránit před poškrábáním ihned po demontáži (uloženi v měkkém pouzdře)
-5. **Astroláby a indikátory** — demontují se jen v případě nutnosti; pražský orloj 2018: *„demontáž všech částí kromě základní desky"* (Skála 2018)
+5. **Astroláby a indikátory** — demontují se jen v případě nutnosti; pražský orloj 2018: *„demontáž všech částí kromě základní desky“* (Skála 2018)
 
 ### Demontáž × montáž
 

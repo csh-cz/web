@@ -34,7 +34,7 @@ pribuzne:
 isStub: true
 references:
   - bibKey: balbinAdmirandumRarumOpus1681
-    note: 'BALBÍN, B. (Šlajer). *Admirandum… Horologium*. Praha 1681 — „odjistí závoru (Gesperre) druhé části, pak ono bije".'
+    note: 'BALBÍN, B. (Šlajer). *Admirandum… Horologium*. Praha 1681 — „odjistí závoru (Gesperre) druhé části, pak ono bije“.'
   - bibKey: teigeJanaTaborskehoKlokotske1901
     note: 'Táborského *Zpráva* (Teige 1901), popis bicího ústrojí.'
 ---

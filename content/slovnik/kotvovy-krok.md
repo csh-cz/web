@@ -44,7 +44,7 @@ varianty:
     doloženo: "Království hodin: hák anglický (Robert Hooke 1666)"
   - term: chod kotvičný
     status: archaic
-    note: 'Špatný 1882 forma (Ankergang); „kotvičný" jako adjektivum se v moderním úzu nahrazuje „kotvový".'
+    note: 'Špatný 1882 forma (Ankergang); „kotvičný“ jako adjektivum se v moderním úzu nahrazuje „kotvový“.'
     doloženo: "Špatný 1882"
 pribuzne:
   - krok
@@ -74,13 +74,13 @@ references:
   - bibKey: kralovstviHodin
     title: "Království hodin — Slovníček"
     url: "https://kralovstvihodin.cz/slovnicek/"
-    note: 'Hesla „hák anglický" (Hooke 1666) a „krok kotvový clementův" (Clement ~1670).'
+    note: 'Hesla „hák anglický“ (Hooke 1666) a „krok kotvový clementův“ (Clement ~1670).'
     key: kh-kotvovy
 ---
 
 ## Výklad
 
-**První kotvový krok** pro kyvadlové hodiny, vynalezl jej **Robert Hooke** roku **1666** (později profesor geometrie v Londýně). Zdokonalil **William Clement** kolem **1670** do podoby, kterou dnes nazýváme „klasický anchor". Krok se skládá z **kyvné kotvy** s dvěma paletami (vstupní a výstupní), které střídavě zabírají do zubů krokového kola.
+**První kotvový krok** pro kyvadlové hodiny, vynalezl jej **Robert Hooke** roku **1666** (později profesor geometrie v Londýně). Zdokonalil **William Clement** kolem **1670** do podoby, kterou dnes nazýváme „klasický anchor“. Krok se skládá z **kyvné kotvy** s dvěma paletami (vstupní a výstupní), které střídavě zabírají do zubů krokového kola.
 
 Typ je **vratný (recoil)**: v okamžiku, kdy zub dopadne na paletu, je impuls síly nasměrován **proti směru pohybu krokového kola** — kolo se na okamžik vrátí zpět o malou odchylku. Tato chyba je hlavní příčinou nepřesnosti vratných kotvových hodin (~10 sekund denně), což je již podstatně lepší než předchozí vřetenový krok (10+ minut denně), ale horší než pozdější [Grahamův klidový krok](/kroky/grahamuv-krok) (1715, ~1 sekunda denně).
 

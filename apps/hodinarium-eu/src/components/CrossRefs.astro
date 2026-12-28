@@ -10,7 +10,7 @@
  *   1. SOUVISÍ S       — forward refs grouped by target type
  *   2. POUŽITO V       — reverse refs grouped by source type
  *
- * Reverse sekce se neukáže pro „leaf" typy (clanky, karty, soupis,
+ * Reverse sekce se neukáže pro „leaf“ typy (clanky, karty, soupis,
  * kronika) — ty bývají typicky source, ne target. Zobrazí se hlavně u
  * `kroky`, `hodinari`, `slovnik` (= věci, na které se odkazuje z jiných).
  * Toggle přes prop `showReverse` (default true).
@@ -62,7 +62,7 @@ const reverseForThis = (reverseMap as Record<string, Record<string, Record<strin
 // Resolve target → { title, href } pro každý typ. Načteme pouze relevantní
 // collections (jen ty, kde refs/reverse ukazuje), abychom neotvírali zbytečně.
 /** icon = Font Awesome class string (per memory feedback_ikony_font_awesome).
-    Buď „fa-solid fa-XXX" nebo „fa-brands fa-XXX". Renderuje se v Astro
+    Buď „fa-solid fa-XXX“ nebo „fa-brands fa-XXX“. Renderuje se v Astro
     template přes <i class={icon}>. */
 const TYPE_META: Record<string, { label: string; icon: string; href: (slug: string) => string }> = {
   kroky:    { label: 'Krok',     icon: 'fa-solid fa-gear',          href: (s) => `/kroky/${s}` },

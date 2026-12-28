@@ -9,7 +9,7 @@ varianty:
     doloženo: 'Táborský 1570'
   - term: kajz
     status: archaic
-    note: 'Staročes. germanismus (Táborský 1570) z DE *Käfig*. Synonymum k „hranice".'
+    note: 'Staročes. germanismus (Táborský 1570) z DE *Käfig*. Synonymum k „hranice“.'
     doloženo: 'Táborský 1570'
   - term: rám stroje
     status: preferred
@@ -61,7 +61,7 @@ references:
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Hesla Käfig, Werkgestell — DE odpovídající Táborského „hranice" / „kajzu" jako rám hodinového stroje. V moderní cs: rám stroje / klecový rám.'
+    note: 'Hesla Käfig, Werkgestell — DE odpovídající Táborského „hranice“ / „kajzu“ jako rám hodinového stroje. V moderní cs: rám stroje / klecový rám.'
     key: spatny-1882
 ---
 

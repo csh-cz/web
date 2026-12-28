@@ -64,13 +64,13 @@ pribuzne:
 references:
   - key: taborsky-1570
     bibKey: taborskyzklokotskehoryZpravaStaromestskemOrloji1570
-    note: 'Originální zápis o Staroměstském orloji (rukopis AHMP, sbírka úředních knih a rukopisů, sign. 1867): „Vsazená jest ruka pozlacená, kteráž ukazuje na počet hodin." Termín *ruka* (bez deminutivu) — středověký standard pro pražský orloj.'
+    note: 'Originální zápis o Staroměstském orloji (rukopis AHMP, sbírka úředních knih a rukopisů, sign. 1867): „Vsazená jest ruka pozlacená, kteráž ukazuje na počet hodin.“ Termín *ruka* (bez deminutivu) — středověký standard pro pražský orloj.'
   - key: sladkovsky-1947
     bibKey: sladkovskyUcebniceOdborneNauky1947
     note: 'Učebnice odborné nauky hodinářské (Sladkovský, 1947). Termín **ručka** standardní napříč hodinářskou praxí 20. stol.'
   - key: boukal-1958
     bibKey: boukalOpravyHodinekUrceno1958
-    note: 'Učebnice oprav hodinek (Boukal, 1958). Sekce „Ústrojí ručkové" + „Centrální ručka". Standardní cs učebnice 50. let.'
+    note: 'Učebnice oprav hodinek (Boukal, 1958). Sekce „Ústrojí ručkové“ + „Centrální ručka“. Standardní cs učebnice 50. let.'
   - key: skala-2005
     bibKey: skalaCifernikyVeznichHodin2005
     note: 'Ciferníky věžních hodin na památkově chráněné architektuře (Skála, 2005). Klíčový zdroj pro typologii ruček věžních hodin — délka, tvar, barokní vs. modernizovaný poměr (hodinová ručka má být kratší, blíže k ploše ciferníku).'
@@ -85,7 +85,7 @@ references:
 Podle ukazatele rozlišujeme:
 
 - **Hodinová ručka** — kratší, masivnější (Skála 2005 zdůrazňuje, že má být blíže k ploše číselníku). Otáčí se jednou za 12 (nebo 24) hodin.
-- **Minutová ručka** — delší a štíhlejší, sahá k vnějšímu obvodu číselníku. Otáčí se jednou za hodinu. *„U malých hodin interiérových se objevuje minutová ručka štíhlejší a delší než ručka hodinová, její hrot obíhá jednou za hodinu po vnějším obvodu ciferníku."* ([Skála 2005](#ref-skala-2005); v citaci ponecháno autorovo „ciferník")
+- **Minutová ručka** — delší a štíhlejší, sahá k vnějšímu obvodu číselníku. Otáčí se jednou za hodinu. *„U malých hodin interiérových se objevuje minutová ručka štíhlejší a delší než ručka hodinová, její hrot obíhá jednou za hodinu po vnějším obvodu ciferníku.“* ([Skála 2005](#ref-skala-2005); v citaci ponecháno autorovo „ciferník“)
 - **Vteřinová ručka** — nejtenčí, na samostatném číselníku (subdial), nebo centrálně. U přesnostních hodin je vteřinová ručka standardem.
 - **Centrální ručka** — termín z hodinkářské praxe (Boukal 1958, kapitola XII). Označuje ručku procházející osou číselníku, na rozdíl od subdial uložení.
 
@@ -108,7 +108,7 @@ Restaurátorské zprávy z 21. století (NPÚ MIS — Markvartice 2017, Vanovice
 Tvar ručky odpovídá slohu a období hodin:
 
 - **Gotika / pozdní středověk** — ruka s napřaženým ukazovákem (Pražský orloj, londýnské hodiny Jakuba Čecha 1535).
-- **Baroko** — listovitá nebo lyrovitá ručka, často „trojlístek" tvar (NPÚ MIS popisy: Markvartice 2017, Bučovice 2008).
+- **Baroko** — listovitá nebo lyrovitá ručka, často „trojlístek“ tvar (NPÚ MIS popisy: Markvartice 2017, Bučovice 2008).
 - **Empír / klasicismus** — průmyslové standardní listy.
 - **Art deco / secese** — geometrické, leptané, někdy se světelným bodem (Lumibrite).
 
@@ -116,7 +116,7 @@ Tvar ručky odpovídá slohu a období hodin:
 
 *Ruka* (středověký termín, Táborský 1570) → *ručka* (deminutivum, dnešní standard) → *ručička* (silnější deminutivum, 19. stol. — Božek, Rosický, Nekut). Paralelně přežívá *rafije / rafika* (ze řec. *grafion* — rydlo, písátko) v astronomickém úzu pro velké orloje — viz [rafije](/slovnik/rafije).
 
-V moderní hodinářské literatuře 20. stol. je termín stabilizován jako **ručka**: Sladkovský 1947 (učebnice odborné nauky), Boukal 1958 (Opravy hodinek — celá kapitola XII „Centrální ručka"), Skála 2005 (restaurátorský standard).
+V moderní hodinářské literatuře 20. stol. je termín stabilizován jako **ručka**: Sladkovský 1947 (učebnice odborné nauky), Boukal 1958 (Opravy hodinek — celá kapitola XII „Centrální ručka“), Skála 2005 (restaurátorský standard).
 
 ## Příbuzné termíny
 

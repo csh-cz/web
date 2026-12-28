@@ -5,7 +5,7 @@ kategorie: materialy
 varianty:
   - v hertu kalený
   - hertovaný
-definice: "Železná součástka, kterou hodinář ve výhni (něm. *Härte* / *Härteofen* = kalicí pec, ohniště) zahřál do ruda a prudce ochladil ve vodě nebo oleji — tj. zakalil. Před zavedením oceli byly takto opracovávané čepy a herštuky často nestabilní (Táborský: „vyhlodali a vyjedli\")."
+definice: "Železná součástka, kterou hodinář ve výhni (něm. *Härte* / *Härteofen* = kalicí pec, ohniště) zahřál do ruda a prudce ochladil ve vodě nebo oleji — tj. zakalil. Před zavedením oceli byly takto opracovávané čepy a herštuky často nestabilní (Táborský: „vyhlodali a vyjedli“)."
 pribuzne:
   - vocel
   - vyhloditi

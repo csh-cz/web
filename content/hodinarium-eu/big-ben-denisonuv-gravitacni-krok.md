@@ -46,7 +46,7 @@ references:
     type: kniha
 ---
 
-V hodinářském slovníku je „Big Ben" jedním z nejčastěji **nesprávně používaných** termínů. **Big Ben není věž, ani hodinový stroj** — je to **velký zvon** (∅ 2,7 m, hmotnost 13,76 t), na který se vykazuje hodinové bití. Vlastní hodinový stroj se v odborné literatuře nazývá **Westminster Great Clock** a věž od roku 2012 nese jméno **Elizabeth Tower** (předtím prostě *Clock Tower*).
+V hodinářském slovníku je „Big Ben“ jedním z nejčastěji **nesprávně používaných** termínů. **Big Ben není věž, ani hodinový stroj** — je to **velký zvon** (∅ 2,7 m, hmotnost 13,76 t), na který se vykazuje hodinové bití. Vlastní hodinový stroj se v odborné literatuře nazývá **Westminster Great Clock** a věž od roku 2012 nese jméno **Elizabeth Tower** (předtím prostě *Clock Tower*).
 
 Z hlediska dějin technické mechaniky je však Westminster Great Clock nejen architektonickou ikonou, ale především **revolučním přesným věžním strojem 19. století**. Když ho **30. května 1859** spustili k chodu, dosahoval přesnosti, která dosud byla **vyhrazena výhradně observatorním a astronomickým hodinám** — chyba zřídka přesahovala sekundu týdně, jak doložil sám Astronomer Royal **George Biddell Airy**, který z greenwichské observatoře přijímal dvakrát denně automaticky zasílaný kontrolní signál.
 
@@ -62,9 +62,9 @@ Specifikace byla pro tehdejší standardy věžních hodin **provokativně náro
 2. **Edward John Dent** (1793–1853) — londýnský hodinář, autor mistrovských chronometrů (mj. testoval své chronometry na atlantických plavbách v duchu Harrisonových experimentů)
 3. **Edmund Beckett Denison** (1816–1905) — bohatý londýnský právník a *amatérský* hodinář, autor přelomové učebnice *A Rudimentary Treatise on Clocks, Watches, and Bells* (1850)
 
-Termín „amatérský" se u Denisona nepoužívá pejorativně. Jak píše Frank (2008) v *Brief History of the Great Clock at Westminster Palace*:
+Termín „amatérský“ se u Denisona nepoužívá pejorativně. Jak píše Frank (2008) v *Brief History of the Great Clock at Westminster Palace*:
 
-> „Byl nadaným hodinářem a navrhl některé prvotřídní hodiny; byl považován za předního experta v oboru. Přispěl sekcí do *Encyclopedia Britannica* a jeho *Rudimentary Treatise on Clocks, Watches and Bells*, poprvé vydaný roku **1850**, se stal standardním referenčním dílem."
+> „Byl nadaným hodinářem a navrhl některé prvotřídní hodiny; byl považován za předního experta v oboru. Přispěl sekcí do *Encyclopedia Britannica* a jeho *Rudimentary Treatise on Clocks, Watches and Bells*, poprvé vydaný roku **1850**, se stal standardním referenčním dílem.“
 
 Po několika letech zdržení a sporů s konkurenčními výrobci (Vulliamy, Whitehurst) byla zakázka **definitivně přidělena Dentově dílně pod technickým dozorem Denisona**. Spolupráce se ukázala jako mimořádně produktivní — *Denisonova teoretická znalost komplementovala Dentovu praktickou zkušenost a iniciativu*. Edward Dent zemřel **1853**, zakázku pak dokončil jeho nevlastní syn **Frederick Dent**.
 
@@ -82,9 +82,9 @@ Když Denison v roce **1850** publikoval první vydání své *Rudimentary Treat
 
 Každá taková změna ovlivňovala **amplitudu kyvadla**, a tím — kvůli **kruhové aberaci** (větší amplituda = mírně delší perioda) — i přesnost.
 
-### 1846 → 1851: cesta k „three-legged dead beat"
+### 1846 → 1851: cesta k „three-legged dead beat“
 
-Denison o gravitačním principu uvažoval **už od roku 1846**. Princip byl jednoduchý a důmyslný: **kyvadlo by nemělo dostávat impuls přímo od krokového kola** (jehož síla kolísá), ale od **malé pomocné páky („gravity arm")**, která je krokovým kolem pouze **zvedána do stálé výšky** a pak vlastní vahou (= konstantní gravitační silou) dává kyvadlu impuls.
+Denison o gravitačním principu uvažoval **už od roku 1846**. Princip byl jednoduchý a důmyslný: **kyvadlo by nemělo dostávat impuls přímo od krokového kola** (jehož síla kolísá), ale od **malé pomocné páky („gravity arm“)**, která je krokovým kolem pouze **zvedána do stálé výšky** a pak vlastní vahou (= konstantní gravitační silou) dává kyvadlu impuls.
 
 V roce **1851** Denison sestavil první funkční prototyp — **three-legged dead beat escapement** (třícípý klidový krok). Měl pouze tři zuby na krokovém kole, což zjednodušovalo přesné broušení a snižovalo tření.
 
@@ -92,7 +92,7 @@ V roce **1851** Denison sestavil první funkční prototyp — **three-legged de
 
 **27. listopadu 1852** Denison napsal Astronomeru Royal Airymu dopis, kterým ho informoval o své nové **three-legged gravity escapement** verzi. Frank (2008) cituje:
 
-> „On November 27, 1852 Denison wrote to Airy describing his three-legged gravity escapement."
+> „On November 27, 1852 Denison wrote to Airy describing his three-legged gravity escapement.“
 
 Tato verze byla později ještě **vylepšena** o **dvě sady tří ramen** — odtud konečný termín **double three-legged gravity escapement** (dvojitý třícípý gravitační krok), který byl použit ve Westminster Great Clock.
 
@@ -100,7 +100,7 @@ Tato verze byla později ještě **vylepšena** o **dvě sady tří ramen** — 
 
 [Eichelberger 1907](#ref-eichelberger-1907) popisuje princip:
 
-> „Denisonův gravitační krok se skládá ze **dvou gravitačních impulsních palet**, čepovaných pokud možno **v ose s ohybovým bodem [vlasové pružinky / závěsu]** kyvadla a dotýkajících [se kyvadla v určitém bodě]…"
+> „Denisonův gravitační krok se skládá ze **dvou gravitačních impulsních palet**, čepovaných pokud možno **v ose s ohybovým bodem [vlasové pružinky / závěsu]** kyvadla a dotýkajících [se kyvadla v určitém bodě]…“
 
 Diplomová práce z UP Olomouc (2018, autor neuveden) shrnuje princip česky:
 
@@ -115,7 +115,7 @@ Schematicky:
 5. Při zpětném kmitu kyvadla se opakuje proces na druhé straně
 6. **Impuls kyvadlu dává VŽDY pouze gravitace** padající páky — nikdy přímá síla převodovky
 
-Klíčová **vlastnost a výhoda**: amplituda kyvadla je téměř nezávislá na síle, kterou pohonné závaží působí na převodovku. **Kolísání pohonné síly se „pojistí" gravitačními pákami** — ty fungují jako jakýsi vestavěný **remontoár** (energii dodávají kyvadlu vždy ze stejné výšky).
+Klíčová **vlastnost a výhoda**: amplituda kyvadla je téměř nezávislá na síle, kterou pohonné závaží působí na převodovku. **Kolísání pohonné síly se „pojistí“ gravitačními pákami** — ty fungují jako jakýsi vestavěný **remontoár** (energii dodávají kyvadlu vždy ze stejné výšky).
 
 Frank (2013) v *Evolution of Tower Clock Movements* k tomu poznamenává:
 
@@ -127,7 +127,7 @@ Tj. gravitační krok je **kombinovaný oscilátor + remontoár** v jedné jedno
 
 Po úspěchu Westminster Great Clock se Denisonův gravitační krok stal **standardem pro nejpřesnější věžní hodiny druhé poloviny 19. století**. Sám Denison v předmluvě k 8. vydání ([Grimthorpe 1874](#ref-grimthorpe-1874); 1903 = 8. ed., již jako Lord Grimthorpe) píše:
 
-> „Tato kniha mě dovedla k navržení, buď přímo nebo nepřímo, nejen Westminster a [St. Pauls] hodin…"
+> „Tato kniha mě dovedla k navržení, buď přímo nebo nepřímo, nejen Westminster a [St. Pauls] hodin…“
 
 Krok byl podrobně popsán i v německé literatuře — viz [Lange 1923](#ref-lange-1923) s detailní geometrickou analýzou pro praktické konstrukce.
 
@@ -143,7 +143,7 @@ Tato dílenská kombinace **Božek → Holub → Daněk** se ukázala jako velmi
 
 Detail Božkovy modifikace Denisonova kroku popisuje **Heisler (2007)** v *Rekonstrukce Pražského orloje v 19. století* — Božek pravděpodobně **prostřední pár ramen** ze čtyř (jak u Denisona) **redukoval na jediný pár**, čímž si zachoval funkci, ale zjednodušil výrobu (jen tři, ne šest ramen). Tato úprava je doložena v Božkově korespondenci s pražskými mechaniky doby a v jeho dochovaných stavebních denících (Inventář NTM, fond Josef a Romuald Božek).
 
-## Terminologie „Big Ben" — co znamená co
+## Terminologie „Big Ben“ — co znamená co
 
 Pro úplnost shrnutí terminologie, kolem které panuje na webových zdrojích zmatek:
 
@@ -151,12 +151,12 @@ Pro úplnost shrnutí terminologie, kolem které panuje na webových zdrojích z
 |---|---|
 | **Westminster Great Clock** | vlastní hodinový stroj v útrobách věže |
 | **Big Ben** | **velký hodinový zvon** v zvonici věže (∅ 2,7 m, 13,76 t, ladění E) |
-| **Elizabeth Tower** | věž samotná (od 2012, dříve „Clock Tower") |
+| **Elizabeth Tower** | věž samotná (od 2012, dříve „Clock Tower“) |
 | **Palace of Westminster** | celý parlamentní komplex |
 
 Podle **Hunter** (1987, *Big Ben*, s. 14) je *Big Ben* jméno přidělené **hodinovému zvonu** krátce po jeho instalaci 1856; bylo asi pojmenováno po Siru *Benjamin Hallovi*, prvním komisaři veřejných prací. **Zvon** byl odlit Warnery & Sons ze sheffieldského železa.
 
-Mimo Westminster Great Clock se v anglickém i severoamerickém tisku **„Big Ben" rozšířilo jako metonymii** pro celý komplex (hodiny + věž + zvon). V odborné hodinářské literatuře je však termín **vyhrazen výhradně zvonu**.
+Mimo Westminster Great Clock se v anglickém i severoamerickém tisku **„Big Ben“ rozšířilo jako metonymii** pro celý komplex (hodiny + věž + zvon). V odborné hodinářské literatuře je však termín **vyhrazen výhradně zvonu**.
 
 ## Reference (vybrané)
 

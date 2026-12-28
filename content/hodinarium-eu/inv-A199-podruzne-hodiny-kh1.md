@@ -31,7 +31,7 @@ editorNotes:
     noteKey: manual-edit-false
   - level: todo
     title: Konflikt číslování se Soupisem 260519
-    text: 'Soupis exponátů (260519) vede inv. č. **A199 = „Kontrolní hodiny KH1"** (vitrína 5). Tato karta je ale legacy auto-import „Podružné hodiny Pragotron" s fotkami Pragotron C30 / C301 / CPJ061 (tag `panel-5`), které ke KH1 nepatří. Fotky nejspíš náleží Pragotron C-sérii (srov. inv. A247 „Pragotron C301") / panelovým exponátům. **Nepřejmenovávat naslepo** na „Kontrolní hodiny KH1" — chybně by se tím označily skutečné archivní fotky. K reconcile s kurátorem (M. Baudisch).'
+    text: 'Soupis exponátů (260519) vede inv. č. **A199 = „Kontrolní hodiny KH1“** (vitrína 5). Tato karta je ale legacy auto-import „Podružné hodiny Pragotron“ s fotkami Pragotron C30 / C301 / CPJ061 (tag `panel-5`), které ke KH1 nepatří. Fotky nejspíš náleží Pragotron C-sérii (srov. inv. A247 „Pragotron C301“) / panelovým exponátům. **Nepřejmenovávat naslepo** na „Kontrolní hodiny KH1“ — chybně by se tím označily skutečné archivní fotky. K reconcile s kurátorem (M. Baudisch).'
     noteKey: a199-cislovani-konflikt
 ---
 

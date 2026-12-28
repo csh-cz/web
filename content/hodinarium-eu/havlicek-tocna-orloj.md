@@ -43,7 +43,7 @@ Astronomický orloj postavený členem [Českého spolku horologického](/o-hodi
 
 Jicí stroj má **[Amantův krok](/kroky/amantuv-krok)** s krokovým kolem o 20 zubech. Kolíčky jsou z mosazi a jsou půleny, našroubovány na oběžné kolo s roztečí o průměru **118 mm**. Kyvadlo je **metrové** a není kompenzováno. Vidlička a palety jsou z plechu o tloušťce 4 mm a vyřezány vodním paprskem (palety nebyly zakaleny — 4mm plech je z nekalitelné oceli).
 
-Na kola v jícím stroji byl zvolen **modul 3 mm**, průměry kol jsou tedy do 200 mm podle počtu zubů. Kola z plechu 4 mm silného byla vygenerována generátorem ozubených kol na PC a vyřezána vodním paprskem. Pastorky o počtu 10 a 8 zubů jsou **cévové** o průměru kolíčku 4 mm. Na hřídele byla použita tažená ocel („hlazenka") o průměrech 8, 10 a 12 mm.
+Na kola v jícím stroji byl zvolen **modul 3 mm**, průměry kol jsou tedy do 200 mm podle počtu zubů. Kola z plechu 4 mm silného byla vygenerována generátorem ozubených kol na PC a vyřezána vodním paprskem. Pastorky o počtu 10 a 8 zubů jsou **cévové** o průměru kolíčku 4 mm. Na hřídele byla použita tažená ocel („hlazenka“) o průměrech 8, 10 a 12 mm.
 
 Rám jicího stroje má rozměry **50 × 50 × 60 cm** a je sešroubován z jäklových profilů. Všechny hřídele se otáčejí v **kuličkových ložiscích**.
 

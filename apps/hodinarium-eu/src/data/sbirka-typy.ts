@@ -16,7 +16,7 @@ export interface TypTile {
   /**
    * Sloučené dlaždice: karty se matchují, pokud mají KTERÝKOLI z těchto
    * tagů (granulární tagy karet zůstávají pro /tagy/). Když chybí, použije
-   * se `[tag]`. Např. „Interiérové" = ['nastenne','stolni','podlahove'].
+   * se `[tag]`. Např. „Interiérové“ = ['nastenne','stolni','podlahove'].
    */
   matchTags?: string[];
 }

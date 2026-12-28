@@ -37,7 +37,7 @@ Bureš 1965 dělí kola podle pozice:
 - **Soukolí II** — ručkové (převod na minutovou a hodinovou ručku)
 - **Soukolí III** — krokové (předání energie kroku)
 
-Šumavský 1851 razil pre-Špatný kalk **„kolostroj"** (= Räderwerk doslova „stroj z kol") nebo polysémní **„ceví"** (kolektivum k cev = zub). Špatný 1882 zavedl moderní **„soukolí"** jako kratší český termín; ten se v moderní cs zachoval.
+Šumavský 1851 razil pre-Špatný kalk **„kolostroj“** (= Räderwerk doslova „stroj z kol“) nebo polysémní **„ceví“** (kolektivum k cev = zub). Špatný 1882 zavedl moderní **„soukolí“** jako kratší český termín; ten se v moderní cs zachoval.
 
 Konstrukčně: kola jsou typicky **mosazná** s **ocelovými pastorky** (drobnými koly na hřídelích). U starších věžních strojů 17.–18. století se používaly **cévkové (lucernové) pastorky** (cylindrické s kolíčky místo zubů).
 
@@ -50,15 +50,15 @@ Konstrukčně: kola jsou typicky **mosazná** s **ocelovými pastorky** (drobný
 > „**Hodinový stroj se skládá z těchto hlavních ústrojí: 1. hnací ústrojí (závaží nebo pero), 2. soukolí, 3. krok, 4. regulátor chodu, 5. ústrojí pro ukazování času.** Soukolí je sestava ozubených kol a pastorků, jejichž úkolem je přenášet pohyb od hnacího ústrojí ke kroku a k ukazování času, **současně však zvětšovat počet otáček** (převod do rychla)."
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 11 (úvodní funkční členění hodinového stroje).
 
-> „**Soukolí jicí se počítá od minutového kola ke kolu krokovému.** Mezi nimi je obvykle ještě jedno až dvě kola mezilehlá. **Převod soukolí jicího se vypočítá z dané periody kyvadla a počtu zubů krokového kola.**"
+> „**Soukolí jicí se počítá od minutového kola ke kolu krokovému.** Mezi nimi je obvykle ještě jedno až dvě kola mezilehlá. **Převod soukolí jicího se vypočítá z dané periody kyvadla a počtu zubů krokového kola.**“
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965 (kap. 3 *Soukolí*, výpočet převodu).
 
 > „S hnacím válcem jicího stroje bylo pevně spojeno tzv. minutové ozubené kolo, jehož prostřednictvím se energie přenášela do soukolí přes cévkové pastorky na mezilehlé kolo a nakonec kolo stupní (korunové), které bylo regulováno, tj. bržděno a vypouštěno v pravidelných intervalech daných kmity oscilátoru (kyvadla), paletovým hřídelem (vřetenem), nebo kotvou."
 > — HIMMLER, Radim. *Věžní hodinové stroje ve sbírce Vlastivědného muzea v Olomouci.* 2006.
 
-> „Stroje byly poměrně jednoduché a skládaly se z masivního rámu spojeného klínovými spoji nebo šrouby a z vnitřního mechanismu (soukolí) sestávajícího z kovaných hřídelů, ozubených kol a pastorků."
+> „Stroje byly poměrně jednoduché a skládaly se z masivního rámu spojeného klínovými spoji nebo šrouby a z vnitřního mechanismu (soukolí) sestávajícího z kovaných hřídelů, ozubených kol a pastorků.“
 > — HIMMLER, Radim. *Věžní hodinové stroje ve sbírce Vlastivědného muzea v Olomouci.* 2006.
 
-> „Kolostroj — das Räderwerk, Uhrwerk." — ŠUMAVSKÝ, Josef Franta. *Česko-německý slovník.* 1851, heslo Kolo, podheslo -stroj.
+> „Kolostroj — das Räderwerk, Uhrwerk.“ — ŠUMAVSKÝ, Josef Franta. *Česko-německý slovník.* 1851, heslo Kolo, podheslo -stroj.
 
 <!-- Obrázky: zatím chybí — návrh: schéma soukolí jicího ze Sladkovského 1947 nebo foto rozloženého stroje z Hodinária -->

@@ -5,7 +5,7 @@
  *
  * Citation Style Language JSON — moderní formát používaný citeproc-js,
  * Pandoc, Zotero (jako export option). Sbírkový předmět mapujeme na
- * type="webpage" + custom note s prefixem „Sbírkový předmět; inv. č.".
+ * type="webpage" + custom note s prefixem „Sbírkový předmět; inv. č.“.
  *
  * Vrací JSON array (kompatibilní s citeproc input expectation).
  *

@@ -38,9 +38,9 @@ prekladyFr:
 
 ## Kontext
 
-**„Vos"** je staročeský pravopis slova **osa** s protetickým *v-* na začátku, charakteristický rys češtiny 16. století. Doložen je v *Zprávě o Staroměstském orloji* Jana Táborského (1570):
+**„Vos“** je staročeský pravopis slova **osa** s protetickým *v-* na začátku, charakteristický rys češtiny 16. století. Doložen je v *Zprávě o Staroměstském orloji* Jana Táborského (1570):
 
-> *„Na jeden **vos**, jenž jest centrum neb prostředek sphery, vsazena."*
+> *„Na jeden **vos**, jenž jest centrum neb prostředek sphery, vsazena.“*
 
 Pravopisná změna *vos- → os-* je součástí postupné fonologické změny 17.–18. století (ztráta protetického *v-* před *o-*); paralelně se ztratilo i u slov *vobruč → obruč*, *voceloví → oceloví*, *volovo → olovo*.
 

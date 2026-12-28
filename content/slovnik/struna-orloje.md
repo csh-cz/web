@@ -18,7 +18,7 @@ varianty:
     note: 'Závažové lano / pohon orloje přes vál a rumpál.'
   - term: provaz
     status: archaic
-    note: 'Staročes. ekvivalent k „lano" (Táborský 1570).'
+    note: 'Staročes. ekvivalent k „lano“ (Táborský 1570).'
 prekladyDe:
   - term: Saite
     genus: f

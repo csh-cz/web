@@ -52,17 +52,17 @@ V závěru roku 2015 byl Hodináriu pronajat od firmy POTRUBÍ Praha, spol. s r.
 
 ![Nálezový stav — tříčtvrteční pohled na stroj v zaprášeném interiéru antikvariátu](/img/decin/baroko/barokoMellner/f/foto_0002.jpg)
 
-![Nálezový stav — detail horního břevna rámu s ručně vyrytou signaturou „Wenzel Mellner" na pozdějším bicím přídavku](/img/decin/baroko/barokoMellner/f/foto_0007.jpg)
+![Nálezový stav — detail horního břevna rámu s ručně vyrytou signaturou „Wenzel Mellner“ na pozdějším bicím přídavku](/img/decin/baroko/barokoMellner/f/foto_0007.jpg)
 
 ![Nálezový stav — celkový pohled na stroj uložený mezi ostatními kovovými předměty v zaprášeném skladu antikvariátu](/img/decin/baroko/barokoMellner/f/foto_0008.jpg)
 
-![Nálezový stav — detail kované signatury „Wenzel Mellner" se zdobeným kaligrafickým písmem, pohled zdola](/img/decin/baroko/barokoMellner/f/foto_0009.jpg)
+![Nálezový stav — detail kované signatury „Wenzel Mellner“ se zdobeným kaligrafickým písmem, pohled zdola](/img/decin/baroko/barokoMellner/f/foto_0009.jpg)
 
 ## Popis a přestavby stroje
 
 Na první pohled je vidět, že stroj byl přestavován. Patrně měl původně v rámu jen jicí stroj a stroj bití celých hodin. Rám [bicího stroje](/slovnik/bici-stroj) byl později přestavěn na [čtvrťový stroj](/slovnik/ctvrtove-biti) a připojen byl nový rám, do kterého se přestěhoval bicí stroj celých hodin. Kdy k tomu došlo, bohužel nevíme. Že byl bicí stroj celých hodin původně vedle jicího stroje, dokládá i bizarní tvar spouštěcí páky: když byl bicí stroj vedle jicího, musela páka dosahovat až téměř k ose minutového lanového kola, kde je spouštěcí kolík. Nyní ji nadzvedávají čtyři spouštěcí kolíky na kole minutové hřídele. Rohatka na kole umožňuje nastavit ručky. Po přestavbě je bicí stroj spouštěn kolíkem na závěrkovém kole čtvrťového stroje — ten je až na obvodu kola, tedy podstatně blíže k hřídeli spouštěcí páky. Místo aby byla páka zkrácena, byla jen zohýbána do zcela nezvyklého tvaru. U stroje se zachovalo poměrně dlouhé [kyvadlo](/slovnik/kyvadlo) s neobvykle dlouhou kovanou závěsnou planžetou.
 
-Zajímavé je i „čtvrťové závěrkové kolo" na lanovém bubnu bicího stroje celých hodin. Svědčí asi o tom, že kolo při dostavbě vzali z jiného čtvrťového bicího stroje a použili je na stavbu bicího stroje hodinového. Nápis [Wenzel Mellner](/hodinari/wenzel-mellner) je až na přidaném stroji — nebude to signace původního autora, ale spíše toho, kdo hodiny přestavoval či opravoval.
+Zajímavé je i „čtvrťové závěrkové kolo“ na lanovém bubnu bicího stroje celých hodin. Svědčí asi o tom, že kolo při dostavbě vzali z jiného čtvrťového bicího stroje a použili je na stavbu bicího stroje hodinového. Nápis [Wenzel Mellner](/hodinari/wenzel-mellner) je až na přidaném stroji — nebude to signace původního autora, ale spíše toho, kdo hodiny přestavoval či opravoval.
 
 ## Restaurování
 
@@ -74,6 +74,6 @@ Při montáži se ukázalo, že krok nelze seřídit pouhým výškovým posunem
 
 ![Stroj po restaurování v expozici Hodinária — nový dřevěný stojan, zavěšená kamenná závaží pod strojem, dolní řadě kyvadlo](/img/decin/baroko/barokoMellner/f/foto_0012.jpg)
 
-![Stroj po restaurování — detail signatury „Wenzel Mellner" na bicím přídavku rámu, vedle visí informační plaketa expozice mezi lanovými bubny](/img/decin/baroko/barokoMellner/f/foto_0013.jpg)
+![Stroj po restaurování — detail signatury „Wenzel Mellner“ na bicím přídavku rámu, vedle visí informační plaketa expozice mezi lanovými bubny](/img/decin/baroko/barokoMellner/f/foto_0013.jpg)
 
 Jeden z dřevěných bubnů byl zaslán do třeboňského pracoviště Botanického ústavu Akademie věd ČR, v. v. i., kde proběhl pokus o určení stáří dřeva pomocí [dendrochronologie](https://cs.wikipedia.org/wiki/Dendrochronologie). Počet rozpoznatelných letokruhů však nebyl pro jednoznačný výsledek dostatečný, stáří použitého dřeva se tak určit nepodařilo.

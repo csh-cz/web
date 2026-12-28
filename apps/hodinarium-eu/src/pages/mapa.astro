@@ -244,7 +244,7 @@ for (const c of (catalog as Array<{ slug: string; category: string }>)) {
     const popis = l.popis ? `<p>${l.popis}</p>` : '';
     const rok = l.rok ? `<p><em>${l.rok}</em></p>` : '';
     // Audit N4 (a11y 2026-05-08): popup v Leaflet je mimo heading hierarchy
-    // stránky (h2 sekce „Soupis" → popup by chtělo h3, ne h4). Místo headingu
+    // stránky (h2 sekce „Soupis“ → popup by chtělo h3, ne h4). Místo headingu
     // používáme `<strong class="popup-title">` — vizuálně dál vypadá jako
     // nadpis, ale nedeformuje document outline tools.
     return `<p class="popup-title"><strong>${l.jmeno}</strong></p>${rok}${popis}${link}`;

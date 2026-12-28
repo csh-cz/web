@@ -9,16 +9,16 @@ varianty:
     doloženo: 'Špatný 1882; Hajn 1953; Boukal 1958; Vajsar 2005 (Prim)'
   - term: točení
     status: archaic
-    note: 'Špatný 1882: „Drehen točití; das Drehen točení". Synonymum k soustružení v 19. století — etymologie z DE „drehen" (= točit). V moderní cs hodinářské literatuře nahrazeno přesnějším „soustružení".'
+    note: 'Špatný 1882: „Drehen točití; das Drehen točení“. Synonymum k soustružení v 19. století — etymologie z DE „drehen“ (= točit). V moderní cs hodinářské literatuře nahrazeno přesnějším „soustružení“.'
   - term: soustružky
     status: admitted
-    note: 'Špatný 1882: „Drehspäne soustružky, okružky, ostružky, odstružky, struhovačky" — drobné kovové třísky (špony) odebrané při soustružení.'
+    note: 'Špatný 1882: „Drehspäne soustružky, okružky, ostružky, odstružky, struhovačky“ — drobné kovové třísky (špony) odebrané při soustružení.'
 prekladyDe:
   - term: Drehen
-    zdroj: 'Špatný 1882: „Drehen točití; das Drehen točení."'
+    zdroj: 'Špatný 1882: „Drehen točití; das Drehen točení.“'
   - term: Drehbank
     genus: f
-    note: 'Špatný 1882: „Drehbank ť. velký soustruh" — soustruh jako stroj.'
+    note: 'Špatný 1882: „Drehbank ť. velký soustruh“ — soustruh jako stroj.'
 prekladyEn:
   - term: turning
     zdroj: 'Mezinárodní strojírenský termín.'
@@ -28,7 +28,7 @@ prekladyFr:
   - term: tournage
     genus: m
     zdroj: 'Mezinárodní strojírenský termín.'
-definice: 'Třískové obrábění rotačních součástí na **soustruhu** (Drehbank) — díl rotuje, nůž („želízko soustružní" — Špatný 1882) odebírá materiál a vytváří **válcové, kuželové a tvarové plochy**. Klíčová technologie pro výrobu hodinářských hřídelí, čepů, pouzder a všech rotačně symetrických komponent. V hodinářské praxi se používá specifický **hodinářský soustruh** (Uhrmacher-Drehbank) s vysokou přesností a malými otáčkami. Špatný 1882 systematicky pokrývá DE rodinu Dreh-: Drehbank (soustruh), Drehen (točení), Dreheisen (želízko), Drehspäne (soustružky), Drehspitze (špička soustružní), Drehbankspindel (vřeteno soustruhu).'
+definice: 'Třískové obrábění rotačních součástí na **soustruhu** (Drehbank) — díl rotuje, nůž („želízko soustružní“ — Špatný 1882) odebírá materiál a vytváří **válcové, kuželové a tvarové plochy**. Klíčová technologie pro výrobu hodinářských hřídelí, čepů, pouzder a všech rotačně symetrických komponent. V hodinářské praxi se používá specifický **hodinářský soustruh** (Uhrmacher-Drehbank) s vysokou přesností a malými otáčkami. Špatný 1882 systematicky pokrývá DE rodinu Dreh-: Drehbank (soustruh), Drehen (točení), Dreheisen (želízko), Drehspäne (soustružky), Drehspitze (špička soustružní), Drehbankspindel (vřeteno soustruhu).'
 pribuzne:
   - hridel
   - hridelik-orloje
@@ -59,14 +59,14 @@ references:
 
 ## Výklad
 
-**Soustružení** je třísková (úběrová) technologie obrábění **rotačních součástí** — obrobek rotuje, **soustružnický nůž** („želízko soustružní" — Špatný 1882) odebírá materiál a vytváří válcové, kuželové a tvarové plochy. Klíčová technologie pro výrobu hodinářských součástí, protože **většina hodinových komponent je rotačně symetrická**: hřídele, čepy, pouzdra, ozdobné konce kol.
+**Soustružení** je třísková (úběrová) technologie obrábění **rotačních součástí** — obrobek rotuje, **soustružnický nůž** („želízko soustružní“ — Špatný 1882) odebírá materiál a vytváří válcové, kuželové a tvarové plochy. Klíčová technologie pro výrobu hodinářských součástí, protože **většina hodinových komponent je rotačně symetrická**: hřídele, čepy, pouzdra, ozdobné konce kol.
 
 ### Hodinářský soustruh
 
 V hodinářské praxi se používá specifický **hodinářský soustruh** (Uhrmacher-Drehbank) — menší, přesnější varianta univerzálního soustruhu:
 
 - **Vřeteno** s otvorem pro upnutí drobných obrobků (typicky 6–8 mm)
-- **Sklíčidlo** (Špatný: „Futter der Drehbank") — universální upínací zařízení
+- **Sklíčidlo** (Špatný: „Futter der Drehbank“) — universální upínací zařízení
 - **Konický koník** (Drehbankspitze) — opěrný hrot na druhém konci dlouhého obrobku
 - **Suportní deska** (Drehbankwange) — pohyblivý stůl pro nástroj
 - **Šlapadlo** (Drehbanktritt) — historicky nožní pohon (od 20. století elektromotor)
@@ -83,11 +83,11 @@ V hodinářské praxi se používá specifický **hodinářský soustruh** (Uhrm
 
 ### Soustružky (odpadní špony)
 
-Špatný 1882 má pro **odpadní špony** ze soustružení **5 synonym**: „Drehspäne soustružky, okružky, ostružky, odstružky, struhovačky" — což ukazuje, jak důležitá technologie soustružení byla pro hodináře 19. století (specifická terminologie pro různé typy špon podle materiálu a tvaru).
+Špatný 1882 má pro **odpadní špony** ze soustružení **5 synonym**: „Drehspäne soustružky, okružky, ostružky, odstružky, struhovačky“ — což ukazuje, jak důležitá technologie soustružení byla pro hodináře 19. století (specifická terminologie pro různé typy špon podle materiálu a tvaru).
 
 ### Soustružení historický kontext
 
-V Pražské Rudolfínské kunstkomoře 17. století (Bukovinská) byly **soustružené objekty ze slonoviny** mezi nejcennějšími: *„nesmírně náročné objekty soustružené ze slonoviny. Soustružení byla oblíbená činnost samotných panovníků."* — tj. soustružnictví bylo na hranici řemesla a královského umění.
+V Pražské Rudolfínské kunstkomoře 17. století (Bukovinská) byly **soustružené objekty ze slonoviny** mezi nejcennějšími: *„nesmírně náročné objekty soustružené ze slonoviny. Soustružení byla oblíbená činnost samotných panovníků.“* — tj. soustružnictví bylo na hranici řemesla a královského umění.
 
 ### Moderní hodinářská výroba (Vajsar 2005)
 

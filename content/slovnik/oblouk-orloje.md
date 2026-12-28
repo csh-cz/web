@@ -9,7 +9,7 @@ varianty:
     doloženo: 'Táborský 1570'
   - term: vobloukek
     status: archaic
-    note: '16. století pravopis s protetickým „v-", deminutiv.'
+    note: '16. století pravopis s protetickým „v-“, deminutiv.'
     doloženo: 'Táborský 1570'
   - term: třmen
     status: preferred
@@ -55,7 +55,7 @@ references:
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Hesla Bügel, Bogen — DE odpovídající Táborského „oblouk" jako konstrukční prvek; v moderní cs nahrazeno „třmen" / „svornice".'
+    note: 'Hesla Bügel, Bogen — DE odpovídající Táborského „oblouk“ jako konstrukční prvek; v moderní cs nahrazeno „třmen“ / „svornice“.'
     key: spatny-1882
 ---
 

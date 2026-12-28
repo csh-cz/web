@@ -21,7 +21,7 @@ pribuzne:
 
 Perovník je **kompaktní pohonná schránka kapesních a stolních hodin**. Skládá se z:
 - **Bubnu** — válcové schránky obvykle z mosazi, uvnitř je svinuté tažné péro
-- **Hřídele** — středová osa, na které je vnitřní konec péra zachycen háčkem („růže" v Sušickém 1900)
+- **Hřídele** — středová osa, na které je vnitřní konec péra zachycen háčkem („růže“ v Sušickém 1900)
 - **Ozubení na obvodu** — přenáší rotaci na první kolo soukolí (u otáčivého perovníku)
 - **Stavítka** (`stopwork`) — omezuje rozsah natažení (typicky 4 závity z 5–6 možných)
 
@@ -29,9 +29,9 @@ Perovník je **kompaktní pohonná schránka kapesních a stolních hodin**. Skl
 1. **Před 1842**: pohon kapesních hodinek přes **šnek (závitek)** + **řetízek** spojující šnek s nepohyblivým bubnem. Šnek vyrovnával nestejný tah pera.
 2. **Adrien Phillipe 1842 / Antoine Lépine ~1750**: ozubený **otáčivý perovník** nahradil šnek se řetízkem. Buben sám má ozubení, přímo zabírá do prvního kola soukolí. Stavítko maltézské omezuje rozsah natažení tak, aby se používala jen rovnoměrnější část tahu pera.
 
-Šumavský 1851 razil ženskou variantu **„perovnice"**; Špatný 1882 a moderní cs preferuje mužský **„perovník"**. Sušický 1900 používá synonymum **„bubínek pérový"** nebo prostě **„bubínek"** — termín odkazující na podobnost s hudebním bubnem.
+Šumavský 1851 razil ženskou variantu **„perovnice“**; Špatný 1882 a moderní cs preferuje mužský **„perovník“**. Sušický 1900 používá synonymum **„bubínek pérový“** nebo prostě **„bubínek“** — termín odkazující na podobnost s hudebním bubnem.
 
-V Sušickém 1900 dokumentováno: před perovníkem bylo péro „**volně navinuto na hřídeli**" — tedy bez schránky; perovník byl konstrukční pokrok, který chrání péro před prachem a stabilizuje tah.
+V Sušickém 1900 dokumentováno: před perovníkem bylo péro „**volně navinuto na hřídeli**“ — tedy bez schránky; perovník byl konstrukční pokrok, který chrání péro před prachem a stabilizuje tah.
 
 ## Příbuzné termíny
 
@@ -39,16 +39,16 @@ V Sušickém 1900 dokumentováno: před perovníkem bylo péro „**volně navin
 
 ## Reference
 
-> „Antonín Lepin (* 1750, + 1814 v Paříži) počal vyráběti ozubený perovník otáčivý. Tím odpadl šnek se řetízkem a výroba válcovek i kotvovek vyvíjela se ve velkém množství v úhledném plochém zevnějšku."
+> „Antonín Lepin (* 1750, + 1814 v Paříži) počal vyráběti ozubený perovník otáčivý. Tím odpadl šnek se řetízkem a výroba válcovek i kotvovek vyvíjela se ve velkém množství v úhledném plochém zevnějšku.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-> „...perovníku, ale bylo volně navinuto na hřídeli..."
+> „...perovníku, ale bylo volně navinuto na hřídeli...“
 > — SUŠICKÝ, V. R. *Hodinářství. Pro praktickou potřebu hodinářů a škol odborných.* 1900, kapitola o pohonu.
 
-> „Buben → 4. Federhaus in der Uhr; Uhr trommel"
+> „Buben → 4. Federhaus in der Uhr; Uhr trommel“
 > — ŠUMAVSKÝ, Josef Franta. *Česko-německý slovník.* 1851, heslo Buben.
 
-> „peřovnice → Federhaus in der Uhr"
+> „peřovnice → Federhaus in der Uhr“
 > — ŠUMAVSKÝ, Josef Franta. *Česko-německý slovník.* 1851, heslo Pero, podheslo -nice.
 
 > „**Perovník (perovnice) je válcový buben, ve kterém je svinuto hnací pero (mainspring).** Jeho úkolem je nejen uchovávat energii, ale také **rovnoměrně předávat tah pera na soukolí** přes ozubení na obvodu. **Tah pera klesá s rozvíjením** — proto se k vyrovnání nepravidelnosti tahu používal dříve šnek (Sladkovský), později (Lépine, Phillipe) stavítko maltézské, které omezuje rozsah natažení na rovnoměrnější střední část křivky."

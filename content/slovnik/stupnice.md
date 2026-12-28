@@ -28,7 +28,7 @@ Sladkovský 1947 popisuje různé typy stupnice podle stroje:
 - **Čtvrťová stupnice** — pouze **4 stupně**, sedí na kole střídném; nese 4 kolíčky výpustné, které zvedají spoušť výmrštnou
 - **Půlová stupnice** — 24 schůdků (každá hodina + půl), nebo dvojitá hodinová
 
-Pozor na terminologickou vícenásobnost: **stupnice obecně** = jakákoliv kalibrační škála (Špatný „Skala f. stupnice, skala", „Gradleiter f. stupnice"). Hodinářské stupnice se vyskytují i jinde:
+Pozor na terminologickou vícenásobnost: **stupnice obecně** = jakákoliv kalibrační škála (Špatný „Skala f. stupnice, skala“, „Gradleiter f. stupnice“). Hodinářské stupnice se vyskytují i jinde:
 - **Metronomová stupnice** (Sušický 1900: Mälzelův metronom) — určuje tempo
 - **Aequační stupnice** (Sladkovský 1947) — přepočet pravého × středního slunečního času
 
@@ -38,13 +38,13 @@ Pozor na terminologickou vícenásobnost: **stupnice obecně** = jakákoliv kali
 
 ## Reference
 
-> „Skala f. stupnice, skala. Gradleiter f. stupnice."
+> „Skala f. stupnice, skala. Gradleiter f. stupnice.“
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882.
 
-> „Předkolí sestává z hvězdy o 12 paprscích, na které sedí stupnice se 12 schůdky. Do hvězdy zasahuje základka hvězdná, která pomocí slabé zpruhy udržuje stupnici vždy svojí jednou stranou na určitý schůdek stupnice."
+> „Předkolí sestává z hvězdy o 12 paprscích, na které sedí stupnice se 12 schůdky. Do hvězdy zasahuje základka hvězdná, která pomocí slabé zpruhy udržuje stupnici vždy svojí jednou stranou na určitý schůdek stupnice.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-> „Stupnice o 4 stupních sedí na kole střídném a nese 4 kolíčky výpustné, které zvedají spoušť výmrštnou."
+> „Stupnice o 4 stupních sedí na kole střídném a nese 4 kolíčky výpustné, které zvedají spoušť výmrštnou.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, popis čtvrťového stroje.
 
 > „**Stupnice (Staffelscheibe, snail) je rotující kotouč se schodovitým profilem, jehož 12 stupňů odpovídá počtu úderů 1 až 12 v cyklu hodin.** Stupnice sedí přímo na hodinovém kole a otáčí se jednou za 12 hodin, takže poloha stupně pod hrotem početníku vždy odpovídá aktuální hodině. **Tím je zaručena synchronizace odbíjení s polohou hodinové ručky** — i po manuálním přestavení ruček odbije bicí stroj při příštím spuštění správný počet úderů."

@@ -16,7 +16,7 @@ varianty:
     doloženo: 'Táborský 1570'
   - term: vos
     status: archaic
-    note: 'Staročes. pravopis slova „osa" s protetickým *v-*. Viz [vos](/slovnik/vos).'
+    note: 'Staročes. pravopis slova „osa“ s protetickým *v-*. Viz [vos](/slovnik/vos).'
     doloženo: 'Táborský 1570'
 prekladyDe:
   - term: Welle
@@ -83,7 +83,7 @@ references:
 ### Staročeské synonymy
 
 - **[hřídelík](/slovnik/hridelik-orloje)** — zdrobnělina, Táborský 1570 pro tenké čepové osy malých indikátorů orloje.
-- **[vos](/slovnik/vos)** — staročeský pravopis slova „osa" s protetickým *v-* (Táborský 1570).
+- **[vos](/slovnik/vos)** — staročeský pravopis slova „osa“ s protetickým *v-* (Táborský 1570).
 - **[vřeteno](/slovnik/vreteno-orloje)** — u Táborského synonymum k hřídelíku pro tenké osy.
 
 ## Příbuzné termíny
@@ -92,10 +92,10 @@ references:
 
 ## Reference
 
-> „**Welle** — hřídel."
+> „**Welle** — hřídel.“
 > — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882.
 
-> „**arbor** n. **arbre** n. m. **Welle** f. Axis of rotation of a wheel or other rotating part. The arbor carries the wheel and its pivots run in jewel holes or other bearings."
+> „**arbor** n. **arbre** n. m. **Welle** f. Axis of rotation of a wheel or other rotating part. The arbor carries the wheel and its pivots run in jewel holes or other bearings.“
 > — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss.
 
 > „**Hřídele hodinového stroje nesou ozubená kola a pastorky; jejich čepy se otáčejí v lůžkách (ložiscích) pevně připevněných v plotnách rámu.** Přesnost uložení čepů v lůžkách je rozhodující pro chod stroje — **každá vůle nebo opotřebení čepu se projevuje v nerovnoměrném záběru ozubení a tím i v chodu hodin**. U přesných strojů jsou čepy hřídelí leštěné a uložené v kamenných lůžkách (rubín, safír), u věžních strojů v mosazných nebo litinových pánvích."

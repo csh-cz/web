@@ -6,17 +6,17 @@ kategorie: mechanika
 varianty:
   - term: jicí stroj
     status: preferred
-    note: 'Primární cs odborný termín — analogie k [bicímu stroji](/slovnik/bici-stroj). Doložen Skálou 2018 („stroj jicí/ukazovací") a Himmlerem 2006.'
+    note: 'Primární cs odborný termín — analogie k [bicímu stroji](/slovnik/bici-stroj). Doložen Skálou 2018 („stroj jicí/ukazovací“) a Himmlerem 2006.'
     doloženo: 'Skála 2018; Himmler 2006'
   - term: soukolí jicí
     status: preferred
-    note: 'Druhá rovnocenná varianta — důsledně užívána Sladkovským 1947 v 8 výskytech (kapitola „Mathematické délky kyvadla", „Hodiny strojové"). Bureš 1965.'
+    note: 'Druhá rovnocenná varianta — důsledně užívána Sladkovským 1947 v 8 výskytech (kapitola „Mathematické délky kyvadla“, „Hodiny strojové“). Bureš 1965.'
     doloženo: 'Sladkovský 1947; Bureš 1965'
   - term: jicí soukolí
     status: preferred
   - term: chodicí soukolí
     status: admitted
-    note: 'Synonymum, Špatný 1882 překládá Gehwerk = „choděcí, chodící, jdoucí stroj".'
+    note: 'Synonymum, Špatný 1882 překládá Gehwerk = „choděcí, chodící, jdoucí stroj“.'
     doloženo: 'Špatný 1882'
 prekladyDe:
   - term: Gehwerk
@@ -74,7 +74,7 @@ references:
 
 ### Vztah k bicímu a zvonicímu soukolí
 
-U **věžních hodin** je soukolí jicí oddělené od [bicího stroje](/slovnik/bici-stroj) a [zvonicího stroje](/slovnik/zvonici-stroj) — každý dílčí celek má vlastní pohon (vlastní [lanový buben](/slovnik/lanovy-buben) a závaží) a vlastní řadu převodů. Soukolí jicí přitom **„obsluhuje"** bicí stroj přes [kolíček vypouštěcí](/slovnik/kolicek-vypustny) na svém hlavním kole — kolíček v určeném okamžiku zvedne výpustnou páku bicího stroje a tím ho spustí.
+U **věžních hodin** je soukolí jicí oddělené od [bicího stroje](/slovnik/bici-stroj) a [zvonicího stroje](/slovnik/zvonici-stroj) — každý dílčí celek má vlastní pohon (vlastní [lanový buben](/slovnik/lanovy-buben) a závaží) a vlastní řadu převodů. Soukolí jicí přitom **„obsluhuje“** bicí stroj přes [kolíček vypouštěcí](/slovnik/kolicek-vypustny) na svém hlavním kole — kolíček v určeném okamžiku zvedne výpustnou páku bicího stroje a tím ho spustí.
 
 U **stojacích hodin a hodinek** je naopak soukolí jicí + bicí často kombinováno v jednom rámu, kdy bicí stroj sdílí část převodů (rohatkový mechanismus).
 
@@ -93,13 +93,13 @@ U přesných hodin přibývá **soukolí IV** (sekundové).
 
 ## Reference
 
-> „**Gehwerk** — choděcí, chodící, jdoucí stroj."
+> „**Gehwerk** — choděcí, chodící, jdoucí stroj.“
 > — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882.
 
-> „Kompletní původní stroj orloje z roku 1410 včetně **stroje bicího a ukazovacího** …"
+> „Kompletní původní stroj orloje z roku 1410 včetně **stroje bicího a ukazovacího** …“
 > — SKÁLA, Petr. *Závěrečná zpráva o restaurování stroje a příslušenství Pražského orloje a věžních hodin na věži Staroměstské radnice.* 2018.
 
-> „Tři nátahové bubny pro **jicí stroj** a bicí stroje čtvrtí a celých hodin jsou umístěny podélně."
+> „Tři nátahové bubny pro **jicí stroj** a bicí stroje čtvrtí a celých hodin jsou umístěny podélně.“
 > — HIMMLER, Radim. *Věžní hodinové stroje ve sbírce Vlastivědného muzea v Olomouci.* 2006.
 
 > „**Jicí soukolí (going train) je základním funkčním celkem hodinového stroje — měří plynutí času.** U věžních hodin je oddělené od bicího a zvonicího stroje, každé soukolí má vlastní pohon. **Jicí soukolí se počítá od minutového kola ke kolu krokovému** — mezi nimi je obvykle jedno až dvě kola mezilehlá. **Z hřídele minutového kola se odbočuje ručkové soukolí** pro převod na hodinovou ručku."

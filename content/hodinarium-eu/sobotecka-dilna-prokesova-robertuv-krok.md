@@ -11,7 +11,7 @@ tags:
   - cesko
   - mechanicke
   - restaurovane
-tldr: 'Jan Prokeš (1818–1890) vyrobil 1839–1890 přes 400 strojů, z nichž se desítky dochovaly. Charakteristický „podpis": Robertův klidový kotvový krok adoptovaný 1868 — v Čechách jeho prakticky výhradní uživatel.'
+tldr: 'Jan Prokeš (1818–1890) vyrobil 1839–1890 přes 400 strojů, z nichž se desítky dochovaly. Charakteristický „podpis“: Robertův klidový kotvový krok adoptovaný 1868 — v Čechách jeho prakticky výhradní uživatel.'
 manualEdit: true
 originalUrl: "https://hodinarium-eu.pages.dev/zajimavosti/sobotecka-dilna-prokesova-robertuv-krok"
 lastModified: "2026-12-28"
@@ -21,7 +21,7 @@ scrapedAt: "2026-05-17T06:00:00.000Z"
 
 V dějinách českého hodinařství 19. století stojí **Sobotka** — drobné město v Českém ráji s asi 2 000 obyvateli — překvapivě vysoko. Vděčí za to **jednomu člověku** a **jednomu hodinovému kroku**: hodinářskému mistru **[Janu Prokešovi](/hodinari/jan-prokes)** (1818–1890) a jeho specifickému **[Robertovu kroku](/kroky/robertuv-krok)**, kterým ze své dílny vybavil několik stovek věžních hodin po severních a východních Čechách.
 
-Tento článek se zabývá vzájemnou symbiózou těchto dvou fenoménů: **jak provinciální dílna v Sobotce dokázala konkurovat velkým pražským firmám** a **proč si vybrala jako svůj technologický „podpis" právě poměrně nezvyklý gravitační kotvový krok s kolíčkovým kolem**, který v dobové literatuře sklízel především kritiku.
+Tento článek se zabývá vzájemnou symbiózou těchto dvou fenoménů: **jak provinciální dílna v Sobotce dokázala konkurovat velkým pražským firmám** a **proč si vybrala jako svůj technologický „podpis“ právě poměrně nezvyklý gravitační kotvový krok s kolíčkovým kolem**, který v dobové literatuře sklízel především kritiku.
 
 ## Sobotka jako hodinářské centrum (1839)
 
@@ -34,11 +34,11 @@ Sobotka neměla v té době žádnou hodinářskou tradici. Šlo o **provinciál
 Prokešova **tržní pozice** byla od počátku postavena na **dvojím pilíři**:
 
 1. **Cena pod úrovní pražských a vídeňských firem.** Tovaryš a několik učedníků (včetně Prokešových vlastních synů) dokázalo v období vysoké poptávky vyrobit **až 10 věžních hodin ročně** ručně, čistě v Sobotce. Při výrobě byla maximální racionalizace — standardizované díly, opakované konstrukce, eliminace zbytných ozdob.
-2. **Technická inovace.** Prokeš byl **nadprůměrně aktivní vynálezce** — viz [jeho medailon](/hodinari/jan-prokes) pro detailní výčet (kapesní hodinky s dvojitým perem, sobotecké hodiny natahované otevřením dveří, [hodiny s větrníkem](/slovnik/vetrnik), kompletní orloj, předchůdce Pallweberových „digitálních" hodinek, hodiny s 8 číselníky pro českodubskou továrnu — předchůdce jednotného času).
+2. **Technická inovace.** Prokeš byl **nadprůměrně aktivní vynálezce** — viz [jeho medailon](/hodinari/jan-prokes) pro detailní výčet (kapesní hodinky s dvojitým perem, sobotecké hodiny natahované otevřením dveří, [hodiny s větrníkem](/slovnik/vetrnik), kompletní orloj, předchůdce Pallweberových „digitálních“ hodinek, hodiny s 8 číselníky pro českodubskou továrnu — předchůdce jednotného času).
 
 Tato kombinace **nízké ceny + technologické pokrokovosti** byla v 19. století výjimečná. Velké pražské firmy ([Karlínská strojírna Daněk-Holub](/hodinari/cenek-danek), Hainz, později Krečmer) měly vyšší ceny, ale prestižnější odběratele (Pražský orloj, Klementinum, kostely v hlavním městě). **Prokeš zacílil na trh, který byl pro velké firmy nezajímavý**: rurální Čechy, vesnické kostely, školy, drobné radnice.
 
-Konflikt mezi dvěma trhy se vyhrotil **roku 1864**, kdy se Prokeš pokusil získat zakázku na **rekonstrukci Pražského orloje** — viz [jeho medailon](/hodinari/jan-prokes#snaha-o-pražský-a-olomoucký-orloj) o detailech sporu s [Romualdem Božkem](/hodinari/romuald-bozek) a [Janem Holubem](/hodinari/jan-holub). Prokešova nabídka **1000 zlatých** byla pražskými radními odmítnuta jako „**za tak nízkou cenu se o kvalitní práci jednat nemůže**"; Holubova realizace nakonec stála **4 000 zlatých**. Tato epizoda velmi ostře ilustruje **strukturální napětí** mezi soboteckým provinciálním modelem a pražským velkoměstským.
+Konflikt mezi dvěma trhy se vyhrotil **roku 1864**, kdy se Prokeš pokusil získat zakázku na **rekonstrukci Pražského orloje** — viz [jeho medailon](/hodinari/jan-prokes#snaha-o-pražský-a-olomoucký-orloj) o detailech sporu s [Romualdem Božkem](/hodinari/romuald-bozek) a [Janem Holubem](/hodinari/jan-holub). Prokešova nabídka **1000 zlatých** byla pražskými radními odmítnuta jako „**za tak nízkou cenu se o kvalitní práci jednat nemůže**“; Holubova realizace nakonec stála **4 000 zlatých**. Tato epizoda velmi ostře ilustruje **strukturální napětí** mezi soboteckým provinciálním modelem a pražským velkoměstským.
 
 ## Adopce Robertova kroku (1868)
 
@@ -52,21 +52,21 @@ Prvním dochovaným strojem s Robertovým krokem od Prokeše je **věžní stroj
 
 ## Proč právě Robertův krok? Tři hypotézy
 
-Adopce Robertova kroku je **z technického hlediska překvapivá**. Dobová odborná literatura (Saunier 1887, Gros 1913, *Revue chronométrique* 1857) Robertův krok kritizovala jako **„nešťastnou kombinaci, která zachovává všechny námitky proti Grahamovi a přitom postrádá výhody kolíčkového kroku"**. Krok vyžaduje **absolutní přesnost při vrtání kolíčkového kola** — neboť středová kotva zachycuje kolíčky na **obou stranách** kola a každá nepřesnost se promítá do nerovnoměrného chodu.
+Adopce Robertova kroku je **z technického hlediska překvapivá**. Dobová odborná literatura (Saunier 1887, Gros 1913, *Revue chronométrique* 1857) Robertův krok kritizovala jako **„nešťastnou kombinaci, která zachovává všechny námitky proti Grahamovi a přitom postrádá výhody kolíčkového kroku“**. Krok vyžaduje **absolutní přesnost při vrtání kolíčkového kola** — neboť středová kotva zachycuje kolíčky na **obou stranách** kola a každá nepřesnost se promítá do nerovnoměrného chodu.
 
 Přesto Prokeš (a později i jeho syn Leopold) tento krok preferoval po **přes 30 let** (1868–1900+) a aplikoval ho na **prakticky všech svých nových strojích**. Možná vysvětlení:
 
 ### Hypotéza 1: Estetika
 
-Robertův krok má **vizuálně čistou architekturu** — všechny hřídele jsou v jedné svislé ose, středová kotva tvoří jeden kompaktní kus s kyvadlem. To dává stroji **monolitický, „elegantní" vzhled** v dobovém pojetí. Prokeš byl známý důrazem na **vizuální dojem stroje** (důkazem je například jeho dřevěný orloj 1860 v soukromé sbírce Klikar), což mohl být subjektivní motiv.
+Robertův krok má **vizuálně čistou architekturu** — všechny hřídele jsou v jedné svislé ose, středová kotva tvoří jeden kompaktní kus s kyvadlem. To dává stroji **monolitický, „elegantní“ vzhled** v dobovém pojetí. Prokeš byl známý důrazem na **vizuální dojem stroje** (důkazem je například jeho dřevěný orloj 1860 v soukromé sbírce Klikar), což mohl být subjektivní motiv.
 
 ### Hypotéza 2: Subjektivní dojem mechanické robustnosti
 
-Středová kotva jako jeden masivní kus z kovaného železa **vypadá robustnější** než klasická Grahamova „rozvětvená" kotva. Pro investora-zákazníka (kostel, obec, škola) byl tento dojem důležitý — věžní hodiny **musely vypadat jako spolehlivé na 100 let**. Robertův krok tomuto očekávání vizuálně vyhovoval, ať už byl technicky lepší nebo horší.
+Středová kotva jako jeden masivní kus z kovaného železa **vypadá robustnější** než klasická Grahamova „rozvětvená“ kotva. Pro investora-zákazníka (kostel, obec, škola) byl tento dojem důležitý — věžní hodiny **musely vypadat jako spolehlivé na 100 let**. Robertův krok tomuto očekávání vizuálně vyhovoval, ať už byl technicky lepší nebo horší.
 
 ### Hypotéza 3: Tržní diferenciace
 
-Robertův krok byl v Čechách **prakticky unikátem Prokešovy dílny**. Žádný jiný český hodinář ho systematicky nepoužíval. Adopce neobvyklého kroku tedy mohla být **vědomou tržní strategií** — „**Prokešovy hodiny jsou rozpoznatelné na první pohled**". Pro místního správce kostela byl tento „autorský podpis" garancí, že hodiny pocházejí od konkrétního mistra (nikoli od anonymního dovozního stroje z Vídně nebo Mnichova).
+Robertův krok byl v Čechách **prakticky unikátem Prokešovy dílny**. Žádný jiný český hodinář ho systematicky nepoužíval. Adopce neobvyklého kroku tedy mohla být **vědomou tržní strategií** — „**Prokešovy hodiny jsou rozpoznatelné na první pohled**“. Pro místního správce kostela byl tento „autorský podpis“ garancí, že hodiny pocházejí od konkrétního mistra (nikoli od anonymního dovozního stroje z Vídně nebo Mnichova).
 
 Žádná z hypotéz není doložena přímou pramennou cestou; Prokeš sám v dochované korespondenci ani v dobových inzerátech adopci Robertova kroku **nezdůvodňuje**. Otázka zůstává otevřená pro budoucí archivní výzkum.
 
@@ -119,7 +119,7 @@ Aktuální nejstarší dochovaný Prokešův stroj s Robertovým krokem je **Byc
 
 ## Historiografická poznámka
 
-**Terminologie**. V starší české literatuře (Michal 1980, 1987) byl Robertův krok dlouhodobě označován jako **„krok Roberta de Sancerre"** — to je však chyba: *Sancerre* je město původu autora, ne jeho příjmení. Knesplova studie **2023** v *Zpravodaji SPSH* 38, s. 10–13 navrhla terminologickou opravu na **„Robertův krok"** — což je dnes přijatá konvence.
+**Terminologie**. V starší české literatuře (Michal 1980, 1987) byl Robertův krok dlouhodobě označován jako **„krok Roberta de Sancerre“** — to je však chyba: *Sancerre* je město původu autora, ne jeho příjmení. Knesplova studie **2023** v *Zpravodaji SPSH* 38, s. 10–13 navrhla terminologickou opravu na **„Robertův krok“** — což je dnes přijatá konvence.
 
 **Soupis Prokešových strojů**. Systematický soupis dochovaných Prokešových věžních strojů (s Robertovým krokem i bez) je v současnosti **nedokončený badatelský úkol** — z odhadovaných 400 strojů máme pevně doloženo cca 50, dalších 30–40 je v literatuře zmíněno, ale jejich současný stav (zachování, restaurace, ztráta) není ověřen. Příspěvek do tohoto soupisu lze posílat na [info@orloj.eu](mailto:info@orloj.eu).
 

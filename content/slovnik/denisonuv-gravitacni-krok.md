@@ -36,7 +36,7 @@ varianty:
 pribuzne:
   - krok
   - kyvadlo
-definice: 'Dvojitý třícípý gravitační krok pro velmi přesné věžní hodiny. Kyvadlo dostává popud ne od krokového kola přímo, ale od gravitací padajících ramének („nohou"), takže síla popudu je nezávislá na třením kolísající síle pohonu. Vynalezl Edmund Beckett Denison (1816–1905, později Lord Grimthorpe) roku 1852 a uplatnil 1854 v londýnských věžních hodinách Westminster Great Clock („Big Ben").'
+definice: 'Dvojitý třícípý gravitační krok pro velmi přesné věžní hodiny. Kyvadlo dostává popud ne od krokového kola přímo, ale od gravitací padajících ramének („nohou“), takže síla popudu je nezávislá na třením kolísající síle pohonu. Vynalezl Edmund Beckett Denison (1816–1905, později Lord Grimthorpe) roku 1852 a uplatnil 1854 v londýnských věžních hodinách Westminster Great Clock („Big Ben“).'
 crossRefs:
   kroky:
     - denisonuv-gravitacni-krok
@@ -61,9 +61,9 @@ references:
 
 ## Výklad
 
-**Dvojitý třícípý gravitační krok** (anglicky *double three-legged gravity escapement*), vynalezený britským právníkem a amatérským hodinářem **Edmundem Beckettem Denisonem** (1816–1905, pozdější **Lord Grimthorpe**) roku **1852**. Použit roku **1854** v londýnských věžních hodinách **Westminster Great Clock** (zvon „Big Ben") a stal se světovou referencí pro **přesné věžní hodiny**.
+**Dvojitý třícípý gravitační krok** (anglicky *double three-legged gravity escapement*), vynalezený britským právníkem a amatérským hodinářem **Edmundem Beckettem Denisonem** (1816–1905, pozdější **Lord Grimthorpe**) roku **1852**. Použit roku **1854** v londýnských věžních hodinách **Westminster Great Clock** (zvon „Big Ben“) a stal se světovou referencí pro **přesné věžní hodiny**.
 
-**Princip:** Kyvadlo dostává popud nikoli přímo od krokového kola, ale od dvou **ramének („nohou")**, která jsou nadzdvihována krokovým kolem a poté **padají gravitací** na kyvadlo. Pulsy mají proto **konstantní velikost** (gravitace nemění svou sílu), nezávisle na **kolísavém točivém momentu** věžního pohonu (vítr na ručkách, opotřebení, špína v ložiscích). To je klíčové pro vysokou přesnost u věžních hodin, kde kolísá zatížení vnějšími vlivy.
+**Princip:** Kyvadlo dostává popud nikoli přímo od krokového kola, ale od dvou **ramének („nohou“)**, která jsou nadzdvihována krokovým kolem a poté **padají gravitací** na kyvadlo. Pulsy mají proto **konstantní velikost** (gravitace nemění svou sílu), nezávisle na **kolísavém točivém momentu** věžního pohonu (vítr na ručkách, opotřebení, špína v ložiscích). To je klíčové pro vysokou přesnost u věžních hodin, kde kolísá zatížení vnějšími vlivy.
 
 Big Ben dosahuje díky Denisonovu kroku přesnosti **~1 sekunda za týden**, což bylo na 19. století revoluční pro venkovní hodiny. Krok se rozšířil i do dalších britských věží (St. Paul's, Royal Exchange) a do nejprestižnějších evropských projektů. **V Čechách** Denisonův krok běžně **nenajdeme** — naše věžní hodiny 19.–20. století převážně používají Grahamův klidový krok nebo Mannhardtův věžní krok.
 

@@ -24,14 +24,14 @@ prekladyLa:
   - term: declinatio
     genus: f
     zdroj: 'Balbín/Šlajer 1681'
-definice: 'Úhlová vzdálenost nebeského tělesa (Slunce, hvězdy) od světového rovníku — jedna ze souřadnic rovníkové soustavy. Deklinace Slunce se v průběhu roku mění mezi obratníky a určuje výšku Slunce nad obzorem i délku dne. Na pražském orloji ji nese pohyblivá figurka na indexu Slunce (Šlajer ji nazývá „deklinace Slunce").'
+definice: 'Úhlová vzdálenost nebeského tělesa (Slunce, hvězdy) od světového rovníku — jedna ze souřadnic rovníkové soustavy. Deklinace Slunce se v průběhu roku mění mezi obratníky a určuje výšku Slunce nad obzorem i délku dne. Na pražském orloji ji nese pohyblivá figurka na indexu Slunce (Šlajer ji nazývá „deklinace Slunce“).'
 pribuzne:
   - zodiak
   - sphera
 isStub: true
 references:
   - bibKey: balbinAdmirandumRarumOpus1681
-    note: 'BALBÍN, B. (Šlajer). *Admirandum… Horologium*. Praha 1681 — „figura na indexu pohyblivá, jež se nazývá deklinace Slunce".'
+    note: 'BALBÍN, B. (Šlajer). *Admirandum… Horologium*. Praha 1681 — „figura na indexu pohyblivá, jež se nazývá deklinace Slunce“.'
 ---
 
 ## Výklad

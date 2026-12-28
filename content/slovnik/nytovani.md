@@ -9,17 +9,17 @@ varianty:
     doloženo: 'Špatný 1882; Bureš 1965; Skála (restaurátorské zprávy)'
   - term: nýtovati
     status: preferred
-    note: 'Sloveso (Špatný 1882: „Nieten nýtovati").'
+    note: 'Sloveso (Špatný 1882: „Nieten nýtovati“).'
   - term: zanýtování
     status: admitted
-    note: 'Špatný 1882: „Vernieten zanýtovati něco; das Vernieten zanýtování."'
+    note: 'Špatný 1882: „Vernieten zanýtovati něco; das Vernieten zanýtování.“'
 prekladyDe:
   - term: Nieten
     zdroj: 'Špatný 1882.'
   - term: Annieten
-    note: 'Špatný 1882: „Annieten přinýtovati" — spojit nýtem dva díly.'
+    note: 'Špatný 1882: „Annieten přinýtovati“ — spojit nýtem dva díly.'
   - term: Vernieten
-    note: 'Špatný 1882: „Vernieten zanýtovati něco" — fixovat nýt do konečné polohy.'
+    note: 'Špatný 1882: „Vernieten zanýtovati něco“ — fixovat nýt do konečné polohy.'
   - term: Niet
     genus: m
     zdroj: 'DE substantivum — nýt (kovový kolík).'
@@ -43,7 +43,7 @@ pribuzne:
 references:
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    citace: '„Annieten přinýtovati. Vernieten zanýtovati něco; das Vernieten zanýtování. Nieten nýtovati."'
+    citace: '„Annieten přinýtovati. Vernieten zanýtovati něco; das Vernieten zanýtování. Nieten nýtovati.“'
     note: 'Špatný systematicky pokrývá DE rodinu Niet-. Klíčový zdroj pro DE/cs ekvivalence v 19. století.'
     key: spatny-1882
     zoteroKey: W6VEJ854
@@ -53,7 +53,7 @@ references:
     key: bures-1965
   - bibKey: npuMisMarkvartice2017
     title: 'NPÚ ÚOP Josefov, *Návrh na prohlášení věžních hodin kostela sv. Jiljí v Markvarticích za kulturní památku*. 24. 1. 2017.'
-    citace: '„Rám stroje: kovaný klečový rám, spoje klínové i šroubové. Díly rámu i ozubená kola jsou kovaná železná."'
+    citace: '„Rám stroje: kovaný klečový rám, spoje klínové i šroubové. Díly rámu i ozubená kola jsou kovaná železná.“'
     note: 'Klečové rámy 1. poloviny 19. století mají typicky klínové spoje; nýtování se objevuje v některých variantách.'
     key: npu-markvartice
 ---

@@ -77,7 +77,7 @@ references:
     key: bures-1965
   - bibKey: martinekMechanischeUhren1968
     title: "Martínek B., Řehoř J., *Mechanische Uhren*. SNTL/DE překlad, Praha 1968."
-    note: 'Schweizer Ankerhemmung / freie Ankerhemmung — most k DE/EN/FR terminologii (Swiss lever escapement, échappement à ancre suisse). Pozn.: cs „švýcarský krok" = DE „freie/Schweizer Ankerhemmung" = EN „detached lever / Swiss lever escapement" — v moderním úzu jsou si synonyma.'
+    note: 'Schweizer Ankerhemmung / freie Ankerhemmung — most k DE/EN/FR terminologii (Swiss lever escapement, échappement à ancre suisse). Pozn.: cs „švýcarský krok“ = DE „freie/Schweizer Ankerhemmung“ = EN „detached lever / Swiss lever escapement“ — v moderním úzu jsou si synonyma.'
     key: mr-1968
 ---
 
@@ -94,7 +94,7 @@ references:
 
 **Berner FHS** (ID 1248) krok charakterizuje: *Used in almost all watches and chronometers* — to je realita: **~99 % všech mechanických náramkových hodinek 20.–21. století** používá švýcarský krok. Včetně Patek Philippe, Rolex, Omega, většiny Seiko aj.
 
-**V české literatuře** (Martínek 1964) je krok označován prostě jako **švýcarský krok** (kapitola), případně **švýcarský kotvový** nebo **jen kotvový**. **Termín „páčkový krok" se v české odborné literatuře nepoužívá** — to je doslovný překlad anglického *lever escapement*, který se v cs úzu nahrazuje termínem *kotvový*.
+**V české literatuře** (Martínek 1964) je krok označován prostě jako **švýcarský krok** (kapitola), případně **švýcarský kotvový** nebo **jen kotvový**. **Termín „páčkový krok“ se v české odborné literatuře nepoužívá** — to je doslovný překlad anglického *lever escapement*, který se v cs úzu nahrazuje termínem *kotvový*.
 
 **Konstruktivní varianty**: tradičně **anchor pallet** (kotva s vidlicí); od 1975 alternativa **co-axial** (Daniels) bez maziva — používají Omega a několik manufaktur.
 

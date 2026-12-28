@@ -9,17 +9,17 @@ varianty:
     doloženo: 'Klimszová & Chalupová 2021 (FKR); Skála 2018, 2019, 2021 (restaurátorské zprávy)'
   - term: restaurátorský zásah
     status: preferred
-    note: 'Konkrétní akt restaurování. Skála 2018: „Restaurátorský záměr na restaurování orloje a hodin na věži radnice…"'
+    note: 'Konkrétní akt restaurování. Skála 2018: „Restaurátorský záměr na restaurování orloje a hodin na věži radnice…“'
 prekladyDe:
   - term: Restaurierung
     genus: f
-    zdroj: 'Komzak 2017 (Uhrenstube Aschau): „Ziel der Restaurierung und Instandsetzung der Uhren ist… die weitgehende Erhaltung des Originalzustandes."'
+    zdroj: 'Komzak 2017 (Uhrenstube Aschau): „Ziel der Restaurierung und Instandsetzung der Uhren ist… die weitgehende Erhaltung des Originalzustandes.“'
   - term: Instandsetzung
     genus: f
-    note: 'DE pro „uvedení do funkčního stavu" — užší než restaurování (zahrnuje i rekonstrukci chybějících částí).'
+    note: 'DE pro „uvedení do funkčního stavu“ — užší než restaurování (zahrnuje i rekonstrukci chybějících částí).'
 prekladyEn:
   - term: restoration
-    zdroj: 'Klimszová & Chalupová 2021, abstract: „RESTORATION OF THE MODEL OF THE OLOMOUC ASTRONOMICAL CLOCK"'
+    zdroj: 'Klimszová & Chalupová 2021, abstract: „RESTORATION OF THE MODEL OF THE OLOMOUC ASTRONOMICAL CLOCK“'
   - term: conservation-restoration
     note: 'Mezinárodní ICOM-CC termín pro disciplínu jako celek (zahrnuje konzervaci i restaurování).'
 prekladyFr:
@@ -35,13 +35,13 @@ pribuzne:
 references:
   - bibKey: klimszovaRestaurovaniModeluOlomouckeho2021
     title: 'Klimszová V., Chalupová J., *Restaurování modelu olomouckého orloje s přední malovanou deskou*. FKR — Fórum konzervátorů-restaurátorů, 2021, vol. XI, č. 1.'
-    citace: '„Hlavním cílem restaurování však bylo očištění všech částí předmětu a zároveň zachování a prezentování co nejvíce autentické podoby díla divákovi."'
+    citace: '„Hlavním cílem restaurování však bylo očištění všech částí předmětu a zároveň zachování a prezentování co nejvíce autentické podoby díla divákovi.“'
     key: klimszova-2021
     zoteroKey: 23F9IU29
   - bibKey: skalaZaverecnaZpravaRestaurovani2019
     title: 'Skála P., *Závěrečná zpráva o restaurování věžních hodin kostela sv. Jiljí v Markvarticích*. 2019.'
-    citace: '„Předmětem restaurování byl kompletní mechanismus orloje včetně pohyblivých i nepohyblivých dřevěných soch a kompletní hodiny."'
-    note: '16 výskytů termínu „restaurování" v textu.'
+    citace: '„Předmětem restaurování byl kompletní mechanismus orloje včetně pohyblivých i nepohyblivých dřevěných soch a kompletní hodiny.“'
+    note: '16 výskytů termínu „restaurování“ v textu.'
     key: skala-2019
     zoteroKey: 2JSQST94
   - bibKey: skalaZaverecnaZpravaRestaurovani2018
@@ -51,7 +51,7 @@ references:
     zoteroKey: NKIEQQ6E
   - bibKey: komzakZehnJahreUhrenstube
     title: 'Komzak K., *Zehn Jahre Uhrenstube Aschau*. 2017.'
-    citace: '„Die Entscheidung über die Art der Restaurierung hängt in erster Linie vom Zustand der Erhaltung und den Merkmalen von Veränderungsphasen des Werkes ab. … Ziel der Restaurierung und Instandsetzung der Uhren ist neben deren Funktionsfähigkeit die weitgehende Erhaltung des Originalzustandes."'
+    citace: '„Die Entscheidung über die Art der Restaurierung hängt in erster Linie vom Zustand der Erhaltung und den Merkmalen von Veränderungsphasen des Werkes ab. … Ziel der Restaurierung und Instandsetzung der Uhren ist neben deren Funktionsfähigkeit die weitgehende Erhaltung des Originalzustandes.“'
     note: 'DE most pro Restaurierung × Instandsetzung — distinkce zachována i v cs restaurování × oprava.'
     key: komzak-2017
     zoteroKey: P3I7CCYQ
@@ -66,7 +66,7 @@ references:
 **Restaurování** je restaurátorský zásah s cílem **návratu hodinového stroje (nebo jiného předmětu kulturní hodnoty) k jeho originální podobě** za maximálního zachování autenticity. V kontextu historických hodin a orlojů zahrnuje:
 
 1. **Demontáž** stroje a dokumentace stavu před zásahem (fotograficky, popisně, případně 3D skenem)
-2. **Očištění** od pozdějších nátěrů, koroze, mastnoty, prachového depozitu (Skála 2019: „Důkladné očištění od nátěrů a poté nitroředidlem")
+2. **Očištění** od pozdějších nátěrů, koroze, mastnoty, prachového depozitu (Skála 2019: „Důkladné očištění od nátěrů a poté nitroředidlem“)
 3. **Oprava mechanických závad** nutných pro spolehlivou funkci stroje
 4. **Doplnění chybějících či poškozených dílů** — přičemž **originální díly se zachovávají** (Klimszová & Chalupová 2021)
 5. **Zpětná montáž** a zkušební chod (typicky 14 dnů na verandě)
@@ -89,9 +89,9 @@ Restaurování kulturních památek smí v ČR provádět pouze **restaurátor s
 
 ### Specifika hodin
 
-Hodinový stroj je **funkční mechanismus** — restaurování musí zohlednit nejen vizuální stránku, ale i **provozní spolehlivost**. Skála 2019 v Markvarticích: *„Součástí restaurování byly i nutné opravy mechanických závad nebo poškození jednotlivých dílů pro zajištění optimální funkčnosti."*
+Hodinový stroj je **funkční mechanismus** — restaurování musí zohlednit nejen vizuální stránku, ale i **provozní spolehlivost**. Skála 2019 v Markvarticích: *„Součástí restaurování byly i nutné opravy mechanických závad nebo poškození jednotlivých dílů pro zajištění optimální funkčnosti.“*
 
-Klimszová & Chalupová 2021 popisují případ, kdy *„vzhledem k fragmentárnímu dochování některých prvků, nebylo možné obnovit funkčnost hodinového stroje. Hlavním cílem restaurování však bylo očištění všech částí předmětu a zároveň zachování a prezentování co nejvíce autentické podoby díla divákovi."* — tj. **někdy se funkčnost neobnovuje** a restaurování má pouze prezentační cíl.
+Klimszová & Chalupová 2021 popisují případ, kdy *„vzhledem k fragmentárnímu dochování některých prvků, nebylo možné obnovit funkčnost hodinového stroje. Hlavním cílem restaurování však bylo očištění všech částí předmětu a zároveň zachování a prezentování co nejvíce autentické podoby díla divákovi.“* — tj. **někdy se funkčnost neobnovuje** a restaurování má pouze prezentační cíl.
 
 ## Příbuzné termíny
 

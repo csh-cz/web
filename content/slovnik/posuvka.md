@@ -22,7 +22,7 @@ pribuzne:
 
 Sladkovský 1947 zavádí termín v kontextu novějšího typu bicího stroje:
 
-> „Místo kotoučku zapadacího čili srdcovky nese prodloužený čep tak zvanou posůvku, která posunuje jedním otočením početník vždy o jeden zub."
+> „Místo kotoučku zapadacího čili srdcovky nese prodloužený čep tak zvanou posůvku, která posunuje jedním otočením početník vždy o jeden zub.“
 
 Posůvka tedy v moderním bicím stroji **funkčně nahradila srdcovku** ze starší konstrukce (typ I se závěrkovým kolem). Hlavní rozdíl: srdcovka pouze **zastavovala** stroj, posůvka navíc **inkrementuje** početník.
 
@@ -39,13 +39,13 @@ Funkce posůvky **při bití**: kolo s posůvkou se otáčí synchronně s úder
 
 ## Reference
 
-> „Místo kotoučku zapadacího čili srdcovky nese prodloužený čep tak zvanou posůvku, která posunuje jedním otočením početník vždy o jeden zub."
+> „Místo kotoučku zapadacího čili srdcovky nese prodloužený čep tak zvanou posůvku, která posunuje jedním otočením početník vždy o jeden zub.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, Bicí stroj s početníkem a stupnicí.
 
-> „U hodin čtvrťových, opakovacích, jest hodinový stroj upraven jako u půlových bicích. Rozdíl pozůstává v tom, že početník má všechny zuby stejné výšky, západka stojí zde ve směru obráceném a má na opačné straně jednoramenné zakončení, posůvka je dvojitá se dvěma křídly i zuby."
+> „U hodin čtvrťových, opakovacích, jest hodinový stroj upraven jako u půlových bicích. Rozdíl pozůstává v tom, že početník má všechny zuby stejné výšky, západka stojí zde ve směru obráceném a má na opačné straně jednoramenné zakončení, posůvka je dvojitá se dvěma křídly i zuby.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-> „Početník čtvrťový má jen 6–7 zubů, posůvka jedno křídlo a zub."
+> „Početník čtvrťový má jen 6–7 zubů, posůvka jedno křídlo a zub.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, popis čtvrťového stroje.
 
 > „**Posůvka (Schaltklinke / gathering pallet) je páková součást bicího stroje typu II, která při každém úderu kladívka posune početník o jeden zub.** Geometricky jde o jednoramennou nebo dvouramennou páku se zubem na konci, který zachycuje za zuby početníku. **Tvar a velikost zubu posůvky určují spolehlivost zachycení** — musí být dostatečně robustní, aby vydržela trvalé namáhání bez opotřebení."

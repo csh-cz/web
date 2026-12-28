@@ -11,7 +11,7 @@ prekladyDe:
     zdroj: "DE — kotvový krok schwarzwaldský"
   - term: Blechanker
     genus: m
-    zdroj: 'DE — „plechová kotva" (rys konstrukce)'
+    zdroj: 'DE — „plechová kotva“ (rys konstrukce)'
 prekladyEn:
   - term: Black Forest escapement
     zdroj: "EN — překlad regionálního názvu"
@@ -27,7 +27,7 @@ prekladyFr:
 varianty:
   - term: černoleský krok
     status: preferred
-    note: 'Cs forma — geografický odkaz na Schwarzwald („Černý les").'
+    note: 'Cs forma — geografický odkaz na Schwarzwald („Černý les“).'
   - term: krok kotvový černoleský
     status: admitted
     note: "Plný popisný (Království hodin)."

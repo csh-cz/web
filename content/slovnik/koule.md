@@ -31,7 +31,7 @@ pribuzne:
 isStub: true
 references:
   - bibKey: balbinAdmirandumRarumOpus1681
-    note: 'BALBÍN, B. (Šlajer). *Admirandum… Horologium*. Praha 1681 — „globus Solis & Lunae… utrumque auro illitum"; „globus Lunae".'
+    note: 'BALBÍN, B. (Šlajer). *Admirandum… Horologium*. Praha 1681 — „globus Solis & Lunae… utrumque auro illitum“; „globus Lunae“.'
   - bibKey: teigeJanaTaborskehoKlokotske1901
     note: 'Táborského *Zpráva* (Teige 1901), popis ukazatelů Slunce a Měsíce.'
 ---

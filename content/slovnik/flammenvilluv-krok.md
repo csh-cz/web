@@ -28,7 +28,7 @@ references:
   - bibKey: kralovstviHodin
     title: "Království hodin — Slovníček"
     url: "https://kralovstvihodin.cz/slovnicek/"
-    note: "„krok flammenvillův — odvozen z principu vřetenového kroku, u něhož jsou zde nahrazeny původní palety válečky s plošnými výbrusy."
+    note: "„krok flammenvillův — odvozen z principu vřetenového kroku, u něhož jsou zde nahrazeny původní palety válečky s plošnými výbrusy.“"
     key: kh-flammenvilluv
   - bibKey: buresHodinoveStroje1965
     title: "Bureš J., *Hodinové stroje I*. SPN, Praha 1965."

@@ -6,11 +6,11 @@ kategorie: bici
 varianty:
   - term: zvonicí stroj
     status: preferred
-    note: 'Primární cs odborný termín — analogie k [bicímu stroji](/slovnik/bici-stroj). Doložen Skálou 2013 v kontextu vypouštění Pražského orloje („kolíčkem na hlavním kole zvonicího stroje").'
+    note: 'Primární cs odborný termín — analogie k [bicímu stroji](/slovnik/bici-stroj). Doložen Skálou 2013 v kontextu vypouštění Pražského orloje („kolíčkem na hlavním kole zvonicího stroje“).'
     doloženo: 'Skála 2013'
   - term: soukolí zvonicí
     status: admitted
-    note: 'Druhá varianta — analogie k „soukolí jicímu" (Sladkovský 1947).'
+    note: 'Druhá varianta — analogie k „soukolí jicímu“ (Sladkovský 1947).'
   - term: zvonicí soukolí
     status: admitted
   - term: soukolí zvonkohry
@@ -73,11 +73,11 @@ references:
 
 U **velkých věžních hodin** (Pražský orloj, katedrály se zvonkohrou) je zvonicí soukolí **třetí nezávislý celek** vedle jicího a bicího. Skála 2013 popisuje souvislost vypouštění Pražského orloje:
 
-> *„Vypouštění na palici změněno na vypouštění s náběhem, prováděné kolíčkem na hlavním kole **zvonicího stroje**."*
+> *„Vypouštění na palici změněno na vypouštění s náběhem, prováděné kolíčkem na hlavním kole **zvonicího stroje**.“*
 
-Zde tedy „zvonicí stroj" odbíjel doprovod ke Slunci/Měsíci v starší konfiguraci; dnešní orloj má zvonicí stroj nahrazen apoštolským strojem (figurkový pohyb).
+Zde tedy „zvonicí stroj“ odbíjel doprovod ke Slunci/Měsíci v starší konfiguraci; dnešní orloj má zvonicí stroj nahrazen apoštolským strojem (figurkový pohyb).
 
-U **stojanových hodin se zvonkohrou** (např. tatovské „Hořkohorské hodiny" s Westminsterem) je zvonicí soukolí v jednom rámu s jicím a bicím, ale fyzicky samostatné s vlastním pérem nebo závažím.
+U **stojanových hodin se zvonkohrou** (např. tatovské „Hořkohorské hodiny“ s Westminsterem) je zvonicí soukolí v jednom rámu s jicím a bicím, ale fyzicky samostatné s vlastním pérem nebo závažím.
 
 ## Příbuzné termíny
 
@@ -85,10 +85,10 @@ U **stojanových hodin se zvonkohrou** (např. tatovské „Hořkohorské hodiny
 
 ## Reference
 
-> „**Spielwerk** — hrací stroj, zvonkohra."
+> „**Spielwerk** — hrací stroj, zvonkohra.“
 > — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882.
 
-> „Vypouštění na palici změněno na vypouštění s náběhem, prováděné **kolíčkem na hlavním kole zvonicího stroje**."
+> „Vypouštění na palici změněno na vypouštění s náběhem, prováděné **kolíčkem na hlavním kole zvonicího stroje**.“
 > — SKÁLA, Petr. *Malé závěrkové kolečko na bicím stroji pražského orloje.* Pokroky matematiky, fyziky a astronomie 58 (2013), č. 3, s. 228.
 
 > „**Zvonicí stroj (Spielwerk, chiming train) hraje melodii pomocí válce s kolíčky, který při otáčení postupně zvedá kladívka různě naladěných cymbálů.** Sekvence kolíčků na válci je předem nastavena tak, aby vytvořila konkrétní melodii (např. Westminster, Whittington, vlastní motiv). **Pro výměnu melodie u některých konstrukcí lze válec axiálně posunout** — kolíčky pak narazí na kladívka v jiné sekvenci. Toto řešení umožňovalo dobové zvonkohře hrát různé melodie podle dne v týdnu."

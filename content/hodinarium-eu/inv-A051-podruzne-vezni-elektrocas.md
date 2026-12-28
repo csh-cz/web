@@ -30,4 +30,4 @@ Menší podružný věžní stroj **neznámého výrobce**, vypouštěný minuto
 
 Pracuje na stejném principu jako hlavní vypouštěný stroj v expozici; jeho podrobný výklad je v článku [Chodový podružný věžní stroj Elektročas vypouštěný impulzy](/konstrukce/decin-vypousteny).
 
-Stroj byl v expozici **omylem rovněž označen jako „VH1"**. Skutečný stroj VH1 (inv. č. A050) má samostatnou kartu [Podružné věžní hodiny VH1 Elektročas](/sbirka/karta/inv-A050-podruzne-vezni-vh1-elektrocas/).
+Stroj byl v expozici **omylem rovněž označen jako „VH1“**. Skutečný stroj VH1 (inv. č. A050) má samostatnou kartu [Podružné věžní hodiny VH1 Elektročas](/sbirka/karta/inv-A050-podruzne-vezni-vh1-elektrocas/).

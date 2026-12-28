@@ -8,7 +8,7 @@ prekladyDe:
     zdroj: "DE eponym"
   - term: doppelhebelige Hemmung
     genus: f
-    zdroj: "DE — popisný „dvoupáková"
+    zdroj: "DE — popisný „dvoupáková“"
 prekladyEn:
   - term: Chevalier de Béthune escapement
     zdroj: "EN eponym"
@@ -37,7 +37,7 @@ references:
   - bibKey: kralovstviHodin
     title: "Království hodin — Slovníček"
     url: "https://kralovstvihodin.cz/slovnicek/"
-    note: "„krok dvoupákový (systém chevalier de béthune) — nejstarší druh ze skupiny rohatkových kroků s plochým krokovým kolem s čelním ozubením. Připisován Chevalierovi de Béthune."
+    note: "„krok dvoupákový (systém chevalier de béthune) — nejstarší druh ze skupiny rohatkových kroků s plochým krokovým kolem s čelním ozubením. Připisován Chevalierovi de Béthune.“"
     key: kh-de-bethune
   - bibKey: buresHodinoveStroje1965
     title: "Bureš J., *Hodinové stroje I*. SPN, Praha 1965."

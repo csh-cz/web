@@ -70,13 +70,13 @@ Besançon = **francouzský protějšek Glashütte / La Chaux-de-Fonds**:
 
 ## Reference
 
-> „Na francouzském dvoře Karla IX. (1560—1574), jakož i Jindřicha III. (1574—1589) nošeny byly již hodinky různých tvarů, jako mušle, kříže, návěsky a pod. V té době byly kapesní hodiny vyráběny nejvíce jen ve Francii."
+> „Na francouzském dvoře Karla IX. (1560—1574), jakož i Jindřicha III. (1574—1589) nošeny byly již hodinky různých tvarů, jako mušle, kříže, návěsky a pod. V té době byly kapesní hodiny vyráběny nejvíce jen ve Francii.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-> „Ve Francii kvete průmysl hodinářský poblíže švýcarských hranic, v těsném sousedství mohutného průmyslu švýcarského, v kraji kolem Besançonu a obci Beaucourtu. Střediskem výroby jest Besançon."
+> „Ve Francii kvete průmysl hodinářský poblíže švýcarských hranic, v těsném sousedství mohutného průmyslu švýcarského, v kraji kolem Besançonu a obci Beaucourtu. Střediskem výroby jest Besançon.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-> „Abraham Louis Bréguet (* v Neuchatelu 1747, + v Paříži 1825), věhlasný hodinář, provedl mnoho změn ku zdokonalení strojů hodin. On upravil válečkový krok tak, jak jej dnes spatřujeme, totiž s ocelovým stupníkem."
+> „Abraham Louis Bréguet (* v Neuchatelu 1747, + v Paříži 1825), věhlasný hodinář, provedl mnoho změn ku zdokonalení strojů hodin. On upravil válečkový krok tak, jak jej dnes spatřujeme, totiž s ocelovým stupníkem.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
 <!-- Obrázky: zatím chybí — návrh: Bréguet pendule 1815; Le Roy chronometer; Lépine kalibr drawing -->

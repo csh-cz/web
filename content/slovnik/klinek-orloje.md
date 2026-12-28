@@ -52,7 +52,7 @@ references:
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Hesla Keil, Stift, Sicherungsstift — DE odpovídající Táborského „klínku" jako pojistná zástrčka kola na hřídeli.'
+    note: 'Hesla Keil, Stift, Sicherungsstift — DE odpovídající Táborského „klínku“ jako pojistná zástrčka kola na hřídeli.'
     key: spatny-1882
 ---
 

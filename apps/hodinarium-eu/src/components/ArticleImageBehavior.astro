@@ -211,9 +211,9 @@
      `display: contents` na <picture> globálně — láme to nativní
      loading="lazy": Chromium nezaregistruje obrázek, který nemá vlastní
      layout box, do IntersectionObserveru a fotky se NIKDY nenačtou
-     (zůstanou „pending", stránka nikdy nedosáhne idle, renderer se může
+     (zůstanou „pending“, stránka nikdy nedosáhne idle, renderer se může
      i zaseknout). <picture> proto necháváme jako default `inline`:
-       - float obrázky (small/medium/tall) „uniknou" z inline rodiče do
+       - float obrázky (small/medium/tall) „uniknou“ z inline rodiče do
          block formatting kontextu <p> → text je obtéká korektně;
        - blokové (large/hero/full/standalone) <img> uvnitř inline <picture>
          se renderují jako anonymní blok přes celou šířku sloupce.
@@ -961,6 +961,7 @@
 
         const img = document.createElement('img');
         const src = lbImgs[idx];
+        img.fetchPriority = 'high';
         img.src = src.src;
         img.alt = src.alt || '';
         // Pan/zoom CSS variables
@@ -982,6 +983,13 @@
       });
     }
 
+    /** Nejmenší WebP varianta z okolního <picture>. Plné soubory v pruhu
+     *  zdržely načtení otevřené fotky (galerie se stáhla celá). */
+    function thumbUrl(img) {
+      const srcset = img.closest('picture')?.querySelector('source[type="image/webp"]')?.srcset;
+      return srcset?.split(/,\s+/)[0].trim().split(/\s+/)[0] || img.src;
+    }
+
     /** Render thumbstrip — všechny lbImgs jako thumbnaily.
      *  Klik → addTile(idx). Fotky, které už jsou v gridu, mají
      *  zatlumený border + cursor: not-allowed (nelze duplikát). */
@@ -989,7 +997,8 @@
       thumbstrip.innerHTML = '';
       lbImgs.forEach((img, idx) => {
         const thumb = document.createElement('img');
-        thumb.src = img.src;
+        thumb.src = thumbUrl(img);
+        thumb.decoding = 'async';
         thumb.alt = img.alt || `Foto ${idx + 1}`;
         thumb.dataset.idx = String(idx);
         thumb.setAttribute('role', 'option');

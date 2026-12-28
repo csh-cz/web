@@ -9,7 +9,7 @@ varianty:
     doloženo: 'MR 1964 s. 19; Hajn 1953 (R = 1,65·ϕ² s/d); Boukal 1958'
   - term: chod hodin
     status: admitted
-    note: 'Synonymum (Hajn 1953: „V hodinářství je zvykem chod hodin udávat počtem sekund, oč se hodiny denně zpožďují nebo předbíhají"). Méně specifický termín — „chod" znamená i obecně provoz, „denní úchylka chodu" je konkrétní měření.'
+    note: 'Synonymum (Hajn 1953: „V hodinářství je zvykem chod hodin udávat počtem sekund, oč se hodiny denně zpožďují nebo předbíhají“). Méně specifický termín — „chod“ znamená i obecně provoz, „denní úchylka chodu“ je konkrétní měření.'
   - term: denní zpoždění / předbíhání
     status: admitted
     note: 'Hajn 1953 specificky používá pro pozitivní a negativní hodnoty (zpoždění = pozitivní R, předbíhání = negativní R).'
@@ -32,7 +32,7 @@ prekladyFr:
   - term: écart de marche
     genus: m
     zdroj: 'FR — odchylka chodu.'
-definice: 'Denní zpoždění nebo předbíhání hodin **v sekundách za den (s/d)** vzhledem ke skutečnému (referenčnímu) času. **Klíčový parametr přesnosti** hodinového stroje. Hajn 1953: *„V hodinářství je zvykem chod hodin udávat počtem sekund, oč se hodiny denně zpožďují nebo předbíhají."* Měření denní úchylky chodu je standardní součást **regulace** stroje a **chronometrové certifikace** (norma ISO 3159, COSC certifikace: -4 až +6 s/d). Typické hodnoty: přesný observatorní regulátor (Riefler) ±0,01 s/d, mechanický náramkový chronometr ±2 s/d, běžné mechanické hodinky ±20–30 s/d, věžní hodiny ±5–60 s/d podle kvality.'
+definice: 'Denní zpoždění nebo předbíhání hodin **v sekundách za den (s/d)** vzhledem ke skutečnému (referenčnímu) času. **Klíčový parametr přesnosti** hodinového stroje. Hajn 1953: *„V hodinářství je zvykem chod hodin udávat počtem sekund, oč se hodiny denně zpožďují nebo předbíhají.“* Měření denní úchylky chodu je standardní součást **regulace** stroje a **chronometrové certifikace** (norma ISO 3159, COSC certifikace: -4 až +6 s/d). Typické hodnoty: přesný observatorní regulátor (Riefler) ±0,01 s/d, mechanický náramkový chronometr ±2 s/d, běžné mechanické hodinky ±20–30 s/d, věžní hodiny ±5–60 s/d podle kvality.'
 pribuzne:
   - amplituda
   - cirkularni-chyba
@@ -49,7 +49,7 @@ references:
   - bibKey: martinekZakladyHodinarstvi1964
     title: 'Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964, s. 19.'
     pages: "19"
-    citace: 'Tab. 1: „Úchylky chodu způsobené proměnlivou velikostí vratné síly. Základní amplituda × úchylka chodu v s/dan vyvolaná nestálostí amplitudy v rozsahu ±0,5° / ±1° / ±2°."'
+    citace: 'Tab. 1: „Úchylky chodu způsobené proměnlivou velikostí vratné síly. Základní amplituda × úchylka chodu v s/dan vyvolaná nestálostí amplitudy v rozsahu ±0,5° / ±1° / ±2°.“'
     note: 'Tabulka denní úchylky chodu v sekundách za den (s/d) pro různé amplitudy a jejich kolísání.'
     key: mr-1964
     zoteroKey: LXZWE6KE
@@ -62,7 +62,7 @@ references:
 
 ## Výklad
 
-**Denní úchylka chodu** je **denní zpoždění nebo předbíhání hodin v sekundách za den (s/d)** vzhledem ke skutečnému (referenčnímu) času. Hajn 1953 explicitně uvádí: *„V hodinářství je zvykem chod hodin udávat počtem sekund, oč se hodiny denně zpožďují nebo předbíhají."*
+**Denní úchylka chodu** je **denní zpoždění nebo předbíhání hodin v sekundách za den (s/d)** vzhledem ke skutečnému (referenčnímu) času. Hajn 1953 explicitně uvádí: *„V hodinářství je zvykem chod hodin udávat počtem sekund, oč se hodiny denně zpožďují nebo předbíhají.“*
 
 ### Konvence znaménka
 

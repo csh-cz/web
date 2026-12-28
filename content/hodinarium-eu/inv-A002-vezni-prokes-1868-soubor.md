@@ -106,7 +106,7 @@ Nápis na cimbálech uvádí, že byly **ulity ve slévárně dcery Karla Bellma
 
 ## Restaurování — od nálezu k expozici
 
-V poněkud polních podmínkách probíhalo „vlastními silami" členů spolku restaurování stroje do podoby „k vystavení". Vzhledem k nevytápěnému prostoru se začalo až na jaře 2011. Hlavním úkolem bylo kompletní odrezení, obnovení nátěrů, postavení stojanu, odstranění stoletých nánosů špíny na cimbálech a konstrukce alespoň provizorní zvonice. Barva rámu byla ve stavu, kdy „nebylo co zachraňovat", takže nátěr byl obnoven od základu — s výjimkou horní pásnice s nápisem.
+V poněkud polních podmínkách probíhalo „vlastními silami“ členů spolku restaurování stroje do podoby „k vystavení“. Vzhledem k nevytápěnému prostoru se začalo až na jaře 2011. Hlavním úkolem bylo kompletní odrezení, obnovení nátěrů, postavení stojanu, odstranění stoletých nánosů špíny na cimbálech a konstrukce alespoň provizorní zvonice. Barva rámu byla ve stavu, kdy „nebylo co zachraňovat“, takže nátěr byl obnoven od základu — s výjimkou horní pásnice s nápisem.
 
 Nápisy na strojích Prokeše jsou pokaždé psány od ruky, často nesymetricky umístěny. Nápis s okolím byl před ponořením do odrezovací kyseliny dvakrát překryt silnou vrstvou Rezistinu a po zaschnutí vazelínou; po odrezení byla plocha vykryta antikorozním základním emailem a postupně se nanášelo několik vrstev vrchního emailu. Úplně naposledy se obnovoval bílý nápis — z původního zbylo jen pár neúplných písmen, která posloužila jako předloha pro celkem přesnou rekonstrukci.
 
@@ -136,7 +136,7 @@ Nápisy na strojích Prokeše jsou pokaždé psány od ruky, často nesymetricky
 
 ![soubor věžních hodin Václava Prokeše z roku 1868 v expozici — pohled č. 6 z 6](/img/vez/bychory/f/Prokes1868_6.jpg)
 
-Za povšimnutí stojí několik detailů. Dřevěná tyč [kyvadla](/slovnik/kyvadlo) je asi o metr kratší — záměrem bylo vystavit stroj ve výšce očí, a protože se v expozici používá pouze k demonstračnímu chodu (bez napojení na číselník i cimbály), rychlejší chod nevadí. K vidění je i Prokešova specialita — „kardanové kolečko" místo kardanova kříže, které zakončuje minutovou hřídel procházející kyvadlem a slouží pro připojení tyče k rozvodovce. Dále převod 1:2 ze závěrkového kola na pomocné kolo spouštějící zvonicí stroj a páka pomocného pohonu, jež se v době [natahování](/slovnik/natah) jicího stroje zapřela o zuby kola a pomocí závažíčka jicí stroj poháněla.
+Za povšimnutí stojí několik detailů. Dřevěná tyč [kyvadla](/slovnik/kyvadlo) je asi o metr kratší — záměrem bylo vystavit stroj ve výšce očí, a protože se v expozici používá pouze k demonstračnímu chodu (bez napojení na číselník i cimbály), rychlejší chod nevadí. K vidění je i Prokešova specialita — „kardanové kolečko“ místo kardanova kříže, které zakončuje minutovou hřídel procházející kyvadlem a slouží pro připojení tyče k rozvodovce. Dále převod 1:2 ze závěrkového kola na pomocné kolo spouštějící zvonicí stroj a páka pomocného pohonu, jež se v době [natahování](/slovnik/natah) jicího stroje zapřela o zuby kola a pomocí závažíčka jicí stroj poháněla.
 
 ## Soustava rozvodů a ručkových soukolí
 

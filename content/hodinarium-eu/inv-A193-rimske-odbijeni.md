@@ -18,10 +18,10 @@ karta:
   stav: "funkční"
 ---
 
-Tento způsob odbíjení vymyslel anglický hodinář **Joseph Knibb** (1640–1711). Odbíjí se na dva zvony (dva tóny): hlubší znamená římské „V", vyšší římské „I". Celé hodiny se odbíjejí tak, jako by se „četly" římské číslice — místo X se použijí dvě V:
+Tento způsob odbíjení vymyslel anglický hodinář **Joseph Knibb** (1640–1711). Odbíjí se na dva zvony (dva tóny): hlubší znamená římské „V“, vyšší římské „I“. Celé hodiny se odbíjejí tak, jako by se „četly“ římské číslice — místo X se použijí dvě V:
 
 I, II, III, IV, V, VI, VII, VIII, IVV, VV, VVI, VVII.
 
-Smyslem bylo — kromě efektu — i menší spotřeba energie: bylo třeba méně úderů, takže natažení vydrželo déle. Instalovaný model odbíjí i čtvrtě hodin (čtvrt „bim bam", půl „bim bam bim bam" atd.).
+Smyslem bylo — kromě efektu — i menší spotřeba energie: bylo třeba méně úderů, takže natažení vydrželo déle. Instalovaný model odbíjí i čtvrtě hodin (čtvrt „bim bam“, půl „bim bam bim bam“ atd.).
 
 Model a jeho řízení navrhl a zhotovil Ing. Petr Král.

@@ -31,18 +31,18 @@ Rubínová ložiska zavedl do hodinářství v Anglii **Nicolas Fatio de Duillie
 
 Sušický 1900 popisuje funkci v palcovém kotouči:
 
-> „Vodítko bývá buď z granátu, rubínu nebo safiru zhotovené, a řez jeho má buďto tvar elipsy nebo půlměsíce, anebo jest tříhranný."
+> „Vodítko bývá buď z granátu, rubínu nebo safiru zhotovené, a řez jeho má buďto tvar elipsy nebo půlměsíce, anebo jest tříhranný.“
 
 Také připomíná, že **rubín nenahrazuje olej** — i ložisko z drahokamu je nutno olejovati:
 
-> „Je-li mnohými tvrzeno, že některý druh drahokamu činí olej zbytečným, na př. nahradí-li se rubín safirem, není to správné."
+> „Je-li mnohými tvrzeno, že některý druh drahokamu činí olej zbytečným, na př. nahradí-li se rubín safirem, není to správné.“
 
 Konstrukčně rozeznávám tři typy:
-- **Vrtaný kámen** (Špatný „gebohrte Rubine" → vrtané rubíny) — má průchozí otvor pro čep, používá se pro **horizontální** ložiska
+- **Vrtaný kámen** (Špatný „gebohrte Rubine“ → vrtané rubíny) — má průchozí otvor pro čep, používá se pro **horizontální** ložiska
 - **Stojaty kámen** (slzek-shaped) — kuželový profil pro vertikální čepy
 - **Plochý / opírací kámen** (capstone) — krytka nad horizontálním ložiskem proti šokům, držený pružinkou
 
-V opěrném kotouči setrvačky se rubín objevuje jako **kotoučový kámen** (impulse pin) — výstupek do vidlice kotvy (Sušický „kolíček zdvižný" je obvykle také rubín).
+V opěrném kotouči setrvačky se rubín objevuje jako **kotoučový kámen** (impulse pin) — výstupek do vidlice kotvy (Sušický „kolíček zdvižný“ je obvykle také rubín).
 
 **Kvantita kamenů** v hodinkách = známka kvality:
 - **7 kamenů** = základní (jen pivota setrvačky + paleta)
@@ -62,16 +62,16 @@ V opěrném kotouči setrvačky se rubín objevuje jako **kotoučový kámen** (
 
 ## Reference
 
-> „Vodítko bývá buď z granátu, rubínu nebo safiru zhotovené, a řez jeho má buďto tvar elipsy nebo půlměsíce, anebo jest tříhranný."
+> „Vodítko bývá buď z granátu, rubínu nebo safiru zhotovené, a řez jeho má buďto tvar elipsy nebo půlměsíce, anebo jest tříhranný.“
 > — SUŠICKÝ, V. R. *Hodinářství.* 1900, kapitola Krok kotvový.
 
-> „Je-li mnohými tvrzeno, že některý druh drahokamu činí olej zbytečným, na př. nahradí-li se rubín safirem, není to správné."
+> „Je-li mnohými tvrzeno, že některý druh drahokamu činí olej zbytečným, na př. nahradí-li se rubín safirem, není to správné.“
 > — SUŠICKÝ, V. R. *Hodinářství.* 1900.
 
-> „Rubinstein m. rubín. Gebohrt vrtaný; gebohrte Rubine vrtané rubíny; gebohrte Steine vrtané kamínky."
+> „Rubinstein m. rubín. Gebohrt vrtaný; gebohrte Rubine vrtané rubíny; gebohrte Steine vrtané kamínky.“
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882, hesla Gebohrt a Rubin–.
 
-> „Einfassen zasaditi; einen Stein einfassen kámen zasaditi."
+> „Einfassen zasaditi; einen Stein einfassen kámen zasaditi.“
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882, heslo Einfass–.
 
 <!-- Obrázky: zatím chybí — návrh: makro foto rubínového ložiska v desce, schéma vrtaného × kuželového × oprýtého kamene -->

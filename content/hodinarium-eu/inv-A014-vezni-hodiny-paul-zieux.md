@@ -71,9 +71,9 @@ Po prvním postavení na pracovní stůl se ukázalo, že držák [kyvadla](/slo
 
 11. 3. 2016 už měl stroj vlastní stojan a byl vyčištěn. Při čištění rámu se na uchycení kotvy objevila [signatura](/slovnik/signatura) PAUL ZIEUX. Stroj byl opraven a nakonzervován, doplněny chybějící části. S využitím původního pastorku byla vyrobena nová klika. Při složení bicího mechanismu se ukázalo, že [bicí stroj](/slovnik/bici-stroj) je půlový: na minutovém kole jsou dva spouštěcí kolíky a závěrková páka zapadne do zářezu na závěrkovém kole dvakrát — poprvé po odbití příslušného počtu hodin (zastaví bicí stroj), podruhé po novém spuštění ihned po odbití jednoho úderu. Volné kolo na střední hřídeli jicího stroje, které mělo údajně sloužit pro převod na ručky, zůstane nadále nevyužito. Byl doplněn i závěs kyvadla s kompletním [kyvadlem](/slovnik/kyvadlo) a stroj je už v chodu, pouze nemá na co odbíjet; doplněn byl rovněž ne zcela dobový kontrolní číselník. Restaurování zabralo asi 140 pracovních hodin dobrovolných restaurátorů.
 
-![Průběh restaurování — stroj postavený v dílně na nově vyrobeném dřevěném pracovním stojanu, soukolí očištěné, vedle plakát „HODINY A ČAS 1999"](/img/decin/francie1770/f/foto__0001.jpg)
+![Průběh restaurování — stroj postavený v dílně na nově vyrobeném dřevěném pracovním stojanu, soukolí očištěné, vedle plakát „HODINY A ČAS 1999“](/img/decin/francie1770/f/foto__0001.jpg)
 
-![Průběh restaurování — pohled boční na stroj v dílně, v pozadí zavěšený plakát hodinárenské firmy „F. Rinchoffer — Smíchow"](/img/decin/francie1770/f/foto__0002.jpg)
+![Průběh restaurování — pohled boční na stroj v dílně, v pozadí zavěšený plakát hodinárenské firmy „F. Rinchoffer — Smíchow“](/img/decin/francie1770/f/foto__0002.jpg)
 
 ![Průběh restaurování — stroj po vyčištění všech železných dílů kyselinou citronovou, kompletní soukolí instalované na pracovním stojanu](/img/decin/francie1770/f/foto__0003.jpg)
 

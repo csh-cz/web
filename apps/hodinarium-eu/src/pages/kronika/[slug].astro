@@ -1,4 +1,5 @@
 ---
+import { ceskeDatum } from '../../utils/datum';
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '@csh/ui/components/Breadcrumbs.astro';
@@ -93,7 +94,7 @@ const typLabels: Record<string, string> = {
       <dl class="kronika-detail-meta">
         <div>
           <dt>Datum</dt>
-          <dd>{entry.data.date}</dd>
+          <dd>{ceskeDatum(entry.data.date)}</dd>
         </div>
         {entry.data.typ && (
           <div>
@@ -146,7 +147,7 @@ const typLabels: Record<string, string> = {
     <footer class="article-byline">
       <span class="byline-publisher">Český spolek horologický</span>
       <span class="byline-sep" aria-hidden="true">·</span>
-      <span class="byline-date">{entry.data.date}</span>
+      <span class="byline-date">{ceskeDatum(entry.data.date)}</span>
     </footer>
   </article>
 

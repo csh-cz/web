@@ -50,7 +50,7 @@ Přistoupili jsme k vývoji co nejlevnější varianty elektronických hlavních
 
 HW verze 2 je rozšířen o modul s EEPROM a o stepdown zdroj 5 V. Tyto úpravy byly vyvolány zkušenostmi z provozu. Zamezují náhodné ztrátě dat při zakmitání napájecího napětí během startu a značně omezují zahřívání výkonového modulu, kde není využíván 5 V zdroj. Naopak byl sjednocen HW pro polarizované pulzy a pro stejnosměrné pulzy ala IBM.
 
-Pro třídrátový rozvod je použit jiný řídící program. Protože se nepoužívají polarizované impulzy, není výkonný modul použit jako dva H můstky, ale jako dvojice zesilovačů. Tří drátová linka je v tomto případě připojena A drátem na OUT1, B drátem na OUT4 a společným C drátem na OUT 2 nebo OUT3 !!.
+Pro třídrátový rozvod je použit jiný řídící program. Protože se nepoužívají polarizované impulzy, není výkonný modul použit jako dva H můstky, ale jako dvojice zesilovačů. Tří drátová linka je v tomto případě připojena A drátem na OUT1, B drátem na OUT4 a společným C drátem na OUT2 nebo OUT3!
 
 Konkrétně:
 

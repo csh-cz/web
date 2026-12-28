@@ -77,7 +77,7 @@ export const akce: Akce[] = [
     detail:
       '<p>Vlastivědné muzeum v Olomouci uspořádalo k <strong>500. výročí '
       + 'první písemné zmínky</strong> o olomouckém orloji (1519) výstavu '
-      + '„<em>Olomoucký orloj — 500 let od první písemné zmínky</em>", '
+      + '„<em>Olomoucký orloj — 500 let od první písemné zmínky</em>“, '
       + 'otevřenou od 4. října 2019 do 5. ledna 2020.</p>'
       + '<p><a href="https://www.vmo.cz/vystavy/170/olomoucky-orloj--500-let-od-prvni-pisemne-zminky" '
       + 'target="_blank" rel="noopener">Stránka výstavy na vmo.cz <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></p>'
@@ -138,7 +138,7 @@ export const akce: Akce[] = [
       '10-vernisaz-2.jpg',
     ],
     popisky: [
-      'Výstava „Olomoucký orloj — 500 let od první písemné zmínky"',
+      'Výstava „Olomoucký orloj — 500 let od první písemné zmínky“',
       'Výroba exponátu — repliky orloje (5. 8. 2019)',
       'Výroba exponátu — repliky orloje (10. 8. 2019)',
       'Výroba exponátu — repliky orloje (11. 8. 2019)',
@@ -157,7 +157,7 @@ export const akce: Akce[] = [
     slug: 'rostock-2022',
     rok: 2022,
     datum: '28.—30. října 2022',
-    nazev: 'VII. Symposium „Mittelalterliche astronomische Großuhren" — 550 let orloje v Rostocku',
+    nazev: 'VII. Symposium „Mittelalterliche astronomische Großuhren“ — 550 let orloje v Rostocku',
     misto: 'Rostock (St.-Marien-Kirche), Německo',
     lat: 54.0901, lon: 12.1410,
     popis:
@@ -167,7 +167,7 @@ export const akce: Akce[] = [
     detail:
       '<p>Konec října 2022 hostilo německé hanzovní město <strong>Rostock</strong> '
       + '<strong>VII. Internationales Symposium „Mittelalterliche astronomische '
-      + 'Großuhren"</strong>, věnované <strong>550. výročí astronomického orloje</strong> '
+      + 'Großuhren“</strong>, věnované <strong>550. výročí astronomického orloje</strong> '
       + 'v <strong>St.-Marien-Kirche</strong> z roku 1472. Stroj je považován '
       + 'za <strong>nejstarší orloj s dochovaným funkčním středověkým strojem</strong>.</p>'
       + '<p>Pořadateli sympózia byli <strong>hanzovní a univerzitní město Rostock</strong>, '
@@ -193,7 +193,7 @@ export const akce: Akce[] = [
       + '<h2>Český příspěvek</h2>'
       + '<p>V sobotu <strong>29. 10. v 11:00</strong> zaujal publikum aktivní '
       + 'příspěvek <strong>Petra Skály</strong> na téma <em>„Die Prager Astronomische '
-      + 'Uhr und ihre Restaurierung im Jahr 2018"</em>. O prezentaci v němčině '
+      + 'Uhr und ihre Restaurierung im Jahr 2018“</em>. O prezentaci v němčině '
       + 'se postaral <strong>David Knespl</strong>.</p>'
       + '<h2>Hlavní postava: Manfred Schukowski</h2>'
       + '<p>Středobodem celého setkání byl <strong>94letý emeritní profesor '
@@ -215,7 +215,7 @@ export const akce: Akce[] = [
       + '<h2>Prohlídka strojovny a Bad Doberan</h2>'
       + '<p>K pozoruhodným zážitkům patřila možnost prohlídky <strong>všech tří '
       + 'pater strojovny</strong> rostockého orloje, kterou se samostatně '
-      + 'pro českou skupinu ochotně ujala jedna z dobrovolných „natahovačů" '
+      + 'pro českou skupinu ochotně ujala jedna z dobrovolných „natahovačů“ '
       + 'orloje paní <strong>Heike Tröger</strong>. Kromě toho byla pořízena '
       + 'studijní fotodokumentace orloje v Rostocku a astronomického číselníku '
       + 'v nedalekém cisterciáckém <strong>klášteře Bad Doberan</strong>.</p>'
@@ -223,7 +223,7 @@ export const akce: Akce[] = [
       + '<ul>'
       + '<li><strong>Pá 28. 10.</strong> — Manfred Schukowski (Rostock) vedl '
       + 'prohlídku rostockého orloje a představil novou knihu „Versteckt — '
-      + 'Entdeckt"; Julian Landgraf (Univerzita Rostock) — digitální vizualizace '
+      + 'Entdeckt“; Julian Landgraf (Univerzita Rostock) — digitální vizualizace '
       + 'hlavního a apoštolského soukolí; Tilo Schöfbeck — dendrochronologie; '
       + 'Sabine Bock a Fedor Mitschke — UNESCO World Heritage potenciál orloje.</li>'
       + '<li><strong>So 29. 10.</strong> — Günther Oestmann (Brémy): štrasburský '
@@ -235,7 +235,7 @@ export const akce: Akce[] = [
       + 'premiérky M.-V. Manuely Schwesig a rektora univerzity prof. Wolfganga '
       + 'Scharecka; přednášky Marc von der Höh, Jörg Haspel, Michael Schmidt '
       + 'a Gerhard Dohrn-van Rossum.</li>'
-      + '<li><strong>Ne 30. 10.</strong> — slavnostní bohoslužba „Uhrengottesdienst" '
+      + '<li><strong>Ne 30. 10.</strong> — slavnostní bohoslužba „Uhrengottesdienst“ '
       + 'v Marienkirche, demonstrace nátahu orloje a přechodu z letního na zimní '
       + 'čas, závěrečný apoštolský průvod a zvonkohra.</li>'
       + '</ul>'
@@ -248,7 +248,7 @@ export const akce: Akce[] = [
       + 'zamrzlá (Olomouc). Účast na sympóziu byla přínosem nejen po odborné, '
       + 'ale i po organizační a komunikační stránce.</em></p>'
       + '<p>Příspěvky vyšly v <em>Tagungsbandu „550 Jahre astronomische Uhr '
-      + 'Rostock"</em> (Thomas Helms Verlag, Schwerin). Kompletní program '
+      + 'Rostock“</em> (Thomas Helms Verlag, Schwerin). Kompletní program '
       + 'a další materiály na <a href="http://www.astronomischeuhr.de/files/symposium22.htm" '
       + 'target="_blank" rel="noopener">astronomischeuhr.de</a>.</p>'
       + '<h2>Odkazy</h2>'
@@ -374,7 +374,7 @@ export const akce: Akce[] = [
     slug: 'schwarzwald-2019',
     rok: 2019,
     datum: 'jaro 2019',
-    nazev: 'Návštěva výstavy „Hodiny ze Schwarzwaldu" v Brně',
+    nazev: 'Návštěva výstavy „Hodiny ze Schwarzwaldu“ v Brně',
     misto: 'Technické muzeum v Brně, Purkyňova 105',
     lat: 49.2308, lon: 16.5752,
     popis:
@@ -384,18 +384,18 @@ export const akce: Akce[] = [
     detail:
       '<p>Na jaře 2019 zavedla naše spolková výprava členy do '
       + '<strong>Technického muzea v Brně</strong> (Purkyňova 105) '
-      + 'na výstavu <strong>„Hodiny ze Schwarzwaldu"</strong>. '
+      + 'na výstavu <strong>„Hodiny ze Schwarzwaldu“</strong>. '
       + 'Výstavu připravil <strong>Miloš Klikar</strong> ze své '
       + 'soukromé sbírky a TMB ji doplnilo z vlastních depozitářů. '
       + 'Výstava byla otevřena do <strong>21. 4. 2019</strong>.</p>'
-      + '<p>Schwarzwaldské hodiny — zejména „švarcvaldky" v různých '
+      + '<p>Schwarzwaldské hodiny — zejména „švarcvaldky“ v různých '
       + 'kombinacích dřeva, polychromované cínované plechové ciferníky, '
       + 'malované obrazové ciferníky pod sklem, jednoduché lihýrové '
       + 'mechanismy s automaty (kukačka, smrt s kosou, panna Maria, '
-      + 'mlynář u kola, betlém ve „Surreru") — vznikly v 18. a 19. '
+      + 'mlynář u kola, betlém ve „Surreru“) — vznikly v 18. a 19. '
       + 'století v jihoněmeckém Schwarzwaldu jako masová domácká '
       + 'manufaktura. Od poloviny 19. století je rozváželi '
-      + '<strong>podomní hodináři („Uhrenträger")</strong> po celé '
+      + '<strong>podomní hodináři („Uhrenträger“)</strong> po celé '
       + 'střední Evropě. V Čechách se s nimi setkáváme dodnes '
       + '— mnohé jsou ve sbírkách Hodinária v Děčíně i v soukromých '
       + 'sbírkách členů spolku.</p>'
@@ -408,7 +408,7 @@ export const akce: Akce[] = [
       + 'kukačka, zvoník, procházející mnich, boží oko, větrný mlýn, '
       + 'žena u studny, přadlena a vodní mlýn. Bohatě zdobená '
       + 'malovaná dřevěná kazeta.</li>'
-      + '<li><strong>Čtvrťové polodřevěné „Surrer"</strong> — s betlémem '
+      + '<li><strong>Čtvrťové polodřevěné „Surrer“</strong> — s betlémem '
       + 've vrchním prořezávaném okénku, ručně malovaným ciferníkem '
       + 'a otáčejícími se figurkami.</li>'
       + '<li><strong>Celodřevěné jednoručičkové lihýrové hodiny se '
@@ -434,7 +434,7 @@ export const akce: Akce[] = [
       + '<li>Pro typologii schwarzwaldských hodin viz též článek '
       + '<a href="https://hodinarium-eu.pages.dev/konstrukce/svarcvaldky-18stol" '
       + 'target="_blank" rel="noopener">„Doba dřevěná — švarcvaldky '
-      + 'v 18. století"</a> v Hodináriu.</li>'
+      + 'v 18. století“</a> v Hodináriu.</li>'
       + '</ul>'
       + '<p class="article-credit"><em>Foto: M. Baudisch.</em></p>',
     fotky: [
@@ -449,15 +449,15 @@ export const akce: Akce[] = [
       '08-podomni-hodinar.jpg',
     ],
     popisky: [
-      'Plakát výstavy „Hodiny ze Schwarzwaldu" v Technickém muzeu v Brně',
+      'Plakát výstavy „Hodiny ze Schwarzwaldu“ v Technickém muzeu v Brně',
       'Členové spolku před hlavním exponátem výstavy',
       'Celodřevěné hodiny s postavou Panny Marie — paže jako caplové kyvadlo',
       'Polodřevěné hodiny s osmi automatickými pohyby (kukačka, mnich, mlýn, přadlena…)',
-      'Čtvrťové polodřevěné „Surrer" s betlémem v prořezávaném okénku',
+      'Čtvrťové polodřevěné „Surrer“ s betlémem v prořezávaném okénku',
       'Celodřevěné jednoručičkové lihýrové hodiny se smrtkou — 19. století',
       'Plechové reliéfní ciferníky s motivy rytířů a antické mytologie',
       'Obrazové hodiny pod sklem — postavy se zatuženým ciferníkem',
-      'Plastika podomního hodináře („Uhrenträger") s hodinkou a brašnou',
+      'Plastika podomního hodináře („Uhrenträger“) s hodinkou a brašnou',
     ],
     status: 'minula',
     typ: 'akce',
@@ -513,7 +513,7 @@ export const akce: Akce[] = [
       + 'rel="noopener">Uhrenmuseum jako pobočka Wien Museum</a>) — '
       + 'tematické muzeum hodin v paláci Obizzi v centru Vídně. '
       + 'Sbírka pokrývá celý vývoj měření času od kovaných gotických '
-      + 'věžních strojů přes vídeňské „Laterndluhren" a vídeňskou '
+      + 'věžních strojů přes vídeňské „Laterndluhren“ a vídeňskou '
       + 'regulátorovou tradici 19. století po elektrické hodiny '
       + 'počátku 20. století.</p>'
       + '<h2>Uhrenstube Aschau</h2>'
@@ -633,7 +633,7 @@ export const akce: Akce[] = [
       + '<h2>Co jsme viděli</h2>'
       + '<ul>'
       + '<li><strong>Stěnová sestava schwarzwaldských hodin</strong> '
-      + '— typické žluté „bauernuhren" s malovanými ciferníky, '
+      + '— typické žluté „bauernuhren“ s malovanými ciferníky, '
       + 'kukačka, automaty.</li>'
       + '<li><strong>Barokní a rokokový koutek</strong> — bohatě '
       + 'pozlacené rokoko, černo-zlaté empírové stroje, francouzské '
@@ -648,7 +648,7 @@ export const akce: Akce[] = [
       + '<li>Olejomalba městečka s farním kostelem, jehož věžní '
       + 'hodiny mají skutečně osazený funkční mechanismus pohybující '
       + 'rafiemi.</li>'
-      + '<li>Charakteristická figurína „Černokněžníka" v plášti '
+      + '<li>Charakteristická figurína „Černokněžníka“ v plášti '
       + 's klobákem stojící mezi cuckoo-clock kazetami — symbol '
       + 'tajemna staré technologie.</li>'
       + '</ul>'
@@ -688,8 +688,8 @@ export const akce: Akce[] = [
       'Barokní a rokokový koutek expozice — francouzské a vídeňské pendlovky',
       'Detail barokního koutku — ornament a pozlátko 18. století',
       'Vitrína s drobnějšími barokními stolními hodinami — černo-zlaté schránky, sloupkové konstrukce',
-      'Stěnová sestava schwarzwaldských „bauernuhren" — malované ciferníky, kukačka, automaty',
-      'Figurína „Černokněžníka" mezi cuckoo-clock kazetami — symbol tajemna starých mechanismů',
+      'Stěnová sestava schwarzwaldských „bauernuhren“ — malované ciferníky, kukačka, automaty',
+      'Figurína „Černokněžníka“ mezi cuckoo-clock kazetami — symbol tajemna starých mechanismů',
       'Vitrína s porcelánovými hodinami a míšeňskými figurkami',
       'Sbírka kapesních hodinek v původních krabičkách + sběratelské klíče a řetízky',
       'Mechanická zvonkohra s kovovými miskami řízená válcem s kolíky',

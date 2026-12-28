@@ -84,7 +84,7 @@ function odkazyProMilnik(m: Milnik): Odkaz[] {
 }
 
 // Číslovaný seznam pramenů — pořadí podle prvního výskytu v chronologii.
-// Render se přesouvá z jednotlivých karet do souhrnné sekce „Literatura a prameny"
+// Render se přesouvá z jednotlivých karet do souhrnné sekce „Literatura a prameny“
 // pod osou; každá karta odkazuje superscriptem [N] na položku v tomto seznamu.
 interface PramenItem { n: number; bibKey?: string; zdroj?: string; }
 const pramenIndex = new Map<string, number>();
@@ -522,7 +522,7 @@ function pramenCislo(m: Milnik): number | null {
   .osa[data-filtr='svet'] .osa-udalost.ob-ceske-zeme { display: none; }
   .osa[data-filtr='ceske-zeme'] .osa-udalost.ob-svet { display: none; }
 
-  /* ── Dvouproudá Řeka času (široké okno + filtr „Vše") ───── */
+  /* ── Dvouproudá Řeka času (široké okno + filtr „Vše“) ───── */
   @media (min-width: 880px) {
     .osa[data-filtr='vse'] .osa-proud::before {
       left: 50%;

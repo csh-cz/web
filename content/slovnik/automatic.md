@@ -18,7 +18,7 @@ prekladyFr:
 varianty:
   - automatic
   - "samonatahovací (preferovaný cs ekvivalent)"
-definice: "Hodinky, které **získávají energii z pohybu zápěstí** nositele — výkyvný **rotor** uvnitř pouzdra reaguje na zrychlení a přes rotor reverser napíná **tažné péro** v perovníku. Typicky drží „rezervu chodu\" 38–80 hodin (luxury kalibry až 8 dní)."
+definice: "Hodinky, které **získávají energii z pohybu zápěstí** nositele — výkyvný **rotor** uvnitř pouzdra reaguje na zrychlení a přes rotor reverser napíná **tažné péro** v perovníku. Typicky drží „rezervu chodu“ 38–80 hodin (luxury kalibry až 8 dní)."
 pribuzne:
   - korunka
   - perovnik
@@ -35,9 +35,9 @@ Předchůdci (18.–19. století):
  konstrukce.
 - **John Harwood** (1923) — **první komerční náramkový automat**,
  průlomový. Rotor se kývá v omezeném výseku 270°, bumper system.
-- **Rolex „Perpetual"** (1931) — **plně rotující rotor 360°**, vyráběný
+- **Rolex „Perpetual“** (1931) — **plně rotující rotor 360°**, vyráběný
  v sériích. Patent Aegler / Rolex.
-- **Eterna „Eternamatic"** (1948) — **5 ložisek s kuličkami** pro
+- **Eterna „Eternamatic“** (1948) — **5 ložisek s kuličkami** pro
  rotor (snížení tření, delší životnost). Symbol firmy je dodnes.
 
 Sladkovský 1947 zachycuje **stav předchozí Harwoodovy revoluce** —
@@ -74,13 +74,13 @@ přidaný odpor.
 
 ## Reference
 
-> „Na základních vynálezech z konce 19. století, jako je Windbauerův způsob natahování hodin pomocí elektřiny, Hippovy hlavní hodiny, u kterých popud udílen jest kyvadlu přímo silou elektromagnetickou, …"
+> „Na základních vynálezech z konce 19. století, jako je Windbauerův způsob natahování hodin pomocí elektřiny, Hippovy hlavní hodiny, u kterých popud udílen jest kyvadlu přímo silou elektromagnetickou, …“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, kapitola elektrické pohony (předchůdci samonáhonu).
 
-> „mechanický strojek se samonátahem kal. 2460 SC | 27 kamenů, rezerva chodu 40 hodin"
+> „mechanický strojek se samonátahem kal. 2460 SC | 27 kamenů, rezerva chodu 40 hodin“
 > — BÖHM, Ondřej a KNESPL, David. *Malováno dřevem a perletí. Marketerie.* HodinyKlenoty, popis Vacheron Constantin Métiers d'Art.
 
-> „mechanické hodinky se samonátahem | kalibr ETA 2671"
+> „mechanické hodinky se samonátahem | kalibr ETA 2671“
 > — BÖHM, Ondřej a KNESPL, David. *Eterna. Návrat manufaktury.* HodinyKlenoty 2015, popis 1948 Legacy.
 
 <!-- Obrázky: zatím chybí — návrh: srovnání full-rotor × mikro-rotor × periferní rotor; foto Eterna 5-ball-bearing rotor -->

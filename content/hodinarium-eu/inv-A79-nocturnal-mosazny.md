@@ -25,7 +25,7 @@ karta:
 
 ![Mosazný nokturnál — torzo s ulomeným držadlem](/img/nocturnal/aukro_nocturnal.jpg)
 
-[Nokturnál](/konstrukce/nocturnal) je přístroj k určení místního nočního času podle natočení referenční hvězdy (nejčastěji bety Velkého vozu) vůči Polárce. V našich sbírkách je jeho **mosazný fragment** nejasné datace — na první pohled je vidět dole ulomené „držadlo", čímž je použití přístroje znesnadněno.
+[Nokturnál](/konstrukce/nocturnal) je přístroj k určení místního nočního času podle natočení referenční hvězdy (nejčastěji bety Velkého vozu) vůči Polárce. V našich sbírkách je jeho **mosazný fragment** nejasné datace — na první pohled je vidět dole ulomené „držadlo“, čímž je použití přístroje znesnadněno.
 
 Na vnější stupnici rozdělené na 12 měsíců je jednopísmenové označení odpovídající latinským názvům měsíců (nikomu patrně nevadilo, že se zkratky často opakují). Velkým otvorem je zároveň vidět platné znamení zvěrokruhu; konstrukce počítá pouze s jednou referenční hvězdou. Vnitřní hodinová stupnice uvádí jen noční hodiny — od páté hodiny přes půlnoc k sedmé (na jedné straně 5 až 11, na druhé 1 až 7, dvanáctka uprostřed). Střední průhled slouží k zaměření na Polárku, rameno (alhidáda) po nastavení do směru referenční hvězdy umožní odečíst čas.
 

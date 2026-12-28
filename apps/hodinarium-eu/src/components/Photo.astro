@@ -10,7 +10,7 @@
  *   - velký portrait             → figure centrovaný na šířku textu
  * CC atribuce (TASL): author(+authorUrl) · license(+licenseUrl) · zdroj
  * (→ sourceUrl); rok se připojí za autora. Jméno se NIKDY nezdvojuje —
- * „© Jméno" se neuvádí zvlášť, pokud je autor zároveň držitelem práv.
+ * „© Jméno“ se neuvádí zvlášť, pokud je autor zároveň držitelem práv.
  *
  * Caption se vůbec nerenderuje, pokud není uveden žádný atribut credit
  * (author / license / sourceUrl) — komponenta pak chová jako obyčejný <img>.
@@ -207,7 +207,7 @@ const isLarge = w >= 900 || h >= 1200;
 const FULLWIDTH_RE = /\b(?:img-hero|img-full|img-standalone|img-skip-hero)\b/;
 const inFlow = !FULLWIDTH_RE.test(imgClass ?? '');
 // Délka složeného creditu rozhoduje side vs below (většina CC creditů
-// „Foto: Autor · CC BY-SA 3.0 · zdroj" je dlouhá → side u portrétů).
+// „Foto: Autor · CC BY-SA 3.0 · zdroj“ je dlouhá → side u portrétů).
 const creditText = [author, license, sourceUrl ? 'zdroj' : ''].filter(Boolean).join(' · ');
 const creditLong = creditText.length > 24;
 const layoutSide = showCredit && inFlow && isPortrait && !isLarge && creditLong;
@@ -238,7 +238,7 @@ const isRaster = src.startsWith('/img/') && RASTER_RE.test(src);
 const variantBase = isRaster ? `${CDN_BASE}${src.replace(RASTER_RE, '')}` : '';
 
 // Cache-bust rastrů: R2 servíruje s `Cache-Control: immutable, max-age=1 rok`
-// (předpoklad „stejný název = stejný obsah"). Když se obsah obrázku změní,
+// (předpoklad „stejný název = stejný obsah“). Když se obsah obrázku změní,
 // prohlížeč by držel starou verzi navždy. `image-hashes.json` mapuje
 // `/img/...` → krátký content-hash (md5/8), plní ho CI při R2-move. URL se
 // změní jen když se změní obsah → cache miss jen pro změněný obrázek

@@ -9,6 +9,7 @@ import Lightbox from '../../components/Lightbox.astro';
 import { CSH_CONTENT_COMPONENTS } from '../../utils/content-components';
 import { getCollection, render } from 'astro:content';
 import { hodinari } from '../../data/hodinariWeb';
+import { ceskeDatum } from '../../utils/datum';
 import { tinyMarkdown, inlineMarkdown } from '../../utils/tinyMarkdown';
 import { formatAuthor } from '../../utils/formatAuthor';
 import { pramenTooltip, extractWikiTitle } from '../../utils/referenceTypes';
@@ -118,7 +119,7 @@ const clanekBySlug = new Map(
 );
 const clanekHref = (slug: string) => `/${clanekBySlug.get(slug)?.category ?? 'clanky'}/${slug}/`;
 
-// `rok: "?"` / „nedatováno" = datace není známá; otazník do titulku ani popisu nepatří.
+// `rok: "?"` / „nedatováno“ = datace není známá; otazník do titulku ani popisu nepatří.
 const nedatovano = d.rok === '?' || d.rok === 'nedatováno';
 const rokText = nedatovano ? 'nedatováno' : String(d.rok);
 const hodinarText = d.hodinarText === 'neznámý' ? '' : d.hodinarText;
@@ -380,7 +381,7 @@ const pageTitle = soupisTitles((await getCollection('soupis-veznich-hodin')).map
       V patičce ponecháváme jen datum posledního ověření, pokud existuje. */}
   {d.posledniOvereni && (
     <p class="zdroj">
-      <small>Poslední ověření {d.posledniOvereni}</small>
+      <small>Poslední ověření {ceskeDatum(d.posledniOvereni)}</small>
     </p>
   )}
 

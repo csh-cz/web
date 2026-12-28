@@ -10,7 +10,7 @@ varianty:
     doloženo: 'Špatný 1882; Sušický 1900; Sladkovský 1947; Martínek–Řehoř 1964; Skála 2013, 2018'
   - term: soukolí bicí
     status: admitted
-    note: 'Vyskytuje se v moderní literatuře jako analogie k „soukolí jicímu", ale Sladkovský 1947 ani Martínek–Řehoř 1964 ji nepoužívají — jejich preferred je „bicí stroj".'
+    note: 'Vyskytuje se v moderní literatuře jako analogie k „soukolí jicímu“, ale Sladkovský 1947 ani Martínek–Řehoř 1964 ji nepoužívají — jejich preferred je „bicí stroj“.'
   - term: bicí soukolí
     status: admitted
 prekladyDe:
@@ -69,11 +69,11 @@ references:
 
 ## Výklad
 
-**Bicí stroj** (přípustně i *bicí soukolí*, *soukolí bicí*) je u věžních, nástěnných a stojanových hodin **samostatný funkční celek** vedle [stroje jicího](/slovnik/jici-stroj) (= časoměrného), uváděný v pohyb vlastním závažím nebo perem. Martínek–Řehoř 1964: *„Bicí stroj je přídavným zařízením hodinového stroje, které slouží k udávání času zvukovými znameními."*
+**Bicí stroj** (přípustně i *bicí soukolí*, *soukolí bicí*) je u věžních, nástěnných a stojanových hodin **samostatný funkční celek** vedle [stroje jicího](/slovnik/jici-stroj) (= časoměrného), uváděný v pohyb vlastním závažím nebo perem. Martínek–Řehoř 1964: *„Bicí stroj je přídavným zařízením hodinového stroje, které slouží k udávání času zvukovými znameními.“*
 
 Sladkovský 1947 rozeznává **dva hlavní typy** bicího stroje:
 
-1. **S kolem závěrkovým a raménkem zapadacím** — starší typ, dosud u hodin „šotských" a u strojů vzoru amerického. [Závěrkové kolo](/slovnik/kolo-zaverkove) má 12 odstupňovaných mezer pro 1–12 úderů.
+1. **S kolem závěrkovým a raménkem zapadacím** — starší typ, dosud u hodin „šotských“ a u strojů vzoru amerického. [Závěrkové kolo](/slovnik/kolo-zaverkove) má 12 odstupňovaných mezer pro 1–12 úderů.
 2. **S [početníkem](/slovnik/pocetnik) a stupnicí** — pozdější vynález. Výhoda: uplynulou hodinu lze libovolně opakovat bez narušení sekvence (umožňuje konstrukci opakovacích/repetičních hodin).
 
 ### Princip činnosti
@@ -97,22 +97,22 @@ Spouštění bicího stroje provádí [spoušť](/slovnik/spoust) (Auslösung) n
 
 ## Reference
 
-> „**Schlagwerk** n. bicí stroj. Schlagwerksfeder f. pero bicího stroje."
+> „**Schlagwerk** n. bicí stroj. Schlagwerksfeder f. pero bicího stroje.“
 > — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882, heslo Schlag–.
 
-> „Užije-li se tíže za hnací sílu pro stroj hodinový, užije se téže síly pro hnaní stroje bicího."
+> „Užije-li se tíže za hnací sílu pro stroj hodinový, užije se téže síly pro hnaní stroje bicího.“
 > — SUŠICKÝ, V. R. *Hodinářství.* 1900.
 
-> „U **bicích strojů** hodin rozeznáváme 2 hlavní druhy, a to: 1. S kolem závěrkovým a raménkem zapadacím, 2. s početníkem a stupnicí."
+> „U **bicích strojů** hodin rozeznáváme 2 hlavní druhy, a to: 1. S kolem závěrkovým a raménkem zapadacím, 2. s početníkem a stupnicí.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, kapitola *Zařízení strojů bicích*.
 
-> „**Bicí stroj** je přídavným zařízením hodinového stroje, které slouží k udávání času zvukovými znameními."
+> „**Bicí stroj** je přídavným zařízením hodinového stroje, které slouží k udávání času zvukovými znameními.“
 > — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964.
 
-> „Grande sonnerie vynalezl v roce 1859 Henri Golay v Bruselu. Jest to **bicí stroj**, který samočinně bije hodiny a čtvrtě, stisknutím spouště opakovací bije pak hodiny, čtvrtě a minuty."
+> „Grande sonnerie vynalezl v roce 1859 Henri Golay v Bruselu. Jest to **bicí stroj**, který samočinně bije hodiny a čtvrtě, stisknutím spouště opakovací bije pak hodiny, čtvrtě a minuty.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-> „**striking train** n. **sonnerie** n. f. **Schlagwerk** n. Train of wheels that drives the hammer striking the gong or bell."
+> „**striking train** n. **sonnerie** n. f. **Schlagwerk** n. Train of wheels that drives the hammer striking the gong or bell.“
 > — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss.
 
 > „**Bicí stroj má samostatné soukolí poháněné vlastním závažím (případně perem) a je spouštěn jicím strojem v určitých časových intervalech.** Soustavu bicího stroje tvoří: hnací ústrojí, soukolí (podávací kolo, náběžné kolo, zdvižné kolo, větrník), uzamykací ústrojí (závěrkové kolo nebo početník) a kladívko se zvonem či cymbálem. **Větrník reguluje rychlost odbíjení tak, aby jednotlivé údery následovaly v pravidelných intervalech** — bez větrníku by bicí stroj odbil všechny údery v jediném zhroucení."

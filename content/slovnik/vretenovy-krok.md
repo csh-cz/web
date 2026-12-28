@@ -20,7 +20,7 @@ prekladyFr:
     zdroj: "Berner FHS; standardní FR"
   - term: échappement à roue de rencontre
     genus: m
-    zdroj: 'FR varianta — podle „kola rencontre" = nárazového kola'
+    zdroj: 'FR varianta — podle „kola rencontre“ = nárazového kola'
 varianty:
   - term: vřetenový krok
     status: preferred
@@ -31,7 +31,7 @@ varianty:
     doloženo: "Sušický 1900, s. 125–135"
   - term: chod vřetenový
     status: archaic
-    note: '19. st.; tehdy se „krok" obvykle nazýval „chod".'
+    note: '19. st.; tehdy se „krok“ obvykle nazýval „chod“.'
 pribuzne:
   - krok
   - krokove-kolo
@@ -51,7 +51,7 @@ references:
   - bibKey: kralovstviHodin
     title: "Království hodin — Slovníček"
     url: "https://kralovstvihodin.cz/slovnicek/"
-    note: 'Heslo „krok vřetenový": nejstarší druh kroku, spojen s lihýřem, vratný typ.'
+    note: 'Heslo „krok vřetenový“: nejstarší druh kroku, spojen s lihýřem, vratný typ.'
     key: kh-vretenovy
   - bibKey: bernerFHS
     title: "Berner G.-A., *Illustrated Professional Dictionary of Horology*. FHS."

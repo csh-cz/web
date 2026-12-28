@@ -8,7 +8,7 @@ varianty:
     note: 'Moderní cs termín — tuhé rameno otočné kolem osy, jež přenáší nebo mění směr pohybu.'
   - term: vekta
     status: archaic
-    note: 'Počeštěné z lat. vectis „páka, sochor". V Táborského/Šlajerově popisu pražského orloje rameno přenášející pohyb (např. zvedání táhla, ovládání bicího ústrojí).'
+    note: 'Počeštěné z lat. vectis „páka, sochor“. V Táborského/Šlajerově popisu pražského orloje rameno přenášející pohyb (např. zvedání táhla, ovládání bicího ústrojí).'
     doloženo: 'Balbín (Šlajer) 1681'
 prekladyDe:
   - term: Hebel
@@ -33,7 +33,7 @@ pribuzne:
 isStub: true
 references:
   - bibKey: balbinAdmirandumRarumOpus1681
-    note: 'BALBÍN, B. (Šlajer). *Admirandum… Horologium*. Praha 1681, Caput XII. Latinské vectis / počeštěné „vekta" pro páková ramena ve stroji orloje.'
+    note: 'BALBÍN, B. (Šlajer). *Admirandum… Horologium*. Praha 1681, Caput XII. Latinské vectis / počeštěné „vekta“ pro páková ramena ve stroji orloje.'
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
     note: 'Heslo Hebel — páka.'

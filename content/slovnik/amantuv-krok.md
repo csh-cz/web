@@ -33,7 +33,7 @@ varianty:
     note: "Generický cs termín pro celou skupinu (Amant, Lepaute, Brocot, Roskopf). V užším smyslu Amantův typ."
   - term: krok kolíčkový
     status: archaic
-    note: 'Sušický 1900: „Amant sestrojil r. 1741 krok koláčkový" (OCR „koláčkový" = „kolíčkový").'
+    note: 'Sušický 1900: „Amant sestrojil r. 1741 krok koláčkový“ (OCR „koláčkový“ = „kolíčkový“).'
     doloženo: "Sušický 1900"
 pribuzne:
   - krok
@@ -68,7 +68,7 @@ references:
 
 ## Výklad
 
-**Kolíčkový krok** francouzského hodináře **Pierra Amanta** z roku **1741**. Krokové kolo nemá zuby, ale **kruhovou řadu zaražených ocelových kolíčků** (typicky 30 ks). Palety kotvy zabírají do kolíčků **z jedné strany** (po obvodu kola). Sušický 1900 (s. 172) píše: *„Hodinář francouzský Amant sestrojil r. 1741 krok kolíčkový."*
+**Kolíčkový krok** francouzského hodináře **Pierra Amanta** z roku **1741**. Krokové kolo nemá zuby, ale **kruhovou řadu zaražených ocelových kolíčků** (typicky 30 ks). Palety kotvy zabírají do kolíčků **z jedné strany** (po obvodu kola). Sušický 1900 (s. 172) píše: *„Hodinář francouzský Amant sestrojil r. 1741 krok kolíčkový.“*
 
 Konstrukce je **robustnější a méně náchylná na hrubé prostředí** než ozubený kotvový krok — kolíčky se opotřebovávají rovnoměrněji, krok lépe toleruje špínu, vyšší výrobní tolerance a údržbu venkovskými řemeslníky. Proto se Amantův typ stal **standardem pro věžní a velké interiérové hodiny** v 18.–19. století.
 

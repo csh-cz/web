@@ -22,11 +22,11 @@ pribuzne:
 
 Sladkovský 1947 popisuje invar takto:
 
-> „[Slitina] státního fysikálního ústavu v Sèvresu u Paříže. Slitina tato, nazvaná „Invar" (z francouzského *invariable* — nezměnitelná), hodí se výborně pro tyče kyvadel."
+> „[Slitina] státního fysikálního ústavu v Sèvresu u Paříže. Slitina tato, nazvaná „Invar“ (z francouzského *invariable* — nezměnitelná), hodí se výborně pro tyče kyvadel."
 
 Pro samotného Sladkovského **klíčový kvantitativní údaj**:
 
-> „Koefficient roztaživosti tepelné jest velice malý a činí 0,00000088. Slitinu tuto nazval vynálezce „invar", t. j. nezměnitelná."
+> „Koefficient roztaživosti tepelné jest velice malý a činí 0,00000088. Slitinu tuto nazval vynálezce „invar“, t. j. nezměnitelná."
 
 **Praktické použití**:
 1. **Tyče kyvadel** — stačí krátké tělo z invaru bez složité gridironové kompenzace
@@ -35,7 +35,7 @@ Pro samotného Sladkovského **klíčový kvantitativní údaj**:
 
 **Omezení**: vlásek z invaru se neosvědčil — Sladkovský přímo:
 
-> „Vlásek z ní zhotovený neuspokojil. Chod hodin s vláskem z „Invaru" vykazuje odchylky nepravidelné, skákavé, a to vlivem změny pružnosti v různých teplotách."
+> „Vlásek z ní zhotovený neuspokojil. Chod hodin s vláskem z „Invaru“ vykazuje odchylky nepravidelné, skákavé, a to vlivem změny pružnosti v různých teplotách."
 
 Pro vlásky se proto vyvinuly speciální slitiny (Elinvar, později Nivarox, modernější Glucydur) — všechny postavené na principu **konstantního modulu pružnosti** v provozním rozsahu teplot.
 
@@ -47,13 +47,13 @@ Pro vlásky se proto vyvinuly speciální slitiny (Elinvar, později Nivarox, mo
 
 ## Reference
 
-> „Slitina tato, nazvaná „Invar" (z francouzského invariable — nezměnitelná), hodí se výborně pro tyče kyvadel, avšak vlásek z ní zhotovený neuspokojil. Chod hodin s vláskem z „Invaru" vykazuje odchylky nepravidelné, skákavé, a to vlivem změny pružnosti v různých teplotách."
+> „Slitina tato, nazvaná „Invar“ (z francouzského invariable — nezměnitelná), hodí se výborně pro tyče kyvadel, avšak vlásek z ní zhotovený neuspokojil. Chod hodin s vláskem z „Invaru“ vykazuje odchylky nepravidelné, skákavé, a to vlivem změny pružnosti v různých teplotách."
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-> „Koefficient roztaživosti tepelné jest velice malý a činí 0,00000088. Slitinu tuto nazval vynálezce „invar", t. j. nezměnitelná. Kyvadla z této slitiny jsou následovně sestrojena: Tyč kyvadla i s regulační matkou jsou z niklooceli."
+> „Koefficient roztaživosti tepelné jest velice malý a činí 0,00000088. Slitinu tuto nazval vynálezce „invar“, t. j. nezměnitelná. Kyvadla z této slitiny jsou následovně sestrojena: Tyč kyvadla i s regulační matkou jsou z niklooceli."
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-> „U starších výrobků bývá to kyvadlo rtuťové nebo roštové, v novější době zhotovují se kyvadlové tyče z nikloocele nebo křemene."
+> „U starších výrobků bývá to kyvadlo rtuťové nebo roštové, v novější době zhotovují se kyvadlové tyče z nikloocele nebo křemene.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, modernizace přesných hodin.
 
 <!-- Obrázky: zatím chybí — návrh: foto invarového kyvadla z přesného regulátoru, srovnání s roštovou konstrukcí -->

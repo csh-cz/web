@@ -77,7 +77,7 @@ Grande Sonnerie.
 
 ## Reference
 
-> „Grande sonnerie vynalezl v roce 1859 Henri Golay v Bruselu. Jest to bicí stroj, který samočinně bije hodiny a čtvrtě, stisknutím spouště opakovací bije pak hodiny, čtvrtě a minuty."
+> „Grande sonnerie vynalezl v roce 1859 Henri Golay v Bruselu. Jest to bicí stroj, který samočinně bije hodiny a čtvrtě, stisknutím spouště opakovací bije pak hodiny, čtvrtě a minuty.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
 > „**Grande sonnerie a petite sonnerie jsou dva základní provozní režimy bicího stroje.** Grande sonnerie je energeticky nejnáročnější bicí systém — vyžaduje samostatné hnací ústrojí (perovník), které u kapesních hodinek vystačí typicky na 24–36 hodin chodu. Mechanismus využívá početníku se stupnicí, který umožňuje **synchronizaci s aktuální polohou ručky** — odbití při každé čtvrtině odpovídá skutečnému času, bez ohledu na předchozí chování stroje."

@@ -39,7 +39,7 @@ references:
   - bibKey: kralovstviHodin
     title: "Království hodin — Slovníček"
     url: "https://kralovstvihodin.cz/slovnicek/"
-    note: "„krok mannhardtův — krok s občasným impulsem udíleným kyvadlu jednou za 30 nebo 60 sekund. V intervalu mezi impulsy koná kyvadlo pohyb nezávislý na hodinovém stroji. Autorem kroku je mnichovský hodinář Johann Mannhardt (1798–1878)."
+    note: "„krok mannhardtův — krok s občasným impulsem udíleným kyvadlu jednou za 30 nebo 60 sekund. V intervalu mezi impulsy koná kyvadlo pohyb nezávislý na hodinovém stroji. Autorem kroku je mnichovský hodinář Johann Mannhardt (1798–1878).“"
     key: kh-mannhardtuv
   - bibKey: buresHodinoveStroje1965
     title: "Bureš J., *Hodinové stroje I*. SPN, Praha 1965."

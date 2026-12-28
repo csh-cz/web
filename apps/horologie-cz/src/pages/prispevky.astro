@@ -9,7 +9,7 @@ import { SISTER_HODINARIUM } from '../data/sites';
  * Každý bod programu = jeden příspěvek. Autor je odvozen ze zkratky
  * referenta (PK → Petr Král, MB → Mirek Baudisch, atd.) přes mapu
  * `referenti` ve `data/schuze.ts`. Body bez uvedeného referenta
- * jsou „— autor neuveden —".
+ * jsou „— autor neuveden —“.
  */
 interface PrispevekRozpad {
   schuzeSlug: string;
@@ -20,7 +20,7 @@ interface PrispevekRozpad {
   poradi: number;            // pozice v programu schůze
   text: string;              // titulek příspěvku
   autorZkratka?: string;
-  autorPlne: string;         // plné jméno nebo „— autor neuveden —"
+  autorPlne: string;         // plné jméno nebo „— autor neuveden —“
 }
 
 const prispevky: PrispevekRozpad[] = [];
