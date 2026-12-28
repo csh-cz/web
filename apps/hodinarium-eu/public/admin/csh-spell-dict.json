@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T07:42:54.925Z",
+  "generatedAt": "2026-12-28T08:54:46.571Z",
   "description": "Custom slovník pro CSH spell-checker. Kanonické cs formy + jména hodinářů + aliasy (de/en variant). Mergne se s base cs_CZ Hunspell dict v browseru.",
   "sources": {
     "slovnik": 246,
@@ -1791,13 +1791,13 @@
     "Vrbová",
     "vreteno",
     "vretenovy",
-    "vretenový",
     "Vrch",
     "Vrchotovy",
     "vroubek",
     "Vršovice",
     "vrub",
     "vřeteno",
+    "vřetenový",
     "Vsí",
     "vstupni",
     "vstupní",
