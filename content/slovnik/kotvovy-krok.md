@@ -36,7 +36,7 @@ varianty:
     doloženo: "Bureš 1965"
   - term: Clementův kotvový krok
     status: historical
-    note: "Po zdokonalení Williamem Clementem ~1670; v Království hodin samostatné heslo."
+    note: "Podle Williama Clementa, který dal kroku rozšířenou podobu; v Království hodin samostatné heslo."
     doloženo: "Království hodin: krok-kotvovy-clementuv"
   - term: hák anglický
     status: archaic
@@ -52,7 +52,7 @@ pribuzne:
   - paleta
   - krokove-kolo
   - grahamuv-krok
-definice: "První kotvový krok pro kyvadlové hodiny — kotva s dvěma paletami zabírá do zubů krokového kola, paleta při dopadu zubu tlačí kolo zpět o malou odchylku (= vratný typ). Vynalezl Robert Hooke 1666, zdokonalil William Clement ~1670. Standard pro kyvadlové hodiny 1670–1715, dále nahrazen Grahamovým klidovým krokem."
+definice: "Krok pro kyvadlové hodiny s kotvou, která kýve nad plochým krokovým kolem. Kolo při každém kyvu o něco couvne, proto se nazývá vratný. Myšlenka se připisuje Robertu Hookovi, rozšířenou podobu dal kroku William Clement."
 crossRefs:
   kroky:
     - kotvovy-krok
@@ -80,19 +80,15 @@ references:
 
 ## Výklad
 
-**První kotvový krok** pro kyvadlové hodiny, vynalezl jej **Robert Hooke** roku **1666** (později profesor geometrie v Londýně). Zdokonalil **William Clement** kolem **1670** do podoby, kterou dnes nazýváme „klasický anchor“. Krok se skládá z **kyvné kotvy** s dvěma paletami (vstupní a výstupní), které střídavě zabírají do zubů krokového kola.
+[Kotva](/slovnik/kotva) se dvěma [paletami](/slovnik/paleta) střídavě zachycuje zuby plochého krokového kola. Stačí jí mnohem menší výkyv než [vřetenovému kroku](/kroky/vretenovy-krok), a proto umožnila používat dlouhá a těžká kyvadla.
 
-Typ je **vratný (recoil)**: v okamžiku, kdy zub dopadne na paletu, je impuls síly nasměrován **proti směru pohybu krokového kola** — kolo se na okamžik vrátí zpět o malou odchylku. Tato chyba je hlavní příčinou nepřesnosti vratných kotvových hodin (~10 sekund denně), což je již podstatně lepší než předchozí vřetenový krok (10+ minut denně), ale horší než pozdější [Grahamův klidový krok](/kroky/grahamuv-krok) (1715, ~1 sekunda denně).
+Krok je **vratný**: kyvadlo při dokončování kyvu zatlačí kolo o kousek zpět. Vynález se připisuje **Robertu Hookovi**, prameny ho kladou do let 1666 až 1676. Použitelnou podobu dal kroku londýnský hodinář **William Clement**, česká literatura uvádí rok 1680. Klidovou variantu bez couvání vytvořil [George Graham](/kroky/grahamuv-krok).
 
-Vratný kotvový krok přetrval v levných kyvadlových hodinách (zámecké, kostelní venkovské, kuchyňské budíky) až do 19.–20. století. V přesných regulátorech a věžních strojích jej přesto vystřídala Grahamova klidová varianta.
-
-## Konstrukce a princip činnosti
-
-Detailní popis → **[Kotvový krok (vratný) v sekci Kroky](/kroky/kotvovy-krok)**.
+Podrobný popis je na stránce **[Kotvový krok (vratný)](/kroky/kotvovy-krok)** v sekci Kroky.
 
 ## Související
 
 - [krok](/slovnik/krok) — obecný termín
-- [kotva](/slovnik/kotva), [paleta](/slovnik/paleta), [krokové kolo](/slovnik/krokove-kolo) — komponenty
-- [Grahamův krok](/kroky/grahamuv-krok) — klidová verze (1715)
+- [kotva](/slovnik/kotva), [paleta](/slovnik/paleta), [krokové kolo](/slovnik/krokove-kolo) — součásti
+- [Grahamův krok](/kroky/grahamuv-krok) — klidová varianta
 - [vřetenový krok](/kroky/vretenovy-krok) — předchůdce

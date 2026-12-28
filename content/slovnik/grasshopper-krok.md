@@ -38,7 +38,7 @@ pribuzne:
   - krok
   - kyvadlo
   - kotva
-definice: 'Vratný krok, který funguje velmi pravidelně, bez trhání a tření, s výhodou nepotřebuje mazání. Palety mají „kopavý“ pohyb podobný zadním nohám kobylky — odtud anglický název grasshopper. Vynalezl John Harrison kolem 1725. Náročný na regulaci, nikdy se rozšířeně nepoužíval, ale historicky významný jako Harrisonův přínos k chronometrii.'
+definice: "Vratný krok s kloubovými paletami, které po zubech téměř nekloužou a po uvolnění odskočí jako nohy kobylky. Vymyslel ho kolem roku 1722 John Harrison (1693–1776)."
 crossRefs:
   kroky:
     - grasshopper-krok
@@ -53,28 +53,13 @@ references:
 
 ## Výklad
 
-**Vratný krok** vynalezený **Johnem Harrisonem** (1693–1776) kolem **1725**. Harrison byl anglický samouk-hodinář, později slavný díky řešení **problému stanovení zeměpisné délky** mořským chronometrem (H1–H5, 1730–1759).
+Krok s **kloubovými paletami**. Paleta se během popudu pohybuje spolu se zubem, a proto se téměř netře a nepotřebuje olej. Jakmile druhá paleta zatlačí kolo o kousek zpět, první se uvolní a odskočí. Tento pohyb připomíná nohy kobylky, anglicky *grasshopper*.
 
-**Klíčový rys**: palety mají **„kopavý“ pohyb** podobný zadním nohám kobylky (anglicky *grasshopper*) — odtud název. Palety jsou drženy slabou pružinou v poloze tečnově ke krokovému kolu; když zub dopadne, paleta **„kopne“** zpět, předá popud a vrátí se do klidové polohy.
+Krok vymyslel kolem roku 1722 **[John Harrison](/hodinari/john-harrison)** při stavbě hodin pro Brocklesby Park. Použil ho také v přesných kyvadlových hodinách a v námořních časoměrech H1 až H3. Je náročný na seřízení a běžně se nerozšířil.
 
-**Výhody**:
-- **Velmi pravidelný** chod (téměř bez trhání)
-- **Téměř bez tření** (palety mají krátký dotek)
-- **Nepotřebuje mazání** — což bylo pro Harrisonovy mořské chronometry zásadní
-
-**Slabiny**:
-- **Náročná regulace** — citlivá nastavení vratných pružin
-- **Komplikovaná výroba** — drobné komponenty
-- **Pro velké hodiny netypický** — Harrison ho použil v experimentálních věžních hodinách v Brocklesby Park (Anglie 1722), ale nikdy se nestal standardem
-
-V Berner FHS dictionary je grasshopper zařazen mezi **recoil escapements**. Harrisonův přínos hodinářství je obrovský, ale grasshopper sám zůstal **kuriozitou**. Harrison sám později pro mořské chronometry přešel na **detent escapement**.
-
-## Konstrukce a princip činnosti
-
-Detailní popis → **[Grasshopper-krok v sekci Kroky](/kroky/grasshopper-krok)**.
+Podrobný popis je na stránce **[Grasshopper-krok (Harrisonův)](/kroky/grasshopper-krok)** v sekci Kroky.
 
 ## Související
 
-- [Earnshawův krok](/slovnik/earnshawuv-krok) — Earnshaw byl Harrisonovým nástupcem v britské chronometrické tradici
-- [kotvový krok](/slovnik/kotvovy-krok) — paralelní vývoj (Hooke 1666)
-- [krok](/slovnik/krok), [kyvadlo](/slovnik/kyvadlo) — slovník
+- [kotvový krok](/slovnik/kotvovy-krok) — krok, ze kterého Harrison vyšel
+- [krok](/slovnik/krok), [kyvadlo](/slovnik/kyvadlo) — obecné termíny

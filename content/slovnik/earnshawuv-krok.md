@@ -38,13 +38,13 @@ varianty:
     note: "Inverze (Království hodin)."
   - term: volný zarážkový krok
     status: admitted
-    note: "Generický cs termín pro celou skupinu (Earnshaw, Berthoud, Litherland)."
+    note: "Generický cs termín pro celou skupinu (Earnshaw, Berthoud)."
     doloženo: "Království hodin: „skupina volných zarážkových kroků"
 pribuzne:
   - krok
   - setrvacka
   - berthouduv-krok
-definice: "Volný zarážkový krok (free detent escapement) pro mořské chronometry. Setrvačka kýve plně volně mimo dva krátké okamžiky: odjištění zubu krokového kola pružinovou zástavkou a předání popudu paletě. Vynalezl Thomas Earnshaw (1749–1829) roku 1782 v Anglii. Standardní krok pro mořské chronometry 19.–20. století, používán dodnes ve sběratelských a vědeckých chronometrech."
+definice: "Volný zarážkový krok lodních chronometrů s tenkou pružinovou zarážkou. Setrvačka dostává popud při každém druhém kyvu a jinak kýve volně. Navrhl ho kolem roku 1780 Thomas Earnshaw (1749–1829)."
 crossRefs:
   kroky:
     - earnshawuv-krok
@@ -74,24 +74,13 @@ references:
 
 ## Výklad
 
-**Volný zarážkový krok** (anglicky *spring detent escapement*) — nejpřesnější mechanický krok pro **mořské chronometry**. Vynalezl jej anglický hodinář **Thomas Earnshaw** (1749–1829) roku **1782**. Klíčový rys: **setrvačka kýve plně volně** mimo dva krátké okamžiky:
+Konečná podoba **chronometrového kroku**, anglicky *spring detent escapement*. Krokové kolo drží **pružinová zarážka** se záchytným kamenem. Setrvačka ji při jednom směru kyvu odkloní a kolo jí předá popud. Při zpětném kyvu ustoupí jen jemná zlatá pružinka a kolo stojí.
 
-1. **Odjištění** — paleta na setrvačce vychýlí pružinovou zástavku (*detent spring*), což uvolní zub krokového kola
-2. **Popud** — uvolněný zub předá popud impulsní paletě setrvačky
+Krok navrhl kolem roku 1780 **Thomas Earnshaw**, patentován byl v roce 1783 na jméno Thomase Wrighta. O prvenství se Earnshaw přel s Johnem Arnoldem. Popudné plochy se nemažou, krok je však citlivý na otřesy.
 
-Mezi popudy je setrvačka **bez jakéhokoli kontaktu** s krokovým ústrojím — odtud *„volný“* krok. Toto je rozdíl od **klidových (deadbeat) kroků** (Graham, válcový), kde setrvačka tře o krok během celé klidové fáze.
-
-**Pružinová** verze (Earnshaw) je odlišná od **čepové** verze (Berthoud) — pružina je výrobně jednodušší, ale citlivější na nárazy. Earnshawova verze se však ujala jako **standard pro mořské chronometry** 19.–20. století díky robustnosti a snadné výrobě.
-
-Hlavní spor s Berthoudem byl **historický** — Earnshaw byl Angličan, Berthoud Francouz; oba prohlašovali prvenství. Earnshaw však získal **britskou Bordovou cenu** za vývoj mořského chronometru a stal se standardem **Britské Královské námořní akademie**.
-
-**Pro velké hodiny se chronometrický krok nepoužívá** — setrvačka má velmi malou amplitudu a vyžaduje extrémně přesnou výrobu. Je vyhrazen kapesním a stolním chronometrům (typicky 56–65 mm v průměru).
-
-## Konstrukce a princip činnosti
-
-Detailní popis → **[Earnshawův chronometrický krok v sekci Kroky](/kroky/earnshawuv-krok)**.
+Podrobný popis je na stránce **[Earnshawův chronometrický krok](/kroky/earnshawuv-krok)** v sekci Kroky.
 
 ## Související
 
-- [Berthoudův krok](/slovnik/berthouduv-krok) — paralelní vývoj s čepovou zástavkou
-- [krok](/slovnik/krok), [setrvačka](/slovnik/setrvacka) — slovník
+- [Berthoudův krok](/slovnik/berthouduv-krok) — starší francouzské řešení
+- [krok](/slovnik/krok), [setrvačka](/slovnik/setrvacka) — obecné termíny

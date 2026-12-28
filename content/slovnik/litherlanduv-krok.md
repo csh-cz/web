@@ -1,5 +1,5 @@
 ---
-title: Litherlandův chronometrický krok
+title: Litherlandův krok
 slug: litherlanduv-krok
 kategorie: mechanika
 prekladyDe:

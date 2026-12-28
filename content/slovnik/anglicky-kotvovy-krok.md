@@ -44,7 +44,7 @@ pribuzne:
   - setrvacka
   - kotvovy-krok
   - svycarsky-krok
-definice: "První volný (detached) kotvový krok pro kapesní hodinky. Setrvačka je v kontaktu s krokem pouze v okamžiku popudu a odjištění; mezitím kýve volně. Sestrojil Thomas Mudge (1715–1794) kolem 1755 ve Velké Británii. Zuby krokového kola jsou ostré (špičaté), popud nese plně paleta. Předchůdce moderního švýcarského kroku (úprava zubů 19. st.: Robin a další)."
+definice: "Volný kotvový krok pro hodinky se špičatými zuby krokového kola. Popud předává setrvačce vidlička kotvy a po zbytek kyvu je setrvačka volná. Základní myšlenku měl kolem roku 1755 Thomas Mudge (1715–1794)."
 crossRefs:
   kroky:
     - anglicky-kotvovy-krok
@@ -70,22 +70,16 @@ references:
 
 ## Výklad
 
-**První volný (detached) kotvový krok** pro kapesní hodinky, který sestrojil **Thomas Mudge** (1715–1794) ve Velké Británii **kolem 1755** (Království hodin uvádí „kolem 1760“). Klíčový rys: **setrvačka je v kontaktu s krokem pouze v okamžiku popudu a odjištění** — mezitím kýve **volně**, bez tření o krokový mechanismus.
+**Volný** kotvový krok: [setrvačka](/slovnik/setrvacka) se dotýká kroku jen při uvolnění a popudu. Zuby krokového kola jsou **špičaté** a popudná plocha je celá na paletách [kotvy](/slovnik/kotva). U švýcarského kroku se popud dělí mezi zub a paletu.
 
-**Rozdíl proti modernímu švýcarskému kroku** (Berner FHS): zuby krokového kola jsou **ostré (špičaté)**, popud nese **plně paleta**. U švýcarského kroku je popud **sdílen mezi paletou a šikmou plochou zubu** — to umožňuje větší účinnost. Úprava zubů z anglické do švýcarské formy proběhla v 19. století (Robin, Lange aj.).
+Krok vymyslel kolem roku 1755 **Thomas Mudge**; starší česká literatura uvádí rok 1760. V letech 1769–1770 ho použil v hodinkách pro královnu Charlottu. Spolehlivým se stal až po zavedení **vtažného úhlu**, které se připisuje ženevskému hodináři Leschotovi (1825).
 
-**Terminologická poznámka**: anglické *„lever escapement“* (= páčkový krok) se v české odborné literatuře **překládá jako „kotvový krok“**, ne doslovně jako „páčkový“ (Sušický 1900). Termín *kotvový* odkazuje na tvar paletkové součásti (= kotva s vidlicí), který je v cs hodinářské tradici dominantní.
+Anglické *lever escapement* se do češtiny nepřekládá jako „pákový“, ale jako **kotvový** krok.
 
-Mudge řešení původně nepublikoval ani sériově nevyráběl — pravděpodobně považoval krok za příliš složitý pro masovou výrobu. Prosadil se až **po Mudgově smrti** zásluhou jeho žáků; v 19. století se stal **standardem v britské hodinkářské tradici**.
-
-**Pro velké hodiny se anglický kotvový krok běžně nepoužíval** — tam byl standardem Grahamův klidový krok nebo specializované věžní kroky (Mannhardt, Denison).
-
-## Konstrukce a princip činnosti
-
-Detailní popis → **[Anglický kotvový krok v sekci Kroky](/kroky/anglicky-kotvovy-krok)**.
+Podrobný popis je na stránce **[Anglický kotvový krok](/kroky/anglicky-kotvovy-krok)** v sekci Kroky.
 
 ## Související
 
-- [švýcarský krok](/kroky/svycarsky-krok) — moderní zdokonalení Mudgeova kroku
-- [Grahamův krok](/kroky/grahamuv-krok) — paralelní klidový kotvový pro kyvadlové hodiny
-- [krok](/slovnik/krok), [kotva](/slovnik/kotva), [setrvačka](/slovnik/setrvacka) — slovník
+- [švýcarský krok](/kroky/svycarsky-krok) — pozdější úprava
+- [Grahamův krok](/kroky/grahamuv-krok) — klidový krok, ze kterého Mudge vyšel
+- [krok](/slovnik/krok), [kotva](/slovnik/kotva), [setrvačka](/slovnik/setrvacka) — obecné termíny

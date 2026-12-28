@@ -41,7 +41,7 @@ pribuzne:
   - krok
   - setrvacka
   - earnshawuv-krok
-definice: "Francouzská čepová verze volného zarážkového kroku pro mořské chronometry. Zástavka je na otočném čepu (pivot) místo pružiny — robustnější ale výrobně náročnější než Earnshawova varianta. Vynalezl Ferdinand Berthoud (1727–1807) v 70.–80. letech 18. století, principiálně odvozeno z poznatků Pierre Le Roya. Standard pro francouzské mořské chronometry; v 19. století postupně vytlačen britskou Earnshawovou verzí."
+definice: "Volný zarážkový krok pro lodní chronometry, který kolem roku 1770 sestrojil Ferdinand Berthoud (1727–1807). Navázal na Pierra Le Roye. Zarážka byla pružinová nebo otočná na čepech."
 crossRefs:
   kroky:
     - berthouduv-krok
@@ -55,19 +55,13 @@ references:
 
 ## Výklad
 
-**Francouzská čepová verze volného zarážkového kroku** pro mořské chronometry. Zástavka (*detent*) je na **otočném čepu (pivot)** místo pružiny — krok je tak **robustnější** vůči nárazům a vibracím, ale **výrobně náročnější** než pružinová Earnshawova verze.
+Volný **zarážkový** krok lodních chronometrů. Krokové kolo drží lehká zarážka, kterou setrvačka při každém druhém kyvu odtlačí. Kolo pak předá popud přímo setrvačce.
 
-Vynálezcem je **Ferdinand Berthoud** (1727–1807), pařížský královský chronometrista. Berthoud čerpal z předchozího vývoje **Pierre Le Roya** (1717–1785), který v 60. letech 18. století položil teoretické základy chronometrického kroku — zejména koncept „volné setrvačky“. Berthoud Le Royovy myšlenky **zhmotnil** ve funkčním krokovém ústrojí pro Francouzskou marine.
+První volný krok popsal v roce 1748 **Pierre Le Roy**. **Ferdinand Berthoud** na něj navázal a kolem roku 1770 použil zarážku **pružinovou**, u chronometru č. 9 pak **otočnou na čepech**. Čepová zarážka se ve Francii používala ještě v 19. století. V lodních chronometrech převládla pružinová zarážka v [Earnshawově](/kroky/earnshawuv-krok) podobě.
 
-Souběžně s Berthoudem vyvíjel **Thomas Earnshaw** v Anglii **pružinovou** variantu (1782). Earnshawova verze nakonec převládla díky **jednodušší výrobě** a stala se světovým standardem. Berthoudův čepový krok zůstal **francouzskou specialitou** a používal se po 19. století hlavně v sběratelských a vědeckých chronometrech.
-
-**Pro velké hodiny se Berthoudův krok nepoužívá** — stejně jako Earnshawův je vyhrazen kapesním a stolním chronometrům.
-
-## Konstrukce a princip činnosti
-
-Detailní popis → **[Berthoudův krok v sekci Kroky](/kroky/berthouduv-krok)**.
+Podrobný popis je na stránce **[Berthoudův chronometrický krok](/kroky/berthouduv-krok)** v sekci Kroky.
 
 ## Související
 
-- [Earnshawův krok](/slovnik/earnshawuv-krok) — britská pružinová verze (1782, prevládá)
-- [krok](/slovnik/krok), [setrvačka](/slovnik/setrvacka) — slovník
+- [Earnshawův krok](/slovnik/earnshawuv-krok) — konečná podoba chronometrového kroku
+- [krok](/slovnik/krok), [setrvačka](/slovnik/setrvacka) — obecné termíny

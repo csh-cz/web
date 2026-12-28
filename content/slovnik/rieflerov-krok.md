@@ -30,7 +30,7 @@ pribuzne:
   - krok
   - kyvadlo
   - grahamuv-krok
-definice: "Krok vynalezený mnichovským hodinářem Sigmundem Rieflerem v posledním desetiletí 19. století pro velmi přesné kyvadlové hodiny (observatorní, vědecké). Závěsné pružiny kyvadla současně slouží jako popudné — popud se předává na kyvadlo přímo přes pružinu, ne přes paletu. Kotva kroku je uložena na achátovém břitu místo čepu, čímž se minimalizuje tření."
+definice: "Krok přesných kyvadlových hodin, který dal v roce 1889 patentovat Sigmund Riefler (1847–1912). Kyvadlo dostává popud z ohnutí svých závěsných pružin."
 crossRefs:
   kroky:
     - rieflerov-krok
@@ -59,29 +59,13 @@ references:
 
 ## Výklad
 
-**Krok pro velmi přesné kyvadlové hodiny** (observatorní, geodetické, vědecké) vyvinutý **Sigmundem Rieflerem** (1847–1912), mnichovským hodinářem, v **posledním desetiletí 19. století** (~1890). Riefler byl jeden z nejvýznamnějších výrobců **přesných kyvadlových hodin** přelomu 19. a 20. století — jeho dílna **Riefler München** dodávala chronometry pro observatoře po celém světě.
+Krok nejpřesnějších kyvadlových hodin přelomu 19. a 20. století. Závěs kyvadla i kotva jsou v **rámečku, který spočívá břity na achátových pánvích**. Krokové kolo rámeček překlápí, závěsné pružiny se ohnou a jejich napětí předá kyvadlu popud. Závěsné pružiny jsou tedy zároveň popudné.
 
-**Klíčové inovace** Rieflerova kroku:
+Krok patentoval v roce 1889 **Sigmund Riefler** z Mnichova. Průměrná variace dobrých strojů činila podle Hajna několik setin sekundy za den. Hodiny sloužily hlavně na hvězdárnách, u nás je Hajn v roce 1953 uvádí na **ondřejovské hvězdárně**.
 
-1. **Závěsné pružiny kyvadla = popudné pružiny** — popud se předává **přímo přes pružinu** kyvadla, ne přes mechanickou paletu. Tím se eliminuje **většinová třecí ztráta** klasických kotvových kroků.
-2. **Kotva uložena na achátovém břitu** (místo klasického čepu v ložisku) — minimalizuje tření v ose kotvy.
-3. **Kompenzované kyvadlo** (typicky **Invar** od 1898, nebo nikl-železné slitiny) pro teplotní izochronii.
-4. **Vakuové pouzdro** u nejvyšších modelů — eliminuje vliv atmosférického tlaku a vlhkosti.
-
-Tyto inovace přinesly **přesnost ~0,01 sekundy za den** — nejlepší mechanické hodiny své doby. Riefler hodiny byly **standardem** pro:
-- **Observatoře** (Greenwich, Potsdam, Vídeň, Praha, ...)
-- **Geodetické kanceláře** (k synchronizaci měřících přístrojů)
-- **Železniční ředitelství** (referenční čas pro celé sítě)
-
-V Čechách Rieflerovy hodiny používala **Pražská hvězdárna** (Klementinum) a další vědecké instituce.
-
-**Pro běžné velké hodiny** (věžní, interiérové) byl Rieflerův krok **příliš drahý a precizní** — používal se výhradně v aplikacích, kde byla nejvyšší přesnost zásadní.
-
-## Konstrukce a princip činnosti
-
-Detailní popis → **[Rieflerův krok v sekci Kroky](/kroky/rieflerov-krok)**.
+Podrobný popis je na stránce **[Rieflerův krok](/kroky/rieflerov-krok)** v sekci Kroky.
 
 ## Související
 
-- [Grahamův krok](/slovnik/grahamuv-krok) — předchůdce v přesných kyvadlových hodinách
-- [krok](/slovnik/krok), [kyvadlo](/slovnik/kyvadlo) — slovník
+- [Grahamův krok](/slovnik/grahamuv-krok) — starší krok přesných kyvadlových hodin
+- [krok](/slovnik/krok), [kyvadlo](/slovnik/kyvadlo) — obecné termíny

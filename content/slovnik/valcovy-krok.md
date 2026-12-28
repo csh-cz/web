@@ -43,7 +43,7 @@ pribuzne:
   - krokove-kolo
   - kotva
   - setrvacka
-definice: "Klidový krok s funkcí kotvy přímo na hřídeli setrvačky — duté ocelové válce (cylindru) s podélným výřezem, do něhož postupně vstupují zuby krokového kola. Vynalezen Thomasem Tompionem (1695), zdokonalen Georgem Grahamem (1726)."
+definice: "Klidový krok pro hodinky, v němž kotvu nahrazuje dutý ocelový váleček s výřezem na hřídeli setrvačky. Sestrojil ho Thomas Tompion v roce 1695, konečnou podobu mu dal George Graham kolem roku 1720."
 crossRefs:
   kroky:
     - valcovy-krok
@@ -75,16 +75,15 @@ references:
 
 ## Výklad
 
-Klidový (deadbeat) krok, který nemá samostatnou kotvu — funkci kotvy plní **duté ocelové válce (cylindr)** s podélným výřezem, který je nasazen přímo na hřídeli **[setrvačky](/slovnik/setrvacka)**. Zuby **[krokového kola](/slovnik/krokove-kolo)** postupně vstupují do výřezu cylindru, předávají popud setrvačce a opět z výřezu vystupují. Krokové kolo zůstává v klidu po celou dobu, kdy zub klouže po vnějším nebo vnitřním obvodu cylindru.
+Klidový krok bez samostatné kotvy. Na hřídeli [setrvačky](/slovnik/setrvacka) je **dutý ocelový váleček s výřezem**. Zuby [krokového kola](/slovnik/krokove-kolo) se střídavě opírají o jeho vnější a vnitřní stěnu a při přechodu přes hranu výřezu předají popud.
 
-Vynalezl jej **Thomas Tompion** v roce 1695, zásadně jej zdokonalil **George Graham** roku 1726. V 18.–19. století byl základním krokem kvalitnějších kapesních hodin a interiérových hodin malých rozměrů. Postupně jej v hodinkách vytlačil **[švýcarský páčkový krok](/kroky/grahamuv-krok)** (jako moderní stand­ard), u kyvadlových hodin se používal Grahamův klidový krok s vnější kotvou.
+Nedokonalou podobu sestrojil **Thomas Tompion** v roce 1695, konečnou **George Graham** kolem roku 1720 (jiná literatura uvádí rok 1726). Krok byl spolehlivý, ale zub se o váleček stále třel. V levných kapesních hodinkách se udržel až do 20. století, potom ho vytlačily volné kotvové kroky.
 
-## Konstrukce a princip činnosti
-
-Detailní popis konstrukce, kinematika pohybu, geometrie zubů a obrázky → **[Válcový krok v sekci Kroky](/kroky/valcovy-krok)**.
+Podrobný popis je na stránce **[Válcový krok](/kroky/valcovy-krok)** v sekci Kroky.
 
 ## Související
 
 - [krok](/slovnik/krok) — obecný termín
-- [krokové kolo](/slovnik/krokove-kolo), [setrvačka](/slovnik/setrvacka), [kotva](/slovnik/kotva) — související komponenty
-- [Grahamův krok](/kroky/grahamuv-krok) — Grahamova klidová varianta pro kyvadlové hodiny (později, 1715)
+- [krokové kolo](/slovnik/krokove-kolo), [setrvačka](/slovnik/setrvacka) — součásti
+- [Grahamův krok](/kroky/grahamuv-krok) — klidový krok kyvadlových hodin
+- [švýcarský krok](/kroky/svycarsky-krok) — pozdější krok hodinek

@@ -46,15 +46,14 @@ export const kroky: Krok[] = [
     slug: 'vretenovy-krok',
     jmeno: 'Vřetenový krok',
     aliasy: ['vřetenový krok', 'vřetenového kroku', 'vřetenem', 'vřeteno', 'verge'],
-    vynalezce: 'středověk (anonymně)',
-    rok: '~13. století',
+    vynalezce: 'neznámý',
+    rok: 'přelom 13. a 14. století',
     shrnuti:
-      'Nejstarší dochovaný hodinový krok. Svislé vřeteno s dvěma protilehlými paletami zabírá do korunového kola. Bylo používáno od 13. do počátku 19. století — zejména u věžních hodin a později u kapesních cibulí.',
+      'Nejstarší krok mechanických hodin. Vřeteno se dvěma paletami střídavě zachycuje zuby korunového kola. Nejprve pracoval s lihýřem, později s kyvadlem a v kapesních hodinkách se setrvačkou. V některých zemích se udržel až do počátku 19. století.',
     charakteristika:
-      'Velký rejdový moment, hluboký rejd, výrazná závislost chodu na pohonné síle. Pro přesné hodiny nevhodný, ale mechanicky robustní a snadno udržovatelný.',
+      'Vratný krok, který potřebuje velký výkyv. Oscilátor je téměř stále v záběru s kolem, a proto chod závisí na hnací síle.',
     relatedSlugs: [
       'budiky1',
-      'o-hodinariu',
       'akvizice-2015-2025',
       'kardasova_recice',
       'ohlednuti2011',
@@ -79,10 +78,9 @@ export const kroky: Krok[] = [
     shrnuti:
       'Kyvadlový krok s kotvou, jejíž palety střídavě zachycují zuby krokového kola. Kolo se otáčí ve stejné rovině, v jaké kýve kotva. Funkčně podstatně přesnější než vřetenový krok a umožnil přechod na dlouhá kyvadla. Pojmenován podle tvaru kotvy podobné lodní.',
     charakteristika:
-      'Při klidu kotvy dochází k mírnému zpětnému pohybu krokového kola — odtud anglický název "recoil". Pro běžné věžní stroje 18.–20. století zcela dominantní řešení.',
+      'Krokové kolo při každém kyvu o něco couvne, proto se krok nazývá vratný (anglicky recoil). Udržel se v hodinách s krátkým kyvadlem a pružinovým pohonem.',
     relatedSlugs: [
       'akvizice-2015-2025',
-      'o-hodinariu',
       'hinspirace',
       'sobeslav3',
       'sobeslav2c',
@@ -289,12 +287,12 @@ export const kroky: Krok[] = [
     slug: 'valcovy-krok',
     jmeno: 'Válcový krok',
     aliasy: ['válcový krok', 'válečkový krok', 'cylindrický krok', 'chod válcový', 'cylinder escapement', 'Zylinderhemmung'],
-    vynalezce: 'Thomas Tompion (1695) / George Graham (1726)',
-    rok: '1726',
+    vynalezce: 'Thomas Tompion / George Graham',
+    rok: '1695, konečná podoba kolem 1720',
     shrnuti:
-      'Klidový (deadbeat) krok bez samostatné kotvy — funkci kotvy plní duté ocelové válce (cylindr) s podélným výřezem nasazené přímo na hřídeli setrvačky. Vynalezl Tompion 1695, zdokonalil Graham 1726. Standard kapesních hodinek 18.–19. století.',
+      'Klidový krok pro hodinky. Kotvu nahrazuje dutý ocelový váleček s výřezem na hřídeli setrvačky. Tompion ho sestrojil v roce 1695 a Graham mu dal konečnou podobu. V levných kapesních hodinkách se udržel až do 20. století.',
     charakteristika:
-      'Klidový krok s oboustranným popudem. Vyšší účinnost než Tompionův kotoučkový, ale citlivý na olej a opotřebení cylindru. V 19. století vytlačen švýcarským páčkovým krokem.',
+      'Setrvačka dostává popud při každém kyvu. Zub se o váleček tře po celou dobu klidu, a setrvačka proto nekýve volně.',
     relatedSlugs: [],
     skupina: 'klasicke',
   },
@@ -303,11 +301,11 @@ export const kroky: Krok[] = [
     jmeno: 'Grasshopper-krok (Harrisonův)',
     aliasy: ['Grasshopper', 'Harrisonův krok', 'kobylkový krok', 'grasshopper escapement'],
     vynalezce: 'John Harrison',
-    rok: '~1725',
+    rok: 'kolem 1722',
     shrnuti:
-      'Vratný krok s „kopavým“ pohybem palet podobným zadním nohám kobylky. Velmi pravidelný, bez tření, bez maziva. Náročný na regulaci, nikdy se rozšířeně nepoužíval. Použit v Harrisonových hodinách Brocklesby Park (1722).',
+      'Krok s kloubovými paletami, které po zubech téměř nekloužou a po uvolnění odskočí jako nohy kobylky. Vznikl při stavbě hodin pro Brocklesby Park. Harrison ho použil také v přesných kyvadlových hodinách a v námořních časoměrech H1 až H3.',
     charakteristika:
-      'Pružinou držené palety, drobné komponenty, citlivost na nárazy. Historicky významný — Harrisonův přínos k chronometrii.',
+      'Vratný krok s nepatrným třením, palety se nemažou. Je náročný na seřízení a běžně se nerozšířil.',
     relatedSlugs: [],
     skupina: 'klasicke',
   },
@@ -329,11 +327,11 @@ export const kroky: Krok[] = [
     jmeno: 'Anglický kotvový krok',
     aliasy: ['anglický kotvový krok', 'krok kotvový anglický', 'Mudgeův krok', 'English lever escapement', 'detached lever'],
     vynalezce: 'Thomas Mudge',
-    rok: '~1755',
+    rok: 'kolem 1755',
     shrnuti:
-      'První volný (detached) kotvový krok pro kapesní hodinky. Setrvačka kýve volně, kontakt s krokem jen v okamžiku popudu a odjištění. Zuby krokového kola jsou ostré (špičaté), popud nese plně paleta.',
+      'Volný kotvový krok pro hodinky se špičatými zuby krokového kola. Kotva předává setrvačce popud vidličkou a po zbytek kyvu je setrvačka volná. Popudná plocha je celá na paletách.',
     charakteristika:
-      'Předchůdce moderního švýcarského kroku. České lever = kotva (Martínek 1964), nikoli páčka. Dominoval britské hodinkářské tradici Liverpool/Coventry v 19. st.',
+      'Spolehlivým se stal až po zavedení vtažného úhlu, které se připisuje Leschotovi (1825). Vychází z něj švýcarský krok.',
     relatedSlugs: [],
     skupina: 'volne',
   },
@@ -341,12 +339,12 @@ export const kroky: Krok[] = [
     slug: 'carkovy-krok',
     jmeno: 'Čárkový krok',
     aliasy: ['čárkový krok', 'krok čárkový', 'virgule escapement', 'échappement à virgule', 'double-virgule'],
-    vynalezce: 'Jean-André Lepaute / Jean-Antoine Lépine',
-    rok: '~1750',
+    vynalezce: 'sporné: Jean-André Lepaute nebo Jean-Antoine Lépine',
+    rok: 'kolem 1750',
     shrnuti:
-      'Klidový krok pro kvalitní kapesní hodinky 18. století. Popudné raménko ve tvaru čárky (FR virgule) na hřídeli setrvačky. Dvojitou variantu (double-virgule) zdokonalil Beaumarchais 1752.',
+      'Klidový krok kapesních hodinek 18. století. Hřídel setrvačky nese zahnuté raménko podobné čárce, francouzsky virgule. O dvojitou variantu se přeli Lepaute a Caron, pozdější dramatik Beaumarchais. Akademie věd dala v roce 1754 za pravdu Caronovi.',
     charakteristika:
-      'Vysoké tření v klidové fázi, náročná výroba. V 19. st. vytlačen anglickým a švýcarským páčkovým krokem.',
+      'Olej se na třecích plochách neudržel a krok se rychle opotřebovával. Vytlačil ho válcový krok.',
     relatedSlugs: [],
     skupina: 'klasicke',
   },
@@ -355,11 +353,11 @@ export const kroky: Krok[] = [
     jmeno: 'Earnshawův chronometrický krok',
     aliasy: ['Earnshawův krok', 'krok chronometrický earnshawův', 'spring detent escapement', 'chronometer escapement'],
     vynalezce: 'Thomas Earnshaw',
-    rok: '1782',
+    rok: 'kolem 1780',
     shrnuti:
-      'Volný zarážkový krok pro mořské chronometry. Setrvačka kýve plně volně mimo dva krátké okamžiky (odjištění pružinovou zástavkou + popud). Standard britských mořských chronometrů 19.–20. století.',
+      'Volný zarážkový krok lodních chronometrů. Krokové kolo drží tenká pružinová zarážka se záchytným kamenem. Setrvačka dostává popud při každém druhém kyvu a jinak kýve volně.',
     charakteristika:
-      'Pružinová verze (na rozdíl od Berthoudovy čepové). Maximální izochronie kyvů. Citlivost na nárazy → jen stacionární / gimbalově zavěšené instalace.',
+      'Popudné plochy se nemažou. Krok je citlivý na otřesy, a proto se hodí hlavně pro chronometry v Cardanově závěsu.',
     relatedSlugs: [],
     skupina: 'volne',
   },
@@ -368,17 +366,17 @@ export const kroky: Krok[] = [
     jmeno: 'Berthoudův chronometrický krok',
     aliasy: ['Berthoudův krok', 'krok chronometrický berthoudův', 'pivoted detent escapement'],
     vynalezce: 'Ferdinand Berthoud',
-    rok: '~1780',
+    rok: 'kolem 1770',
     shrnuti:
-      'Francouzská čepová verze volného zarážkového kroku pro mořské chronometry. Zástavka na otočném čepu místo pružiny. Vyvinuto na principech Pierre Le Roya (60. léta 18. st.).',
+      'Volný zarážkový krok pro lodní chronometry. Berthoud navázal na Pierra Le Roye a používal zarážku pružinovou i otočnou na čepech. Setrvačka dostává popud při každém druhém kyvu.',
     charakteristika:
-      'Robustnější než Earnshawova pružinová verze, ale výrobně náročnější. Standard francouzské mořské chronometrické tradice; v 19. st. postupně vytlačen britským Earnshawem.',
+      'Obsahuje všechny prvky pozdějšího chronometrového kroku. Berthoudovy stroje šly dobře, byly však velké a nákladné.',
     relatedSlugs: [],
     skupina: 'volne',
   },
   {
     slug: 'litherlanduv-krok',
-    jmeno: 'Litherlandův chronometrický krok',
+    jmeno: 'Litherlandův krok',
     aliasy: ['Litherlandův krok', 'krok chronometrický litherlandův', 'rack lever escapement'],
     vynalezce: 'Peter Litherland',
     rok: '1791',
@@ -387,18 +385,18 @@ export const kroky: Krok[] = [
     charakteristika:
       'Byl přesnější než běžný vřetenový krok, ale stálý záběr hřebenu s pastorkem zvyšoval tření. Postupně ho vytlačil volný kotvový krok.',
     relatedSlugs: [],
-    skupina: 'volne',
+    skupina: 'klasicke',
   },
   {
     slug: 'cernolesky-krok',
     jmeno: 'Černoleský krok',
     aliasy: ['černoleský krok', 'krok kotvový černoleský', 'schwarzwaldský krok', 'Schwarzwälder Hemmung', 'Black Forest escapement'],
-    vynalezce: 'schwarzwaldští lidoví hodináři',
-    rok: '~1800',
+    vynalezce: 'neznámý, Schwarzwald',
+    rok: 'přelom 18. a 19. století',
     shrnuti:
-      'Vratný kotvový krok s kotvou svinutou z ocelového plechu. Typický prvek lidového jihoněmeckého hodinářství ze Schwarzwaldu. Levné, robustní řešení pro masovou výrobu nástěnných hodin (kuckuhren).',
+      'Vratný kotvový krok s kotvou ohnutou z pásku ocelového plechu. Název má podle hodin ze Schwarzwaldu, rozšířil se však i do dalších levných kyvadlových hodin.',
     charakteristika:
-      'Nahradil vřetenový krok v lidových hodinách. Nízká přesnost (~30 s/den), ale dostupný v selských dílnách. V Čechách běžně dovážený + lokální kopie (Krušné hory, Šumava).',
+      'Výroba je levná a oprava snadná. Pro přesné hodiny se krok nehodí.',
     relatedSlugs: [],
     skupina: 'klasicke',
   },
@@ -406,12 +404,12 @@ export const kroky: Krok[] = [
     slug: 'brocotuv-krok',
     jmeno: 'Brocotův krok',
     aliasy: ['Brocotův krok', 'krok Brocotův', 'Brocot escapement', 'pin pallet escapement', 'Brocot-Hemmung'],
-    vynalezce: 'Achille Brocot',
-    rok: '~1850',
+    vynalezce: 'rodina Brocotů, nejčastěji Achille Brocot',
+    rok: '19. století',
     shrnuti:
-      'Klidový kotvový krok s kolíčkovou kotvou. Krokové kolo má ozubené zuby, kotva má dva poloválcové kolíčky místo palet. Charakteristický rys pařížských pendulí 19. století — viditelný zepředu ciferníku.',
+      'Kolíčkový krok francouzských stolních hodin. Palety kotvy tvoří dva kolíčky půlkruhového průřezu, často z kamene. U mnoha hodin je krok umístěn vpředu na číselníku, aby byl vidět.',
     charakteristika:
-      'Dekorativní prvek pendulových hodin 2. císařství a Bel Epoque. Brocotova regulace (mikroregulační šroub) bývá rovněž viditelná na ciferníku.',
+      'Řadí se mezi klidové kroky, kolo však nepatrně couvá. Podle Hajna je jen o málo méně přesný než Grahamův krok.',
     relatedSlugs: [],
     skupina: 'klasicke',
   },
@@ -420,11 +418,11 @@ export const kroky: Krok[] = [
     jmeno: 'Mannhardtův krok',
     aliasy: ['Mannhardtův krok', 'krok mannhardtův', 'Mannhardt escapement', 'Mannhardt-Hemmung'],
     vynalezce: 'Johann Mannhardt',
-    rok: '~1860',
+    rok: 'počátek 60. let 19. století',
     shrnuti:
-      'Krok pro velké věžní hodiny s občasným impulsem udíleným kyvadlu jednou za 30 nebo 60 sekund. V intervalu mezi impulsy kyvadlo kýve volně, nezávisle na hodinovém stroji.',
+      'Krok věžních hodin bez krokového kola. Kyvadlo kýve volně a jednou za minutu nebo za půl minuty dostane popud pádem závažíčka. V Praze ho stavěli Ludvík Hainz a Václav Krečmer.',
     charakteristika:
-      'Mnichovská firma Mannhardt dodávala stroje pro bavorské, rakouské a české věže. Konkurent Denisonova gravitačního kroku — paralelní řešení vysoké přesnosti u věžních hodin.',
+      'Popud určuje jen závažíčko, takže ho nemění vítr v ručkách ani houstnoucí olej.',
     relatedSlugs: [],
     skupina: 'volne',
   },
@@ -433,11 +431,11 @@ export const kroky: Krok[] = [
     jmeno: 'Rieflerův krok',
     aliasy: ['Rieflerův krok', 'krok kotvový pružinový (systém Riefler)', 'Riefler escapement', 'Riefler-Hemmung'],
     vynalezce: 'Sigmund Riefler',
-    rok: '~1890',
+    rok: '1889',
     shrnuti:
-      'Krok pro velmi přesné observatorní hodiny. Závěsné pružiny kyvadla současně slouží jako popudné — popud se předává přímo přes pružinu. Kotva uložena na achátovém břitu místo čepu.',
+      'Krok přesných kyvadlových hodin pro hvězdárny. Kyvadlo nedostává náraz od kotvy, ale popud z nepatrného ohnutí svých závěsných pružin. Závěs i kotva jsou v rámečku, který spočívá břity na achátových pánvích.',
     charakteristika:
-      'Přesnost ~0,01 s/den. Standard observatorních hodin přelomu 19./20. st. (Greenwich, Potsdam, Pražská hvězdárna Klementinum). Riefler München dodával chronometry po celém světě.',
+      'Průměrná variace dobrých strojů činila několik setin sekundy za den. Firma vyrobila něco přes 600 hodin.',
     relatedSlugs: [],
     skupina: 'presne',
   },

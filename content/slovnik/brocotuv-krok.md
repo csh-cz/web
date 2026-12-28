@@ -40,7 +40,7 @@ pribuzne:
   - kolickovy-krok
   - amantuv-krok
   - kotva
-definice: 'Klidový kotvový krok s kolíčky tvořícími palety kotvy. Krokové kolo má normální ostré zuby, ale kotva je nahrazena dvěma poloválcovými kolíčky. Vynalezl Achille Brocot kolem 1850. Často integrovaný do osy kyvadla, viditelný zepředu číselníku — typická vlastnost pařížských pendulí 19. století („Brocotova kotva“ jako dekorativní prvek).'
+definice: "Kolíčkový krok francouzských stolních hodin 19. století. Palety kotvy tvoří dva kolíčky půlkruhového průřezu, krokové kolo má zahrocené zuby. Vynález se připisuje rodině Brocotů, nejčastěji Achillu Brocotovi (1817–1878)."
 crossRefs:
   kroky:
     - brocotuv-krok
@@ -68,25 +68,14 @@ references:
 
 ## Výklad
 
-**Klidový kotvový krok s kolíčkovou kotvou** — vynalezl francouzský hodinář **Achille Brocot** (1817–1878) kolem **1850**. Konstrukčně:
+Kotvový krok, jehož [palety](/slovnik/paleta) tvoří **dva kolíčky půlkruhového průřezu**, ocelové nebo kamenné. Krokové kolo má zahrocené zuby. Klidovou plochou je čelo zubu, popudnou povrch kolíčku. Krok se řadí mezi klidové, kolo však nepatrně couvá.
 
-- **Krokové kolo** má **normální ostré zuby** (ne kolíčky jako Amantův typ!)
-- **Kotva** je tvořena **dvěma poloválcovými kolíčky** (rubínovými nebo z kalené oceli) — jeden vstupní, druhý výstupní
+Většina pramenů ho připisuje **Achillu Brocotovi**, některé už jeho otci Louisi-Gabrielovi (1823). Najdeme ho hlavně ve francouzských stolních hodinách, často vpředu na číselníku, aby byl vidět. S rodinou je spojen i **Brocotův závěs kyvadla**, který se seřizuje klíčkem zepředu.
 
-Tím Brocot **kombinuje** dvě dříve oddělené tradice: ozubené krokové kolo (Graham 1715) a kolíčkové palety (varianta Amantova kolíčkového kroku).
-
-**Charakteristický rys pařížských pendulí 19. století** — Brocotova kotva je často **integrovaná do osy kyvadla** a **viditelná zepředu číselníku**. Vzniká tak dekorativní prvek: kyv kyvadla se promítá do oscilace kotvy mezi zuby krokového kola, což je pohled atraktivní pro „pendulové umění“ 2. císařství a Bel Epoque. **„Brocotova kotva“** je dnes synonymum pro tyto **viditelné krokové ústrojí** v měšťanských pendulových hodinách.
-
-Brocot vyvinul rovněž **Brocotovu regulaci** — mikroregulační šroub pro nastavení délky kyvadla; ten je rovněž často viditelný na číselníku (typicky nad číslicí 12, dvojice šipek označená „R“ a „A“ — *retard*/*avance*).
-
-**Pro velké hodiny** se Brocotův krok běžně **nepoužíval**, je vyhrazen **stolním a nástěnným hodinám** 19. století. Pro věžní hodiny převládá Grahamův krok nebo specializované gravitační kroky.
-
-## Konstrukce a princip činnosti
-
-Detailní popis → **[Brocotův krok v sekci Kroky](/kroky/brocotuv-krok)**.
+Podrobný popis je na stránce **[Brocotův krok](/kroky/brocotuv-krok)** v sekci Kroky.
 
 ## Související
 
-- [Amantův krok](/kroky/amantuv-krok) — varianta s kolíčky na krokovém kole (1741)
-- [kolíčkový krok](/slovnik/kolickovy-krok) — generická kategorie obou typů
-- [krok](/slovnik/krok), [kotva](/slovnik/kotva) — slovník
+- [Amantův krok](/kroky/amantuv-krok) — opačné řešení s kolíčky na krokovém kole
+- [kolíčkový krok](/slovnik/kolickovy-krok) — souhrnný název
+- [krok](/slovnik/krok), [kotva](/slovnik/kotva) — obecné termíny

@@ -38,7 +38,7 @@ pribuzne:
   - krok
   - kotva
   - kotvovy-krok
-definice: "Vratný kotvový krok s kotvou svinutou z ocelového plechu. Typický prvek lidového jihoněmeckého hodinářství ze Schwarzwaldu (Černý les). Zaveden na přelomu 18. a 19. století, kdy nahradil vřetenový krok v lidových hodinách. Levné, robustní, výrobně jednoduché řešení pro hodiny vyráběné v selských dílnách jako vedlejší zaměstnání zemědělců."
+definice: "Vratný kotvový krok s kotvou ohnutou z pásku ocelového plechu. Název má podle Schwarzwaldu (Černého lesa), používal se v levných kyvadlových hodinách."
 crossRefs:
   kroky:
     - cernolesky-krok
@@ -57,23 +57,14 @@ references:
 
 ## Výklad
 
-**Vratný kotvový krok s kotvou svinutou z plechu** — charakteristický prvek **lidového jihoněmeckého hodinářství** ze **Schwarzwaldu (Černého lesa)**. Zaveden na **přelomu 18. a 19. století**, kdy nahradil starší [vřetenový krok](/kroky/vretenovy-krok) v lidových (zemědělských) hodinách.
+Vratný [kotvový krok](/kroky/kotvovy-krok), jehož **kotva je ohnutá z pásku kaleného ocelového plechu**. Krokové kolo je mosazné se špičatými zuby, kyvadlo bývá lehké a krátké.
 
-**Funkce kotvy** je shodná s běžným [vratným kotvovým krokem](/kroky/kotvovy-krok) (Hooke 1666), ale **konstrukce** je radikálně **levnější** a **výrobně jednodušší**:
-- Kotva není kovaná ze železa (jako klasicky), ale **svinutá z ocelového plechu** (Blechanker)
-- Palety jsou ohnuté konce plechu — bez precizního broušení
-- Kotva visí volně na háku, ne čepem v ložiscích — odpadá vrtání a leštění čepů
+Název má podle **Schwarzwaldu**, česky Černého lesa. U tamních lidových hodin se rozšířil na přelomu 18. a 19. století, později i v dalších levných hodinách. Výroba je rychlá a levná, pro přesné hodiny se však nehodí.
 
-**Výroba v selských dílnách** (typicky v zimních měsících jako vedlejší činnost zemědělců) — Schwarzwald se v 18.–19. století stal **největším evropským centrem lidového hodinářství**. Vyrobeny byly statisíce kuckucích hodin, dřevěných nástěnných hodin a regulátorů s černoleským krokem.
-
-**V Čechách** byly schwarzwaldské hodiny **běžně dovážené** a kopírované. Černoleský krok najdeme v mnoha nástěnných kuchyňských hodinách 19. století; české manufaktury ve **Šumavě a Krušných horách** (Jirkov, Vimperk) vyráběly podobné typy s lokálními úpravami.
-
-## Konstrukce a princip činnosti
-
-Detailní popis → **[Černoleský krok v sekci Kroky](/kroky/cernolesky-krok)**.
+Podrobný popis je na stránce **[Černoleský krok](/kroky/cernolesky-krok)** v sekci Kroky.
 
 ## Související
 
-- [kotvový krok (vratný)](/kroky/kotvovy-krok) — sofistikovanější bratranec
+- [kotvový krok (vratný)](/kroky/kotvovy-krok) — provedení s masivní kotvou
 - [vřetenový krok](/kroky/vretenovy-krok) — předchůdce v lidových hodinách
-- [krok](/slovnik/krok), [kotva](/slovnik/kotva) — slovník
+- [krok](/slovnik/krok), [kotva](/slovnik/kotva) — obecné termíny

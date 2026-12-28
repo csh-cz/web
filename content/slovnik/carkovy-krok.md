@@ -30,12 +30,12 @@ varianty:
     note: "Inverze (Království hodin)."
   - term: dvojitý čárkový krok
     status: admitted
-    note: "Beaumarchaisovo zdokonalení 1752 (double-virgule)."
+    note: "Varianta double virgule, 1753; připisuje se Beaumarchaisovi."
 pribuzne:
   - krok
   - setrvacka
   - valcovy-krok
-definice: 'Klidový krok pro kvalitní kapesní hodinky 18. století, využívající popudné raménko ve tvaru čárky (FR „virgule“) na hřídeli setrvačky. Vynalezli Jean-André Lepaute a Jean-Antoine Lépine ~1750; dvojitou verzi (double-virgule) Pierre-Auguste Caron de Beaumarchais ~1752. Nepřímý vývoj válcového kroku, nakonec vytlačen anglickým a švýcarským páčkovým krokem.'
+definice: "Klidový krok kapesních hodinek 18. století. Hřídel setrvačky nese zahnuté raménko podobné čárce, francouzsky virgule. Připisuje se Lepautovi nebo Lépinovi, dvojitá varianta Beaumarchaisovi."
 crossRefs:
   kroky:
     - carkovy-krok
@@ -54,22 +54,13 @@ references:
 
 ## Výklad
 
-**Klidový krok** pro kvalitní kapesní hodinky 18. století. Název pochází z **francouzského „virgule“ = čárka** — popudné raménko na hřídeli setrvačky má tvar **čárky (zahnuté zakroucené formy)**. Setrvačka dostává popud při vstupu zubu krokového kola do čárkového výřezu.
+Klidový krok kapesních hodinek. Na hřídeli [setrvačky](/slovnik/setrvacka) je zahnuté raménko, které připomíná **čárku** (francouzsky *virgule*). Kolíček krokového kola se nejprve opře o hřídel, potom zapadne do výřezu a nakonec klouže po raménku.
 
-**Vznik:** Berner FHS ID 1248 uvádí *„virgule escapement (1750): invention attributed to Jean-André Lepaute and Jean-Antoine Lépine.“* Crucially:
-- **Jean-André Lepaute** (1720–1787) — pařížský královský hodinář, spoluautor *Encyclopédie* (heslo o hodinářství)
-- **Jean-Antoine Lépine** (1720–1814) — pařížský mistr, vynálezce moderního Lépine-kalibru
+Autorství je sporné, prameny jmenují **Jeana-Andrého Lepauta** i **Jeana-Antoina Lépina**. O **dvojitou variantu** se přel Lepaute s Pierrem-Augustinem Caronem, pozdějším dramatikem Beaumarchaisem. Francouzská Akademie věd dala v únoru 1754 za pravdu Caronovi. Krok se rychle opotřebovával a vytlačil ho [válcový krok](/kroky/valcovy-krok).
 
-**Dvojitá varianta** (*double-virgule escapement*, 1752): zdokonalení připisované **Pierre-Auguste Caronovi de Beaumarchais** (1732–1799) — později slavný dramatik (*Lazebník sevillský*). Berner FHS poznamenává, že vynález byl Académie royale des sciences připsán Beaumarchaisovi *„k újmě Jean-André Lepaute, který si na něj rovněž činil nárok.“*
-
-Čárkový krok se používal v **kvalitních kapesních hodinkách 18. století** (Paříž, Ženeva). V 19. století byl postupně **vytlačen** anglickým a švýcarským páčkovým krokem, které měly lepší účinnost a robustnost.
-
-## Konstrukce a princip činnosti
-
-Detailní popis → **[Čárkový krok v sekci Kroky](/kroky/carkovy-krok)**.
+Podrobný popis je na stránce **[Čárkový krok](/kroky/carkovy-krok)** v sekci Kroky.
 
 ## Související
 
-- [válcový krok](/kroky/valcovy-krok) — paralelní vývoj klidového kroku pro hodinky
-- [anglický kotvový krok](/kroky/anglicky-kotvovy-krok) — pozdější nástupce (Mudge 1755)
-- [krok](/slovnik/krok), [setrvačka](/slovnik/setrvacka) — slovník
+- [válcový krok](/kroky/valcovy-krok) — příbuzný krok, který čárkový vytlačil
+- [krok](/slovnik/krok), [setrvačka](/slovnik/setrvacka) — obecné termíny

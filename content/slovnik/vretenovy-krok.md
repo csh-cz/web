@@ -37,7 +37,7 @@ pribuzne:
   - krokove-kolo
   - lihyr
   - paleta
-definice: "Nejstarší mechanický krok. Svislé vřeteno (kovová hřídel) se dvěma širokými paletami zachytává zuby vodorovně položeného krokového kola (tzv. korunového kola). Vahadlo (lihýř) nebo později kyvadlo na vřetenu udržuje rytmus. Vzniká koncem 13. století s prvními mechanickými věžními hodinami."
+definice: "Nejstarší krok mechanických hodin. Vřeteno se dvěma paletami střídavě zachycuje zuby korunového kola. Je to krok vratný, používal se s lihýřem, kyvadlem i setrvačkou."
 crossRefs:
   kroky:
     - vretenovy-krok
@@ -67,20 +67,15 @@ references:
 
 ## Výklad
 
-**Nejstarší mechanický krok**, používaný od konce 13. století. Skládá se ze **svislého vřetena** (kovová hřídel) s dvěma širokými paletami v pravém úhlu k sobě a **vodorovně uloženého korunového krokového kola** (něm. *Kronrad*, en. *crown wheel*) — odtud sekundární název *crown wheel escapement*. Zuby kola střídavě narážejí na dvě palety; po každém nárazu se vřeteno otočí o úhel ~80–100°.
+Krok mechanických hodin už od jejich vzniku na přelomu 13. a 14. století. Vynálezce není znám. **Vřeteno** nese dvě [palety](/slovnik/paleta) svírající přibližně pravý úhel, které střídavě zachycují zuby **korunového kola**.
 
-Patří mezi **vratné** (recoil) kroky — pohyb krokového kola se na okamžik vrací zpět při dopadu zubu na paletu. To je hlavní příčina nízké přesnosti vřetenových hodin (chyba 10+ minut za den). Původní oscilátor byl [**lihýř**](/slovnik/lihyr) (foliot — vodorovné vahadlo s pohyblivými závažíčky); po **Huygensově reformě 1656** jej nahradilo **kyvadlo**, přesnost stoupla z minut na ~10 sekund za den.
+Oscilátorem byl nejprve [lihýř](/slovnik/lihyr), po roce 1656 také [kyvadlo](/slovnik/kyvadlo) a v kapesních hodinkách [setrvačka](/slovnik/setrvacka). Krok je **vratný**: oscilátor při dokončování kyvu zatlačí kolo o kousek zpět. Potřebuje velký výkyv, což kyvadlu nevyhovuje.
 
-Vřetenový krok převládal u věžních hodin až do 17. století (než byl nahrazen [kotvovým krokem](/kroky/kotvovy-krok) Hookem 1666) a u kapesních hodinek do počátku 19. století (než jej vytlačil [válcový krok](/kroky/valcovy-krok)).
-
-## Konstrukce a princip činnosti
-
-Detailní popis konstrukce a kinematiky → **[Vřetenový krok v sekci Kroky](/kroky/vretenovy-krok)**.
+Podrobný popis je na stránce **[Vřetenový krok](/kroky/vretenovy-krok)** v sekci Kroky.
 
 ## Související
 
 - [krok](/slovnik/krok) — obecný termín
-- [lihýř](/slovnik/lihyr) (foliot) — původní oscilátor vřetenového kroku
-- [krokové kolo](/slovnik/krokove-kolo) — u tohoto typu *korunové kolo* (Kronrad)
-- [kotvový krok](/kroky/kotvovy-krok) — nástupce po 1666
-- [válcový krok](/kroky/valcovy-krok) — nástupce v hodinkách po 1695/1725
+- [lihýř](/slovnik/lihyr), [krokové kolo](/slovnik/krokove-kolo) — součásti
+- [kotvový krok](/kroky/kotvovy-krok) — nástupce v kyvadlových hodinách
+- [válcový krok](/kroky/valcovy-krok) — jeden z nástupců v kapesních hodinkách
