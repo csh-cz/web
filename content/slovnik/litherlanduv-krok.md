@@ -21,12 +21,12 @@ varianty:
     note: "Cs eponym."
   - term: Litherlandův rack-lever
     status: admitted
-    note: "Anglická forma pro chronometrický krok s ozubeným hřebenem."
+    note: "Podle anglického názvu kroku s ozubeným hřebenem (rack lever)."
 pribuzne:
   - krok
   - earnshawuv-krok
   - kotvovy-krok
-definice: 'Britský chronometrický krok odvozený z klasické konstrukce kotvového kroku s ostrozubým krokovým kolem. Sestrojil Peter Litherland (1756–1804) v Liverpoolu kolem 1791. V britské hodinkářské tradici 19. století často používaný „lacinější“ konstrukcí chronometru než klasický Earnshawův.'
+definice: 'Kotvový krok pro kapesní hodinky, anglicky rack lever. Kotva nese ozubený hřeben, který zabírá do pastorku na hřídeli setrvačky. Patentoval ho Peter Litherland v Liverpoolu roku 1791.'
 crossRefs:
   kroky:
     - litherlanduv-krok
@@ -40,11 +40,11 @@ references:
 
 ## Výklad
 
-**Britský chronometrický krok** odvozený z klasické konstrukce **kotvového kroku** s ostrozubým krokovým kolem. Sestrojil **Peter Litherland** (1756–1804), liverpoolský hodinář, kolem **1791**.
+**Kotvový krok pro kapesní hodinky**, který v roce **1791** patentoval liverpoolský hodinář **Peter Litherland**. Kotva nese **ozubený hřeben** (anglicky *rack*), který zabírá do pastorku na hřídeli [setrvačky](/slovnik/setrvacka). Kotva a setrvačka jsou proto stále spojené a krok není volný.
 
-Litherland byl jeden z první generace **liverpoolské hodinkářské tradice** (Coventry-Liverpool obdivuhodný v 19. století — Mercer, Bond, USA: Bliss-Creighton). Vyvinul **rack lever escapement** — krok s ozubeným hřebenem na páce, který umožnil **levnější výrobu chronometrů** než klasický Earnshawův.
+Byl přesnější než běžný [vřetenový krok](/kroky/vretenovy-krok). Hodinky s ním se vyráběly hlavně v Liverpoolu a okolí, dokud je nevytlačil volný kotvový krok.
 
-V Berner FHS dictionary Litherland samostatně nefiguruje (je subkategorie *detent escapement*). Královská cest hodin uvádí ho jako samostatný typ chronometrického kroku.
+Slovníček Království hodin řadí Litherlandův krok mezi chronometrické. Konstrukčně však patří ke krokům kotvovým.
 
 ## Konstrukce a princip činnosti
 
@@ -52,6 +52,6 @@ Detailní popis → **[Litherlandův krok v sekci Kroky](/kroky/litherlanduv-kro
 
 ## Související
 
-- [Earnshawův krok](/slovnik/earnshawuv-krok) — soudobý britský standard (1782)
+- [Earnshawův krok](/slovnik/earnshawuv-krok) — chronometrický krok z téže doby
 - [Berthoudův krok](/slovnik/berthouduv-krok) — francouzská čepová varianta
 - [krok](/slovnik/krok) — slovník

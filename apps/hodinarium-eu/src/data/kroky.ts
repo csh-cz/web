@@ -77,7 +77,7 @@ export const kroky: Krok[] = [
     vynalezce: 'Robert Hooke / William Clement',
     rok: '~1670',
     shrnuti:
-      'Kyvadlový krok s kotvou, která zabírá do horizontálního krokového kola. Funkčně podstatně přesnější než vřetenový krok a umožnil přechod na dlouhá kyvadla. Pojmenován podle tvaru kotvy podobné lodní.',
+      'Kyvadlový krok s kotvou, jejíž palety střídavě zachycují zuby krokového kola. Kolo se otáčí ve stejné rovině, v jaké kýve kotva. Funkčně podstatně přesnější než vřetenový krok a umožnil přechod na dlouhá kyvadla. Pojmenován podle tvaru kotvy podobné lodní.',
     charakteristika:
       'Při klidu kotvy dochází k mírnému zpětnému pohybu krokového kola — odtud anglický název "recoil". Pro běžné věžní stroje 18.–20. století zcela dominantní řešení.',
     relatedSlugs: [
@@ -111,9 +111,9 @@ export const kroky: Krok[] = [
     vynalezce: 'Pierre Amant',
     rok: '~1741',
     shrnuti:
-      'Francouzský volný kotvový krok s palácovými výřezy v krokovém kole. Klidové plochy jsou tvořeny přímo zuby krokového kola, palety jsou jen úzké pruhy. Charakteristický pro francouzskou školu věžního hodinářství.',
+      'Klidový krok, jehož krokové kolo má místo zubů kolíčky vsazené kolmo do boku věnce. Zabírá do nich kotva ve tvaru nůžek. Kolo se vyrábělo snáz než ozubené kolo Grahamova kroku, proto se krok rozšířil u věžních hodin.',
     charakteristika:
-      'Nižší tření než Graham díky menšímu kontaktu mezi paletou a kolem. Časté u pražských a francouzských věžních strojů, mj. u stroje Václava Krečmera.',
+      'Jean-André Lepaute krok zdokonalil: kolíčky seslabil na polovinu a osadil je ve dvou řadách po obou stranách kola. V této podobě ho používali i čeští věžní hodináři 19. století.',
     relatedSlugs: ['akvizice-2015-2025', 'decin_flatbed'],
     skupina: 'presne',
   },
@@ -226,7 +226,7 @@ export const kroky: Krok[] = [
     vynalezce: 'Matthäus Hipp',
     rok: '1843',
     shrnuti:
-      'Elektromechanický oscilátor využívaný v master-clock systémech. Kyvadlo má vlastní pohon přes elektromagnet, který se sepne pouze když amplituda kyvu klesne pod práh — odtud anglické "toggle". Princip umožňoval staveb extrémně přesných centrálních hodin.',
+      'Elektromechanický oscilátor využívaný v master-clock systémech. Kyvadlo má vlastní pohon přes elektromagnet, který se sepne pouze když amplituda kyvu klesne pod práh — odtud anglické "toggle". Princip se uplatnil u přesných matečních hodin.',
     charakteristika:
       'Energie do oscilátoru jen když je třeba, mezi tím kyvadlo kmitá volně. Doménou systémů Pulsynetic, Bürk a dalších elektrických hodinových sítí.',
     relatedSlugs: ['elektricke2', 'pulsynetic'],
@@ -383,9 +383,9 @@ export const kroky: Krok[] = [
     vynalezce: 'Peter Litherland',
     rok: '1791',
     shrnuti:
-      'Britský chronometrický krok odvozený z klasické konstrukce kotvového kroku s ostrozubým krokovým kolem. Liverpoolská hodinkářská tradice.',
+      'Kotvový krok pro kapesní hodinky, anglicky rack lever. Kotva nese ozubený hřeben, který zabírá do pastorku na hřídeli setrvačky. Setrvačka je proto s kotvou stále spojená a krok není volný. Litherland ho patentoval v roce 1791 a vyráběl se hlavně v Liverpoolu.',
     charakteristika:
-      'Levnější alternativa Earnshawovu chronometru, využívala ozubený hřeben (rack) na páce. Postupně vytlačen klasickým detached lever escapement.',
+      'Byl přesnější než běžný vřetenový krok, ale stálý záběr hřebenu s pastorkem zvyšoval tření. Postupně ho vytlačil volný kotvový krok.',
     relatedSlugs: [],
     skupina: 'volne',
   },

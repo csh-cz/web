@@ -52,6 +52,10 @@ const detailVisible = detail && isPubliclyBuildable(detail.data.workflow);
 const Detail = detailVisible ? (await render(detail)).Content : null;
 const hero = detailVisible ? detail.data.hero : undefined;
 const perex = detailVisible ? detail.data.perex : undefined;
+// Literatura: přednost má seznam v kroky.ts, jinak references z MDX detailu.
+const references = krok.references?.length
+  ? krok.references
+  : (detailVisible ? detail.data.references ?? [] : []);
 const wipStatus = detailVisible && showsWipBanner(detail.data.workflow) ? detail.data.workflow!.status : null;
 ---
 <Base
@@ -152,7 +156,7 @@ const wipStatus = detailVisible && showsWipBanner(detail.data.workflow) ? detail
         )
       }
 
-      {(!krok.references || krok.references.length === 0) && (
+      {!Detail && references.length === 0 && (
         <div class="krok-stub-note">
           <p>
             <strong>Podrobný technický článek zatím chybí.</strong>
@@ -163,11 +167,11 @@ const wipStatus = detailVisible && showsWipBanner(detail.data.workflow) ? detail
         </div>
       )}
 
-      {krok.references && krok.references.length > 0 && (
+      {references.length > 0 && (
         <section class="references krok-references" aria-labelledby="references-heading">
           <h2 id="references-heading" class="references-title">Literatura a odkazy</h2>
           <ol>
-            {krok.references.map((r) => {
+            {references.map((r) => {
               // Branch 1: bibKey (primárně, ISO 690 přes citeproc-js)
               if (r.bibKey && getRef(r.bibKey)) {
                 const formatted = formatCite(r.bibKey) ?? r.bibKey;
@@ -250,8 +254,12 @@ const wipStatus = detailVisible && showsWipBanner(detail.data.workflow) ? detail
 
     <footer class="article-byline">
       <span class="byline-author">Český spolek horologický</span>
-      <span class="byline-sep" aria-hidden="true">·</span>
-      <span class="byline-date">Stručný záznam, budeme ho doplňovat</span>
+      {!Detail && (
+        <>
+          <span class="byline-sep" aria-hidden="true">·</span>
+          <span class="byline-date">Stručný záznam, budeme ho doplňovat</span>
+        </>
+      )}
     </footer>
   </article>
 </Base>

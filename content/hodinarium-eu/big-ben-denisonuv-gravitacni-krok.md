@@ -48,7 +48,7 @@ references:
 
 V hodinářském slovníku je „Big Ben“ jedním z nejčastěji **nesprávně používaných** termínů. **Big Ben není věž, ani hodinový stroj** — je to **velký zvon** (∅ 2,7 m, hmotnost 13,76 t), na který se vykazuje hodinové bití. Vlastní hodinový stroj se v odborné literatuře nazývá **Westminster Great Clock** a věž od roku 2012 nese jméno **Elizabeth Tower** (předtím prostě *Clock Tower*).
 
-Z hlediska dějin technické mechaniky je však Westminster Great Clock nejen architektonickou ikonou, ale především **revolučním přesným věžním strojem 19. století**. Když ho **30. května 1859** spustili k chodu, dosahoval přesnosti, která dosud byla **vyhrazena výhradně observatorním a astronomickým hodinám** — chyba zřídka přesahovala sekundu týdně, jak doložil sám Astronomer Royal **George Biddell Airy**, který z greenwichské observatoře přijímal dvakrát denně automaticky zasílaný kontrolní signál.
+Z hlediska dějin technické mechaniky je však Westminster Great Clock nejen architektonickou ikonou, ale především **revolučním přesným věžním strojem 19. století**. Když ho **31. května 1859** spustili k chodu, dosahoval přesnosti, která dosud byla **vyhrazena výhradně observatorním a astronomickým hodinám** — chyba zřídka přesahovala sekundu týdně, jak doložil sám Astronomer Royal **George Biddell Airy**, který z greenwichské observatoře přijímal dvakrát denně automaticky zasílaný kontrolní signál.
 
 Jak se dařilo dosáhnout takové přesnosti **na věžních hodinách**, vystavených větru, teplotním výkyvům, nečistotám a rázům velkých závaží? Klíčem byl **gravitační krok** vynalezený **Edmundem Beckettem Denisonem** (později Lord Grimthorpe).
 

@@ -2,40 +2,44 @@
 title: "Elektronický (mikroprocesorový) krok"
 slug: "elektronicky-mikroprocesorovy-krok"
 perex: |
-  Moderní ekvivalent mechanického [kroku](/slovnik/krok) — místo mechanického oscilátoru a paletek řídí pohyb ručky **elektronický mikroprocesor**, který v daný okamžik vydá impulz krokovému motoru. Reference signálu obvykle krystalový oscilátor (32 768 Hz), GPS, DCF77 nebo NTP server přes Internet. Použito v moderních věžních hodinách (např. konstruce ESP8266/Arduino projekty popsané v Hodináriu Děčín), v jednotném časem (matěřní hodiny → podružné), v náramkových hodinkách s krokem.
-workflow:
-  status: todo
-  notes: "Stub. K rozšíření o detail typů (PWM, plně elektronický vs hybridní s mechanickým motorem), foto."
-editorNotes:
-  - level: info
-    text: "Heslo vzniklo jako vyplnění broken internal links 16. května 2026 v rámci sanitace."
+  Moderní obdoba mechanického [kroku](/slovnik/krok). O pohybu ručky nerozhoduje kotva a krokové kolo, ale **mikroprocesor**, který v daném okamžiku vyšle impulz krokovému motoru nebo podružným hodinám. Čas odměřuje krystal a lze ho průběžně opravovat podle rádiového signálu DCF77, satelitů GPS nebo internetového času (NTP).
+crossRefs:
+  slovnik:
+    - elektronicky-mikroprocesorovy-krok
+    - krok
+    - impulsy
+  kroky:
+    - hippuv-prerusovac
 ---
 
-## Stručně
+## Princip
 
-Elektronický mikroprocesorový krok je **moderní funkční ekvivalent mechanického kroku**. Místo mechanického oscilátoru (kyvadlo, setrvačka) a paletek, mikroprocesor:
-1. Měří čas z **přesné reference** (krystal, GPS, NTP, DCF77)
-2. V daný okamžik vyšle elektrický **impulz krokovému motoru**
-3. Motor otočí o pevný úhel — typicky se 1×/minutu nebo 1×/sekundu krok
+Mechanický krok odpočítává kyvy kyvadla nebo setrvačky a po každém z nich pustí soukolí o kousek dál. Mikroprocesor dělá totéž elektricky:
 
-## Typy elektronických krokových systémů
+1. počítá kmity krystalu, obvykle s kmitočtem 32 768 Hz,
+2. po uplynutí nastaveného intervalu, například jedné sekundy nebo minuty, vyšle impulz,
+3. motor nebo elektromagnet posune ručku o pevný krok.
 
-- **Quartz** s lokálním krystalovým oscilátorem (typické náramkové hodinky, autonomní krokové motory v levných nástěnných hodinách)
-- **DCF77** — synchronizace časem ze stanice DCF77 v Mainflingen (Německo, 77,5 kHz)
-- **GPS / GNSS** — synchronizace satelitním časem (přesnost ±100 ns)
-- **NTP přes Wi-Fi** — synchronizace přes Internet NTP server (přesnost ±10 ms)
-- **Pulsní z mistr hodin** — moderní equivalent jednotného času (sběrnice DCF, BCD, IRIG-B)
+Nejde tedy o krok v původním smyslu slova. Mechanická vazba mezi oscilátorem a soukolím tu chybí.
 
-## Konstrukce v Hodináriu Děčín
+## Zdroje přesného času
 
-V Hodináriu jsou demonstrované **vlastní DIY projekty** moderní elektronické kroky:
-- [Hlavní NTP hodiny ESP8266 (NTPimpulzer)](/projekty/arduino) — pro tří- a dvoudrátový impulzní rozvod
-- [Hlavní NTP hodiny pro třídrátový IBM rozvod](/projekty/arduino-ibm)
-- [GPS synchronizované hodiny Sakul](/projekty/gps-sakul)
-- [Astronomické hodiny z čínské stavebnice (Astro2 + NTP)](/projekty/astro2-ntp)
+- **Krystal** — stačí pro samostatné hodiny, jeho odchylka se však postupně sčítá.
+- **DCF77** — dlouhovlnný vysílač v Mainflingenu u Frankfurtu nad Mohanem, 77,5 kHz.
+- **GPS** a další družicové systémy — čas z atomových hodin na družicích.
+- **NTP** — čas ze serverů na internetu, typicky přes wi-fi.
+- **Mateční hodiny** — impulzy nebo časový kód po vlastním vedení.
+
+Díky synchronizaci se chyba krystalu nesčítá. Mikroprocesor také umí sám přejít na letní čas a po výpadku proudu ručky dohnat.
+
+## Projekty Hodinária
+
+- [Hlavní NTP hodiny ESP8266 (NTPimpulzer)](/projekty/arduino) — pro dvoudrátový a třídrátový impulzní rozvod
+- [Hlavní NTP hodiny pro třídrátový rozvod IBM](/projekty/arduino-ibm)
+- [Hodiny Sakul synchronizované podle GPS](/projekty/gps-sakul)
+- [Astronomické hodiny z čínské stavebnice s NTP](/projekty/astro2-ntp)
 
 ## Související
 
-- [krok](/slovnik/krok) — slovník (obecný pojem)
-- [Hippův přerušovač](/kroky/hippuv-prerusovac) — historický elektromagnetický předchůdce
-- [Arduino NTPimpulzer](/projekty/arduino) — DIY projekt Hodinária
+- [Hippův přerušovač](/kroky/hippuv-prerusovac) — starší elektrické řízení kyvadla
+- [krok](/slovnik/krok), [impulzy](/slovnik/impulsy) — slovník

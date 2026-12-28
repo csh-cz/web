@@ -2,41 +2,42 @@
 title: "Hippův přerušovač"
 slug: "hippuv-prerusovac"
 perex: |
-  Elektromagnetický „toggle“ mechanismus (něm. *Hipp-Schalter*, en. *Hipp toggle*) vynalezený švýcarským hodinářem **Matthäusem Hippem** (1813–1893) kolem **1843**. Toggle se aktivuje **až když amplituda kyvadla klesne pod kritickou hranici**, pak vyšle elektrický pulz, který kyvadlo „dotlačí“. Mezitím se kyvadlo houpe **volně** bez impulzu — proto vysoká přesnost. Zásadní vynález pro **mistr-hodiny** (master clocks) jednotného času, dálkové vedení signálu po telegrafních linkách. Použito v Bernu, Curychu, dále v Anglii (Synchronome) a v ČR (regulátory ČSD, telegrafu).
-workflow:
-  status: todo
-  notes: "Stub. K rozšíření o detail mechaniky, použití ČSD, vztah k Synchronome / pulsynetic / Eureka clocks."
-editorNotes:
-  - level: info
-    text: "Heslo vzniklo jako vyplnění broken internal links 16. května 2026 v rámci sanitace."
+  Elektrický spínač pohonu kyvadla (anglicky *Hipp toggle*), který kolem roku **1842** zkonstruoval hodinář **[Matthäus Hipp](/hodinari/matthaus-hipp)** (1813–1893). Kyvadlo kývá volně a popud od elektromagnetu dostane **teprve tehdy, když jeho rozkyv poklesne pod určitou mez**. Uplatnil se hlavně u matečních hodin, které řídí síť podružných hodin.
+references:
+  - title: "The Clockworks, London — Hipp toggle, prototyp kolem 1842"
+    url: "https://theclockworks.org/?p=2942"
+    key: clockworks-hipp
+crossRefs:
+  slovnik:
+    - hippuv-prerusovac
+    - impulsy
+    - kyvadlo
 ---
-
-## Stručně
-
-Hippův přerušovač je **elektromagnetický pulsní pohon** pro hodiny s volně houpaným kyvadlem. Klíčová inovace: kyvadlo dostává elektrický impulz **jen tehdy, když to potřebuje** — ne každou sekundu. Mezi [impulzy](/slovnik/impulsy) se kyvadlo houpá **úplně volně** (tj. bez tření kroku), což dává velmi vysokou krátkodobou přesnost.
 
 ## Princip
 
-1. Na konci kyvadla je malý **vlasík / lehká páčka** ("Hipp toggle")
-2. Pod kyvadlem je pohyblivá **kontaktní vidlice**
-3. Při normální amplitudě páčka přechází nad vidlicí bez kontaktu
-4. Když amplituda klesne pod kritickou hranici, **páčka zachytí vidlici a sklopí ji** → uzavře se elektrický obvod
-5. Elektromagnet dá kyvadlu **impuls** který obnoví amplitudu
-6. Vidlice se vrátí do klidové polohy, kyvadlo pokračuje volně
+1. Na kyvadle je zavěšen lehký **jazýček**. Pod ním je na pružině kontaktu destička se **zářezem**.
+2. Dokud má kyvadlo dostatečný rozkyv, jazýček přes zářez pokaždé přejede a nic se nestane.
+3. Když rozkyv klesne, kyvadlo se obrátí dřív, než jazýček zářez opustí. Jazýček se v něm **vzpříčí**, stlačí destičku a sepne kontakt.
+4. Elektromagnet přitáhne kyvadlo a tím mu dodá energii.
+5. Rozkyv se obnoví a kyvadlo dál kývá bez popudu, dokud znovu neklesne.
 
-## Historické použití
+Kyvadlo si tak o popud říká samo. Když je baterie slabší, dostává popud častěji, ale rozkyv zůstává v podobných mezích.
 
-- **1843** — Matthäus Hipp ve Švýcarsku vynalezl pro telegrafní hodiny
-- **1860s–1920s** — standard pro mistr-hodiny jednotného času (Bern, Curych, švédské železnice, československé ČSD)
-- **konkurence** — Anglie [Synchronome](https://en.wikipedia.org/wiki/Synchronome), USA Self Winding Clock Co. (různé principy elektromagnetického [natahování](/slovnik/natah))
-- **1920s+** — postupně nahrazován **synchronními motory** (frekvence sítě 50 Hz jako reference)
+## Historie
 
-## V ČR
+- **Kolem 1842** — Hipp staví první hodiny s přerušovačem. Úplný popis je v patentu z roku **1843**.
+- **Od 1860** — Hipp vede v Neuchâtelu telegrafní továrnu, která vyrábí i sítě elektrických hodin. Na ni navázala firma Hipp-Favarger.
+- **20. století** — princip dál používají další výrobci. Ve věžním stroji **Waiting Train** britské firmy Gent spíná Hippův kontakt pohon kyvadla (viz [Pulsynetic](/konstrukce/pulsynetic)).
 
-Hippův přerušovač byl základem **regulátorů ČSD** (Československé státní dráhy) a telegrafní sítě **až do 60. let 20. století**. Mnoho zachovaných exemplářů v technických muzeích (NTM, Vlastivědné muzeum v Olomouci).
+Mateční hodiny řady Pulsynetic od téže firmy pracují jinak: kyvadlo dostává popud každých 30 sekund od padající páky, kterou elektromagnet vrací do horní polohy.
+
+## V Hodináriu
+
+- [Model Hippovy konstrukce](/sbirka/karta/inv-P101-model-hipp) — ukazuje jazýček, zářez a kontakt
+- [Podružné hodiny Hipp z roku 1860](/sbirka/karta/inv-P102-podruzne-hodiny-hipp-1860) — strojek řízený polarizovanými impulzy
 
 ## Související
 
-- [pulsynetic](/konstrukce/pulsynetic) — anglický ekvivalent Synchronome
-- [elektrické hodiny](/konstrukce/elektricke2) — širší kontext elektrifikace časoměrů
-- [krok](/slovnik/krok) — slovník
+- [elektrické hodiny](/konstrukce/elektricke2) — širší souvislosti
+- [impulzy](/slovnik/impulsy), [krok](/slovnik/krok) — slovník
