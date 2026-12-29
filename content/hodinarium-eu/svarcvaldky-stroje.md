@@ -91,6 +91,6 @@ Podobných rozdílů se najde na všech typech strojů mnohem víc. Liší se i 
 
 ![mosazný stroj](/img/svarcvald/drevomosazne1.jpg)Přechod z doby dřevěné do doby mosazné neprobíhal závratným tempem. Ve sbírce máme i hodiny Kienzle sice s mosazným strojem, ale v téměř tradičním dřevěném "domečku". I kolečka jsou v podstatě shodná. Kovová základová deska je vruty přišroubována k dřevěným sloupkům. I použití vrutů je u švarcvaldek věc celkem nevídaná. Základové desky jsou zajímavě tvarovány.
 
-Závěrem představíme stroj s mosazným rámem (údajně ručně řezaným).Vlastní uspořádání stroje se příliš neliší od hodin s dřevěným rámem. Strojek pochází z kukaček rovněž vyrobených ve Schwarzwaldu.
+Závěrem představíme stroj s mosazným rámem (údajně ručně řezaným). Vlastní uspořádání stroje se příliš neliší od hodin s dřevěným rámem. Strojek pochází z kukaček rovněž vyrobených ve Schwarzwaldu.
 
 ![švarcvaldky s mosazným rámem (údajně ručně řezaným) — strojek z kukaček vyrobených ve Schwarzwaldu, uspořádání podobné jako u hodin s dřevěným rámem](/img/svarcvald/mosazny1b.jpg)

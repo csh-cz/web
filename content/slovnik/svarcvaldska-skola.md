@@ -28,9 +28,6 @@ Sladkovský 1947 dokumentuje **rozvoj** od počátku 19. století:
 
 **Klíčové milníky:**
 
-- **17. století** — počátek lidové výroby v Glashütte (kuriozita: dnešní
- saské Glashütte je jiné než švarcvaldský původ; Schwarzwald používal
- dřevo, Sasko sklářství)
 - **1740–1850** — **dřevěné stroje**, **lacquer šild** číselníky;
  **švarcvaldské obchodní karavany** rozvážely hodiny po Evropě
  (Holzuhrenträger), v ČR nazývané **„švarcvaldky“**

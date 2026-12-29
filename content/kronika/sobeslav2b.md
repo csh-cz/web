@@ -14,7 +14,7 @@ chronologický výpis z archivních dokumentů a hypotézy vzniku
 
 *Archivní texty jsou uvedeny tak jak se je podařilo přečíst, či jak byly přeloženy bez odborného překladu hodinářského názvosloví. Není je možné brát doslova. Nejasnosti mohly vniknout jak nesprávným zapsáním původním písařem, kdy již při první zapsání nebyl pochopen vlastní smysl, tak při pozdějším překladu některých textů z němčiny. Uvedené shrnutí a hypotézy nemají charakter vědecké práce. Jsou náznakem případného směru výzkumu.*
 
-***(Modřě odlišeny doplněné [signatury](/slovnik/signatura) na stroji.)***
+***(Modře odlišeny doplněné [signatury](/slovnik/signatura) na stroji.)***
 
 - **1484 – první historická zmínka o věžních hodinách v Soběslavi.** V purkmistrovských účtech se nachází položky na opravy hodin, jejich [natahování](/slovnik/natah) a mazání. Práce prováděl zámečník Štandl za plat 70 gr. ročně. Zároveň získal zdarma obchůdek (SOka Tábor, I M 2)
 

@@ -156,4 +156,4 @@ Zelená a modrá LED blikají při aktivitě krokového motoru,
 - [Pro Windows](https://dratek.cz/docs/produkty/0/142/driver_ch341ser.ZIP)
 - [Pro Linux](https://dratek.cz/docs/produkty/0/143/driver_ch341ser_linux.ZIP)
 - [Pro MAC](https://dratek.cz/docs/produkty/0/144/driver_ch341ser_mac.ZIP)
-- K vlastnímu nahrávání programu použijte [flash_dowload_tools](https://www.espressif.com/en/support/download/other-tools).
+- K vlastnímu nahrávání programu použijte [flash_download_tools](https://www.espressif.com/en/support/download/other-tools).

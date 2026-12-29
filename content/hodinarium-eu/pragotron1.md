@@ -13,7 +13,7 @@ tldr: 'Sběratelský přehled analogových (C30/C40, C301/C401, PPH 413) a digit
 ---
 ukázka ze soukromé sbírky
 
-*Popis některých historických podružných hodin firmy PRAGOTRON od jednoho ze sběratelských nadšenců. Následující část sepsal pan [Michal Klíč](mailto:Scatman.Klic@seznam.cz) . Dokazuje tak, že i [podružné hodiny](/slovnik/podruzne-hodiny) se dají sbírat.*
+*Popis některých historických podružných hodin firmy PRAGOTRON od jednoho ze sběratelských nadšenců. Následující část sepsal pan [Michal Klíč](mailto:Scatman.Klic@seznam.cz). Dokazuje tak, že i [podružné hodiny](/slovnik/podruzne-hodiny) se dají sbírat.*
 
 ![Podružné hodiny Pragotron C 30 zepředu](/img/pragotron/C%2030.jpg)
 

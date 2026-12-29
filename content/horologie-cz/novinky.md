@@ -23,7 +23,7 @@ Stará stránka je zde.
 - 12.11. 2025 [Timometer – historické americké časové razítko po roce 1903](https://hodinarium-eu.pages.dev/projekty/timometer)
 - 11.10. 2025 [Monitor expozice v Hodináriu](https://hodinarium.eu/hmonitor.php) (Chráněno heslem)
 - 1.10. 2025 [Astrohodiny ze stavebnice meteostanice](https://hodinarium-eu.pages.dev/projekty/astro2-ntp)
-- 28\. 5. 2025 [Jak přesný je čas v televizi ?](https://hodinarium-eu.pages.dev/projekty/settopbox)
+- 28\. 5. 2025 [Jak přesný je čas v televizi?](https://hodinarium-eu.pages.dev/projekty/settopbox)
 - 25\. 5. 2025 [Digitálně řízené kyvadlo s automatickou regulací ESP8266-12F](https://hodinarium-eu.pages.dev/konstrukce/rizeni-kyvadla)
 - 15\. 5. 2025 [KAPPA–výrobce námořních hodin master-slave + řízení ESP8266](https://hodinarium-eu.pages.dev/projekty/kappa)
 - 27\. 3. 2025 [Polofunkkční model atomových hodin pro Hodinárium](https://hodinarium-eu.pages.dev/projekty/fake-atomove-hodiny)

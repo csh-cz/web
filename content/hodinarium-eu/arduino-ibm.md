@@ -29,7 +29,7 @@ Přistoupili jsme k vývoji co nejlevnější varianty elektronických hlavních
 - Pracovní napětí linek 24 V. Maximální příkon linky 25 W; je možné připojit cca 20 podružných hodin.
 - Automatické přepnutí na letní čas (Možnost trvale zvolit GMT.)
 - Ukládání nastaveného času linky do EEPROM paměti pro restart po výpadku.
-- Nouzové ruční nastavení času podružných hodin tlačítkem rychlého chodu FAST. (Normální je zadat reálný stav podružných hodin linky na vnitřním webu.) Při startu modulu lze tímto tlačítkem vyvolat stav PANIKA, kdy se modul nepokouší připojit do internetu a na vlastním webu umožňuje vybrat WiFi a zadat heslo. (Pokusy o připojení se zastaví, protože při neúspěšných pokusech k připojení nestačí mohul obsluhovat web a nelze připojení zadávat.)
+- Nouzové ruční nastavení času podružných hodin tlačítkem rychlého chodu FAST. (Normální je zadat reálný stav podružných hodin linky na vnitřním webu.) Při startu modulu lze tímto tlačítkem vyvolat stav PANIKA, kdy se modul nepokouší připojit do internetu a na vlastním webu umožňuje vybrat WiFi a zadat heslo. (Pokusy o připojení se zastaví, protože při neúspěšných pokusech k připojení nestačí modul obsluhovat web a nelze připojení zadávat.)
 - Komunikace s modulem prostřednictvím vnitřního webu. K webu se připojíte pomocí vlastního WiFi modulu nebo z místní sítě LAN. Wifi modul se hlásí jako síť se jménem obvykle NTP...něco a MACadresa vysílače. Web je na IP 192.168.4.1 nebo po připojení do sítě na IP, které poskytl AP. Nastavovací web je chráněn heslem. Vybrat lze wifi, zadat heslo sítě, ke které se modul připojuje a nastavit základní parametry jako jsou čas zobrazený na podružných hodinách linky pro automatické seřízení linky. Web také zobrazuje posledních 25 řádek protokolu chodu. Parametry, které lze zvolit jsou tyto: SE(L)Č/GMT, 12:00/24:00, STOP chodu, délka pulzu a minimální mezery při rychlém chodu \[v rozsahu 75 - 4000 ms\].
 - Pro možnost dálkového sledování je připraven externí monitor.
 
@@ -71,7 +71,7 @@ Hlášení stavu se lehce liší:
 - WAIT = Čekání, až aktuální čas dosáhne stavu linky. Používá se maximálně pro odchylku do 61 minut. (Při konci letního času se čeká.)
 - STOP = Linka je zastavena povelem. Slouží například ke změně topologie linky, ručnímu seřízení a pod.
 
-Červená RGB LED značí zastavení. V normálním stavu jednou za minutu krátce blikne. Rychlé blikání červené LED značí stav PANIKA, kdy není dosaženo počáteční připojení k internetu. (Stav PANIKA lze vyvolat stiskem tlačítka při zapnutí napájení.) V tomto stavu je potřeba se připojit k wifi impulzeru a na IP adrewse 192.168.4.1. nastavit funkční připojení. Úspěšné připojení signalizuje malá modrá LEDka. Při ztrátě připojení během provozu, malá modrá LEDka zhasne, ale hodiny fungují dál.
+Červená RGB LED značí zastavení. V normálním stavu jednou za minutu krátce blikne. Rychlé blikání červené LED značí stav PANIKA, kdy není dosaženo počáteční připojení k internetu. (Stav PANIKA lze vyvolat stiskem tlačítka při zapnutí napájení.) V tomto stavu je potřeba se připojit k wifi impulzeru a na IP adrese 192.168.4.1 nastavit funkční připojení. Úspěšné připojení signalizuje malá modrá LEDka. Při ztrátě připojení během provozu, malá modrá LEDka zhasne, ale hodiny fungují dál.
 
 Na této stránce býval externí monitor reálného provozu NTP impulzeru v Hodináriu. Pro snadnější identifikaci zobrazoval MAC i přidělenou IP adresu, ačkoliv tato IP adresa byla dostupná pouze v místní síti. Uvažoval pouze dvanáctihodinový číselník.
 

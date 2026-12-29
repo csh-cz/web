@@ -12,6 +12,7 @@ import { zivotniRoky } from '../../utils/hodinarUdaje';
 import { cdnUrl, cdnSrcset, cdnThumb } from '../../utils/cdnImage';
 import imageSizes from '../../data/image-sizes.json';
 import { formatAuthor } from '../../utils/formatAuthor';
+import { zkratText } from '../../utils/zkratText';
 import { stavLabel } from '../../data/labels';
 import { extractWikiTitle } from '../../utils/referenceTypes';
 import { formatCite, getRef } from '../../utils/cite';
@@ -253,7 +254,7 @@ const personJsonLd = hasType(hodinar, 'osoba')
     </header>
 
     <div class="prose-content">
-      <p class="lead" set:html={tinyMarkdown(hodinar.shrnuti)}></p>
+      <p class="lead" set:html={tinyMarkdown(hodinar.shrnuti).replace(/^<p>|<\/p>$/g, '')}></p>
 
       <EditorNotesBlock notes={medailon?.data.editorNotes} sourceFile={`content/hodinari/${hodinar.slug}.mdx`} />
 
@@ -414,7 +415,7 @@ const personJsonLd = hasType(hodinar, 'osoba')
                   )}
                   <span class="related-text">
                     <strong>{c.title || c.slug}</strong>
-                    {c.excerpt && <span class="related-excerpt">{c.excerpt.slice(0, 140)}{c.excerpt.length > 140 ? '…' : ''}</span>}
+                    {c.excerpt && <span class="related-excerpt">{zkratText(c.excerpt, 140)}</span>}
                   </span>
                 </a>
               </li>
@@ -527,14 +528,6 @@ const personJsonLd = hasType(hodinar, 'osoba')
   }
   @media (max-width: 600px) {
     .hodinar-portret { float: none; width: 60%; margin: 0 auto 1.5rem; }
-  }
-
-  .lead {
-    font-size: 1.2rem;
-    line-height: 1.55;
-    color: var(--color-text);
-    margin-top: 0;
-    font-style: italic;
   }
 
   .hodinar-stub-note {

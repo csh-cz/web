@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import gmapsData from '../data/gmaps-horologie.json';
 import gmapsExtra from '../data/gmaps-horologie-extra.json';
 import catalog from '../data/catalog.json';
+import { zkratText } from '../utils/zkratText';
 
 interface Placemark {
   name: string;
@@ -153,7 +154,7 @@ for (const p of items) {
                 ) : (
                   <strong>{p.name}</strong>
                 )}
-                {desc && <span class="placemark-desc"> — {desc.length > 120 ? desc.slice(0, 120) + '…' : desc}</span>}
+                {desc && <span class="placemark-desc"> — {zkratText(desc, 120)}</span>}
               </li>
             );
           })}

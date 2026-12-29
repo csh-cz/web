@@ -7,6 +7,7 @@ import type { APIRoute } from 'astro';
 import catalog from '../data/catalog.json';
 import type { CatalogEntry } from '../data/catalog-types';
 import { cdnThumb } from '../utils/cdnImage';
+import { zkratText } from '../utils/zkratText';
 
 export const GET: APIRoute = () =>
   new Response(
@@ -15,7 +16,7 @@ export const GET: APIRoute = () =>
         s: e.slug,
         t: e.title,
         c: e.category,
-        e: e.excerpt.slice(0, 160),
+        e: zkratText(e.excerpt, 160),
         y: e.year,
         th: e.thumbnail ? cdnThumb(e.thumbnail) : e.thumbnail,
         g: e.tags ?? [],

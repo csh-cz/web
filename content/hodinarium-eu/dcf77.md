@@ -77,7 +77,7 @@ Alespoň nouzovým řešením by mohl být simulátor či emulátor vysílače. 
 
 Lze jít i jinou cestou. Na internetu jsou návody, jak si vyrobit vlastní synchronizační vysílač například na [jednočipovém zařízené](https://hackaday.com/2014/03/22/build-your-own-radio-clock-transmitter/). Více o tom třeba na [WWVB transmitter](https://sites.google.com/site/cisc071jc/public/experiments/wwvb-transmitter). Samozřejmě, že výkon musí být natolik omezený, aby se tato časová informace nešířila dál než do nastavovaných hodinek. Za jakých podmínek je to povoleno uvádí závěr článku v předchozím odkazu. Asi nejvíc mě oslovil návod na [μWWVB: Malá stanice WWVB](https://www.anishathalye.com/2016/12/26/micro-wwvb/). μWWVB je stojan na hodinky, který automaticky nastavuje čas na položených náramkových hodinkách. Systém získává správný čas pomocí GPS (případně z internetu) a nastavuje rádiem řízené hodiny emulováním amplitudově modulovaného časového signálu.
 
-Jako pamětník si vzpomínám na klasické rádio schopné mimo jiné přijímat i tyto vysílače na dlouhých vlnách a předat časovou informaci do hodinek vložených do komůrky v rádiu. Citlivost přijímače v hodinkách nemusela být velká. Kdyby někdo tušil, jaká začka to byla, osvěžte prosím mou paměť.
+Jako pamětník si vzpomínám na klasické rádio schopné mimo jiné přijímat i tyto vysílače na dlouhých vlnách a předat časovou informaci do hodinek vložených do komůrky v rádiu. Citlivost přijímače v hodinkách nemusela být velká. Kdyby někdo tušil, jaká značka to byla, osvěžte prosím mou paměť.
 
 ## DCF vysílač v současnosti
 

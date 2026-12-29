@@ -53,10 +53,10 @@ Sladkovský 1947 popisuje **specifické typy a chronologii**:
 
 > „Způsob výroby zůstal však až do úplného zaniknutí zcela primitivní.“
 
-Tj. vídenské mistrovství zůstalo **manufakturní** (řemeslné) i v době,
-kdy švarcvaldsko a švýcarsko-uvolnilo přechod na sériovou
-průmyslovou výrobu. Vídenské dílny ekonomicky nemohly konkurovat
-švýcarským sériovým hodinkám po 1880 a postupně zaniky.
+Tj. vídeňské mistrovství zůstalo **manufakturní** (řemeslné) i v době,
+kdy švarcvaldské a švýcarské hodinářství přecházelo na sériovou
+průmyslovou výrobu. Vídeňské dílny ekonomicky nemohly konkurovat
+švýcarským sériovým hodinkám po 1880 a postupně zanikly.
 
 **Vliv:**
 

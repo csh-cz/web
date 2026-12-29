@@ -1,5 +1,6 @@
 ---
 import { inlineMarkdown } from '../../utils/tinyMarkdown';
+import { zkratText } from '../../utils/zkratText';
 import { getEntry, getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '@csh/ui/components/Breadcrumbs.astro';
@@ -238,7 +239,7 @@ const wipStatus = detailVisible && showsWipBanner(detail.data.workflow) ? detail
                   )}
                   <span class="related-text">
                     <strong>{c.title || c.slug}</strong>
-                    {c.excerpt && <span class="related-excerpt">{c.excerpt.slice(0, 140)}{c.excerpt.length > 140 ? '…' : ''}</span>}
+                    {c.excerpt && <span class="related-excerpt">{zkratText(c.excerpt, 140)}</span>}
                   </span>
                 </a>
               </li>

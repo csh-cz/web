@@ -43,7 +43,7 @@ Myšlenka nového časového symbolu se dále rozvíjela a mimo jiné se stala v
 
 *Ukazatelem hodinového času je jen jeden symbol, kterým je (podle období dne) Slunce nebo Měsíc, který se pohybuje po vnějším obvodu číselníku – hodinové stupnice. Při její eliptickém tvaru se časový údaj lépe fixuje i při periferním vidění.*
 
-*Další částí číselníku jsou indexy východu západu Slunce – dvě vodorovné čáry, jejichž poloha se odvozuje od kalendářního data a geografické polohy uživatele. V extrémních případech, jako u polárních oblastí, kde se vyskytují polární dny a noci, tyto indexy splývají v jeden – mizí. Když se ukazatel času nachází nad nimi, má podobu Slunce, protože se nachází nad horizontem. **Proto se tyto indexy nazývají také horizonty.** Když Slunce zapadá ve skutečnosti, tento západ probíhá i na této hodinové stupnici. – plynule se mění na symbol Měsíce a při východu opět na symbol sSunce.*
+*Další částí číselníku jsou indexy východu západu Slunce – dvě vodorovné čáry, jejichž poloha se odvozuje od kalendářního data a geografické polohy uživatele. V extrémních případech, jako u polárních oblastí, kde se vyskytují polární dny a noci, tyto indexy splývají v jeden – mizí. Když se ukazatel času nachází nad nimi, má podobu Slunce, protože se nachází nad horizontem. **Proto se tyto indexy nazývají také horizonty.** Když Slunce zapadá ve skutečnosti, tento západ probíhá i na této hodinové stupnici. – plynule se mění na symbol Měsíce a při východu opět na symbol Slunce.*
 
 *Časový údaj udávaný tímto ukazatelem je zčásti jen informativní, proto je podle potřeby doplněný přesným digitálním údajem uvnitř číselníku. Tady je možné umístit i různé doplňkové informace jako datum, kalendář a podobně.*
 

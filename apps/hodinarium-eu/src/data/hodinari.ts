@@ -582,7 +582,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Turnov',
     zeme: 'CZ',
     shrnuti:
-      'Restaurátor věžních a starožitných hodin z Turnovska ([hodinarmarek.cz](https://www.hodinarmarek.cz)). Licence MK ČR č. MK 23020/2018 OPP z 26. 4. 2018 (rozsah: restaurování mechanických strojů — hodinových strojů včetně věžních strojů). Doložené restaurace: Jeníšovice u Turnova (Prokeš 1882, 2017), Křivoklát (Fürstenbergské železárny 1817, 2018), Bošín — evangelický kostel (Prokeš 1887, 2020). Pokoušel se také o sestavení rozebraného stroje v kapli zámku Karlova Koruna v Chlumci nad Cidlinou (nedokončeno).',
+      'Restaurátor věžních a starožitných hodin z Turnovska ([hodinarmarek.cz](https://www.hodinarmarek.cz)). Licence MK ČR č. MK 23020/2018 OPP z 26. 4. 2018 (rozsah: restaurování mechanických strojů — hodinových strojů včetně věžních strojů). Doložené restaurace: Jenišovice u Turnova (Prokeš 1882, 2017), Křivoklát (Fürstenbergské železárny 1817, 2018), Bošín — evangelický kostel (Prokeš 1887, 2020). Pokoušel se také o sestavení rozebraného stroje v kapli zámku Karlova Koruna v Chlumci nad Cidlinou (nedokončeno).',
     relatedSlugs: [
       'janovice',
       'litinove-vezni-hodiny',
@@ -1278,7 +1278,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Bad Pyrmont',
     zeme: 'DE',
     shrnuti:
-      'Německá firma specializovaná na **přesné časové synchronizační systémy** — DCF77 přijímače, GPS/GNSS hodiny, NTP servery, PTP grandmaster hodiny. V Hodináriu Děčín jsou Meinbergovy přijímače GPS167 (rádiové hodiny řízené dlouhými vlnami DCF77 z Mainflingenu u Frankfurtu), které ukazují moderní rozsah elektrického měření času.',
+      'Německá firma specializovaná na **přesné časové synchronizační systémy** — DCF77 přijímače, GPS/GNSS hodiny, NTP servery, PTP grandmaster hodiny. V Hodináriu Děčín jsou Meinbergovy přijímače GPS167 (hodiny řízené signálem družic GPS), které ukazují moderní rozsah elektrického měření času.',
     relatedSlugs: [
       'lantime-m100',
       'dcf77',

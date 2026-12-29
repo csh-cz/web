@@ -26,7 +26,7 @@ tldr: 'Rozcestník institucionálních sbírek (NTM, UPM, TM Brno, Šternberk, P
     V roce 2015 je muzeum uzavřeno a opravuje se. Podstatnou část hodinářské expozice najdete na zámku [Světlá nad Sázavou](http://www.zameksvetla.cz/).
 
 - [www.technicalmuseum.cz](http://www.technicalmuseum.cz/) **Technické muzeum v Brně**
-    Jedném z oborů, kterým se muzeum zabývá jsou "**hodiny a věžní hodinové stroje**". Sbírkotvorná činnost se nyní hlavně zaměřuje na doplnění výstavních exponátů pro rozptýlenou exposici věžních hodinových strojů a pracovní depozitář v nových prostorách areálu TMB. Mimo jiné Technické muzeum v Brně nabízí pro rok 2008 - 2009 **putovní výstavu "časoměrná zařízení"**. Přímý odkaz zde.
+    Jedním z oborů, kterým se muzeum zabývá jsou "**hodiny a věžní hodinové stroje**". Sbírkotvorná činnost se nyní hlavně zaměřuje na doplnění výstavních exponátů pro rozptýlenou exposici věžních hodinových strojů a pracovní depozitář v nových prostorách areálu TMB. Mimo jiné Technické muzeum v Brně nabízí pro rok 2008 - 2009 **putovní výstavu "časoměrná zařízení"**. Přímý odkaz zde.
 
 - [www.expozicecasu.cz](http://www.expozicecasu.cz/)**Expozice času Šternberk**
     Prohlídková trasa Expozice času v sobě zahrnuje 10 místností, které jsou vybaveny především hodinářskými exponáty ze sbírek Vlastivědného muzea v Olomouci, Národního technického muzea v Praze, Židovského muzea v Praze a Obuvnického muzea Zlín. Charakter Expozice času má široký záběr od vesmírného času k atomovým hodinám a nejmodernějším metodám měření času. Návštěvníkům tato ojedinělá expozice osvětlí mj. proces vzniku vesmíru a času, představí rozdílnost kalendářů a času v různých kulturách různých dob a popíše vývoj nejstarších hodin a principy měření času.
@@ -60,7 +60,7 @@ Musíme přiznat, že vedle našeho **[Hodinária Děčín](/kronika/decin-aktua
 
 - [www.muzeum-kolovec.cz](http://www.muzeum-kolovec.cz/)**Muzeum techniky a řemesel Koloveč** má i expozici hodin převážně lidových, ale nechybí aní hodiny věžní.
 
-- Od 1.4.2008 je otevřena v Městském muzeu **Nové Město nad Metují** expozice mapující historii hodinářských závodů v Novém Městě nad Metují a Šternberku. Rovněř na webech **[toulavakamera.ct24.cz](https://web.archive.org/web/20080503224204/http://toulavakamera.ct24.cz/article.asp?article_id=700)** a na stránkách muzea [**www.muzeum-nmnm.cz**](http://www.muzeum-nmnm.cz/index.php/cz/expozice/hodinarska-expozice) se dovíte více.
+- Od 1.4.2008 je otevřena v Městském muzeu **Nové Město nad Metují** expozice mapující historii hodinářských závodů v Novém Městě nad Metují a Šternberku. Rovněž na webech **[toulavakamera.ct24.cz](https://web.archive.org/web/20080503224204/http://toulavakamera.ct24.cz/article.asp?article_id=700)** a na stránkách muzea [**www.muzeum-nmnm.cz**](http://www.muzeum-nmnm.cz/index.php/cz/expozice/hodinarska-expozice) se dovíte více.
 
 - * * *
 
@@ -71,4 +71,4 @@ Musíme přiznat, že vedle našeho **[Hodinária Děčín](/kronika/decin-aktua
 
 - Osobní stránky městského hodináře... [www.hodinyjbc.eu](https://web.archive.org/web/20180330072229/http://hodinyjbc.eu/)
 
-- Pod heslem "U nás máš času dost ..." se oblevují i kavárny či čokoládovny CafeBudík plné budíků. Jsou [v Táboře a v Černovicích](http://www.cafebudik.cz/). Budíky jsou často věnovány návštěvníky.
+- Pod heslem "U nás máš času dost ..." se objevují i kavárny či čokoládovny CafeBudík plné budíků. Jsou [v Táboře a v Černovicích](http://www.cafebudik.cz/). Budíky jsou často věnovány návštěvníky.

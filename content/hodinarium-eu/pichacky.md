@@ -85,7 +85,7 @@ Tento příklad byl časným vynálezem Edwarda G Watkinsa, který vyústil v za
 
 ### Fotografický záznamník
 
-Na tento vynález narazil autor webu workclocks, když procházel stovky patentů o píchačkách. Předpoklá, že fotografický záznamník nikdy nedosáhl výrobní etapy, ale musí to být zde uveden pro inovativní design na tu dobu (Londýn 1898).Koncept byl kombinací hodin, tiskařského mechanismu a kamery a časového razítka. Fotografie obličeje zaměstnance při zahájení a opuštění práce.
+Na tento vynález narazil autor webu workclocks, když procházel stovky patentů o píchačkách. Předpoklá, že fotografický záznamník nikdy nedosáhl výrobní etapy, ale musí to být zde uveden pro inovativní design na tu dobu (Londýn 1898). Koncept byl kombinací hodin, tiskařského mechanismu a kamery a časového razítka. Fotografie obličeje zaměstnance při zahájení a opuštění práce.
 
 ## Odkazy
 

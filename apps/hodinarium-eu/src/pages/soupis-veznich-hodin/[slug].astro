@@ -340,7 +340,7 @@ const pageTitle = soupisTitles((await getCollection('soupis-veznich-hodin')).map
                 : <span class="ref-title" set:html={linkHtml}></span>}
               {p.rok !== undefined && <span class="ref-year"> ({p.rok})</span>}
               {/* citace zobrazujeme jen pokud není už použita jako text odkazu */}
-              {p.citace && p.title && <p class="citace" set:html={tinyMarkdown(p.citace)}></p>}
+              {p.citace && p.title && <p class="citace" set:html={tinyMarkdown(p.citace).replace(/^<p>|<\/p>$/g, '')}></p>}
             </li>
           );
         })}

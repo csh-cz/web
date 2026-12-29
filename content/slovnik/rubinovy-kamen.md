@@ -39,13 +39,13 @@ Sušický 1900 připomíná, že **rubín nenahrazuje olej** — i ložisko z dr
 
 Konstrukčně rozeznávám tři typy:
 - **Vrtaný kámen** (Špatný „gebohrte Rubine“ → vrtané rubíny) — má průchozí otvor pro čep, používá se pro **horizontální** ložiska
-- **Stojaty kámen** (slzek-shaped) — kuželový profil pro vertikální čepy
+- **Stojatý kámen** — kuželový profil pro vertikální čepy
 - **Plochý / opírací kámen** (capstone) — krytka nad horizontálním ložiskem proti šokům, držený pružinkou
 
 V opěrném kotouči setrvačky se rubín objevuje jako **kotoučový kámen** (impulse pin) — výstupek do vidlice kotvy (Sušický „kolíček zdvižný“ je obvykle také rubín).
 
 **Kvantita kamenů** v hodinkách = známka kvality:
-- **7 kamenů** = základní (jen pivota setrvačky + paleta)
+- **7 kamenů** = základní (jen čepy setrvačky + paleta)
 - **15–17 kamenů** = standardní mechanika
 - **21+** = chronografy, jemné kalibry
 

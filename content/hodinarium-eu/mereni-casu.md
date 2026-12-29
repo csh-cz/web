@@ -277,7 +277,7 @@ Egyptský rok měl 365 dní, ale byl značně nepřesný a docházelo ke vzniku 
 
 Ve starém **Sumeru** se počátek roku vázal k jarní rovnodennosti. V **židovském** a **indickém kalendáři** je počátek roku také vázán k jarní rovnodennosti, avšak Indie se ve všem, co je tištěno latinkou, řídí evropským kalendářem.
 
-V **Persii** a některých částech **Indie** byl užíván solární kalendář. Naopak měsíční kalendář užívají **muslimové.** Solární kalendář je vlastně i současný **evropský,** avšak jsou v něm vmíšeny lunární prvky (určování velikonoční neděle, která má být první nedělí po jarním úplnku).
+V **Persii** a některých částech **Indie** byl užíván solární kalendář. Naopak měsíční kalendář užívají **muslimové.** Solární kalendář je vlastně i současný **evropský,** avšak jsou v něm vmíšeny lunární prvky (určování velikonoční neděle, která má být první nedělí po jarním úplňku).
 
 ### Římský kalendář
 

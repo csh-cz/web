@@ -67,7 +67,7 @@ Většina věžních hodin má **dva samostatné bicí stroje** v rámci jednoho
 - **Čtvrťový bicí stroj** — odbíjí menším úderem na **vyšší cimbál / menší zvon** v :15, :30, :45 (a obvykle i v :00 jako úvod ke hlavnímu úderu)
 - **Hodinový bicí stroj** — odbíjí **silnějším úderem** na **nižší cimbál / větší zvon** v :00, počet úderů = aktuální hodina (12hodinový cyklus)
 
-[Zámek bicího stroje](/slovnik/zamek-orloje) určuje, zda v dané chvíli stroj uvolní palicky a kolikrát.
+[Zámek bicího stroje](/slovnik/zamek-orloje) určuje, zda v dané chvíli stroj uvolní paličky a kolikrát.
 
 ## Historický kontext
 

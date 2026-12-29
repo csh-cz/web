@@ -13,6 +13,7 @@ import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse as yamlParse } from 'yaml';
+import { zkratText } from '../apps/hodinarium-eu/src/utils/zkratText';
 import { isPubliclyBuildable, type WorkflowMeta } from '../apps/hodinarium-eu/src/utils/workflow-visibility';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -155,7 +156,7 @@ function extractExcerpt(body: string): string {
     .replace(/\s{2,}/g, ' ')
     .trim()
     .replace(/^[-–]\s+/, '');
-  return stripped.length > 220 ? stripped.slice(0, 217) + '…' : stripped;
+  return zkratText(stripped, 218);
 }
 
 function extractYear(title: string, body: string): number | null {

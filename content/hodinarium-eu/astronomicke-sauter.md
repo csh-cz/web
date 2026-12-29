@@ -26,7 +26,7 @@ Otáčivý číselník nese dvě dvojice spínacích a vypínacích ovládacích
 
 Jednodenní posun natáčí dvě vačky; samostatně pro východ a západ Slunce. Vačky mají označení 17261 A, což se nepovedlo přiřadit k zeměpisné šířce. Obvod vaček přes pákový systém sledují ramena nesoucí pohyblivé kontakty. Jsou to na obrázku ta ramena nesoucí seřiditelné kontakty. Lze tak nastavit, při jaké úrovni soumraku mají spínat. Nastavení je v rozmezí cca dvou hodin. Protože nejde o "absolutní astronomickou přesnost", je vačka spočtena pro nějakou "střední?" zeměpisnou šířku.
 
-Střední šrouby s půlkulatou hlavou slouží jednak k manipulaci s číselníkem, ale také umožňují číselník natočit (opět v rozsahu cca dvou hodin) a kompenzovat tak zeměpisný posun vůči poledníku, pro který je astaven pásmový čas. Spínací hodiny je tak možné nastavit lépe na pravý sluneční čas. Systém umožňuje i nastavit posun letního času i když tak asi nebyl zamýšlen.
+Střední šrouby s půlkulatou hlavou slouží jednak k manipulaci s číselníkem, ale také umožňují číselník natočit (opět v rozsahu cca dvou hodin) a kompenzovat tak zeměpisný posun vůči poledníku, pro který je nastaven pásmový čas. Spínací hodiny je tak možné nastavit lépe na pravý sluneční čas. Systém umožňuje i nastavit posun letního času i když tak asi nebyl zamýšlen.
 
 Na obrázku je nastavena situace v polovině září. Hodiny spínají přibližně v 18:40, vypínají v 23:05 a znovu spínají v 1:00 a vypínají v 5:05.
 

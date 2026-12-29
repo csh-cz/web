@@ -60,7 +60,7 @@ Závěrečné dějiství ve škole
 "Aha, tak vy potřebujete složit hodiny a ne Fausta:"
 "Ano, tatínku."
 
-A bylo jasno. Dohodnutý postup byl dodržen a my jsme šli s moulaskavouHaničkou do školy. Já na Fausta, tedy pomoct složit hodiny a mášikovnáHanička udělat fotky, poněvadž bez dokumentace by to nešlo.
+A bylo jasno. Dohodnutý postup byl dodržen a my jsme šli s mou laskavou Haničkou do školy. Já na Fausta, tedy pomoct složit hodiny a má šikovná Hanička udělat fotky, poněvadž bez dokumentace by to nešlo.
 
 Nacvičeným způsobem srazit lavice a udělat z nich jeden velký pracovní stůl bylo dílem okamžiku. Na stůl se okamžitě vrhly děti a začaly zkoumat, co to všechno od Fausta mají. Kromě koleček teď měly i kyvadlo a dvě závaží.
 

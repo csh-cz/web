@@ -26,7 +26,7 @@ Pokud najdete příspěvky obzvláště vypečené, sdělte nám adresu nebo vyh
 - [tourbillon](http://www.youtube.com/results?search_query=tourbillon&search_type=)
 - naprosto podivuhodné kroky - [escapement](http://www.youtube.com/results?search_query=Escapement&search_type=), pro fajnšmekry [lego escapement](http://www.youtube.com/results?search_query=lego+escapement&search_type=)
 - létající "[kyvadlo](/slovnik/kyvadlo)" - [Flying Pendulum Clock](http://www.youtube.com/results?search_query=Flying+Pendulum+Clock&search_type=) - skoro zapomenutý "skorokrok"
-- vodní hodiny - [wather clock](http://www.youtube.com/results?search_query=water+clock&search_type=) nebo Reloj de Agua
+- vodní hodiny - [water clock](http://www.youtube.com/results?search_query=water+clock&search_type=) nebo Reloj de Agua
 - což teprve legendy - [Patek Philippe](http://www.youtube.com/results?search_query=Patek+Philippe&search_type=)
 - elektrický impulz do dřevěného [kyvadla](/slovnik/kyvadlo) dřevěných hodin, [proč ne](http://www.youtube.com/watch?v=IO25JYZIKPI)
 - božský mechanický dřevěný kalendář a planetárium - [to musíte](http://www.youtube.com/watch?v=QMX1syA6R84&NR=1)
