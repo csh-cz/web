@@ -11,7 +11,7 @@ tags:
   - 1900s
   - svet
 originalUrl: "https://hodinarium.eu/fotokulomet.htm"
-lastModified: "2026-12-27"
+lastModified: "2026-12-29"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-12-27T12:00:00.000Z"
 manualEdit: true
@@ -44,7 +44,9 @@ Exponát na první pohled připomíná kapesní hodinky. Ve skutečnosti však n
 
 Fotokulomet není zbraň, ale speciální kamera propojená se zaměřovačem a spouští zbraní letadla. Po stisknutí spouště se automaticky pořizoval filmový záznam prostoru před letounem. Po přistání tak bylo možné přesně vyhodnotit průběh střelby a ověřit zásahy cíle. Fotokulomety byly důležitou součástí výcviku pilotů i dokumentace skutečných bojových akcí.
 
-Podle [popisu Vojenského historického ústavu](https://www.vhu.cz/exhibit/fotokulomet-s-13-vyr-c-07-545513/) pracoval přístroj s běžným 35mm filmem, který posouval elektromotor. Jeden objektiv (Industar 10, 50 mm) snímal cíl, druhý (FED-100, 100 mm) hodinky, takže se čas objevil na každém políčku. Díky elektrickému vytápění fungoval až do −60 °C. U nás se montoval hlavně do letounů Avia B-33 a MiG-15, používal se ale i ve vrtulnících Mi-4.
+Dle popisu na [webu Vojenského historického ústavu](https://www.vhu.cz/exhibit/fotokulomet-s-13-vyr-c-07-545513/) (s drobnými doplňky autora článku):
+
+> Fotokulomet S-13 sloužil ke kontrole zásahů při vzdušné střelbě. Tvořil jej fotografický přístroj, pracující s normálním 35mm filmem, přizpůsobený k plnění speciálních úkolů za letu. Film se posouval v přístroji pomocí elektromotoru s ozubenými převody. S-13 měl dva objektivy, jeden k fotografování cíle, druhý k fotografování hodinek. Hodinky s velkou sekundovou ručičkou (pulsoměr) byly součástí přístroje a zobrazovaly se na každém políčku filmu. Fotokulomet byl opatřen elektrickým vytápěním, které umožňovalo jeho funkci až do −60 °C. Nastřeloval se podle palubního zaměřovače pomocí záměrné kazety. Spouštěl se zmačknutím libovolného tlačítka střelby na řídící páce. Pro montáž ve svislé poloze bylo možné fotokulomet opatřit hranolovým nástavcem. Pravý objektiv byl typu „Industar 10“ s ohniskovou vzdáleností 50 mm. Levý objektiv ke snímání hodinek byl typu FED-100 s ohniskovou vzdáleností 100 mm. Fotokulomet byl upevněn v konzole, která umožňovala jeho pootáčení při rektifikaci. U nás byly tyto fotokulomety montovány hlavně v letounech Avia B-33/Iljušin Il-10 a MiG-15, ale používaly se i ve vrtulnících Mi-4.
 
 ## Jaký strojek je uvnitř pulsoměru „30“?
 
