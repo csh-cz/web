@@ -1,0 +1,227 @@
+---
+/**
+ * Živý stav NTP serveru Chrony na Raspberry v Hodináriu.
+ *
+ * Data čte z /api/monitor/chrony (functions/api/monitor). Raspberry je
+ * dostupné tunelem jen v provozní době, proto se při výpadku ukáže uložená
+ * ukázka s datem. Direktiva: ::chrony-monitor (jen .mdx)
+ */
+---
+<figure class="chrony-monitor" data-chrony-monitor aria-label="Stav NTP serveru Chrony">
+  <header>
+    <h3>NTP server Chrony v Hodináriu</h3>
+    <p class="chrony-status" data-f="status" data-state="loading" role="status">Načítám…</p>
+  </header>
+  <p class="chrony-note" data-f="note" hidden></p>
+  <div data-f="body" hidden>
+    <dl>
+      <div><dt>Řídí se podle</dt><dd class="chrony-main" data-f="selected"></dd></div>
+      <div><dt>Odchylka hodin</dt><dd data-f="offset"></dd></div>
+      <div><dt>Největší možná chyba</dt><dd data-f="error"></dd></div>
+      <div><dt>Vrstva (stratum)</dt><dd data-f="stratum"></dd></div>
+      <div><dt>Chod bez oprav</dt><dd data-f="frequency"></dd></div>
+      <div><dt>Poslední měření</dt><dd data-f="updated"></dd></div>
+    </dl>
+    <details>
+      <summary>Všechny sledované zdroje času (<span data-f="count"></span>)</summary>
+      <div class="chrony-scroll" tabindex="0" role="region" aria-label="Tabulka zdrojů času">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Zdroj</th>
+              <th scope="col">Hodnocení</th>
+              <th scope="col">Vrstva</th>
+              <th scope="col">Rozdíl</th>
+              <th scope="col">Nejistota</th>
+              <th scope="col">Změřeno</th>
+            </tr>
+          </thead>
+          <tbody data-f="rows"></tbody>
+        </table>
+      </div>
+      <p>
+        Rozdíl říká, o kolik jdou hodiny serveru napřed (+) nebo pozadu (−) proti danému zdroji.
+        Vrstva 1 je připojená přímo k přesným hodinám, například k přijímači GPS; každý další
+        server v řetězu má číslo o jednu vyšší. Vyřazený zdroj odpovídá, ale server k němu
+        nepřihlíží, protože má k dispozici lepší.
+      </p>
+    </details>
+  </div>
+  <noscript><p>Monitor potřebuje zapnutý JavaScript.</p></noscript>
+</figure>
+
+<style>
+  .chrony-monitor {
+    margin: 1.5rem auto;
+    max-width: 640px;
+    padding: 1rem 1.25rem;
+    background: var(--color-bg-deep);
+    border: 1px solid color-mix(in srgb, var(--color-brass) 25%, transparent);
+    border-radius: 2px;
+  }
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.25rem 1rem;
+  }
+  h3 {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: var(--color-brass-bright);
+  }
+  .chrony-status { margin: 0; font-size: 0.85rem; color: var(--color-text-muted); }
+  .chrony-status[data-state='ok'] { color: color-mix(in srgb, var(--color-verdigris, #6aa78a) 70%, var(--color-text)); }
+  .chrony-status[data-state='stale'],
+  .chrony-status[data-state='error'] { color: var(--color-copper); }
+  .chrony-note { margin: 0.5rem 0 0; font-size: 0.9rem; color: var(--color-text-muted); }
+  dl { margin: 0.75rem 0 0; }
+  dl div { display: grid; grid-template-columns: 11em 1fr; gap: 0.75rem; padding: 0.2rem 0; align-items: baseline; }
+  dt { margin: 0; color: var(--color-copper); font-size: 0.85rem; }
+  dd { margin: 0; color: var(--color-text); font-size: 0.95rem; font-variant-numeric: tabular-nums; }
+  .chrony-main { font-size: 1.3rem; color: var(--color-brass-bright); }
+  details { margin-top: 0.75rem; }
+  summary { display: list-item; list-style: disclosure-closed inside; cursor: pointer; font-size: 0.9rem; color: var(--color-text); }
+  details[open] > summary { list-style-type: disclosure-open; }
+  details p { margin: 0.5rem 0 0; font-size: 0.85rem; color: var(--color-text-muted); }
+  .chrony-scroll { overflow-x: auto; }
+  /* Tabulku plní skript a články mají vlastní styl tabulek, proto :global a vyšší specificita. */
+  .chrony-monitor .chrony-scroll :global(table) {
+    display: table;
+    width: 100%;
+    margin: 0.5rem 0 0;
+    border-collapse: collapse;
+    font-size: 0.8rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .chrony-monitor .chrony-scroll :global(table th),
+  .chrony-monitor .chrony-scroll :global(table td) {
+    padding: 0.3rem 0.5rem 0.3rem 0;
+    font-size: 0.8rem;
+    text-align: left;
+    white-space: nowrap;
+    border-bottom: 1px solid color-mix(in srgb, var(--color-brass) 15%, transparent);
+  }
+  .chrony-monitor .chrony-scroll :global(table th) {
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--color-copper);
+  }
+  .chrony-monitor .chrony-scroll :global(table tr[data-selected] td) { font-weight: 600; }
+  @media (max-width: 480px) {
+    dl div { grid-template-columns: 1fr; gap: 0; padding: 0.35rem 0; }
+  }
+</style>
+
+<script>
+  import { formatDuration, type ChronyReading, type ChronySourceState } from '../utils/live-monitors';
+
+  /** Skutečný stav serveru, ukazuje se, když Raspberry neběží. */
+  const SAMPLE: ChronyReading = {
+    device: 'chrony',
+    selected: 'Hodinarium',
+    stratum: 2,
+    offsetSec: 0.000004593,
+    maxErrorSec: 0.000393775,
+    frequencyPpm: -0.267,
+    updatedAt: '2026-12-29T10:42:22.000Z',
+    sources: [
+      { name: 'tlapnet-242-99.cust.tlap…', state: '-', stratum: 1, reach: 255, lastRxSec: 255, offsetSec: -0.000097, marginSec: 0.003248 },
+      { name: 'time.cloudflare.com', state: '-', stratum: 3, reach: 255, lastRxSec: 560, offsetSec: 0.00097, marginSec: 0.014 },
+      { name: 'cz7920.eudc.cloud', state: '-', stratum: 2, reach: 255, lastRxSec: 266, offsetSec: -0.002782, marginSec: 0.085 },
+      { name: 'srv01-nc.securepod.org', state: '-', stratum: 2, reach: 255, lastRxSec: 579, offsetSec: -0.000404, marginSec: 0.012 },
+      { name: 'client-176-118-170-235.n…', state: '-', stratum: 3, reach: 255, lastRxSec: 963, offsetSec: -0.000001585, marginSec: 0.006171 },
+      { name: 'ntp1.karneval.cz', state: '-', stratum: 2, reach: 255, lastRxSec: 1920, offsetSec: -0.000005482, marginSec: 0.004111 },
+      { name: 'whitesoft-intex16.c.cbsn…', state: '-', stratum: 1, reach: 255, lastRxSec: 947, offsetSec: -0.001369, marginSec: 0.005277 },
+      { name: 'time.cloudflare.com', state: '-', stratum: 3, reach: 255, lastRxSec: 427, offsetSec: 0.002463, marginSec: 0.015 },
+      { name: 'Hodinarium', state: '*', stratum: 1, reach: 255, lastRxSec: 253, offsetSec: -0.000241, marginSec: 0.000295 },
+    ],
+  };
+
+  const STATES: Record<ChronySourceState, string> = {
+    '*': 'vybraný',
+    '+': 'spolupoužitý',
+    '-': 'vyřazený',
+    x: 'chybný čas',
+    '~': 'kolísá',
+    '?': 'nedostupný',
+  };
+  const REFRESH_MS = 60_000;
+  const RETRY_MS = 5 * 60_000;
+
+  const name = (s: string) => (s === 'Hodinarium' ? 'místní GPS server Hodinarium' : s);
+  const direction = (sec: number) => (sec === 0 ? '' : sec > 0 ? ' napřed' : ' pozadu');
+  const signed = (sec: number | null) =>
+    sec === null ? '—' : (sec > 0 ? '+' : sec < 0 ? '−' : '') + formatDuration(sec);
+  const ago = (sec: number | null) =>
+    sec === null ? '—'
+      : sec < 120 ? `před ${sec} s`
+        : sec < 7200 ? `před ${Math.round(sec / 60)} min`
+          : `před ${Math.round(sec / 3600)} h`;
+  const dateTime = (iso: string) => new Date(iso).toLocaleString('cs-CZ', { timeZone: 'Europe/Prague' });
+
+  document.querySelectorAll<HTMLElement>('[data-chrony-monitor]').forEach((root) => {
+    const field = (f: string) => root.querySelector<HTMLElement>(`[data-f="${f}"]`)!;
+    const setStatus = (state: string, text: string) => {
+      field('status').dataset.state = state;
+      // role="status" čte změny nahlas, proto přepisovat jen při skutečné změně.
+      if (field('status').textContent !== text) field('status').textContent = text;
+    };
+
+    function render(r: ChronyReading) {
+      field('selected').textContent = r.selected ? name(r.selected) : 'žádný zdroj';
+      field('offset').textContent = formatDuration(r.offsetSec) + direction(r.offsetSec);
+      field('error').textContent = r.maxErrorSec === null ? '—' : formatDuration(r.maxErrorSec);
+      field('stratum').textContent = String(r.stratum);
+      const perDay = r.frequencyPpm === null ? null : r.frequencyPpm * 0.0864;
+      field('frequency').textContent = perDay === null ? '—' : `${formatDuration(perDay)} za den${direction(perDay)}`;
+      field('updated').textContent = r.updatedAt ? dateTime(r.updatedAt) : 'zatím žádné';
+      field('count').textContent = String(r.sources.length);
+      const order = '*+-~x?';
+      field('rows').replaceChildren(
+        ...[...r.sources]
+          .sort((a, b) => order.indexOf(a.state) - order.indexOf(b.state))
+          .map((s) => {
+            const tr = document.createElement('tr');
+            if (s.state === '*') tr.dataset.selected = '';
+            const cells = [
+              s.name,
+              STATES[s.state],
+              s.stratum || '—',
+              signed(s.offsetSec),
+              s.marginSec === null ? '—' : `±${formatDuration(s.marginSec)}`,
+              ago(s.lastRxSec),
+            ];
+            for (const c of cells) tr.insertCell().textContent = String(c);
+            return tr;
+          }),
+      );
+      field('body').hidden = false;
+    }
+
+    async function poll() {
+      let next = REFRESH_MS;
+      try {
+        const res = await fetch('/api/monitor/chrony');
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const r = (await res.json()) as ChronyReading;
+        render(r);
+        field('note').hidden = true;
+        setStatus(r.selected ? 'ok' : 'stale', r.selected ? 'V provozu, synchronizován' : 'V provozu, čeká na synchronizaci');
+      } catch {
+        next = RETRY_MS;
+        render(SAMPLE);
+        field('note').textContent =
+          `Server běží přibližně od 9 do 17 hodin. Níže je ukázka uložená ${dateTime(SAMPLE.updatedAt!)}.`;
+        field('note').hidden = false;
+        setStatus('error', 'Server teď neodpovídá');
+      }
+      setTimeout(poll, next);
+    }
+    poll();
+  });
+</script>

@@ -2,6 +2,8 @@
 import { describe, it, expect } from 'vitest';
 import {
   decodePrs10Status,
+  formatDuration,
+  parseChrony,
   parseNtp,
   parsePragueTimestamp,
   parsePrs10,
@@ -106,5 +108,76 @@ describe('parseNtp', () => {
 
   it('odmítne cizí stránku', () => {
     expect(parseNtp('<html><body>404 Not Found</body></html>')).toBeNull();
+  });
+});
+
+const chrony = (rows: string[][], tracking: Record<string, string>) =>
+  `<table><tr><th>M</th></tr>${rows.map((r) => `<tr >${r.map((c) => `<td>${c}</td>`).join('')}</tr>`).join('')}</table>` +
+  `<table>${Object.entries(tracking).map(([k, v]) => `<tr><td>${k}</td><td>${v}</td></tr>`).join('')}</table>`;
+
+const TRACKING = {
+  'Reference ID': 'C0A80064 (Hodinarium)',
+  Stratum: '2',
+  'Ref time (UTC)': 'Tue Dec 29 10:42:22 2026',
+  'System time': '0.000004593 seconds fast of NTP time',
+  Frequency: '0.267 ppm slow',
+  'Root delay': '0.000022187 seconds',
+  'Root dispersion': '0.000378088 seconds',
+  'Leap status': 'Normal',
+};
+
+describe('parseChrony', () => {
+  it('přečte zdroje i stav a nezveřejní místní adresy', () => {
+    const r = parseChrony(
+      chrony(
+        [
+          ['^-', 'tlapnet-242-99.cust.tlap&gt;', '1', '10', '377', '255', '-97us[', '-95us] +/- 3248us'],
+          ['^-', 'ntp1.karneval.cz', '2', '10', '377', '32m', '-5482ns[-1334ns]', '+/- 4111us'],
+          ['^?', '192.168.50.7', '0', '10', '0', '-', '+0ns[', '+0ns] +/- 0ns'],
+          ['^*', 'Hodinarium', '1', '9', '377', '253', '-241us[', '-240us] +/-  295us'],
+        ],
+        TRACKING,
+      ),
+    )!;
+    expect(r).toMatchObject({
+      selected: 'Hodinarium',
+      stratum: 2,
+      offsetSec: 0.000004593,
+      frequencyPpm: -0.267,
+      updatedAt: '2026-12-29T10:42:22.000Z',
+    });
+    expect(r.maxErrorSec).toBeCloseTo(0.0003937745, 9);
+    expect(r.sources).toHaveLength(4);
+    expect(r.sources[0]).toMatchObject({ name: 'tlapnet-242-99.cust.tlap…', state: '-', reach: 255, lastRxSec: 255 });
+    expect(r.sources[1].lastRxSec).toBe(1920);
+    expect(r.sources[1].offsetSec).toBeCloseTo(-5.482e-6, 12);
+    expect(r.sources[2]).toMatchObject({ name: 'místní zdroj', lastRxSec: null, offsetSec: null });
+    expect(r.sources[3].marginSec).toBeCloseTo(295e-6, 12);
+    expect(JSON.stringify(r)).not.toMatch(/192\.168|C0A80064/);
+  });
+
+  it('pozná nesynchronizovaný server', () => {
+    const r = parseChrony(
+      chrony([], {
+        ...TRACKING,
+        Stratum: '0',
+        'Ref time (UTC)': 'Thu Jan 01 00:00:00 1970',
+        'System time': '0.000100000 seconds slow of NTP time',
+        'Leap status': 'Not synchronised',
+      }),
+    );
+    expect(r).toMatchObject({ selected: null, offsetSec: -0.0001, updatedAt: null, sources: [] });
+  });
+
+  it('odmítne chybovou stránku tunelu', () => {
+    expect(parseChrony('<html><body><h1>Error 1033</h1></body></html>')).toBeNull();
+  });
+});
+
+describe('formatDuration', () => {
+  it('zvolí čitelnou jednotku', () => {
+    expect([4.593e-6, -2.782e-3, 5.8e-7, 0.085, 2].map(formatDuration)).toEqual([
+      '4,6\u00a0µs', '2,8\u00a0ms', '580\u00a0ns', '85\u00a0ms', '2\u00a0s',
+    ]);
   });
 });

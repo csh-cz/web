@@ -4,6 +4,7 @@
  * Přepis zobrazovací logiky z programů Petra Krále `PRS2.php` (rubidiový
  * oscilátor PRS10) a `arduino2_polarizace.php` (NTP impulzery NTPgenMI).
  * Přístroje dál zapisují na www.orloj.eu; tady se jejich výstup jen čte.
+ * Stav NTP serveru Chrony dodává `chrony2.php` přímo z Raspberry v Hodináriu.
  *
  * Bez závislosti na DOM i Node: používá ho Pages Function
  * `functions/api/monitor/[device].ts` i unit testy.
@@ -43,6 +44,43 @@ export interface NtpReading {
   cycleHours: number | null;
   pulseMs: number | null;
   gapMs: number | null;
+  updatedAt: string | null;
+}
+
+/**
+ * Význam znaku stavu ve výpisu `chronyc sources`:
+ * `*` vybraný, `+` kombinovaný s vybraným, `-` použitelný, ale vyřazený výběrem,
+ * `x` podezřelý z chybného času, `~` příliš kolísá, `?` nedostupný.
+ */
+export type ChronySourceState = '*' | '+' | '-' | 'x' | '~' | '?';
+
+export interface ChronySource {
+  name: string;
+  state: ChronySourceState;
+  stratum: number;
+  /** Úspěšnost posledních osmi dotazů, každý bit je jeden dotaz. */
+  reach: number;
+  /** Stáří posledního měření v sekundách, null = žádné. */
+  lastRxSec: number | null;
+  /** Odchylka místních hodin od zdroje v sekundách (kladná = místní jdou napřed). */
+  offsetSec: number | null;
+  /** Hranice chyby měření v sekundách. */
+  marginSec: number | null;
+}
+
+export interface ChronyReading {
+  device: 'chrony';
+  /** Zdroj, podle kterého se server právě řídí; null = není synchronizován. */
+  selected: string | null;
+  stratum: number;
+  /** Odchylka systémových hodin od času NTP v sekundách (kladná = napřed). */
+  offsetSec: number;
+  /** Největší možná chyba: |odchylka| + rozptyl + polovina zpoždění ke zdroji. */
+  maxErrorSec: number | null;
+  /** Vlastní chyba krystalu, kterou chrony vyrovnává (kladná = krystal je rychlý). */
+  frequencyPpm: number | null;
+  sources: ChronySource[];
+  /** Poslední zpracované měření, ISO 8601 UTC. */
   updatedAt: string | null;
 }
 
@@ -221,4 +259,86 @@ export function parseNtp(html: string): NtpReading | null {
     gapMs: num(/mezera\s*=\s*(\d+)/),
     updatedAt: parsePragueTimestamp(text),
   };
+}
+
+const TIME_UNITS: Record<string, number> = { ns: 1e-9, us: 1e-6, ms: 1e-3, s: 1 };
+const AGE_UNITS: Record<string, number> = { '': 1, m: 60, h: 3600, d: 86_400, y: 31_536_000 };
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const PRIVATE_IP = /^(?:10\.|127\.|192\.168\.|169\.254\.|172\.(?:1[6-9]|2\d|3[01])\.|f[cde][0-9a-f]{2}:|::1)/i;
+
+const decodeEntities = (s: string) =>
+  s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&amp;/g, '&');
+
+/** Jméno zdroje; chronyc dlouhá jména zkracuje znakem „>", místní IP nezveřejňujeme. */
+function chronyName(raw: string): string {
+  if (PRIVATE_IP.test(raw)) return 'místní zdroj';
+  return raw.replace(/>$/, '…');
+}
+
+/** „Tue Dec 29 10:42:22 2026" (UTC) → ISO. */
+function parseChronyTime(text: string): string | null {
+  const m = text.match(/([A-Z][a-z]{2})\s+(\d{1,2})\s+(\d{2}):(\d{2}):(\d{2})\s+(\d{4})/);
+  const month = m ? MONTHS.indexOf(m[1]) : -1;
+  // Rok 1970 vypisuje chrony, dokud se poprvé nesynchronizuje.
+  if (!m || month < 0 || Number(m[6]) < 2000) return null;
+  return new Date(Date.UTC(+m[6], month, +m[2], +m[3], +m[4], +m[5])).toISOString();
+}
+
+/** Zpracuje HTML z chrony2.php (výpisy `chronyc sources` a `chronyc tracking`). */
+export function parseChrony(html: string): ChronyReading | null {
+  const rows = [...html.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/gi)].map((row) =>
+    [...row[1].matchAll(/<td[^>]*>([\s\S]*?)<\/td>/gi)].map((cell) => decodeEntities(stripTags(cell[1]))),
+  );
+  const tracking = new Map(rows.filter((c) => c.length === 2).map((c) => [c[0], c[1]] as const));
+  const num = (key: string) => {
+    const m = tracking.get(key)?.match(/^[+-]?\d+(?:\.\d+)?(?:e[+-]?\d+)?/i);
+    return m ? Number(m[0]) : null;
+  };
+  const system = num('System time');
+  const stratum = num('Stratum');
+  if (system === null || stratum === null) return null;
+  const offsetSec = /\bslow\b/.test(tracking.get('System time')!) ? -system : system;
+
+  const sources: ChronySource[] = [];
+  for (const c of rows) {
+    const state = c[0]?.match(/^[\^=#]([*+\-x~?])$/)?.[1] as ChronySourceState | undefined;
+    if (c.length !== 8 || !state) continue;
+    // chrony2.php dělí poslední sloupec podle mezer, proto ho nejdřív složit.
+    const sample = `${c[6]} ${c[7]}`.match(/([+-]?\d+)(ns|us|ms|s)\s*\[.*?\]\s*\+\/-\s*(\d+)(ns|us|ms|s)/);
+    const age = c[5].match(/^(\d+)([mhdy]?)$/);
+    sources.push({
+      name: chronyName(c[1]),
+      state,
+      stratum: Number(c[2]),
+      reach: parseInt(c[4], 8) || 0,
+      lastRxSec: age ? Number(age[1]) * AGE_UNITS[age[2]] : null,
+      // Zdroj, který nikdy neodpověděl, má ve výpisu „+0ns[ +0ns] +/- 0ns".
+      offsetSec: sample && age ? Number(sample[1]) * TIME_UNITS[sample[2]] : null,
+      marginSec: sample && age ? Number(sample[3]) * TIME_UNITS[sample[4]] : null,
+    });
+  }
+
+  const synced = !/not synchronised/i.test(tracking.get('Leap status') ?? '');
+  const delay = num('Root delay');
+  const dispersion = num('Root dispersion');
+  const frequency = num('Frequency');
+  return {
+    device: 'chrony',
+    selected: synced ? (sources.find((s) => s.state === '*')?.name ?? null) : null,
+    stratum,
+    offsetSec,
+    maxErrorSec: delay === null || dispersion === null ? null : Math.abs(offsetSec) + dispersion + delay / 2,
+    frequencyPpm: frequency === null ? null : /\bslow\b/.test(tracking.get('Frequency')!) ? -frequency : frequency,
+    sources,
+    updatedAt: parseChronyTime(tracking.get('Ref time (UTC)') ?? ''),
+  };
+}
+
+/** Sekundy čitelně: 0.0000046 → „4,6 µs". Bez znaménka. */
+export function formatDuration(sec: number): string {
+  const abs = Math.abs(sec);
+  const [value, unit] =
+    abs >= 1 ? [abs, 's'] : abs >= 1e-3 ? [abs * 1e3, 'ms'] : abs >= 1e-6 ? [abs * 1e6, 'µs'] : [abs * 1e9, 'ns'];
+  const text = value.toLocaleString('cs-CZ', { maximumFractionDigits: value < 10 ? 1 : 0 });
+  return `${text}\u00a0${unit}`;
 }

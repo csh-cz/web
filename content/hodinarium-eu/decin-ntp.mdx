@@ -21,7 +21,7 @@ relatedKarty:
   - inv-P502-podruzne-hodiny-mobatime
 imageCredit: "Archiv Petra Krále (hodinarium.eu)"
 originalUrl: https://hodinarium.eu/decin_NTP.htm
-lastModified: "2026-12-28"
+lastModified: "2026-12-29"
 sourceCharset: windows-1250
 scrapedAt: 2026-04-27T17:36:29.360Z
 ---
@@ -95,7 +95,9 @@ Seznam používaných vstupních NTP serverů kromě pps.hodinarium je zadán ja
 
 Je otázka, jak (ne)přesný NTP server na starším 32 bitové notebooku s Lubuntu vznikl. Z fotografie obrazovky lze usoudit, že čas poskytovaný vybraným serverem je stabilní v rozsahu desítek mikrosekund. Použitý GPS NTP server dle firemních údajů poskytuje NTP čas s přesností 0.5 až 2 ms. Pokud by byla k dispozici pouze WiFi síť internetu, bude přesnost horší. Obecně lze říci, že časová přesnost, kterou můžete na straně klienta získat, závisí nejen na přesnosti dostupného zdroje referenčního času, ale také na řadě předpokladů na straně klienta. Na operačním systému (Windows, Linux, ...) a jeho konkrétní verzi, typ CPU (dobrá podpora TSC, nebo ne), čipová sada na základní desce a kvalita oscilátoru na základní desce, která určuje obecnou stabilitu systémového času. Kromě toho existují hardwarová omezení zavedená konceptem sběrnic systému, např. PCI nebo USB, latence přerušení atd. S problematikou se můžete více seznámit na stránkách firmy [MEINBERG](https://kb.meinbergglobal.com/kb/time_sync/start) konkrétně na stránce [o přesnosti synchronizace](https://kb.meinbergglobal.com/kb/time_sync/time_synchronization_accuracy_with_ntp).
 
-Nejnovějším NTP serverem Hodinária je Chrony server běžící na monitorovacím Raspberry za panelem. Za normálního stavu by měl být synchronizován od místního GPS-NTP serveru s názvem Hodinarium. 
+Nejnovějším NTP serverem Hodinária je Chrony server běžící na monitorovacím Raspberry za panelem. Za normálního stavu by měl být synchronizován od místního GPS-NTP serveru s názvem Hodinarium. Co právě dělá, ukazuje následující živý přehled.
+
+::chrony-monitor
 
 Odkazy
 

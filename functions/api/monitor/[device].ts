@@ -3,27 +3,32 @@
  *
  * Poslední stav přístroje v Hodináriu jako JSON. Přístroje posílají data na
  * www.orloj.eu, jehož stránky nemají CORS hlavičky (až na PRS10_text.php),
- * takže je prohlížeč sám číst nemůže. Tahle funkce je jen čte a převádí.
+ * takže je prohlížeč sám číst nemůže. Server Chrony se čte tunelem přímo
+ * z Raspberry v Hodináriu. Tahle funkce je jen čte a převádí.
  *
  * Povolené jsou pouze přístroje ze seznamu DEVICES, adresa zdroje nikdy
  * nepochází z požadavku.
  *
  * Response:
- *   200 Prs10Reading | NtpReading (viz utils/live-monitors.ts)
+ *   200 Prs10Reading | NtpReading | ChronyReading (viz utils/live-monitors.ts)
  *   404 { error }  neznámý přístroj
  *   502 { error }  zdroj neodpovídá nebo vrátil nečitelná data
  */
 import {
+  parseChrony,
   parseNtp,
   parsePrs10,
+  type ChronyReading,
   type NtpReading,
   type Prs10Reading,
 } from '../../../apps/hodinarium-eu/src/utils/live-monitors';
 
 const SOURCE = 'https://www.orloj.eu';
+/** Raspberry v Hodináriu za tunelem; běží jen v provozní době. */
+const CHRONY = 'https://proxy.hodinarium2.eu';
 
-async function read(path: string): Promise<string> {
-  const res = await fetch(`${SOURCE}/${path}`, {
+async function read(path: string, source = SOURCE): Promise<string> {
+  const res = await fetch(`${source}/${path}`, {
     // Ochrana hostingu (WEDOS) vrací na požadavky bez User-Agent 401.
     headers: { 'User-Agent': 'hodinarium-monitor/1.0' },
     signal: AbortSignal.timeout(8000),
@@ -34,7 +39,7 @@ async function read(path: string): Promise<string> {
 
 const ntp = (mac: string) => async () => parseNtp(await read(`arduino2_polarizace.php?MAC=${mac}`));
 
-const DEVICES = new Map<string, () => Promise<Prs10Reading | NtpReading | null>>([
+const DEVICES = new Map<string, () => Promise<Prs10Reading | NtpReading | ChronyReading | null>>([
   [
     'prs10',
     async () => {
@@ -45,6 +50,7 @@ const DEVICES = new Map<string, () => Promise<Prs10Reading | NtpReading | null>>
   ],
   ['ntp-impulzer', ntp('50029179444B')],
   ['ntp-kappa', ntp('NTPi-C234')],
+  ['chrony', async () => parseChrony(await read('chrony2.php', CHRONY))],
 ]);
 
 function json(body: unknown, status: number, cache: string): Response {

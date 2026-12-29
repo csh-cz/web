@@ -56,6 +56,33 @@ test('NTP monitor: stará data a výpadek zdroje se přiznají', async ({ page }
   await expect(status).toHaveText('Data teď nejsou dostupná');
 });
 
+test('Chrony: živý stav, při výpadku uložená ukázka s datem', async ({ page }) => {
+  const reading = {
+    device: 'chrony',
+    selected: 'Hodinarium',
+    stratum: 2,
+    offsetSec: 0.0000046,
+    maxErrorSec: 0.00039,
+    frequencyPpm: -0.267,
+    updatedAt: new Date().toISOString(),
+    sources: [
+      { name: 'Hodinarium', state: '*', stratum: 1, reach: 255, lastRxSec: 30, offsetSec: -0.000241, marginSec: 0.000295 },
+    ],
+  };
+  await page.route('**/api/monitor/chrony', (r) => r.fulfill({ json: reading }));
+  await page.goto('/konstrukce/decin-ntp');
+  const field = (f: string) => page.locator(`[data-chrony-monitor] [data-f="${f}"]`);
+  await expect(field('status')).toHaveText('V provozu, synchronizován');
+  await expect(field('offset')).toHaveText(/4,6\sµs napřed/);
+  await expect(field('note')).toBeHidden();
+  await page.unroute('**/api/monitor/chrony');
+  await page.route('**/api/monitor/chrony', (r) => r.fulfill({ status: 502, json: { error: 'x' } }));
+  await page.reload();
+  await expect(field('status')).toHaveText('Server teď neodpovídá');
+  await expect(field('note')).toContainText('ukázka uložená');
+  await expect(field('selected')).toContainText('Hodinarium');
+});
+
 test('PRS10: hlášení, meze a stáří dat; bez iframe na PRS2.php', async ({ page }) => {
   const values = Array(53).fill('1');
   values[0] = 'PRS10_3.24_SN_27194';

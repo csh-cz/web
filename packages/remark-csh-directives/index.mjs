@@ -9,6 +9,7 @@
  *
  *   ::prs10-live                      → <PRS10Live />
  *   ::ntp-monitor{device="ntp-kappa"}  → <NtpMonitor device="ntp-kappa" />
+ *   ::chrony-monitor                  → <ChronyMonitor /> (jen .mdx)
  *   ::cas-slovem                      → <CasSlovem />
  *   ::cas-segmentovky                 → <CasSegmentovky />
  *   ::slunecni-klementinum            → <SlunecniHodinyKlementinum />
@@ -174,6 +175,7 @@ const DIRECTIVES = {
   'slunecni-klementinum': { component: 'SlunecniHodinyKlementinum' },
   'tabor-orloj':       { component: 'TaborOrloj' },
   'zidovske-hodiny':   { component: 'ZidovskeHodiny' },
+  'chrony-monitor':    { component: 'ChronyMonitor' },
   'graf-kyvadla':      { component: 'GrafKyvadla' },
   'animace-ntp':       { component: 'AnimaceNtp' },
   'krok-ato':          { component: 'KrokAto' },
