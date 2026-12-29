@@ -20,6 +20,12 @@
 const API = '/api/monitor/prs10';
 const FALLBACK = 'https://www.orloj.eu/PRS10_text.php';
 
+interface Props {
+  /** Rozbalit tabulky hodnot hned po načtení. */
+  open?: boolean;
+}
+const { open = true } = Astro.props;
+
 interface FieldDef {
   code: string;
   idx: number;
@@ -99,7 +105,7 @@ const PPS: FieldDef[] = [
       <div><dt>Poslední data</dt><dd data-prs10-updated>—</dd></div>
     </dl>
     <ul class="prs10-flags" data-prs10-flags hidden></ul>
-    <details class="prs10-live-details" open>
+    <details class="prs10-live-details" open={open}>
       <summary>Detail (Kód · Stav · Popis)</summary>
 
       <section class="prs10-section">
@@ -209,11 +215,14 @@ const PPS: FieldDef[] = [
   }
 
   .prs10-live-details summary {
+    display: list-item;
+    list-style: disclosure-closed inside;
     font-size: 0.9rem;
     color: var(--color-text-muted);
     cursor: pointer;
     padding: 0.25rem 0 0.5rem;
   }
+  .prs10-live-details[open] > summary { list-style-type: disclosure-open; }
   .prs10-live-details summary:hover { color: var(--color-brass-bright); }
 
   .prs10-section {

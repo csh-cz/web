@@ -1,0 +1,139 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '@csh/ui/components/Breadcrumbs.astro';
+import ChronyMonitor from '../components/ChronyMonitor.astro';
+import NtpMonitor from '../components/NtpMonitor.astro';
+import PRS10Live from '../components/PRS10Live.astro';
+
+/**
+ * /zive — všechny živé monitory přístrojů v Hodináriu na jednom místě.
+ *
+ * Přehled nahoře přebírá stav z jednotlivých monitorů (skript dole), aby
+ * návštěvník hned viděl, který přístroj právě posílá data.
+ */
+const pristroje = [
+  { id: 'chrony', nazev: 'Server přesného času' },
+  { id: 'impulzer', nazev: 'Řízení podružných hodin' },
+  { id: 'rubidium', nazev: 'Rubidiový oscilátor' },
+  { id: 'kappa', nazev: 'Lodní hodiny Kappa' },
+];
+---
+<Base
+  title="Hodinárium živě"
+  description="Živé údaje z přístrojů v Hodináriu Děčín: server přesného času, řízení podružných hodin, rubidiový oscilátor a lodní hodiny Kappa."
+>
+  <Breadcrumbs trail={[
+    { href: '/', label: 'Hodinárium' },
+    { href: '/vice', label: 'Více' },
+    { label: 'Hodinárium živě' },
+  ]} />
+  <article class="zive">
+    <header class="zive-header">
+      <p class="eyebrow mb-4">Přímo z expozice</p>
+      <h1>Hodinárium živě</h1>
+      <p class="lede">
+        Některé přístroje v Hodináriu posílají své údaje na internet. Tady vidíte,
+        co právě dělají. Část z nich běží jen v provozní době expozice, přibližně
+        od 9 do 17 hodin; mimo ni uvidíte poslední známý stav nebo uloženou ukázku.
+      </p>
+      <ul class="zive-prehled">
+        {pristroje.map((p) => (
+          <li>
+            <a href={`#${p.id}`}>{p.nazev}</a>
+            <span data-prehled={p.id}>Načítám…</span>
+          </li>
+        ))}
+      </ul>
+    </header>
+
+    <section id="chrony">
+      <h2>Server přesného času</h2>
+      <p>
+        Malý počítač Raspberry Pi za panelem neustále porovnává své hodiny s několika
+        zdroji času a drží se toho nejlepšího. Za normálního stavu je to místní přijímač
+        GPS s názvem Hodinarium. Od správného času se pak liší jen o zlomek tisíciny sekundy.
+      </p>
+      <ChronyMonitor />
+      <p><a href="/konstrukce/decin-ntp">Více o NTP serverech v Hodináriu</a></p>
+    </section>
+
+    <section id="impulzer">
+      <h2>Řízení podružných hodin</h2>
+      <p>
+        Podružné hodiny samy čas neměří, jen se posunou, když dostanou elektrický impulz.
+        Posílá jim ho tato jednotka, která si správný čas zjišťuje z internetu. Linka
+        ukazuje čas, který mají mít připojené hodiny na svém číselníku.
+      </p>
+      <NtpMonitor device="ntp-impulzer" title="NTP impulzer v Hodináriu" />
+      <p><a href="/projekty/arduino">Jak je NTP impulzer postavený</a></p>
+    </section>
+
+    <section id="rubidium">
+      <h2>Rubidiový oscilátor</h2>
+      <p>
+        Srdce atomových hodin: krystalový oscilátor, který se řídí podle atomů rubidia.
+        Monitor vypisuje jeho vnitřní nastavení a naměřená napětí.
+      </p>
+      <PRS10Live open={false} />
+      <p><a href="/projekty/prs10">Jak rubidiový oscilátor PRS10 funguje</a></p>
+    </section>
+
+    <section id="kappa">
+      <h2>Lodní hodiny Kappa</h2>
+      <p>
+        Hodiny z lodního rozvodu času řídí jednotka vlastní výroby. Na rozdíl od běžných
+        podružných hodin je umí posouvat vpřed i vzad.
+      </p>
+      <NtpMonitor device="ntp-kappa" title="NTP jednotka hodin Kappa" />
+      <p><a href="/projekty/kappa">Více o hodinách Kappa</a></p>
+    </section>
+  </article>
+</Base>
+
+<style>
+  .zive { max-width: 760px; margin: 0 auto; }
+  .zive-header h1 {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    font-size: clamp(2.25rem, 5vw, 3.5rem);
+    line-height: 1.1;
+    margin: 0 0 1.25rem;
+    color: var(--color-brass-bright);
+  }
+  .lede { font-size: 1.15rem; line-height: 1.6; margin: 0; }
+  .zive-prehled {
+    list-style: none;
+    margin: 2rem 0 0;
+    padding: 0;
+    border-top: 1px solid color-mix(in srgb, var(--color-brass) 25%, transparent);
+  }
+  .zive-prehled li {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.15rem 1rem;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid color-mix(in srgb, var(--color-brass) 25%, transparent);
+  }
+  .zive-prehled span { font-size: 0.9rem; color: var(--color-text-muted); }
+  .zive-prehled span[data-state='ok'] { color: color-mix(in srgb, var(--color-verdigris, #6aa78a) 70%, var(--color-text)); }
+  .zive-prehled span[data-state='stale'],
+  .zive-prehled span[data-state='error'] { color: var(--color-copper); }
+  section { margin-top: 3.5rem; scroll-margin-top: 6rem; }
+  section h2 { font-family: var(--font-serif); font-size: 1.75rem; margin: 0 0 0.75rem; }
+  section p { line-height: 1.65; }
+</style>
+
+<script>
+  // Přehled nahoře opisuje stav, který si každý monitor zjistí sám.
+  document.querySelectorAll<HTMLElement>('[data-prehled]').forEach((out) => {
+    const status = document.querySelector<HTMLElement>(`#${out.dataset.prehled} [role="status"]`);
+    if (!status) return;
+    const copy = () => {
+      out.textContent = status.textContent;
+      out.dataset.state = status.dataset.state;
+    };
+    copy();
+    new MutationObserver(copy).observe(status, { attributes: true, childList: true, characterData: true, subtree: true });
+  });
+</script>

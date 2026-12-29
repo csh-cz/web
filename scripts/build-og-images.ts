@@ -548,6 +548,7 @@ async function main() {
     { slug: 'pro-navstevniky', title: 'Pro návštěvníky', description: 'Otevírací doba, doprava, vstupné Hodinária Děčín', siteLabel: 'Hodinárium' },
     { slug: 'o-hodinariu', title: 'O Hodináriu', description: 'Koncepce a historie webové expozice', siteLabel: 'Hodinárium' },
     { slug: 'vice', title: 'Více', description: 'Rozcestník sekundárních sekcí Hodinária', siteLabel: 'Hodinárium' },
+    { slug: 'zive', title: 'Hodinárium živě', description: 'Co právě dělají přístroje v expozici', siteLabel: 'Hodinárium' },
     { slug: 'podpora', title: 'Podpora', description: 'Jak podpořit činnost spolku', siteLabel: 'Hodinárium' },
     { slug: 'clanky', title: 'Všechny články', description: 'Plný archiv článků o hodinařině', siteLabel: 'Hodinárium' },
     { slug: 'licence', title: 'Licence obsahu', description: 'CC BY 4.0 — můžeš sdílet, upravovat, použít komerčně', siteLabel: 'Hodinárium' },

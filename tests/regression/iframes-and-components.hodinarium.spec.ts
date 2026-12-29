@@ -159,3 +159,21 @@ test('vodni_B_Gitton: žádný HOME/Mapa/Kontakt sidebar', async ({ page }) => {
   await page.goto('/sbirka/vodni-b-gitton');
   await expect(page.locator('main a[href="/clanky/index"]')).toHaveCount(0);
 });
+
+test('Hodinárium živě: přehled nahoře přebírá stav všech monitorů', async ({ page }) => {
+  const now = new Date().toISOString();
+  await page.route('**/api/monitor/ntp-impulzer', (r) => r.fulfill({ json: { ...NTP, updatedAt: now } }));
+  await page.route('**/api/monitor/ntp-kappa', (r) =>
+    r.fulfill({ json: { ...NTP, state: null, stateText: null, updatedAt: '2026-05-26T07:51:01.000Z' } }),
+  );
+  await page.route('**/api/monitor/chrony', (r) => r.fulfill({ status: 502, json: { error: 'x' } }));
+  await page.route('**/api/monitor/prs10', (r) =>
+    r.fulfill({ json: { device: 'prs10', values: ['PRS10_3.24_SN_1'], flags: [], marks: {}, updatedAt: now } }),
+  );
+  await page.goto('/zive');
+  const stav = (id: string) => page.locator(`[data-prehled="${id}"]`);
+  await expect(stav('impulzer')).toHaveText('V provozu');
+  await expect(stav('kappa')).toContainText('odpojená');
+  await expect(stav('chrony')).toHaveText('Server teď neodpovídá');
+  await expect(stav('rubidium')).toHaveText('V provozu');
+});

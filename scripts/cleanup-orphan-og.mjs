@@ -92,7 +92,7 @@ const TOP_LEVEL_ROUTES = [
   'home', 'clanky',
   'sbirka', 'konstrukce', 'projekty', 'virtualni-muzeum', 'muzea', 'zajimavosti',
   'hodinari', 'kronika', 'tagy', 'mapa', 'mapa-horologie', 'expozice', 'kroky',
-  'casova-osa', 'pro-navstevniky', 'vice', 'podpora', 'licence', 'en',
+  'casova-osa', 'pro-navstevniky', 'vice', 'zive', 'podpora', 'licence', 'en',
   'soupis-veznich-hodin', 'slovnik', 'o-hodinariu',
   // Sub-route static pages:
   'katalog',

@@ -123,7 +123,7 @@ const TOP_LEVEL_ROUTES = [
   'sbirka', 'konstrukce', 'projekty', 'virtualni-muzeum', 'muzea', 'zajimavosti',
   // Strukturní:
   'hodinari', 'kronika', 'tagy', 'mapa', 'mapa-horologie', 'expozice', 'kroky',
-  'casova-osa', 'pro-navstevniky', 'vice', 'podpora', 'licence', 'en',
+  'casova-osa', 'pro-navstevniky', 'vice', 'zive', 'podpora', 'licence', 'en',
   'soupis-veznich-hodin', 'slovnik', 'o-hodinariu',
   // Sub-route static pages (Base.astro ogSlugFromPath bere poslední segment
   // u kolekcí s per-page OG, takže `/sbirka/katalog` mapuje na slug `katalog`):
