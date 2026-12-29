@@ -29,7 +29,7 @@ pribuzne:
 Chronometr je **vrcholná konstrukce mechanického hodinářství**. Vznikl v 18. století jako odpověď na problém **určování zeměpisné délky na moři** (longitude problem) — pro navigaci bylo potřeba znát přesný čas přístavu (referenčního) a porovnat s místním pravým slunečním časem; jedna minuta odchylky = 28 km na rovníku.
 
 Klíčové milníky:
-- **John Harrison** (1693–1776, Anglie) — první lodní chronometry, kompenzační pruty, **Harrison H4** (1761) — přesnost ±5 sekund za 81 dní plavby. Cena: 20 000 liber.
+- **John Harrison** (1693–1776, Anglie) — první lodní chronometry, kompenzační pruty, **Harrison H4** (1761) — při zkoušce na plavbě na Jamajku odchylka asi 5 sekund za 81 dní (po započtení denního chodu). Odměnu až 20 000 liber dostával po částech do roku 1773.
 - **Pierre Le Roy** (1717–1785, Francie) — vynálezce **volného (svobodného) kroku** (= chronometrový krok). Sušický 1900: „Vynálezcem kroku volného čili svobodného je Francouz Pierre le Roy.“
 - **Thomas Earnshaw** (1749–1829, Anglie) — pružinový **detent** (`spring detent`) — modernější varianta než Le Royův pivot detent.
 

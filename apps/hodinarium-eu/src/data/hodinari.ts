@@ -1509,7 +1509,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Anglie',
     zeme: 'GB',
     shrnuti:
-      'Anglický hodinář, autor čtyř lodních chronometrů (H1–H4). **H4 z roku 1761** s upraveným vřetenovým krokem byl natolik přesný, že na plavbě na Jamajku diferoval za 161 dnů pouze 5 vteřin (Sladkovský 1947). Za vyřešení **problému určování zeměpisné délky na moři** dostal odměnu 20 000 liber šterlinků, kterou britský parlament vypsal v roce 1714.',
+      'Anglický hodinář, autor čtyř lodních chronometrů (H1–H4). **H4 z roku 1761** s upraveným vřetenovým krokem se při zkušební plavbě na Jamajku (1761–1762) po započtení denního chodu odchýlil za 81 dní jen asi o 5 sekund. Za vyřešení **problému určování zeměpisné délky na moři** vypsal britský parlament v roce 1714 odměnu až 20 000 liber šterlinků. Harrison ji dostával po částech a po dlouhých sporech, naposledy v roce 1773.',
     relatedSlugs: ['elektrina-ve-sluzbach-casu'],
     era: 'baroko',
   },
