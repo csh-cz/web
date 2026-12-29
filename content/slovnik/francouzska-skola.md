@@ -48,7 +48,7 @@ Besançon = **francouzský protějšek Glashütte / La Chaux-de-Fonds**:
 
 - **Pierre Le Roy** (1717–1785) — chronometrový krok 1748,
  konkurenční s Harrisonem; **státní cena 1765** za chronometr
-- **Abraham-Louis Bréguet** (1747–1825) — **vrcholný hodinář**
+- **Abraham-Louis Bréguet** (1747–1823) — **vrcholný hodinář**
  všech dob: tourbillon (1801), parachute pro setrvačku, Bréguetův
  vlásek, automatická hodinka, Marie-Antoinette komplikace…
  Pozn.: Bréguet narozen v Neuchâtelu (Švýcarsko), ale **dílna

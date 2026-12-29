@@ -63,7 +63,7 @@ hugenotská perzekuce ve Francii.
 
 **Vrcholní hodináři:**
 
-- **Abraham-Louis Bréguet** (1747–1825, narozen v Neuchâtelu, dílna
+- **Abraham-Louis Bréguet** (1747–1823, narozen v Neuchâtelu, dílna
  Paříž — viz [francouzská škola](/slovnik/francouzska-skola))
 - **Adolphe Nicole** (1862, švýcarský původ, dílna Londýn — viz
  [chronograf](/slovnik/chronograf))

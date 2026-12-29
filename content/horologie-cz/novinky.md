@@ -56,8 +56,8 @@ Stará stránka je zde.
 - 20\. 4. 2020 [Nocturnal](https://hodinarium-eu.pages.dev/konstrukce/nocturnal)
 - 19\. 4. 2020 [Kalendářní komplikace u hodinek Orient a Raketa](https://hodinarium-eu.pages.dev/projekty/orient)
 - 16\. 4. 2020 [Astronomické a pásmové hodiny Staiger](https://hodinarium-eu.pages.dev/projekty/staiger)
-- 26\. 3. 2020 [Podružné hodiny s vteřinovkou](https://hodinarium-eu.pages.dev/sbirka/karta/inv-A201-podruzne-hodiny-s-vterinovkou)
-- 14\. 3. 2020 Rozšířené stránky o květinových hodinách [Nové Město nad Metují](https://hodinarium-eu.pages.dev/virtualni-muzeum/kvetinovehodiny-nove-mesto-nad-metuji) a [zaniklé hodiny Chomuto](https://hodinarium-eu.pages.dev/virtualni-muzeum/kvetinovehodiny-chomutov)v (Dle Libora Hovorky)
+- 26\. 3. 2020 [Podružné hodiny s vteřinovkou](https://hodinarium-eu.pages.dev/sbirka/karta/inv-A201-kontrolni-hodiny-s-vterinovkou)
+- 14\. 3. 2020 Rozšířené stránky o květinových hodinách [Nové Město nad Metují](https://hodinarium-eu.pages.dev/virtualni-muzeum/kvetinovehodiny-nove-mesto-nad-metuji) a [zaniklé hodiny Chomutov](https://hodinarium-eu.pages.dev/virtualni-muzeum/kvetinovehodiny-chomutov) (Dle Libora Hovorky)
 
 - 21.12. 2019 [Stolní podružné hodiny od firmy Jednotný čas.](https://hodinarium-eu.pages.dev/konstrukce/podruzne-hodiny)
 - 1\. 4. 2019 [Nový věžní stroj v přírůstcích Hodinária](https://hodinarium-eu.pages.dev/kronika/akvizice-2015-2025#2019)

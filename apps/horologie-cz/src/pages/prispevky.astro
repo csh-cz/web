@@ -138,7 +138,7 @@ const formatLabels = {
             <header class="schuze-block-head">
               <a href={`/schuze#${s.slug}`} class="schuze-link">
                 <span class="schuze-datum">{s.datumText}</span>
-                <span class="schuze-fmt fmt-{s.format}">{formatLabels[s.format]}</span>
+                <span class={`schuze-fmt fmt-${s.format}`}>{formatLabels[s.format]}</span>
               </a>
               <p class="schuze-misto">{s.misto}</p>
             </header>

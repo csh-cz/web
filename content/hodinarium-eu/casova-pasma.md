@@ -20,7 +20,7 @@ Mezi kuriózní hodiny můžeme zařadit i hodiny ukazující více časů. Na �
 
 Možnost zobrazovat čas alespoň ve dvou pásmech dnes patří k dobrému tónu u lepších náramkových hodinek. [![hodinky s mnoha časy](/img/ujete/pasmovky_hodinky_i.jpg)](/img/ujete/pasmovky_hodinky.jpg)I pomocí mobilu lze zjistit čas v různých částech světa. Pásmové hodiny jsou i v našem virtuálním muzeu na stránce [**papíráků**](/virtualni-muzeum/papir) (hodiny Praha - Denver).
 
-Na obrázku vlevo jsou luxusní hodinky - mechanické automaty zn. LOUIS VALON. Ukazují 6 časových zón a to Londýn, Johannesburg, Sao Paolo, Bangkok, New York a Sydney. V Londýně, New Yorku a Bangkoku ukazují i postavení Slunce a Měsíce. *([klikněte](/img/ujete/pasmovky_hodinky.jpg) pro zvětšení.)*
+Na obrázku vlevo jsou luxusní hodinky - mechanické automaty zn. LOUIS VALON. Ukazují 6 časových zón a to Londýn, Johannesburg, São Paulo, Bangkok, New York a Sydney. V Londýně, New Yorku a Bangkoku ukazují i postavení Slunce a Měsíce. *([klikněte](/img/ujete/pasmovky_hodinky.jpg) pro zvětšení.)*
 
 V poslední době se v Karlových Varech objevují hodiny nastavené na moskevský čas. Nic proti moskevskému času. Bylo by však vhodnější nastavovat moskevský čas pouze na pásmových hodinách. Proto příliš nevítáme zavádění moskevského času na mnoha místech Karlových Varů.
 
@@ -28,23 +28,19 @@ V poslední době se v Karlových Varech objevují hodiny nastavené na moskevsk
 
 Do kategorie opravdových pásmovek patří hodiny **Digi-tech - Hodiny se světovým časem.** Stiskem tlačítka na mapě světa zjistíte čas ve více než 30 světových městech. Hodiny mimo jiné měří vnitřní teplotu, mají 2 budíky, časovač a kalendář. Moc pěkná hračka.
 
-Časové pásmo je teoreticky ohraničeno poledníky po 15 stupních. Prakticky časová pásma obvykle respektují hranice státu či přírodní útvary. Velkými státy naopak prochází několik pásem. Všechna časová pásma vidíte na obrázku. Kliknutém na obrázek získáte větší zobrazení. Pak uvidíte, že čas se neposouvá vždy o celé hodiny. Ve hře jsou i půlhodiny (například Indie nebo ostrov Norfolk), dokonce ve výjimečných případech i čtvrthodiny. Také stojí za povšimnutí, že značná část světa nezavádí letní čas. Na dolním obrázku šikmo šrafované území.
+Časové pásmo je teoreticky ohraničeno poledníky po 15 stupních. Prakticky časová pásma obvykle respektují hranice státu či přírodní útvary. Velkými státy naopak prochází několik pásem. Všechna časová pásma vidíte na obrázku. Kliknutím na obrázek získáte větší zobrazení. Pak uvidíte, že čas se neposouvá vždy o celé hodiny. Ve hře jsou i půlhodiny (například Indie, do roku 2015 i ostrov Norfolk), dokonce ve výjimečných případech i čtvrthodiny. Také stojí za povšimnutí, že značná část světa nezavádí letní čas. Na dolním obrázku šikmo šrafované území.
 
 [![mapa pásem](/img/worldzones.gif)](/img/worldzones.gif)V dolní části vidíte tabulku časových posunů proti času GMT (Greenwichský čas). Pásma jsou značena tzv. **vojenským značením**. U nás se častěji používá označení vyplývající ze zeměpisné polohy s případným doplněním letního času či "času denního světla". Příklady:
-
-))
 
 - CET, GMT +1, Central European Time, Středoevropský čas
 - CEST, GMT +2, Central European Summer Time, Středoevropský letní čas
 - CEDT, GMT +2, Central European Daylight Time, Středoevropský letní čas
 - UTC, GMT, Coordinated Universal Time, Mezinárodní čas = Greenwichský čas
 - ....
-- NFT, GMT + **11:30**, Norfolk Time, Čas ostrova Norfolk
+- NFT, GMT + **11** (do října 2015 GMT + 11:30), Norfolk Time, Čas ostrova Norfolk
 - ......
 
 Více o značení najdete např. zde. Doporučuji vaší pozornosti zejména pásmo GMT - 10, které je označováno **W** neboli **Whiskey Time Zone.** Tady je možné tušit souvislost s hodinami, kterým na tomto serveru říkáme [lahváče](/virtualni-muzeum/lahvace) ;-). Jako mají Britové čaje o páté, mají Američané Whisky Time Zone. ;-)
-
-)
 
 *(Trochu kacířská myšlenka. Nešlo by to bez pásmového času??? I tento systém existuje. [**Jeden svět - jeden čas** aneb **zavináčový internetový čas.**](/zajimavosti/decimalky#internetový-zavináčový-čas-aneb-jeden-svět---jeden-čas))*
 
@@ -54,7 +50,7 @@ Více o značení najdete např. zde. Doporučuji vaší pozornosti zejména pá
 
 Mapa světa v projekci ze severního pólu se otáčí jedenkrát za 24 hodin společně s nakreslenými hodinovými ručičkami. Po obvodu je pevný 24 hodinový číselník. Hodinových ručiček je celkem libovolně. Zde je konkrétně vyneseno 81 důležitých světových měst. Prakticky stačí jedna ručička pro jedno časové pásmo. Hodiny tak simultánně ukazují čas pro celý svět. Najděte město a snadno určíte místní čas.
 
-![sklenění pásmovky](/img/ujete/pasmovky_guartz.jpg)Na kanadském serveru [**worldclock2001**](http://web.archive.org/web/20100514052728/http://www.thisisit.ca:80/worldclock2001/)si je můžete prohlédnout i v animaci. Technicky se jedná o synchronní hodiny na 120V. Byly vyrobeny v limitované sérii 100 kusů.
+![skleněné pásmovky](/img/ujete/pasmovky_guartz.jpg)Na kanadském serveru [**worldclock2001**](http://web.archive.org/web/20100514052728/http://www.thisisit.ca:80/worldclock2001/)si je můžete prohlédnout i v animaci. Technicky se jedná o synchronní hodiny na 120V. Byly vyrobeny v limitované sérii 100 kusů.
 
 I naše virtuální muzeum se může pochlubit pásmovkami. Zakoupeny na Aukru jako nefunkční, jen k dekoraci. A to za pouhou jednu korunu. Po výměně baterie fungují bez problémů.
 
@@ -62,7 +58,7 @@ Klasický bateriový Quartz stroj je doplněn převodem na střední 24 hodinov�
 
 ## Pásmové časy na letištích
 
-Kde jinde naž na letištích je třeba získat informaci o čase v různých částech města. Často tak vznikají zajímavá seskupení hodin. Několik ukázek:
+Kde jinde než na letištích je třeba získat informaci o čase v různých částech světa. Často tak vznikají zajímavá seskupení hodin. Několik ukázek:
 
 [![pásmové hodiny zobrazující více časových pásem — typicky na letištích nebo v hotelových lobby (foto č. 1 z 4)](/img/pasmovky/letiste4.jpg)](/img/pasmovky/letiste4.jpg)
 

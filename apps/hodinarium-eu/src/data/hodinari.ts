@@ -1492,11 +1492,11 @@ export const hodinari: Hodinar[] = [
     jmeno: 'Thomas Tompion',
     aliasy: ['Thomas Tompion', 'Tompion'],
     typ: 'osoba',
-    obdobi: '1637–1713',
+    obdobi: '1639–1713',
     mesto: 'Londýn',
     zeme: 'GB',
     shrnuti:
-      'Anglický hodinář (1637–1713 Londýn), nazývaný „otec anglického hodinářství“. Sladkovský 1947 mu připisuje **cylindrický krok** (~1695). Učitel a partner [George Grahama](/hodinari/george-graham). V londýnské hodinářské tradici mezi nejvýznamnější autory přesných chronometrů a kvalitních zegárků.',
+      'Anglický hodinář (1639–1713 Londýn), nazývaný „otec anglického hodinářství“. Sladkovský 1947 mu připisuje **cylindrický krok** (~1695). Učitel a partner [George Grahama](/hodinari/george-graham). V londýnské hodinářské tradici mezi nejvýznamnější autory přesných chronometrů a kvalitních zegárků.',
     relatedSlugs: [],
     era: 'baroko',
   },
