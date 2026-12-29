@@ -6,7 +6,7 @@ kategorie: bici
 varianty:
   - term: zvonicí stroj
     status: preferred
-    note: 'Primární cs odborný termín — analogie k [bicímu stroji](/slovnik/bici-stroj). Doložen Skálou 2013 v kontextu vypouštění Pražského orloje („kolíčkem na hlavním kole zvonicího stroje“).'
+    note: 'Primární český odborný termín — analogie k [bicímu stroji](/slovnik/bici-stroj). Doložen Skálou 2013 v kontextu vypouštění Pražského orloje („kolíčkem na hlavním kole zvonicího stroje“).'
     doloženo: 'Skála 2013'
   - term: soukolí zvonicí
     status: admitted

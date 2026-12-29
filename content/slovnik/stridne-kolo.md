@@ -6,7 +6,7 @@ kategorie: mechanika
 varianty:
   - term: střídné kolo
     status: preferred
-    note: 'Primární cs odborný termín — Špatný 1882 systematicky („Wechselrad → střídné kolo“) + Sladkovský 1947 + Martínek-Řehoř 1964 (obr. 67–68).'
+    note: 'Primární český odborný termín — Špatný 1882 systematicky („Wechselrad → střídné kolo“) + Sladkovský 1947 + Martínek-Řehoř 1964 (obr. 67–68).'
     doloženo: 'Špatný 1882; Sladkovský 1947; Martínek–Řehoř 1964'
   - term: kolo střídné
     status: preferred

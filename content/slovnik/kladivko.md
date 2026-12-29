@@ -5,14 +5,14 @@ kategorie: bici
 varianty:
   - term: kladívko
     status: preferred
-    note: 'Moderní cs odborný úzus (Sladkovský 1947, Bureš 1965, MR 1964) — deminutiv k „kladivo“ pro úderník bicího stroje.'
+    note: 'Moderní český odborný úzus (Sladkovský 1947, Bureš 1965, MR 1964) — deminutiv k „kladivo“ pro úderník bicího stroje.'
   - term: kladivo
     status: archaic
     note: 'Staročes. orlojový termín (Táborský 1570) pro vnější úderník na zvon ve věži — funkčně totéž co moderní „kladívko“, liší se měřítkem (Táborský: velký kostelní zvon).'
     doloženo: 'Táborský 1570; Špatný 1882 (Hammer → kladivo)'
   - term: bicí kladívko
     status: preferred
-    note: 'Plný cs termín — explicitní označení úderné funkce.'
+    note: 'Plný český termín — explicitní označení úderné funkce.'
 prekladyDe:
   - term: Hammer
     genus: m

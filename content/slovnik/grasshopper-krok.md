@@ -30,7 +30,7 @@ varianty:
     note: "Cs forma s ponechaným EN/DE názvem (zoonym Grasshopper = kobylka)."
   - term: Harrisonův krok
     status: admitted
-    note: "Eponymická cs forma."
+    note: "Eponymická česká forma."
   - term: kobylkový krok
     status: admitted
     note: "Cs doslovný překlad. Méně frekventované."

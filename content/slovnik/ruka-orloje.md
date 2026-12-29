@@ -6,7 +6,7 @@ kategorie: mechanika
 varianty:
   - term: ručka
     status: preferred
-    note: "Moderní cs odborný úzus (Sladkovský 1947, Boukal 1958, Skála 2005)."
+    note: "Moderní český odborný úzus (Sladkovský 1947, Boukal 1958, Skála 2005)."
   - term: ručička
     status: admitted
     doloženo: "Božek 1894/1897, Nekut 1898, Rosický 1917 (deminutivum, 19. stol.)"
@@ -54,7 +54,7 @@ prekladyFr:
   - term: trotteuse
     genus: f
     zdroj: 'FR specifický — vteřinová ručka'
-definice: 'Kovový ukazatel na číselníku hodin, který otáčením kolem středové osy indikuje aktuální čas. Standardní moderní cs termín je **ručka** (Sladkovský 1947; Boukal 1958; Skála 2005), staročeské varianty *rafije* / *rafika* dnes přežívají pouze v astronomickém kontextu velkých orlojů. Středověký pražský orloj používá v originálním zápisu Táborského 1570 termín **ruka** (bez deminutivu) — odkazuje na typický gotický motiv ruky s napřaženým ukazovákem na konci osy.'
+definice: 'Kovový ukazatel na číselníku hodin, který otáčením kolem středové osy indikuje aktuální čas. Standardní moderní český termín je **ručka** (Sladkovský 1947; Boukal 1958; Skála 2005), staročeské varianty *rafije* / *rafika* dnes přežívají pouze v astronomickém kontextu velkých orlojů. Středověký pražský orloj používá v originálním zápisu Táborského 1570 termín **ruka** (bez deminutivu) — odkazuje na typický gotický motiv ruky s napřaženým ukazovákem na konci osy.'
 pribuzne:
   - pravidlo-orloje
   - sphera
@@ -70,7 +70,7 @@ references:
     note: 'Učebnice odborné nauky hodinářské (Sladkovský, 1947). Termín **ručka** standardní napříč hodinářskou praxí 20. stol.'
   - key: boukal-1958
     bibKey: boukalOpravyHodinekUrceno1958
-    note: 'Učebnice oprav hodinek (Boukal, 1958). Sekce „Ústrojí ručkové“ + „Centrální ručka“. Standardní cs učebnice 50. let.'
+    note: 'Učebnice oprav hodinek (Boukal, 1958). Sekce „Ústrojí ručkové“ + „Centrální ručka“. Standardní česká učebnice 50. let.'
   - key: skala-2005
     bibKey: skalaCifernikyVeznichHodin2005
     note: 'Ciferníky věžních hodin na památkově chráněné architektuře (Skála, 2005). Klíčový zdroj pro typologii ruček věžních hodin — délka, tvar, barokní vs. modernizovaný poměr (hodinová ručka má být kratší, blíže k ploše ciferníku).'

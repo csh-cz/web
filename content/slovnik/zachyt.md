@@ -17,7 +17,7 @@ varianty:
     doloženo: 'Špatný 1882 (heslo Ruhe + Ruhepunkt)'
   - term: lock
     status: admitted
-    note: 'Anglicismus z odborné literatury (Headrick, Roberts); v cs textu jen jako EN ekvivalent.'
+    note: 'Anglicismus z odborné literatury (Headrick, Roberts); v českém textu jen jako EN ekvivalent.'
 prekladyDe:
   - term: Ruhe
     genus: f

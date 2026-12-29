@@ -29,18 +29,18 @@ prekladyFr:
 varianty:
   - term: Grahamův krok
     status: preferred
-    note: 'Moderní cs (Bureš 1965, Martínek 1964, Sušický 1900 — „krok Grahamův“).'
+    note: 'Moderní český termín (Bureš 1965, Martínek 1964, Sušický 1900 — „krok Grahamův“).'
   - term: krok Grahamův
     status: admitted
     note: "Inverze slovního pořadí (Sušický 1900, Království hodin)."
     doloženo: "Sušický 1900; Království hodin"
   - term: klidový kotvový krok
     status: admitted
-    note: 'Obecný cs popisný termín; Bureš 1965 zařazuje Grahamův do skupiny „kroky klidové“.'
+    note: 'Obecný český popisný termín; Bureš 1965 zařazuje Grahamův do skupiny „kroky klidové“.'
     doloženo: 'Bureš 1965, s. 99 (kap. „Kroky klidové“)'
   - term: deadbeat krok
     status: admitted
-    note: "Anglicismus, v moderní cs textech přípustný."
+    note: "Anglicismus, v moderních českých textech přípustný."
 pribuzne:
   - krok
   - kotva

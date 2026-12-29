@@ -32,13 +32,13 @@ varianty:
     note: "Cs eponym — krátká forma."
   - term: Earnshawův chronometrický krok
     status: preferred
-    note: "Plný cs název typu."
+    note: "Plný český název typu."
   - term: krok chronometrický Earnshawův
     status: admitted
     note: "Inverze (Království hodin)."
   - term: volný zarážkový krok
     status: admitted
-    note: "Generický cs termín pro celou skupinu (Earnshaw, Berthoud)."
+    note: "Generický český termín pro celou skupinu (Earnshaw, Berthoud)."
     doloženo: "Království hodin: „skupina volných zarážkových kroků"
 pribuzne:
   - krok

@@ -5,7 +5,7 @@ kategorie: profese
 varianty:
   - term: pozlacení
     status: preferred
-    note: 'Moderní cs odborný termín pro nanesení tenké vrstvy zlata na povrch jiného kovu (mosaz, měď, stříbro) — pro estetické nebo ochranné účely. Špatný 1882: „Vergolden zlatili, pozlatití; Vergoldung f. pozlacení, zlacení; galvanische Vergoldung galvanické pozlacení.“'
+    note: 'Moderní český odborný termín pro nanesení tenké vrstvy zlata na povrch jiného kovu (mosaz, měď, stříbro) — pro estetické nebo ochranné účely. Špatný 1882: „Vergolden zlatili, pozlatití; Vergoldung f. pozlacení, zlacení; galvanische Vergoldung galvanické pozlacení.“'
     doloženo: 'Špatný 1882; Skála (restaurátorské zprávy 2018, 2019, 2021)'
   - term: zlacení
     status: admitted

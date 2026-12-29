@@ -29,7 +29,7 @@ pribuzne:
 references:
   - bibKey: 'knesplJanProkesHodinar2018'
     type: clanek
-    note: "Vývoj cs elektrochronie 1950+ (Pragotron, Elektročas)."
+    note: "Vývoj české elektrochronie 1950+ (Pragotron, Elektročas)."
   - bibKey: buresHodinoveStrojeIII1974
     title: "Bureš J., *Hodinové stroje III*. SPN, Praha 1974."
     pages: 's. 65, 77'

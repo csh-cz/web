@@ -6,7 +6,7 @@ kategorie: mechanika
 varianty:
   - term: vteřinové kolo
     status: preferred
-    note: 'Primární cs odborný termín — Sladkovský 1947 i Martínek–Řehoř 1964. Otáčí se 1× za minutu (60 s).'
+    note: 'Primární český odborný termín — Sladkovský 1947 i Martínek–Řehoř 1964. Otáčí se 1× za minutu (60 s).'
     doloženo: 'Sladkovský 1947; Martínek–Řehoř 1964, obr. 46'
   - term: kolo vteřinové
     status: preferred

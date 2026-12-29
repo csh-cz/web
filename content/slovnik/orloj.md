@@ -38,7 +38,7 @@ Etymologie z latinského *horologium* (= „hodinář / ukazatel hodin“), kter
 
 ## Rozdíl orloj × běžné hodiny
 
-Slovo *orloj* se v moderním cs úzu používá výhradně pro **astronomické hodinové stroje s nadstandardním zobrazením** — tj. takové, které kromě času ukazují i polohu nebeských těles na [sphere](/slovnik/sphera), znamení [zodiaku](/slovnik/zodiak), kalendářní informace, nebo mají [pohyblivé figurky / aparát](/slovnik/tatrmani-aparat).
+Slovo *orloj* se v moderním českém úzu používá výhradně pro **astronomické hodinové stroje s nadstandardním zobrazením** — tj. takové, které kromě času ukazují i polohu nebeských těles na [sphere](/slovnik/sphera), znamení [zodiaku](/slovnik/zodiak), kalendářní informace, nebo mají [pohyblivé figurky / aparát](/slovnik/tatrmani-aparat).
 
 Pouhé věžní hodiny s číselníkem (i monumentální) **nejsou orlojem** — jsou prostě věžními hodinami (něm. *Turmuhr*, fr. *horloge de tour*, en. *tower clock*). Pražský orloj má **astronomický a kalendářní číselník** + sphery + zodiak + apoštoly = orloj. Sobotecké radniční hodiny mají jen číselník = ne orloj.
 

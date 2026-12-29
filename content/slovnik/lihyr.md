@@ -21,7 +21,7 @@ pribuzne:
 
 ## Výklad
 
-Lihýř (cs synonymum pro foliot) je **nejstarší hodinářský oscilátor** — používal se ve věžních strojích od 13. století do Huygensova zavedení kyvadla v roce 1657. Lihýř je v podstatě **vodorovná páka** s nastavitelnými závažíčky, která se kýve kolem svislé osy přes vřetenový krok.
+Lihýř (české synonymum pro foliot) je **nejstarší hodinářský oscilátor** — používal se ve věžních strojích od 13. století do Huygensova zavedení kyvadla v roce 1657. Lihýř je v podstatě **vodorovná páka** s nastavitelnými závažíčky, která se kýve kolem svislé osy přes vřetenový krok.
 
 Sušický 1900 popisuje konstrukci přesně:
 > „...vahadlo, ale upevněno na něm vahadlo vodorovné, nazvané **lihýř**. Na jeho obou koncích byly vypilovány **vruby** a sice několik za sebou. Do nich byla zavěšována závaží k vůli jeho zatížení. Chod stroje řídil se dle toho, jak daleko byla závaží od středu vřetena vzdálena.“
@@ -36,7 +36,7 @@ Slabiny:
 Po Huygensovi (1657) byl postupně **vytlačen kyvadlem**, které využívá gravitaci jako restorativní sílu a má konstantní dobu kyvu nezávislou na hnací síle. Sušický 1900: „**Teprve vynalezením** [kyvadla]...“ (kontext naznačuje přechod).
 
 V češtině:
-- **lihýř** — preferovaný cs termín (zachovaný v restaurátorské literatuře a CSH/Hodinárium kontextu)
+- **lihýř** — preferovaný český termín (zachovaný v restaurátorské literatuře a CSH/Hodinárium kontextu)
 - **vahadlo** — synonymum (Sušický 1900); synonymné také u Šumavského 1851 (kde polysémní pro Unruhe + Foliot)
 - **foliot** — akceptovaný anglo-francouzský převzatý termín
 - **„lihýř, velkých rozměrů a několik set liber“** (Sladkovský 1947) — popisuje kuriozity historických věžních lihýřů s extrémním zatížením

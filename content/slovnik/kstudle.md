@@ -14,10 +14,10 @@ varianty:
     note: 'Deminutiv (Táborský: „přinítována kštudlička“).'
   - term: lůžko (ložisko)
     status: preferred
-    note: 'Moderní cs strojírenský ekvivalent — viz [hřídel](/slovnik/hridel).'
+    note: 'Moderní český strojírenský ekvivalent — viz [hřídel](/slovnik/hridel).'
   - term: pánev čepu
     status: admitted
-    note: 'Specifický cs termín pro lůžko čepu hodinového hřídele (Bureš, MR).'
+    note: 'Specifický český termín pro lůžko čepu hodinového hřídele (Bureš, MR).'
 prekladyDe:
   - term: Studel
     genus: m

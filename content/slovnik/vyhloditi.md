@@ -18,13 +18,13 @@ varianty:
     note: 'Synonymum — opotřebovaný chůzí (rotace) hřídele.'
   - term: opotřebený
     status: preferred
-    note: 'Moderní cs ekvivalent — viz Bureš/MR pro opotřebení čepu a lůžka.'
+    note: 'Moderní český ekvivalent — viz Bureš/MR pro opotřebení čepu a lůžka.'
   - term: vybroušený
     status: preferred
-    note: 'Konkrétní moderní cs označení pro mechanické opotřebení.'
+    note: 'Konkrétní moderní české označení pro mechanické opotřebení.'
   - term: vyběhlý
     status: admitted
-    note: 'Žargonový moderní cs — typicky o čepu („čep vyběhl z lůžka“).'
+    note: 'Žargonový moderní český výraz — typicky o čepu („čep vyběhl z lůžka“).'
 prekladyDe:
   - term: abgenutzt
     zdroj: 'DE — opotřebený'

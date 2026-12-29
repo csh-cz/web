@@ -5,7 +5,7 @@ kategorie: mechanika
 varianty:
   - term: osvětlení číselníku
     status: preferred
-    note: 'Souhrnný cs odborný termín pro **technologii noční čitelnosti** věžních a veřejných hodin. Zahrnuje **vnější osvětlení** (reflektory) a **vnitřní osvětlení** (průsvitné číselníky se světelným zdrojem zezadu).'
+    note: 'Souhrnný český odborný termín pro **technologii noční čitelnosti** věžních a veřejných hodin. Zahrnuje **vnější osvětlení** (reflektory) a **vnitřní osvětlení** (průsvitné číselníky se světelným zdrojem zezadu).'
     doloženo: 'Knespl 2018 (Prokeš); článek *Svítící hodiny*'
   - term: podsvícení číselníku
     status: preferred
@@ -39,7 +39,7 @@ prekladyFr:
   - term: cadran translucide
     genus: m
     zdroj: 'FR — průsvitný číselník.'
-definice: 'Technologie noční čitelnosti věžních a veřejných hodin. **Vnější osvětlení** — reflektory osvětlující neprůhledný číselník zvenčí (klasické). **Vnitřní osvětlení (podsvícení)** — průsvitný číselník (opálové, matové nebo leptané sklo), za nímž je umístěn světelný zdroj (plyn, žárovka, LED). Motivováno **noční čitelností** veřejných hodin od 2. poloviny 19. století (Big Ben 1859, Sobotka 1860 Prokeš jako první v Rakousku, Pražský orloj 1865/66 Hainz). **Krečmerův plynový automat** (1883, Staroměstská vodárna) — vrchol cs hodinářské automatizace 19. století: efemeridní ovládání plynového osvětlení podle skutečného východu/západu slunce, 10 230 operací ročně.'
+definice: 'Technologie noční čitelnosti věžních a veřejných hodin. **Vnější osvětlení** — reflektory osvětlující neprůhledný číselník zvenčí (klasické). **Vnitřní osvětlení (podsvícení)** — průsvitný číselník (opálové, matové nebo leptané sklo), za nímž je umístěn světelný zdroj (plyn, žárovka, LED). Motivováno **noční čitelností** veřejných hodin od 2. poloviny 19. století (Big Ben 1859, Sobotka 1860 Prokeš jako první v Rakousku, Pražský orloj 1865/66 Hainz). **Krečmerův plynový automat** (1883, Staroměstská vodárna) — vrchol české hodinářské automatizace 19. století: efemeridní ovládání plynového osvětlení podle skutečného východu/západu slunce, 10 230 operací ročně.'
 pribuzne:
   - ciselnik
   - barokni-ciselnik
@@ -47,7 +47,7 @@ references:
   - bibKey: knesplJanProkesHodinar2018
     title: 'Knespl D., *Jan Prokeš, hodinář ze Sobotky. 200 let od narození*. Zpravodaj Společnosti přátel starožitných hodin. 2018.'
     citace: '„Na soboteckou radniční věž umístil roku 1860, údajně jako první v Rakousku, hodiny s průsvitným podsvíceným číselníkem, aby vážení měšťané viděli, v kolik jdou z hospody domů.“'
-    note: 'Klíčové cs doložení Prokešovy priority — průsvitný podsvícený číselník 1860, 5 let před Hainzem na Pražském orloji.'
+    note: 'Klíčové české doložení Prokešovy priority — průsvitný podsvícený číselník 1860, 5 let před Hainzem na Pražském orloji.'
     key: knespl-2018-prokes
   - bibKey: erbenPrazskyOrloj
     title: 'Erben K. J. (et al.), *Zpráva o starobylém orloji pražském*.'
@@ -121,7 +121,7 @@ Hainz tedy průsvitné podsvícení **navrhoval od roku 1856** a realizoval **v 
 
 Když Hainzovy průsvitné ciferníky vyžadovaly noční zapínání/zhasínání plynu, mladý hodinář **Václav Krečmer** (1844–1918) zkonstruoval jednoduchý plynový automat. Sám Krečmer ve své přednášce 1883 toto rané dílo označoval za **„pouhý experiment“** ve srovnání se svým pozdějším vodárenským efemeridním automatem. Není to tedy příspěvek ke konstrukci ciferníku samotnému, ale ke **konstrukci jeho ovládání**.
 
-### Krečmerův efemeridní plynový automat 1883 — vrchol cs hodinářské automatizace 19. století
+### Krečmerův efemeridní plynový automat 1883 — vrchol české hodinářské automatizace 19. století
 
 Instalovaný k vlastnímu Krečmerovu stroji ve **Staroměstské vodárenské věži** (1879/1880, viz [karta soupisu](/soupis-veznich-hodin/1883-praha-staromestska-vodarna-krecmer-plynovy-automat)):
 

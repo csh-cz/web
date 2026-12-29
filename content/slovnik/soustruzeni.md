@@ -5,11 +5,11 @@ kategorie: profese
 varianty:
   - term: soustružení
     status: preferred
-    note: 'Moderní cs odborný termín pro **třískové obrábění rotačních součástí** na soustruhu — díl rotuje, nůž (želízko) odebírá materiál. Špatný 1882 systematicky pokrývá DE rodinu Dreh-: Drehbank (soustruh), Drehen (točení), Drechselabfälle (soustružky).'
+    note: 'Moderní český odborný termín pro **třískové obrábění rotačních součástí** na soustruhu — díl rotuje, nůž (želízko) odebírá materiál. Špatný 1882 systematicky pokrývá DE rodinu Dreh-: Drehbank (soustruh), Drehen (točení), Drechselabfälle (soustružky).'
     doloženo: 'Špatný 1882; Hajn 1953; Boukal 1958; Vajsar 2005 (Prim)'
   - term: točení
     status: archaic
-    note: 'Špatný 1882: „Drehen točití; das Drehen točení“. Synonymum k soustružení v 19. století — etymologie z DE „drehen“ (= točit). V moderní cs hodinářské literatuře nahrazeno přesnějším „soustružení“.'
+    note: 'Špatný 1882: „Drehen točití; das Drehen točení“. Synonymum k soustružení v 19. století — etymologie z DE „drehen“ (= točit). V moderní české hodinářské literatuře nahrazeno přesnějším „soustružení“.'
   - term: soustružky
     status: admitted
     note: 'Špatný 1882: „Drehspäne soustružky, okružky, ostružky, odstružky, struhovačky“ — drobné kovové třísky (špony) odebrané při soustružení.'

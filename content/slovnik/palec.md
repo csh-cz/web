@@ -6,7 +6,7 @@ kategorie: mechanika
 varianty:
   - term: palec
     status: preferred
-    note: 'Obecný cs odborný termín.'
+    note: 'Obecný český odborný termín.'
     doloženo: 'Skála 2013 („palec přetočí patnáctizubovou rohatku“); Sladkovský 1947'
   - term: spouštěcí palec
     status: preferred

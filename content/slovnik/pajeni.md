@@ -5,7 +5,7 @@ kategorie: profese
 varianty:
   - term: pájení
     status: preferred
-    note: 'Moderní cs odborný termín pro spojování kovových dílů pomocí roztaveného přídavného kovu (pájky) s nižší teplotou tání než spojované kovy. Špatný 1882 systematicky pokrývá DE rodinu Löth-: pájení (Löthen), spájení (Verlöthen), tvrdé pájení (Hartlöthen), měkké pájení (Weichlöthen).'
+    note: 'Moderní český odborný termín pro spojování kovových dílů pomocí roztaveného přídavného kovu (pájky) s nižší teplotou tání než spojované kovy. Špatný 1882 systematicky pokrývá DE rodinu Löth-: pájení (Löthen), spájení (Verlöthen), tvrdé pájení (Hartlöthen), měkké pájení (Weichlöthen).'
     doloženo: 'Špatný 1882; Hajn 1953'
   - term: spájení
     status: preferred
@@ -89,7 +89,7 @@ V hodinářství se rozlišují **dva základní typy** podle teploty pajky:
 
 ### Pájka × pajka
 
-Špatný 1882 i moderní cs literatura používá tvar **„pajka“** (substantivum) — nejde o pravopisnou chybu, ale **odbornou variantu** (analogická k „dráha → trať“). Tvar „pájka“ se v moderní hovorové češtině objevuje, ale **odborně se preferuje „pajka“** (Špatný 1882, Hajn 1953).
+Špatný 1882 i moderní česká literatura používá tvar **„pajka“** (substantivum) — nejde o pravopisnou chybu, ale **odbornou variantu** (analogická k „dráha → trať“). Tvar „pájka“ se v moderní hovorové češtině objevuje, ale **odborně se preferuje „pajka“** (Špatný 1882, Hajn 1953).
 
 ### Pomůcky pro pájení (Špatný 1882)
 

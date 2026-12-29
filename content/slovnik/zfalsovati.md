@@ -12,13 +12,13 @@ varianty:
     note: 'Pasivní tvar (Táborský: „byl ten stroj … zfalšován“).'
   - term: zkazit
     status: preferred
-    note: 'Moderní cs ekvivalent.'
+    note: 'Moderní český ekvivalent.'
   - term: poškodit nekompetentní opravou
     status: preferred
-    note: 'Plný moderní cs popisný.'
+    note: 'Plný moderní český popisný termín.'
   - term: zfušovat
     status: admitted
-    note: 'Hovorový moderní cs (zase germanismus z DE *fuschen*).'
+    note: 'Hovorový moderní český výraz (zase germanismus z DE *fuschen*).'
 prekladyDe:
   - term: verpfuschen
     zdroj: 'DE — zfušovat / pokazit'

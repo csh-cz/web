@@ -21,11 +21,11 @@ prekladyFr:
 varianty:
   - term: dvoupákový krok (systém Chevalier de Béthune)
     status: preferred
-    note: "Plný cs (Království hodin)."
+    note: "Plný český název (Království hodin)."
     doloženo: "Království hodin"
   - term: de Béthunův krok
     status: admitted
-    note: "Krátká cs eponymická forma."
+    note: "Krátká česká eponymická forma."
 pribuzne:
   - krok
   - krokove-kolo

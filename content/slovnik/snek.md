@@ -18,7 +18,7 @@ pribuzne:
 
 ## Výklad
 
-Šnek (také **závitek** v starší cs literatuře) je **mechanický kompenzátor síly pohonné pružiny**. Princip:
+Šnek (také **závitek** v starší české literatuře) je **mechanický kompenzátor síly pohonné pružiny**. Princip:
 
 1. Plně natažená pružina má **největší tah** → působí na **nejmenší poloměr** šneku (krátká páka, malá síla na soukolí)
 2. Postupně se rozvíjející pružina má **klesající tah** → působí na **větší poloměr** (delší páka, kompenzace)

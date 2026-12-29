@@ -5,7 +5,7 @@ kategorie: profese
 varianty:
   - term: montáž
     status: preferred
-    note: 'Moderní cs odborný termín pro **zpětné složení** stroje po demontáži a opravě. Standardní závěrečný krok restaurátorského zásahu před zkušebním chodem a finální regulací.'
+    note: 'Moderní český odborný termín pro **zpětné složení** stroje po demontáži a opravě. Standardní závěrečný krok restaurátorského zásahu před zkušebním chodem a finální regulací.'
     doloženo: 'Skála 2019, 2018'
   - term: sestavení
     status: admitted

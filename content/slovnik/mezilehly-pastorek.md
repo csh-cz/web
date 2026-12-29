@@ -6,7 +6,7 @@ kategorie: mechanika
 varianty:
   - term: mezilehlý pastorek
     status: preferred
-    note: 'Primární cs odborný termín odvozený od mezilehlého kola; Bureš 1965 „pastorek mezilehlého kola“ (s. 85 tabulka).'
+    note: 'Primární český odborný termín odvozený od mezilehlého kola; Bureš 1965 „pastorek mezilehlého kola“ (s. 85 tabulka).'
     doloženo: 'Bureš 1965, s. 85'
   - term: pastorek mezilehlého kola
     status: preferred

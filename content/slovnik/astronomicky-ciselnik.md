@@ -5,7 +5,7 @@ kategorie: mechanika
 varianty:
   - term: astronomický číselník
     status: preferred
-    note: 'Souhrnný cs odborný termín — ciferník, který kromě hodinového času zobrazuje astronomické údaje (poloha Slunce/Měsíce v zvířetníku, východ/západ Slunce, fáze Měsíce, druhy historického času, kalendárium). Klíčová cs monografie: **Horský 1988** *Pražský orloj* (primární pramen, na ní stojí pozdější autoři).'
+    note: 'Souhrnný český odborný termín — ciferník, který kromě hodinového času zobrazuje astronomické údaje (poloha Slunce/Měsíce v zvířetníku, východ/západ Slunce, fáze Měsíce, druhy historického času, kalendárium). Klíčová česká monografie: **Horský 1988** *Pražský orloj* (primární pramen, na ní stojí pozdější autoři).'
     doloženo: 'Horský 1988 (klíčový), Pakosta 2007, Hadravová/Hadrava 2009. Šolc 2009 a Křížek 2009 jako sekundární astronomické zjednodušení.'
   - term: orlojní číselník
     status: admitted
@@ -37,7 +37,7 @@ prekladyFr:
   - term: astrolabe planisphérique
     genus: m
     zdroj: 'FR technický (Ungerer 1931 *Les horloges astronomiques et monumentales*).'
-definice: 'Číselník, který kromě hodinového času zobrazuje **astronomické údaje** — polohu Slunce a Měsíce ve znameních zvěrokruhu, jejich východy a západy, délku světlého dne a noci, fáze Měsíce, případně horizont, soumrak a kalendárium. Liší se od běžného číselníku tím, že není primárně časovým ukazatelem, ale **kosmografickou konvencí** (zobrazení pozorovatelné oblohy), nikoli kosmologickým modelem (teorií struktury vesmíru) — geocentrické uspořádání orloje je technické řešení pozičního zobrazení, ne tvrzení o povaze kosmu (viz Olivová 2013). V cs literatuře je klíčovou monografií **Horský 1988** *Pražský orloj* (NTM); francouzskou tradici reprezentuje Ungerer 1931. **Šolc 2009** zjednodušuje Horského podrobnou klasifikaci na 4 typy: (A) **astroláb / planisférium** — stereografická projekce nebeské sféry do roviny (Praha, Stralsund, Bern, St. Omer); (B) **centrální kruhy s rafijemi** bez planisféria (Padova, Heilbronn); (C) **smíšený typ** (Ulm); (D) **anglický typ** s otočnými kruhy a pevným ukazatelem (Exeter, Ottery). Italský úzus má vlastní variantu se 4 otočnými soustřednými kruhy (Brescia, Mantova, Cremona, Benátky, Clusone). **Pražský orloj** (typ A, projekce ze severního pólu) je vzorovým příkladem — astroláb dokumentovaný k roku 1410, kalendářní deska doplněná v 15. století (dnes Mánesova z 1865). Restauratér **Skála 2013** dokumentuje konstrukční odchylky in situ.'
+definice: 'Číselník, který kromě hodinového času zobrazuje **astronomické údaje** — polohu Slunce a Měsíce ve znameních zvěrokruhu, jejich východy a západy, délku světlého dne a noci, fáze Měsíce, případně horizont, soumrak a kalendárium. Liší se od běžného číselníku tím, že není primárně časovým ukazatelem, ale **kosmografickou konvencí** (zobrazení pozorovatelné oblohy), nikoli kosmologickým modelem (teorií struktury vesmíru) — geocentrické uspořádání orloje je technické řešení pozičního zobrazení, ne tvrzení o povaze kosmu (viz Olivová 2013). V české literatuře je klíčovou monografií **Horský 1988** *Pražský orloj* (NTM); francouzskou tradici reprezentuje Ungerer 1931. **Šolc 2009** zjednodušuje Horského podrobnou klasifikaci na 4 typy: (A) **astroláb / planisférium** — stereografická projekce nebeské sféry do roviny (Praha, Stralsund, Bern, St. Omer); (B) **centrální kruhy s rafijemi** bez planisféria (Padova, Heilbronn); (C) **smíšený typ** (Ulm); (D) **anglický typ** s otočnými kruhy a pevným ukazatelem (Exeter, Ottery). Italský úzus má vlastní variantu se 4 otočnými soustřednými kruhy (Brescia, Mantova, Cremona, Benátky, Clusone). **Pražský orloj** (typ A, projekce ze severního pólu) je vzorovým příkladem — astroláb dokumentovaný k roku 1410, kalendářní deska doplněná v 15. století (dnes Mánesova z 1865). Restauratér **Skála 2013** dokumentuje konstrukční odchylky in situ.'
 pribuzne:
   - ciselnik
   - barokni-ciselnik
@@ -84,7 +84,7 @@ references:
     key: pakosta-2007
   - bibKey: skalaNepresnostiKonstrukciPuvodniho2013
     title: 'Skála P., *Nepřesnosti v konstrukci původního astrolábu staroměstského orloje*. 2013.'
-    note: 'Klíčová cs studie o **nepřesnostech** v původní konstrukci pražského astrolábu (před opravami 19. a 20. století). Skála jako restaurátor dokumentuje konkrétní odchylky od ideální stereografické projekce.'
+    note: 'Klíčová česká studie o **nepřesnostech** v původní konstrukci pražského astrolábu (před opravami 19. a 20. století). Skála jako restaurátor dokumentuje konkrétní odchylky od ideální stereografické projekce.'
     key: skala-2013-nepresnosti
   - bibKey: krizekAstronomickeOmylyProvazejici2010
     title: 'Křížek M., Šolc M., *Astronomické omyly provázející pražský orloj*. 2010.'
@@ -101,7 +101,7 @@ references:
     key: olivova-2013
   - bibKey: drabekOlomouckyOrloj1957
     title: 'Drábek J., *Olomoucký orloj*. Olomouc 1957.'
-    note: 'Klasická monografie o **Olomouckém orloji** — paralelní typologii cs astronomického číselníku (Fabricius 1572–1575, přestavby do socialistického realismu 1955).'
+    note: 'Klasická monografie o **Olomouckém orloji** — paralelní typologii českého astronomického číselníku (Fabricius 1572–1575, přestavby do socialistického realismu 1955).'
     key: drabek-1957
   - bibKey: ungererHorlogesAstronomiquesMonumentales1931
     title: 'Ungerer A., *Les horloges astronomiques et monumentales*. Strasbourg 1931.'
@@ -119,14 +119,14 @@ references:
 
 ### Epistemologická poznámka — kosmografie, ne kosmologie
 
-V cs literatuře se astronomický číselník (zejména Pražský orloj) občas popisuje jako **„zobrazení geocentrického modelu vesmíru“**. To je **přesné jen jako popis konvence**, nikoli povahy věci:
+V české literatuře se astronomický číselník (zejména Pražský orloj) občas popisuje jako **„zobrazení geocentrického modelu vesmíru“**. To je **přesné jen jako popis konvence**, nikoli povahy věci:
 
 - **Kosmologie** = teorie struktury a vzniku vesmíru (geocentrický vs heliocentrický model, ptolemajovský vs koperníkovský)
 - **Kosmografie** = popis a zobrazení pozorovatelné oblohy (mapa, atlas, astrolábová projekce)
 
 Středověký orloj **NEvyhlašuje kosmologickou tezi** — geocentrické uspořádání ručiček je technické řešení **pozičního zobrazení** (z hlediska pozorovatele na Zemi se ostatní tělesa skutečně pohybují kolem něj). Pražský orloj zůstal funkční i po koperníkovské revoluci (1543) — protože jeho předmětem **není pravda o povaze kosmu, ale praktická demonstrace zdánlivého pohybu**. Olivová 2013 to formuluje výslovně: orloj je „**veliké středověké planetárium**“, jehož cílem je demonstrovat pohyb, ne přesně měřit.
 
-Tento rozdíl je v cs literatuře občas rozmlžen (Pakosta 2007: „znázorňuje geocentrický model vesmíru“; podobně Křížek 2009). **Korektnější je popisovat orloj jako kosmografickou konvenci**, ne kosmologický model.
+Tento rozdíl je v české literatuře občas rozmlžen (Pakosta 2007: „znázorňuje geocentrický model vesmíru“; podobně Křížek 2009). **Korektnější je popisovat orloj jako kosmografickou konvenci**, ne kosmologický model.
 
 ### Cs literatura — primární a sekundární prameny
 
@@ -234,7 +234,7 @@ Pozn.: Pakostova formulace „znázorňuje geocentrický model vesmíru“ je **
 
 ### „Astronomické omyly“ — k literatuře kriticky
 
-Recentní cs literatura dokumentuje **konstrukční odchylky** Pražského orloje. Tři klíčové práce mají velmi odlišnou metodologickou váhu:
+Recentní česká literatura dokumentuje **konstrukční odchylky** Pražského orloje. Tři klíčové práce mají velmi odlišnou metodologickou váhu:
 
 - **Skála 2013** *Nepřesnosti v konstrukci původního astrolábu staroměstského orloje* — **primární restaurátorský pohled in situ**. Autor jako restaurátor pracoval přímo na stroji, dokumentuje měřitelné řemeslné odchylky od ideální stereografické projekce. Toto je nejvíc důvěryhodný pramen.
 - **Křížek/Šolc 2010** *Astronomické omyly provázející pražský orloj* — sekundární analýza z pozice **moderní astronomické přesnosti**. Frázování „omyly“ je tendenční a chyba metodologická: středověký řemeslník neměl k dispozici nástroje na měření, které by autoři očekávali. Některá tvrzení přebírají z Horského 1988 nekriticky.
@@ -262,7 +262,7 @@ Pražský orloj kombinuje:
 
 ## Olomoucký orloj
 
-**Olomoucký orloj** představuje paralelní cs typologii. Klasická monografie **Drábka** (*Olomoucký orloj*, 1957) dokumentuje vývoj od **Fabricia 1572–1575** přes barokní přestavby až po socialisticko-realistickou rekonstrukci **Karla Svolinského 1955**. Vlastní cyklus studií Knespla na hodinarium.eu rozebírá jednotlivé technické aspekty:
+**Olomoucký orloj** představuje paralelní českou typologii. Klasická monografie **Drábka** (*Olomoucký orloj*, 1957) dokumentuje vývoj od **Fabricia 1572–1575** přes barokní přestavby až po socialisticko-realistickou rekonstrukci **Karla Svolinského 1955**. Vlastní cyklus studií Knespla na hodinarium.eu rozebírá jednotlivé technické aspekty:
 
 - *Chyba planetního číselníku olomouckého orloje*
 - *Anaforické hodiny* (související konstrukce)

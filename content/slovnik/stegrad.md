@@ -12,7 +12,7 @@ varianty:
     note: 'Variantní pravopis (Táborský používá obě formy).'
   - term: krokové kolo
     status: preferred
-    note: 'Moderní cs primární termín — viz [krokové kolo](/slovnik/krokove-kolo).'
+    note: 'Moderní český primární termín — viz [krokové kolo](/slovnik/krokove-kolo).'
 prekladyDe:
   - term: Steigrad
     genus: n
@@ -42,7 +42,7 @@ references:
     note: 'Tištěná edice s úvodem (J. Teige, Praha 1901). Editor Teige v pozn. [4] explicitně uvádí: „Z něm. Steigrad“.'
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Heslo Steigrad → kolo stupní; v 19. století „kolo stupní“ / „stupník“ (Sladkovský 1947), v moderní cs „krokové kolo“ (Bureš 1965).'
+    note: 'Heslo Steigrad → kolo stupní; v 19. století „kolo stupní“ / „stupník“ (Sladkovský 1947), v moderní češtině „krokové kolo“ (Bureš 1965).'
     key: spatny-1882
 ---
 

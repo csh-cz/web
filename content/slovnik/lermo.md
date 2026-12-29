@@ -23,7 +23,7 @@ references:
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Heslo Auslösung — DE odpovídající Táborského „lermu“ jako spouštěcí ústrojí bicího stroje (poplašný signál). V moderní cs „spouštěcí západka / spouštěcí páka“.'
+    note: 'Heslo Auslösung — DE odpovídající Táborského „lermu“ jako spouštěcí ústrojí bicího stroje (poplašný signál). V moderní češtině „spouštěcí západka / spouštěcí páka“.'
     key: spatny-1882
 ---
 

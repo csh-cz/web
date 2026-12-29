@@ -6,7 +6,7 @@ kategorie: mechanika
 varianty:
   - term: zub
     status: preferred
-    note: 'Moderní cs odborný termín pro výstupek na obvodu kola.'
+    note: 'Moderní český odborný termín pro výstupek na obvodu kola.'
     doloženo: 'Špatný 1882 (Zahn = zub); Sušický 1900; Sladkovský 1947; Bureš 1965; Skála 2013'
   - term: vrub
     status: archaic
@@ -35,7 +35,7 @@ prekladyFr:
     zdroj: 'Berner, *Dictionnaire professionnel illustré de l''horlogerie*'
   - term: coche
     genus: f
-definice: 'Výstupek na obvodu ozubeného kola nebo [pastorku](/slovnik/pastorek), který zabírá do mezery (= vrub v původním smyslu) protilehlého kola a tím přenáší rotační pohyb. **Moderní cs odborný termín je „zub“**; staročeské „vrub“ / „vroubek“ jsou doloženy Táborským 1570.'
+definice: 'Výstupek na obvodu ozubeného kola nebo [pastorku](/slovnik/pastorek), který zabírá do mezery (= vrub v původním smyslu) protilehlého kola a tím přenáší rotační pohyb. **Moderní český odborný termín je „zub“**; staročeské „vrub“ / „vroubek“ jsou doloženy Táborským 1570.'
 pribuzne:
   - pastorek
   - krokove-kolo

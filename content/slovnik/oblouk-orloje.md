@@ -13,7 +13,7 @@ varianty:
     doloženo: 'Táborský 1570'
   - term: třmen
     status: preferred
-    note: 'Moderní cs strojírenský ekvivalent — třmen / obloukový spojovací prvek.'
+    note: 'Moderní český strojírenský ekvivalent — třmen / obloukový spojovací prvek.'
   - term: oblouk konstrukce
     status: admitted
 prekladyDe:
@@ -55,7 +55,7 @@ references:
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Hesla Bügel, Bogen — DE odpovídající Táborského „oblouk“ jako konstrukční prvek; v moderní cs nahrazeno „třmen“ / „svornice“.'
+    note: 'Hesla Bügel, Bogen — DE odpovídající Táborského „oblouk“ jako konstrukční prvek; v moderní češtině nahrazeno „třmen“ / „svornice“.'
     key: spatny-1882
 ---
 

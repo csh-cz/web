@@ -31,7 +31,7 @@ Také **NEROZLIŠ kyvadlo od setrvačky** — obojí pod heslem „kyvadlo“
 
 ### Tabulka klíčových archaismů (\~30 z 36)
 
-| Šumavský 1851 (cs archaismus) | Moderní cs ekvivalent | de |
+| Šumavský 1851 (český archaismus) | Moderní český ekvivalent | de |
 | --- | --- | --- |
 | **časoměr** | chronometr | Chronometer / Zeitmaß |
 | **časoměřičství** | chronometrie / hodinářství | Zeitmesserei |
@@ -76,7 +76,7 @@ Také **NEROZLIŠ kyvadlo od setrvačky** — obojí pod heslem „kyvadlo“
 
 Šumavského český purismus pro chronometr **i hudební metronom** —
 oba pod jedním slovem, sjednocujícím „přesný měřič času“. Etymologie:
-**čas + měr** (= měřítko). Moderní cs „chronometr“ je fonetický kalk
+**čas + měr** (= měřítko). Moderní české „chronometr“ je fonetický kalk
 z řec. χρονόμετρον. Šumavského „časoměr“ se neujalo, ale derivované
 „časoměřičství“ zachováno (souběžné se „chronometrie“).
 
@@ -85,20 +85,20 @@ z řec. χρονόμετρον. Šumavského „časoměr“ se neujalo, ale der
 Doslovně **„stroj z kol“** (kalk z německého _Räderwerk_). Šumavský
 1851 razí „kolostroj“ pro celý hodinový stroj. **Špatný 1882**
 přechází na **„soukolí“** (z „spolu“ + „kolí“ = sjednocené kola), což
-moderní cs zachovává. **„Kolostroj“** se neujalo, ale lze ho potkat
+moderní čeština zachovává. **„Kolostroj“** se neujalo, ale lze ho potkat
 v dobových technických textech 1850–1880.
 
 #### **pršící hodiny** = přesýpací
 
 Šumavského krásný archaismus z **„prš“** (drobný déšť, sypání).
-Sand padá jako prachový déšť → „pršící hodiny“. Moderní cs
+Sand padá jako prachový déšť → „pršící hodiny“. Moderní české
 „přesýpací“ nebo „písečné“ — ani jedno nereflektuje původní
 poetiku. Pršící hodiny zůstávají v Šumavském jako **hapax** —
-neobjeví se v Špatném 1882 ani v moderní cs.
+neobjeví se v Špatném 1882 ani v moderní češtině.
 
 ### Stav termínů 175 let po Šumavském
 
-Z 36 Šumavského hesel se v moderní cs **plně udrželo** jen **2**:
+Z 36 Šumavského hesel se v moderní češtině **plně udrželo** jen **2**:
 
 - **rafika** / **rafije** — zachováno jako alternativní synonymum
  „ručičky“ (zejména v poezii a archaicky stylizovaných textech;
@@ -110,11 +110,11 @@ pršící, komítací, závěšadlo, krokvička, kyvák, kolisadlo, větrober,
 kotejsadlo, kuželíček, vláločit, postupováček) **se neujala**.
 Důvody:
 
-1. **Špatný 1882** vyhrál jako autoritativní cs/de hodinářský
+1. **Špatný 1882** vyhrál jako autoritativní česko-německý hodinářský
  slovník, vstoupil do cechovní organizace
 2. **Sušický 1900** kodifikoval v učebnici „krok“, „setrvačka“,
  „soukolí“ — moderní termíny (u „ciferník/číselník“ ještě střídá oba tvary)
-3. **Sladkovský 1947** dále upevnil moderní cs (u „číselníku“
+3. **Sladkovský 1947** dále upevnil moderní češtinu (u „číselníku“
  pivotní obrat — Sladkovský 1933 ho užívá 16×, „ciferník“ 0×)
 
 Šumavského termíny ale zůstávají **cenné pro filologickou**

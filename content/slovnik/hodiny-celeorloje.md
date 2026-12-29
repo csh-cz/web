@@ -23,9 +23,9 @@ references:
 
 ## Výklad
 
-Také označováno jako **česká hodina** (cs) nebo *hora bohemica*, **italská hodina** (it. *ora italica*, *all'italiana*, *dal tramonto*). Používáno v Čechách až do 18. století; v Itálii lokálně do 19. století (Řím-Quirinal do 1846). Staroměstský orloj měl tradičně mapováno na český čas; dnes ho zobrazuje na vnějším otáčejícím se prstenci (čtyřiadvacetník).
+Také označováno jako **česká hodina** nebo *hora bohemica*, **italská hodina** (it. *ora italica*, *all'italiana*, *dal tramonto*). Používáno v Čechách až do 18. století; v Itálii lokálně do 19. století (Řím-Quirinal do 1846). Staroměstský orloj měl tradičně mapováno na český čas; dnes ho zobrazuje na vnějším otáčejícím se prstenci (čtyřiadvacetník).
 
-Toto cs heslo cílí na **český / orlojový** úzus (Táborský 1570 — *počet celého orloje*). Pro **italskou perspektivu** (Arnaldi 2006/2007, Ungerer 1926, varianta *da campanile*, varianta 6hodinová zavedená Klimentem VII., doložená 1537, chronologie zrušení 1749–1846) viz samostatné heslo [italské hodiny](/slovnik/italske-hodiny).
+Toto české heslo cílí na **český / orlojový** úzus (Táborský 1570 — *počet celého orloje*). Pro **italskou perspektivu** (Arnaldi 2006/2007, Ungerer 1926, varianta *da campanile*, varianta 6hodinová zavedená Klimentem VII., doložená 1537, chronologie zrušení 1749–1846) viz samostatné heslo [italské hodiny](/slovnik/italske-hodiny).
 
 ## Příbuzné termíny
 

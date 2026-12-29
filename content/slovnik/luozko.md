@@ -5,14 +5,14 @@ kategorie: mechanika
 varianty:
   - term: lůžko
     status: preferred
-    note: 'Moderní cs strojírenský / hodinářský termín pro ložisko (pro čep hřídele). Specificky orlojový význam — držák kotouče měsíce — je staročes. užití (Táborský 1570).'
+    note: 'Moderní český strojírenský / hodinářský termín pro ložisko (pro čep hřídele). Specificky orlojový význam — držák kotouče měsíce — je staročes. užití (Táborský 1570).'
   - term: luožko
     status: archaic
     note: '16. století pravopis (Táborský 1570: „luožko měsícovo“).'
     doloženo: 'Táborský 1570'
   - term: ložisko
     status: preferred
-    note: 'Moderní cs synonymum k „lůžko“; obvyklé ve strojírenství.'
+    note: 'Moderní české synonymum k „lůžko“; obvyklé ve strojírenství.'
 prekladyDe:
   - term: Lager
     genus: n
@@ -51,7 +51,7 @@ references:
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Heslo Lager — DE odpovídající moderní cs „lůžko“ / „ložisko“. Specifický orlojní význam (lůžko měsíčního kotouče) viz Táborský 1570 a edice Teige 1901.'
+    note: 'Heslo Lager — DE odpovídající modernímu českému „lůžko“ / „ložisko“. Specifický orlojní význam (lůžko měsíčního kotouče) viz Táborský 1570 a edice Teige 1901.'
     key: spatny-1882
 ---
 

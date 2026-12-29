@@ -15,7 +15,7 @@ varianty:
     note: 'Táborského popisná forma pro stejný element.'
   - term: spouštěcí palec
     status: preferred
-    note: 'Moderní cs ekvivalent — viz [palec](/slovnik/palec) (na ručkovém pastorku zvedá spouštěcí páku bicího stroje).'
+    note: 'Moderní český ekvivalent — viz [palec](/slovnik/palec) (na ručkovém pastorku zvedá spouštěcí páku bicího stroje).'
   - term: zdvih
     status: admitted
     note: 'Strojírenský moderní termín.'

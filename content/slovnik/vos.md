@@ -13,7 +13,7 @@ varianty:
     doloženo: 'Táborský 1570'
   - term: osa
     status: preferred
-    note: 'Moderní cs forma od konce 18. století — ztráta protetického *v-*. V hodinářském kontextu typicky [hřídel](/slovnik/hridel).'
+    note: 'Moderní česká forma od konce 18. století — ztráta protetického *v-*. V hodinářském kontextu typicky [hřídel](/slovnik/hridel).'
 redirectTo: hridel
 definice: 'Staročeský pravopis slova *osa* s protetickým *v-* na začátku — charakteristický pravopisný rys češtiny 16. století (paralelně *vobruč → obruč*, *voceloví → oceloví*, *volovo → olovo*). **V moderní češtině se nepoužívá** — viz [hřídel](/slovnik/hridel).'
 pribuzne:

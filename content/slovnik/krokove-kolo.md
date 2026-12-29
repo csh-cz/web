@@ -33,7 +33,7 @@ Konstrukční varianty podle typu kroku:
 
 V starších českých pramenech (Sušický 1900, Sladkovský 1947) se používá **„kolo stupní“** nebo **„stupník“** — od „stupeň“ (zub kola). Sladkovský 1947 je polysémní: „stupník“ označuje jak samotné krokové kolo, tak i celý krok (kotva + kolo). Bureš 1965 zavedl moderní **„krokové kolo“**, dnes standard.
 
-Specifický anglický termín **„escape wheel“** (= „uniká kolo“) je strojový překladač chybně překládá jako „uniká rovinné kolo“ — vyhnout se. Správný cs překlad je vždy **krokové kolo**.
+Specifický anglický termín **„escape wheel“** (= „uniká kolo“) je strojový překladač chybně překládá jako „uniká rovinné kolo“ — vyhnout se. Správný český překlad je vždy **krokové kolo**.
 
 Plochy zubů krokového kola:
 - **Klidová plocha** — drží paletu v klidu mezi impulzy

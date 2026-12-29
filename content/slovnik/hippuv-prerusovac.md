@@ -29,10 +29,10 @@ prekladyFr:
 varianty:
   - term: Hippův přerušovač
     status: preferred
-    note: "Moderní cs termín — popisuje funkci (přerušovač elektrického obvodu)."
+    note: "Moderní český termín — popisuje funkci (přerušovač elektrického obvodu)."
   - term: Hippův toggle
     status: admitted
-    note: "Anglicismus, v moderní cs textech přípustný."
+    note: "Anglicismus, v moderních českých textech přípustný."
   - term: Hippův kontakt
     status: admitted
     note: "Synonymum zaměřené na elektrickou stránku (kontakt v okruhu)."

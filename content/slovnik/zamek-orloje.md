@@ -11,10 +11,10 @@ varianty:
     status: archaic
   - term: zástavka bicího stroje
     status: preferred
-    note: 'Moderní cs odpovídá funkčně Bureš/MR „zapadací páka“ + „závěrkové kolo“ (jejich kombinace).'
+    note: 'Moderní čeština: funkčně odpovídá Bureš/MR „zapadací páka“ + „závěrkové kolo“ (jejich kombinace).'
   - term: závěrkové ústrojí
     status: preferred
-    note: 'Souhrnný cs termín pro uzamykací mechanismus bicího stroje — buď s [kolem závěrkovým](/slovnik/kolo-zaverkove) (typ I), nebo s [početníkem](/slovnik/pocetnik) (typ II).'
+    note: 'Souhrnný český termín pro uzamykací mechanismus bicího stroje — buď s [kolem závěrkovým](/slovnik/kolo-zaverkove) (typ I), nebo s [početníkem](/slovnik/pocetnik) (typ II).'
 prekladyDe:
   - term: Sperrung
     genus: f

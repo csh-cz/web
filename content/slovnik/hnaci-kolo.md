@@ -6,7 +6,7 @@ kategorie: mechanika
 varianty:
   - term: hnací kolo
     status: preferred
-    note: 'Primární cs odborný termín — Martínek–Řehoř 1964 systematicky. U věžních hodin sedí na hřídeli [lanového bubnu](/slovnik/lanovy-buben).'
+    note: 'Primární český odborný termín — Martínek–Řehoř 1964 systematicky. U věžních hodin sedí na hřídeli [lanového bubnu](/slovnik/lanovy-buben).'
     doloženo: 'Martínek–Řehoř 1964; Skála 2018'
   - term: kolo hnací
     status: preferred

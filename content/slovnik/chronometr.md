@@ -44,11 +44,11 @@ Sušický 1900 rozlišuje **dva typy** chronometrového kroku:
 - **„s ramenem klidu na ose“** (pivot detent — Le Roy)
 - **„s pérovým detentem“** (spring detent — Earnshaw, Breguet) — „rameno klidu a péro tvoří jedinou společnou část, protože péro je prodloužením ramene“
 
-V češtině 19. století Šumavský 1851 razil ražený purismus **„časoměr“** (Zeitmesser, Chronometer) — neujalo se, moderní cs převzala fonetický „chronometr“. „Časoměr“ se udržel jen v hudebním kontextu (= taktoměr/metronom).
+V češtině 19. století Šumavský 1851 razil ražený purismus **„časoměr“** (Zeitmesser, Chronometer) — neujalo se, moderní čeština převzala fonetický „chronometr“. „Časoměr“ se udržel jen v hudebním kontextu (= taktoměr/metronom).
 
 ## Příbuzné termíny
 
-[chronometrový krok], [setrvačka], [vlásek] (Breguetův pro chronometrickou přesnost), [časoměr] (cs purismus 1851)
+[chronometrový krok], [setrvačka], [vlásek] (Breguetův pro chronometrickou přesnost), [časoměr] (český purismus 1851)
 
 ## Reference
 

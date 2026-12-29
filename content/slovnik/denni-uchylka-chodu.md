@@ -5,7 +5,7 @@ kategorie: mechanika
 varianty:
   - term: denní úchylka chodu
     status: preferred
-    note: 'Moderní cs odborný termín pro **denní zpoždění nebo předbíhání hodin** v sekundách za den (s/d). Klíčový parametr přesnosti hodinového stroje. Martínek-Řehoř 1964 systematicky používá (tab. 1, s. 19); Hajn 1953 odvozuje matematické vzorce.'
+    note: 'Moderní český odborný termín pro **denní zpoždění nebo předbíhání hodin** v sekundách za den (s/d). Klíčový parametr přesnosti hodinového stroje. Martínek-Řehoř 1964 systematicky používá (tab. 1, s. 19); Hajn 1953 odvozuje matematické vzorce.'
     doloženo: 'MR 1964 s. 19; Hajn 1953 (R = 1,65·ϕ² s/d); Boukal 1958'
   - term: chod hodin
     status: admitted

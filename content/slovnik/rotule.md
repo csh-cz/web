@@ -9,7 +9,7 @@ varianty:
     doloženo: 'Táborský 1570; Balbín (Šlajer) 1681'
   - term: kolečko
     status: preferred
-    note: 'Moderní cs překlad — drobné (zpravidla ozubené) kolo soukolí.'
+    note: 'Moderní český překlad — drobné (zpravidla ozubené) kolo soukolí.'
   - term: rotulus
     status: archaic
     note: 'Mužský latinský tvar užitý Šlajerem („rotulus dentatus“ = ozubené kolečko).'

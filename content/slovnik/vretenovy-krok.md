@@ -24,7 +24,7 @@ prekladyFr:
 varianty:
   - term: vřetenový krok
     status: preferred
-    note: "Moderní cs forma (Království hodin); Bureš 1965 užívá „krok vřeténkový“."
+    note: "Moderní česká forma (Království hodin); Bureš 1965 užívá „krok vřeténkový“."
   - term: krok vřetenový
     status: admitted
     note: "Inverze slovního pořadí — Sušický 1900, Království hodin (jako lemma)."

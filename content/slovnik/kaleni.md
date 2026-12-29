@@ -5,7 +5,7 @@ kategorie: materialy
 varianty:
   - term: kalení
     status: preferred
-    note: 'Moderní cs odborný termín pro tepelnou úpravu oceli — zahřátí na austenitizační teplotu a rychlé ochlazení (voda, olej) pro získání martenzitické struktury (tvrdý, ale křehký materiál).'
+    note: 'Moderní český odborný termín pro tepelnou úpravu oceli — zahřátí na austenitizační teplotu a rychlé ochlazení (voda, olej) pro získání martenzitické struktury (tvrdý, ale křehký materiál).'
     doloženo: 'Špatný 1882 (Härten kaliti); Hajn 1953 Základy jemné mechaniky; Bureš 1965'
   - term: v hertu kalení
     status: archaic

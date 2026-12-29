@@ -2,7 +2,7 @@
 title: rafije
 slug: rafije
 kategorie: mechanika
-definice: Archaický český termín pro **ručku** orloje nebo věžních hodin. Etymologicky *z řec. grafion* (rydlo, písátko, stylus) — středověká řečtina počáteční gammu vypouštěla, takže *grafis → rafis*, latinsky *graphium → raphia*. V moderním cs hodinářském úzu preferujeme **[ručka](/slovnik/ruka-orloje)** — viz autorský přehled níže.
+definice: Archaický český termín pro **ručku** orloje nebo věžních hodin. Etymologicky *z řec. grafion* (rydlo, písátko, stylus) — středověká řečtina počáteční gammu vypouštěla, takže *grafis → rafis*, latinsky *graphium → raphia*. V moderním českém hodinářském úzu preferujeme **[ručka](/slovnik/ruka-orloje)** — viz autorský přehled níže.
 conceptId: HORO-HAND-001
 redirectTo: ruka-orloje
 varianty: []

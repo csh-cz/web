@@ -5,7 +5,7 @@ kategorie: mechanika
 varianty:
   - term: cirkulární chyba
     status: preferred
-    note: 'Moderní cs odborný termín pro **systematickou odchylku doby kyvu kyvadla** od ideální matematické hodnoty způsobenou tím, že kyvadlo kýve po kruhové dráze (na rozdíl od idealizovaného Huygensova cykloidního zavěšení). Martínek-Řehoř 1964 (kap. 1) explicitně používá.'
+    note: 'Moderní český odborný termín pro **systematickou odchylku doby kyvu kyvadla** od ideální matematické hodnoty způsobenou tím, že kyvadlo kýve po kruhové dráze (na rozdíl od idealizovaného Huygensova cykloidního zavěšení). Martínek-Řehoř 1964 (kap. 1) explicitně používá.'
     doloženo: 'Martínek-Řehoř 1964 s. 18, obr. 11, tab. 1'
 prekladyDe:
   - term: Zirkularfehler
@@ -32,7 +32,7 @@ references:
     title: 'Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964, s. 18.'
     pages: "18"
     citace: '„Proměnlivá velikost vratné síly vzniká tím, že kyvadlo je nuceno kývat po kruhové dráze, zatímco zemská přitažlivost působí stále ve svislém směru. V důsledku toho nevzrůstá vratná síla úměrně s výchylkou kyvadla, jak předpokládají rovnice (1) a (2). Obě tyto rovnice platí proto jen přibližně. Ve skutečnosti se doba kyvu prodlužuje (hodiny se zpožďují), a to tím více, čím více se zvětšuje amplituda. Tuto tzv. cirkulární chybu můžeme pro určitou základní amplitudu kyvadla odstranit, a to změnou polohy čočky (pomocí regulační matice). Vlivem nestálosti základní amplitudy dochází však ke kolísání chodu hodin, které je tím větší, čím větší má kyvadlo základní amplitudu."'
-    note: 'Klíčová cs definice cirkulární chyby + důsledky pro regulaci hodin.'
+    note: 'Klíčová česká definice cirkulární chyby + důsledky pro regulaci hodin.'
     key: mr-1964
     zoteroKey: LXZWE6KE
   - bibKey: miroslavhajnZakladyJemneMechaniky1953

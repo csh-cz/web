@@ -12,10 +12,10 @@ varianty:
     note: 'Plný popisný — dřevěný materiál byl ve středověku typický.'
   - term: pojistný kolík
     status: preferred
-    note: 'Moderní cs ekvivalent — funkčně odpovídá Táborského klínku (Bureš, MR).'
+    note: 'Moderní český ekvivalent — funkčně odpovídá Táborského klínku (Bureš, MR).'
   - term: kolík
     status: preferred
-    note: 'Univerzální cs strojírenský termín (válcový pojistný element).'
+    note: 'Univerzální český strojírenský termín (válcový pojistný element).'
 prekladyDe:
   - term: Holzkeil
     genus: m

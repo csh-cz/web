@@ -6,7 +6,7 @@ kategorie: bici
 varianty:
   - term: zdvižné kolo
     status: preferred
-    note: 'Primární cs odborný termín — Martínek–Řehoř 1964 (obr. 86 „Bicí stroj půlový“, s. 93). Sladkovský 1947 alternativně „kolo spodní“ s kolíčky zdvižnými.'
+    note: 'Primární český odborný termín — Martínek–Řehoř 1964 (obr. 86 „Bicí stroj půlový“, s. 93). Sladkovský 1947 alternativně „kolo spodní“ s kolíčky zdvižnými.'
     doloženo: 'Martínek–Řehoř 1964, s. 93, obr. 86; Sladkovský 1947'
   - term: kolo zdvižné
     status: preferred

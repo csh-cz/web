@@ -17,7 +17,7 @@ varianty:
     doloženo: 'Špatný 1882 (heslo Abfall)'
   - term: drop
     status: admitted
-    note: 'Anglicismus z odborné literatury, v cs textu jen jako EN ekvivalent.'
+    note: 'Anglicismus z odborné literatury, v českém textu jen jako EN ekvivalent.'
 prekladyDe:
   - term: Fall
     genus: m

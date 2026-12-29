@@ -5,7 +5,7 @@ kategorie: mechanika
 varianty:
   - term: hever
     status: archaic
-    note: 'Staročes. termín (Táborský 1570) z DE *Heber* (= zdvih, páka, zvedák). Moderní cs hodinářství: natahovací mechanismus s redukcí.'
+    note: 'Staročes. termín (Táborský 1570) z DE *Heber* (= zdvih, páka, zvedák). Moderní české hodinářství: natahovací mechanismus s redukcí.'
     doloženo: 'Táborský 1570'
   - term: kolo heverní
     status: archaic
@@ -13,7 +13,7 @@ varianty:
 prekladyDe:
   - term: Heber
     genus: m
-    zdroj: 'DE — zdvih, páka; etymologický původ cs "hever"'
+    zdroj: 'DE — zdvih, páka; etymologický původ českého "hever"'
   - term: Aufzugsuntersetzung
     genus: f
     zdroj: 'DE moderní popisný — natahovací převod do pomala'

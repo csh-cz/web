@@ -6,7 +6,7 @@ kategorie: bici
 varianty:
   - term: apoštolský stroj
     status: preferred
-    note: 'Specifický cs odborný termín pro **figurkové soukolí Pražského orloje** — pohon 12 figurek apoštolů, které procházejí horními okénky při bití celých hodin. Doložen restaurátorskou zprávou Petra Skály 2018.'
+    note: 'Specifický český odborný termín pro **figurkové soukolí Pražského orloje** — pohon 12 figurek apoštolů, které procházejí horními okénky při bití celých hodin. Doložen restaurátorskou zprávou Petra Skály 2018.'
     doloženo: 'Skála 2018 (Pražský orloj)'
   - term: apoštolské soukolí
     status: admitted

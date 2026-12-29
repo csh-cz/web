@@ -18,7 +18,7 @@ varianty:
     doloženo: 'Táborský 1570'
   - term: pastorek
     status: preferred
-    note: 'Moderní cs odborný termín — primární od 19. století (Špatný 1882, Sušický 1900, Sladkovský 1947, Bureš 1965).'
+    note: 'Moderní český odborný termín — primární od 19. století (Špatný 1882, Sušický 1900, Sladkovský 1947, Bureš 1965).'
     doloženo: 'Špatný 1882'
   - term: hnací kolečko
     status: admitted
@@ -27,7 +27,7 @@ redirectTo: pastorek
 prekladyDe:
   - term: Trieb
     genus: m
-    zdroj: 'Berner, *Illustriertes Fachlexikon der Uhrmacherei*; Špatný 1882. Etymologie cs „trýbu“ z DE *Trieb*.'
+    zdroj: 'Berner, *Illustriertes Fachlexikon der Uhrmacherei*; Špatný 1882. Etymologie českého „trýbu“ z DE *Trieb*.'
   - term: Ritzel
     genus: n
     zdroj: 'Berner — alternativní DE termín.'

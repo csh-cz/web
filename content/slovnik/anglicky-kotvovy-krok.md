@@ -26,7 +26,7 @@ prekladyFr:
 varianty:
   - term: anglický kotvový krok
     status: preferred
-    note: 'Cs odborné označení. Anglický „lever escapement“ se v cs překládá jako „kotvový krok“, ne „páčkový“.'
+    note: 'Cs odborné označení. Anglický „lever escapement“ se v češtině překládá jako „kotvový krok“, ne „páčkový“.'
   - term: volný anglický kotvový krok
     status: admitted
     note: "Plný popisný — Mudge je první detached (volný) kotvový krok."

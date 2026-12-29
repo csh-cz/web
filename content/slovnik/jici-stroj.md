@@ -6,7 +6,7 @@ kategorie: mechanika
 varianty:
   - term: jicí stroj
     status: preferred
-    note: 'Primární cs odborný termín — analogie k [bicímu stroji](/slovnik/bici-stroj). Doložen Skálou 2018 („stroj jicí/ukazovací“) a Himmlerem 2006.'
+    note: 'Primární český odborný termín — analogie k [bicímu stroji](/slovnik/bici-stroj). Doložen Skálou 2018 („stroj jicí/ukazovací“) a Himmlerem 2006.'
     doloženo: 'Skála 2018; Himmler 2006'
   - term: soukolí jicí
     status: preferred

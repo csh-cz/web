@@ -13,7 +13,7 @@ varianty:
     doloženo: 'Táborský 1570'
   - term: hřídel
     status: preferred
-    note: 'Moderní cs odborný termín (bez zdrobněliny).'
+    note: 'Moderní český odborný termín (bez zdrobněliny).'
 redirectTo: hridel
 definice: 'Staročeská zdrobnělina k „hřídeli“, Táborský 1570 pro **tenké čepové osy malých indikátorů orloje** (např. „hřídelík, na kterémž sedí měsíc“). Synonymum *vřeteno*. **V moderní češtině se nepoužívá** — viz [hřídel](/slovnik/hridel).'
 pribuzne:

@@ -6,7 +6,7 @@ kategorie: bici
 varianty:
   - term: bicí stroj
     status: preferred
-    note: 'Primární cs odborný termín — důsledně užíván Sladkovským 1947, Martínkem–Řehořem 1964 i v restaurátorských zprávách (Skála 2013, 2018).'
+    note: 'Primární český odborný termín — důsledně užíván Sladkovským 1947, Martínkem–Řehořem 1964 i v restaurátorských zprávách (Skála 2013, 2018).'
     doloženo: 'Špatný 1882; Sušický 1900; Sladkovský 1947; Martínek–Řehoř 1964; Skála 2013, 2018'
   - term: soukolí bicí
     status: admitted

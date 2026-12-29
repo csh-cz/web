@@ -6,7 +6,7 @@ kategorie: mechanika
 varianty:
   - term: mezilehlé kolo
     status: preferred
-    note: 'Primární cs odborný termín — Martínek–Řehoř 1964 systematicky („mezilehlé kolo Z₃“ v obr. 46 hlavního soukolí).'
+    note: 'Primární český odborný termín — Martínek–Řehoř 1964 systematicky („mezilehlé kolo Z₃“ v obr. 46 hlavního soukolí).'
     doloženo: 'Martínek–Řehoř 1964, s. 58, obr. 46'
   - term: kolo mezitimní
     status: preferred

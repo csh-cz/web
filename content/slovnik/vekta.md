@@ -5,7 +5,7 @@ kategorie: mechanika
 varianty:
   - term: páka
     status: preferred
-    note: 'Moderní cs termín — tuhé rameno otočné kolem osy, jež přenáší nebo mění směr pohybu.'
+    note: 'Moderní český termín — tuhé rameno otočné kolem osy, jež přenáší nebo mění směr pohybu.'
   - term: vekta
     status: archaic
     note: 'Počeštěné z lat. vectis „páka, sochor“. V Táborského/Šlajerově popisu pražského orloje rameno přenášející pohyb (např. zvedání táhla, ovládání bicího ústrojí).'

@@ -12,7 +12,7 @@ varianty:
     note: 'Deminutiv k „rykl“.'
   - term: spouštěcí západka
     status: preferred
-    note: 'Moderní cs ekvivalent — viz [spoušť](/slovnik/spoust) + [raménko (zapadací)](/slovnik/ramenko).'
+    note: 'Moderní český ekvivalent — viz [spoušť](/slovnik/spoust) + [raménko (zapadací)](/slovnik/ramenko).'
   - term: spouštěcí páka
     status: preferred
     note: 'MR 1964 termín pro funkční ekvivalent v moderním bicím stroji.'
@@ -49,7 +49,7 @@ references:
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Hesla Rückel-, Auslösehebel — DE odpovídající Táborského „ryklu“ jako spouštěcí páka bicího stroje. V moderní cs: spouštěcí západka / spouštěcí páka.'
+    note: 'Hesla Rückel-, Auslösehebel — DE odpovídající Táborského „ryklu“ jako spouštěcí páka bicího stroje. V moderní češtině: spouštěcí západka / spouštěcí páka.'
     key: spatny-1882
 ---
 

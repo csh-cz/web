@@ -51,7 +51,7 @@ references:
 
 ## Výklad
 
-**Minutová trubka** (Berner *cannon pinion* / *chaussée* / *Minutenrohr*) je **dutý pastorek**, který přenáší pohyb z **centrálního hřídele** [minutového kola](/slovnik/minutove-kolo) na minutovou ručku. Tvarem jde o **trubku s pastorkem na vrchním konci** — odsud cs i DE název.
+**Minutová trubka** (Berner *cannon pinion* / *chaussée* / *Minutenrohr*) je **dutý pastorek**, který přenáší pohyb z **centrálního hřídele** [minutového kola](/slovnik/minutove-kolo) na minutovou ručku. Tvarem jde o **trubku s pastorkem na vrchním konci** — odsud český i německý název.
 
 ### Funkce
 

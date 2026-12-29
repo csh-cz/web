@@ -42,7 +42,7 @@ references:
     key: mr-1964
   - bibKey: martinekMechanischeUhren1968
     title: "Martínek B., Řehoř J., *Mechanische Uhren*. SNTL/DE překlad, Praha 1968."
-    note: 'Minutenrad — most k DE/EN/FR terminologii (centre wheel, roue de centre). Pozn.: cs „centrální převodovka“ je popisný úzus; primární odborný termín je [minutové kolo](/slovnik/minutove-kolo).'
+    note: 'Minutenrad — most k DE/EN/FR terminologii (centre wheel, roue de centre). Pozn.: české „centrální převodovka“ je popisný úzus; primární odborný termín je [minutové kolo](/slovnik/minutove-kolo).'
     key: mr-1968
 ---
 

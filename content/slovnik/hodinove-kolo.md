@@ -6,7 +6,7 @@ kategorie: mechanika
 varianty:
   - term: hodinové kolo
     status: preferred
-    note: 'Primární cs odborný termín — Špatný 1882 systematicky („Stundenrad → hodinové kolo“) + Sladkovský 1947 + Martínek-Řehoř 1964.'
+    note: 'Primární český odborný termín — Špatný 1882 systematicky („Stundenrad → hodinové kolo“) + Sladkovský 1947 + Martínek-Řehoř 1964.'
     doloženo: 'Špatný 1882; Sladkovský 1947; Martínek–Řehoř 1964'
   - term: kolo hodinové
     status: preferred

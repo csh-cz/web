@@ -24,7 +24,7 @@ prekladyFr:
 varianty:
   - term: Robertův krok
     status: preferred
-    note: "Moderní cs eponym."
+    note: "Moderní český eponym."
   - term: Robertův kotvový kolíčkový krok
     status: admitted
     note: "Plný popisný termín."

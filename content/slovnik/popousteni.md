@@ -5,7 +5,7 @@ kategorie: materialy
 varianty:
   - term: popouštění
     status: preferred
-    note: 'Moderní cs odborný termín pro druhou fázi tepelné úpravy oceli — zahřátí zakalené oceli na nižší teplotu (150–650 °C podle požadované tvrdosti) a kontrolované ochlazení. Snižuje křehkost, zachovává většinu tvrdosti.'
+    note: 'Moderní český odborný termín pro druhou fázi tepelné úpravy oceli — zahřátí zakalené oceli na nižší teplotu (150–650 °C podle požadované tvrdosti) a kontrolované ochlazení. Snižuje křehkost, zachovává většinu tvrdosti.'
     doloženo: 'Hajn 1953; Bureš 1965'
   - term: napouštění
     status: archaic
@@ -35,7 +35,7 @@ references:
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
     citace: '„Anlassen napustiti, napouštění.“'
-    note: 'Staročes. termín „napouštění“ — etymologie z DE „anlassen“ (rozjet, spustit, uvolnit napětí). V moderní cs hodinářské literatuře (Hajn 1953, Bureš 1965) ustoupil „popouštění“.'
+    note: 'Staročes. termín „napouštění“ — etymologie z DE „anlassen“ (rozjet, spustit, uvolnit napětí). V moderní české hodinářské literatuře (Hajn 1953, Bureš 1965) ustoupil „popouštění“.'
     key: spatny-1882
     zoteroKey: W6VEJ854
   - bibKey: miroslavhajnZakladyJemneMechaniky1953

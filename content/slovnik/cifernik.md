@@ -13,14 +13,14 @@ pribuzne:
   - rafije
 references:
   - bibKey: knesplJanProkesHodinar2018
-    note: "Sušický 1900 střídá *číselník* (4×) a *ciferník* (6×). U Sladkovského 1933 (16×/0×), Hajna 1953 (38×/0×) a Boukala (80×/0×) převažuje *číselník* — to je pivotní moment v cs hodinářské lexikografii kolem r. 1947."
+    note: "Sušický 1900 střídá *číselník* (4×) a *ciferník* (6×). U Sladkovského 1933 (16×/0×), Hajna 1953 (38×/0×) a Boukala (80×/0×) převažuje *číselník* — to je pivotní moment v české hodinářské lexikografii kolem r. 1947."
 ---
 
 ## Proč *ciferník* je archaismus
 
-V cs hodinářské literatuře **2. poloviny 20. století** se ustaluje **číselník** jako preferovaný termín. *Ciferník* je [kalk](https://cs.wikipedia.org/wiki/Kalk) z německého **Zifferblatt** (*Ziffer* = číslice + *Blatt* = list), který se v cs historicky uchytil v 19. století společně s rakousko-uherskou hodinářskou terminologií.
+V české hodinářské literatuře **2. poloviny 20. století** se ustaluje **číselník** jako preferovaný termín. *Ciferník* je [kalk](https://cs.wikipedia.org/wiki/Kalk) z německého **Zifferblatt** (*Ziffer* = číslice + *Blatt* = list), který se v češtině historicky uchytil v 19. století společně s rakousko-uherskou hodinářskou terminologií.
 
-Korpusová analýza v cs hodinářské literatuře 20. století ukazuje **pivotní obrat kolem roku 1947**:
+Korpusová analýza v české hodinářské literatuře 20. století ukazuje **pivotní obrat kolem roku 1947**:
 
 | Pramen | *číselník* | *ciferník* |
 |---|---|---|

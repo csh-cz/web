@@ -21,7 +21,7 @@ pribuzne:
 
 ## Výklad
 
-Špatný 1882 dokumentuje **bohatý cs ekvivalent**: 21 výskytů hesla
+Špatný 1882 dokumentuje **bohatý český ekvivalent**: 21 výskytů hesla
 **Werk** v jeho slovníku se vždy překládá jako **„stroj“**:
 
 - *Werk ablaufen lassen* → „stroj nechati dojiti“
@@ -30,7 +30,7 @@ pribuzne:
 - *Schlagwerk* → „bicí stroj“
 - *Federzugwerk* → „stroj s perem“
 
-Tedy v autentické cs hodinářské terminologii 19. století **„werk“
+Tedy v autentické české hodinářské terminologii 19. století **„werk“
 neexistuje** — je to germanism z prodejní terminologie 20. století
 („hodinky s ručním werkem“ / „samonatahovací werk“). V odborné
 literatuře (Sušický, Sladkovský, Bureš) výhradně **„stroj“**.

@@ -26,7 +26,7 @@ prekladyFr:
 varianty:
   - term: Denisonův gravitační krok
     status: preferred
-    note: "Plný cs název typu."
+    note: "Plný český název typu."
   - term: gravitační krok
     status: admitted
     note: "Generický termín — gravity escapements jsou skupina (Bloxam, Denison aj.)."

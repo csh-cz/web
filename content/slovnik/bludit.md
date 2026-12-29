@@ -17,7 +17,7 @@ varianty:
     doloženo: 'Táborský 1570'
   - term: odchylka chodu
     status: preferred
-    note: 'Moderní cs ekvivalent — systematická odchylka ukazování od skutečného času (Bureš, MR).'
+    note: 'Moderní český ekvivalent — systematická odchylka ukazování od skutečného času (Bureš, MR).'
   - term: chyba chodu
     status: preferred
     note: 'Synonymum k „odchylka chodu“; v restaurátorské literatuře běžné.'
@@ -53,7 +53,7 @@ references:
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Hesla Gangabweichung, Anzeigefehler — DE odpovídající Táborského „bludu“ jako systematická chyba chodu nebo ukazování. V moderní cs: „odchylka chodu“, „chyba chodu“.'
+    note: 'Hesla Gangabweichung, Anzeigefehler — DE odpovídající Táborského „bludu“ jako systematická chyba chodu nebo ukazování. V moderní češtině: „odchylka chodu“, „chyba chodu“.'
     key: spatny-1882
 ---
 

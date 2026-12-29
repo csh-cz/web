@@ -26,7 +26,7 @@ prekladyFr:
 varianty:
   - term: lanový buben
     status: preferred
-    note: 'Primární moderní cs odborný termín — důsledně užíván v restaurátorských zprávách Petra Skály (2018 Pražský orloj, 2019 Markvartice, 2021 Vanovice).'
+    note: 'Primární moderní český odborný termín — důsledně užíván v restaurátorských zprávách Petra Skály (2018 Pražský orloj, 2019 Markvartice, 2021 Vanovice).'
     doloženo: 'Skála 2018, 2019, 2021'
   - term: nátahový buben
     status: admitted

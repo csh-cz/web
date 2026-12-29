@@ -27,7 +27,7 @@ prekladyFr:
 varianty:
   - term: švýcarský krok
     status: preferred
-    note: "Moderní cs (Martínek 1964, kapitola)."
+    note: "Moderní český termín (Martínek 1964, kapitola)."
     doloženo: "Martínek 1964, kapitola Švýcarský krok"
   - term: švýcarský kotvový krok
     status: admitted
@@ -35,7 +35,7 @@ varianty:
     doloženo: "Martínek 1964"
   - term: kotvový krok
     status: admitted
-    note: "V moderním cs hodinářském úzu (Martínek 1964) je krok běžně označován bez přívlastku — kontext kapesních/náramkových hodinek implikuje švýcarský typ."
+    note: "V moderním českém hodinářském úzu (Martínek 1964) je krok běžně označován bez přívlastku — kontext kapesních/náramkových hodinek implikuje švýcarský typ."
     doloženo: "Martínek 1964"
   - term: krok kotvový švýcarský
     status: admitted
@@ -91,7 +91,7 @@ references:
 
 **Berner FHS** (ID 1248) krok charakterizuje: *Used in almost all watches and chronometers* — to je realita: **~99 % všech mechanických náramkových hodinek 20.–21. století** používá švýcarský krok. Včetně Patek Philippe, Rolex, Omega, většiny Seiko aj.
 
-**V české literatuře** (Martínek 1964) je krok označován prostě jako **švýcarský krok** (kapitola), případně **švýcarský kotvový** nebo **jen kotvový**. **Termín „páčkový krok“ se v české odborné literatuře nepoužívá** — to je doslovný překlad anglického *lever escapement*, který se v cs úzu nahrazuje termínem *kotvový*.
+**V české literatuře** (Martínek 1964) je krok označován prostě jako **švýcarský krok** (kapitola), případně **švýcarský kotvový** nebo **jen kotvový**. **Termín „páčkový krok“ se v české odborné literatuře nepoužívá** — to je doslovný překlad anglického *lever escapement*, který se v českém úzu nahrazuje termínem *kotvový*.
 
 **Konstruktivní varianty**: tradičně **anchor pallet** (kotva s vidlicí); od 1975 alternativa **co-axial** (Daniels) bez maziva — používají Omega a několik manufaktur.
 

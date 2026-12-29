@@ -876,7 +876,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Magdeburg',
     zeme: 'DE',
     shrnuti:
-      'Hodinář z Magdeburku, kterého na konci 16. století (1590, 1593 nebo 1597 podle různých pramenů) povolal císař Rudolf II. ke stavbě hodinového stroje pro věž katedrály sv. Víta na Pražském hradě. Tento stroj sloužil — s pozdějšími úpravami od Petra Neumanna (kolem 1680) a [Sebastiana Landesbergera](/hodinari/sebastian-landesberger) (1733) — staletí.',
+      'Hodinář z Magdeburku, kterého na konci 16. století (1590, 1593 nebo 1597 podle různých pramenů) povolal císař Rudolf II. ke stavbě hodinového stroje pro věž katedrály sv. Víta na Pražském hradě. Tento stroj sloužil — s pozdějšími úpravami od Petra Neumanna (1688/89) a [Sebastiana Landesbergera](/hodinari/sebastian-landesberger) (1733) — staletí.',
     relatedSlugs: ['zidovske'],
     era: 'baroko',
   },
@@ -885,11 +885,11 @@ export const hodinari: Hodinar[] = [
     jmeno: 'Bellmannovi (rodina pražských zvonařů)',
     aliasy: ['Bellmann', 'Karel Bellmann', 'Anna Bellmann', 'Anna Bellmannová'],
     typ: 'osoba',
-    obdobi: '1810–1873 (otec); akt. 1860–1873 (Anna)',
+    obdobi: 'Karel 1783–1855; Anna 1825–1893',
     mesto: 'Praha',
     zeme: 'CZ',
     shrnuti:
-      'Pražská zvonařská rodina aktivní v 19. století. **Karel Bellmann** (zvonař, doložené odlitky z let 1811 a 1852) měl dceru **Annu Bellmannovou**, která provozovala vlastní slévárnu po jeho smrti. Anna patří mezi malý počet českých zvonařek své doby. Ve slévárně Anny Bellmannové byly v roce 1868 odlity dva [cimbály pro věžní komplet Prokeš](/sbirka/karta/inv-A002-vezni-prokes-1868-soubor#cimbály--bellmannova-slévárna-1868) ze zámku Býchory, dnes vystavené v Hodináriu Děčín.',
+      'Pražská zvonařská rodina aktivní v 19. století. **Karel Bellmann** (1783–1855, doložený odlitek z roku 1852) měl dceru **Annu Bellmannovou** (1825–1893), která po jeho smrti vedla slévárnu. Anna patří mezi malý počet českých zvonařek své doby. Ve slévárně Anny Bellmannové byly v roce 1868 odlity dva [cimbály pro věžní komplet Prokeš](/sbirka/karta/inv-A002-vezni-prokes-1868-soubor#cimbály--bellmannova-slévárna-1868) ze zámku Býchory, dnes vystavené v Hodináriu Děčín.',
     relatedSlugs: ['inv-A002-vezni-prokes-1868-soubor', 'prehled-zvonu'],
     era: '19stol',
   },
@@ -1717,7 +1717,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Vyškov',
     zeme: 'CZ',
     shrnuti:
-      'Socialistický Okresní průmyslový podnik ve Vyškově — výrobce věžních hodin s elektrickým pohonem v 70.–80. letech 20. století. Jediný systematický cs poválečný výrobce velkých mechanických hodin. Typové řady 230 C a 280 B s logem věže vyškovské radnice na kontrolním číselníku. Dodávky pro radnice, kostely, instituce po celé ČSSR. Zanikl kolem 1992 v rámci ekonomické transformace.',
+      'Socialistický Okresní průmyslový podnik ve Vyškově — výrobce věžních hodin s elektrickým pohonem v 70.–80. letech 20. století. Jediný systematický český poválečný výrobce velkých mechanických hodin. Typové řady 230 C a 280 B s logem věže vyškovské radnice na kontrolním číselníku. Dodávky pro radnice, kostely, instituce po celé ČSSR. Zanikl kolem 1992 v rámci ekonomické transformace.',
     relatedSlugs: ['tabor'],
     era: '20stol',
   },
@@ -2021,7 +2021,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Olomouc',
     zeme: 'CZ',
     shrnuti:
-      'Hodinář velkých hodin ze Žeravice na Buchlovsku. Mistr velkých hodin 1745, měšťan 10. 3. 1746. Vlastnil dům na Žerotínově nám. 12. 1773 zhotovil nové věžní hodiny pro olomouckou radnici. Stroj skříňkových hodin signovaný „Pavliz: Olmůtz“ ve sbírce VMO.',
+      'Hodinář velkých hodin ze Žeravice na Buchlovsku. Mistr velkých hodin 1745, měšťan 10. 3. 1746. Vlastnil dům na Žerotínově nám. 12. 1773 zhotovil nové věžní hodiny pro olomouckou radnici. Stroj skříňkových hodin signovaný „Pavliz: Olmütz“ ve sbírce VMO.',
     relatedSlugs: [],
     era: 'baroko',
   },
@@ -2099,7 +2099,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Olomouc',
     zeme: 'CZ',
     shrnuti:
-      'Olomoucký hodinář poloviny 19. století. Stolní sloupkové hodiny signované „Franz König in Olmůtz“, datované tuší 1857 — pozdní doklad přežívání forem klasicistních sloupkových hodin přes polovinu 19. stol.',
+      'Olomoucký hodinář poloviny 19. století. Stolní sloupkové hodiny signované „Franz König in Olmütz“, datované tuší 1857 — pozdní doklad přežívání forem klasicistních sloupkových hodin přes polovinu 19. stol.',
     relatedSlugs: [],
     era: '19stol',
   },
@@ -2125,7 +2125,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Olomouc',
     zeme: 'CZ',
     shrnuti:
-      'Německý hodinář v Olomouci, v adresářích od 1899. Postupně Ostružnická 5, Ztracená 30, ve 30. letech Dobrovského 17. Pendlovky se signaturou „Anton Grasse Olmůtz“.',
+      'Německý hodinář v Olomouci, v adresářích od 1899. Postupně Ostružnická 5, Ztracená 30, ve 30. letech Dobrovského 17. Pendlovky se signaturou „Anton Grasse Olmütz“.',
     relatedSlugs: [],
     era: 'prelom',
   },
@@ -2376,7 +2376,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Beroun (od 1808 Mělník)',
     zeme: 'CZ',
     shrnuti:
-      'Dvougenerační hodinářská dílna v Berouně (1773–1808) a v Mělníku (1808–1831). Zakladatel Johann Engelbrecht (~1725–1807) byl bývalý plukovní hobojista, jehož přenosné sluneční hodiny získaly evropské renomé (Maximilian Hell, pražské Klementinum). Syn Anton Engelbrecht (1780–1831) převzal dílnu, přestěhoval ji do Mělníka a kromě rytectví slunečních hodin se proslavil jako mechanik dvou dochovaných skříňkových hodin (NTM Praha, NPÚ Manětín). Pramen: [Patrik Pařízek 2015](/hodinari/patrik-parizek).',
+      'Dvougenerační hodinářská dílna v Berouně (1773–1808) a v Mělníku (1808–1831). Zakladatel Johann Engelbrecht (~1725–1807) byl bývalý plukovní hobojista, jehož přenosné sluneční hodiny získaly evropské renomé (Maximilian Hell, pražské Klementinum). Syn Anton Engelbrecht (1780–1831) převzal dílnu, přestěhoval ji do Mělníka a kromě rytectví slunečních hodin se proslavil jako mechanik dvou dochovaných skříňkových hodin (Muzeum Českého krasu v Berouně, NPÚ Manětín). Pramen: [Patrik Pařízek 2015](/hodinari/patrik-parizek).',
     relatedSlugs: ['patrik-parizek'],
     era: 'baroko',
   },
@@ -2467,7 +2467,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Chomutov',
     zeme: 'CZ',
     shrnuti:
-      'Chomutovský hodinářský technik konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/zajimavosti/jubilejni-vystava-zemska-1891-hodinari): chronometr (vzácný v cs produkci té doby).',
+      'Chomutovský hodinářský technik konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/zajimavosti/jubilejni-vystava-zemska-1891-hodinari): chronometr (vzácný v české produkci té doby).',
     relatedSlugs: ['jubilejni-vystava-zemska-1891-hodinari'],
     era: '19stol',
   },
@@ -2526,7 +2526,7 @@ export const hodinari: Hodinar[] = [
 
   // ── Plasy klášter — kompletní rodina hodinářů (1686 → současnost) ──
   // Nápis na vnitřním číselníku: „Friedrich fecit 1686 — Georg Haller melioravit 1720“
-  // (Drozda 2006, Milerová 2025 s. 46). Cymbálová kladiva Štěpán Priquey z Klatov.
+  // (Drozda 2006, Milerová 2025 s. 46). Cimbálová kladiva Štěpán Priquey z Klatov.
   // Drozda 40 let péče (1980–2019), Pavel Novák od 12/2019.
   {
     slug: 'stepan-priquey',
@@ -2537,7 +2537,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Klatovy',
     zeme: 'CZ',
     shrnuti:
-      'Klatovský zvonař doložený rokem 1686 — zhotovitel cymbálových kladiv pro barokní věžní hodinový stroj v [klášteře Plasy](/soupis-veznich-hodin/1686-plasy-klaster-friedrich). Zakázku objednal opat Ondřej Trojer souběžně s [Friedrichovým](/hodinari/friedrich-friedrich) hodinovým strojem.',
+      'Klatovský zvonař doložený rokem 1686 — zhotovitel cimbálových kladiv pro barokní věžní hodinový stroj v [klášteře Plasy](/soupis-veznich-hodin/1686-plasy-klaster-friedrich). Zakázku objednal opat Ondřej Trojer souběžně s [Friedrichovým](/hodinari/friedrich-friedrich) hodinovým strojem.',
     relatedSlugs: [],
     era: 'baroko',
   },

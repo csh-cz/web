@@ -9,7 +9,7 @@ varianty:
     doloženo: 'Martínek–Řehoř 1964, s. 40 („popud“, „popudná plocha“); Hajn 1953'
   - term: impuls
     status: admitted
-    note: 'Mezinárodní termín (z lat. *impulsus*), v cs textu rovnocenný. Doložen už Špatným 1882 v trojici „popud, podnět, impuls“.'
+    note: 'Mezinárodní termín (z lat. *impulsus*), v českém textu rovnocenný. Doložen už Špatným 1882 v trojici „popud, podnět, impuls“.'
     doloženo: 'Špatný 1882 (heslo Impuls)'
   - term: podnět
     status: archaic
@@ -84,7 +84,7 @@ Britský astronom George Biddell Airy v roce 1826 dokázal, že **chyba kyvadla 
 ### Terminologická pasti
 
 - **„Zdvih“** je strojírenský termín — v hodinářské literatuře se používá **„popud“**. „Zdvih“ je přípustný jen v sousloví **„úhel zdvihu“** (synonymum k „úhlu popudu“, Sladkovský 1947).
-- **„Impuls“** je mezinárodní synonymum, v moderním cs textu (zejména po roce 1968) zcela rovnocenné s „popudem“.
+- **„Impuls“** je mezinárodní synonymum, v moderním českém textu (zejména po roce 1968) zcela rovnocenné s „popudem“.
 - **„Pohon“** označuje *zdroj* energie (závaží, péro) — nikoli fázi kroku.
 
 ## Příbuzné termíny

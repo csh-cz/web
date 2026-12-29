@@ -30,13 +30,13 @@ varianty:
     note: "Cs eponym, krátká forma."
   - term: Berthoudův chronometrický krok
     status: preferred
-    note: "Plný cs název."
+    note: "Plný český název."
   - term: krok chronometrický berthoudův
     status: admitted
     note: "Inverze (Království hodin)."
   - term: čepový chronometrický krok
     status: admitted
-    note: "Popisný cs termín — k odlišení od Earnshawova pružinového."
+    note: "Popisný český termín — k odlišení od Earnshawova pružinového."
 pribuzne:
   - krok
   - setrvacka

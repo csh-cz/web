@@ -24,7 +24,7 @@ prekladyFr:
 varianty:
   - term: duplexní krok
     status: preferred
-    note: "Moderní cs."
+    note: "Moderní český termín."
   - term: krok duplexní
     status: admitted
     note: 'Inverze (Sušický 1900: „krok dvojitý (duplexní)“, Království hodin).'

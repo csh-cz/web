@@ -9,7 +9,7 @@ varianty:
     doloženo: 'Táborský 1570'
   - term: vrátit se zpět
     status: preferred
-    note: 'Moderní cs popisný — pro ukazatel jdoucí pozpátku.'
+    note: 'Moderní český popisný termín — pro ukazatel jdoucí pozpátku.'
   - term: jít zpětně
     status: admitted
 prekladyDe:

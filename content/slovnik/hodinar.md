@@ -20,7 +20,7 @@ pribuzne:
 
 ## Výklad
 
-Špatný 1882 dokumentuje **bohatý hodinářský slovník** v cs/de:
+Špatný 1882 dokumentuje **bohatý hodinářský slovník** v češtině a němčině:
 
 > „Uhrmacher m. hodinář. Uhrmacherindustrie f. průmysl hodinářský,
 > hodinářství. Uhrmacherinnung f. cech hodinářský, pořádek hodinářský.

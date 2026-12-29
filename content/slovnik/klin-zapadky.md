@@ -6,7 +6,7 @@ kategorie: mechanika
 varianty:
   - term: západka
     status: preferred
-    note: 'Primární cs odborný termín — Martínek–Řehoř 1964 systematicky („Rohatka se západkou“), Bureš 1974 (mnoho výskytů). Akcentuje funkci („západá“ do mezery mezi zuby).'
+    note: 'Primární český odborný termín — Martínek–Řehoř 1964 systematicky („Rohatka se západkou“), Bureš 1974 (mnoho výskytů). Akcentuje funkci („západá“ do mezery mezi zuby).'
     doloženo: 'Martínek–Řehoř 1964, s. 77 obr. 69 „Rohatka se západkou“; Bureš 1974'
   - term: klín západky
     status: admitted

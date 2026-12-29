@@ -27,7 +27,7 @@ prekladyFr:
 varianty:
   - term: Brocotův krok
     status: preferred
-    note: "Moderní cs eponym."
+    note: "Moderní český eponym."
   - term: krok Brocotův
     status: admitted
     note: "Inverze."

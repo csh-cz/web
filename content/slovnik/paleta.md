@@ -30,7 +30,7 @@ Materiál palety:
 - **Tradiční**: ocelová paleta v mosazné kotvě (klasické věžní stroje)
 - **Přesné hodinky**: **rubínová paleta** (pallet jewel) — vsazený drahokam, snižuje opotřebení a tření; standardní v kotvových hodinkách 19.–20. století
 
-Šumavský 1851 nemá samostatné heslo „paleta“ — používá obecné slovo „ozub“ nebo opisuje funkčně. Špatný 1882 zavedl **„ozub kotvičný“** (`Ankerlappen`) jako specializovaný termín. Moderní cs převzala francouzské **„paleta“** (z fr. *palette*).
+Šumavský 1851 nemá samostatné heslo „paleta“ — používá obecné slovo „ozub“ nebo opisuje funkčně. Špatný 1882 zavedl **„ozub kotvičný“** (`Ankerlappen`) jako specializovaný termín. Moderní čeština převzala francouzské **„paleta“** (z fr. *palette*).
 
 **Úhly palety:**
 - **Úhel zdvihu** (popudu) — úhel, o nějž se kolo otočí během impulzu (zub klouže po popudné ploše)

@@ -6,7 +6,7 @@ kategorie: astronomicke
 varianty:
   - term: astronomické soukolí
     status: preferred
-    note: 'Souhrnný cs odborný termín pro pohonný celek astronomických indikátorů orlojů a astronomických hodin (astroláb, ekliptika, kalendář, fáze Měsíce, planety). Doloženo restaurátorskými zprávami Petra Skály (2018 Pražský orloj).'
+    note: 'Souhrnný český odborný termín pro pohonný celek astronomických indikátorů orlojů a astronomických hodin (astroláb, ekliptika, kalendář, fáze Měsíce, planety). Doloženo restaurátorskými zprávami Petra Skály (2018 Pražský orloj).'
     doloženo: 'Skála 2018'
   - term: astronomické ukazovací soukolí
     status: preferred
@@ -77,7 +77,7 @@ V FR/EN terminologii se používá **kadratura** (*cadrature*) jako souhrnný te
 
 ### Vztah k astronomickým hodinám interiérovým
 
-U **interiérových astronomických hodin** (např. nástěnné regulátory s astronomickou indikací) se používá analogická konstrukce, ale v menším měřítku. Často se v cs literatuře užívá také **„astronomická komplikace“** (analogicky k chronografové komplikaci hodinkářské).
+U **interiérových astronomických hodin** (např. nástěnné regulátory s astronomickou indikací) se používá analogická konstrukce, ale v menším měřítku. Často se v české literatuře užívá také **„astronomická komplikace“** (analogicky k chronografové komplikaci hodinkářské).
 
 ## Příbuzné termíny
 

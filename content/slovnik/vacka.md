@@ -6,7 +6,7 @@ kategorie: mechanika
 varianty:
   - term: vačka
     status: preferred
-    note: 'Primární cs odborný termín — Martínek–Řehoř 1964 systematicky (obr. 86 „vačka s podávacím kolíkem“, s. 93 a 37× v knize). Univerzální strojírenský termín převzatý do hodinařiny.'
+    note: 'Primární český odborný termín — Martínek–Řehoř 1964 systematicky (obr. 86 „vačka s podávacím kolíkem“, s. 93 a 37× v knize). Univerzální strojírenský termín převzatý do hodinařiny.'
     doloženo: 'Martínek–Řehoř 1964, s. 93, obr. 86'
   - term: vačka s podávacím kolíkem
     status: preferred

@@ -5,10 +5,10 @@ kategorie: astronomicke
 varianty:
   - term: zlaté číslo
     status: preferred
-    note: 'Moderní cs termín; na orloji jeden z indikovaných kalendářních údajů.'
+    note: 'Moderní český termín; na orloji jeden z indikovaných kalendářních údajů.'
   - term: zlatý počet
     status: archaic
-    note: 'Starší cs tvar (Táborský 1570, Balbín 1681).'
+    note: 'Starší český tvar (Táborský 1570, Balbín 1681).'
     doloženo: 'Táborský 1570'
 prekladyDe:
   - term: Goldene Zahl

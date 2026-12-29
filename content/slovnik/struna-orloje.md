@@ -9,10 +9,10 @@ varianty:
     doloženo: 'Táborský 1570'
   - term: struna
     status: preferred
-    note: 'Moderní cs pravopis pro drobnou kovovou vlákno-tažnou součást.'
+    note: 'Moderní český pravopis pro drobnou kovovou vlákno-tažnou součást.'
   - term: drát
     status: preferred
-    note: 'Pevné spojovací táhlo (drát) — moderní cs.'
+    note: 'Pevné spojovací táhlo (drát) — moderní český termín.'
   - term: lano
     status: preferred
     note: 'Závažové lano / pohon orloje přes vál a rumpál.'
@@ -57,7 +57,7 @@ references:
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Hesla Saite, Draht, Seil — DE odpovídající moderní cs označení tažných spojovacích prvků hodinového stroje (struna pera, drát táhel, lano závaží).'
+    note: 'Hesla Saite, Draht, Seil — DE odpovídající modernímu českému označení tažných spojovacích prvků hodinového stroje (struna pera, drát táhel, lano závaží).'
     key: spatny-1882
 ---
 

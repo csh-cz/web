@@ -12,10 +12,10 @@ varianty:
     note: 'Pasivní tvar (Táborský: „provázky zamotrchán“).'
   - term: zamotat
     status: preferred
-    note: 'Moderní cs ekvivalent.'
+    note: 'Moderní český ekvivalent.'
   - term: popřehazovat
     status: preferred
-    note: 'Specifický moderní cs.'
+    note: 'Specifický moderní český termín.'
 prekladyDe:
   - term: verheddern
     zdroj: 'DE — zamotat (provazy, lana)'

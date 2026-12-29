@@ -5,7 +5,7 @@ kategorie: mechanika
 varianty:
   - term: doba kyvu
     status: preferred
-    note: 'Moderní cs odborný termín pro **periodu jednoho kyvu** oscilátoru ([kyvadla](/slovnik/kyvadlo) nebo [setrvačky](/slovnik/setrvacka)) — čas mezi dvěma průchody nulovou polohou stejným směrem. Martínek-Řehoř 1964 systematicky používá; Hajn 1953 odvozuje matematicky.'
+    note: 'Moderní český odborný termín pro **periodu jednoho kyvu** oscilátoru ([kyvadla](/slovnik/kyvadlo) nebo [setrvačky](/slovnik/setrvacka)) — čas mezi dvěma průchody nulovou polohou stejným směrem. Martínek-Řehoř 1964 systematicky používá; Hajn 1953 odvozuje matematicky.'
     doloženo: 'MR 1964; Hajn 1953'
   - term: perioda
     status: admitted

@@ -5,7 +5,7 @@ kategorie: profese
 varianty:
   - term: demontáž
     status: preferred
-    note: 'Moderní cs odborný termín pro **rozebrání stroje na jednotlivé díly** za účelem opravy, restaurování nebo přemístění. V Skálových restaurátorských zprávách (2018, 2019, 2021) systematicky používaný.'
+    note: 'Moderní český odborný termín pro **rozebrání stroje na jednotlivé díly** za účelem opravy, restaurování nebo přemístění. V Skálových restaurátorských zprávách (2018, 2019, 2021) systematicky používaný.'
     doloženo: 'Skála 2019 Markvartice; Skála 2018 Pražský orloj'
   - term: rozebrání
     status: admitted

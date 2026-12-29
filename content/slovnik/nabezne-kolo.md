@@ -6,7 +6,7 @@ kategorie: bici
 varianty:
   - term: náběžné kolo
     status: preferred
-    note: 'Primární cs odborný termín — Martínek–Řehoř 1964 systematicky (obr. 86 „Bicí stroj půlový“, s. 93).'
+    note: 'Primární český odborný termín — Martínek–Řehoř 1964 systematicky (obr. 86 „Bicí stroj půlový“, s. 93).'
     doloženo: 'Martínek–Řehoř 1964, s. 93, obr. 86'
   - term: kolo náběžné
     status: preferred

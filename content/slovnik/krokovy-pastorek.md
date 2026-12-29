@@ -69,7 +69,7 @@ Bureš 1965 zdůrazňuje, že **„nejmenší počet zubů u pastorku může bý
 
 ### Staročeský termín „stupníkový“
 
-Sladkovský 1947 používal **„pastorek stupní“** od „stupníku“ (= krokového kola, jeden ze starších cs termínů). V učebnici Bureše 1965 se ustaluje moderní **„krokový pastorek“**. Viz též [krok](/slovnik/krok), [krokové kolo](/slovnik/krokove-kolo) — staročes. „stupník“ vs moderní „krokové kolo“.
+Sladkovský 1947 používal **„pastorek stupní“** od „stupníku“ (= krokového kola, jeden ze starších českých termínů). V učebnici Bureše 1965 se ustaluje moderní **„krokový pastorek“**. Viz též [krok](/slovnik/krok), [krokové kolo](/slovnik/krokove-kolo) — staročes. „stupník“ vs moderní „krokové kolo“.
 
 ## Příbuzné termíny
 

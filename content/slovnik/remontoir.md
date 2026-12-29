@@ -17,8 +17,8 @@ prekladyFr:
     genus: m
 varianty:
   - remontoir
-  - remontoár (cs adaptace)
-  - "pomocné péro / pomocný stroj (popisný cs ekvivalent)"
+  - remontoár (česká adaptace)
+  - "pomocné péro / pomocný stroj (popisný český ekvivalent)"
 definice: "Mechanické zařízení, které **dodává krok hodinového stroje konstantní silou**, nezávisle na okamžitém stavu hlavního pohonu (závaží, péro). Pomocné péro nebo závaží je v krátkých intervalech (typicky 30 s – několik minut) **přizváno hlavním strojem** k natažení, a jeho rovnoměrná energie pak pohání krok. Tím se odstraní vliv kolísání tahu lana / poklesu pružinového momentu při vybíjení na přesnost chodu."
 pribuzne:
   - natah
@@ -55,7 +55,7 @@ Sušický 1900 popisuje **princip remontoiru u kapesních hodinek**:
 
 **Pro věžní hodiny je remontoir zásadní** u dlouhých táhel a velkých číselníků — kde tření v transmission znemožňuje **přesný pohon přímo z lanového bubnu**. Velký Westminsterský stroj (Big Ben) je klasickým příkladem: Denison ve 4. vydání svého *Rudimentary Treatise* (1860, Westminster Clock) detailně diskutuje, proč gravity escapement je v podstatě „interním remontoirem“ stroje.
 
-**Použití v cs prostředí:** Knespl 2023 popisuje **Robertův krok** Jana Prokeše jako variantu, která **nepotřebuje remontoir** díky vyrovnanému tahu kolíčkového kroku — proto Prokešovy stroje fungují s relativně přesným chodem i bez pomocného péra. Větší a přesnější věžní hodiny (Westminster, vídeňské observatoře) bez remontoiru pracovat nemohly.
+**Použití v českém prostředí:** Knespl 2023 popisuje **Robertův krok** Jana Prokeše jako variantu, která **nepotřebuje remontoir** díky vyrovnanému tahu kolíčkového kroku — proto Prokešovy stroje fungují s relativně přesným chodem i bez pomocného péra. Větší a přesnější věžní hodiny (Westminster, vídeňské observatoře) bez remontoiru pracovat nemohly.
 
 ## Reference
 
@@ -71,4 +71,4 @@ Sušický 1900 popisuje **princip remontoiru u kapesních hodinek**:
 > „Remontoiruhr f. **remontorky**, hodinky bez klíčku k natahování.
 > Remontoirkrone f. **korunka natahovací**."
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch für Uhr- und Gehäusemacher.* 1882, heslo Remontoir-.
-> (Špatný používá *remontoir-* primárně ve významu „bez klíčku k natahování“ pro kapesní hodinky; technické užití pro pomocné péro/závaží přejato z FR-DE literatury bez cs překladu.)
+> (Špatný používá *remontoir-* primárně ve významu „bez klíčku k natahování“ pro kapesní hodinky; technické užití pro pomocné péro/závaží přejato z FR-DE literatury bez českého překladu.)

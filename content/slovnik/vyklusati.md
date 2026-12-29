@@ -12,13 +12,13 @@ varianty:
     note: 'Tvar minulého času (Táborský 1570: „volovo … to bylo vyklusalo“).'
   - term: vykloubit se
     status: preferred
-    note: 'Moderní cs ekvivalent.'
+    note: 'Moderní český ekvivalent.'
   - term: uvolnit se
     status: preferred
-    note: 'Obecný moderní cs.'
+    note: 'Obecný moderní český termín.'
   - term: vypadnout
     status: preferred
-    note: 'Konkrétní moderní cs.'
+    note: 'Konkrétní moderní český termín.'
 prekladyDe:
   - term: sich lösen
     zdroj: 'DE — uvolnit se'

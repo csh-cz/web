@@ -6,7 +6,7 @@ kategorie: mechanika
 varianty:
   - term: minutové kolo
     status: preferred
-    note: 'Primární cs odborný termín — v Sladkovském 1947 doložen 14× (jako „kolo minutové“, označení A v převodových vzorcích). Martínek–Řehoř 1964 totéž.'
+    note: 'Primární český odborný termín — v Sladkovském 1947 doložen 14× (jako „kolo minutové“, označení A v převodových vzorcích). Martínek–Řehoř 1964 totéž.'
     doloženo: 'Sladkovský 1947, kap. „Hodiny strojové“ (14×); Martínek–Řehoř 1964, obr. 46'
   - term: centrální kolo
     status: admitted

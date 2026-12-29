@@ -12,7 +12,7 @@ varianty:
     note: 'Deminutiv k „palec“ — drobnější verze spouštěcího prvku.'
   - term: spouštěcí palec
     status: preferred
-    note: 'Moderní cs ekvivalent (Bureš, MR 1964) — viz [palec](/slovnik/palec).'
+    note: 'Moderní český ekvivalent (Bureš, MR 1964) — viz [palec](/slovnik/palec).'
 prekladyDe:
   - term: Auslösenocken
     genus: m

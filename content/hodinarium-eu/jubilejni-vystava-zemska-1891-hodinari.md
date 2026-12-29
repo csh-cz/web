@@ -11,7 +11,7 @@ tags:
   - 1800s
   - cesko
   - praha
-tldr: 'Největší cs průmyslová přehlídka 19. století v Praze. 17 vystavovatelů; centrem byla firma L. Hainz s věžními hodinami o 1400 dílcích. Datace pro Jana Mareše a Karla Adamce.'
+tldr: 'Největší česká průmyslová přehlídka 19. století v Praze. 17 vystavovatelů; centrem byla firma L. Hainz s věžními hodinami o 1400 dílcích. Datace pro Jana Mareše a Karla Adamce.'
 manualEdit: true
 originalUrl: "https://hodinarium-eu.pages.dev/zajimavosti/jubilejni-vystava-zemska-1891-hodinari"
 lastModified: "2026-12-28"
@@ -19,7 +19,7 @@ sourceCharset: "utf-8"
 scrapedAt: "2026-05-18T02:00:00.000Z"
 ---
 
-V roce **1891** se v Praze konala **Zemská jubilejní výstava království Českého** — největší cs průmyslová přehlídka 19. století, sto let po jubilejní výstavě 1791. Hodinářskou sekci v pravém křídle paláce průmyslového popsal dobový katalog výstavy:
+V roce **1891** se v Praze konala **Zemská jubilejní výstava království Českého** — největší česká průmyslová přehlídka 19. století, sto let po jubilejní výstavě 1791. Hodinářskou sekci v pravém křídle paláce průmyslového popsal dobový katalog výstavy:
 
 > „Výroba hodin zastoupena byla zdařile v pravém křídle paláce průmyslového, kde množství přesných a krásně pracovaných výrobků toho druhu kupilo se kolem velkolepé exposice věžních hodin Hainzových.“
 > — *Jubilejní výstava zemská království Českého v Praze 1891.* Hodinářský oddíl. [Google Books `S9tvQy_8o8EC`]
@@ -121,21 +121,21 @@ Stejně dobový katalog mylně uvádí „První kapesní hodiny sestrojil Norim
 
 ## Význam výstavy 1891
 
-Zemská jubilejní výstava 1891 byla **vrcholným manifestem české průmyslové vyspělosti** v rámci Rakouska-Uherska. Hodinářská sekce v paláci průmyslovém zdokumentovala **strukturu cs hodinářského řemesla** v okamžiku, kdy:
+Zemská jubilejní výstava 1891 byla **vrcholným manifestem české průmyslové vyspělosti** v rámci Rakouska-Uherska. Hodinářská sekce v paláci průmyslovém zdokumentovala **strukturu českého hodinářského řemesla** v okamžiku, kdy:
 
 - místní výroba kapesních hodinek **definitivně podlehla** švýcarské konkurenci (přechod na prodej a opravu)
-- výroba **věžních hodin** byla stále **doménou cs dílen** ([Hainz](/hodinari/ludvik-hainz), [Prokeš](/hodinari/jan-prokes), [Mareš](/hodinari/jan-mares), [Adamec](/hodinari/karel-adamec), [Hajný](/hodinari/hajny-patera), [Plný](/hodinari/ladislav-plny), [Donát](/hodinari/frantisek-donat-nymburk), [Štěpánovský](/hodinari/bartolomej-stepanovsky))
+- výroba **věžních hodin** byla stále **doménou českých dílen** ([Hainz](/hodinari/ludvik-hainz), [Prokeš](/hodinari/jan-prokes), [Mareš](/hodinari/jan-mares), [Adamec](/hodinari/karel-adamec), [Hajný](/hodinari/hajny-patera), [Plný](/hodinari/ladislav-plny), [Donát](/hodinari/frantisek-donat-nymburk), [Štěpánovský](/hodinari/bartolomej-stepanovsky))
 - **luxusní segment** ovládali pražští dvorní dodavatelé (Karel Suchý a synové)
 - nová generace **elektrických a elektromechanických hodin** se objevuje (V. Červený)
 
-Pro historickou rekonstrukci cs hodinářství 19. století je tento katalog **klíčový pramen** — jediné dochované strukturované hodnocení cs hodinářské produkce z období před první světovou válkou.
+Pro historickou rekonstrukci českého hodinářství 19. století je tento katalog **klíčový pramen** — jediné dochované strukturované hodnocení české hodinářské produkce z období před první světovou válkou.
 
 ## Reference
 
 - **Jubilejní výstava zemská království Českého v Praze 1891.** Hodinářský oddíl. Citace dostupná v digitalizované verzi na [Google Books](https://www.google.cz/books/edition/Jubilejn%C3%AD_v%C3%BDstava_zemsk%C3%A1_kr%C3%A1lovstv%C3%AD/S9tvQy_8o8EC?hl=en&gbpv=1&pg=PA587&printsec=frontcover), s. 587 a násl.
 - **Nosonovsky, M.** *Early Renaissance Concepts of Time and the Invention of Mechanical Clocks.* 2024. — moderní výklad počátků mechanických hodin (vyvrácení gerbertovské legendy).
 - **North, J.** *God's Clockmaker: Richard of Wallingford and the Invention of Time.* OUP 2005. — kontextová monografie o vrcholu středověkého hodinářství.
-- **Knespl, D.** *Progress versus Tradition – Traditional Craftsmanship and Attempts at Industrial Tower Clock Production in the Czech Lands in the 19th Century.* 2024. — analytická studie cs hodinářství 19. století (Prokeš, Hainz, Krečmer).
+- **Knespl, D.** *Progress versus Tradition – Traditional Craftsmanship and Attempts at Industrial Tower Clock Production in the Czech Lands in the 19th Century.* 2024. — analytická studie českého hodinářství 19. století (Prokeš, Hainz, Krečmer).
 
 ## Související
 

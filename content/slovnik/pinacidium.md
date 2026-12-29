@@ -9,10 +9,10 @@ varianty:
     doloženo: 'Balbín (Šlajer) 1681'
   - term: záměrná destička
     status: preferred
-    note: 'Moderní cs překlad — u astronomických přístrojů (astroláb, kvadrant) destička s otvorem či štěrbinou pro záměru.'
+    note: 'Moderní český překlad — u astronomických přístrojů (astroláb, kvadrant) destička s otvorem či štěrbinou pro záměru.'
   - term: dioptr
     status: preferred
-    note: 'Běžnější moderní cs termín pro záměrné zařízení s otvorem; u pinakidia jde o provrtanou (perforovanou) variantu.'
+    note: 'Běžnější moderní český termín pro záměrné zařízení s otvorem; u pinakidia jde o provrtanou (perforovanou) variantu.'
 prekladyDe:
   - term: Absehe
     genus: f

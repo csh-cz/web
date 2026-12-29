@@ -34,7 +34,7 @@ Sušický 1900 popisuje **remontoirní princip** doslovně: „tak že nestejná
 
 Synonyma:
 - **„hlavní péro“** (Sušický 1900) — primární pohonné péro (na rozdíl od pomocného v remontoiru)
-- **„tažné péro“** (Sladkovský 1947) — moderní cs primární
+- **„tažné péro“** (Sladkovský 1947) — primární moderní český termín
 - **„p. hodinní“** (Šumavský 1851 — Uhrfeder)
 - **„p. bicí“** (Sušický 1900 — Schlagfeder, pro bicí soukolí)
 

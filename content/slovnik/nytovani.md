@@ -5,7 +5,7 @@ kategorie: profese
 varianty:
   - term: nýtování
     status: preferred
-    note: 'Moderní cs odborný termín pro **mechanické spojování dvou dílů kovovým nýtem** (válcovým kolíkem zpěchovaným do roztažené hlavičky). Špatný 1882 systematicky pokrývá DE rodinu Niet-: Annieten (přinýtovati), Vernieten (zanýtovati), Nieten (nýtovati).'
+    note: 'Moderní český odborný termín pro **mechanické spojování dvou dílů kovovým nýtem** (válcovým kolíkem zpěchovaným do roztažené hlavičky). Špatný 1882 systematicky pokrývá DE rodinu Niet-: Annieten (přinýtovati), Vernieten (zanýtovati), Nieten (nýtovati).'
     doloženo: 'Špatný 1882; Skála (restaurátorské zprávy)'
   - term: nýtovati
     status: preferred

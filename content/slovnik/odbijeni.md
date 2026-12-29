@@ -50,7 +50,7 @@ references:
 
 ## Druhy odbíjení
 
-V cs hodinářské tradici se rozlišuje **podle toho, jaké časové úseky** stroj odbíjí:
+V české hodinářské tradici se rozlišuje **podle toho, jaké časové úseky** stroj odbíjí:
 
 | Druh | Vzor úderů |
 |---|---|

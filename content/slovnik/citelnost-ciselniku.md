@@ -5,7 +5,7 @@ kategorie: mechanika
 varianty:
   - term: čitelnost číselníku
     status: preferred
-    note: 'Souhrnný cs odborný termín pro **návrhovou kvalitu** ciferníku, která určuje, jak rychle a spolehlivě pozorovatel odečte čas. Klíčové parametry: rozeznatelnost ručiček (tvar, plocha, kontrast), čitelnost číslic (typografie, mezery, materiál povrchu), kontrast pozadí.'
+    note: 'Souhrnný český odborný termín pro **návrhovou kvalitu** ciferníku, která určuje, jak rychle a spolehlivě pozorovatel odečte čas. Klíčové parametry: rozeznatelnost ručiček (tvar, plocha, kontrast), čitelnost číslic (typografie, mezery, materiál povrchu), kontrast pozadí.'
     doloženo: 'Božek 1859, 1893, 1894; Benson 1863; Skála 2005; Havrnek 2009'
   - term: design ciferníku
     status: admitted
@@ -26,7 +26,7 @@ prekladyFr:
   - term: lisibilité du cadran
     genus: f
     zdroj: 'FR — Janvier 1811.'
-definice: 'Návrhová kvalita číselníku, která určuje **jak rychle a spolehlivě pozorovatel odečte čas**. Klíčové parametry: (1) **rozeznatelnost ručiček** — tvar, plocha, kontrast; (2) **čitelnost číslic** — typografie, mezery, materiál povrchu; (3) **kontrast pozadí** — barva ciferníku vůči číslicím a ručkám; (4) **pozorovací vzdálenost** — věžní 20–100 m vs interiérové 0,5–3 m. Téma je v cs literatuře pokryté zejména **Romualdem Božkem** (1859, 1893, 1894 — průkopnické formulace), **Petr Skálou** (2005 — pravidla rozpoznání ručiček na věžních ciferníkách) a **Jakubem Havrnkem** (2009, diplomová práce ČVUT FS — moderní designérský pohled). V mezinárodní literatuře: **J. W. Benson** (1863, britská tradice), **A.-L. Janvier** (1811, FR venkov), **Romuald Božek** v paralelě s Benson 1863 formuluje stejné zásady.'
+definice: 'Návrhová kvalita číselníku, která určuje **jak rychle a spolehlivě pozorovatel odečte čas**. Klíčové parametry: (1) **rozeznatelnost ručiček** — tvar, plocha, kontrast; (2) **čitelnost číslic** — typografie, mezery, materiál povrchu; (3) **kontrast pozadí** — barva ciferníku vůči číslicím a ručkám; (4) **pozorovací vzdálenost** — věžní 20–100 m vs interiérové 0,5–3 m. Téma je v české literatuře pokryté zejména **Romualdem Božkem** (1859, 1893, 1894 — průkopnické formulace), **Petr Skálou** (2005 — pravidla rozpoznání ručiček na věžních ciferníkách) a **Jakubem Havrnkem** (2009, diplomová práce ČVUT FS — moderní designérský pohled). V mezinárodní literatuře: **J. W. Benson** (1863, britská tradice), **A.-L. Janvier** (1811, FR venkov), **Romuald Božek** v paralelě s Benson 1863 formuluje stejné zásady.'
 pribuzne:
   - ciselnik
   - barokni-ciselnik
@@ -55,7 +55,7 @@ references:
     zoteroKey: 7D5UC346
   - bibKey: skalaCifernikyVeznichHodin2005
     title: 'Skála P., *Ciferníky věžních hodin na památkově chráněné architektuře*. Památky středních Čech 19, 2005, č. 2.'
-    note: 'Klíčový cs pramen — 5 pravidel pro rozpoznání ručiček na starých věžních ciferníkách (technické pravidlo, plocha ručky, vnitřní minutový kruh, atd.). Viz heslo [barokní číselník](/slovnik/barokni-ciselnik).'
+    note: 'Klíčový český pramen — 5 pravidel pro rozpoznání ručiček na starých věžních ciferníkách (technické pravidlo, plocha ručky, vnitřní minutový kruh, atd.). Viz heslo [barokní číselník](/slovnik/barokni-ciselnik).'
     key: skala-2005
   - bibKey: havrnekDesignKyvadlovychHodin2009
     title: 'Havrnek J., *Design kyvadlových hodin*. Diplomová práce ČVUT FS, Praha 2009.'
@@ -91,7 +91,7 @@ references:
 
 **Čitelnost číselníku** je návrhová kvalita ciferníku, která určuje, **jak rychle a spolehlivě pozorovatel odečte čas**. V tradiční hodinařině není dekorativní záležitostí, ale **funkční nutností** — věžní ciferník je čten ze vzdálenosti 20–100 m a špatný design znamená, že údaj nelze odečíst.
 
-Téma je v cs literatuře pokryté ze čtyř hlavních zdrojů, které se vzájemně doplňují:
+Téma je v české literatuře pokryté ze čtyř hlavních zdrojů, které se vzájemně doplňují:
 
 1. **Romuald Božek** (1859, 1893, 1894) — průkopnický funkcionalismus 19. století
 2. **J. W. Benson** (1863) — paralelní britská tradice

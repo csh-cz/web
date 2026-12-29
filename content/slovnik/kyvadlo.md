@@ -65,7 +65,7 @@ Pro přesné regulátory **kompenzace teploty**:
 - **invarové kyvadlo** (Guillaume ~1900) — slitina s minimální tepelnou roztažností
 - **křemenné kyvadlo** (Satori 1910) — ještě nižší roztažnost
 
-Šumavského 1851 polysemie: heslo „kývadl-iště, kývadl-o“ pokrývá **najednou** Pendel, Unruhe (= setrvačka), Perpendikel a Metronom. Diferenciace setrvačky a kyvadla nastala teprve ve Špatném 1882 a moderní cs.
+Šumavského 1851 polysemie: heslo „kývadl-iště, kývadl-o“ pokrývá **najednou** Pendel, Unruhe (= setrvačka), Perpendikel a Metronom. Diferenciace setrvačky a kyvadla nastala teprve ve Špatném 1882 a moderní češtině.
 
 ## Příbuzné termíny
 

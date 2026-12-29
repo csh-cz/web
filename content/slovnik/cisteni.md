@@ -5,11 +5,11 @@ kategorie: profese
 varianty:
   - term: čištění
     status: preferred
-    note: 'Moderní cs odborný termín. Špatný 1882 systematicky pokrývá: „Reinigen čistiti, ciditi; Reinigung f. čistění, cídění; R. der Uhr č. hodin.“ Klíčový restaurátorský úkon — typicky první krok po [demontáži](/slovnik/demontaz).'
+    note: 'Moderní český odborný termín. Špatný 1882 systematicky pokrývá: „Reinigen čistiti, ciditi; Reinigung f. čistění, cídění; R. der Uhr č. hodin.“ Klíčový restaurátorský úkon — typicky první krok po [demontáži](/slovnik/demontaz).'
     doloženo: 'Špatný 1882; Boukal 1958 Opravy hodinek; Skála 2019 Markvartice'
   - term: cídění
     status: archaic
-    note: 'Synonymum (Špatný 1882: „Reinigung f. čistění, cídění“). Etymologie z „cídit“ (= leštit, čistit kovy). V moderní cs hodinářské literatuře ustoupilo „čištění“.'
+    note: 'Synonymum (Špatný 1882: „Reinigung f. čistění, cídění“). Etymologie z „cídit“ (= leštit, čistit kovy). V moderní české hodinářské literatuře ustoupilo „čištění“.'
   - term: očištění
     status: preferred
     note: 'Procesuální forma — akt čištění (Skála 2019: „Důkladné očištění od nátěrů a poté nitroředidlem“).'

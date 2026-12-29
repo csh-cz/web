@@ -29,7 +29,7 @@ prekladyFr:
 varianty:
   - term: kotvový krok
     status: preferred
-    note: "Moderní cs (Bureš 1965, Martínek 1964); v užším smyslu = vratný kotvový (Hooke/Clement)."
+    note: "Moderní český termín (Bureš 1965, Martínek 1964); v užším smyslu = vratný kotvový (Hooke/Clement)."
   - term: vratný kotvový krok
     status: preferred
     note: "Plný název odlišující od klidového Grahamova kroku."
@@ -40,7 +40,7 @@ varianty:
     doloženo: "Království hodin: krok-kotvovy-clementuv"
   - term: hák anglický
     status: archaic
-    note: "Sušický 1900 a Království hodin uvádějí původní cs termín; označovalo právě vratný kotvový krok."
+    note: "Sušický 1900 a Království hodin uvádějí původní český termín; označovalo právě vratný kotvový krok."
     doloženo: "Království hodin: hák anglický (Robert Hooke 1666)"
   - term: chod kotvičný
     status: archaic

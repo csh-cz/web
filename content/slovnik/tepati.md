@@ -5,7 +5,7 @@ kategorie: bici
 varianty:
   - term: tepati
     status: archaic
-    note: 'Staročes. sloveso (Táborský 1570) v hodinářském významu: bíti, odbíjet (z praslovan. *těp-* = tloukat). V moderní cs zachováno jen v obecných významech (puls tepe, kovotepectví).'
+    note: 'Staročes. sloveso (Táborský 1570) v hodinářském významu: bíti, odbíjet (z praslovan. *těp-* = tloukat). V moderní češtině zachováno jen v obecných významech (puls tepe, kovotepectví).'
     doloženo: 'Táborský 1570'
   - term: hodiny tepou
     status: archaic
@@ -13,10 +13,10 @@ varianty:
     doloženo: 'Táborský 1570'
   - term: bíti
     status: preferred
-    note: 'Moderní cs sloveso (Sladkovský 1947, Bureš/MR).'
+    note: 'Moderní české sloveso (Sladkovský 1947, Bureš/MR).'
   - term: odbíjet
     status: preferred
-    note: 'Moderní cs primární — viz [odbíjení](/slovnik/odbijeni).'
+    note: 'Moderní český primární termín — viz [odbíjení](/slovnik/odbijeni).'
 prekladyDe:
   - term: schlagen
     zdroj: 'DE — bíti (Špatný 1882: Schlagen → bíti)'
@@ -44,7 +44,7 @@ references:
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Heslo Schlagen — DE odpovídající moderní cs „bíti“ / „odbíjet“; Táborského „tepati“ je staročes. ekvivalent.'
+    note: 'Heslo Schlagen — DE odpovídající modernímu českému „bíti“ / „odbíjet“; Táborského „tepati“ je staročes. ekvivalent.'
     key: spatny-1882
 ---
 

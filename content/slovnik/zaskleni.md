@@ -5,7 +5,7 @@ kategorie: profese
 varianty:
   - term: zasklení
     status: preferred
-    note: 'Moderní cs odborný termín pro **nasazení skleněné výplně** do skříně hodin (typicky kolem číselníku nebo víka pouzdra). Špatný 1882 specificky pokrývá: „Verglasen zasklili; Verglasung des Uhrkastens zasklení skříně na hodiny.“'
+    note: 'Moderní český odborný termín pro **nasazení skleněné výplně** do skříně hodin (typicky kolem číselníku nebo víka pouzdra). Špatný 1882 specificky pokrývá: „Verglasen zasklili; Verglasung des Uhrkastens zasklení skříně na hodiny.“'
     doloženo: 'Špatný 1882'
   - term: prosklení
     status: admitted

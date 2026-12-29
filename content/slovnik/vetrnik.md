@@ -6,7 +6,7 @@ kategorie: bici
 varianty:
   - term: větrník
     status: preferred
-    note: 'Primární cs odborný termín (Sladkovský 1947, Bureš 1965, Martínek–Řehoř 1964, Skála 2013+). Pozor: ne „větřík“ (= vánek). Větrník je **vzduchová brzda** s lopatkami.'
+    note: 'Primární český odborný termín (Sladkovský 1947, Bureš 1965, Martínek–Řehoř 1964, Skála 2013+). Pozor: ne „větřík“ (= vánek). Větrník je **vzduchová brzda** s lopatkami.'
     doloženo: 'Sladkovský 1947; Bureš 1965; Martínek–Řehoř 1964'
   - term: větrober
     status: archaic

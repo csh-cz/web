@@ -6,7 +6,7 @@ kategorie: mechanika
 varianty:
   - term: ručkové soukolí
     status: preferred
-    note: 'Primární cs odborný termín — Martínek–Řehoř 1964 systematicky (samostatná kapitola 6 „Ručkové soukolí“, obr. 66–68). Doloženo 9×.'
+    note: 'Primární český odborný termín — Martínek–Řehoř 1964 systematicky (samostatná kapitola 6 „Ručkové soukolí“, obr. 66–68). Doloženo 9×.'
     doloženo: 'Martínek–Řehoř 1964, kap. 6, s. 74–75'
   - term: rafičkový stroj
     status: archaic
@@ -63,7 +63,7 @@ references:
   - key: berner-zeigerwerk
     title: 'Berner — heslo „Zeigerwerk“'
     citace: 'Zeigerwerk n. minuterie n. f. motion work n. In der Uhr das Räderwerk, das unter dem Zifferblatt angeordnet ist und die Drehung des Minutenzeigers auf den Stundenzeiger überträgt.'
-    note: 'dictionary.fhs.swiss (ID 2218) — explicitní mapování DE Zeigerwerk ↔ FR minuterie ↔ EN motion work. POZOR: Berner Zeigerwerk je užší termín než cs „ukazovací stroj“ (= věžní distribuční ústrojí).'
+    note: 'dictionary.fhs.swiss (ID 2218) — explicitní mapování DE Zeigerwerk ↔ FR minuterie ↔ EN motion work. POZOR: Berner Zeigerwerk je užší termín než české „ukazovací stroj“ (= věžní distribuční ústrojí).'
 ---
 
 ## Výklad
@@ -123,4 +123,4 @@ Detail viz [minutová trubka](/slovnik/minutova-trubka).
 > — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „mobile / Drehteil“ ID 2228) — totožná trojice komponent jako Martínek-Řehoř 1964 kap. 6.
 
 > „**Zeigerwerk** n. **minuterie** n. f. **motion work** n. In der Uhr das **Räderwerk, das unter dem Zifferblatt angeordnet ist und die Drehung des Minutenzeigers auf den Stundenzeiger überträgt**.“
-> — BERNER, G.-A. *Illustriertes Fachlexikon der Uhrmacherei.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „Zeigerwerk“ ID 2218) — explicitní mapování DE Zeigerwerk ↔ FR minuterie ↔ EN motion work. **POZOR**: Berner *Zeigerwerk* je užší termín než cs „[ukazovací stroj](/slovnik/ukazovaci-stroj)“ (= věžní distribuční ústrojí).
+> — BERNER, G.-A. *Illustriertes Fachlexikon der Uhrmacherei.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „Zeigerwerk“ ID 2218) — explicitní mapování DE Zeigerwerk ↔ FR minuterie ↔ EN motion work. **POZOR**: Berner *Zeigerwerk* je užší termín než české „[ukazovací stroj](/slovnik/ukazovaci-stroj)“ (= věžní distribuční ústrojí).

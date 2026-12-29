@@ -29,7 +29,7 @@ varianty:
     doloženo: "Špatný 1882 (Unruhe); Sušický 1900"
   - term: lihýř
     status: archaic
-    note: 'Žargonový termín 19. století (Sušický 1900). **POZOR — terminologický překryv**: [lihýř](/slovnik/lihyr) má v moderním cs hodinářském úzu specifický význam **vahadlový oscilátor (foliot) — předchůdce kyvadla u věžních strojů 13.–17. století**, NE setrvačku. Použití „lihýř = setrvačka“ je zastaralé (Sušický) a v moderním kontextu zavádějící.'
+    note: 'Žargonový termín 19. století (Sušický 1900). **POZOR — terminologický překryv**: [lihýř](/slovnik/lihyr) má v moderním českém hodinářském úzu specifický význam **vahadlový oscilátor (foliot) — předchůdce kyvadla u věžních strojů 13.–17. století**, NE setrvačku. Použití „lihýř = setrvačka“ je zastaralé (Sušický) a v moderním kontextu zavádějící.'
 prekladyEn:
   - term: balance
   - term: balance wheel
@@ -64,7 +64,7 @@ kde *m* je hmotnost, *G* tíha setrvačky a *ρ* poloměr setrvačnosti (vzdále
 
 Praktický důsledek pro restaurátora: **dvě setrvačky stejného průměru a stejné tíhy nemusí mít stejný moment setrvačnosti**. Setrvačka s tlustými raménky a tenkou obroučkou má menší poloměr setrvačnosti než stejně těžká setrvačka s tenkými raménky a tlustou obroučkou — proto se přesné setrvačky konstruují jako **kolo s tenkými raménky a hutnou obroučkou** (případně s nálitky na obvodu), aby maximalizovaly moment setrvačnosti při minimální celkové hmotě.
 
-Klíčové: **moderní cs úzus je výhradně „setrvačka“**. Anglické *balance* / *balance wheel* je standardní překlad pro zahraniční literaturu, v dnešní české odborné literatuře se však **nepoužívá**. Starší autoři přejatý tvar znali: Špatný 1882 uvádí „balancier“, Sušický 1900 „vahadlo čili balance“. V ústním odborném žargonu se občas vyskytuje deminutivní *balancka*, ale ne v tištěné literatuře.
+Klíčové: **moderní český úzus je výhradně „setrvačka“**. Anglické *balance* / *balance wheel* je standardní překlad pro zahraniční literaturu, v dnešní české odborné literatuře se však **nepoužívá**. Starší autoři přejatý tvar znali: Špatný 1882 uvádí „balancier“, Sušický 1900 „vahadlo čili balance“. V ústním odborném žargonu se občas vyskytuje deminutivní *balancka*, ale ne v tištěné literatuře.
 
 Špatný 1882 překládá *Unruhe* jako **„vahadlo, balancier, setrvačník“** a *Balancier* jako **„vahadlo, lihýř, balancier“**; tvar **„nepokoj“** má jen ve spojení „točník nepokoje“ (*Unruhedrehstift*). Všechny tyto výrazy jsou dnes vzácné, ale validní v dobových citacích. Krečmer 1878 používá deminutiv **„setrváček“**. Šumavský 1851 setrvačku jako samostatný pojem ještě neměl — slučoval ji pod „kyvadlo“.
 
@@ -148,10 +148,10 @@ do běžné výroby — překážkou je **proces výroby** (ne samotný materiá
 **Reference (moderní materiály):**
 
 > „Tyto setrvačky jsou buď ocelové nebo z invaru, na jejichž zevním obvodu jest přitaven proužek mosazný.“
-> — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, s. 204–205. *(stav 1947 — bimetalická vrcholná forma; Glucydur a Nivarox v cs literatuře toho roku ještě neuvedeny)*
+> — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, s. 204–205. *(stav 1947 — bimetalická vrcholná forma; Glucydur a Nivarox v české literatuře toho roku ještě neuvedeny)*
 
 (Pro modernější materiály — Glucydur, Nivarox, křemík — primární
-prameny v cs hodinářské literatuře po 1947 nedostupné v této knihovně.
+prameny v české hodinářské literatuře po 1947 nedostupné v této knihovně.
 Doporučená sekundární literatura: Tardy *La Pendule Française*,
 Daniels *Watchmaking*, FH (Fédération de l'industrie horlogère
 suisse) technical bulletins.)

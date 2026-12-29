@@ -15,7 +15,7 @@ prekladyFr:
 varianty:
   - term: číselník
     status: preferred
-    note: "Moderní cs odborný úzus (Sladkovský 1947, Hajn 1953, Bureš 1965)."
+    note: "Moderní český odborný úzus (Sladkovský 1947, Hajn 1953, Bureš 1965)."
   - term: ciferník
     status: archaic
     note: "Kalk z DE Zifferblatt, v 19. století běžný."
@@ -36,7 +36,7 @@ atestace:
   - rok: 1947
     pramen: "Sladkovský"
     forma: "číselník"
-    note: "Sjednocení moderní cs terminologie — číselník nahrazuje ciferník."
+    note: "Sjednocení moderní české terminologie — číselník nahrazuje ciferník."
   - rok: 1965
     pramen: "Bureš"
     forma: "číselník"
@@ -75,7 +75,7 @@ crossRefs:
 
 U **astronomických číselníků** přestává být ciferník jen ukazatelem času a stává se **kosmografickým obrazem**. Ukazuje denní dráhu Slunce, znamení zvěrokruhu, fáze Měsíce, horizont, soumrak, kalendář a svátky. Rozdíl je zásadní: *běžný číselník říká **kolik je hodin**, astronomický číselník říká **jak je člověk zasazen do rytmu nebe***.
 
-Klíčovou cs monografií zůstává **Horský 1988** *Pražský orloj* (Panorama) — podrobná klasifikace evropských astronomických orlojů. **Šolc 2009** ji zjednodušuje na 4 typy (A astroláb/planisférium, B centrální kruhy, C smíšený, D anglický s otočnými kruhy). **Pražský orloj** patří k typu A; restaurátorský popis konstrukčních odchylek viz Skála 2013. **Olomoucký orloj** (Fabricius 1572–1575) představuje paralelní cs typologii.
+Klíčovou českou monografií zůstává **Horský 1988** *Pražský orloj* (Panorama) — podrobná klasifikace evropských astronomických orlojů. **Šolc 2009** ji zjednodušuje na 4 typy (A astroláb/planisférium, B centrální kruhy, C smíšený, D anglický s otočnými kruhy). **Pražský orloj** patří k typu A; restaurátorský popis konstrukčních odchylek viz Skála 2013. **Olomoucký orloj** (Fabricius 1572–1575) představuje paralelní českou typologii.
 
 Plný výklad — typologie A–D, stereografická projekce, Pražský orloj jako vzorový případ typu A, italská varianta s 4 soustřednými kruhy, čtyřiadvacetník, kalendárium, čtyři druhy zobrazeného času, **kritické rámování Šolc/Křížek vs Horský/Skála a rozdíl kosmologie × kosmografie** — viz heslo [**astronomický číselník**](/slovnik/astronomicky-ciselnik).
 
@@ -122,9 +122,9 @@ Věžní ciferník **není jen technický prvek** — je to **součást fasády*
 
 ### Konstrukční typy číselníku (chronologicky)
 
-**Terminologická poznámka:** dnes je preferovaný cs termín *číselník* (etymologicky z *číslo* + sufix *-ník* — čistě cs neologismus). Forma *ciferník* je archaismus, kalk z německého *Zifferblatt* přes románské *cifra* (původně arabsky *ṣifr* = „nula“).
+**Terminologická poznámka:** dnes je preferovaný český termín *číselník* (etymologicky z *číslo* + sufix *-ník* — čistě český neologismus). Forma *ciferník* je archaismus, kalk z německého *Zifferblatt* přes románské *cifra* (původně arabsky *ṣifr* = „nula“).
 
-Audit korpusu cs hodinářské literatury (full-text grep PDFů, 2026-05-14) ukazuje **jasný posun preference v průběhu 20. století**:
+Audit korpusu české hodinářské literatury (full-text grep PDFů, 2026-05-14) ukazuje **jasný posun preference v průběhu 20. století**:
 
 | Pramen | *číselník* | *ciferník* |
 |---|---|---|
@@ -135,7 +135,7 @@ Audit korpusu cs hodinářské literatury (full-text grep PDFů, 2026-05-14) uka
 | Martínek+Řehoř 1964 | 4×+ | **0×** |
 | Bureš 1974 | 10×+ | **0×** |
 
-Sušický 1900 oba termíny ještě střídá jako synonyma (mírně častěji *ciferník*); od **Sladkovský 1947** dále cs odborná literatura **rezolutně přechází na *číselník*** — žádný z auditovaných pramenů po 1947 *ciferník* nepoužívá.
+Sušický 1900 oba termíny ještě střídá jako synonyma (mírně častěji *ciferník*); od **Sladkovský 1947** dále česká odborná literatura **rezolutně přechází na *číselník*** — žádný z auditovaných pramenů po 1947 *ciferník* nepoužívá.
 
 NPÚ MIS Jičín 2016 detailně popisuje barokní číselníky kostela sv. Ignáce z Loyoly:
 
@@ -285,9 +285,9 @@ Dva detaily významné pro pochopení orlojního ciferníku:
 | **Hajn 1953** | **Číselník výhradně** (38× / 0×). Detail rozdělení moderní hodinky pod číselník (ručkové soukolí, hodinová a minutová ručka) |
 | **Boukal 1958** | **Číselník výhradně** (80× / 0×). Samostatná kapitola **„VIII. Číselník“** (str. 37) v obsahu opravárenské učebnice — postup snímání, čištění, smaltování, oprava |
 | **Martínek+Řehoř 1964** + DE edice *Mechanische Uhren* 1968 | Modernizující standardní termín *číselník* + systematický popis konstrukčních prvků hodinového stroje |
-| **Bureš 1974** | **Číselník výhradně** (10× / 0×). Učební text pro učební obor 0463 Hodinář — fixace moderního cs úzu |
+| **Bureš 1974** | **Číselník výhradně** (10× / 0×). Učební text pro učební obor 0463 Hodinář — fixace moderního českého úzu |
 
-Po komparativní analýze: **žádný cs autor 1900–1974 nemá samostatnou kapitolu „číselník věžních hodin“** — věž je pojímána jako exteriér konkrétní stavby, ne jako téma per se. Detail o ciferníku pochází z NPÚ MIS památkových dokumentů a Knesplových studií.
+Po komparativní analýze: **žádný český autor 1900–1974 nemá samostatnou kapitolu „číselník věžních hodin“** — věž je pojímána jako exteriér konkrétní stavby, ne jako téma per se. Detail o ciferníku pochází z NPÚ MIS památkových dokumentů a Knesplových studií.
 
 ### Německé prameny
 
@@ -341,7 +341,7 @@ Z Himmlerovy bibliografie 2006 a dalších:
 
 | Situace | Příklad |
 |---|---|
-| Středověká věž + novověký stroj + novodobý číselník | Většina cs venkovských kostelů |
+| Středověká věž + novověký stroj + novodobý číselník | Většina českých venkovských kostelů |
 | Gotický stroj + barokní číselník | (vzácné, ale doloženo u kostelních hodin po 1650) |
 | Původní číselník + pozdější minutová ručička | Standardní situace 18. → 19. století |
 | Historizující číselník 19. století napodobující středověk | „Velký Bratrský orloj“ stylizace |
@@ -576,7 +576,7 @@ Plné rozpracování všech zdrojů viz **[čitelnost číselníku](/slovnik/cit
 
 > — KNESPL, David. *Chyba planetního číselníku olomouckého orloje.* 2021.
 >
-> (Paralelní cs astronomický číselník + jeho konstrukční chyba.)
+> (Paralelní český astronomický číselník + jeho konstrukční chyba.)
 
 ## Související článek
 

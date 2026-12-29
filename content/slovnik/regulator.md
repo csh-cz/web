@@ -55,7 +55,7 @@ Tj. v 1900 byly v Praze (Klementinum) a Karlíně (vojenská invalidovna) instal
 
 ### 3. Šumavského „spravovák“ 1851
 
-Šumavský 1851 razil cs purismus **„spravovák“** (Regulator) — slovo se neujalo, moderní cs zachovala fonetický „regulátor“ / „regulator“ (latinský původ, mezinárodní).
+Šumavský 1851 razil český purismus **„spravovák“** (Regulator) — slovo se neujalo, moderní čeština zachovala fonetický „regulátor“ / „regulator“ (latinský původ, mezinárodní).
 
 ### Specifické typy regulátorů
 

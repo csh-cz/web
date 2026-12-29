@@ -5,7 +5,7 @@ kategorie: mechanika
 varianty:
   - term: barokní číselník
     status: preferred
-    note: 'Moderní cs odborný termín pro typ věžního číselníku **dominantní v Evropě 17.–18. století**, s charakteristickým schématem: dvě soustředné stupnice (vnější hodinová I–XII + vnitřní čtvrťová I–IIII) a dvě „prohozené“ ručky (delší hodinová + kratší minutová).'
+    note: 'Moderní český odborný termín pro typ věžního číselníku **dominantní v Evropě 17.–18. století**, s charakteristickým schématem: dvě soustředné stupnice (vnější hodinová I–XII + vnitřní čtvrťová I–IIII) a dvě „prohozené“ ručky (delší hodinová + kratší minutová).'
     doloženo: 'Skála 2005; NPÚ MIS Markvartice 2017; NPÚ Jičín 2016'
   - term: dvojkruhový věžní číselník
     status: admitted
@@ -33,7 +33,7 @@ pribuzne:
 references:
   - bibKey: skalaCifernikyVeznichHodin2005
     title: 'Skála P., *Ciferníky věžních hodin na památkově chráněné architektuře*. Památky středních Čech 19, 2005, č. 2.'
-    note: 'Klíčový cs pramen — typologie barokních ciferníků, 5 typů pozdějších úprav (A-E), pravidla rozpoznání ručiček, konkrétní české exempláře.'
+    note: 'Klíčový český pramen — typologie barokních ciferníků, 5 typů pozdějších úprav (A-E), pravidla rozpoznání ručiček, konkrétní české exempláře.'
     key: skala-2005
   - bibKey: npuMisMarkvartice2017
     title: 'NPÚ ÚOP Josefov, *Návrh na prohlášení věžních hodin kostela sv. Jiljí v Markvarticích za kulturní památku*. 24. 1. 2017.'
@@ -42,7 +42,7 @@ references:
   - bibKey: knesplRomualdBozekNeue2024
     title: 'Božek R., *Nové městské hodiny (Die neue Stadtuhr)*. 1859 (ed. Knespl 2024).'
     citace: '„Snadné a pohodlné odečítání času je vlastním účelem všech hodin a proto nejdůležitějším prvkem na vnější straně každých hodin zejména věžních nebo pouličních, jsou jejich číselníky. … Čím více se číslice prodlužují, tím kratší, a tedy méně viditelná je hodinová ručka což je rozhodně špatně.“'
-    note: 'Klíčové cs pravidlo design věžních ciferníků 19. století — vysvětluje logiku barokního schématu z hlediska čitelnosti z dálky.'
+    note: 'Klíčové české pravidlo design věžních ciferníků 19. století — vysvětluje logiku barokního schématu z hlediska čitelnosti z dálky.'
     key: bozek-1859
     zoteroKey: 99WRKNS4
 ---

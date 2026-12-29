@@ -29,7 +29,7 @@ prekladyFr:
 varianty:
   - term: elektronický krok
     status: preferred
-    note: "Generický cs termín pro celou třídu (od jednoduchých kontaktních přes quartz po GPS-synchronizované)."
+    note: "Generický český termín pro celou třídu (od jednoduchých kontaktních přes quartz po GPS-synchronizované)."
   - term: mikroprocesorový krok
     status: admitted
     note: "Specifický termín pro digitální řízení mikroprocesorem."

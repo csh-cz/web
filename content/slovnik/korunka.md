@@ -34,7 +34,7 @@ Kompletní mechanism (korunka + závitek + ratchet) se ustálil kolem
 1880 přestaly vyrábět v základní řadě (zůstaly jen u některých
 chronometrů a kapesních repeticí, kvůli tradici).
 
-Špatný 1882 dokumentuje terminologickou **trojici** v cs ekvivalentech:
+Špatný 1882 dokumentuje terminologickou **trojici** v českých ekvivalentech:
 - **Krone** → „koruna“ (obecně)
 - **Bügelkrone** → „korunka natahovací“ (s diminutivním tvarem pro
  kapesní hodinky)

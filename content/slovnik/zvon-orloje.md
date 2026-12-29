@@ -55,7 +55,7 @@ references:
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Hesla Glocke (zvon), Vorschlag (předbicí signál), Schlag- (bicí) — DE odpovídající rozdílu zvon × zvonec × cymbál v cs orlojní terminologii.'
+    note: 'Hesla Glocke (zvon), Vorschlag (předbicí signál), Schlag- (bicí) — DE odpovídající rozdílu zvon × zvonec × cymbál v české orlojní terminologii.'
     key: spatny-1882
 ---
 

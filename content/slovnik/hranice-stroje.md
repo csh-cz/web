@@ -13,10 +13,10 @@ varianty:
     doloženo: 'Táborský 1570'
   - term: rám stroje
     status: preferred
-    note: 'Moderní cs primární — viz [klecový rám](/slovnik/klecovy-ram) pro plnou typologii.'
+    note: 'Moderní český primární termín — viz [klecový rám](/slovnik/klecovy-ram) pro plnou typologii.'
   - term: klecový rám
     status: preferred
-    note: 'Specifický cs odborný termín pro typický rám věžních strojů 16.–18. století — viz [klecový rám](/slovnik/klecovy-ram).'
+    note: 'Specifický český odborný termín pro typický rám věžních strojů 16.–18. století — viz [klecový rám](/slovnik/klecovy-ram).'
   - term: kostra stroje
     status: admitted
 prekladyDe:

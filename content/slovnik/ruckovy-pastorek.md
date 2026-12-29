@@ -6,7 +6,7 @@ kategorie: mechanika
 varianty:
   - term: ručkový pastorek
     status: preferred
-    note: 'Primární cs odborný termín — Bureš 1965 (s. 85 tabulka, II. skupina č. 1) i Martínek–Řehoř 1964 (kap. 6 Ručkové soukolí, obr. 66–68).'
+    note: 'Primární český odborný termín — Bureš 1965 (s. 85 tabulka, II. skupina č. 1) i Martínek–Řehoř 1964 (kap. 6 Ručkové soukolí, obr. 66–68).'
     doloženo: 'Bureš 1965, s. 85; Martínek–Řehoř 1964, s. 74'
 prekladyDe:
   - term: Zeigertrieb
@@ -14,7 +14,7 @@ prekladyDe:
 prekladyEn:
   - term: motion-work pinion
   - term: cannon pinion
-    note: 'V Berner terminologii „cannon pinion“ — viz [minutová trubka](/slovnik/minutova-trubka). Funkčně totéž; v cs užíváme „ručkový pastorek“ pro motion-work komponentu.'
+    note: 'V Berner terminologii „cannon pinion“ — viz [minutová trubka](/slovnik/minutova-trubka). Funkčně totéž; v češtině užíváme „ručkový pastorek“ pro motion-work komponentu.'
 prekladyFr:
   - term: pignon de minuterie
     genus: m
@@ -64,7 +64,7 @@ $$\frac{z_1 \cdot z_3}{Z_2 \cdot Z_3} = \frac{1}{12}$$
 
 ### Vztah k Berner *cannon pinion*
 
-V Berner terminologii je *cannon pinion* (= [minutová trubka](/slovnik/minutova-trubka), *Minutenrohr*, *chaussée*) **dutý pastorek**, který funkčně odpovídá ručkovému pastorku. V cs hodinářské literatuře se však oba termíny rozlišují:
+V Berner terminologii je *cannon pinion* (= [minutová trubka](/slovnik/minutova-trubka), *Minutenrohr*, *chaussée*) **dutý pastorek**, který funkčně odpovídá ručkovému pastorku. V české hodinářské literatuře se však oba termíny rozlišují:
 - **[Minutová trubka](/slovnik/minutova-trubka)** — popisuje TVAR (dutý, koaxiální, na centrálním hřídeli) a obsahuje třecí spojení.
 - **Ručkový pastorek** — popisuje FUNKCI v ručkovém soukolí (vstupní pastorek do motion work).
 

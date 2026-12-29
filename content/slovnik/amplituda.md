@@ -5,7 +5,7 @@ kategorie: mechanika
 varianty:
   - term: amplituda
     status: preferred
-    note: 'Moderní cs odborný termín (Martínek-Řehoř 1964, kap. 1, s. 12): „Výchylka oscilátoru ze střední polohy do úvrati (tj. krajní polohy) se nazývá amplituda.“ Hajn 1953 ji systematicky používá s matematickým aparátem (53× výskytů).'
+    note: 'Moderní český odborný termín (Martínek-Řehoř 1964, kap. 1, s. 12): „Výchylka oscilátoru ze střední polohy do úvrati (tj. krajní polohy) se nazývá amplituda.“ Hajn 1953 ji systematicky používá s matematickým aparátem (53× výskytů).'
     doloženo: 'MR 1964 s. 12; Hajn 1953; Boukal 1958'
   - term: rozkyv
     status: admitted

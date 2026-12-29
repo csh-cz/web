@@ -37,7 +37,7 @@ Bureš 1965 dělí kola podle pozice:
 - **Soukolí II** — ručkové (převod na minutovou a hodinovou ručku)
 - **Soukolí III** — krokové (předání energie kroku)
 
-Šumavský 1851 razil pre-Špatný kalk **„kolostroj“** (= Räderwerk doslova „stroj z kol“) nebo polysémní **„ceví“** (kolektivum k cev = zub). Špatný 1882 zavedl moderní **„soukolí“** jako kratší český termín; ten se v moderní cs zachoval.
+Šumavský 1851 razil pre-Špatný kalk **„kolostroj“** (= Räderwerk doslova „stroj z kol“) nebo polysémní **„ceví“** (kolektivum k cev = zub). Špatný 1882 zavedl moderní **„soukolí“** jako kratší český termín; ten se v moderní češtině zachoval.
 
 Konstrukčně: kola jsou typicky **mosazná** s **ocelovými pastorky** (drobnými koly na hřídelích). U starších věžních strojů 17.–18. století se používaly **cévkové (lucernové) pastorky** (cylindrické s kolíčky místo zubů).
 

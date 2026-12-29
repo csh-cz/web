@@ -24,7 +24,7 @@ prekladyFr:
 varianty:
   - term: válcový krok
     status: preferred
-    note: 'Preferovaný moderní cs termín. Doloženo u Sušického 1900 („krok válcový čili cylindrový“).'
+    note: 'Preferovaný moderní český termín. Doloženo u Sušického 1900 („krok válcový čili cylindrový“).'
     doloženo: "Sušický 1900, s. 5"
   - term: válečkový krok
     status: admitted

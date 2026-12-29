@@ -5,7 +5,7 @@ kategorie: profese
 varianty:
   - term: konzervace
     status: preferred
-    note: 'Moderní cs odborný termín — restaurátorská metoda zaměřená na **stabilizaci stavu předmětu bez doplnění nebo obnovy** chybějících částí. Cílem je zastavit degradační procesy a uchovat předmět v současné podobě pro budoucnost.'
+    note: 'Moderní český odborný termín — restaurátorská metoda zaměřená na **stabilizaci stavu předmětu bez doplnění nebo obnovy** chybějících částí. Cílem je zastavit degradační procesy a uchovat předmět v současné podobě pro budoucnost.'
     doloženo: 'Klimszová & Chalupová 2021 (FKR); Masaryková univerzita (konzervátorská zpráva, Úvod do studia dějepisu)'
   - term: konzervátorský zásah
     status: preferred
@@ -34,7 +34,7 @@ pribuzne:
 references:
   - bibKey: klimszovaRestaurovaniModeluOlomouckeho2021
     title: 'Klimszová V., Chalupová J., *Restaurování modelu olomouckého orloje s přední malovanou deskou*. FKR — Fórum konzervátorů-restaurátorů, 2021, vol. XI, č. 1.'
-    note: 'Časopis FKR je primární cs odborné fórum konzervátorů-restaurátorů; restaurátorský zásah Klimszové & Chalupové explicitně rozlišuje konzervační (stabilizační) a restaurátorské (obnovující) prvky.'
+    note: 'Časopis FKR je primární české odborné fórum konzervátorů-restaurátorů; restaurátorský zásah Klimszové & Chalupové explicitně rozlišuje konzervační (stabilizační) a restaurátorské (obnovující) prvky.'
     key: klimszova-2021
     zoteroKey: 23F9IU29
   - bibKey: masarykovauniverzitaUvodStudiaDejepisua
@@ -46,7 +46,7 @@ references:
   - bibKey: komzakZehnJahreUhrenstube
     title: 'Komzak K., *Zehn Jahre Uhrenstube Aschau*. 2017.'
     citace: '„Ein wesentliches Merkmal der Museumsphilosophie der Uhrenstube Aschau besteht darin, dass… in erster Linie das Werk der Uhr… in seiner technischen, handwerklichen und gestalterischen Vielfalt gezeigt wird. Ziel der Restaurierung und Instandsetzung der Uhren ist neben deren Funktionsfähigkeit die weitgehende Erhaltung des Originalzustandes, ihrer Authentizität, des Zustandes in situ."'
-    note: 'DE most: Erhaltung des Originalzustandes = cs „konzervace originálního stavu“. Klíčová zásada muzejní filozofie hodinářských sbírek.'
+    note: 'DE most: Erhaltung des Originalzustandes = česky „konzervace originálního stavu“. Klíčová zásada muzejní filozofie hodinářských sbírek.'
     key: komzak-2017
     zoteroKey: P3I7CCYQ
 ---
@@ -86,7 +86,7 @@ V praxi je hodinový stroj často **konzervován** (např. originální klecový
 
 Hodinový stroj má **funkční charakter** — pokud je konzervován bez restaurování, **přestává fungovat** (zastavený stroj). Některé muzejní instituce (Uhrenstube Aschau — Komzak 2017) volí cestu **„konzervace originálního stavu in situ“** — stroj zůstává v původní lokaci, ale nedotčen restaurátorským zásahem. To je etická volba: **autentický stav vs funkčnost**.
 
-V cs praxi (Petr Skála) je dominantní přístup **restaurování s funkčním cílem** — historický stroj je uveden do provozu pro pokračující používání, ale s maximální péčí o originální díly.
+V české praxi (Petr Skála) je dominantní přístup **restaurování s funkčním cílem** — historický stroj je uveden do provozu pro pokračující používání, ale s maximální péčí o originální díly.
 
 ## Příbuzné termíny
 

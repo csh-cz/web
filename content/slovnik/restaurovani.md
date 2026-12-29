@@ -5,7 +5,7 @@ kategorie: profese
 varianty:
   - term: restaurování
     status: preferred
-    note: 'Moderní cs odborný termín, kanonizovaný restaurátorským právem (Zákon č. 20/1987 Sb., o státní památkové péči, § 14a). Označuje **návrat předmětu k jeho originální podobě** se zachováním autenticity; oproti [konzervaci](/slovnik/konzervace), která usiluje pouze o zachování stavu.'
+    note: 'Moderní český odborný termín, kanonizovaný restaurátorským právem (Zákon č. 20/1987 Sb., o státní památkové péči, § 14a). Označuje **návrat předmětu k jeho originální podobě** se zachováním autenticity; oproti [konzervaci](/slovnik/konzervace), která usiluje pouze o zachování stavu.'
     doloženo: 'Klimszová & Chalupová 2021 (FKR); Skála 2018, 2019, 2021 (restaurátorské zprávy)'
   - term: restaurátorský zásah
     status: preferred
@@ -52,7 +52,7 @@ references:
   - bibKey: komzakZehnJahreUhrenstube
     title: 'Komzak K., *Zehn Jahre Uhrenstube Aschau*. 2017.'
     citace: '„Die Entscheidung über die Art der Restaurierung hängt in erster Linie vom Zustand der Erhaltung und den Merkmalen von Veränderungsphasen des Werkes ab. … Ziel der Restaurierung und Instandsetzung der Uhren ist neben deren Funktionsfähigkeit die weitgehende Erhaltung des Originalzustandes.“'
-    note: 'DE most pro Restaurierung × Instandsetzung — distinkce zachována i v cs restaurování × oprava.'
+    note: 'DE most pro Restaurierung × Instandsetzung — distinkce zachována i v českém restaurování × oprava.'
     key: komzak-2017
     zoteroKey: P3I7CCYQ
   - bibKey: zakonPamatkovePece1987

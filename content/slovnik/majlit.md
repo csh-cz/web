@@ -18,10 +18,10 @@ varianty:
     note: 'Substantivum — chybný chod, odchylka.'
   - term: mýlit se
     status: preferred
-    note: 'Moderní cs obecný ekvivalent.'
+    note: 'Moderní český obecný ekvivalent.'
   - term: jít špatně
     status: preferred
-    note: 'Hovorový moderní cs ekvivalent pro chybný chod hodin.'
+    note: 'Hovorový moderní český ekvivalent pro chybný chod hodin.'
 prekladyDe:
   - term: fehlen
     zdroj: 'DE etymologický původ — chybět, mýlit se'

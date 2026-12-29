@@ -12,10 +12,10 @@ varianty:
     note: 'Mn. číslo (Táborský: „herštukové, v kterých čepové … jdou“).'
   - term: kalené ložisko
     status: preferred
-    note: 'Moderní cs popisný — kalená lůžková pánev.'
+    note: 'Moderní český popisný termín — kalená lůžková pánev.'
   - term: pánev čepu
     status: preferred
-    note: 'Moderní cs strojírenský — viz [hřídel](/slovnik/hridel).'
+    note: 'Moderní český strojírenský termín — viz [hřídel](/slovnik/hridel).'
 prekladyDe:
   - term: Härtstück
     genus: n
@@ -51,7 +51,7 @@ references:
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
   - bibKey: spatnyNemeckoceskySlovnikPro1882
     title: 'Špatný F., *Německo-český slovník pro hodináře a pouzdráře hodinářské*. 1882.'
-    note: 'Hesla Härtung, Lagerschale — DE odpovídající Táborského „herštuku“ jako kalené ložisko hodinového čepu. V moderní cs: kalené ložisko / pánev čepu.'
+    note: 'Hesla Härtung, Lagerschale — DE odpovídající Táborského „herštuku“ jako kalené ložisko hodinového čepu. V moderní češtině: kalené ložisko / pánev čepu.'
     key: spatny-1882
 ---
 

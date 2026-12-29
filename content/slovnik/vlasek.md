@@ -14,13 +14,13 @@ varianty:
     doloženo: 'Šumavský 1851 (adjektivní tvar; substantivum „vlásek“ dokládá už Špatný 1882)'
   - term: vlasová pružinka
     status: erroneous
-    note: "Popisná moderní varianta z DE Haarfeder / EN hairspring — v cs odborné literatuře nedoložená (0 výskytů), nepoužívat jako primární."
+    note: "Popisná moderní varianta z DE Haarfeder / EN hairspring — v české odborné literatuře nedoložená (0 výskytů), nepoužívat jako primární."
   - term: vlasová pružina
     status: erroneous
     note: "Viz vlasová pružinka."
   - term: balanční pružinka
     status: erroneous
-    note: "Kombinace anglicismu (balanc) a opisu; v cs odborné literatuře nedoložená."
+    note: "Kombinace anglicismu (balanc) a opisu; v české odborné literatuře nedoložená."
 prekladyDe:
   - term: Spirale
     genus: f
@@ -53,7 +53,7 @@ Konstrukční typy:
 
 Materiál: tradičně **kalená ocel** (Lutz 1847 razil kalený vlásek), pro nejjemnější hodinky **invar** nebo **Nivarox** (moderní slitina).
 
-**Moderní cs úzus je „vlásek“** (NE „vlasová pružinka“ jako primární!). Špatný 1882 překládá německé *Spirale* i *Spiralfeder* jediným slovem „vlásek“. „Vlasová pružinka“ je popisná moderní varianta, akceptovatelná, ale ne primární. Šumavský 1851 má ještě adjektivní formu **„pero vlasové“** (Haarfeder); Sušický 1900 už píše „vlásek čili spirála“.
+**Moderní český úzus je „vlásek“** (NE „vlasová pružinka“ jako primární!). Špatný 1882 překládá německé *Spirale* i *Spiralfeder* jediným slovem „vlásek“. „Vlasová pružinka“ je popisná moderní varianta, akceptovatelná, ale ne primární. Šumavský 1851 má ještě adjektivní formu **„pero vlasové“** (Haarfeder); Sušický 1900 už píše „vlásek čili spirála“.
 
 Princip izochronismu vlasové pružinky popsal **Édouard Phillips 1860** (terminální křivka pro Breguetův vlásek).
 

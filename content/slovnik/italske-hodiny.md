@@ -5,7 +5,7 @@ kategorie: astronomicke
 varianty:
   - term: italské hodiny
     status: preferred
-    note: 'Souhrnný cs termín pro **24hodinový systém počítaný od západu Slunce** (it. *ore italiche* / *all''italiana* / *dal tramonto* / *ab occasu Solis*). Užíván v Itálii od pol. 14. století do napoleonských válek; lokálně v Římě do roku 1846 (Quirinal), v některých kostelech jižní Itálie do 20. století (Arnaldi 2007).'
+    note: 'Souhrnný český termín pro **24hodinový systém počítaný od západu Slunce** (it. *ore italiche* / *all''italiana* / *dal tramonto* / *ab occasu Solis*). Užíván v Itálii od pol. 14. století do napoleonských válek; lokálně v Římě do roku 1846 (Quirinal), v některých kostelech jižní Itálie do 20. století (Arnaldi 2007).'
     doloženo: 'Šolc 2009, Pakosta 2009, Arnaldi 2006/2007'
   - term: ora italica
     status: preferred
@@ -24,7 +24,7 @@ varianty:
     note: 'Latinský termín ze 14.–16. století; označuje totéž ab-occasu počítání ve východní části Říše (Boemia, Slezsko, Rakousy). Bilfinger 1892 cituje pramen rozlišující *italský* (počítání od východu Slunce) a *český* (počítání od západu Slunce). Viz [hodiny celé / česká hodina](/slovnik/hodiny-celeorloje).'
   - term: italsko-boemská hodina
     status: admitted
-    note: 'Souborný moderní badatelský termín pro 24hodinový ab-occasu systém — používáno Ungererem 1926 („heures italiennes ou bohémiennes“), v cs literatuře Šolc 2009 jako „staročeský či italský čas“.'
+    note: 'Souborný moderní badatelský termín pro 24hodinový ab-occasu systém — používáno Ungererem 1926 („heures italiennes ou bohémiennes“), v české literatuře Šolc 2009 jako „staročeský či italský čas“.'
   - term: sistema orario a 6 ore
     status: preferred
     note: 'Italský termín pro **variantu** zavedenou papežem Klimentem VII. (doloženo k roku 1537): odbíjení 1–6 čtyřikrát denně (Arnaldi 2006, cit. Ranieri 1887). Užíváno zejména v Papežském státě a Neapolském království; Ungerer 1926 zaznamenává přežívání do počátku 20. století. Český ekvivalent NEEXISTUJE.'
@@ -109,7 +109,7 @@ references:
   - bibKey: hadravovaZazemiStaromestskehoOrloje2009
     title: 'Hadravová A., Hadrava P., *Zázemí staroměstského orloje v pražské astronomické škole*. Pokroky matematiky, fyziky a astronomie 54, 2009, č. 4.'
     citace: '„Podle staročeského času se nový den počítal od západu Slunce, tento čas je ostatně zobrazen i na vnějším ciferníku pražského staroměstského orloje. … Pak nastav stupeň Slunce nad západní almukantarát, jestliže orloj začíná svůj chod od západu Slunce, jako to činí naše orloje zde v Čechách, nebo nastav stupeň Slunce na čáru poledne, jestliže orloj, z kterého vycházíš, začíná od poledne." — Křišťan z Prachatic, *Užití astrolábu*, pravidla 12 a 49.'
-    note: 'Klíčové cs doložení — Křišťan z Prachatic explicitně rozlišuje pražský úzus (od západu Slunce) od jiných (od poledne). Doloženo k roku ~1407–1410, tj. paralelně se vznikem Pražského orloje.'
+    note: 'Klíčové české doložení — Křišťan z Prachatic explicitně rozlišuje pražský úzus (od západu Slunce) od jiných (od poledne). Doloženo k roku ~1407–1410, tj. paralelně se vznikem Pražského orloje.'
     key: hadravove-2009
   - bibKey: drabekOlomouckyOrloj1957
     title: 'Drábek J., *Olomoucký orloj*. Olomouc 1957.'
@@ -167,7 +167,7 @@ Alfred Ungerer v *Les horloges d'édifice* (1926) explicitně používá souborn
 > rappelle cette ancienne coutume."
 > — UNGERER, A. *Les horloges d'édifice*. Strasbourg 1926.
 
-Šolc 2009 a Křížek 2009 to v cs literatuře potvrzují:
+Šolc 2009 a Křížek 2009 to v české literatuře potvrzují:
 
 > „Italské hodiny, kterým se u nás říkalo **„staročeské“**. Den se
 > dělil na 24 hodin, ale 0 či 24 hodin bylo v okamžiku západu Slunce."
@@ -278,7 +278,7 @@ Na **Pražském orloji** je italský/staročeský 24h systém zobrazen na vněj�
 > — KŘIŠŤAN Z PRACHATIC. *Užití astrolábu*, prav. 12 a 49.
 > Cit. HADRAVOVÁ, HADRAVA. *Zázemí staroměstského orloje*. 2009.
 
-V cs literatuře dnes preferovaná synonyma: **česká hodina**, **staročeský čas**, **počet celého orloje** (Táborský 1570; viz [hodiny celé / česká hodina](/slovnik/hodiny-celeorloje)). Souborné označení *italsko-boemská hodina* (Bilfinger 1892, Šolc 2009) je akademicky korektní pro **paralelní jev** obou geografií.
+V české literatuře dnes preferovaná synonyma: **česká hodina**, **staročeský čas**, **počet celého orloje** (Táborský 1570; viz [hodiny celé / česká hodina](/slovnik/hodiny-celeorloje)). Souborné označení *italsko-boemská hodina* (Bilfinger 1892, Šolc 2009) je akademicky korektní pro **paralelní jev** obou geografií.
 
 ### Pozn. terminologická — italský vs babylonský
 
@@ -293,12 +293,12 @@ Bilfinger 1892 cituje středověký pramen, který paradoxně tvrdí, že **ital
 
 Tento rozpor s pozdějším územ 14.–19. století (kdy oba ab-occasu splynuly) je sám o sobě cenným dokladem **historické variability**. Pozdější ustálená terminologie:
 
-- **Italské hodiny** = od **západu** Slunce (Arnaldi 2007 — primární italská gnomonika; Ungerer 1926 — primární FR; Šolc 2009 — cs sekundární přehled)
+- **Italské hodiny** = od **západu** Slunce (Arnaldi 2007 — primární italská gnomonika; Ungerer 1926 — primární FR; Šolc 2009 — český sekundární přehled)
 - **Babylonské hodiny** = od **východu** Slunce (astronomický termín)
 - **České hodiny** = od **západu** Slunce (= italské; Bilfinger 1892, Drábek 1957)
 
 ## Příbuzné termíny
 
-[hodiny celé / česká hodina](/slovnik/hodiny-celeorloje) (cs paralelní termín) · [hodiny polouorlojní](/slovnik/hodiny-polouorlojni) (středoevropský 12h systém — protiklad) · [hodiny planetní](/slovnik/hodiny-planetni) (temporální nestejné hodiny — předchůdce) · [číselník](/slovnik/ciselnik) (Pražský orloj — čtyřiadvacetník)
+[hodiny celé / česká hodina](/slovnik/hodiny-celeorloje) (český paralelní termín) · [hodiny polouorlojní](/slovnik/hodiny-polouorlojni) (středoevropský 12h systém — protiklad) · [hodiny planetní](/slovnik/hodiny-planetni) (temporální nestejné hodiny — předchůdce) · [číselník](/slovnik/ciselnik) (Pražský orloj — čtyřiadvacetník)
 
 <!-- Obrázky: zatím chybí — k doplnění: čtyřiadvacetník Pražského orloje, Torre dell'Orologio Benátky, 6hodinový ciferník na italské fasádě — z Wikimedia Commons s plnou atribucí dle skill obrazky §6.1 -->
