@@ -25,7 +25,7 @@ Termín **„regulátor“** má v hodinářství dva smysly:
 
 ### 1. Regulátor jako součást konstrukce
 
-Sušický 1900 popisuje funkční schéma hodin v 5 kompolentech, kde **regulátor je 5. funkční jednotka**:
+Sušický 1900 popisuje funkční schéma hodin v 5 komponentech, kde **regulátor je 5. funkční jednotka**:
 
 > „...Regulátor čili řidič určuje periody kroku čili onu dobu, za kterou se má soukolí o nějaký počet zubů otočiti.“
 

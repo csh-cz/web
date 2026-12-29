@@ -95,11 +95,9 @@ const STATUS_CS: Record<string, string> = {
               .filter(Boolean).join(' — ');
             return (
               <span class="varianta" title={stripMarkdown(tooltip) || undefined}>
-                {term}
-                {status && (
+                {term}{status && ' '}{status && (
                   <span class={`varianta-badge varianta-status-${status}`}>{STATUS_CS[status] ?? status}</span>
-                )}
-                {i < data.varianty!.length - 1 ? ',' : ''}
+                )}{i < data.varianty!.length - 1 ? ',' : ''}
               </span>
             );
           })}

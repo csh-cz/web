@@ -1483,7 +1483,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Horsgill → Londýn',
     zeme: 'GB',
     shrnuti:
-      'Anglický hodinář (1673 Horsgill – 1751 Londýn), žák Thomase Tompiona. **Vynálezce Grahamova klidového kroku** (deadbeat escapement, 1720) — vylepšení kotvového kroku bez zpětného pohybu krokového kola. Vynálezce **roštového kompenzačního kyvadla** (5 prutů: 3 ocel + 2 zinek) a **rtuťového kompenzačního kyvadla**. Jeho krok dodnes dominuje konstrukci přesných pendlovek a kvalitních věžních hodin.',
+      'Anglický hodinář (1673 Horsgill – 1751 Londýn), žák Thomase Tompiona. **Vynálezce Grahamova klidového kroku** (deadbeat escapement, 1715) — vylepšení kotvového kroku bez zpětného pohybu krokového kola. Vynálezce **rtuťového kompenzačního kyvadla** (1721). Sladkovský (1947) mu připisuje i kyvadlo roštové, jehož autorem byl podle ostatní literatury John Harrison (kolem 1726). Jeho krok dodnes dominuje konstrukci přesných pendlovek a kvalitních věžních hodin.',
     relatedSlugs: ['grahamuv-krok'],
     era: 'baroko',
   },

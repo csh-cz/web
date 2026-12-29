@@ -79,7 +79,7 @@ v Casablance.
 
 ## Dočasné výstavy
 
-V průběhu roku **2015** proběhly v galerii dvě tématické výstavy:
+V průběhu roku **2015** proběhly v galerii dvě tematické výstavy:
 
 - [Miniatury ve tvaru kostky](/virtualni-muzeum/kostky) — soubor MUDr. Adama
 - [Nonsens](/kronika/nonsens2015) — díla různých autorů (prodlouženo na neurčito)

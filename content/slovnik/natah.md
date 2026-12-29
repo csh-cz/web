@@ -76,7 +76,7 @@ Elektromotor (50/60 Hz nebo stejnosměrný) periodicky zdvihne závaží do horn
 
 ### 4. Elektromagnetický nátah
 
-Hodiny **bez závaží ani pružiny** — pohyb kyvadla je periodicky **dopuzován elektromagnetem**, který se aktivuje při průchodu kyvadla středem (kontakty na podstavci). Energie z baterie přes magnetické pole.
+Hodiny **bez závaží ani pružiny** — pohyb kyvadla je periodicky **poháněn elektromagnetem**, který se aktivuje při průchodu kyvadla středem (kontakty na podstavci). Energie z baterie přes magnetické pole.
 
 **Příklady:** Hippovy chronografy (1862+), Bulle (1920+), Eureka (1907+).
 

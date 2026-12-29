@@ -29,7 +29,7 @@ Bohužel některé loňské exponáty již v expozici nebudou. To se týká repl
 - stroj věžních hodin - [Horní Prysk](/sbirka/karta/inv-A006-vezni-michael-christ)
 - [věžní rozvody](/sbirka/karta/inv-A002-vezni-prokes-1868-soubor) z obce Svinky, samostatné ručkové převody, rozvodové tyče a pod.
 
-- Nová produkce je zastoupena skeletovými hodinymi Kavalír (více na [samostatné stránce](http://www.kavalir.cz/hodiny/)) a také poněkud bláznivými hodinami s indikací času cyklistickým řetězem v čtvrtorlojním dělení (2. obrázek vpravo).
+- Nová produkce je zastoupena skeletovými hodinami Kavalír (více na [samostatné stránce](http://www.kavalir.cz/hodiny/)) a také poněkud bláznivými hodinami s indikací času cyklistickým řetězem v čtvrtorlojním dělení (2. obrázek vpravo).
 
 ## Hlavní zvonařské exponáty:
 

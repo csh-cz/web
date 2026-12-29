@@ -14,8 +14,7 @@ prekladyFr:
   - term: roue de compte
 varianty:
   - kolo závěrkové (Sladkovský 1947)
-  - "počíetnice / početnice (Špatný 1882)"
-  - archaicky)
+  - "početnice (Špatný 1882, archaicky)"
   - závěrník
 definice: "Plochý kotouč bicího stroje s neravnoměrně rozdělenými zářezy nebo zuby na věnci, který určuje, **kolik úderů** kladívka odbije na danou hodinu. Otočí se obvykle jednou za 12 hodin."
 pribuzne:

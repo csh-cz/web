@@ -20,7 +20,7 @@ Existují dva hlavní typy natahování a to **natahování motorem** a natahov�
 
 ## Natahování motorem
 
-Výkonová škála elektromotorů je poměrně široká. Od výkonných motorů zdvihajících závaží věžních hodin, přes indukční elektromotorky například ve spínacích hodinách po bateriové elektromotůrky v hodinách stolních. Zajímavý příklad je natahování indukčním motorem [Ferramo (Ferraris)](/konstrukce/ferramo) na samostatné stránce. Zajímavá je i historie, kdy se o prventví v konstrukci indukčního motoru soudil právě Galileo Ferraris a Nikola Tesla.
+Výkonová škála elektromotorů je poměrně široká. Od výkonných motorů zdvihajících závaží věžních hodin, přes indukční elektromotorky například ve spínacích hodinách po bateriové elektromotůrky v hodinách stolních. Zajímavý příklad je natahování indukčním motorem [Ferramo (Ferraris)](/konstrukce/ferramo) na samostatné stránce. Zajímavá je i historie, kdy se o prvenství v konstrukci indukčního motoru soudil právě Galileo Ferraris a Nikola Tesla.
 
 Uveďme několik dalších trochu kuriózních příkladů motorového natahování. První příklad pochází z **[ateliéru restaurování věžních hodin](http://www.veznihodiny.cz/ukaz19.htm)** ak. soch. Melánie a Petra Skálových. Ateliér provádí většinou restaurovaných věžních hodinových strojů a **připojení na automatické natahovacího zařízení** a zařízení korekční, které synchronizuje věžní hodiny s přesným časem podle radiového signálu DCF. Za kuriózní považujeme zejména to, že natahovací mechanizmus je přidán s minimálním zásahem do historického stroje a lze ho kdykoliv demontovat. O unikátním korekčním zařízení více v části o dalším využití elektřiny a samozřejmě na [**vlastním webu ateliéru**](http://www.veznihodiny.cz/)!
 

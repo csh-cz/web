@@ -351,7 +351,7 @@ export const kroky: Krok[] = [
   {
     slug: 'earnshawuv-krok',
     jmeno: 'Earnshawův chronometrický krok',
-    aliasy: ['Earnshawův krok', 'krok chronometrický earnshawův', 'spring detent escapement', 'chronometer escapement'],
+    aliasy: ['Earnshawův krok', 'krok chronometrický Earnshawův', 'spring detent escapement', 'chronometer escapement'],
     vynalezce: 'Thomas Earnshaw',
     rok: 'kolem 1780',
     shrnuti:

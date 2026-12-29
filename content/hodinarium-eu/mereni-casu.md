@@ -8,7 +8,7 @@ tags:
   - atomove
   - popularizace
 originalUrl: "https://hodinarium.eu/mereni_casu.htm"
-lastModified: "2026-12-28"
+lastModified: "2026-12-29"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:04.915Z"
 tldr: 'Souhrn astronomických a fyzikálních základů časomíry: tropický a siderický rok, hvězdný čas, UT, atomová sekunda, pásma, datová mez i kalendářní soustavy s ukázkovými výpočty zeměpisné délky.'
@@ -22,7 +22,7 @@ Měření času dělá lidstvu problémy, neboť sluneční soustava je nehomoge
 
 **Tropický rok** je doba mezi dvěma následnými průchody Slunce jarním bodem. Jarní bod se vůči dané hvězdě během roku posouvá.
 
-**Astronomická sekunda** je velice malá část tropického roku, konkrétně jeho 1/31 556 925,97474 (pro začátek roku 1900). Podle mezinárodně přijaté definice z roku 1967 sekunda jako jednotka času je doba trvání 9 192 631 770 period záření, odpovídajícího přechodu mezi dvěma hladinami v jemné struktuře atomu cesia 133.
+**Astronomická sekunda** je velice malá část tropického roku, konkrétně jeho 1/31 556 925,97474 (pro začátek roku 1900). Podle mezinárodně přijaté definice z roku 1967 sekunda jako jednotka času je doba trvání 9 192 631 770 period záření, odpovídajícího přechodu mezi dvěma hladinami ve velmi jemné struktuře atomu cesia 133.
 
 Čas, který rovnoměrně plyne, se liší od času středního slunečního. V roce 1975 narostl rozdíl efemeridový čas - střední sluneční na 44 sekund!
 
@@ -55,7 +55,7 @@ Při měření času **v živých organismech** máme během jednotlivých čás
 
 Otázky času v živé a neživé přírodě jsou spjaty s prostředím, ve kterém se nacházejí.
 
-Čas jako trvání má nesmírné množství proměnlivých podob podle toho, jakým způsoben měříme jeho část. Rytmus času si můžeme za určitých podmínek představit jako neměnný a pak se jím řídit.
+Čas jako trvání má nesmírné množství proměnlivých podob podle toho, jakým způsobem měříme jeho část. Rytmus času si můžeme za určitých podmínek představit jako neměnný a pak se jím řídit.
 
 Z hlediska newtonovské mechaniky považujeme čas za veličinu, která se mění tím, že narůstá. Čas je nutno vztáhnout k souřadné soustavě a zavést počátek.
 
@@ -63,9 +63,9 @@ V **efemeridovém času** je základním jevem rotace Země, z níž byla odvoze
 
 ## HVĚZDNÝ ČAS
 
-Hvězdný čas Q je **hlavním časem** a je **rovný hodinovému úhlu jarního bodu** ^, resp. je roven rektascenzi hvězdy v okamžiku její horní kulminace. Je to tedy vlastně úhel mezi rovinou místního poledníku a rovinou koluru rovnodennosti, udávaný zpravidla v časové míře.
+Hvězdný čas $\Theta$ je **hlavním časem** a je **rovný hodinovému úhlu jarního bodu**, resp. je roven rektascenzi hvězdy v okamžiku její horní kulminace. Je to tedy vlastně úhel mezi rovinou místního poledníku a rovinou koluru rovnodennosti, udávaný zpravidla v časové míře.
 
-V okamžiku horní kulminace jarního bodu je na místním poledníku 0 h 0 min 0 s místního hvězdného času. Jestliže je hodinový úhel jarního bodu roven 15° čili 1 hodině, pak je místní hvězdný čas 1 h a kulminují hvězdy s rektascenzí a = 1 h.
+V okamžiku horní kulminace jarního bodu je na místním poledníku 0 h 0 min 0 s místního hvězdného času. Jestliže je hodinový úhel jarního bodu roven 15° čili 1 hodině, pak je místní hvězdný čas 1 h a kulminují hvězdy s rektascenzí $\alpha$ = 1 h.
 
 Je-li hvězdný čas vázán na skutečný, okamžitý jarní bod, mluvíme o **pravém hvězdném času.** Jarní bod však následkem nutace osciluje kolem své střední polohy, a proto zavádíme střední jarní bod, které nutaci nepodléhá, a dostaneme **střední hvězdný čas.**
 
@@ -93,11 +93,11 @@ Slunce se zdánlivě po ekliptice nepohybuje rovnoměrně, což je následek dru
 
 **Pravé Slunce** vykonává zdánlivý roční pohyb po ekliptice, avšak podle druhého Keplerova zákona nerovnoměrně. Proto není **pravý sluneční čas,** který definujeme jako hodinový úhel pravého Slunce, stejně dlouhý. Země se pohybuje v přísluní nejrychleji a naopak v odsluní nejpomaleji. Proto **pravý sluneční den**, doba mezi dvěma po sobě následujícími dolními kulminacemi pravého Slunce, není vždy stejně dlouhý (v létě je kratší než v zimě).
 
-**Místní pravý sluneční čas** lze měřit pouze pomocí **[slunečních hodin](/slovnik/slunecni-hodiny).** Jejich základní částí je **polos,** stínová tyč rovnoběžná se zemskou osou. Na severní polokouli směřuje polos k severnímu světovému pólu a s vodorovnou rovinou svírá úhel rovný místní zeměpisné šírce j. Polos vrhá svůj stín na číselník a ukazuje tím čas. Podle polohy číselníku rozdělujeme [sluneční hodiny](/slovnik/slunecni-hodiny) na
+**Místní pravý sluneční čas** lze měřit pouze pomocí **[slunečních hodin](/slovnik/slunecni-hodiny).** Jejich základní částí je **polos,** stínová tyč rovnoběžná se zemskou osou. Na severní polokouli směřuje polos k severnímu světovému pólu a s vodorovnou rovinou svírá úhel rovný místní zeměpisné šířce $\varphi$. Polos vrhá svůj stín na číselník a ukazuje tím čas. Podle polohy číselníku rozdělujeme [sluneční hodiny](/slovnik/slunecni-hodiny) na
 
 - **rovníkové** - rovina číselníku je rovnoběžná s rovníkem, číselník je kolmý na polos, jež je rovnoběžný se zemskou osou, číselník má dělení po 15°;
 - **vertikální** — rovina číselníku je svislá a měla by být orientována na jih, polos s ní svírá úhel $90° - \varphi$, úhly $\beta$ mezi poledníkovým směrem a čarami číselníku se vypočtou pomocí vzorce $\operatorname{tg}\beta = \operatorname{tg}\alpha \cdot \cos\varphi$, kde se za $\alpha$ postupně dosazují násobky 15°;
-- **horizontální** — rovina číselníku je vodorovná a polos s ní svírá úhel zeměpisné šírky, úhly $\beta$ se vypočtou vzorcem $\operatorname{tg}\beta = \operatorname{tg}\alpha \cdot \sin\varphi$.
+- **horizontální** — rovina číselníku je vodorovná a polos s ní svírá úhel zeměpisné šířky, úhly $\beta$ se vypočtou vzorcem $\operatorname{tg}\beta = \operatorname{tg}\alpha \cdot \sin\varphi$.
 
 Protože je pravý sluneční čas k měření nevhodný, byl zaveden **střední sluneční čas,** který se řídí fiktivním **středním Sluncem.**
 
@@ -131,7 +131,7 @@ Tropický rok trvá 365,2422 středních slunečních dnů, ale hvězdný rok 36
 
 Základem určování efemeridního času je místní poledník. Kulminace Slunce, hvězd a jarního bodu je přirozeným počátkem času. Jde tedy o určení poledníku, podle kterého budeme určovat čas pravý sluneční, oba sluneční střední a čas hvězdný.
 
-Každé místo na Zemi má svůj místní čas (pravý a střední). Až do 19. století se užívalo pravých místních časů. Časová pásma, jak je známe dnes, byla zavedena až na konferenci ve Washingtonu roku 1883.
+Každé místo na Zemi má svůj místní čas (pravý a střední). Až do 19. století se užívalo pravých místních časů. Časová pásma, jak je známe dnes, byla zavedena až na konferenci ve Washingtonu roku 1884.
 
 Pásmový čas se liší celistvým počtem hodin od základního času, kterým je čas na základním greenwichském poledníku. Každý z poledníků má právo být základním poledníkem. Základní poledníky se střídají po 15° (Země je tedy rozdělena na 24 sférických dvojúhelníků) a základní pásmo se rozkládá 7,5° na východ a 7,5° na západ od Greenwiche.
 
@@ -170,7 +170,7 @@ Smluvený čas je obvykle čas sousedního východního pásma a jeho typickým 
 
 ## VYUŽITÍ ČASU PRO URČENÍ ZEMĚPISNÉ DÉLKY
 
-Každému místu na Zemi přísluší určitá zeměpisná délka, která je dána úhlovou vzdáleností l mezi rovinou nultého (greenwichského) poledníku a rovinou místního poledníku příslušného k danému místu pozorování. Úhel l lze převést na rozdíl místních časů. Platí, že **zeměpisné délky dvou míst na Zemi se liší o tolik, o kolik se liší jejich místní časy.** Pro převod úhlové míry na časovou a naopak platí, že:
+Každému místu na Zemi přísluší určitá zeměpisná délka, která je dána úhlovou vzdáleností $\lambda$ mezi rovinou nultého (greenwichského) poledníku a rovinou místního poledníku příslušného k danému místu pozorování. Úhel $\lambda$ lze převést na rozdíl místních časů. Platí, že **zeměpisné délky dvou míst na Zemi se liší o tolik, o kolik se liší jejich místní časy.** Pro převod úhlové míry na časovou a naopak platí, že:
 
 | Časový rozdíl | Úhlový rozdíl |
 |---|---|
@@ -195,21 +195,21 @@ kde $T_{sl}$ je střední čas poledníku $\lambda$ a $T_{sG}$ střední čas gr
 
 ***Příklady:***
 
-- Na poledníku l dne 28. listopadu v pravé poledne ukazoval chronometr 4 h 20 min středního greenwichského času. Podle Hvězdářské ročenky nastává tento den pravé poledne v 11 h 48 min středního slunečního času.
+- Na poledníku $\lambda$ dne 28. listopadu v pravé poledne ukazoval chronometr 4 h 20 min středního greenwichského času. Podle Hvězdářské ročenky nastává tento den pravé poledne v 11 h 48 min středního slunečního času.
 
-Řešení: l = 11h 48min – 4h 20min = 7h 28min \* 15° = + 112°, tj. 112° v. d.
+Řešení: $\lambda$ = 11h 48min – 4h 20min = 7h 28min \* 15° = + 112°, tj. 112° v. d.
 
-- Na poledníku l dne 22. srpna v pravé poledne ukazoval chronometr nařízený na střední sluneční čas Greenwiche 19 h 40 min. Bylo zjištěno, že pravé poledne nastává tento den ve 12 h 03 min středního slunečního času.
+- Na poledníku $\lambda$ dne 22. srpna v pravé poledne ukazoval chronometr nařízený na střední sluneční čas Greenwiche 19 h 40 min. Bylo zjištěno, že pravé poledne nastává tento den ve 12 h 03 min středního slunečního času.
 
 Řešení:
 
-l = 12h 03min – 19h 40min = – 7h 37min \* 15° = – 114° 15’, tj. 114° 15’ z. d.
+$\lambda$ = 12h 03min – 19h 40min = – 7h 37min \* 15° = – 114° 15’, tj. 114° 15’ z. d.
 
-- Oba dva příklady lze řešit i takovýmto způsobem. Když je na greenw. poledníku 11 h 48 min středního času, je tam vlastně 12 h pravého času. Odečtením 12 h od 11 h 48 min dostaneme rozdíl – 12 min. Když je tedy na greenw. poledníku 4 h 20 min středního času, je tam vlastně 4 h 32 min pravého času. V tuto dobu je na poledníku l 12 h pravého času. Odečtením pravého času Greenwiche od pravého času poledníku  dostaneme 7 h 28 min. A 7 h 28 min \* 15° = + 112°.
+- Oba dva příklady lze řešit i takovýmto způsobem. Když je na greenw. poledníku 11 h 48 min středního času, je tam vlastně 12 h pravého času. Odečtením 12 h od 11 h 48 min dostaneme rozdíl – 12 min. Když je tedy na greenw. poledníku 4 h 20 min středního času, je tam vlastně 4 h 32 min pravého času. V tuto dobu je na poledníku $\lambda$ 12 h pravého času. Odečtením pravého času Greenwiche od pravého času poledníku $\lambda$ dostaneme 7 h 28 min. A 7 h 28 min \* 15° = + 112°.
 
 ### Určování zeměpisné délky pomocí hvězd
 
-Čeká se na horní kulminaci hvězdy a na astronomických hodinách se přečte hvězdný čas na srovnávacím (greenwichském) poledníku o. V Hvězdářské ročence se vyhledá rektascenze  hvězdy, která je rovna v okamžiku kulminace místnímu hvězdnému času . Pro zeměpisnou délku platí vztah
+Čeká se na horní kulminaci hvězdy a na astronomických hodinách se přečte hvězdný čas na srovnávacím (greenwichském) poledníku $\Theta_0$. V Hvězdářské ročence se vyhledá rektascenze $\alpha$ hvězdy, která je rovna v okamžiku kulminace místnímu hvězdnému času $\Theta$. Pro zeměpisnou délku platí vztah
 
 $$
 \lambda = \Theta - \Theta_0
@@ -217,7 +217,7 @@ $$
 
 ***Příklad:***
 
-- V okamžiku horní kulminace hvězdy Vega ukazovaly na poledníku  hodiny 11 h 57 min hvězdného času greenw. poledníku. Rektascenze Vegy  = 18 h 37 min.
+- V okamžiku horní kulminace hvězdy Vega ukazovaly na poledníku $\lambda$ hodiny 11 h 57 min hvězdného času greenw. poledníku. Rektascenze Vegy $\alpha$ = 18 h 37 min.
 
 Řešení: 18h 37min – 11h 57min = 6h 40min \* 15° = + 100°, tj. 100° v. d.
 
@@ -232,13 +232,13 @@ $$
 $\varphi = 90° + \delta - h$, přičemž výšku Slunce $h$ určíme pomocí např. 1 metr dlouhého klacku, který zabodneme kolmo do země. Změříme délku stínu (2,4 m), který klacek vrhá a přes tangentu vypočteme $h$, tedy
 
 $$
-\operatorname{tg} h = \frac{1}{2{,}4} \quad\Rightarrow\quad h = 23°\,27'
+\operatorname{tg} h = \frac{1}{2{,}4} \quad\Rightarrow\quad h = 22°\,37'
 $$
 
 Zeměpisná šířka, na které se nacházíme je tedy
 
 $$
-\varphi = 90° + (-23°\,27') - 23°\,27' = 43°\,56'
+\varphi = 90° + (-23°\,27') - 22°\,37' = 43°\,56'
 $$
 
 **Určení zeměpisné délky:**
@@ -283,11 +283,11 @@ V **Persii** a některých částech **Indie** byl užíván solární kalendá�
 
 Nejstarší římský kalendář začínal březnem (*Martius*) a měl 10 měsíců o celkem 304 dnech. Později byl rok římského kalendáře prodloužen na měsíců 12 a měl celkem 355 dnů. Čtyři roky tvořili cyklus, v němž byl rozdíl oproti tropickému roku vyrovnáván vložením dvou měsíců.
 
-Římský kalendář byl modifikován Gaiem Juliem Caesarem, a to tak, že solární rok má 12 měsíců po 365 dnech, přičemž každý čtvrtý rok se stal přestupný, přičemž muselo jíž o letopočet dělitelný čtyřmi. **Juliánský kalendář** však nevyrovnával rozdíly mezi občanským a tropickým rokem (občanský rok byl o 11 min 14 s delší).
+Římský kalendář byl modifikován Gaiem Juliem Caesarem, a to tak, že solární rok má 12 měsíců po 365 dnech, přičemž každý čtvrtý rok se stal přestupný, přičemž muselo jít o letopočet dělitelný čtyřmi. **Juliánský kalendář** však nevyrovnával rozdíly mezi občanským a tropickým rokem (občanský rok byl o 11 min 14 s delší).
 
 ### Gregoriánský (řehořský) kalendář
 
-Po 128 letech od zavedení juliánského kalendáře Římané zjistili, že se jarní rovnodennost se posunula o den zpět. V 16. století byla jarní rovnodennost dokonce již 11. března. Proto církevní astronomové apelovali na papeže na odtržení od tohoto kalendáře. Roku 1582 byla provedena reforma kalendáře tak, že ihned po 4. říjnu následoval 15. říjen. Dále bylo nařízeno, aby roky, jimiž končí století, byly přestupné jen tehdy, jsou-li dělitelné 400 (přestupné byly zatím jen 1600 a 2000). Průměrná délka gregoriánského roku je tak 365,2425 dne, tj. tento rok je pouze o 26 s delší než rok tropický. Tímto krokem se zajistilo, že teprve v roce 4840 vzroste rozdíl mezi dnem skutečné, astronomické, jarní rovnodennosti a 21. březnem na 1 den.
+Po 128 letech od zavedení juliánského kalendáře Římané zjistili, že se jarní rovnodennost posunula o den zpět. V 16. století byla jarní rovnodennost dokonce již 11. března. Proto církevní astronomové apelovali na papeže na odtržení od tohoto kalendáře. Roku 1582 byla provedena reforma kalendáře tak, že ihned po 4. říjnu následoval 15. říjen. Dále bylo nařízeno, aby roky, jimiž končí století, byly přestupné jen tehdy, jsou-li dělitelné 400 (přestupné byly zatím jen 1600 a 2000). Průměrná délka gregoriánského roku je tak 365,2425 dne, tj. tento rok je pouze o 26 s delší než rok tropický. Tímto krokem se zajistilo, že teprve v roce 4840 vzroste rozdíl mezi dnem skutečné, astronomické, jarní rovnodennosti a 21. březnem na 1 den.
 
 V českých zemích byl gregoriánský kalendář přijat roku 1584 a např. v Anglii roku 1752 a v Rusku až roku 1918 (ruské církevní svátky se však řídí pravoslavným kalendářem).
 
@@ -308,6 +308,6 @@ Zavedený za francouzské revoluce a číslovaný od vyhlášení republiky roku
 
 Poznámka: V některých státech jsou náboženské kalendáře součástí státního práva.
 
-Tvorba kalendářů, přechod mezi efemeridním a atomovým časem je záležitostí několika disciplín. První, kdo v přírodních vědách určil tvorbu kalendářů za zvláštní disciplínu, byl Josef Staliger (1583).
+Tvorba kalendářů, přechod mezi efemeridním a atomovým časem je záležitostí několika disciplín. První, kdo v přírodních vědách určil tvorbu kalendářů za zvláštní disciplínu, byl Josef Scaliger (1583).
 
 Denní život je určován hodinovým úhlem Slunce, proto korigujeme, aby se nelišily čas občanský a čas oběhu Země kolem Slunce.

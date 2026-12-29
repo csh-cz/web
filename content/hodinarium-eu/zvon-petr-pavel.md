@@ -25,7 +25,7 @@ Vysvěcený v roce 1492, přelit v roce 1663.**
 
 Tento zvon byl znovu ulit na soběslavském hradě zvonařskými mistry Štěpánem Pricqueyem - klatovským občanem a jeho bratrem zvonařem Janem - občanem boleslavským s pomocí soběslavského kováře Jířího Křivana.
 
-Zvon je velmi bohatě zdoben reliéfy světců, jako jsou apoštolové Petr a Pavel, sv. Bartoloměj a Panna Marie Nanebevzatá a čtyřmi hlavami andělů. Zvon je dělen čtyřmi reliéfními pásy s rostlinou tématikou. Šesti ramenná koruna je zdobena ženskými tvářemi.
+Zvon je velmi bohatě zdoben reliéfy světců, jako jsou apoštolové Petr a Pavel, sv. Bartoloměj a Panna Marie Nanebevzatá a čtyřmi hlavami andělů. Zvon je dělen čtyřmi reliéfními pásy s rostlinnou tematikou. Šestiramenná koruna je zdobena ženskými tvářemi.
 
 Nedílnou součástí výzdoby jsou latinské nápisy:
 

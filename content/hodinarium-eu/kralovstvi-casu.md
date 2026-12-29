@@ -25,7 +25,7 @@ ze světa hodin a hodinek.
 
 ## Expozice
 
-Sbírka se rozprostírá v prvním patře vily a je tématicky rozdělena do **pěti
+Sbírka se rozprostírá v prvním patře vily a je tematicky rozdělena do **pěti
 místností**. Najdete zde věžní stroje, holubářské hodiny, mechanické a kvarcové
 budíky, kapesní i náramkové hodinky a celou řadu dalších kuriozit.
 

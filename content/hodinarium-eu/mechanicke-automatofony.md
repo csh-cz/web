@@ -180,7 +180,7 @@ Dobový postesk zachycuje **Ladislav Sluka** (2013, s. 73):
 
 Pro výstavu Muzea Českého krasu byla využita řada exponátů. Mezi nimi i nástroje **firem dochovaných ve sbírkách muzea** — píšťalové kolovrátky **Rudolfa Kaliny (1888–1963)** ze Zdic a Loun, **Josefa Kameníka (1881–1946)** z Prahy, hrací album **Gustava Řebíčka**, závěsný symphonion **Karla Šámala** z Prahy (přelom 19. a 20. století, součástky pravděpodobně z Polyphon Musikwerke Lipsko), polyphonské mincovní symphoniony, jazýčkový aristón značky **Amorette** (Euphonika Musikwerke Lipsko, od 1896), zlacené Biedermeier rámové hodiny s čtvrťovým bitím (kolem 1830) a další.
 
-Hrací hodiny jsou jediným typem v této přehlídce, kde se **mechanika hodin a hudby přímo prolíná** — proto tato sféra patří i do tématiky [Hodinária](/o-hodinariu). Většina ostatních typů (symphoniony, orchestriony, jazýčkové automatofony) je samostatným oborem mechanické hudby, který se rozvíjel paralelně k hodinařině v 19. a 20. století.
+Hrací hodiny jsou jediným typem v této přehlídce, kde se **mechanika hodin a hudby přímo prolíná** — proto tato sféra patří i do tematiky [Hodinária](/o-hodinariu). Většina ostatních typů (symphoniony, orchestriony, jazýčkové automatofony) je samostatným oborem mechanické hudby, který se rozvíjel paralelně k hodinařině v 19. a 20. století.
 
 ## Pramen
 

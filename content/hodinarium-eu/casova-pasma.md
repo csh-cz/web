@@ -62,7 +62,7 @@ Klasický bateriový Quartz stroj je doplněn převodem na střední 24 hodinov�
 
 ## Pásmové časy na letištích
 
-Kde jinde naž na letištích je třeba získat informaci o čase v různých částach města. Často tak vznikají zajímavá seskupení hodin. Několik ukázek:
+Kde jinde naž na letištích je třeba získat informaci o čase v různých částech města. Často tak vznikají zajímavá seskupení hodin. Několik ukázek:
 
 [![pásmové hodiny zobrazující více časových pásem — typicky na letištích nebo v hotelových lobby (foto č. 1 z 4)](/img/pasmovky/letiste4.jpg)](/img/pasmovky/letiste4.jpg)
 

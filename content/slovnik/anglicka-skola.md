@@ -56,9 +56,9 @@ Anglie je tedy také **kolébkou repetičních hodinek** (Barlow + Quare).
 
 **Konec tradice:**
 
-Po 1800 anglické hodinářství **úpadá**:
-- Zavržené válečkového kroku → drahá výroba šneku → cenová
- nekompetitivnost
+Po 1800 anglické hodinářství **upadá**:
+- Zavržení válečkového kroku → drahá výroba šneku → cenová
+ nekonkurenceschopnost
 - Švýcarská sériová výroba (po 1820) přebírá střední trh
 - 1850 jen **Greenwich a několik dílen** (Frodsham, Dent, Mercer) drží
  vrchol — **lodní chronometry**, kde je anglická tradice nadále

@@ -182,7 +182,7 @@
     "year": null,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 14,
-    "wordCount": 600,
+    "wordCount": 599,
     "tags": [
       "mechanicke",
       "elektricke",
@@ -2790,7 +2790,7 @@
     "year": 1839,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
-    "wordCount": 700,
+    "wordCount": 701,
     "tags": [
       "synchronni",
       "jednotny-cas",
@@ -2820,11 +2820,11 @@
     "title": "Jsou v Kardašově Řečici hodiny mistra Hanuše?",
     "category": "virtualni-muzeum",
     "thumbnail": "/img/vez/KR_stroj.jpg",
-    "excerpt": "V letech roce 1493-4 udělal pro město Jindřichův Hradec hodiny Jan Růže - mistr Hanuš, se kterým se dlouho spojoval vznik Staroměstského orloje. Stará radnice v Jindřichově Hradci se poprvé připomíná r. 1493, kdy na n…",
+    "excerpt": "V letech 1493–1494 udělal pro město Jindřichův Hradec hodiny Jan Růže - mistr Hanuš, se kterým se dlouho spojoval vznik Staroměstského orloje. Stará radnice v Jindřichově Hradci se poprvé připomíná r. 1493, kdy na ní …",
     "year": 1493,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 7,
-    "wordCount": 971,
+    "wordCount": 970,
     "tags": [
       "vezni",
       "cesko",
@@ -3751,9 +3751,9 @@
     "thumbnail": null,
     "excerpt": "Měření času dělá lidstvu problémy, neboť sluneční soustava je nehomogenní a tělesa se v ní pohybují různými směry. Naopak fyzikální procesy se odehrávají tak pomalu, že je můžeme sledovat na vzdálených objektech. Pro …",
     "year": 1900,
-    "lastModified": "2026-12-28T00:00:00.000Z",
+    "lastModified": "2026-12-29T00:00:00.000Z",
     "imageCount": 0,
-    "wordCount": 3889,
+    "wordCount": 3888,
     "tags": [
       "slunecni",
       "atomove",
@@ -4299,7 +4299,7 @@
     "year": 1868,
     "lastModified": "2020-11-15T19:20:00.000Z",
     "imageCount": 4,
-    "wordCount": 1060,
+    "wordCount": 1061,
     "tags": [
       "vezni",
       "mechanicke",
@@ -5740,7 +5740,7 @@
     "year": null,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 5,
-    "wordCount": 1387
+    "wordCount": 1388
   },
   {
     "slug": "ruzne",
@@ -8254,7 +8254,7 @@
     "title": "Výtvarné miniatury ve tvaru kostky Dr. Jaroslava Adama",
     "category": "virtualni-muzeum",
     "thumbnail": null,
-    "excerpt": "Sbírka je zejména díky množství zúčastněných výtvarníků jedinečná a tak trochu souvisí jak s tématikou hodinářskou, tak také v některých exponátech koresponduje i s výstavkou Nonsens 2015. Ať již je to kostka v láhvi …",
+    "excerpt": "Sbírka je zejména díky množství zúčastněných výtvarníků jedinečná a tak trochu souvisí jak s tematikou hodinářskou, tak také v některých exponátech koresponduje i s výstavkou Nonsens 2015. Ať již je to kostka v láhvi …",
     "year": 1980,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
@@ -8467,7 +8467,7 @@
     "year": 1663,
     "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 2,
-    "wordCount": 183,
+    "wordCount": 182,
     "tags": [
       "sobeslav"
     ]

@@ -54,7 +54,7 @@ Velké věžní hodiny se obvykle umísťují **ve věži v patře pod číseln�
 
 ## Rozvod více číselníků
 
-U **vícecíferníkových věží** (radniční, zámecké, kostelní typicky 3–4 číselníky) královská hřídel **distribuuje moment** přes:
+U **víceciferníkových věží** (radniční, zámecké, kostelní typicky 3–4 číselníky) královská hřídel **distribuuje moment** přes:
 
 - **Kuželové převody** (90°) v každém uzlu kde se hřídel větví k bočnímu číselníku
 - **Axiální ložiska** — speciálně tam, kde se hřídel mění o směru (vertikální → horizontální)

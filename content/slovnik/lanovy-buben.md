@@ -128,7 +128,7 @@ NPÚ MIS Jičín 2016 detailněji popisuje historické bubny:
 
 **Závaží:** v historických věžních hodinách typicky **kameny zavěšené ve dřevěné kleci nebo na hácích**; od 19. století standardizovaná železná závaží (litá nebo tvarovaná z plechu plněná olovem). Závaží visí v šachtě věže pod hodinovou místností, často několik metrů hluboko.
 
-**Délka chodu (nátahový interval)** závisí na velikosti bubnu, hloubce závaží a převodu — typicky **8–30 hodin** pro venkovské stroje (vyžadují denní natáhání), **týden** pro pokročilé stroje 19. století. Současné automatizace nátahu (elektrický motor s krátkými intervaly natahování) prodlužují tento interval prakticky bez limitu.
+**Délka chodu (nátahový interval)** závisí na velikosti bubnu, hloubce závaží a převodu — typicky **8–30 hodin** pro venkovské stroje (vyžadují denní natahování), **týden** pro pokročilé stroje 19. století. Současné automatizace nátahu (elektrický motor s krátkými intervaly natahování) prodlužují tento interval prakticky bez limitu.
 
 ## Příbuzné termíny
 

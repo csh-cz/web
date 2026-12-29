@@ -13,8 +13,7 @@ prekladyFr:
     genus: m
 varianty:
   - pouzdro
-  - "skříně (archaicky)"
-  - Špatný)
+  - "skříně (archaicky, Špatný)"
   - kapsel
 definice: "Vnější schránka hodinek — drží stroj uvnitř, chrání ho před prachem, vodou, nárazy a magnetickým polem. Skládá se z **obroučku** (carrure / middle), **dna** (back / fond) a **rámku se sklíčkem** (lunette / bezel)."
 pribuzne:

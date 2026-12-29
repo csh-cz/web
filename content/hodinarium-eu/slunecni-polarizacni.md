@@ -51,6 +51,6 @@ Další vývojová etapa by zahrnovala vložení aretovatelně otočného skla z
 
 ![Naše zkušenosti](/img/nonsens2015/f/foto_0007.jpg)
 
-Při pokusech jsem zaznamenal i jakési podivné chování filtru. Teprve po chvíli jsem si uvědomil, že i mé sluneční brýle jsou částečně polarizační a docházá ke křížení polarizátorů. Přiložený proužek celofánu na brýle měl podobný efekt. Celý efekt pootočení roviny polarizace můžete doma dobře pozorovat v polarizovaném světle vašeho LCD monitoru.
+Při pokusech jsem zaznamenal i jakési podivné chování filtru. Teprve po chvíli jsem si uvědomil, že i mé sluneční brýle jsou částečně polarizační a dochází ke křížení polarizátorů. Přiložený proužek celofánu na brýle měl podobný efekt. Celý efekt pootočení roviny polarizace můžete doma dobře pozorovat v polarizovaném světle vašeho LCD monitoru.
 
 Text a závěrečná realizace: [Petr Král](/hodinari/petr-kral)

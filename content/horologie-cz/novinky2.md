@@ -19,7 +19,7 @@ Tato stránka obsahuje pokus o chronologické sestavení hlavních změn na webu
 - 20\. 8. 2015 Instalován [elektrický bicí stroj Brillie](https://hodinarium-eu.pages.dev/sbirka/karta/inv-A037-bici-stroj-brillie)
 - 6\. 8. 2015 Výstavka 2015 v Hodináriu Děčín. [Výtvarné miniatury ve tvaru kostky - Dr. Jaroslav Adam](https://hodinarium-eu.pages.dev/virtualni-muzeum/kostky)
 
-- **V období srpen 2015 proběhla velká inovaci stránek v souvislosti s opuštěním Věžního muzejíčka Soběslav a budování [Hodinária Děčín](https://hodinarium-eu.pages.dev/o-hodinariu). Byly dle možností zkontrolovány odkazy na stránkách a nefunkční odkazy byly zručeny. Programové komponenty byly upravovány tak, aby vyhovovaly prohlížečům v tomto období. Některé méně důležité stránky byly odstraněny. Protože za v jistém smyslu nové byly všechny stránky nejsou některé opravdové novinky zaznamenány.**
+- **V období srpen 2015 proběhla velká inovaci stránek v souvislosti s opuštěním Věžního muzejíčka Soběslav a budování [Hodinária Děčín](https://hodinarium-eu.pages.dev/o-hodinariu). Byly dle možností zkontrolovány odkazy na stránkách a nefunkční odkazy byly zrušeny. Programové komponenty byly upravovány tak, aby vyhovovaly prohlížečům v tomto období. Některé méně důležité stránky byly odstraněny. Protože za v jistém smyslu nové byly všechny stránky nejsou některé opravdové novinky zaznamenány.**
 
 - 6\. 3. 2015 Nový slovník hodinařiny pana Paichla *(původní zdroj zanikl)*
 - 29\. 9. 2014 [Pilové hodiny se samonivelačním fyzikálním kyvadlem](https://hodinarium-eu.pages.dev/konstrukce/pilovky)
@@ -41,7 +41,7 @@ Tato stránka obsahuje pokus o chronologické sestavení hlavních změn na webu
 - 31\. 7. 2011 [Stránky o technologii výroby zvonů](https://hodinarium-eu.pages.dev/konstrukce/zvony-vyroba)
 - 31\. 7. 2011 Krátký [popis zvonu Petr a Pavel](https://hodinarium-eu.pages.dev/zvony/zvon-petr-pavel) v soběslavské věži
 - 28\. 7. 2011 [Provozní informace](https://hodinarium-eu.pages.dev/kronika/vez-provoz2011) pro rok 2011
-- 28\. 7. 2011 Přepracována [úvodní stránka Věžního muzejíča](https://hodinarium-eu.pages.dev/kronika/vezni-muzejicko)
+- 28\. 7. 2011 Přepracována [úvodní stránka Věžního muzejíčka](https://hodinarium-eu.pages.dev/kronika/vezni-muzejicko)
 - 27\. 7. 2011 Provedena větší úprava zejména proto, že byly doplněny nové fotografie
     expozice od pana Stan. Marušáka. Změna se týká zejména stránek:
     \- **[stroj Prokeš 1868](https://hodinarium-eu.pages.dev/sbirka/karta/inv-A002-vezni-prokes-1868-soubor)** ze zámku Býchory
@@ -62,7 +62,7 @@ Tato stránka obsahuje pokus o chronologické sestavení hlavních změn na webu
     a **projekt** [**Věžního muzejíčka**.](https://hodinarium-eu.pages.dev/kronika/vezni-muzejicko)
     23\. 6. 2009 [Sluněční hodiny využívající polarizaci světla.
     ](https://hodinarium-eu.pages.dev/konstrukce/slunecni-polarizacni)Ukazují i když je Slunce zakryto. Zkuste si je udělat.
-- 12\. 6. 2009 Vydána naše první pohlednice s [Bulle hodinymi](https://hodinarium-eu.pages.dev/konstrukce/bulle) z cca 1925
+- 12\. 6. 2009 Vydána naše první pohlednice s [Bulle hodinami](https://hodinarium-eu.pages.dev/konstrukce/bulle) z cca 1925
 - 18\. 5. 2009 Doplněna nová animace [židovských hodin](https://hodinarium-eu.pages.dev/virtualni-muzeum/zidovske)
     a přidána [animace slunečních hodin](https://hodinarium-eu.pages.dev/zajimavosti/slunecni) od pana Vlasty Fillera.
 - 5\. 5. 2009 [Kapesní "orloj" Brevete](https://hodinarium-eu.pages.dev/virtualni-muzeum/kapesni-orloj) - stránka o zajímavé kalendářní komplikaci.
@@ -70,7 +70,7 @@ Tato stránka obsahuje pokus o chronologické sestavení hlavních změn na webu
 - 7\. 4. 2009 Soběslavské hodiny z 15. století a 2. část: [Po stopách času](https://hodinarium-eu.pages.dev/kronika/sobeslav2).
 - 3\. 3. 2009 Zmínka o pokojovém orloji pana Maška
 - 12\. 2. 2009 Doplnění testu hodin vašeho PC proti
-    NTP serveru Ústavu Jaderné fyzyky AV ČR.
+    NTP serveru Ústavu Jaderné fyziky AV ČR.
 - 4\. 2. 2009 "Hodinky" v [mobilu](https://hodinarium-eu.pages.dev/projekty/mobil)
 - 2\. 2. 2009 [Časová symbolika trochu jinak](https://hodinarium-eu.pages.dev/zajimavosti/mazan) **PŮVODNÍ ŘEŠENÍ**
     \- vizualizace celodenního AM/PM času s astronomickými prvky,
@@ -145,7 +145,7 @@ Tato stránka obsahuje pokus o chronologické sestavení hlavních změn na webu
 - 11\. 5. 2007 [Vodní hodiny](https://hodinarium-eu.pages.dev/virtualni-muzeum/vlachynsky) z Ateliéru 90 - Ing. Vlachynský
 - 19\. 4. 2007 Větší aktualizace webu, zejména
     [květinové hodiny](https://hodinarium-eu.pages.dev/virtualni-muzeum/kvetinove), [květinové hodiny v Poděbradech 1](https://hodinarium-eu.pages.dev/virtualni-muzeum/podebrady), [2](https://hodinarium-eu.pages.dev/virtualni-muzeum/podebrady1b), [3](https://hodinarium-eu.pages.dev/virtualni-muzeum/podebrady2), [4](https://hodinarium-eu.pages.dev/virtualni-muzeum/podebrady3), [5](https://hodinarium-eu.pages.dev/virtualni-muzeum/podebrady4) a[
-    stroje Švarcvaldek](https://hodinarium-eu.pages.dev/konstrukce/svarcvaldky-stroje) , [stroje 2](https://hodinarium-eu.pages.dev/konstrukce/svarcvaldky-stroje-polodrev), [3](https://hodinarium-eu.pages.dev/konstrukce/svarcvaldky-stroje2)
+    stroje Švarcvaldek](https://hodinarium-eu.pages.dev/konstrukce/svarcvaldky-stroje), [stroje 2](https://hodinarium-eu.pages.dev/konstrukce/svarcvaldky-stroje-polodrev), [3](https://hodinarium-eu.pages.dev/konstrukce/svarcvaldky-stroje2)
 - 25\. 2. 2007 [Schwarzwaldky ze 17. století](https://hodinarium-eu.pages.dev/konstrukce/svarcvaldky-17stol) ??
 - 25\. 2. 2007 [Časová pásma](https://hodinarium-eu.pages.dev/zajimavosti/casova-pasma) a hodiny pásmovky
 - 13\. 2. 2007 [Co píší jiní](https://hodinarium-eu.pages.dev/zajimavosti/co-pisi-jini)

@@ -35,7 +35,7 @@ Dobře viditelná je patice na trubkovou žárovku namontovaná na vrcholu hodin
 
 Hodinový stroj ve schráně z bílého bakelitu je poháněn 50 pólovým synchronním motorem s převodem na minutovou a hodinovou ručičku. Absence sekundové ručičky poněkud znesnadňuje rozběh hodin. Synchronní motor nemá automatický start, není proto na první pohled jasné, zda se rozběh podařil. Rozběh se provádí otočením startovací vačky (na obrázku 2 druhý prvek zleva) a u hodin v horším stavu se musí několikrát opakovat.
 
-Budík je realizován poměrně jednoduše vibrační destičkou (4. obrázek, na 3. obrázku destička demontovaná) Pokud je destička v blízkosti kotvy statoru, docela intenzííívně drnčí. Doladění zvuku se provede distančním šroubkem (na 2. obrázku malý černý bod vpravo). V klidové poloze je destička oddálena vačkou nastavení budíku. Po spuštění budíku se destička přiblíží ke kotvě a budík budí. Zastavení se provede zamáčknutím trnu pod destičku. Tím dojde opět k jejímu oddálení. Nedochází tak k žádnému vypínání a zapínání elektrického proudu.
+Budík je realizován poměrně jednoduše vibrační destičkou (4. obrázek, na 3. obrázku destička demontovaná) Pokud je destička v blízkosti kotvy statoru, docela intenzivně drnčí. Doladění zvuku se provede distančním šroubkem (na 2. obrázku malý černý bod vpravo). V klidové poloze je destička oddálena vačkou nastavení budíku. Po spuštění budíku se destička přiblíží ke kotvě a budík budí. Zastavení se provede zamáčknutím trnu pod destičku. Tím dojde opět k jejímu oddálení. Nedochází tak k žádnému vypínání a zapínání elektrického proudu.
 
 Rozmanitost hodin firmy METAMEC inspiruje k tvorbě specializovaných sbírek. I na Internetu najdeme dost odkazů. Svítících hodin ovšem pomálu.
 

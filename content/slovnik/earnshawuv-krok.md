@@ -33,7 +33,7 @@ varianty:
   - term: Earnshawův chronometrický krok
     status: preferred
     note: "Plný cs název typu."
-  - term: krok chronometrický earnshawův
+  - term: krok chronometrický Earnshawův
     status: admitted
     note: "Inverze (Království hodin)."
   - term: volný zarážkový krok

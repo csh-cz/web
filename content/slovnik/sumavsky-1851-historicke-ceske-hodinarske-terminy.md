@@ -117,7 +117,7 @@ Důvody:
 3. **Sladkovský 1947** dále upevnil moderní cs (u „číselníku“
  pivotní obrat — Sladkovský 1933 ho užívá 16×, „ciferník“ 0×)
 
-Šumavského termíny ale zůstávají **cenné pro filolologickou**
+Šumavského termíny ale zůstávají **cenné pro filologickou**
 **archeologii** a interpretaci dobových textů 1830–1880.
 
 ## Příbuzné termíny

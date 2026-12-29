@@ -613,7 +613,7 @@ export const akce: Akce[] = [
     popis:
       'Spolková výprava do soukromého Muzea hodin Karlštejn pana '
       + 'Miroslava Svobody — největší expozice hodin v ČR (přes 850 '
-      + 'exempářů od renesance po novověk).',
+      + 'exemplářů od renesance po novověk).',
     detail:
       '<p><strong>Dům hodin Karlštejn</strong> '
       + '(<a href="https://www.regiontourist.cz/co-podniknout/dum-hodin-karlstejn/" target="_blank" rel="noopener">regiontourist.cz</a>) '
@@ -621,7 +621,7 @@ export const akce: Akce[] = [
       + 've vile pod hradem Karlštejn. Sbírka začala kolem roku 1970 '
       + 'náhodným nákupem pendlovek, postupně se rozrostla do '
       + '<strong>největší výstavy hodin v České republice</strong> — '
-      + 'aktuálně přes <strong>850 exempářů</strong> od renesance '
+      + 'aktuálně přes <strong>850 exemplářů</strong> od renesance '
       + '(nejstarší stroj z roku 1520) po novověk (nejmladší z roku 1950).</p>'
       + '<p>V roce 1994 vznikl Klub přátel historických hodin, byla '
       + 'koupena a zrekonstruována vila v podhradí Karlštejna a v dubnu '

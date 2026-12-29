@@ -53,7 +53,7 @@ tldr: 'Bibliografický rozcestník k tématu měření času, hodin a hodinářs
 ## Starožitnosti, sběratelství, řemesla
 
 - Halbertsma, Hidde - **Encyklopedie starožitností** - Rebo, Dobřejovice 2OOO
-- Janotka, Miroslav, Linhart, Karel - **Zapomenutá řemesla** -vyprávění o lidech a věcech - Svoboda, Praha 1984, prémie Členské knižnive
+- Janotka, Miroslav, Linhart, Karel - **Zapomenutá řemesla** -vyprávění o lidech a věcech - Svoboda, Praha 1984, prémie Členské knižnice
 - Knápek, Zdeněk, Vláčil, Alois - **Rukověť starožitníka a sběratele** (Hodiny a hodinky...) - Rubico, Olomouc 2002
 - Michal, Stanislav - **Hodinářství a hodináři v českých zemích** - Libri, Praha 2002
 - Michal, Stanislav - **Vývoj hodinářství v českých zemích a hodinářské sbírky NTM v Praze** - NTM Praha 1976

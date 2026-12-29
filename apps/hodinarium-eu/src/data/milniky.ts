@@ -1626,13 +1626,11 @@ export const milniky: Milnik[] = [
     ikona: 'compass',
     titulek: 'Harrisonův lodní chronometr H4',
     popis:
-      'John Harrison vyřešil problém zeměpisné délky na moři: chronometr H4 ztratil při plavbě na ' +
-      'Barbados jen několik vteřin.',
+      'John Harrison vyřešil problém zeměpisné délky na moři: chronometr H4 se při zkušební ' +
+      'plavbě na Jamajku odchýlil jen asi o 5 sekund.',
     hodinar: 'john-harrison',
     slovnik: 'chronometr',
-    zdroj: 'Bartky 2000 — Selling the True Time',
-    bibKey: 'bartkySellingTrueTime2000',
-    zoteroKey: 'WLBGVUN7',
+    zdroj: 'Gould, Rupert T., 1923. The Marine Chronometer: Its History and Development. London: J. D. Potter, s. 55–56.',
   },
   {
     id: 'detentovy-krok-1783',

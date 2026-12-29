@@ -18,7 +18,7 @@ tldr: 'Závažový budicí mechanismus francouzských hodin Comtoise a Schwarzwa
 ---
 Budíky (Alarm Clock) jistě nejsou považovány za kuriózní hodiny. Když ovšem jde o budicí stroj podlahových či velkých závěsných hodin, je situace trochu jiná. Budík se většinou nemontoval do hodin stojících někde v salónu.
 
-Na této stránce se soustředíme na závažové budíky z 19. století používané v hodinách Comtoise (Morbier) a švarcvaldkách. Nejstarší zmínku o budíku se závažovým pohonem jsem nalezl u hodin Comtoise z r. 1730. (Znáte-li jiné, napište nám.) Jde o velmi jednoduchý mechanismus, hterý ovšem díky úderům na velký zvon, vyniká účinností. Snad jen zvonky na železničním přejezdu jsou pro spáče nepříjemnější. Zejména pokud právě řídí auto.
+Na této stránce se soustředíme na závažové budíky z 19. století používané v hodinách Comtoise (Morbier) a švarcvaldkách. Nejstarší zmínku o budíku se závažovým pohonem jsem nalezl u hodin Comtoise z r. 1730. (Znáte-li jiné, napište nám.) Jde o velmi jednoduchý mechanismus, který ovšem díky úderům na velký zvon, vyniká účinností. Snad jen zvonky na železničním přejezdu jsou pro spáče nepříjemnější. Zejména pokud právě řídí auto.
 
 Od roku 1680 do roku 1920 byla centrem výroby hodin Comtoise obec Morbier v regionu Franche-Comté ve východní Francii. Další informace například na [www.comtoise.info](http://www.comtoise.info/)
 

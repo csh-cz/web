@@ -11,7 +11,7 @@ popis: "Chronologický přehled nových a doplněných stránek o hodinách, orl
 ---
 ![Píchačky se strojem LAPLACE](/img/elektrika/laplace_pichacky/IMG_0011.JPG)
 
-Tato stránka obsahuje pokus o chronologické sestavení hlavních změn na webu. Byla vedena od roku 2006, kdy již byl web dost velký na to, aby mělo smysl uvádět novinky. Začátkem roku 2017 proběhla přestavba na alespoň částečně respozivní design všech stránek, které na webu zůstaly. Novinky jsou nyní uváděny od této přestavby.
+Tato stránka obsahuje pokus o chronologické sestavení hlavních změn na webu. Byla vedena od roku 2006, kdy již byl web dost velký na to, aby mělo smysl uvádět novinky. Začátkem roku 2017 proběhla přestavba na alespoň částečně responzivní design všech stránek, které na webu zůstaly. Novinky jsou nyní uváděny od této přestavby.
 
 Stará stránka je zde.
 
@@ -57,7 +57,7 @@ Stará stránka je zde.
 - 19\. 4. 2020 [Kalendářní komplikace u hodinek Orient a Raketa](https://hodinarium-eu.pages.dev/projekty/orient)
 - 16\. 4. 2020 [Astronomické a pásmové hodiny Staiger](https://hodinarium-eu.pages.dev/projekty/staiger)
 - 26\. 3. 2020 [Podružné hodiny s vteřinovkou](https://hodinarium-eu.pages.dev/sbirka/karta/inv-A201-podruzne-hodiny-s-vterinovkou)
-- 14\. 3. 2020 Rozšířené stránky o květinových hodinách [Nové Město nad Mětuí](https://hodinarium-eu.pages.dev/virtualni-muzeum/kvetinovehodiny-nove-mesto-nad-metuji) a [zaniklé hodiny Chomuto](https://hodinarium-eu.pages.dev/virtualni-muzeum/kvetinovehodiny-chomutov)v (Dle Libora Hovorky)
+- 14\. 3. 2020 Rozšířené stránky o květinových hodinách [Nové Město nad Metují](https://hodinarium-eu.pages.dev/virtualni-muzeum/kvetinovehodiny-nove-mesto-nad-metuji) a [zaniklé hodiny Chomuto](https://hodinarium-eu.pages.dev/virtualni-muzeum/kvetinovehodiny-chomutov)v (Dle Libora Hovorky)
 
 - 21.12. 2019 [Stolní podružné hodiny od firmy Jednotný čas.](https://hodinarium-eu.pages.dev/konstrukce/podruzne-hodiny)
 - 1\. 4. 2019 [Nový věžní stroj v přírůstcích Hodinária](https://hodinarium-eu.pages.dev/kronika/akvizice-2015-2025#2019)

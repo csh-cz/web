@@ -101,7 +101,7 @@ Skála (2005) popisuje typologickou normu pro barokní věžní hodiny:
 1. **Klasické barokní schéma** — hodinová ručka kratší, sahá ke středu cifry I–XII na obvodu hlavního číselníku. Minutová ručka kratší, sahá jen k vnitřnímu minutovému číselníku (typicky ovál menší než hodinový).
 2. **Modernizace 19.–20. stol.** — minutový číselník odstraněn, ručky předělány na "delší minutová, kratší hodinová" pattern moderní hodinky.
 
-Restaurátorské zprávy z 21. století (NPÚ MIS — Markvartice 2017, Vanovice 2018, Bučovice 2008) potvrzují tyto dva základní typy. Při restaurování barokních věžních hodin (např. dílna Petra Skály) se preferuje návrat k originálnímu barokenímu schématu.
+Restaurátorské zprávy z 21. století (NPÚ MIS — Markvartice 2017, Vanovice 2018, Bučovice 2008) potvrzují tyto dva základní typy. Při restaurování barokních věžních hodin (např. dílna Petra Skály) se preferuje návrat k originálnímu baroknímu schématu.
 
 ## Tvar a styl
 
