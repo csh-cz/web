@@ -39,15 +39,15 @@ převzala Švýcarsko po 1587 — Karl Cusin v Ženevě).
 
 Besançon = **francouzský protějšek Glashütte / La Chaux-de-Fonds**:
 - 1793 první hodinářské manufaktury
-- 1830 vznik *Observatoire de Besançon*, certifikace chronometrů
 - 1860 vrchol — 100 tisíc kusů ročně
+- 1878 založena *Observatoire de Besançon*, certifikace chronometrů
 - 20. století — Lip, Yema, Herma — francouzské brand
 - Po 1970 quartz krize, většina firem zanikla
 
 **Klíčoví francouzští hodináři:**
 
 - **Pierre Le Roy** (1717–1785) — chronometrový krok 1748,
- konkurenční s Harrisonem; **státní cena 1765** za chronometr
+ konkurenční s Harrisonem; **cena Akademie věd 1769** za chronometr
 - **Abraham-Louis Bréguet** (1747–1823) — **vrcholný hodinář**
  všech dob: tourbillon (1801), parachute pro setrvačku, Bréguetův
  vlásek, automatická hodinka, Marie-Antoinette komplikace…

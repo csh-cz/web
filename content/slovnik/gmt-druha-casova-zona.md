@@ -31,7 +31,9 @@ nomenklatuře zůstává **„GMT“** (značkový tag, Rolex GMT-Master 1955).
 - **Pan American Airways** v 1955 zadala Rolexu poptávku po hodinkách
  pro **transkontinentální piloty** — potřeba současně sledovat domácí
  čas (rozhodování) i lokální (přistání). Rolex odpověděl
- **GMT-Master ref. 6542** (1955) — první komerční GMT.
+ **GMT-Master ref. 6542** (1955), nejznámější hodinky
+ s druhým časovým pásmem. Předcházel jim Glycine Airman (1953)
+ s 24hodinovým číselníkem a otočnou lunetou.
 - **IATA** standard: piloti mají na palubě GMT (UTC) jako jediný
  jednoznačný referenční čas pro flight plánování, weather routings.
 

@@ -132,7 +132,7 @@ Tento rozdíl je v cs literatuře občas rozmlžen (Pakosta 2007: „znázorňuj
 
 Klíčovou monografií zůstává **Zdeněk Horský** (*Pražský orloj*, Praha: Panorama 1988) — astronom z Astronomického ústavu ČSAV, který se orloji systematicky věnoval od 60. let; ve své knize provádí podrobnou klasifikaci evropských astronomických orlojů založenou na detailním srovnání primárních pramenů a fyzických exponátů.
 
-Francouzskou klasickou tradici reprezentuje **Alfred Ungerer** *Les horloges astronomiques et monumentales* (Strasbourg 1931) — autor sám konstruktér orlojů (rodinná dílna Ungerer-Strasbourg, Štrasburský orloj 1842 a další).
+Francouzskou klasickou tradici reprezentuje **Alfred Ungerer** *Les horloges astronomiques et monumentales* (Strasbourg 1931) — autor sám konstruktér orlojů (rodinná dílna Ungererů ve Štrasburku převzala závod J.-B. Schwilguého, autora dnešního stroje štrasburského orloje z roku 1842).
 
 **Šolc 2009** *Evropské astronomické orloje* (Pokroky matematiky, fyziky a astronomie) — **astronomické zjednodušení** Horského klasifikace na 4 typy A-D. Užitečné jako didaktický přehled, ale k některým bodům je třeba přistupovat opatrně:
 

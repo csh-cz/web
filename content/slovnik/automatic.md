@@ -37,7 +37,7 @@ Předchůdci (18.–19. století):
  průlomový. Rotor se kývá v omezeném výseku 270°, bumper system.
 - **Rolex „Perpetual“** (1931) — **plně rotující rotor 360°**, vyráběný
  v sériích. Patent Aegler / Rolex.
-- **Eterna „Eternamatic“** (1948) — **5 ložisek s kuličkami** pro
+- **Eterna „Eternamatic“** (1948) — **ložisko s pěti kuličkami** pro
  rotor (snížení tření, delší životnost). Symbol firmy je dodnes.
 
 Sladkovský 1947 zachycuje **stav předchozí Harwoodovy revoluce** —

@@ -34,7 +34,7 @@ V astronomické historii hraje kvadrant důležitou roli — Sladkovský 1947 zm
 
 > „Hodináři té doby robili též mechanické nástroje, složité kvadranty a sextanty k pracím astronomickým.“
 
-Tj. **hodinář v 16. století** = vícepředmětový přesný mechanik, schopný zhotovit i precizní astronomické přístroje (Tycho Brahe, Jost Bürgi, Joost Bürgi). Velký nástěnný **mural quadrant** Tychona Brahe v Hvenu (1582) měl poloměr 1,9 m a sloužil k pozorování meridiánu hvězd s přesností pod 1 minutu úhlovou.
+Tj. **hodinář v 16. století** = vícepředmětový přesný mechanik, schopný zhotovit i precizní astronomické přístroje (Tycho Brahe, Jost Bürgi). Velký nástěnný **mural quadrant** Tychona Brahe v Hvenu (1582) měl poloměr 1,9 m a sloužil k pozorování meridiánu hvězd s přesností pod 1 minutu úhlovou.
 
 V moderní hodinářské praxi je „kvadrant“ často součástí **astrolabií** (deskové projekce — kvadrant zachycuje 90° výseč astrolabu) nebo **astronomických orlojů** (např. obloukové stupnice).
 

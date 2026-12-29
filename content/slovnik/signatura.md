@@ -27,7 +27,7 @@ jména výrobce + města + (volitelně) roku umožňuje přesnou identifikaci
 
 1. **Reliéfní signatura** v rámu hodin — nejtypičtější u věžních hodin
  1850–1930. Litinový rám má při lití vyvedeno jméno výrobce + místo +
- rok. Příklad: „R. THONDEL 1919 M. NEUSTADT“ (Mezinárodní Neustadt).
+ rok. Příklad: „R. THONDEL 1919 M. NEUSTADT“ (Mährisch Neustadt = Uničov).
 
 2. **Mosazný štítek** — přiklepnutý / přišroubovaný na čelo rámu.
  Často **dodavatelská firma**, ne přímo výrobce — pozor na rozdíl

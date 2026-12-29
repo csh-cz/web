@@ -26,9 +26,9 @@ Sladkovský 1947 dokumentuje **vznik a paradox**:
 > šnekem**, **zavrhujíce úplně krok válečkový**, nalezly v Anglii
 > [švýcarské hodinky odbyt po 1800]."
 
-Tj. konzervatismus = krátkodobě posunutí na špici (precizní šnek až do
-hluboké 19. století byl hodinářské labutí píseň), ale dlouhodobě
-**ztratila pozici** ve prospěch švýcarské sériové výroby.
+Přesné stroje se šnekem tedy Anglii nějaký čas držely na špici, lpění na
+nich ji však v 19. století připravilo o **vedoucí postavení** ve prospěch
+švýcarské sériové výroby.
 
 **Klíčové vynálezy z anglické dílny:**
 
@@ -40,8 +40,8 @@ hluboké 19. století byl hodinářské labutí píseň), ale dlouhodobě
 | 1721 | George Graham | **rtuťové kompenzační kyvadlo** |
 | 1726 | John Harrison | **roštové kompenzační kyvadlo** (gridiron) |
 | 1735 | John Harrison | **H1 mořský chronometr** |
-| 1761 | John Harrison | **H4** — splnil Longitude Act, BoL cena |
 | 1748 | Pierre Le Roy (FR) — pozn. konkurence | chronometrový krok |
+| 1761 | John Harrison | **H4** — splnil Longitude Act, BoL cena |
 | 1775 | John Arnold | **závitkový vlásek** (terminal curve) |
 | 1780 | John Arnold | **kompenzační setrvačka** |
 | 1782–1798 | Thomas Earnshaw | **chronometr s pružinovým detentem** |

@@ -39,7 +39,7 @@ prekladyFr:
   - term: cadran translucide
     genus: m
     zdroj: 'FR — průsvitný číselník.'
-definice: 'Technologie noční čitelnosti věžních a veřejných hodin. **Vnější osvětlení** — reflektory osvětlující neprůhledný číselník zvenčí (klasické). **Vnitřní osvětlení (podsvícení)** — průsvitný číselník (opálové, matové nebo leptané sklo), za nímž je umístěn světelný zdroj (plyn, žárovka, LED). Motivováno **noční čitelností** veřejných hodin od 2. poloviny 19. století (Big Ben 1854, Sobotka 1860 Prokeš jako první v Rakousku, Pražský orloj 1865/66 Hainz). **Krečmerův plynový automat** (1883, Staroměstská vodárna) — vrchol cs hodinářské automatizace 19. století: efemeridní ovládání plynového osvětlení podle skutečného východu/západu slunce, 10 230 operací ročně.'
+definice: 'Technologie noční čitelnosti věžních a veřejných hodin. **Vnější osvětlení** — reflektory osvětlující neprůhledný číselník zvenčí (klasické). **Vnitřní osvětlení (podsvícení)** — průsvitný číselník (opálové, matové nebo leptané sklo), za nímž je umístěn světelný zdroj (plyn, žárovka, LED). Motivováno **noční čitelností** veřejných hodin od 2. poloviny 19. století (Big Ben 1859, Sobotka 1860 Prokeš jako první v Rakousku, Pražský orloj 1865/66 Hainz). **Krečmerův plynový automat** (1883, Staroměstská vodárna) — vrchol cs hodinářské automatizace 19. století: efemeridní ovládání plynového osvětlení podle skutečného východu/západu slunce, 10 230 operací ročně.'
 pribuzne:
   - ciselnik
   - barokni-ciselnik
@@ -84,7 +84,7 @@ Plný technický přehled způsobů osvětlení viz článek [Svítící hodiny]
 
 | Rok | Lokalita | Autor | Provedení |
 |---|---|---|---|
-| **1854** | Big Ben, Westminsterský palác (Londýn) | August Pugin (návrh ciferníku) | **312 ks opálového skla** v kovové konstrukci |
+| **1859** | Big Ben, Westminsterský palác (Londýn) | August Pugin (návrh ciferníku) | **312 ks opálového skla** v kovové konstrukci |
 | **1860** | **Sobotka — radniční věž** | Jan Prokeš (Sobotka) | **Údajně jako první v Rakousku** — průsvitný podsvícený číselník (Knespl 2018) |
 | **1865/66** | **Pražský orloj** — boční číselníky | **Ludvík Hainz** (Praha) | Průsvitné ciferníky, plynové hořáky zezadu; **Hainz se přimlouval o osvětlení už od 1856** |
 | **1866** | **Pražský orloj** — automatizace zapalování | **Václav Krečmer** (Praha) | Jednodušší plynový automat na orloji (sám Krečmer 1883 označoval za „pouhý experiment“) |
@@ -99,7 +99,7 @@ Plný technický přehled způsobů osvětlení viz článek [Svítící hodiny]
 
 ### Pražský orloj 1865/66 — Ludvík Hainz
 
-**Ludvík Hainz** (1814–1898), pražský hodinář, byl autorem realizace průsvitných ciferníků. Doloženo *Zprávou o starobylém orloji* (Erben et al.):
+**Ludvík Hainz** (1815–1875), pražský hodinář, byl autorem realizace průsvitných ciferníků. Doloženo *Zprávou o starobylém orloji* (Erben et al.):
 
 > „Zřízení pak těchto **nočních hodin průsvitných svěřených panu
 > Hainzovi samému**, kterýž se byl již léta **1856**, když v radě
@@ -151,7 +151,7 @@ Plný přehled v článku [Svítící hodiny](/zajimavosti/svitici); zde základ
 
 ### Vnitřní osvětlení (průsvitný číselník)
 
-- **Opálové sklo** (Big Ben 1854 — 312 kusů v kovové konstrukci)
+- **Opálové sklo** (Big Ben 1859 — 312 kusů v kovové konstrukci)
 - **Matné sklo**
 - **Leptané sklo**
 - **Mléčné sklo**

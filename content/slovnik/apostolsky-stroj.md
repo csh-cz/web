@@ -61,8 +61,8 @@ Apoštolský stroj má **vlastní [lanový buben](/slovnik/lanovy-buben) se záv
 
 ### Historie na Pražském orloji
 
-- **Apoštolský stroj v současné podobě** byl instalován při velké opravě **1865–1866** (Daněk, Holub). Předtím orloj **neměl pohyblivé apoštoly** — ti byli teprve doplněni v rámci romantismu 19. století.
-- Před 1865 měl orloj jiné figurkové prvky (alegorie ctností a neřestí — viz [Skála 2015](/hodinari/petr-skala)), ale ne procesi apoštolů v okénkách.
+- **Apoštolský stroj v současné podobě** byl instalován při velké opravě **1865–1866** (Daněk, Holub). Nové figury apoštolů tehdy vyřezal Eduard Veselý.
+- **Kdy se apoštolové na orloji objevili poprvé, není jisté.** Táborský (1570) ani Balbín (1681) je nezmiňují. Část literatury je klade k opravě v letech 1787–1791, jiné prameny spojují jejich pohyblivý průvod až s koncem roku 1882 ([časová osa](/casova-osa/#milnik-orloj-apostolove-1882)). Starší figurkovou výzdobu tvořily Smrt a alegorické postavy (viz [Skála 2015](/hodinari/petr-skala)).
 - Současné dřevořezby apoštolů pocházejí od **Vojtěcha Suchardy** (po požáru 1945).
 
 ### Vztah k širším konceptům

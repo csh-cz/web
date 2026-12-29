@@ -13,7 +13,7 @@ sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:00.680Z"
 tldr: 'První digitální kapesní hodinky systému Pallweber od F. A. Jonese — stříbrné pouzdro 53 mm, porcelánové číselníky s arabskými číslicemi v okénkách, vyrobeno pouze 300 kusů.'
 ---
-Digitalizace se u hodinek (tehdy kapesních) projevila již v roce 1885, kdy byly vyrobeny tyto úžasné IWC Schaffhausen. Ponechme teď stranou spory o to, zda otáčené číselníky pozorované průhledem, jsou digitální nebo analogové hodiny. Jsou totiž lidé, co tvrdí, že mechanické digitálky neexistují. Za pravé digitálky považují pouze hodiny, kdy celé zpraco*vání časového údaje je čistě číslicové. Přidržíme se volnějšího výkladu a za digitálky budeme považovat hodiny či hodinky, se zobrazením času ve formě čísel. To nám umožní kochat se následujícím výtvorem.*
+Digitalizace se u hodinek (tehdy kapesních) projevila již v roce 1885, kdy byly vyrobeny tyto úžasné IWC Schaffhausen. Ponechme teď stranou spory o to, zda otáčené číselníky pozorované průhledem, jsou digitální nebo analogové hodiny. Jsou totiž lidé, co tvrdí, že mechanické digitálky neexistují. Za pravé digitálky považují pouze hodiny, kdy celé zpracování časového údaje je čistě číslicové. Přidržíme se volnějšího výkladu a za digitálky budeme považovat hodiny či hodinky, se zobrazením času ve formě čísel. To nám umožní kochat se následujícím výtvorem.
 
 Použitý materiál je 800/1000 stříbro a velikost [pouzdra](/slovnik/pouzdro) je 53 mm bez oblíku, respektive 78 mm s oblíkem. V hodinkách vesele tiká strojek typu Savonette c. Elgin II 19 lig. Pallweber III. Číselník je porcelánový – DIGITÁLNÍ, arabské číslice.
 

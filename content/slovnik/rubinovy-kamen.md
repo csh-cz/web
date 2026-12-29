@@ -27,7 +27,7 @@ pribuzne:
 
 ## Výklad
 
-Rubínová ložiska zavedl do hodinářství v Anglii **Nicolas Fatio de Duillier** (1700). Princip: rubín má **mimořádně nízký součinitel tření** s ocelí (čep) a navíc je velmi tvrdý (Mohs 9, hned po diamantu) — neopotřebuje se ani po desetiletích chodu.
+Rubínová ložiska zavedl do hodinářství v Anglii **Nicolas Fatio de Duillier** (patent 1704, společně s Peterem a Jacobem Debaufrovými). Princip: rubín má **mimořádně nízký součinitel tření** s ocelí (čep) a navíc je velmi tvrdý (Mohs 9, hned po diamantu) — neopotřebuje se ani po desetiletích chodu.
 
 Sladkovský 1947 popisuje vodítko setrvačky:
 

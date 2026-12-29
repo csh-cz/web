@@ -7,7 +7,7 @@ prekladyDe:
     note: 'Popisná forma. DE nemá kanonický termín pro „ukazovací stroj“ jako celek u věžních hodin.'
   - term: Zeigerwerk
     genus: n
-    note: 'POZOR — terminologická pasti: etymologicky (*zeigen* = ukazovat, *Werk* = soukolí) odpovídá Zeigerwerk plně cs „ukazovací stroj/soukolí“ v širokém smyslu. ALE moderní DE odborná konvence (Berner ID 2218, Martínek–Řehoř 1968 *Mechanische Uhren* kap. 6) ho zúžila výhradně na motion work = naše [ručkové soukolí](/slovnik/ruckove-soukoli) (trojice Minutenrohr + Wechselrad + Stundenrad). Pro celý ukazovací stroj věžních hodin se Zeigerwerk v moderní DE odborné literatuře nepoužívá; Dietzschold 1984 *Die Turmuhren* termín vůbec nemá.'
+    note: 'POZOR — terminologická past: etymologicky (*zeigen* = ukazovat, *Werk* = soukolí) odpovídá Zeigerwerk plně cs „ukazovací stroj/soukolí“ v širokém smyslu. ALE moderní DE odborná konvence (Berner ID 2218, Martínek–Řehoř 1968 *Mechanische Uhren* kap. 6) ho zúžila výhradně na motion work = naše [ručkové soukolí](/slovnik/ruckove-soukoli) (trojice Minutenrohr + Wechselrad + Stundenrad). Pro celý ukazovací stroj věžních hodin se Zeigerwerk v moderní DE odborné literatuře nepoužívá; Dietzschold 1894 *Die Turmuhren* termín vůbec nemá.'
     zdroj: 'Etymologicky správný; odborně zúžený — viz Berner, MR 1968'
 prekladyEn:
   - term: indication train
@@ -66,7 +66,7 @@ V některých historických strojích je ukazovací stroj propojen pomocí **kov
 
 ## Etymologická poznámka — DE Zeigerwerk
 
-Mezi cs **„ukazovací stroj/soukolí“** a DE **Zeigerwerk** je terminologická pasti, kterou stojí za to ozřejmit:
+Mezi cs **„ukazovací stroj/soukolí“** a DE **Zeigerwerk** je terminologická past, kterou stojí za to ozřejmit:
 
 **Etymologicky** (*zeigen* = ukazovat, *Werk* = soukolí) by Zeigerwerk doslova odpovídal cs *„ukazovací soukolí“* v širokém smyslu — soukolí, které ukazuje (čas i další indikace).
 
@@ -77,7 +77,7 @@ Mezi cs **„ukazovací stroj/soukolí“** a DE **Zeigerwerk** je terminologick
 | Berner *Illustriertes Fachlexikon* ID 2218 | úzce: *Räderwerk unter dem Zifferblatt, das die Drehung des Minutenzeigers auf den Stundenzeiger überträgt* |
 | Martínek–Řehoř 1968 *Mechanische Uhren* kap. 6 | úzce: trojice komponent motion work, jeden ze 7 hlavních mechanismů |
 | Špatný 1882 *Německo-český slovník* | úzce: → „ručičkový stroj, rafičkový stroj“ |
-| Dietzschold 1984 *Die Turmuhren* | **vůbec nepoužívá** — pro věžní hodiny DE preferuje popisné formy |
+| Dietzschold 1894 *Die Turmuhren* | **vůbec nepoužívá** — pro věžní hodiny DE preferuje popisné formy |
 
 V cs hodinářské literatuře (Sladkovský 1947, Bureš 1965, Skála 2018+) je naopak **„ukazovací stroj“ zachován jako širší termín** zahrnující jak prosté ručkové soukolí, tak vícečíselníkovou distribuci u věžních hodin (Skála: regulace záběru ozubení kol ukazovacího stroje vůči jicímu).
 

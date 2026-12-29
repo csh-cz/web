@@ -17,4 +17,4 @@ pribuzne:
 
 Slovo *vlasová pružinka* (nebo *vlasová pružina*) je **popisná moderní varianta** odvozená z německého *Haarfeder* (přesně „vlasová pružinka“, *Haar* = vlas, *Feder* = pružina) nebo anglického *hairspring*. V cs odborné hodinářské literatuře 20. století (Sladkovský 1947, Hajn 1953) se ustálila jednoslovná forma **vlásek** jako jednoznačně primární. *Vlasová pružinka* zůstává srozumitelná, ale není primární termín.
 
-Hlavní heslo s plnou definicí, citacemi, materiály (ocel → Nivarox → silikon Spiromax/Syloxi/Si14) a překlady je v **[vlásek](/slovnik/vlasek)**.
+Hlavní heslo s plnou definicí, citacemi, materiály (ocel → Nivarox → křemík Spiromax/Syloxi/Si14) a překlady je v **[vlásek](/slovnik/vlasek)**.

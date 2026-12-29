@@ -27,7 +27,7 @@ references:
 
 > *„Jedno kolo veliké, jenž slove hlavní, na jehožto hřídeli sedí **vál neb rumpál** a na něm visí váha.“*
 
-Táborský používá „vál“ a „[rumpál](/slovnik/rumpal)“ jako synonyma. Žádný z těchto termínů **nepřežil do moderní hodinářské češtiny** — od 19. století (Špatný 1882, Sušický 1900) až dosud se používá výhradně **[lanový buben](/slovnik/natahovy-buben)** nebo **lanový buben**.
+Táborský používá „vál“ a „[rumpál](/slovnik/rumpal)“ jako synonyma. Žádný z těchto termínů **nepřežil do moderní hodinářské češtiny** — od 19. století (Špatný 1882, Sušický 1900) až dosud se používá výhradně **[lanový buben](/slovnik/lanovy-buben)** nebo **[nátahový buben](/slovnik/natahovy-buben)**.
 
 Toto heslo slouží jen jako **historická poznámka pro čtenáře pramenů 16. století** (Táborského rukopis, jeho edice Teige 1901). Plný výklad pohonné soustavy věžních hodin viz **[lanový buben](/slovnik/lanovy-buben)**.
 

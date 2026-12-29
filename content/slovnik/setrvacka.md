@@ -118,23 +118,25 @@ vlásků** (~90 % světových mechanických hodinek používá Nivarox vlásky).
 **Nivachoc** (1948) je **shock absorber** — ložisko s pružinkou na
 čepu setrvačky, **chrání rubínový kámen před nárazem**.
 
-**4. Silicon vlásky a setrvačky** (od 2001):
+**4. Křemíkové vlásky a setrvačky** (od 2001):
 
-**ULYSSE NARDIN Freak** (2001) — první komerční hodinky s **silikonovým
+**ULYSSE NARDIN Freak** (2001) — první komerční hodinky s **křemíkovým
 krokovým kolem**. Po něm:
-- **Silicium vlásek** — Patek Philippe „Spiromax“ (2005), Rolex
+- **Křemíkový vlásek** — Patek Philippe „Spiromax“ (2006), Rolex
  „Syloxi“ (2014), Omega „Si14“ (2008)
-- **Silikonová setrvačka** — Patek Philippe „Pulsomax“ (2008)
+- **Křemíkový krok** — Patek Philippe „Pulsomax“ (2008)
+- **Křemíková setrvačka** se zlatými segmenty — Patek Philippe
+ „GyromaxSi“ (2011)
 
-**Vlastnosti silikonu (Si):**
+**Vlastnosti křemíku (Si):**
 - **Antimagnetický** (důležité pro NSM, MRI)
-- **Tepelně stabilní** (silikon má nízkou teplotní roztažitelnost)
+- **Tepelně stabilní** (křemík má nízkou teplotní roztažitelnost)
 - **Odolný proti opotřebení** (DRIE — Deep Reactive Ion Etching umožňuje
  přesné mikrostruktury)
 - **Lze tvarovat** matematicky přesně podle Phillipsovy křivky (DRIE
  šablona)
 
-Nevýhody: **křehkost** (silikon je tvrdý ale láme se), **drahá** výroba
+Nevýhody: **křehkost** (křemík je tvrdý, ale láme se), **drahá** výroba
 (nutný čistý prostor, fotolitografie).
 
 **5. Carbon nanotubes / grafén** (experimentální, 2020+):
@@ -148,10 +150,10 @@ do běžné výroby — překážkou je **proces výroby** (ne samotný materiá
 > „Tyto setrvačky jsou buď ocelové nebo z invaru, na jejichž zevním obvodu jest přitaven proužek mosazný.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, s. 204–205. *(stav 1947 — bimetalická vrcholná forma; Glucydur a Nivarox v cs literatuře toho roku ještě neuvedeny)*
 
-(Pro modernější materiály — Glucydur, Nivarox, silikon — primární
+(Pro modernější materiály — Glucydur, Nivarox, křemík — primární
 prameny v cs hodinářské literatuře po 1947 nedostupné v této knihovně.
 Doporučená sekundární literatura: Tardy *La Pendule Française*,
 Daniels *Watchmaking*, FH (Fédération de l'industrie horlogère
 suisse) technical bulletins.)
 
-<!-- Obrázky: zatím chybí — návrh: kompenzační bimetalová setrvačka, ilustrace z Sauniera 1887; foto Glucydur setrvačka Lange 31 vs silikonová Patek Pulsomax -->
+<!-- Obrázky: zatím chybí — návrh: kompenzační bimetalová setrvačka, ilustrace z Sauniera 1887; foto Glucydur setrvačka Lange 31 vs křemíková Patek GyromaxSi -->

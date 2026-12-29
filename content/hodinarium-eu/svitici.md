@@ -28,7 +28,7 @@ Na začátku tohoto povídání je nový přírůstek mé sbírky - **svítící
 
 Začněme u svítícího číselníku hodinové věže Westminsterského paláce v Londýně, které se podle známého zvonu, obvykle říká **Big Ben**. Podle informací ve [Wikipedii](http://cs.wikipedia.org/wiki/Big_Ben)*"Hodiny na věži byly ve své době největšími hodinami světa a jsou schopny odbít první úder každou celou hodinu s přesností jedné sekundy.* *Mechanismus hodin byl dokončen roku 1854, ale vlastní věž byla dokončena až několik let poté.*
 
-Vzhl*ed hodinových číselníků je dílem Augusta Pugina. Jsou tvořeny kovovou konstrukcí nesoucí 312 kusů opálového skla podobného obarvenému oknu. Některé skleněné kusy mohou být odejmuty pro případ opravy ručiček."*
+*Vzhled hodinových číselníků je dílem Augusta Pugina. Jsou tvořeny kovovou konstrukcí nesoucí 312 kusů opálového skla podobného obarvenému oknu. Některé skleněné kusy mohou být odejmuty pro případ opravy ručiček."*
 
 Detailní obrázek číselníku ukazuje na jisté problémy s údržbou prosvětlovaných číselníků. Špína na okně je holt víc vidět. Obrázek zároveň ukazuje rozměr číselníku v porovnání s lidskou postavou. Pro upřesnění rozměrů dodejme, že hodinová ručička je dlouhá 2,7 m a minutová 4,3 m.
 

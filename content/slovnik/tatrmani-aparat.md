@@ -27,7 +27,7 @@ prekladyFr:
 
 ## Výklad
 
-Etymologicky *tatrman* = malý popleta, hloupý kašpárek; *aparát* = mechanismus, přístroj. V moderní češtině: **figurky orloje**, **automaty**, **pohyblivé sochy**. Táborského kritika je ideologická: orloj by měl být především astronomický nástroj, ne pouťová atrakce. Apoštolové pražského orloje (přidaní v 19. století) by podle Táborského spadali pod kategorii "tatrmanů".
+Etymologicky *tatrman* = malý popleta, hloupý kašpárek; *aparát* = mechanismus, přístroj. V moderní češtině: **figurky orloje**, **automaty**, **pohyblivé sochy**. Táborského kritika je ideologická: orloj by měl být především astronomický nástroj, ne pouťová atrakce. Apoštolové pražského orloje (přidaní až dlouho po něm) by podle Táborského spadali pod kategorii "tatrmanů".
 
 ## Příbuzné termíny
 

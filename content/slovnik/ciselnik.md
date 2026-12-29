@@ -157,7 +157,7 @@ Schéma cifer na barokních číselnících bývá **dvojí** — hodinová stup
 - **Barokní kovaný plechový** (17.–18. století) — viz samostatná sekce „Barokní číselník“ níže — kovaný železný rám potažený plechem, ručně malované cifry, ručky tepané ve fantazijních tvarech (trojlístek, lilie, šíp), **prohozené velikosti ručiček** vůči dnešnímu zvyku
 - **Klasicistní litinový/plechový** (1. polovina 19. století) — odlévaný litinový rám nebo válcovaný plech, standardizované římské číslice, jednodušší ručky
 - **Smaltovaný** (od 2. poloviny 19. století) — bílý smaltový povrch, černé číslice; typický pro pozdně 19. století (Hainz, Krečmer, Prokeš)
-- **Skleněný průsvitný (lit-from-behind)** (od poloviny 19. století) — opálové, matné nebo leptané sklo s vnitřním zdrojem světla. Nejstarší dochované příklady: **Big Ben** (Westminsterský palác 1854, **312 ks opálového skla**, August Pugin), **Sobotka — Prokešovy radniční hodiny 1860** (viz „Osvětlení číselníku“ níže), **Pražský orloj** boční číselníky po opravě **1865/66** (matné sklo, plynové hořáky). Ve 20. století elektrifikace + leptané sklo: textilana Liberec Siemens-Halske 30. léta
+- **Skleněný průsvitný (lit-from-behind)** (od poloviny 19. století) — opálové, matné nebo leptané sklo s vnitřním zdrojem světla. Nejstarší dochované příklady: **Big Ben** (Westminsterský palác 1859, **312 ks opálového skla**, August Pugin), **Sobotka — Prokešovy radniční hodiny 1860** (viz „Osvětlení číselníku“ níže), **Pražský orloj** boční číselníky po opravě **1865/66** (matné sklo, plynové hořáky). Ve 20. století elektrifikace + leptané sklo: textilana Liberec Siemens-Halske 30. léta
 
 **U strojů v interiéru** (radnice, škola) je číselník často **vsazený do atiky** nebo **trojúhelníkového štítu** flankovaného pilastry — typicky kraslická radnice, nebo „segmentový štít“ Kristiánov-Liberec (NPÚ MIS 1737276 popisuje **„černý ciferník věžních hodin s bílými rafijemi a číslicemi, obklopený bohatou štukovou ornamentikou s florálními motivy**“). Mechanismus stroje sedí v podkroví, číselník je s ním propojen **kovovým táhlem** (typicky vertikálním nebo lomeným přes vidlici).
 
@@ -397,7 +397,7 @@ U běžných věžních hodin bývá **hodinová ručička robustnější a orna
 
 ## Osvětlení číselníku — krátké shrnutí
 
-> **Plné heslo:** [osvětlení číselníku](/slovnik/osvetleni-ciselniku) — kompletní chronologie podsvícených číselníků (Big Ben 1854, Prokeš Sobotka 1860, Hainz Pražský orloj 1865/66, Krečmer efemeridní automat 1883), typologie způsobů osvětlení, ovládání
+> **Plné heslo:** [osvětlení číselníku](/slovnik/osvetleni-ciselniku) — kompletní chronologie podsvícených číselníků (Big Ben 1859, Prokeš Sobotka 1860, Hainz Pražský orloj 1865/66, Krečmer efemeridní automat 1883), typologie způsobů osvětlení, ovládání
 
 **Podsvícení** (lit-from-behind, DE *Hinterleuchtung*) je technika ze 2. poloviny 19. století, motivovaná **noční čitelností** veřejných hodin. **Jan Prokeš** v Sobotce 1860 — „údajně jako první v Rakousku“ (Knespl 2018). **Ludvík Hainz** na Pražském orloji 1865/66 (návrh už od 1856). **Václav Krečmer** 1883 — efemeridní plynový automat (vodárenská věž, 10 230 operací ročně) byl **unikátní v Evropě**.
 
@@ -425,7 +425,7 @@ Na číselnících věžních hodin se **římská čtyřka tradičně píše II
 
 **Výjimky a varianty:**
 
-- **Big Ben (Elizabeth Tower)** používá **IV** — moderní výjimka, autor August Pugin (1854) volil subtraktivní normu
+- **Big Ben (Elizabeth Tower)** používá **IV** — moderní výjimka, autor návrhu číselníku August Pugin (1812–1852) volil subtraktivní zápis
 - **Hodiny s tzv. Roman striking** (odbíjení podle římské logiky — větší tón = 5, menší = 1): zde IV vyhovuje lépe, protože odpovídá způsobu odbíjení
 - **Folklorní teorie** — Jupiter (IVPPITER), údajný edikt Karla V. nebo Ludvíka XIV. — jsou populární anekdoty bez dostatečné historické dokumentace; *Seiko Museum* je uvádí jako jednu z teorií, nikoli jako doložené vysvětlení
 

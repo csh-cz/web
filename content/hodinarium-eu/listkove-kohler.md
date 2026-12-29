@@ -18,7 +18,7 @@ relatedKarty:
   - inv-A198-podruzny-stroj-pragotron-maly
 tldr: 'Mechanická lístkovka v dřevěné skříni značená německou firmou z Laufamholzu (po roce 1934). Kolíčkový krok se setrvačkou, kontinuální převod na hodinový bubínek a celuloidové lístky překlopené vlastní pružností.'
 ---
-Představu*jeme velmi zajímavé mechanické lístkové hodiny ve stavu těsně po získání sběratelem. Stránka je sestavena se sérií fotografií a komentáře nového majitele. Za příspěvek děkujeme.*
+*Představujeme velmi zajímavé mechanické lístkové hodiny ve stavu těsně po získání sběratelem. Stránka je sestavena se sérií fotografií a komentáře nového majitele. Za příspěvek děkujeme.*
 
 ![Lístkové hodiny Köhler & Co, Laufamholz — celkový pohled na dýhovanou dřevěnou skříň (190 × 240 × 90 cm) s výřezem pro číselník (nahoře hodiny, dole minuty, 12hodinový cyklus)](/img/listkove/kohler_001.jpg)Jde o klasické lístkové hodiny v dřevěné schráně. Ve výřezu jsou dole ukazovány minuty, nahoře pak hodiny. Cyklus je 12-tihodinový.
 
