@@ -40,7 +40,7 @@ references:
     rok: 1903
     type: kniha
     url: "https://ceskadigitalniknihovna.cz/view/uuid:e8df0d64-d64b-450e-a559-19e2eef849f6?source=svkul"
-    note: 'Místopisná publikace vydaná jako průvodce k expoziční sekci „Alt-Aussig“ Všeobecné německé výstavy 1903 v Ústí n. L. (viz výše). Cituje Tichtenbauma 1614 (s. 9) ke vzhledu radničního orloje a popisuje osud zvonu Brikcího v městském muzeu (s. 10). Plný OCR text stažitelný z [SVKUL Kramerius](https://kramerius.knihovnauk.cz/) přes klientské API (např. s. 9 = uuid:2d494c38-9c4a-11e6-b170-001b63bd97ba).'
+    note: 'Místopisná publikace vydaná jako průvodce k expoziční sekci „Alt-Aussig“ Všeobecné německé výstavy 1903 v Ústí n. L. (viz výše). Cituje Tichtenbauma 1614 (s. 9) ke vzhledu radničního orloje a popisuje osud zvonu Brikcího v městském muzeu (s. 10). Plný text je v [Krameriovi Severočeské vědecké knihovny](https://kramerius.knihovnauk.cz/).'
   - title: "Protokol o slyšení mistra Josepha Fischera ohledně opravy městských hodin (Stadt Uhr Aussig)"
     autor: "Joseph Fischer, Uhrmacher Meister (Aussig); Anwaldschaft města Ústí n. L."
     type: archiv
@@ -175,7 +175,7 @@ Pro Ústí nad Labem to znamená přírůstek hned několika nových znalostí:
 - **Karl Kauffenbühl** se objevuje jako **druhý ústecký měšťanský hodinářský mistr** — v soupisu hodinářů dosud nedoložená osoba. Jeho vztah k orloji je nepřímý: vedle Fischera podal vlastní cenový odhad na opravu městských hodin, ten však byl dražší než Fischerův (nejlevnější, 45 zl.). K samotné veřejné licitaci nakonec nedošlo — město jí chtělo předejít a sjednalo cenu přímo s Fischerem (40 zl.). Není doloženo, že by Kauffenbühl orloj kdy opravoval či vyrobil; figuruje jen jako neúspěšný uchazeč o zakázku.
 - **Schubert** je třetí podpis (původně jsme tipovali rychtáře/*Schultheiss*) — v kontextu protokolu spíš městský úředník (možná *Stadtschreiber* nebo radní).
 
-> **Datace zůstává otevřená.** Hlavička uvádí den (6.), ale měsíc a rok nejsou v OCR rozpoznatelné a vyžadují prozkoumání originálu nebo dohledání protokolu *Sub. Acta Pol. 978* v ústeckém archivu. Sonnewend zaznamenává na orloji letopočet **1774 + J. J. N. Anno** jako rok hlavní opravy — to zůstává atraktivní kandidát pro dataci Fischerova protokolu, ale úředně-protokolární jazyk *„Wiener Währung“* a typografie kurentu mohou ukazovat spíš na **přelom 18./19. století**.
+> **Datace zůstává otevřená.** Hlavička uvádí den (6.), ale měsíc a rok se nám nepodařilo přečíst a vyžadují prozkoumání originálu nebo dohledání protokolu *Sub. Acta Pol. 978* v ústeckém archivu. Sonnewend zaznamenává na orloji letopočet **1774 + J. J. N. Anno** jako rok hlavní opravy — to zůstává atraktivní kandidát pro dataci Fischerova protokolu, ale úředně-protokolární jazyk *„Wiener Währung“* a typografie kurentu mohou ukazovat spíš na **přelom 18./19. století**.
 
 ::photo{src="/img/aussig-orloj-1591/fischer-specifikace-oprav-2.jpg" alt="Druhá strana Fischerova protokolu — pokračování zápisu, dole tři podpisy: Anwald, Joseph Fiescher a Schubert" class="img-standalone" author="Joseph Fischer (rukopis)"}
 

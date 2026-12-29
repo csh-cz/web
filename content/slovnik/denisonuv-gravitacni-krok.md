@@ -68,4 +68,4 @@ Detailní popis → **[Denisonův gravitační krok v sekci Kroky](/kroky/deniso
 
 - [krok](/slovnik/krok), [kyvadlo](/slovnik/kyvadlo) — obecné komponenty
 - [Grahamův krok](/kroky/grahamuv-krok) — předchozí standard pro věžní hodiny
-- Mannhardtův krok (k doplnění) — paralelní přístup pro německé/české věžní hodiny
+- [Mannhardtův krok](/kroky/mannhardtuv-krok) — paralelní přístup pro německé/české věžní hodiny

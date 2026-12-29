@@ -863,7 +863,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Samotišky (u Olomouce)',
     zeme: 'CZ',
     shrnuti:
-      'Český hodinář ze Samotíšek u Olomouce, působící v první polovině 20. století. Zručný řemeslník, zabývající se celou škálou od kapesních hodinek po věžní hodiny. Bohatě zařízenou dílnu mu v květnu 1945 zničili a rozkradli vojáci Rudé armády. Zbytky zdědil Spáčilův učeň Miloslav Mádle a v roce 1972 je odprodal Vlastivědnému muzeu v Olomouci. Ve sbírce Hodinária Děčín je vystaven jeho [pérový věžní stroj se setrvačkou (inv. A028)](/sbirka/karta/inv-A028-vezni-se-setrvackou/).',
+      'Český hodinář ze Samotišek u Olomouce, působící v první polovině 20. století. Zručný řemeslník, zabývající se celou škálou od kapesních hodinek po věžní hodiny. Bohatě zařízenou dílnu mu v květnu 1945 zničili a rozkradli vojáci Rudé armády. Zbytky zdědil Spáčilův učeň Miloslav Mádle a v roce 1972 je odprodal Vlastivědnému muzeu v Olomouci. Ve sbírce Hodinária Děčín je vystaven jeho [pérový věžní stroj se setrvačkou (inv. A028)](/sbirka/karta/inv-A028-vezni-se-setrvackou/).',
     relatedSlugs: ['akvizice-2015-2025', 'inv-A028-vezni-se-setrvackou'],
     era: '20stol',
   },
@@ -1509,7 +1509,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Anglie',
     zeme: 'GB',
     shrnuti:
-      'Anglický hodinář, autor čtyř lodních chronometrů (H1–H4). **H4 z roku 1761** s pérovým krokem byl natolik přesný, že na plavbě na Jamaiku diferoval za 161 dnů pouze 5 vteřin (Sladkovský 1947). Za vyřešení **problému určování zeměpisné délky na moři** dostal odměnu 20 000 liber šterlinků, kterou britský parlament vypsal v roce 1714.',
+      'Anglický hodinář, autor čtyř lodních chronometrů (H1–H4). **H4 z roku 1761** s upraveným vřetenovým krokem byl natolik přesný, že na plavbě na Jamajku diferoval za 161 dnů pouze 5 vteřin (Sladkovský 1947). Za vyřešení **problému určování zeměpisné délky na moři** dostal odměnu 20 000 liber šterlinků, kterou britský parlament vypsal v roce 1714.',
     relatedSlugs: ['elektrina-ve-sluzbach-casu'],
     era: 'baroko',
   },

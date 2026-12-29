@@ -22,11 +22,11 @@ Na této stránce se soustředíme na závažové budíky z 19. století použí
 
 Od roku 1680 do roku 1920 byla centrem výroby hodin Comtoise obec Morbier v regionu Franche-Comté ve východní Francii. Další informace například na [www.comtoise.info](http://www.comtoise.info/)
 
-Hnací kolo a rohatka je na stejné ose jako kolo krokové. Na prvním obrázku vše viditelné vpravo dole. Místo řetězu je často použita jen šňůra s dvojicí nestejně velkých závaží. V porovnání se závažím jicího stroje jsou tato závaží podstatně menší. Budící stroj se "natahuje" zatažením za šňůru.
+Hnací kolo a rohatka je na stejné ose jako kolo krokové. Na prvním obrázku vše viditelné vpravo dole. Místo řetězu je často použita jen šňůra s dvojicí nestejně velkých závaží. V porovnání se závažím jicího stroje jsou tato závaží podstatně menší. Budicí stroj se "natahuje" zatažením za šňůru.
 
 [![comtoise budík](/img/budiky1/budik_comtoise1m.jpg)](/img/budiky1/budik_comtoise1.jpg)[![comtoise budík](/img/budiky1/budik_comtoise2m.jpg)](/img/budiky1/budik_comtoise2.jpg)
 
-U budícího stroje se obvykle používá černoleský krok. Krok má však jiný úkol než u hodinového stroje. Slouží pouze k přeměňování otáčivého pohybu v kývavý pohyb paličky, která tak přebírá funkci [regulátoru](/slovnik/regulator) rychlosti otáčení krokového kola. ![součásti budíku](/img/budiky1/budik_comtoise_casti.jpg)U hodin Comtoise na obrázku je opět použit krok vřetenový jako u jicího stroje. Na ose vřetena je palička, která bije do zvonku bicího mechanismu, nebo do samostatného zvonku.
+U budicího stroje se obvykle používá černoleský krok. Krok má však jiný úkol než u hodinového stroje. Slouží pouze k přeměňování otáčivého pohybu v kývavý pohyb paličky, která tak přebírá funkci [regulátoru](/slovnik/regulator) rychlosti otáčení krokového kola. ![součásti budíku](/img/budiky1/budik_comtoise_casti.jpg)U hodin Comtoise na obrázku je opět použit krok vřetenový jako u jicího stroje. Na ose vřetena je palička, která bije do zvonku bicího mechanismu, nebo do samostatného zvonku.
 
 Spouštěcí vačka je na hodinovém kole a nastavuje se ovládacím kolečkem uprostřed číselníku. Spouštěcí páka, která sleduje obvod vačky, působí jako západka přímo na vřeteno.
 
@@ -48,7 +48,7 @@ Zde je řešení podobné, jen krokové kolo a krok je jiný.
 
 ![Schwarzwald podlahové hodiny — celkový pohled na porcelánkový číselník s budicím mechanismem](/img/budiky1/budik_schwarz4.jpg)
 
-Téměř celý budící stroj vpravo nahoře.
+Téměř celý budicí stroj vpravo nahoře.
 
 Seřizovací kolečko ve středu číselníku. Buzení nastaveno patrně na 4 hodiny.
 

@@ -211,4 +211,4 @@ Při návštěvě dirigentského salónku v pražském **Rudolfinu** objevíte p
 
 **PAŘÍZEK, Patrik.** *Historické hodiny jako médium paměti a zdroj komunikace (2/2).* Zpravodaj Společnosti přátel starožitných hodin **40/2025**.
 
-Plný text s laskavým svolením autora — [Patrika Pařízka](/hodinari/patrik-parizek), badatele historie hodinářství a aktivního člena [Českého spolku horologického](/o-hodinariu). První díl studie vyšel v dřívějším čísle Zpravodaje SPSH (sleduj backlog A.36).
+Plný text s laskavým svolením autora — [Patrika Pařízka](/hodinari/patrik-parizek), badatele historie hodinářství a aktivního člena [Českého spolku horologického](/o-hodinariu). [První díl studie](/zajimavosti/hodiny-jako-medium-1) vyšel ve Zpravodaji SPSH 39/2024.

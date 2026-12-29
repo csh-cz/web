@@ -46,8 +46,8 @@ Dílna **[Engelbrechtů z Berouna](/hodinari/engelbrechtove-beroun)** byla
   a kombinované inklinační–analematické sluneční hodiny, vedle nich
   dva exempláře mechanických skříňkových hodin (NTM Praha, NPÚ Manětín).
 
-Pro identifikaci konkrétního exempláře A88 je třeba porovnat s typologií
-v Pařízkovi 2015 a Polákovi 1990 — bude doplněno.
+Konkrétní exemplář A88 zatím určený není. Je třeba ho porovnat s typologií
+v Pařízkovi 2015 a Polákovi 1990.
 
 ## Co lze zjistit při bližší prohlídce
 

@@ -93,6 +93,6 @@ Detailní popis → **[Grahamův krok v sekci Kroky](/kroky/grahamuv-krok)**.
 
 - [krok](/slovnik/krok) — obecný termín
 - [kotva](/slovnik/kotva), [paleta](/slovnik/paleta), [krokové kolo](/slovnik/krokove-kolo) — komponenty
-- [kotvový krok (vratný)](/kroky/kotvovy-krok) — předchůdce (1666)
+- [kotvový krok (vratný)](/kroky/kotvovy-krok) — předchůdce (1666–1676)
 - [válcový krok](/kroky/valcovy-krok) — paralelní Grahamova inovace pro hodinky (1726)
 - [Robertův krok](/kroky/robertuv-krok) — kolíčková varianta Grahamova kroku

@@ -141,7 +141,11 @@ export function formatCite(bibKey: string, opts: FormatOptions = {}): string | n
   if (opts.pages) {
     // `pages` bývá „12–14", „s. 12–14" i slovní údaj („ID 1248", „pozn. 5").
     const p = opts.pages.replace(/^s\.\s*/, '');
-    html += /^\d/.test(p) ? ` s. ${p}.` : ` ${p}.`;
+    const strany = `${/^\d/.test(p) ? 's. ' : ''}${p}${p.endsWith('.') ? '' : '.'}`;
+    // Strany patří před adresu, jinak splývají s jejím koncem.
+    html = / Dostupné z: /.test(html)
+      ? html.replace(/ Dostupné z: /, () => ` ${strany} Dostupné z: `)
+      : `${html} ${strany}`;
   }
 
   formatCache.set(key, html);

@@ -39,7 +39,7 @@ Ve světě se používaly i jiné systémy. Francouzský systém [Brillie](/sbir
 
 ## Elektronické systémy
 
-*Například **kód MOBALine** se přenáší po dvouvodičovém vedení střídavým sinusovým signálem o napětí 10 až 20 V a kmitočtu 50 Hz s kombinovanou amplitudovou a frekvenční modulací. MOBALine obsahuje nejen kompletní informaci o čase a datu, ale i další údaje, využitelné například pro dálkové spínaní spotřebičů prostřednictvím vzdálených kanálových relé. Všechna koncová zařízení připojená k MOBALine jsou samo stavitelná (včetně podružných analogových hodin).*
+*Například **kód MOBALine** se přenáší po dvouvodičovém vedení střídavým sinusovým signálem o napětí 10 až 20 V a kmitočtu 50 Hz s kombinovanou amplitudovou a frekvenční modulací. MOBALine obsahuje nejen kompletní informaci o čase a datu, ale i další údaje, využitelné například pro dálkové spínání spotřebičů prostřednictvím vzdálených kanálových relé. Všechna koncová zařízení připojená k MOBALine jsou samo stavitelná (včetně podružných analogových hodin).*
 
 Na webu [**www.mobatime.cz** firmy **Elekon**](http://www.mobatime.cz/) najdeme základní popis většiny elektronických systémů včetně DCF, satelitního systému, WDT, ... Najdeme zde i popis způsobů řízení podružných hodin od polarizovaných impulzů po kódové systémy.
 

@@ -84,4 +84,4 @@ Detailní popis → **[Elektronický (mikroprocesorový) krok v sekci Kroky](/kr
 
 - [krok](/slovnik/krok) — obecný termín
 - [Hippův přerušovač](/slovnik/hippuv-prerusovac) — předchůdce z 19. století (mechanicko-elektrický)
-- *(k doplnění)* podružné hodiny (slave clocks) — typická implementace
+- [podružné hodiny](/slovnik/podruzne-hodiny) (slave clocks) — typická implementace

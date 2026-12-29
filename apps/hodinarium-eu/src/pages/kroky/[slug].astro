@@ -174,11 +174,10 @@ const wipStatus = detailVisible && showsWipBanner(detail.data.workflow) ? detail
             {references.map((r) => {
               // Branch 1: bibKey (primárně, ISO 690 přes citeproc-js)
               if (r.bibKey && getRef(r.bibKey)) {
-                const formatted = formatCite(r.bibKey) ?? r.bibKey;
+                const formatted = formatCite(r.bibKey, { pages: r.pages }) ?? r.bibKey;
                 return (
                   <li>
                     <span set:html={formatted} />
-                    {r.pages && <span class="krok-ref-pages">, s. {r.pages}</span>}
                     {r.note && <span class="krok-ref-note"> — {r.note}</span>}
                   </li>
                 );
@@ -190,7 +189,7 @@ const wipStatus = detailVisible && showsWipBanner(detail.data.workflow) ? detail
               if (fallbackTitle) {
                 return (
                   <li>
-                    <span class="krok-ref-title">{fallbackTitle}</span>
+                    <span class="krok-ref-title">{r.pages ? `${fallbackTitle}, s. ${r.pages}` : fallbackTitle}</span>
                     {r.url && (
                       <>
                         {' '}
@@ -198,7 +197,6 @@ const wipStatus = detailVisible && showsWipBanner(detail.data.workflow) ? detail
                         <a href={r.url} target="_blank" rel="noopener">{r.url}</a>
                       </>
                     )}
-                    {r.pages && <span class="krok-ref-pages">, s. {r.pages}</span>}
                     {r.note && <span class="krok-ref-note"> — {r.note}</span>}
                   </li>
                 );

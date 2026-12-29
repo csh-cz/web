@@ -37,8 +37,8 @@ tldr: 'Bibliografický rozcestník k tématu měření času, hodin a hodinářs
 - Macháček, Stanislav - [Nález zprávy o vytvoření orloje Starého města roku 1410](/download/MachacekS.pdf) - Zprávy Komise pro dějiny přírodních, lékařských a technických věd Československé akademie věd č. 10 -1962
 - Martínek, Zdeněk - **DĚJINY ČESKOSLOVENSK0HO HODINÁŘSK0HO PRŮMYSLU
     I A II** \- Technické muzeum v Brně a Elton hodinářská a.s. 2009
-- Michal, Stanislav - **Hodiny (od gnómónu k atomovým hodinám)** - SNTL, Praha 1980
-    Michal, Stanislav - **Hodiny (od gnómónu k atomovým hodinám)** - SNTL, Praha 1987, 2. přepracované a doplněné vydání
+- Michal, Stanislav - **Hodiny (od gnómonu k atomovým hodinám)** - SNTL, Praha 1980
+    Michal, Stanislav - **Hodiny (od gnómonu k atomovým hodinám)** - SNTL, Praha 1987, 2. přepracované a doplněné vydání
 - Nábělek, František - **Nebeské hodiny** - nákladem vlastním, Kroměříž, nedatováno (odhad cca 1930)
 - Poche, Emanuel, Urešová, Libuše - **Hodiny a hodinky** (ze sbírky UMP v Praze)- Panorama, Praha 1987
 - Brat Wawrzyniec Powapiňski, [Zegarmistrzostwo - czešč 5 - Zegary wiežove](https://srebrnykruk.pl/do-pobrania/05-Zegarmistrzostwo-Wawrzyniec-Podwapin%CC%81ski.pdf)
