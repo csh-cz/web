@@ -13,6 +13,7 @@ relatedKarty:
   - inv-P502-podruzne-hodiny-mobatime
   - inv-P503-podruzne-hodiny-bodet
   - inv-P504-hodiny-dcf
+  - inv-P505-hodiny-hn350
   - inv-P506-hodiny-eh101
   - inv-P507-ntp-gps-pps-server
   - inv-P508-internetova-brana
@@ -52,9 +53,9 @@ Zajímavostí jsou [podružné částečně samostavitelné hodiny firmy IBM](/s
 
 K vidění je také [internetová brána MKT](/sbirka/karta/inv-P508-internetova-brana/) a [síťový switch](/sbirka/karta/inv-P510-switch/) infrastruktury.
 
-## Swatch „zavináčový” čas
+## Swatch „zavináčový“ čas
 
-Sedmisegmentový displej ukazuje tzv. „zavináčový” čas: firma **Swatch** přišla s nápadem rozdělit 24 hodin na **1000 dílků**. Tento čas platí celosvětově a nemění se s ročním obdobím — viz [překlápěcí hodiny zavináč](/sbirka/karta/inv-P512-preklapeci-hodiny-zavinac/) (akvizice 2021, dar Spolku).
+Sedmisegmentový displej ukazuje tzv. „zavináčový“ čas: firma **Swatch** přišla s nápadem rozdělit 24 hodin na **1000 dílků**. Tento čas platí celosvětově a nemění se s ročním obdobím — viz [překlápěcí hodiny zavináč](/sbirka/karta/inv-P512-preklapeci-hodiny-zavinac/) (akvizice 2021, dar Spolku).
 
 ## Podružné hodiny
 
@@ -66,6 +67,6 @@ Na vestavěném [notebooku](/sbirka/karta/inv-P511-notebook/) lze sledovat průb
 
 ## Akvizice 2025
 
-V xlsx 2025 evidovaný přírůstek **hodin HN350** (M. Baudisch) — karta zatím neexistuje, inv. č. zatím nepřiřazeno.
+Přírůstkem roku 2025 jsou [hodiny HN350](/sbirka/karta/inv-P505-hodiny-hn350/) (zápůjčka M. Baudische).
 
 _Text panelu je oficiální popis kurátora expozice (M. Baudisch, ČSH 2017, aktualizováno 2026-05)._

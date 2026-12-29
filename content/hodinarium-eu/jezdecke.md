@@ -21,6 +21,6 @@ Tyto pamětní hodiny byly postaveny k oslavě jezdeckých závodů v Praze v ro
 
 Stroj je přišroubován na větší chromovanou desku a překryt novým víčkem (není na snímku). Úprava kapesních hodinek na stolní si vyžádala změnit způsob [natahování](/slovnik/natah) a řízení ručiček. Původní mechanismus byl demontován a poněkud brutálně nahrazen nástavcem přímého natahování na pérovníku.
 
-**I** v současné době je stroj stále v chodu a to si o jeho předchozí údržbě neděláme velké iluze.
+I v současné době je stroj stále v chodu a to si o jeho předchozí údržbě neděláme velké iluze.
 
 Obecně fandíme snaze vytvářet specializovaná "hodinářská" díla k oslavě či k uctění. Zvláště, když se to tak pěkně povede, jako v tomto případě.

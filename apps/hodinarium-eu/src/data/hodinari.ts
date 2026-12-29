@@ -224,7 +224,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Moravský Beroun',
     zeme: 'CZ',
     shrnuti:
-      'Moravský výrobce věžních hodin z meziválečného období. Mezi nejstaršími na Moravě, kdo doplňoval své stroje elektrickým nátahem. Jeho hodiny najdeme v kostelech v Brně, Bruntálu i na Slovensku.',
+      'Moravský výrobce věžních hodin z meziválečného období. Na Moravě patřil k prvním, kdo své stroje doplňovali elektrickým nátahem. Jeho hodiny jsou doloženy v Bruntále, v Odrách i na Slovensku.',
     relatedSlugs: ['akvizice-2015-2025', 'inv-A007-vezni-f-x-beitel'],
     era: '20stol',
   },
@@ -523,7 +523,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Schramberg',
     zeme: 'DE',
     shrnuti:
-      'Slavná německá hodinářská firma ze Schwarzwaldu. V meziválečné době byla dočasně největším výrobcem hodin na světě. Její elektrické a synchronizační systémy se objevovaly i v Československu.',
+      'Slavná německá hodinářská firma ze Schwarzwaldu. Roku 1903 byla s více než třemi tisíci zaměstnanců největším výrobcem hodin na světě. Její elektrické a synchronizační systémy se objevovaly i v Československu.',
     relatedSlugs: [
       'ato',
       'elektricke1',
@@ -763,7 +763,7 @@ export const hodinari: Hodinar[] = [
     jmeno: 'Čeněk Daněk',
     aliasy: ['Čeněk Daněk', 'Č. Daněk', 'Cenek Danek', 'Vincenc Daněk'],
     typ: 'osoba',
-    obdobi: '1818–1893',
+    obdobi: '1827–1893',
     mesto: 'Praha (Karlín)',
     zeme: 'CZ',
     shrnuti:
@@ -837,7 +837,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Mureck → Paříž',
     zeme: 'AT',
     shrnuti:
-      'Vynikající hodinář rakouského původu (Mureck v Štýrsku), od roku 1832 v Paříži. Autor věhlasných námořních chronometrů a vynálezce raritního „Winnerlova kroku“ (1836), používaného při stavbě přesných astronomických hodin. Tento krok je k vidění na Mannhardtově věžním stroji z roku 1864 ve sbírce Hodinária Děčín ([inv. 35](/sbirka/karta/inv-A035-vezni-mikulasovice/)).',
+      'Vynikající hodinář rakouského původu (Mureck ve Štýrsku), od roku 1832 v Paříži. Autor věhlasných námořních chronometrů a vynálezce raritního „Winnerlova kroku“ (1836), používaného při stavbě přesných astronomických hodin. Tento krok je k vidění na Mannhardtově věžním stroji z roku 1864 ve sbírce Hodinária Děčín ([inv. 35](/sbirka/karta/inv-A035-vezni-mikulasovice/)).',
     relatedSlugs: ['inv-A035-vezni-mikulasovice'],
     era: '19stol',
   },
@@ -1000,7 +1000,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Würtembersko → Neuchâtel (Švýcarsko)',
     zeme: 'CH',
     shrnuti:
-      'Würtemberský hodinář a elektromechanik (1813–1893), od 1860 v Neuchâtelu (Švýcarsko). Vynálezce **Hippova přerušovače** (kolem 1850) — spolehlivého mechanického kontaktu pro přesné kyvadlové hodiny řízené elektromagnetem. Konstrukce zásadně proměnila technologii matičních hodin a používala se až do meziválečného období. Hippovy hodiny v Hodináriu Děčín: [inv. 85 (Model Hipp)](/sbirka/karta/inv-P101-model-hipp/) a [inv. 86 (Podružné Hipp 1860)](/sbirka/karta/inv-P102-podruzne-hodiny-hipp-1860/).',
+      'Würtemberský hodinář a elektromechanik (1813–1893), od 1860 v Neuchâtelu (Švýcarsko). Vynálezce **Hippova přerušovače** (kolem 1842) — spolehlivého mechanického kontaktu pro přesné kyvadlové hodiny řízené elektromagnetem. Konstrukce zásadně proměnila technologii matičních hodin a používala se až do meziválečného období. Hippovy hodiny v Hodináriu Děčín: [inv. P101 (Model Hipp)](/sbirka/karta/inv-P101-model-hipp/) a [inv. P102 (Podružné Hipp 1860)](/sbirka/karta/inv-P102-podruzne-hodiny-hipp-1860/).',
     relatedSlugs: [
       'elektrina-ve-sluzbach-casu',
       'inv-P101-model-hipp',
@@ -1019,7 +1019,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Neuchâtel',
     zeme: 'CH',
     shrnuti:
-      'Švýcarská firma navazující na výrobu **[Matthäuse Hippa](/hodinari/matthaus-hipp)** v Neuchâtelu. Pod značkou Hipp-Favarger se vyráběly podružné a matiční hodiny založené na Hippově přerušovači, dodávané do celé Evropy ještě kolem roku 1930. V Hodináriu je [Podružný strojek Hipp-Favarger (inv. 86)](/sbirka/karta/inv-P102-podruzne-hodiny-hipp-1860/).',
+      'Švýcarská firma navazující na výrobu **[Matthäuse Hippa](/hodinari/matthaus-hipp)** v Neuchâtelu. Pod značkou Hipp-Favarger se vyráběly podružné a matiční hodiny založené na Hippově přerušovači, dodávané do celé Evropy ještě kolem roku 1930. V Hodináriu je [Podružný strojek Hipp-Favarger (inv. P102)](/sbirka/karta/inv-P102-podruzne-hodiny-hipp-1860/).',
     relatedSlugs: ['inv-P102-podruzne-hodiny-hipp-1860', 'panel-1-hipp-wagner-brillie'],
     era: 'prelom',
   },
@@ -1032,7 +1032,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Paříž',
     zeme: 'FR',
     shrnuti:
-      'Francouzští bratři Brillié (Charles a Marius), v roce **1908** sestrojili matiční hodiny s **půlminutovými polarizovanými impulzy** posílanými do podružných hodin — systém se ve Francii rozšířil po továrnách, nádražích, školách a v nemocnicích. V Hodináriu je [matiční Brillié (inv. 88)](/sbirka/karta/inv-P104-brillie/) a [podružný strojek (inv. A245)](/sbirka/karta/inv-A245-podruzne-brillie/).',
+      'Francouzští bratři Brillié (Charles a Marius), v roce **1908** sestrojili matiční hodiny s **půlminutovými polarizovanými impulzy** posílanými do podružných hodin — systém se ve Francii rozšířil po továrnách, nádražích, školách a v nemocnicích. V Hodináriu je [matiční Brillié (inv. P104)](/sbirka/karta/inv-P104-brillie/) a [podružný strojek (inv. A245)](/sbirka/karta/inv-A245-podruzne-brillie/).',
     relatedSlugs: [
       'ato',
       'inv-P104-brillie',
@@ -1078,7 +1078,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Stockholm',
     zeme: 'SE',
     shrnuti:
-      'Švédský elektrotechnický koncern, založený **Larsem Magnusem Ericssonem** v roce 1876 — primárně známý pro telekomunikace, ale ve své rané historii vyráběl i **matiční hodiny s vahadlovými kontakty na kyvadle** pro průmyslové synchronizační systémy. V Hodináriu je [matiční Ericsson (inv. 90)](/sbirka/karta/inv-P106-maticni-ericsson/).',
+      'Švédský elektrotechnický koncern, založený **Larsem Magnusem Ericssonem** v roce 1876 — primárně známý pro telekomunikace, ale ve své rané historii vyráběl i **matiční hodiny s vahadlovými kontakty na kyvadle** pro průmyslové synchronizační systémy. V Hodináriu je [matiční Ericsson (inv. P106)](/sbirka/karta/inv-P106-maticni-ericsson/).',
     relatedSlugs: [
       'alzbeta',
       'inv-P106-maticni-ericsson',
@@ -1096,7 +1096,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Schwenningen (Schwarzwald)',
     zeme: 'DE',
     shrnuti:
-      'Tradiční německá hodinářská firma založená v roce **1822 ve Schwenningenu** (Schwarzwald). V meziválečné době byla jednou z největších evropských výroben hodin se silnou exportní orientací. Vyráběla budíky, nástěnné hodiny, kuchyňské „nakopávací“ stroje (kick-rewind) i synchronní hodiny. V Hodináriu jsou [hodiny Kienzle (inv. 91)](/sbirka/karta/inv-P107-hodiny-kienzle/).',
+      'Tradiční německá hodinářská firma založená v roce **1822 ve Schwenningenu** (Schwarzwald). V meziválečné době byla jednou z největších evropských výroben hodin se silnou exportní orientací. Vyráběla budíky, nástěnné hodiny, kuchyňské „nakopávací“ stroje (kick-rewind) i synchronní hodiny. V Hodináriu jsou [hodiny Kienzle (inv. P107)](/sbirka/karta/inv-P107-hodiny-kienzle/).',
     relatedSlugs: [
       'hodinky-12-24-ciferniku',
       'budiky2',
@@ -1120,7 +1120,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Würtembersko/Sasko',
     zeme: 'DE',
     shrnuti:
-      'Německá výrobní dílna matičních hodin 19. století. Stroje firmy Wagner se vyznačovaly **mechanickými matičními hodinami s Grahamovým krokem a elektromagnetickým natahováním závaživého pohonu** s uzavřeným Huyghensovým řetězcem — kombinace přesnosti kyvadlového stroje s automatickým elektrickým dotahováním. V Hodináriu je [matiční Wagner (inv. 87)](/sbirka/karta/inv-P103-maticni-wagner/).',
+      'Německá výrobní dílna matičních hodin 19. století. Stroje firmy Wagner se vyznačovaly **mechanickými matičními hodinami s Grahamovým krokem a elektromagnetickým natahováním závaživého pohonu** s uzavřeným Huyghensovým řetězcem — kombinace přesnosti kyvadlového stroje s automatickým elektrickým dotahováním. V Hodináriu je [matiční Wagner (inv. P103)](/sbirka/karta/inv-P103-maticni-wagner/).',
     relatedSlugs: [
       'ctwagner',
       'elektricke1',
@@ -1140,7 +1140,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Le Locle',
     zeme: 'CH',
     shrnuti:
-      'Slavná švýcarská hodinářská firma, založená v roce **1865 v Le Locle** (Jura) Georgem Favre-Jacotem. Známá především pro chronografy a mechanická hodinářská řešení; v Hodináriu je [matiční Zenith (inv. 89)](/sbirka/karta/inv-P105-maticni-zenith/) — pérovník přes převod napojený na Ferrarisův motorek 70 V, hodinový stroj s Grahamovým krokem.',
+      'Slavná švýcarská hodinářská firma, založená v roce **1865 v Le Locle** (Jura) Georgem Favre-Jacotem. Známá především pro chronografy a mechanická hodinářská řešení; v Hodináriu je [matiční Zenith (inv. P105)](/sbirka/karta/inv-P105-maticni-zenith/) — pérovník přes převod napojený na Ferrarisův motorek 70 V, hodinový stroj s Grahamovým krokem.',
     relatedSlugs: [
       'o-hodinariu',
       'ferramo',
@@ -1172,7 +1172,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Trémentines',
     zeme: 'FR',
     shrnuti:
-      'Francouzský výrobce **synchronizovaných časoměrných systémů**, founded 1868. Specializuje se na věžní hodiny, podružné hodiny a moderní GPS/NTP synchronizační systémy pro veřejné budovy. V Hodináriu jsou [Podružné hodiny Bodet (inv. 126)](/sbirka/karta/inv-P503-podruzne-hodiny-bodet/) — moderní GPS-řízené hodiny.',
+      'Francouzský výrobce **synchronizovaných časoměrných systémů**, founded 1868. Specializuje se na věžní hodiny, podružné hodiny a moderní GPS/NTP synchronizační systémy pro veřejné budovy. V Hodináriu jsou [Podružné hodiny Bodet (inv. P503)](/sbirka/karta/inv-P503-podruzne-hodiny-bodet/) — moderní GPS-řízené hodiny.',
     relatedSlugs: [
       'kappa',
       'decin-ntp',
@@ -1219,7 +1219,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Anglie',
     zeme: 'GB',
     shrnuti:
-      'Anglická firma specializovaná na **bankovní časové zámky** (mechanical time over lock). Po **Jamesi Sargentovi** (1874) byli britsko-anglické firmy mezi prvními výrobci, kteří začali masově vyrábět časové zámky pro trezory. V Hodináriu Děčín je vystaven funkční **Thomas Fox Mechanical Time Over Lock** (cca 144 hodin maximální blokace) — viz [karta inv. 81](/sbirka/karta/inv-A92-casovy-strojek-trezorovy/).',
+      'Anglická firma specializovaná na **bankovní časové zámky** (mechanical time over lock). Po **Jamesi Sargentovi** (1874) byli britsko-anglické firmy mezi prvními výrobci, kteří začali masově vyrábět časové zámky pro trezory. V Hodináriu Děčín je vystaven funkční **Thomas Fox Mechanical Time Over Lock** (cca 144 hodin maximální blokace) — viz [karta inv. A92](/sbirka/karta/inv-A92-casovy-strojek-trezorovy/).',
     relatedSlugs: ['casovy-zamek', 'inv-A92-casovy-strojek-trezorovy'],
     era: 'prelom',
   },
@@ -1255,7 +1255,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Česko',
     zeme: 'CZ',
     shrnuti:
-      'Česká firma vyrábějící **moderní hlavní a podružné hodiny** s digitální/elektronickou technologií. V Hodináriu Děčín je [Mini hlavní hodiny Elekon HN61 (inv. 124)](/sbirka/karta/inv-P501-mini-hlavni-hodiny-hn61/) v Panelu 5, plus distribuce hodin Mobatime ([inv. 125](/sbirka/karta/inv-P502-podruzne-hodiny-mobatime/)).',
+      'Česká firma vyrábějící **moderní hlavní a podružné hodiny** s digitální/elektronickou technologií. V Hodináriu Děčín je [Mini hlavní hodiny Elekon HN61 (inv. P501)](/sbirka/karta/inv-P501-mini-hlavni-hodiny-hn61/) v Panelu 5, plus distribuce hodin Mobatime ([inv. P502](/sbirka/karta/inv-P502-podruzne-hodiny-mobatime/)).',
     relatedSlugs: [
       'o-hodinariu',
       'inv-P501-mini-hlavni-hodiny-hn61',
@@ -1297,7 +1297,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Vídeň / Rakousko',
     zeme: 'AT',
     shrnuti:
-      'Rakouská firma vyrábějící **nástěnné a interiérové hodiny** v 19. a 20. století. V Hodináriu Děčín jsou [nástěnné hodiny Schauer (inv. 120)](/sbirka/karta/inv-P410-nastenne-schauer/) v Panelu 4 expozice. Schauer patří mezi pravidelné výrobce dovážené firmou L. Hainz do Prahy.',
+      'Rakouská firma vyrábějící **nástěnné a interiérové hodiny** v 19. a 20. století. V Hodináriu Děčín jsou [nástěnné hodiny Schauer (inv. P410)](/sbirka/karta/inv-P410-nastenne-schauer/) v Panelu 4 expozice. Schauer patří mezi pravidelné výrobce dovážené firmou L. Hainz do Prahy.',
     relatedSlugs: ['inv-P410-nastenne-schauer', 'panel-4-pragotron'],
     era: 'prelom',
   },

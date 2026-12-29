@@ -14,7 +14,7 @@ tags:
   - 2000s
   - slovensko
   - popularizace
-tldr: 'Moderní astronomický stroj v Staré Bystrici (2009) navazuje na středoevropskou orlojovou tradici; sochařský doprovod (V. Lovišek) tvoří největší dřevěná socha Sedembolestné Panny Marie, mechaniku dodal závod Vyhne.'
+tldr: 'Moderní astronomický stroj ve Staré Bystrici (2009) navazuje na středoevropskou orlojovou tradici; sochařský doprovod (V. Lovišek) tvoří největší dřevěná socha Sedmibolestné Panny Marie, mechaniku dodal závod Vyhne.'
 ---
 
-Slovenský orloj otevřený v roce 2009 ve Staré Bystrici — největší dřevěná socha Sedembolestnej Panny Marie. Současné dílo navazující na středoevropskou orlojovou tradici, dílo sochaře Viliama Loviška a hodinářů ze závodu Vyhne.
+Slovenský orloj otevřený v roce 2009 ve Staré Bystrici — největší dřevěná socha Sedmibolestné Panny Marie. Současné dílo navazující na středoevropskou orlojovou tradici, dílo sochaře Viliama Loviška a hodinářů ze závodu Vyhne.

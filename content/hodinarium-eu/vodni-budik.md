@@ -21,7 +21,7 @@ tldr: 'Kuriózní koncept Jamese McAdama (2002) — karafa kalibrovaná na délk
 
 </div>
 
-Na stránkách pana **[James McAdama](http://www.jamesmcadam.co.uk/)** je publikován jednoduchý vodní budík. Zařazujeme ho jako kuriozitu k vodním hodinám, protože všechny vodní hodin mají tak trochu i tento rozměr.
+Na stránkách pana **[James McAdama](http://www.jamesmcadam.co.uk/)** je publikován jednoduchý vodní budík. Zařazujeme ho jako kuriozitu k vodním hodinám, protože všechny vodní hodiny mají tak trochu i tento rozměr.
 
 Budík je poměrně jednoduchý. Jedná se o libovolnou karafu kalibrovanou na délku spánku. Zvolené množství tekutiny je třeba před ulehnutím vypít a probuzení nastane přirozenou cestou.
 

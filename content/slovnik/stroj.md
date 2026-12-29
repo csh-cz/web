@@ -5,7 +5,7 @@ kategorie: mechanika
 varianty:
   - stroj
 redirectTo: stroj-podsestava
-definice: "V kontextu středověkých orlojů (Táborský 1570) označuje **stroj** funkční podsestavu — bicí stroj, kalendářní stroj, spouštěcí stroj. Pro plnou výklad viz hlavní heslo."
+definice: "V kontextu středověkých orlojů (Táborský 1570) označuje **stroj** funkční podsestavu — bicí stroj, kalendářní stroj, spouštěcí stroj. Úplný výklad viz hlavní heslo."
 pribuzne:
   - stroj-podsestava
   - bici-stroj

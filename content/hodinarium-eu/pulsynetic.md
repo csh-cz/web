@@ -21,7 +21,7 @@ Informace na této stránce se opírají jednak o vlastní zkušenosti s rekonst
 
 ## Jak to všechno začalo
 
-John Thomas Gent začal podnikat v roce 1872. Říká se, že firma GTGent & Co. byla jedna z prvních, která začala s výrobou elektrických zvonů ve Velké Británii. V prvních letech se Gent zajímal o rozvoj elektrických zařízení, včetně telefonů, požárních hlásičů a další zařízení. V roce 1903 byla zaregistrována akciová společnost Gent & Co. Gent společně s pány Parsons a Stavely krátce nato začal vyrábět hodinové výrobky, známé nakonec jako řada „PUL-SYN-ETIC”. V roce 1907 završená slavným věžním strojem Waiting Train. Dalo by se říci, že Parsons, Stavely a Ball byli důmyslní vynálezci, kteří společně vytvořili obrovské množství vynikajících hodinářských výrobků. (Převzato z webu [pulsynetic.eu](http://pulsynetic.eu/))
+John Thomas Gent začal podnikat v roce 1872. Říká se, že firma GTGent & Co. byla jedna z prvních, která začala s výrobou elektrických zvonů ve Velké Británii. V prvních letech se Gent zajímal o rozvoj elektrických zařízení, včetně telefonů, požárních hlásičů a další zařízení. V roce 1903 byla zaregistrována akciová společnost Gent & Co. Gent společně s pány Parsons a Stavely krátce nato začal vyrábět hodinové výrobky, známé nakonec jako řada „PUL-SYN-ETIC“. V roce 1907 završená slavným věžním strojem Waiting Train. Dalo by se říci, že Parsons, Stavely a Ball byli důmyslní vynálezci, kteří společně vytvořili obrovské množství vynikajících hodinářských výrobků. (Převzato z webu [pulsynetic.eu](http://pulsynetic.eu/))
 
 ![zapojení podružných hodin](/img/elektrika/pulsynetic/schema1.jpg)
 
@@ -57,7 +57,7 @@ je z roku cca 1930. Délka impulzu vznikající v matečních hodinách Gents je
 
 ### Mateční hodiny řízené telegrafem
 
-Hodiny “Observatory Controlled Transmitter” postavil Gent v roce 1933. V matečních hodinách se porovnává časový signál přicházející telegraficky s chodem vlastních hodin. Kyvadlo je nastaveno tak, aby hodiny šly trochu pomaleji. Na magneticky polarizovaném vahadle vyhodnocovacího systému je zavěšeno závažíčko, které je v jedné poloze spuštěno na misku kyvadla, v druhé poloze visí volně. Při vyhodnocení zpožďování, sepne cívka "zrychlit", vahadlo se překlopí a na misku připevněnou na kyvadle se spustí závažíčko. Těžiště kyvadla se mírně posune vzhůru a hodiny zrychlují do té doby, než bude závažíčko zase zvednuto. Detail a celková sestava (po kliknutí) závažíčka spuštěného na misku je na fotografii. [Schema uspořádání](/img/elektrika/pulsynetic/obs-diagram.jpg) See-Saw Control podle katalogu Gent.
+Hodiny „Observatory Controlled Transmitter“ postavil Gent v roce 1933. V matečních hodinách se porovnává časový signál přicházející telegraficky s chodem vlastních hodin. Kyvadlo je nastaveno tak, aby hodiny šly trochu pomaleji. Na magneticky polarizovaném vahadle vyhodnocovacího systému je zavěšeno závažíčko, které je v jedné poloze spuštěno na misku kyvadla, v druhé poloze visí volně. Při vyhodnocení zpožďování, sepne cívka "zrychlit", vahadlo se překlopí a na misku připevněnou na kyvadle se spustí závažíčko. Těžiště kyvadla se mírně posune vzhůru a hodiny zrychlují do té doby, než bude závažíčko zase zvednuto. Detail a celková sestava (po kliknutí) závažíčka spuštěného na misku je na fotografii. [Schema uspořádání](/img/elektrika/pulsynetic/obs-diagram.jpg) See-Saw Control podle katalogu Gent.
 
 ## Speciální konstrukce [věžního stroje WT](http://pulsynetic.eu/turret/waiting-train/)
 

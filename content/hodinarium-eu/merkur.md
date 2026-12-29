@@ -17,7 +17,7 @@ tldr: 'Galerie funkčních strojů sestavených z britské stavebnice Meccano, p
 
 **Hodiny z MERKURU? No merkur to není, ale skoro. Hodiny ze stavebnice Meccano.**
 
-Přestože tato stavebnice primárně není určena pro stavbu hodin, lze z ní postavit dokonce i hodiny funkční. Ať už s doplněným firemním hodinovým kitem, či s doplňky vlastní výroby. Ve světě se dokonce pořádají výstavy hodin ze stavebnice Maccano. Většinu jde o hodiny s elektrickým pohonem. Někdy jsou to jen makety, někdy zcela funkční hodiny.
+Přestože tato stavebnice primárně není určena pro stavbu hodin, lze z ní postavit dokonce i hodiny funkční. Ať už s doplněným firemním hodinovým kitem, či s doplňky vlastní výroby. Ve světě se dokonce pořádají výstavy hodin ze stavebnice Meccano. Většinou jde o hodiny s elektrickým pohonem. Někdy jsou to jen makety, někdy zcela funkční hodiny.
 
 Tato stránka je jen pozvánka do světa stavebnicových konstruktérů.
 

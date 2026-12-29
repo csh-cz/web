@@ -14,9 +14,9 @@ tags:
   - baroko
   - 1700s
   - cesko
-tldr: 'Mladoboleslavské muzeum chová vzácný kapucínský kabinetní orloj s pohyblivými figurami a astronomickým číselníkem — typ klášterní učební pomůcky pro výklad nebeských jevů z 18. století.'
+tldr: 'Muzeum v Mnichově Hradišti chová vzácný kapucínský kabinetní orloj s pohyblivými figurami a astronomickým číselníkem — typ klášterní učební pomůcky k výkladu nebeských jevů z 18. století.'
 ---
 
-Městské muzeum v Mnichově Hradišti (severní Čechy, okres Mladá Boleslav). Ve sbírkách najdete unikátní **kapucínský kabinetní orloj** — barokní cabinet clock s pohyblivými figurami a astronomickým číselníkem.
+Městské muzeum v Mnichově Hradišti (severní Čechy, okres Mladá Boleslav). Ve sbírkách najdete unikátní **kapucínský kabinetní orloj** — barokní kabinetní hodiny s pohyblivými figurami a astronomickým číselníkem.
 
-Kapucínské cabinet clocks byly vytvářeny pro klášterní použití, často jako učební pomůcky pro výklad astronomických jevů. Mnichohradišťský exemplář patří mezi vzácné dochované kusy v české sbírce.
+Takové kapucínské hodiny vznikaly pro klášterní použití, často jako učební pomůcky pro výklad astronomických jevů. Mnichohradišťský exemplář patří mezi vzácné dochované kusy v české sbírce.

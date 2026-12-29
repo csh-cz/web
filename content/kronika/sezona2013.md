@@ -64,7 +64,7 @@ Chceme se o svou radost s vámi podělit, proto jsme několik textů z návště
 
 > Nikdy neutichající tikot přeje Věžnímu muzejíčku…
 
-> „Náhodou jsme zabloudily!” Ale při parkování jsme cosi zahlédly. Vešly jsme dovnitř a zůstaly stát! „Tikotot” nás vedl. Najednou se před námi zjevila místnost „KDE ČAS MÁ SVŮJ DŮM.”
+> „Náhodou jsme zabloudily!“ Ale při parkování jsme cosi zahlédly. Vešly jsme dovnitř a zůstaly stát! „Tikotot“ nás vedl. Najednou se před námi zjevila místnost „KDE ČAS MÁ SVŮJ DŮM.“
 
 > Velmi dobře vybrané exponáty by obstály v konkurenci se specializovanými muzei. K tomu nadšení amatérského sdružení — velmi pěkný zážitek.
 
@@ -78,7 +78,7 @@ Chceme se o svou radost s vámi podělit, proto jsme několik textů z návště
 
 > Úžasná výstava věžních strojů, podivuhodná důmyslná práce, pro laika magické.
 
-> Krásné město, krásné památky, krásné „věžní muzejíčko”.
+> Krásné město, krásné památky, krásné „věžní muzejíčko“.
 
 [Petr Král](/hodinari/petr-kral)
 

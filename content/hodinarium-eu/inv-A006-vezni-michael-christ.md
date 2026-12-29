@@ -35,10 +35,10 @@ karta:
   krokJicihoStroje: "kotvový krok"
   adaptaceProVystavu: "Stroj byl pro účely vystavení restaurován, doplněny četné chybějící prvky (např. větrníky s rohatkami) a opatřen náhradním kyvadlem."
   puvodniUmisteni:
-    objekt: "kostela sv. Petra a Pavla"
+    objekt: "kostel sv. Petra a Pavla"
     typObjektu: "kostel"
-    obec: "Horním Prysku"
-    detail: "zvonici"
+    obec: "Horní Prysk"
+    detail: "zvonice"
 ---
 
 ![Věžní hodiny Michael Christ — restaurovaný stroj](/img/vez/prysk/f/foto2_010.jpg)

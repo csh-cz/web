@@ -35,7 +35,7 @@ tldr: 'Pět zástupců rané elektrické časomíry 19. století — Hippův kon
 
 ## 1. Kyvadlo s Hippovým kontaktem
 
-[Model Hippovy konstrukce](/sbirka/karta/inv-P101-model-hipp/) — [kyvadlo](/slovnik/kyvadlo) kývá volně. Poklesne-li jeho amplituda pod určitou mez, jazýček se vzpříčí v zářezu, sepne se kontakt a kyvadlo obdrží impulz od elektromagnetu. Kontakt je velmi spolehlivý, vynalezl jej württemberský hodinář **Mathäus Hipp** kolem roku **1850**.
+[Model Hippovy konstrukce](/sbirka/karta/inv-P101-model-hipp/) — [kyvadlo](/slovnik/kyvadlo) kývá volně. Poklesne-li jeho amplituda pod určitou mez, jazýček se vzpříčí v zářezu, sepne se kontakt a kyvadlo obdrží impulz od elektromagnetu. Kontakt je velmi spolehlivý, vynalezl jej württemberský hodinář **Matthäus Hipp** kolem roku **1842**.
 
 Kyvadlo vysílá minutové polarizované [impulzy](/slovnik/impulsy), jimiž je řízen podružný strojek.
 
@@ -59,7 +59,7 @@ Systém byl rozšířen ve Francii, kde jej z hodin sestrojených v roce **1908 
 
 Ve stroji je namontován další systém, který přijímá impulzy z vnějšího zdroje. Vzájemným nastavením kontaktu tohoto stroje a matičních hodin lze ovládat připojené zařízení v požadovaných intervalech.
 
-## Doplňky panelu (xlsx 2025)
+## Doplňky panelu
 
 Panel 1 je v aktuálním uspořádání doplněn ještě o:
 

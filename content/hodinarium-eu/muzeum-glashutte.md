@@ -19,7 +19,7 @@ references:
   - title: Deutsches Uhrenmuseum Glashütte
     url: https://uhrenmuseum-glashuette.com/
     type: odkaz
-tldr: Národní sbírka v centru saské jemné mechaniky dokumentuje vývoj přesných strojů od poloviny 19. století po současnost. Zvláštní pozornost je věnována lokální škole hodinářského řemesla a precizních pražcových mechanismů.
+tldr: Národní sbírka v centru saské jemné mechaniky dokumentuje vývoj přesných strojů od poloviny 19. století po současnost. Zvláštní pozornost je věnována místní hodinářské škole a přesným kyvadlovým hodinám.
 ---
 
-Saské hodinářské muzeum v centru německé hodinářské tradice (Glashütte). Sbírka mechanických hodin a hodinek od poloviny 19. století po současnost; významný důraz na vývoj přesných pražcových strojů a saskou školu jemné mechaniky.
+Saské hodinářské muzeum v centru německé hodinářské tradice (Glashütte). Sbírka mechanických hodin a hodinek od poloviny 19. století po současnost; významný důraz na vývoj přesných kyvadlových hodin a saskou školu jemné mechaniky.

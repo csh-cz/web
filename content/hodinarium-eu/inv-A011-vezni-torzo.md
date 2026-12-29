@@ -42,11 +42,11 @@ Hodinový stroj byl sestaven ze **zachráněných kol** stroje věžních hodin.
 
 Na rámu je dochovaný štítek s německým nápisem:
 
-> *„Gestiftet v. F H Richter Kaufman in Frankfurt a. Main. Bestellt durch Viltler Oberlehler in Hilgersdorf. **Gearbeitet v. Joh. Lissner Uhrmacher in Nixdorf 1881.**”*
+> *„Gestiftet v. F H Richter Kaufman in Frankfurt a. Main. Bestellt durch Viltler Oberlehler in Hilgersdorf. **Gearbeitet v. Joh. Lissner Uhrmacher in Nixdorf 1881.**“*
 
 Český překlad:
 
-> *„Darováno F. H. Richterem, kupcem ve Frankfurtu nad Mohanem. Objednáno prostřednictvím Viltlera, vrchního učitele v Hilgersdorfu. Vyrobeno [Johanem] Lissnerem, hodinářem v Nixdorfu, [roku] 1881.”*
+> *„Darováno F. H. Richterem, kupcem ve Frankfurtu nad Mohanem. Objednáno prostřednictvím Viltlera, vrchního učitele v Hilgersdorfu. Vyrobeno [Johanem] Lissnerem, hodinářem v Nixdorfu, [roku] 1881.“*
 
 ## Lokality
 
@@ -59,4 +59,4 @@ Na rámu je dochovaný štítek s německým nápisem:
 Vedle tohoto torza spravujeme i druhé Lissnerovy hodiny —
 [Věžní hodiny Lissner ze školy v Mikulášovicích](/sbirka/karta/inv-A067-vezni-lissner/), inv. č. 67. Pro biografii hodináře viz [medailon Johanna Lissnera](/hodinari/johann-lissner).
 
-*Text karty vychází z popisu v dokumentu Popisy strojů 3.docx (položka 26 / duplicate 33), Český spolek horologický, květen 2026.*
+

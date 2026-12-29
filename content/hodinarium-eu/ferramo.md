@@ -19,16 +19,16 @@ V elektricky natahovaných hodinách se silnějším motorem bývá problém ve 
 
 ## Indukční jednofázový motor
 
-Funkce motoru je založena na točivém magnetickém poli v jeho vzduchové mezeře. Použitý motor patří k těm konstrukčně nejjednodušším asynchronním motorům. V podobném provedení známe indukční motor z elektroměrů. Objev rotujícího magnetického, které bylo podmínkou pro vznik indukčního motoru byl doprovázen sporem o autorství. Galileo Ferraris i Nikola Tesla se oba touto problematikou zabývali a možná došli k objevu nezávisle. Je možné, že Ferraris svůj objev odložil, protože ho považoval za nevhodný k využití. První pokusný motor Ferrarise se nezachoval. Na obrázku vidíte repliku.
+Funkce motoru je založena na točivém magnetickém poli v jeho vzduchové mezeře. Použitý motor patří k těm konstrukčně nejjednodušším asynchronním motorům. V podobném provedení známe indukční motor z elektroměrů. Objev rotujícího magnetického pole, které bylo podmínkou pro vznik indukčního motoru, byl doprovázen sporem o autorství. Galileo Ferraris i Nikola Tesla se oba touto problematikou zabývali a možná došli k objevu nezávisle. Je možné, že Ferraris svůj objev odložil, protože ho považoval za nevhodný k využití. První pokusný motor Ferrarise se nezachoval. Na obrázku vidíte repliku.
 
 Několik fotografií motoru Ferraris použitého pro natahování hodin. Všimněte si jemné regulace [setrvačky](/slovnik/setrvacka) pomocí vačky. Regulaci lze provádět i ze strany číselníku.
 
-[![náramkové hodinky Zenith Ferraris — detail č. 1 z 5 (švýcarský chronograf 1960s)](/img/elektrika/ferraris1.jpg)](/img/elektrika/ferraris1.jpg)
+[![hodinový stroj Ferramo s motorem Ferraris a kotoučovým rotorem — snímek 1 z 5](/img/elektrika/ferraris1.jpg)](/img/elektrika/ferraris1.jpg)
 
-[![náramkové hodinky Zenith Ferraris — detail č. 2 z 5 (švýcarský chronograf 1960s)](/img/elektrika/ferraris2.jpg)](/img/elektrika/ferraris2.jpg)[![regulační prvek hodinek Zenith Ferraris (detail)](/img/elektrika/ferraris7b.jpg)](/img/elektrika/ferraris7b.jpg)
-[![náramkové hodinky Zenith Ferraris — detail č. 3 z 5 (švýcarský chronograf 1960s)](/img/elektrika/ferraris4.jpg)](/img/elektrika/ferraris4.jpg)
+[![hodinový stroj Ferramo s motorem Ferraris a kotoučovým rotorem — snímek 2 z 5](/img/elektrika/ferraris2.jpg)](/img/elektrika/ferraris2.jpg)[![setrvačka hodin Ferramo a její regulace vačkou (detail)](/img/elektrika/ferraris7b.jpg)](/img/elektrika/ferraris7b.jpg)
+[![hodinový stroj Ferramo s motorem Ferraris a kotoučovým rotorem — snímek 3 z 5](/img/elektrika/ferraris4.jpg)](/img/elektrika/ferraris4.jpg)
 
-[![náramkové hodinky Zenith Ferraris — detail č. 4 z 5 (švýcarský chronograf 1960s)](/img/elektrika/ferraris3.jpg)](/img/elektrika/ferraris3.jpg)[![náramkové hodinky Zenith Ferraris — detail č. 5 z 5 (švýcarský chronograf 1960s)](/img/elektrika/ferraris5.jpg)](/img/elektrika/ferraris5.jpg)
+[![hodinový stroj Ferramo s motorem Ferraris a kotoučovým rotorem — snímek 4 z 5](/img/elektrika/ferraris3.jpg)](/img/elektrika/ferraris3.jpg)[![hodinový stroj Ferramo s motorem Ferraris a kotoučovým rotorem — snímek 5 z 5](/img/elektrika/ferraris5.jpg)](/img/elektrika/ferraris5.jpg)
 
 ## Odkazy
 

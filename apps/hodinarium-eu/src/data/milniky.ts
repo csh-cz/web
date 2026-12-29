@@ -1927,9 +1927,9 @@ export const milniky: Milnik[] = [
     epocha: 'moderni',
     oblast: 'ceske-zeme',
     kategorie: 'system',
-    titulek: 'Sítě mateřských hodin v Československu',
+    titulek: 'Sítě hlavních hodin v Československu',
     popis:
-      'Od roku 1923 přicházela do Československa technologie sítí centrálních (mateřských) hodin s ' +
+      'Od roku 1923 přicházela do Československa technologie sítí centrálních (hlavních) hodin s ' +
       'německými kořeny — počátek elektrického měření času v zemi.',
     clanek: 'elektrina-ve-sluzbach-casu',
     zdroj: 'Hamr 2024 — Transfer of Master Clock Network Technology to Czechoslovakia',

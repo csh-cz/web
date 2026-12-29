@@ -37,7 +37,7 @@ Precese, nutace a slapové jevy se musí stále měřit, abychom jejich definice
 V současnosti se přechází z cesiových hodin na soustavu vodíkových maserů, kde se užívá atomu vodíku jako nejjednoduššího atomu v přírodě. Předpokládá se, že do roku 2008 budou zavedeny vodíkové masery ve všech centrech atomového času. Díky tomu bude nutno zavádět přestupnou sekundu jednou za sto let. Přechodem na maserové hodiny se získá větší časová přesnost, navíc tyto hodiny jsou stabilnější než atomové. Na tvorbě atomového času se v současnosti podílí polovina vodíkových a polovina maserových hodin.
 
 V současnosti se užívají tyto časy:
-**UT 0** je z astronomických pozorování odvozený světový čas (Universal Time), který je vztažen k 0° poledníku (do jisté míry shodný s dřívějším “greenwichským” časem).
+**UT 0** je z astronomických pozorování odvozený světový čas (Universal Time), který je vztažen k 0° poledníku (do jisté míry shodný s dřívějším „greenwichským“ časem).
 
 **UT 1** je UT 0 opravený o pohyb zemského pólu, někdy též označovaný jako rotační čas.
 
@@ -51,7 +51,7 @@ Poznámka: Zpomalování rotace Země je zapříčiněno tím, že všechna těl
 
 Čas můžeme určit i ze slapových jevů, kdy při oběhu Měsíce kolem Země a Země kolem Slunce vznikají odstředivé síly.
 
-Při měření času **v živých organismech** máme během jednotlivých částí roku různé pojmy o čase. Biologické hodiny mají dva “časovače”, a to sluneční soustavu a jevy v ní probíhající a časovač kvantově-mechanický. Časové rytmy jsou organismu vrozené, jsou dány “časovými geny” a zapínány a vypínány v rozmezí 23 až 25 h. Tyto rytmy jsou dány vzhledem ke Slunci a z toho plyne, že rytmicita oběhu Země kolem Slunce a fáze Měsíce řídí biologické rytmy živých organismů.
+Při měření času **v živých organismech** máme během jednotlivých částí roku různé pojmy o čase. Biologické hodiny mají dva „časovače“, a to sluneční soustavu a jevy v ní probíhající a časovač kvantově-mechanický. Časové rytmy jsou organismu vrozené, jsou dány „časovými geny“ a zapínány a vypínány v rozmezí 23 až 25 h. Tyto rytmy jsou dány vzhledem ke Slunci a z toho plyne, že rytmicita oběhu Země kolem Slunce a fáze Měsíce řídí biologické rytmy živých organismů.
 
 Otázky času v živé a neživé přírodě jsou spjaty s prostředím, ve kterém se nacházejí.
 
@@ -125,7 +125,7 @@ Hodnota [časové rovnice](/slovnik/casova-rovnice) je nezávislá na místě po
 
 ### Vztah mezi hvězdným a středním slunečním časem
 
-Tropický rok trvá 365,2422 středních slunečních dnů, ale hvězdný rok 366,2422 středních hvězdných dnů (příčinu viz “Most” mezi slunečním a hvězdným časem). Z toho plyne, že jarní bod vykoná o jeden denní oběh po obloze více než Slunce, tj. Slunce se o den opozdí. **Střední sluneční den je o 3 min 56,6 s delší než den hvězdný.** V den podzimní rovnodennosti souhlasí hvězdný čas se středním slunečním časem.
+Tropický rok trvá 365,2422 středních slunečních dnů, ale hvězdný rok 366,2422 středních hvězdných dnů (příčinu viz „Most“ mezi slunečním a hvězdným časem). Z toho plyne, že jarní bod vykoná o jeden denní oběh po obloze více než Slunce, tj. Slunce se o den opozdí. **Střední sluneční den je o 3 min 56,6 s delší než den hvězdný.** V den podzimní rovnodennosti souhlasí hvězdný čas se středním slunečním časem.
 
 ## PÁSMOVÝ ČAS
 

@@ -15,7 +15,7 @@ tldr: 'Rozbor původního nízkého stroje (kompletace v městské elektrárně 
 ---
 O historii vzniku hodinového stroje se nám nepodařilo najít žádné dokumenty. Pokud vyjdeme ze vzpomínek paní Vrátné z roku 1997, získáme alespoň základní představu o vzniku hodin.
 
-"…Jsem rodilá Poděbradačka, otec byl správcem městské elektrárny více než 20 let, většina veřejného osvětlení je ještě památka na něho. Po jednom našem rodinném výletu jsme v Žitavě objevili květinové hodiny. Jsou tam ještě, ale nejsou tak pěkné, jako ty naše. Otce tak zaujaly, že začal o nich přemýšlet a se svými pracovníky z elektrárny plánovali sestrojení také takových hodin v Poděbradech. Nevím už dnes přesně, který rok to byl, tak nějak kolem roku 1930–1935. Všechno vyrobili v elektrárně sami, i hodinový stroj. Po jejich osázení květinami jsme přišli na nápad doplnit je trpaslíkem, který by oznamoval hostům přesný čas. Byl to můj trpaslík, který stál u nás v elektrárně na zahrádce. Byl to můj miláček, ale u hodin jsem ho viděla ještě raději, zvláště když se podařilo zřídit i tu jeho „klepací” ručičku…”
+"…Jsem rodilá Poděbradačka, otec byl správcem městské elektrárny více než 20 let, většina veřejného osvětlení je ještě památka na něho. Po jednom našem rodinném výletu jsme v Žitavě objevili květinové hodiny. Jsou tam ještě, ale nejsou tak pěkné, jako ty naše. Otce tak zaujaly, že začal o nich přemýšlet a se svými pracovníky z elektrárny plánovali sestrojení také takových hodin v Poděbradech. Nevím už dnes přesně, který rok to byl, tak nějak kolem roku 1930–1935. Všechno vyrobili v elektrárně sami, i hodinový stroj. Po jejich osázení květinami jsme přišli na nápad doplnit je trpaslíkem, který by oznamoval hostům přesný čas. Byl to můj trpaslík, který stál u nás v elektrárně na zahrádce. Byl to můj miláček, ale u hodin jsem ho viděla ještě raději, zvláště když se podařilo zřídit i tu jeho „klepací“ ručičku…”
 
 Podle odhadu hodinářů lze o výrobě celých hodin v elektrárně pochybovat. Šlo spíše o kompletaci ze zakoupených dílů, či o přestavbu staršího stroje. Svědčí o tom detaily, například kontrolní číselníček, který by v elektrárně těžko vyráběli. Může to ovšem být volná kopie věžních hodin, nejspíše poděbradského hodináře Jana Mareše. V elektrárně mohl být zaměstnán i bývalý hodinář. V Poděbradech působili klasičtí věžní hodináři od poloviny 19. století až do počátku 20. století ("převálcovala" je asi malosériová výroba věžních hodin). ![stroj Poděbrady](/img/podebrady/stroj1.jpg)
 
@@ -47,6 +47,6 @@ Píše akademický sochař [Petr Skála](/hodinari/petr-skala)
 
 Na jaře roku 2007 se hodiny ke své květinové podobě opět vrací. Změna hodin je zejména v typu jejich tradiční výsadby. Ručičky jsou replikou původních a jsou jen dvě. Zmizela také nerezová římská čísla 3,6,9,12. Zatím zůstal obrubník a nerezový nápis, který však později také mizí právě tak, jako nerezový nápis "LÁZNĚ PODĚBRADY".
 
-**K** hodinám se vrátil i trpaslík - o něm si můžete přečíst více na [další stránce](/virtualni-muzeum/podebrady3).
+K hodinám se vrátil i trpaslík - o něm si můžete přečíst více na [další stránce](/virtualni-muzeum/podebrady3).
 
 [Podrobné informace najdete i na stránce pana Hovorky](https://www.antik-hovorka.cz/primland-clanky/antik-blog-1/chronotoulky-cast-iii-kvetinove-hodiny-v-podebradech-11.html).

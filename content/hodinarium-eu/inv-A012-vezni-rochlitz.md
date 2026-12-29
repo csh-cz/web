@@ -30,7 +30,7 @@ karta:
   adaptaceProVystavu: "Stroj má Grahamův krok, řízený nepůvodním kyvadlem."
 ---
 
-::photo{src="/img/vezni/012a-rochlitz.jpg" alt="Věžní hodiny Rochlitz (Berlín, 1824) — černý kovaný stroj s horizontálním soukolím, zlatým ozdobným číselníkem a dvěma zvony ve sbírce Hodinária Děčín" author="Stanislav Marušák"}
+::photo{src="/img/vezni/012a-rochlitz.jpg" alt="Věžní hodiny Rochlitz (Berlín) — černý kovaný stroj s horizontálním soukolím, zlatým ozdobným číselníkem a dvěma zvony ve sbírce Hodinária Děčín" author="Stanislav Marušák"}
 
 ::photo{src="/img/vezni/012b-rochlitz.jpg" alt="věžní hodiny Rochlitz — detail bicího mechanismu se závěšeným mosazným zvonem a zlatým kontrolním číselníkem, viditelná mosazná soukolí + lano bubnu vinutí" author="Stanislav Marušák"}
 

@@ -22,7 +22,7 @@ V centru naší pozornosti jsou však "květinové hodiny" poháněné technikou
 
 Pokud bychom chtěli podniknout cestu za květinovými hodinami, které se nalézají na různých místech světa, byla by to cesta vskutku relaxační. Vždyť květinové hodiny, jak také jinak, bývají uprostřed krásných parků či zahrad. Cestovní kancelář, která by nabízela tuto relaxační cestu, by jistě začala v Evropě a zavedla nás do Edinburgu, kde jsou prý nejstarší květinové hodiny. Vznikly v roce 1903 v parku (ten je rozdělen na dvě části budovou Královské akademie a Národní galerií). Zpočátku se natahovaly ručně každý den, ale od roku 1973 je pohání elektromotor. Zdá se, že jsou to i jedny z největších hodin svého druhu na světě - číselník má průměr téměř 4 m, každá ručička váží kolem 50 kg. Uvádí se, že číselník bývá osázen až 30 tisíci květy. Květinová výzdoba se každý rok mění a je vždy věnována nějakému tématu -např. v roce 2002 to bylo 50. výročí nástupu královny Alžběty II. na trůn. Edinburgské hodiny mají i svou atrakci - je jí domeček s kukačkou, která každou celou hodinu oznámí přesný čas.
 
-**V** Evropě bychom se zastavili ještě v **Ženevě**. (Obrázek vlevo) Zde jsou květinové hodiny symbolem profese, která stát proslavila. Květinové hodiny jsou umístěny na levém břehu jezera v Anglické zahradě (Jardin Anglais). Jejich číselník má průměr kolem 3 m.
+V Evropě bychom se zastavili ještě v **Ženevě**. (Obrázek vlevo) Zde jsou květinové hodiny symbolem profese, která stát proslavila. Květinové hodiny jsou umístěny na levém břehu jezera v Anglické zahradě (Jardin Anglais). Jejich číselník má průměr kolem 3 m.
 
 Dalším evropským městem je **Žitava.** (Obrázek vpravo) Její květinové hodiny se nalézají v parku u Řeznické bašty (Fleischerbastei) a jsou doplněny zvonkohrou se zvonky z míšeňského porcelánu.
 
@@ -30,7 +30,7 @@ Dalším evropským městem je **Žitava.** (Obrázek vpravo) Její květinové 
 
 ![Žitava zvonkohra](/img/kvetinove/zitava22.jpg)![Žitava hodiny](/img/kvetinove/zitava12.jpg)
 
-Květinové hodiny najdeme i v maďarském **Székesfehérvár** a slovenských **Piešťanech**. Putování za květinovými hodinami by nás zavedlo na Kanárské ostrovy do **Santa Cruz de Tenerife,** dále do **Méridy** (Venezuela), **Viňa del Mar** (Chile), **Orlanda** (Florida), k **Niagárským** **vodopádům**, do **Roi Et** (Thajsko). Navštívili bychom i australské **Melbourne,** které bývá označováno jako zahradní město. K nejkrásnějším zahradám patří Queen Victoria Garden a právě zde se nalézají květinové hodiny, které darovali švýcarští hodináři.![Nové Město nad Metují](/img/kvetinove/NoveMestonM.jpg)
+Květinové hodiny najdeme i v maďarském **Székesfehérvár** a slovenských **Piešťanech**. Putování za květinovými hodinami by nás zavedlo na Kanárské ostrovy do **Santa Cruz de Tenerife,** dále do **Méridy** (Venezuela), **Viña del Mar** (Chile), **Orlanda** (Florida), k **Niagárským** **vodopádům**, do **Roi Et** (Thajsko). Navštívili bychom i australské **Melbourne,** které bývá označováno jako zahradní město. K nejkrásnějším zahradám patří Queen Victoria Garden a právě zde se nalézají květinové hodiny, které darovali švýcarští hodináři.![Nové Město nad Metují](/img/kvetinove/NoveMestonM.jpg)
 
 ![Chomutov zrušené](/img/kvetinove/chomutov_a.jpg)
 

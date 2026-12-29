@@ -32,7 +32,7 @@ karta:
 
 ::photo{src="/img/vezni/016a-kladno.jpg" alt="Věžní hodiny ze zámku Kladno — kovaný stroj s Grahamovým krokem na expozičním stojanu se závažími ve sbírce Hodinária Děčín" author="Stanislav Marušák"}
 
-::photo{src="/img/vezni/016b-kladno.jpg" alt="věžní hodiny Kladno — detail kovaného litinového rámu s patrnou korozí, mosazná soukolí a hřídele klínkových spojů, atmosférický close-up bicího mechanismu" author="Stanislav Marušák"}
+::photo{src="/img/vezni/016b-kladno.jpg" alt="věžní hodiny Kladno — detail kovaného rámu s patrnou korozí, mosazná soukolí a hřídele klínkových spojů, atmosférický close-up bicího mechanismu" author="Stanislav Marušák"}
 
 ::photo{src="/img/vezni/016c-kladno.jpg" alt="věžní hodiny Kladno — další pohled na vystavený stroj v Sále věžních hodin Hodinária Děčín, viditelná konstrukce kovaného rámu a tři vertikální stroje (jicí stroj uprostřed, čtvrťové bití a odbíjení celých hodin po stranách)" author="Mirek Baudisch"}
 

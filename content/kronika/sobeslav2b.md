@@ -61,14 +61,14 @@ chronologický výpis z archivních dokumentů a hypotézy vzniku
 - **1676 – 6. září uzavřena smlouva mezi městem Soběslav a Němcem Janem Möltzerem, hodinářem z Jindřichova Hradce**
 
     1. zámečnické kolo, které nebylo vzhotoveno kvalitně, nýbrž nějakým břídilem (fušerem), musí být uděláno nově, kolo vedle pohonu také nové
-    2. bicí kolo musí být také upraveno, je nutné upevnit ho na jinou stranu díla, stejně jako musí být změněn „Wühlbaum”, v němž musí být zuby kola o polovinu zmenšeny a upilovány, aby získaly pravou proporci a sílu
-    3. srdce kola musí být rovnoměrně přesměrováno na jinou stranu, vedle velkého „pohonu” na bicí kolo
+    2. bicí kolo musí být také upraveno, je nutné upevnit ho na jinou stranu díla, stejně jako musí být změněn „Wühlbaum“, v němž musí být zuby kola o polovinu zmenšeny a upilovány, aby získaly pravou proporci a sílu
+    3. srdce kola musí být rovnoměrně přesměrováno na jinou stranu, vedle velkého „pohonu“ na bicí kolo
     4. [větrník](/slovnik/vetrnik) musí být vyroben nový
     5. zámek a spouštění musí být změněno
     6. tah ke kladivu změnit a nově ukotvit
     7. podstavec, který je zničen, musí být opraven a znovu vyroben se sponami
     8. hodiny a zvony je nutno opravit a seřídit
-    9. dvě velká zvedací kola vedle pohonu a kladkostroje musí být vytažena k „Wühlbaum”
+    9. dvě velká zvedací kola vedle pohonu a kladkostroje musí být vytažena k „Wühlbaum“
     10. **čtvrtina hodin s veškerým příslušenstvím, dále také upravit kladivo na zvony.**
 
     Za tuto uvedenou práci mi uvážlivý ctihodný magistrát slíbil 50 fl. rýnských, 30 žejdlíků sádla, 30 liber dobrého sýra a 1 sud piva. A také co budu potřebovat od kováře, by mi mělo být obstaráno. Po sestavení hodin a jejich uvedení do chodu očekávám zaplacení za práci. Tímto slibuji při cti svého jména a pečetě, že hodiny sestavím během 4 týdnů. Objeví-li se po dobu následujících dvou let na hodinách závada, opravím je na své náklady bez nároku na odměnu. K tomu bude vyhotovena ještě hodinová ručička a vše, co bude k této práci nutné, kromě malíře.
@@ -113,7 +113,7 @@ chronologický výpis z archivních dokumentů a hypotézy vzniku
 - 1717 – zdejší malíř maloval hodiny a pozlacoval cifry, používal lněný olej, zaplaceno 12 zl. (Třeboň Ia 5aS 2 crv)
 
 - 1726 – zámečník Václav Bažant spravoval hodiny
-    (dával „vořech” a dvě trubky – za 3 zl.)
+    (dával „vořech“ a dvě trubky – za 3 zl.)
 
 - 1730 – zámečník Václav Bažant při hodinách na věži ke čtvrtím pro vytahování váh nový kolo z obecního železa udělal, dráty potrhaný zase novým vyvázal u cimbálu kladiva, aby lépe bily přirychtoval a pera pod ně udělal, větrník též při čtvrtech spravil, na čepy dvě zdířky udělal, dáno mu 5 zl.
 

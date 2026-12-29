@@ -41,7 +41,7 @@ Jednoduchý příklad razítka pro zvolený dokument *smlouva.doc*. Pro tento do
 | serial number | `06a1613137cdc5d07280` |
 | policy | `1.3.6.1.4.1.4020.1.2.2.1` |
 
-**Z** tabulky je vidět, jaké údaje razítko obsahuje. Programem AEC TS Client lze zpětně ověřit, zda časová značka v souboru *smlouva.doc.TST* stále platí pro soubor *smlouva.doc*.
+Z tabulky je vidět, jaké údaje razítko obsahuje. Programem AEC TS Client lze zpětně ověřit, zda časová značka v souboru *smlouva.doc.TST* stále platí pro soubor *smlouva.doc*.
 
 ## Časová razítka — historická paralela
 

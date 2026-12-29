@@ -83,7 +83,7 @@ Podstatné je, že nové NTP servery umí časovou informaci získat z většiny
 
 První a nejznámější je americký systém NAVSTAR GPS. Tvoří ho 30 družic kroužících na přesně specifikovaných oběžných drahách asi 20 tisíc km nad zemí. Družice jsou vybaveny přijímačem, vysílačem, atomovými hodinami a dalšími přístroji pro navigaci a speciální účely. Každá družice vysílá kódované informace o přesném čase, signál PPS (přesné pulzy jednou za sekundu), informaci o své poloze ve vesmíru a přibližné poloze ostatních družic systému. Pro příjem a zpracování vysílaných signálů byly vyvinuty speciální přijímače. K určení polohy potřebuje přijímač zachytit alespoň 3 až 4 družice. Součástí vysílaného signálu je časová informace ve formátu UTC (Universal Time Coordinated), ke kterému jsou vztaženy časové základny hlavních hodin a časových center. Lokální čas lze zadat přidělením časové zóny s informací o změně letního času. Výhodou tohoto systému je celosvětový dosah a vysoká přesnost časové informace.
 
-Doplňme ještě, že družice Galileo nesou dva druhy hodin: Rubidiové atomové hodiny (Rubidium Atomic clocks) a vodíkové „maserové” atomové hodiny (Hydrogen Maser /Microwave Amplification by Stimulated Emission of Radiation).
+Doplňme ještě, že družice Galileo nesou dva druhy hodin: Rubidiové atomové hodiny (Rubidium Atomic clocks) a vodíkové „maserové“ atomové hodiny (Hydrogen Maser /Microwave Amplification by Stimulated Emission of Radiation).
 
 ![Monitor LUBUNTU](/img/elektrika/NTP/monitor_decin.jpg)
 

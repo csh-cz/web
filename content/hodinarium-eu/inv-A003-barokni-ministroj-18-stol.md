@@ -22,7 +22,7 @@ karta:
   pridanoDoSbirky: 2011
   stav: funkční
   puvodniUmisteni:
-    objekt: kostela Nanebevzetí Panny Marie
+    objekt: kostel Nanebevzetí Panny Marie
     typObjektu: kostel
     obec: Zlaté Hory
     detail: ''

@@ -51,7 +51,7 @@ Myšlenka nového časového symbolu se dále rozvíjela a mimo jiné se stala v
 
 *Při zobrazován nočního symbolu – Měsíce - by se mohly zobrazovat i jeho fáze.*
 
-***V** digitál, jako jsou svátky a tak podobně – dle konkrétní implementace.*
+*V digitál, jako jsou svátky a tak podobně – dle konkrétní implementace.*
 
 *Jednou oblastí použití (která byla inspirující pro vznik těchto hodin) je znázorňování dějů v časové kompresi - konkrétně promítání satelitních meteorologických snímků na obrazovce, ale i jiných. Dále tyto hodiny pomohou dřív pochopit dětem časoměrné principy, protože realističtěji znázorňují plynutí celodenního času.*
 

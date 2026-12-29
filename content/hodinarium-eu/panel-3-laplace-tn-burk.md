@@ -30,7 +30,7 @@ tldr: 'Souhrn pěti exponátových sestav synchronních a matičních strojů La
 
 ## Laplace
 
-Levá strana panelu je osazena hodinami Laplace — nahoře jsou [hodiny synchronní](/sbirka/karta/inv-P304-nastenne-laplace/) (Českomoravská), pod nimi matiční. Vedle panelu jsou píchačky, řízené rovněž systémem Laplace. Druhá nástěnná varianta s dřevěným krytem viz [karta inv. 107](/sbirka/karta/inv-P305-nastenne-laplace-kulate/).
+Levá strana panelu je osazena hodinami Laplace — nahoře jsou [hodiny synchronní](/sbirka/karta/inv-P304-nastenne-laplace/) (Českomoravská), pod nimi matiční. Vedle panelu jsou píchačky, řízené rovněž systémem Laplace. Druhá nástěnná varianta s dřevěným krytem viz [karta inv. P305](/sbirka/karta/inv-P305-nastenne-laplace-kulate/).
 
 ## T&N a Bürk
 
@@ -42,6 +42,6 @@ Signálem DCF77 jsou řízeny [hodiny Perconta](/sbirka/karta/inv-P303-perconta/
 
 ## Doplňky panelu
 
-Panel je ještě osazen [synchronními hodinami Siemens](/sbirka/karta/inv-P306-maticni-hodiny-synchronni/), [podružnými hodinami řetězovými](/sbirka/karta/inv-P307-retezove/), které ukazují čas v systému 4× šest hodin, a **reklamními synchronními hodinami Spar** ([inv. 110](/sbirka/karta/inv-P308-synchronni-spar/) — *akvizice 2023*).
+Panel je ještě osazen [synchronními hodinami Siemens](/sbirka/karta/inv-P306-maticni-hodiny-synchronni/), [podružnými hodinami řetězovými](/sbirka/karta/inv-P307-retezove/), které ukazují čas v systému 4× šest hodin, a **reklamními synchronními hodinami Spar** ([inv. P308](/sbirka/karta/inv-P308-synchronni-spar/) — *akvizice 2023*).
 
 *Text panelu je oficiální popis kurátora expozice (M. Baudisch, ČSH 2017, aktualizováno 2026-05).*

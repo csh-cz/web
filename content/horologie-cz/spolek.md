@@ -129,11 +129,11 @@ Spolek se schází **jednou měsíčně, mimo letní prázdniny** (červenec a s
     Vytvoření 1. varianty webu orloj.eu** u příležitosti 600. výročí sestrojení Pražského orloje
 - **2010** **Aktivní účast na seminářích k výročí Pražského orloje
     Rozšíření počtu členů spolku
-    Vznik Věžního muzejíčka v Soběslavi Základem bylo “objevení” [starého soběslavského stroje](https://hodinarium-eu.pages.dev/kronika/vez1) v roce 2009
+    Vznik Věžního muzejíčka v Soběslavi Základem bylo „objevení“ [starého soběslavského stroje](https://hodinarium-eu.pages.dev/kronika/vez1) v roce 2009
     Výlet do Glashütte**
 - **2014** **Rozšíření expozice Věžního muzejíčka o hodiny elektrické
     Účast na odhalení pomníku Mikuláše z Kadaně – Kadaň
-    Přeměna občanského sdružení na zapsaný spolek později přejmenovaný na „Český spolek horologický**”
+    Přeměna občanského sdružení na zapsaný spolek později přejmenovaný na „Český spolek horologický**“
 - **2015** **VznikHodinária na děčínském zámku** (přestěhováním expozice ze Soběslavi do Děčína)
     Návštěva Klementina - Kleinovy hodiny
     Návštěva Nostického paláce

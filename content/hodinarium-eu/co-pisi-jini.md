@@ -12,7 +12,7 @@ scrapedAt: "2026-04-27T17:37:40.353Z"
 tldr: 'Polemika nad způsobem, jakým laická publicistika zaměňuje pohon, krok a oscilátor; doplněná zamyšlením nad správným členěním mechanických hodin podle energetického zdroje.'
 ---
 
-**O** hodinách lze psát různě. Parafrázujeme-li známou větu ze hry "Jak se chodí za holkama", můžeme tvrdit, že o hodinách se píše dobře (když je čas) i špatně (když je nečas). Hodiny jsou zajímavé po technické i umělecké stránce, a proto vyžadují od autorů určitou míru dvojjedinosti. Je normální, že jinak vidí hodiny technik, jinak výtvarník či historik. Neměl by se ale dopouštět v druhém oboru zásadních nepřesností a plést si třeba pohon hodin a oscilátor. Nebo si plést art deco s něčím jiným, s čím si to možná pletu já.
+O hodinách lze psát různě. Parafrázujeme-li známou větu ze hry "Jak se chodí za holkama", můžeme tvrdit, že o hodinách se píše dobře (když je čas) i špatně (když je nečas). Hodiny jsou zajímavé po technické i umělecké stránce, a proto vyžadují od autorů určitou míru dvojjedinosti. Je normální, že jinak vidí hodiny technik, jinak výtvarník či historik. Neměl by se ale dopouštět v druhém oboru zásadních nepřesností a plést si třeba pohon hodin a oscilátor. Nebo si plést art deco s něčím jiným, s čím si to možná pletu já.
 
 Občas narazím na článek, který napíše osoba snad ani nepoučená, přesto však publikující. Nezlobí mě ani tolik uvedené technické nesmysly.,ale zlobí mě, že článek o výstavě hodin není "autorizován" vystavovatelem. Zlobí mě, že autor necítí ani potřebu text nějak ověřovat. Na druhé straně je to možná jedno. Když v televizi ukáží veverku a budou tvrdit, že je to vrabec pižmový, laikovi to neuškodí a odborník to pozná tak jako tak.
 

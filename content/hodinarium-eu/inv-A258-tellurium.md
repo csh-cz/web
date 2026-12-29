@@ -18,4 +18,4 @@ karta:
 
 Školní model sloužící ke znázornění vzájemných poloh Slunce, Země a Měsíce v průběhu jednoho roku. Umožňuje předvést polohu těchto tří těles pro zvolený časový okamžik a demonstrovat střídání ročních období vlivem naklonění zemské osy o cca 66,5° k rovině oběhu Země kolem Slunce.
 
-Model respektuje i to, že Měsíc obíhá Zemi v rovině, která svírá s rovinou rovníku úhel ±5°.
+Model respektuje i to, že Měsíc obíhá Zemi v rovině, která svírá s rovinou ekliptiky úhel přibližně 5°.

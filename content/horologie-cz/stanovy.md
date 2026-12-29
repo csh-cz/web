@@ -18,7 +18,7 @@ popis: "Plné znění stanov Českého spolku horologického schválené člensk
 
 ## Článek I — Název spolku
 
-„Český spolek horologický” (dále jen spolek).
+„Český spolek horologický“ (dále jen spolek).
 
 ## Článek II — Sídlo spolku
 

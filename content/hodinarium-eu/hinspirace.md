@@ -40,7 +40,7 @@ Hodiny jsou 65 cm vysoké. Kyvadlo je dlouhé 12,5 cm. Pohon je vlastní vahou s
 
 Raritou mezi nástěnnými hodinami jsou "**hodiny pilové**". Název je od toho, že stroj v kovovém bubnu je navlečen na svislou ozubenou tyč, o jejíž zuby opřené [soukolí](/slovnik/soukoli) se vlastní vahou roztáčí a uvádí v pohyb. Chod těchto hodin je řízen [kyvadlem](/slovnik/kyvadlo), které je umístěno před číselníkem. S jejich výrobou začal po roce 1700 Isaak Ourry v Kasselu a vyráběly se až do první poloviny 19. století, buď zavěšené na konzole nebo namontované na nástěnné prkénko. Bývaly různě ornamentálně a figurálně zdobeny.
 
-**V** současné době je tento druh hodin prakticky nedostupný. Protože je sběratelsky velice atraktivní, tak jsem je vyrobil sám. Celé jsem je umístil na černě mořené prkénko s mosazným rámečkem. Čelní kruhová deska je s volutovým nástavcem, číselník je bílý, ručky černé ocelové, stroj kotvový s kyvadlem před číselníkem.
+V současné době je tento druh hodin prakticky nedostupný. Protože je sběratelsky velice atraktivní, tak jsem je vyrobil sám. Celé jsem je umístil na černě mořené prkénko s mosazným rámečkem. Čelní kruhová deska je s volutovým nástavcem, číselník je bílý, ručky černé ocelové, stroj kotvový s kyvadlem před číselníkem.
 
 ## Nástěnné hodiny pilové II.
 

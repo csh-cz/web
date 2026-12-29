@@ -24,7 +24,7 @@ prekladyLa:
   - term: calendarium
     genus: n
     zdroj: 'Balbín/Šlajer 1681'
-definice: "Spodní kalendářní číselník orloje s indikací **dne v roce**, **měsíce**, **svátku** a **znamení zvěrokruhu** ve kterém se Slunce právě nachází. Klasicky pomalu otáčivá disk (1 oběh = 1 rok), umístěný pod astronomickým číselníkem. U Pražského orloje je **Mánesova kalendářní deska** z roku 1865 — alegorický cyklus 12 měsíců a 12 znamení zodiaku."
+definice: "Spodní kalendářní číselník orloje s indikací **dne v roce**, **měsíce**, **svátku** a **znamení zvěrokruhu** ve kterém se Slunce právě nachází. Pomalu se otáčející deska (1 oběh = 1 rok), umístěný pod astronomickým číselníkem. U Pražského orloje je **Mánesova kalendářní deska** z roku 1865 — alegorický cyklus 12 měsíců a 12 znamení zodiaku."
 pribuzne:
   - orloj
   - astrolab
@@ -45,14 +45,13 @@ Kalendárium je **kalendářní číselník** mechanických orlojů. Otáčí se
 - **Měsíc** (typicky 12 segmentů s názvy / alegorickými obrazy)
 - **Znamení zvěrokruhu** ve kterém je v daný den Slunce
 - **Svátek** (jmeniny dle církevního kalendáře) — u některých orlojů
-- **Vždyúčelové** indicace — pohyblivé svátky (Velikonoce), polonočníky, fáze Měsíce
+- **Další údaje** — pohyblivé svátky (Velikonoce), fáze Měsíce
 
 ## Mánesova kalendářní deska Pražského orloje (1865)
 
-Nejznámější české kalendárium namaloval **Josef Mánes** v roce 1865 jako součást obnovy Pražského orloje. Originál je dnes v Národním muzeu, na orloji je reprodukce. Deska zobrazuje:
-- **12 měsíců** v podobě alegorických zemědělských prací (drobné kresby na obvodu)
-- **12 znamení zodiaku** v inner kruhu
-- **Erby** českých zemí v rozích
+Nejznámější české kalendárium namaloval **Josef Mánes** v roce 1865 jako součást obnovy Pražského orloje. Originál je dnes v Muzeu hlavního města Prahy, na orloji je kopie. Deska zobrazuje:
+- **12 měsíců** v podobě výjevů ze zemědělských prací (větší medailony)
+- **12 znamení zodiaku** ve vnitřním kruhu (menší medailony)
 
 Pro detail viz Horský 1988 — *Pražský orloj*.
 
