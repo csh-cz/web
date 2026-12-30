@@ -10,7 +10,7 @@ tags:
 tldr: 'Závěrečná zpráva Petra Skály z prosince 2018 — největší zásah od poválečného restaurování 1948. Hlavní stroj, podružné ukazovací stroje, paličkové stroje cimbálů, rozvod tahové síly. Vrchol dlouhé série oprav počínaje Hainzem–Daňkem–Holubem 1864–66.'
 manualEdit: true
 originalUrl: "https://hodinarium-eu.pages.dev/zajimavosti/prazsky-orloj-restaurovani-2018"
-lastModified: "2026-12-28"
+lastModified: "2026-12-30"
 sourceCharset: "utf-8"
 scrapedAt: "2026-05-16T23:30:00.000Z"
 ---
@@ -23,8 +23,8 @@ Závěrečná zpráva akademického sochaře **Petra Skály** z **prosince 2018*
 - **1865** — **Mánesovo kalendárium**. Josef Mánes maluje novou kalendářní desku (originál dnes v Muzeu hlavního města Prahy, na orloji kopie).
 - **1864–65 — velká oprava mechanického stroje**. Hodinový stroj opravuje **Jan Holub** ve strojírně **[Čeňka Daňka](/hodinari/cenek-danek)** v Karlíně. **[Ludvík Hainz](/hodinari/ludvik-hainz)** dodává **podsvícené průsvitné postranní číselníky** s plynovým osvětlením (navrhoval je již od roku 1856). **[Václav Krečmer](/hodinari/vaclav-krecmer)** přidává **mechanismus rozsvěcování plynového podsvícení** (1866) — kolík na závěrkovém kole bití zvedá páku ovládající zapalovač a regulátor plynu vedeného k postranním číselníkům. Detail vývoje a dobových sporů popisuje **Bára Černá** v *Přehledu výzkumu k obnově hodinového stroje staroměstského orloje v Praze v letech 1864–1865* (Staletá Praha 28, 2012, č. 1).
 - **1911** — **Vojtěch Sucharda** restauruje barokní dřevěné sochy (Marnivec, Lakomec, Smrtka, Rozkošník, Filozof, Hvězdář, Kronikář, archanděl Michael) a **přidává rekvizity** do jejich rukou. Tím se mění původní tematický obsah figur — z původně barokní *alegorie ctností a neřestí* se stávají dnešní *alegorie marností a smrti* (viz Skála 2015 — *Alegorie ctností a neřestí na pražském orloji*).
-- **5. května 1945** — orloj **vypálen** německými vojsky během Pražského povstání. Zničen apoštolský stroj, paličkové stroje, mnohé dřevěné komponenty. Mánesova kalendářní deska zachráněna včas díky pohotové akci radničního personálu.
-- **1948** — **Vojtěch Sucharda** opět restauruje sochy. Nová **kompozice apoštolů** dle původních středověkých zaznamenání (12 figur ve dvojici oken nad astrolábem). Restaurován hodinový stroj.
+- **8. května 1945** — orloj **vypálen** německými vojsky během Pražského povstání. Zničen apoštolský stroj, paličkové stroje, mnohé dřevěné komponenty. Mánesova kalendářní deska zachráněna včas díky pohotové akci radničního personálu.
+- **1948** — **Vojtěch Sucharda** opět restauruje sochy a místo shořelých **apoštolů vyřezává nové** (12 figur ve dvojici oken nad astrolábem). Restaurován hodinový stroj.
 - **2017–2018** — vrcholný zásah **Petra Skály** podle zadání NPÚ a Magistrátu hl. m. Prahy. Téma: **kompletní revize stroje a příslušenství** po sedmdesáti letech od poválečné opravy.
 
 ## Skálovo restaurování 2018 — čtyři okruhy zásahů
@@ -33,7 +33,7 @@ Závěrečná zpráva strukturuje práce do čtyř funkčních celků. Každý m
 
 ### 1. Hlavní hodinový stroj se skříní
 
-Hlavní [jicí stroj](/slovnik/krok) v dřevěné skříni je středověkého původu — opraven 1865 v Daňkově karlínské strojírně, později částečně doplněn. Skála se v 2018 zaměřil zejména na:
+Hlavní [jicí stroj](/slovnik/jici-stroj) v dřevěné skříni je středověkého původu — opraven 1865 v Daňkově karlínské strojírně, později částečně doplněn. Skála se v roce 2018 zaměřil zejména na:
 
 - **Uvolnění mezilehlého kola** jicího stroje (kolo se za roky chodu mírně zaklesnulo do nepřesné polohy)
 - **Regulaci záběru ozubení** [ukazovacího stroje](/slovnik/ukazovaci-stroj) (převody na ručky astrolábu)
@@ -47,11 +47,11 @@ Hlavní [jicí stroj](/slovnik/krok) v dřevěné skříni je středověkého p�
 
 Hodinové bití na cimbály (čtvrťové a celohodinové) zajišťují tři **paličkové stroje** — mechanická soustava paliček, které úderem rozezvučí cimbál v okamžiku přesně synchronizovaném s hlavním strojem. Systém **rozvodu tahové síly** přenáší impulz ze závěrkového kola bití k paličce přes ohebnou tyč a páku.
 
-Skála v 2018 zaměřil na:
+Skála se v roce 2018 zaměřil na:
 
 - **Restaurování paličkových strojů** (čištění, výměna opotřebených kontaktních ploch palic)
 - **Opravu systému rozvodu** (raménko apoštolského stroje, převody k paličkám)
-- **Kalibraci síly úderu** — paliček nesmí udeřit příliš silně (poškození cimbálu) ani slabě (nezvuk)
+- **Kalibraci síly úderu** — palička nesmí udeřit příliš silně (poškození cimbálu) ani slabě (nezvuk)
 
 ### 4. Restaurátorský přístup
 
@@ -68,7 +68,7 @@ Klíčové prameny pro rekonstrukci původní podoby:
 
 ## Restaurátor
 
-**Petr Skála** (\*1948) — akademický sochař, restaurátor s povolením MKČR k restaurování v rozsahu hodinových strojů, **pověřený správou Staroměstského orloje** od přelomu tisíciletí. Vystudoval Akademii výtvarných umění v Praze, dlouhodobě se věnuje restaurování věžních hodin (přes 100 zdokumentovaných realizací, viz [Atelier věžních hodin](http://www.veznihodiny.cz)). Spoluautor expozice **Hodinária Děčín**. Mimo Pražský orloj restauroval mj. **židovské hodiny ze Staronové synagogy** (Sebastian Londensperger 1764), **figurky Olomouckého orloje**, věžní stroje v Bečvárech, Dobříši, Markvarticích, Vanovicích a desítkách dalších objektů.
+**Petr Skála** (\*1948) — akademický sochař, restaurátor s povolením MKČR k restaurování v rozsahu hodinových strojů, **pověřený správou Staroměstského orloje** od přelomu tisíciletí. Vystudoval Akademii výtvarných umění v Praze, dlouhodobě se věnuje restaurování věžních hodin (přes 100 zdokumentovaných realizací, viz [Atelier věžních hodin](http://www.veznihodiny.cz)). Spoluautor expozice **Hodinária Děčín**. Mimo Pražský orloj restauroval mj. **židovské hodiny na Židovské radnici** (Sebastian Londensperger 1764), **figurky Olomouckého orloje**, věžní stroje v Bečvárech, Dobříši, Markvarticích, Vanovicích a desítkách dalších objektů.
 
 Publikační činnost (výběr):
 - *Ciferníky věžních hodin na památkově chráněné architektuře.* Památky středních Čech 19, 2005, č. 2, s. 61–70.

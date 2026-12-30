@@ -14,7 +14,7 @@ sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:10.187Z"
 tldr: 'Konstrukce levné NTP synchronizované řídící jednotky pro třídrátový rozvod podružných hodin systému IBM International — postavená na modulu ESP8266 s webovým rozhraním.'
 ---
-![Stroj podružných hodin IBM Internacional](/img/decin/IBM/stroj.jpg)
+![Stroj podružných hodin IBM International](/img/decin/IBM/stroj.jpg)
 
 Elektronika je stále výkonnější a levnější. I elektronické hodiny jsou stále přesnější, případně synchronizované dle DCF 77, GPS, sítě mobilních operátorů nebo z Internetu. Pomalu ztrácí význam řešit sítě jednotného času na bázi rozvodů polarizovaných či stejnosměrných [impulzů](/slovnik/impulsy). Přesto jsou místa, kde takové sítě jsou vhodné.
 
@@ -24,7 +24,7 @@ Přistoupili jsme k vývoji co nejlevnější varianty elektronických hlavních
 
 ## Základní parametry hlavních hodin pro třídrátové řešení IBM - NTP impulser IBM
 
-- Podružné hodiny systému IBM normálně reagují na stejnosměrné impulzy po vodiči A. V své 59. minutě přepnou na vodič B. Umožní tak částečné seřízení na celou hodinu viz tabulka níže. Velká výhoda systému je, že drobné chyby (do 15 minut) v nastavení jednotlivých hodin se v každou celou hodiny ztotožní se skutečným časem. Podrobněji [na stránce těchto hodin](/konstrukce/tridratovy-rozvod-ibm).
+- Podružné hodiny systému IBM normálně reagují na stejnosměrné impulzy po vodiči A. V své 59. minutě přepnou na vodič B. Umožní tak částečné seřízení na celou hodinu viz tabulka níže. Velká výhoda systému je, že drobné chyby (do 15 minut) v nastavení jednotlivých hodin se v každou celou hodinu ztotožní se skutečným časem. Podrobněji [na stránce těchto hodin](/konstrukce/tridratovy-rozvod-ibm).
 - Časová synchronizace zajištěna NTP klientem na WiFi. Pro získání času musí být prvotně modul připojený do internetu. Do vypnutí může modul udávat čas s nižší přesností autonomně.
 - Pracovní napětí linek 24 V. Maximální příkon linky 25 W; je možné připojit cca 20 podružných hodin.
 - Automatické přepnutí na letní čas (Možnost trvale zvolit GMT.)
@@ -44,13 +44,13 @@ Přistoupili jsme k vývoji co nejlevnější varianty elektronických hlavních
 
 ![Hlavní volby](/img/arduino/web_IBM.jpg) ![volba WiFi](/img/arduino/web_IBM2.jpg) ![parametry](/img/arduino/web_IBM3.jpg)
 
-![Ipulzer IBM_EEPROM verze 2](/img/arduino/E/NTPimpulzerIBM2.jpg)
+![Impulzer IBM_EEPROM verze 2](/img/arduino/E/NTPimpulzerIBM2.jpg)
 
 ## Rozdíly HW v NTP impulzeru pro verzi pro polarizované impulzy
 
 HW verze 2 je rozšířen o modul s EEPROM a o stepdown zdroj 5 V. Tyto úpravy byly vyvolány zkušenostmi z provozu. Zamezují náhodné ztrátě dat při zakmitání napájecího napětí během startu a značně omezují zahřívání výkonového modulu, kde není využíván 5 V zdroj. Naopak byl sjednocen HW pro polarizované pulzy a pro stejnosměrné pulzy ala IBM.
 
-Pro třídrátový rozvod je použit jiný řídící program. Protože se nepoužívají polarizované impulzy, není výkonný modul použit jako dva H můstky, ale jako dvojice zesilovačů. Tří drátová linka je v tomto případě připojena A drátem na OUT1, B drátem na OUT4 a společným C drátem na OUT2 nebo OUT3!
+Pro třídrátový rozvod je použit jiný řídící program. Protože se nepoužívají polarizované impulzy, není výkonový modul použit jako dva H můstky, ale jako dvojice zesilovačů. Třídrátová linka je v tomto případě připojena A drátem na OUT1, B drátem na OUT4 a společným C drátem na OUT2 nebo OUT3!
 
 Konkrétně:
 
@@ -60,7 +60,7 @@ Konkrétně:
 
 ## Rozdíly SW pro ESP8266
 
-Rozdíly se týkají zejména výstupní oblasti. V obou variantách jde zvolit formát času 12/ 24 hodin. Modrá a zelená barva RGB LED nyní zobrazuje aktivitu na drátech A a B. Většinou obě diody svítí současně, protože od 1. do 50. minuty se vysílají oba pulzy současně.
+Rozdíly se týkají zejména výstupní oblasti. V obou variantách lze zvolit formát času 12/ 24 hodin. Modrá a zelená barva RGB LED nyní zobrazuje aktivitu na drátech A a B. Většinou obě diody svítí současně, protože od 1. do 50. minuty se vysílají oba pulzy současně.
 
 Hlášení stavu se lehce liší:
 
@@ -79,5 +79,3 @@ Na této stránce býval externí monitor reálného provozu NTP impulzeru v Hod
 v intervalu cca 9:00 až 18:00.**
 
 [Petr Král](/hodinari/petr-kral)
-
-8 Přepínač DIL.

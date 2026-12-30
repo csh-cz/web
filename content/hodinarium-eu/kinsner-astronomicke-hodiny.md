@@ -14,7 +14,7 @@ tags:
   - cesko
 imageCredit: "David Knespl"
 originalUrl: https://www.digitalniknihovna.cz/nkp/uuid/uuid:b4e9a040-435d-11dd-b505-00145e5790ea
-lastModified: "2026-12-26"
+lastModified: "2026-12-30"
 sourceCharset: utf-8
 scrapedAt: "2026-05-04T00:00:00Z"
 tldr: Salonní mechanismus Edmunda Kinšnera z Chlumce nad Cidlinou (patent DRP 82 689, privilegium 5963/1895). Ukazuje polohu Slunce ve zvěrokruhu, fáze Měsíce a okamžiky východu/západu kalibrované pro zeměpisnou šířku.
@@ -35,7 +35,7 @@ references:
     note: Dobový časopisecký článek (zatím nedohledáno bibliograficky).
 ---
 
-![Kinšnerův astronomický orloj — Provedení I. Číselník samostatného astronomického orloje (Fig. 1 z patentního spisu DRP 82689). Vnější kruh — 24hodinový číselník S. Vnitřní kruh — pohyblivý zvěrokruh U s dvanácti znameními. Sluneční ručička X (vychází vzhůru přes znamení Raka) ukazuje denní čas na 24hodinovém číselníku a zároveň polohu Slunce ve zvěrokruhu. Měsíční ručička Y (zde naproti slunci, mezi Vahami a Štírem) nese otáčivou měsíční kouli s fázemi. Krátké tečné ručičky V a U (na hranici 4. a 8. hodiny po obou stranách) ukazují čas východu a západu Slunce.](/img/zajimavosti/kinsner-astronomicke-hodiny/fig-1-dial-design-i.png)
+![Kinšnerův astronomický orloj — Provedení I. Číselník samostatného astronomického orloje (Fig. 1 z patentního spisu DRP 82689). Vnější kruh — 24hodinový číselník S. Vnitřní kruh — pohyblivý zvěrokruh U s dvanácti znameními. Sluneční ručička X (vychází vzhůru přes znamení Raka) ukazuje denní čas na 24hodinovém číselníku a zároveň polohu Slunce ve zvěrokruhu. Měsíční ručička Y (zde u znamení Vodnáře) nese otáčivou měsíční kouli s fázemi. Krátké ručičky A a U (vlevo u 4. hodiny ranní, vpravo u 8. hodiny večerní) ukazují čas východu a západu Slunce.](/img/zajimavosti/kinsner-astronomicke-hodiny/fig-1-dial-design-i.png)
 
 V devadesátých letech 19. století začal **chlumecký hodinář [Edmund Kinšner](/hodinari/edmund-kinsner)** (1846–1913) vyrábět astronomické hodiny určené **pro privátní obytné prostory** — nástěnné nebo stojací, srovnatelné rozměrově s běžným nábytkem. Ukazovaly polohu Slunce v zvěrokruhu, fáze Měsíce, okamžiky východu a západu Slunce a — ve výbavě „kombinovaného“ provedení — i běžný čas v hodinách a minutách. Pojetím to byly **salonní astronomické hodiny**: žák [Jana Prokeše](/hodinari/jan-prokes) ze Sobotky převedl monumentální orlojnickou tradici staletí (pražský orloj 1410, padovské [Astrarium Giovanniho de Dondi](/hodinari/dondi) 1364, štrasburský orloj) do měřítka pokoje.
 
@@ -65,7 +65,7 @@ Z patentu i z Nekutova článku 1898 plyne přesný funkční katalog ukazatelů
 2. **Polohu Slunce ve zvěrokruhu** — sluneční ručka putuje pohyblivým zvěrokruhem zpětně, tj. *„zdá se, jakoby rafička sluneční po něm zpět se pohybovala“* (Nekut). Za rok projde všemi 12 znameními.
 3. **Polohu Měsíce ve zvěrokruhu** — měsíční ručička (otočí se přibližně jednou za den) ukazuje, ve kterém znamení se Měsíc nachází.
 4. **Fáze Měsíce** — měsíční ručka nese otáčivou kouli, *„z polovice zlacenou a z polovice černou“*. Při novu vidíme černou stranu, při úplňku zlatou.
-5. **Východ a západ Slunce** — krátké červené ručky V a Z, pohybují se pouze v rozmezí 4. až 8. hodiny ranní (V) resp. večerní (Z).
+5. **Východ a západ Slunce** — krátké červené ručky, které se pohybují pouze v rozmezí 4. až 8. hodiny ranní, resp. večerní. Patent je označuje A a U.
 
 Nekut k tomu přidává čistě **estetický detail**, který v patentu chybí:
 
@@ -115,7 +115,7 @@ Hřídel pohání **sluneční kolo se 66 zuby**, které se přes převod 55:66 
 
 ### Zvěrokruh
 
-**Zvěrokruhové kolo má 73 zuby** a otáčí se přes druhý převod 61:73. Konstrukčně to znamená, že **zvěrokruh oběhne za rok 366×** — o jeden oběh víc než Slunce. Z pohledu pozorovatele to vypadá tak, jako by sluneční ručička putovala zvěrokruhem **zpětně**, a za rok projde všemi 12 znameními. To je přesné fyzikální chování oblohy (rozdíl mezi slunečním a hvězdným rokem), které Kinšner ve svém mechanismu přepsal převodními poměry.
+**Zvěrokruhové kolo má 73 zuby** a otáčí se přes druhý převod 61:73. Konstrukčně to znamená, že **zvěrokruh oběhne za rok 366×** — o jeden oběh víc než Slunce. Z pohledu pozorovatele to vypadá tak, jako by sluneční ručička putovala zvěrokruhem **zpětně**, a za rok projde všemi 12 znameními. To je přesné fyzikální chování oblohy (rozdíl mezi slunečním a hvězdným dnem), které Kinšner ve svém mechanismu přepsal převodními poměry.
 
 ### Měsíční ručička s fázemi
 
@@ -127,7 +127,7 @@ Sama ručička nese otáčivou kouli — *„zpola zlacenou, zpola černou“* �
 
 Tohle je nejdůmyslnější část mechanismu. Kolo s **146 zuby** se otáčí jednou za rok. Mimo střed má **excentrický kolíček**, který přes svislou kulisu (tzv. *Kreuzschleife*) zvedá a snižuje **šoupátko** ve směru shora dolů. Šoupátko je pomocí ojnic spojeno s rameny dvou ručiček — východu a západu Slunce. Tyto ručky se v průběhu roku k sobě přibližují (krátké zimní dny) a od sebe vzdalují (dlouhé letní dny).
 
-A teď to chytré: **excentrický kolíček lze posunout v drážce kola** podle aktuální zeměpisné šířky místa, kde má hodina viset. Tím se nastaví **úhel rozkmitu ručiček** — pro Vídeň jiný než pro Reykjavík nebo Káhiru. Patent výslovně uvádí, že *„pro téměř každou zeměpisnou šířku se kolíček dá příhodně upevniti“*. Pro Prahu vyšlo z patentu:
+A teď to chytré: **excentrický kolíček lze posunout v drážce kola** podle aktuální zeměpisné šířky místa, kde mají hodiny viset. Tím se nastaví **úhel rozkmitu ručiček** — pro Vídeň jiný než pro Reykjavík nebo Káhiru. Patent výslovně uvádí, že *„pro téměř každou zeměpisnou šířku se kolíček dá příhodně upevniti“*. Pro Prahu vyšlo z patentu:
 
 | Datum | Východ | Západ |
 |---|---|---|
@@ -151,7 +151,7 @@ Patentní spis DRP 82 689 obsahuje **tři patentní nároky** (*Patent-Ansprüch
 
 > *„Astronomické hodiny vyznačené tím, že obsahují sluneční ručičku X, která ukazuje denní čas na ciferníku S v hodinách a polohu Slunce na obloze na pohyblivém zvěrokruhu U, přičemž sluneční ručička se za rok otočí 365× a zvěrokruh U naopak 366×, takže Slunce se ve zvěrokruhu pohybuje zpětně a za rok projde všemi jeho znameními."*
 
-To je jádro vynálezu — aritmetika 365 vs 366, která realisticky vystihuje sluneční rok proti hvězdnému roku.
+To je jádro vynálezu — poměr 365 : 366, který vystihuje rozdíl mezi slunečním a hvězdným dnem: hvězdná obloha vykoná za rok o jednu otáčku víc než Slunce.
 
 ### Nárok 2 — měsíční ručička s fázemi
 
@@ -189,9 +189,9 @@ Hartman v roce 1987 nicméně střízlivě uzavírá:
 
 ## Co o nich víme méně
 
-Z dochovaných pramenů víme, **kolik exemplářů Kinšner vyrobil**, spíše rámcově než přesně — Hartman zmiňuje, že ve výrobě pomáhal hodinářský pomocník Josef Klusák (\*1862, rodem z Prahy) plus *„řada dalších pomocníků, mezi které patřil i jeho nejstarší syn Oldřich“*, a že komerčně se výroba nikdy nerozvinula do plného rozsahu. **Přesný počet vyrobených kusů, jejich osudy ani aktuální polohu** dochovaných exemplářů zatím nezná žádný známý sekundární pramen.
+**Kolik exemplářů Kinšner vyrobil**, víme z dochovaných pramenů jen rámcově — Hartman zmiňuje, že ve výrobě pomáhal hodinářský pomocník Josef Klusák (\*1862, rodem z Prahy) plus *„řada dalších pomocníků, mezi které patřil i jeho nejstarší syn Oldřich“*, a že komerčně se výroba nikdy nerozvinula do plného rozsahu. **Přesný počet vyrobených kusů, jejich osudy ani aktuální polohu** dochovaných exemplářů zatím nezná žádný známý sekundární pramen.
 
-Výzva čtenářům: pokud jste se s Kinšnerovým astronomickým orlojem setkali — v soukromé sbírce, na výstavě, v aukčním katalogu nebo v dokumentaci muzea — [napište nám](https://horologie-cz.pages.dev/kontakt). Stopa po vídeňském exempláři po roce 1918 (rozpadu Rakouska-Uherska a změnách v Reichstagu) zatím nikde není.
+Výzva čtenářům: pokud jste se s Kinšnerovým astronomickým orlojem setkali — v soukromé sbírce, na výstavě, v aukčním katalogu nebo v dokumentaci muzea — [napište nám](https://horologie-cz.pages.dev/kontakt). Stopa po vídeňském exempláři po roce 1918 (po rozpadu Rakouska-Uherska a zániku Říšské rady) zatím nikde není.
 
 ## Související
 

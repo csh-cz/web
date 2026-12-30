@@ -17,7 +17,7 @@ sourceCharset: "utf-8"
 scrapedAt: "2026-06-07T15:00:00.000Z"
 manualEdit: true
 year: 2024
-tldr: 'První díl Patrikovy esejistické studie o historických hodinách jako paměťovém nosiči. Záměrné záznamy autora (rytá signatura, hudební válec, štítky), zvukový rozměr (Huygensova synchronizace 1665, vliv tikotu na cirkadiální rytmus) a temná epizoda — NKK po roce 1945 značila konfiskát kobercovou páskou a barevnými křížky přímo na politurách.'
+tldr: 'První díl Pařízkovy esejistické studie o historických hodinách jako paměťovém nosiči. Záměrné záznamy autora (rytá signatura, hudební válec, štítky), zvukový rozměr (Huygensova synchronizace 1665, vliv tikotu na cirkadiální rytmus) a temná epizoda — NKK po roce 1945 značila konfiskát kobercovou páskou a barevnými křížky přímo na politurách.'
 references:
   - title: "Historické hodiny jako médium paměti a zdroj komunikace (1/2)"
     autor: "Patrik Pařízek"
@@ -199,9 +199,9 @@ Ničení politury však povětšinou členy komise netrápilo a v případech, k
 
 Kromě nich nalézáme i další záznamy na konfiskovaných předmětech v podobě **malovaných křížků**. Na úkor předmětů je to právě na dobře viditelných místech — u hodin na bočních profilových lištách, ale klidně i na předním skle vedle nalepené viněty. Dle významnosti se užívaly **tři barvy** (Votýpka 1995, s. 234):
 
-- **🟢 zelená** — pro nejcennější předměty, jež měly být zachovány ve státním majetku
-- **🟡 žlutá** — pro ty, jež mohly být prodány
-- **🔴 červená** — pro ty průměrné
+- **zelená** — pro nejcennější předměty, jež měly být zachovány ve státním majetku
+- **žlutá** — pro ty, jež mohly být prodány
+- **červená** — pro ty průměrné
 
 Žlutá označovala též předměty, jež zůstaly ve vlastnictví **cizích státních příslušníků** — ve svozech byly odsouzeny k postupnému zániku (Mžyková 1994, s. 16).
 

@@ -16,7 +16,7 @@ sourceCharset: "utf-8"
 scrapedAt: "2026-06-07T13:00:00.000Z"
 manualEdit: true
 year: 2014
-tldr: 'Přehled samočinných hudebních nástrojů 18.–20. století — zvonkohry, flašinety, ptačí kolovrátky, píšťalové hodiny (flötenuhr), hřebíčkové strojky Olbricha a Řebíčka, symphoniony a polyphony z Lipska, jazýčkové aristony a orchestriony. Pohled na výstavu Muzea Českého krasu v Berouně (2014–2015) sestavený z Patrikova článku v Českém krasu XL/2014.'
+tldr: 'Přehled samočinných hudebních nástrojů 18.–20. století — zvonkohry, flašinety, ptačí kolovrátky, píšťalové hodiny (flötenuhr), hřebíčkové strojky Olbricha a Řebíčka, symphoniony a polyphony z Lipska, jazýčkové aristony a orchestriony. Pohled na výstavu Muzea Českého krasu v Berouně (2014–2015) sestavený z Pařízkova článku v Českém krasu XL/2014.'
 references:
   - title: "Mechanické automatofonické nástroje ve sbírkách Muzea Českého krasu"
     autor: "Patrik Pařízek"

@@ -14,14 +14,14 @@ tags:
 tldr: 'Jan Prokeš (1818–1890) vyrobil 1839–1890 přes 400 strojů, z nichž se desítky dochovaly. Charakteristický „podpis“: Robertův klidový kotvový krok adoptovaný 1868 — v Čechách jeho prakticky výhradní uživatel.'
 manualEdit: true
 originalUrl: "https://hodinarium-eu.pages.dev/zajimavosti/sobotecka-dilna-prokesova-robertuv-krok"
-lastModified: "2026-12-28"
+lastModified: "2026-12-30"
 sourceCharset: "utf-8"
 scrapedAt: "2026-05-17T06:00:00.000Z"
 ---
 
 V dějinách českého hodinařství 19. století stojí **Sobotka** — drobné město v Českém ráji s asi 2 000 obyvateli — překvapivě vysoko. Vděčí za to **jednomu člověku** a **jednomu hodinovému kroku**: hodinářskému mistru **[Janu Prokešovi](/hodinari/jan-prokes)** (1818–1890) a jeho specifickému **[Robertovu kroku](/kroky/robertuv-krok)**, kterým ze své dílny vybavil několik stovek věžních hodin po severních a východních Čechách.
 
-Tento článek se zabývá vzájemnou symbiózou těchto dvou fenoménů: **jak provinciální dílna v Sobotce dokázala konkurovat velkým pražským firmám** a **proč si vybrala jako svůj technologický „podpis“ právě poměrně nezvyklý gravitační kotvový krok s kolíčkovým kolem**, který v dobové literatuře sklízel především kritiku.
+Tento článek se zabývá vzájemnou symbiózou těchto dvou fenoménů: **jak provinciální dílna v Sobotce dokázala konkurovat velkým pražským firmám** a **proč si vybrala jako svůj technologický „podpis“ právě poměrně nezvyklý klidový kotvový krok s kolíčkovým kolem**, který v odborné literatuře sklízel především kritiku.
 
 ## Sobotka jako hodinářské centrum (1839)
 
@@ -52,9 +52,9 @@ Prvním dochovaným strojem s Robertovým krokem od Prokeše je **věžní stroj
 
 ## Proč právě Robertův krok? Tři hypotézy
 
-Adopce Robertova kroku je **z technického hlediska překvapivá**. Dobová odborná literatura (Saunier 1887, Gros 1913, *Revue chronométrique* 1857) Robertův krok kritizovala jako **„nešťastnou kombinaci, která zachovává všechny námitky proti Grahamovi a přitom postrádá výhody kolíčkového kroku“**. Krok vyžaduje **absolutní přesnost při vrtání kolíčkového kola** — neboť středová kotva zachycuje kolíčky na **obou stranách** kola a každá nepřesnost se promítá do nerovnoměrného chodu.
+Adopce Robertova kroku je **z technického hlediska překvapivá**. Odborná literatura (Saunier 1887, Gros 1913, *Revue chronométrique* 1857) Robertův krok kritizovala jako **„nešťastnou kombinaci, která zachovává všechny námitky proti Grahamovi a přitom postrádá výhody kolíčkového kroku“**. Krok vyžaduje **absolutní přesnost při vrtání kolíčkového kola** — neboť středová kotva zachycuje kolíčky na **obou stranách** kola a každá nepřesnost se promítá do nerovnoměrného chodu.
 
-Přesto Prokeš (a později i jeho syn Leopold) tento krok preferoval po **přes 30 let** (1868–1900+) a aplikoval ho na **prakticky všech svých nových strojích**. Možná vysvětlení:
+Přesto Prokeš (a později i jeho syn Leopold) tento krok preferoval **přes 30 let** (1868–1900+) a aplikoval ho na **prakticky všech svých nových strojích**. Možná vysvětlení:
 
 ### Hypotéza 1: Estetika
 
@@ -74,7 +74,7 @@ Robertův krok byl v Čechách **prakticky unikátem Prokešovy dílny**. Žádn
 
 Geometrická náročnost Robertova kroku **se neprojevila tak, že by Prokešovy hodiny špatně chodily** — ale způsobila, že **každý jednotlivý stroj vyžadoval značné množství manuálního dolaďování** při instalaci. Typickým artefaktem této manuální práce jsou **viditelně zeslabené palety** a **individuálně opilované kolíčky** krokového kola.
 
-Nejlepším dochovaným příkladem této ruční práce je věžní stroj **L. Prokeše z Jičína (1905)** instalovaný na zámku **Milíčeves**. Viz **hero foto** v hesle [Robertův krok](/kroky/robertuv-krok#příklad-l-prokeš-jičín-1905-milíčeves) — stopy ručního dolaďování jsou dodnes zřetelné. Tato workshop-style práce byla **dílenským know-how**, které soboteckou dílnu nutilo držet kvalifikovaného mistra-finalizátora po celou dobu existence.
+Nejlepším dochovaným příkladem této ruční práce je věžní stroj **L. Prokeše z Jičína (1905)** instalovaný na zámku **Milíčeves**. Viz **hero foto** v hesle [Robertův krok](/kroky/robertuv-krok#příklad-l-prokeš-jičín-1905-milíčeves) — stopy ručního dolaďování jsou dodnes zřetelné. Tato ruční práce byla **dílenským know-how**, které soboteckou dílnu nutilo držet kvalifikovaného mistra-finalizátora po celou dobu existence.
 
 ## Generační kontinuita 1839–1905
 
@@ -88,7 +88,7 @@ Sobotecká dílna fungovala v Prokešovských rukou **66 let**:
 
 Přechod do Jičína (od r. cca 1900) signalizuje **zlom v dílenské tradici**: Sobotka jako lokalita ztrácí roli centra; Jičín je větší (cca 12 000 obyvatel), s lepším železničním spojením a dostupností materiálu. **L. Prokeš** (zřejmě syn nebo synovec Jana) zachovává Robertův krok jako technologickou kontinuitu, ale produkce klesá.
 
-Z dílenských **žáků** je nejvýznamnější **[Edmund Kinšner](/hodinari/edmund-kinsner)** (1846–1913) z Chlumce nad Cidlinou — patentoval vlastní varianty orloje, uspěl na **Národopisné výstavě 1895**, jeden ze salónních orlojů se dostal do studovny prezidia rakouské říšské rady. Kinšner byl Prokešovým vyučencem, převzal jeho **inovační étos**, ale **Robertův krok nepřevzal** — ve své pozdější vlastní praxi používal modifikovaný [Grahamův krok](/kroky/grahamuv-krok).
+Z dílenských **žáků** je nejvýznamnější **[Edmund Kinšner](/hodinari/edmund-kinsner)** (1846–1913) z Chlumce nad Cidlinou — patentoval vlastní varianty orloje, uspěl na **Národopisné výstavě 1895**, jeden ze salónních orlojů se dostal do prezidia sněmovny poslanců rakouské Říšské rady. Kinšner byl Prokešovým vyučencem, převzal jeho **inovační étos**, ale **Robertův krok nepřevzal** — ve své pozdější vlastní praxi používal modifikovaný [Grahamův krok](/kroky/grahamuv-krok).
 
 Mezi další žáky patří **bratři Menzlové** (Sobotka), kteří kolem 1930 vystavili model orloje v primátorské pracovně pražského magistrátu, a **František Macháček** ze Smiřic nad Labem († 1939).
 
@@ -96,9 +96,9 @@ Po smrti L. Prokeše (přesné datum neznámé, pravděpodobně mezi 1910 a 1920
 
 ## Dochované stroje: současný stav (2026)
 
-Z přibližně 400 Prokešových strojů se do dneška dochovalo **několik desítek** — přesný systematický soupis dosud neexistuje. **Nejvíce dochovaných exemplářů** je v severovýchodních Čechách (Český ráj, Český středohoří, Polabí, Hradecko, Náchodsko). Mnoho strojů je **stále funkčních a v původním umístění**.
+Z přibližně 400 Prokešových strojů se do dneška dochovalo **několik desítek** — přesný systematický soupis dosud neexistuje. **Nejvíce dochovaných exemplářů** je v severních a východních Čechách (Český ráj, České středohoří, Polabí, Hradecko, Náchodsko). Mnoho strojů je **stále funkčních a v původním umístění**.
 
-Hodinářský atelier **[Petra Skály](/hodinari/petr-skala)** (Sadská) zrestauroval v posledních dvou desetiletích nejméně **5 Prokešových strojů**, z nich několik s Robertovým krokem. Také hodinářství **Jan Marek** ([webové stránky](https://www.hodinarmarek.cz/)) provedl restaurace mj. v **Jenišovicích u Turnova (1882)** a **Bošíně u Nymburka (1887)** — obě s Robertovým krokem (viz restaurátorská dokumentace Jana Marka z let 2017 a 2020).
+Hodinářský atelier **[Petra Skály](/hodinari/petr-skala)** (Sadská) restauroval v posledních dvou desetiletích nejméně **5 Prokešových strojů**, z nich několik s Robertovým krokem. Také hodinářství **Jan Marek** ([webové stránky](https://www.hodinarmarek.cz/)) restaurovalo stroje mj. v **Jenišovicích u Turnova (1882)** a **Bošíně u Nymburka (1887)** — oba s Robertovým krokem (viz restaurátorská dokumentace Jana Marka z let 2017 a 2020).
 
 Aktuální nejstarší dochovaný Prokešův stroj s Robertovým krokem je **Bychory 1868** ve sbírce ČSH ([inv. 2](/sbirka/karta/inv-A002-vezni-prokes-1868-soubor/)). Nejnovější je **Milíčeves 1905** (L. Prokeš).
 
@@ -112,8 +112,8 @@ Aktuální nejstarší dochovaný Prokešův stroj s Robertovým krokem je **Byc
 | 1880 | Hořice | 700 zl. |
 | 1881–82 | Přibyslav | 630 zl. |
 | **1882** | Česká Skalice (Stará radnice) | viz [karta inv. 32](/sbirka/karta/inv-A032-vezni-skalice/) |
-| 1882 | Jenišovice u Turnova (kostel sv. Jiří) | restaurace J. Marek 2017 |
-| 1887 | Bošín u Nymburka (ev. kostel) | restaurace J. Marek 2020 |
+| 1882 | Jenišovice u Turnova (kostel sv. Jiří) | restaurování J. Marek 2017 |
+| 1887 | Bošín u Nymburka (ev. kostel) | restaurování J. Marek 2020 |
 | **1905** | [Milíčeves (zámek)](#praktický-důsledek-nutnost-ručního-dolaďování) | **L. Prokeš z Jičína** — typický příklad ručního dolaďování |
 | nedat. | Klementinum (vstupní chodba astronomické věže) | Praha |
 
@@ -121,7 +121,7 @@ Aktuální nejstarší dochovaný Prokešův stroj s Robertovým krokem je **Byc
 
 **Terminologie**. V starší české literatuře (Michal 1980, 1987) byl Robertův krok dlouhodobě označován jako **„krok Roberta de Sancerre“** — to je však chyba: *Sancerre* je město původu autora, ne jeho příjmení. Knesplova studie **2023** v *Zpravodaji SPSH* 38, s. 10–13 navrhla terminologickou opravu na **„Robertův krok“** — což je dnes přijatá konvence.
 
-**Soupis Prokešových strojů**. Systematický soupis dochovaných Prokešových věžních strojů (s Robertovým krokem i bez) je v současnosti **nedokončený badatelský úkol** — z odhadovaných 400 strojů máme pevně doloženo cca 50, dalších 30–40 je v literatuře zmíněno, ale jejich současný stav (zachování, restaurace, ztráta) není ověřen. Příspěvek do tohoto soupisu lze posílat na [info@orloj.eu](mailto:info@orloj.eu).
+**Soupis Prokešových strojů**. Systematický soupis dochovaných Prokešových věžních strojů (s Robertovým krokem i bez) je v současnosti **nedokončený badatelský úkol** — z odhadovaných 400 strojů máme pevně doloženo cca 50, dalších 30–40 je v literatuře zmíněno, ale jejich současný stav (zachování, restaurování, ztráta) není ověřen. Příspěvek do tohoto soupisu lze posílat na [info@orloj.eu](mailto:info@orloj.eu).
 
 ## Reference (vybrané)
 
@@ -129,7 +129,7 @@ Aktuální nejstarší dochovaný Prokešův stroj s Robertovým krokem je **Byc
 - **Knespl, D.** *Robertův krok – oprava chybného označení hodinového kroku*. *Zpravodaj SPSH* **38** (2023), s. 10–13. — terminologická studie + historický kontext kroku.
 - **Knespl, D.** *Progress versus Tradition – Traditional Craftsmanship and Attempts at Industrial Tower Clock Production in the Czech Lands in the 19th Century*. **2024**. — Prokeš v širším kontextu českého věžního hodinařství 19. století; revidovaný odhad 400+ strojů.
 - **Markvartice — Rozhodnutí o prohlášení za KP** (NPÚ Josefov, 2017). — popis přestavby barokního stroje 1788 na Robertův krok roku 1879.
-- **Vlach, M.** *Sobotečtí hodinářové Prošovi*. **1941**. — meziválečný regionální výzkum.
+- **Vlach, M.** *Sobotečtí hodinářové Prošovi*. **1941**. — regionální studie.
 - **Marek, J.** *Hodinové stroje Jana Janaty z Poděbrad — Hodinářství Jan Marek* ([webové stránky](https://www.hodinarmarek.cz/)). Restaurátorské dokumentace.
 - **Skála, P.** Osobní konzultace (Český spolek horologický, Sadská), 2023–2024.
 

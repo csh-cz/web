@@ -12,10 +12,10 @@ manualEdit: true
 originalUrl: "https://hodinarium-eu.pages.dev/zajimavosti/prazsky-orloj-ciferniky-2018"
 sourceCharset: "utf-8"
 scrapedAt: "2026-05-30T22:00:00.000Z"
-lastModified: "2026-12-26"
+lastModified: "2026-12-30"
 ---
 
-Práce akademického sochaře **[Petra Skály](/hodinari/petr-skala)** z **13. března 2018** (*Hodinové ciferníky věže Staroměstské radnice*, rukopis) dokumentuje **boční hodinové ciferníky** na věži [Staroměstské radnice](https://cs.wikipedia.org/wiki/Starom%C4%9Bstsk%C3%A1_radnice) — ty se nacházejí **nad astronomickým ciferníkem Pražského orloje** a jsou součástí samostatného hodinového stroje (ne orloje). Tato studie navazuje na komplexní [restaurování stroje Pražského orloje 2017–2018](/zajimavosti/prazsky-orloj-restaurovani-2018) a doplňuje pohled na **vizibilní rozhraní mezi mechanikou a veřejností**.
+Práce akademického sochaře **[Petra Skály](/hodinari/petr-skala)** z **13. března 2018** (*Hodinové ciferníky věže Staroměstské radnice*, rukopis) dokumentuje **boční hodinové ciferníky** na věži [Staroměstské radnice](https://cs.wikipedia.org/wiki/Starom%C4%9Bstsk%C3%A1_radnice) — ty se nacházejí **nad astronomickým ciferníkem Pražského orloje** a jsou součástí samostatného hodinového stroje (ne orloje). Tato studie navazuje na komplexní [restaurování stroje Pražského orloje 2017–2018](/zajimavosti/prazsky-orloj-restaurovani-2018) a doplňuje pohled na **viditelné rozhraní mezi mechanikou a veřejností**.
 
 ## Stručný vývoj ciferníků věžních hodin (Skálova systematika)
 
@@ -139,11 +139,11 @@ Na Fridrichově fotografii lze rozeznat **provedení minutového dělení střed
 
 ### Konec 19. století — nahrazeny moderními
 
-Konec 19. století původní Londenspergerovy ciferníky **zanikají** a jsou nahrazeny moderními. Skála 2018 neudává přesné datum této první výměny.
+Koncem 19. století původní Londenspergerovy ciferníky **zanikají** a jsou nahrazeny moderními. Skála 2018 neudává přesné datum této první výměny.
 
 ### 1948 — poválečné moderní ciferníky
 
-Po požáru 5. května 1945 (Pražský povstání) byly ciferníky obnoveny **v roce 1948** v rámci [poválečné rekonstrukce](/zajimavosti/prazsky-orloj-restaurovani-2018). Tyto ciferníky byly na věži **do 13. června 2017**, kdy byly demontovány při Skálově restaurátorském zásahu.
+Po požáru 8. května 1945 (Pražské povstání) byly ciferníky obnoveny **v roce 1948** v rámci [poválečné rekonstrukce](/zajimavosti/prazsky-orloj-restaurovani-2018). Tyto ciferníky byly na věži **do 13. června 2017**, kdy byly demontovány při Skálově restaurátorském zásahu.
 
 ### 2017–2018 — Skálova rekonstrukce do podoby 1787
 

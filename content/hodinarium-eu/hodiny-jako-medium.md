@@ -17,7 +17,7 @@ sourceCharset: "utf-8"
 scrapedAt: "2026-06-07T14:00:00.000Z"
 manualEdit: true
 year: 2025
-tldr: 'Esejistická studie o tom, co historické hodiny ukládají do své hmoty jako paměť — od přímých záznamů hodináře po nepřímé stopy živlu, kriminality či vandalismu. Případy Titanic, Halifax 1917, Seikosha v Hirošimě, krádež Thomas Hunter, brazilské vandaly s Martinotovými hodinami v paláci Alvorada.'
+tldr: 'Esejistická studie o tom, co historické hodiny ukládají do své hmoty jako paměť — od přímých záznamů hodináře po nepřímé stopy živlu, kriminality či vandalismu. Případy Titanic, Halifax 1917, Seikosha v Nagasaki, krádež Thomas Hunter, brazilské vandaly s Martinotovými hodinami v paláci Alvorada.'
 references:
   - title: "Historické hodiny jako médium paměti a zdroj komunikace (2/2)"
     autor: "Patrik Pařízek"

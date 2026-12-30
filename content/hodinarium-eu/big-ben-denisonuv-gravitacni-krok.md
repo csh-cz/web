@@ -15,7 +15,7 @@ tags:
 tldr: 'Westminster Great Clock (1859) byl v době vzniku nejpřesnějším strojem světa — chyba zřídka přesahovala sekundu za týden. Klíčem byl Denisonův dvojitý třícípý gravitační krok (1852); v Čechách jej aplikoval Romuald Božek u Holuba/Daňka v Karlíně.'
 manualEdit: true
 originalUrl: "https://hodinarium-eu.pages.dev/zajimavosti/big-ben-denisonuv-gravitacni-krok"
-lastModified: "2026-12-28"
+lastModified: "2026-12-30"
 sourceCharset: "utf-8"
 scrapedAt: "2026-05-17T05:30:00.000Z"
 references:
@@ -34,19 +34,23 @@ references:
     note: "LANGE, W. Konstruktionsgrundsätze für Denisons Schwerkraft-Hemmung. *Deutsche Uhrmacher-Zeitung*, 1923."
   - key: eichelberger-1907
     title: "Clocks, Ancient and Modern"
-    author: "Henry Martin Eichelberger"
+    author: "William Snyder Eichelberger"
     year: 1907
-    type: kniha
-    note: "EICHELBERGER, H. M. *Clocks, Ancient and Modern*. 1907."
+    type: clanek
+    note: "EICHELBERGER, W. S. *Clocks, Ancient and Modern*. 1907."
   - key: mckay-2010
     bibKey: ICQ73E3Q
     title: "Big Ben: the great clock and the bells at the Palace of Westminster"
     author: "Chris McKay"
     year: 2010
     type: kniha
+  - title: "Big Ben — Grace's Guide to British Industrial History"
+    url: "https://gracesguide.co.uk/Big_Ben"
+    type: odkaz
+    note: "Odlití prvního (1856) a druhého zvonu (1858)."
 ---
 
-V hodinářském slovníku je „Big Ben“ jedním z nejčastěji **nesprávně používaných** termínů. **Big Ben není věž, ani hodinový stroj** — je to **velký zvon** (∅ 2,7 m, hmotnost 13,76 t), na který se vykazuje hodinové bití. Vlastní hodinový stroj se v odborné literatuře nazývá **Westminster Great Clock** a věž od roku 2012 nese jméno **Elizabeth Tower** (předtím prostě *Clock Tower*).
+V hodinářském slovníku je „Big Ben“ jedním z nejčastěji **nesprávně používaných** termínů. **Big Ben není věž, ani hodinový stroj** — je to **velký zvon** (∅ 2,7 m, hmotnost 13,76 t), na který hodiny odbíjejí celé hodiny. Vlastní hodinový stroj se v odborné literatuře nazývá **Westminster Great Clock** a věž od roku 2012 nese jméno **Elizabeth Tower** (předtím prostě *Clock Tower*).
 
 Z hlediska dějin technické mechaniky je však Westminster Great Clock nejen architektonickou ikonou, ale především **revolučním přesným věžním strojem 19. století**. Když ho **31. května 1859** spustili k chodu, dosahoval přesnosti, která dosud byla **vyhrazena výhradně observatorním a astronomickým hodinám** — chyba zřídka přesahovala sekundu týdně, jak doložil sám Astronomer Royal **George Biddell Airy**, který z greenwichské observatoře přijímal dvakrát denně automaticky zasílaný kontrolní signál.
 
@@ -54,7 +58,7 @@ Jak se dařilo dosáhnout takové přesnosti **na věžních hodinách**, vystav
 
 ## Westminster Great Clock — soutěž, kontroverze, kompletace
 
-V roce **1844** se rozhodlo, že na novém Palace of Westminster (Charles Barry a Augustus Pugin po požáru 1834) budou postaveny **monumentální věžní hodiny**, jejichž specifikace stanovil Astronomer Royal **George Airy**: hodiny musí mít **chybu menší než jedna sekunda za první den od přesného seřízení**, automaticky odesílat signál do Greenwiche pro nezávislé monitorování, a být schopny zvládnout **velký vítr působící na 4,3 metru dlouhé minutové ručky**.
+V roce **1844** se rozhodlo, že na novém Palace of Westminster (Charles Barry a Augustus Pugin po požáru 1834) budou postaveny **monumentální věžní hodiny**, jejichž specifikace stanovil Astronomer Royal **George Airy**: **první úder každé celé hodiny musí být přesný na sekundu denně**, hodiny musí automaticky odesílat signál do Greenwiche pro nezávislé monitorování a být schopny zvládnout **velký vítr působící na 4,3 metru dlouhé minutové ručky**.
 
 Specifikace byla pro tehdejší standardy věžních hodin **provokativně náročná** — žádný stroj na světě v té době takové přesnosti při těchto podmínkách nedosahoval. Konzervativní výrobci ji označili za nesplnitelnou. Postupně se však do hry dostali tři lidé:
 
@@ -68,7 +72,7 @@ Termín „amatérský“ se u Denisona nepoužívá pejorativně. Jak píše Fr
 
 Po několika letech zdržení a sporů s konkurenčními výrobci (Vulliamy, Whitehurst) byla zakázka **definitivně přidělena Dentově dílně pod technickým dozorem Denisona**. Spolupráce se ukázala jako mimořádně produktivní — *Denisonova teoretická znalost komplementovala Dentovu praktickou zkušenost a iniciativu*. Edward Dent zemřel **1853**, zakázku pak dokončil jeho nevlastní syn **Frederick Dent**.
 
-Hodinový stroj byl finálně **dokončen 1854**, ale instalace musela počkat — věž (96 m vysoká) ještě nebyla hotová. Stroj se v dílně **čtyři roky chodil zkouškou**. Když byl konečně **31. května 1859 spuštěn**, dosahoval nominálních parametrů z Airyho zadání.
+Hodinový stroj byl finálně **dokončen 1854**, ale instalace musela počkat — věž (96 m vysoká) ještě nebyla hotová. Stroj mezitím v dílně **téměř pět let běžel ve zkušebním provozu**. Když byl konečně **31. května 1859 spuštěn**, dosahoval nominálních parametrů z Airyho zadání.
 
 **Celková cena: £2 376** (v dnešní hodnotě cca £174 000 / cca 5 milionů Kč). Cena však nezahrnuje vývoj — Denison svou práci poskytl **bezúplatně** a Dent ji nasadil za nominální honorář.
 
@@ -80,7 +84,7 @@ Když Denison v roce **1850** publikoval první vydání své *Rudimentary Treat
 - **třením** v převodovce, které kolísalo s teplotou a vlhkostí
 - **akumulovanými nečistotami** v ozubení (prach, hmyz, koroze)
 
-Každá taková změna ovlivňovala **amplitudu kyvadla**, a tím — kvůli **kruhové aberaci** (větší amplituda = mírně delší perioda) — i přesnost.
+Každá taková změna ovlivňovala **amplitudu kyvadla**, a tím — kvůli **[cirkulární chybě](/slovnik/cirkularni-chyba)** (větší amplituda = mírně delší perioda) — i přesnost.
 
 ### 1846 → 1851: cesta k „three-legged dead beat“
 
@@ -121,27 +125,27 @@ Frank (2013) v *Evolution of Tower Clock Movements* k tomu poznamenává:
 
 > „GRAVITY (Dennison double three-legged type). Tento typ kroku je v třídě, kterou někdy nazýváme **'remontoárové kroky'**. Měli bychom upozornit, že tato definice je odlišná od typu *remontoáru*, který budeme zkoumat v další sekci. Jiné remontoáry fungují jako **zařízení konstantní síly** nezávislá na typu kroku, který pohánějí."
 
-Tj. gravitační krok je **kombinovaný oscilátor + remontoár** v jedné jednotce — to mu dává jeho jedinečnost.
+Gravitační krok tedy spojuje **krok a remontoár** v jednom mechanismu — v tom je jeho jedinečnost.
 
 ## Recepce a rozšíření
 
-Po úspěchu Westminster Great Clock se Denisonův gravitační krok stal **standardem pro nejpřesnější věžní hodiny druhé poloviny 19. století**. Sám Denison v předmluvě k 8. vydání ([Grimthorpe 1874](#ref-grimthorpe-1874); 1903 = 8. ed., již jako Lord Grimthorpe) píše:
+Po úspěchu Westminster Great Clock se Denisonův gravitační krok stal **standardem pro nejpřesnější věžní hodiny druhé poloviny 19. století**. Sám Denison v předmluvě k 8. vydání své učebnice (1903, již jako lord Grimthorpe) píše:
 
 > „Tato kniha mě dovedla k navržení, buď přímo nebo nepřímo, nejen Westminster a [St. Pauls] hodin…“
 
 Krok byl podrobně popsán i v německé literatuře — viz [Lange 1923](#ref-lange-1923) s detailní geometrickou analýzou pro praktické konstrukce.
 
-V Anglii a USA se s gravitačním krokem stavěly stovky věžních hodin. [Eichelberger 1907](#ref-eichelberger-1907) uvádí, že firmy jako Howard, Seth Thomas, E. Howard & Co a další američtí výrobci adoptovali Denisonův princip pro své prémiové modely.
+V Anglii a USA se s gravitačním krokem stavěly stovky věžních hodin. [Eichelberger 1907](#ref-eichelberger-1907) uvádí, že firmy jako E. Howard & Co., Seth Thomas a další američtí výrobci převzaly Denisonův princip pro své prémiové modely.
 
 ## Recepce v Čechách — Romuald Božek 1864
 
-V českých zemích našel Denisonův princip pozoruhodně rychlou recepci. Pouhé **dva roky** po publikaci Lange-Grimthorpe v anglickém tisku (1862) ho aplikoval **[Romuald Božek](/hodinari/romuald-bozek)** (1814–1899), syn slavného mechanika Josefa Božka.
+V českých zemích našel Denisonův princip pozoruhodně rychlou recepci. Podle Heislera (2007) jen asi **dva roky** po uveřejnění v Anglii ho použil **[Romuald Božek](/hodinari/romuald-bozek)** (1814–1899), syn slavného mechanika Josefa Božka.
 
 Romuald Božek navrhl a sám sestrojil věžní hodiny s **modifikovaným Denisonovým gravitačním krokem** pro [karlínský kostel sv. Cyrila a Metoděje](/soupis-veznich-hodin/1866-praha-karlin-cyril-metodej-holub), které **realizovala dílna [Jana Holuba](/hodinari/jan-holub)** ve strojírně **[Čeňka Daňka](/hodinari/cenek-danek)** v Karlíně. Realizace byla financována přímo Čeňkem Daňkem (zámožný strojírenský průmyslník byl mecenášem výstavby karlínského chrámu).
 
-Tato dílenská kombinace **Božek → Holub → Daněk** se ukázala jako velmi produktivní — během 60. let 19. století Karlínská strojírna postavila několik dalších věžních hodin s gravitačním krokem (mj. opravy a doplňky [Staroměstského orloje](/zajimavosti/prazsky-orloj-restaurovani-2018) 1864–66 — kde Holub opravoval hodinový stroj).
+Trojice **Božek, Holub a Daněk** se podílela i na opravě [Staroměstského orloje](/zajimavosti/prazsky-orloj-restaurovani-2018) v letech 1864–66. Holub opravil hodinový stroj a orloj dostal externí chronometr s Denisonovým gravitačním krokem podle Božkova návrhu. Daněk a Holub plánovali sériovou výrobu věžních hodin, jediným jejím výsledkem však zůstal stroj pro karlínský kostel.
 
-Detail Božkovy modifikace Denisonova kroku popisuje **Heisler (2007)** v *Rekonstrukce Pražského orloje v 19. století* — Božek pravděpodobně **prostřední pár ramen** ze čtyř (jak u Denisona) **redukoval na jediný pár**, čímž si zachoval funkci, ale zjednodušil výrobu (jen tři, ne šest ramen). Tato úprava je doložena v Božkově korespondenci s pražskými mechaniky doby a v jeho dochovaných stavebních denících (Inventář NTM, fond Josef a Romuald Božek).
+Detail Božkovy modifikace Denisonova kroku popisuje **Heisler (2007)** v *Rekonstrukce Pražského orloje v 19. století* — Božek pravděpodobně **zmenšil počet ramen**, čímž zachoval funkci, ale zjednodušil výrobu. Božkova pozůstalost je uložena v Národním technickém muzeu (fond Josef a Romuald Božek).
 
 ## Terminologie „Big Ben“ — co znamená co
 
@@ -154,7 +158,7 @@ Pro úplnost shrnutí terminologie, kolem které panuje na webových zdrojích z
 | **Elizabeth Tower** | věž samotná (od 2012, dříve „Clock Tower“) |
 | **Palace of Westminster** | celý parlamentní komplex |
 
-Podle **Hunter** (1987, *Big Ben*, s. 14) je *Big Ben* jméno přidělené **hodinovému zvonu** krátce po jeho instalaci 1856; bylo asi pojmenováno po Siru *Benjamin Hallovi*, prvním komisaři veřejných prací. **Zvon** byl odlit Warnery & Sons ze sheffieldského železa.
+Podle **Hunter** (1987, *Big Ben*, s. 14) je *Big Ben* jméno přidělené **hodinovému zvonu** už roku 1856; zvon byl asi pojmenován po siru *Benjaminu Hallovi*, který tehdy zastával úřad *First Commissioner of Works* (správa veřejných staveb). **První zvon** odlila v srpnu 1856 firma John Warner & Sons u Stocktonu-on-Tees, při zkouškách však praskl. **Dnešní zvon** odlila roku 1858 londýnská slévárna Whitechapel Bell Foundry.
 
 Mimo Westminster Great Clock se v anglickém i severoamerickém tisku **„Big Ben“ rozšířilo jako metonymii** pro celý komplex (hodiny + věž + zvon). V odborné hodinářské literatuře je však termín **vyhrazen výhradně zvonu**.
 
@@ -166,7 +170,7 @@ Mimo Westminster Great Clock se v anglickém i severoamerickém tisku **„Big B
 - **Frank, M. R.** *A Brief History of the Great Clock at Westminster Palace: Its Concept, Construction, the Great Accident and Recent Refurbishment*. **2008**.
 - **Frank, M. R.** *The Evolution of Tower Clock Movements and Their Design over the Past 1000 Years*. NAWCC bulletin / online, **2013**.
 - **Benson, J. W.** *A Few Notes on Church & Turret Clocks*. London, **1863**. — soudobý anglický pohled na praktické nasazení gravitačního kroku.
-- **Lange, W.** *Konstruktionsgrundsätze für Denisons Schwerkraft-Hemmung*. *Deutsche Uhrmacher-Zeitung*, **1923**. — německá konstrukční přehled.
+- **Lange, W.** *Konstruktionsgrundsätze für Denisons Schwerkraft-Hemmung*. *Deutsche Uhrmacher-Zeitung*, **1923**. — německý konstrukční přehled.
 - **McKay, C.** *Big Ben: The Great Clock and the Bells at the Palace of Westminster*. Oxford, OUP **2010**. Standardní moderní monografie.
 - **Heisler, M.** *Rekonstrukce Pražského orloje v 19. století*. In: *Rozpravy Národního technického muzea v Praze* 203 (Dějiny vědy a techniky 15), Praha **2007**.
 
