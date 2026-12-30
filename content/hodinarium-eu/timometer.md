@@ -22,7 +22,7 @@ references:
 ---
 ![Pohled na číselník](/img/Timometer/f/foto_0008.jpg)
 
-Timometer se objevil na Aukru, zakoupila ho soukromá osoba a byl umístěn v Hodináriu. Patří tu k nejstarším přístrojům, které tisknou čas.
+Timometer se v roce 2015 objevil na Aukru, zakoupila ho soukromá osoba a byl umístěn v Hodináriu. Patří tu k nejstarším přístrojům, které tisknou čas.
 
 ## Výrobce
 
