@@ -19,7 +19,7 @@ tags:
 tldr: 'Úvod k podružným hodinám a systémům jednotného času — od pražské firmy Jednotný čas po konkrétní exponáty děčínské expozice.'
 ---
 
-[Podružné hodiny](/slovnik/podruzne-hodiny) nemají vlastní časovou základnu — jdou podle [impulzů](/slovnik/impulsy) z matečních (centrálních) hodin. Stolní podružné hodiny jsou samy o sobě výjimečné, protože tento typ se obvykle vyráběl jako nástěnný.
+[Podružné hodiny](/slovnik/podruzne-hodiny) nemají vlastní časovou základnu — jdou podle [impulzů](/slovnik/impulsy) z matičních (centrálních) hodin. Stolní podružné hodiny jsou samy o sobě výjimečné, protože tento typ se obvykle vyráběl jako nástěnný.
 
 ## Firma Jednotný čas
 

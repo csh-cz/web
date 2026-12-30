@@ -21,7 +21,7 @@ tldr: 'Samočinné dorovnávání odchylek podružných hodin systému IBM Inter
 photoAuthor: M. Baudisch, P. Král
 ---
 
-Hodinárium v Děčíně se v roce 2017 rozrostlo o [podružné hodiny INTERNACIONAL](/sbirka/karta/inv-P514-podruzne-hodiny-ibm) určené pro třídrátový rozvod nepolarizovaných řídicích [impulzů](/slovnik/impulsy). Tento rozvod je určen pro hodiny IBM se samočinnou regulací jednotlivých podružných hodin — systém umožňuje podružným hodinám s malou odchylkou upravit nastavení na stav matečních hodin. V současné době je v provozu sestava hlavních hodin IBM, několika podružných hodin včetně píchaček.
+Hodinárium v Děčíně se v roce 2017 rozrostlo o [podružné hodiny INTERNACIONAL](/sbirka/karta/inv-P514-podruzne-hodiny-ibm) určené pro třídrátový rozvod nepolarizovaných řídicích [impulzů](/slovnik/impulsy). Tento rozvod je určen pro hodiny IBM se samočinnou regulací jednotlivých podružných hodin — systém umožňuje podružným hodinám s malou odchylkou upravit nastavení na stav matičních hodin. V současné době je v provozu sestava hlavních hodin IBM, několika podružných hodin včetně píchaček.
 
 ![Stroj podružných hodin Internacional](/img/decin/IBM/stroj.jpg)
 

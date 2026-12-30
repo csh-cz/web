@@ -31,9 +31,9 @@ thumbnail: '/img/elektrika/brillie/brillie_hodinarium_bez_ciferniku.jpg'
 
 ![dobová inzerce Brillié — vzájemná synchronizace regulátorů po telefonních linkách bez rušení hovorů](/img/elektrika/brillie/Brillie6.jpg)
 
-![dvě mateční kyvadlové hodiny Brillié s elektromagnetickým pohonem (dobové)](/img/elektrika/brillie/Brillie_x2_m.jpg)
+![dvě matiční kyvadlové hodiny Brillié s elektromagnetickým pohonem (dobové)](/img/elektrika/brillie/Brillie_x2_m.jpg)
 
-![mateční hodiny Brillié (systém bratří Brillié, 1908) v expozici Hodinária — stroj umístěný v neautentické prosklené skříni bez číselníku, mosazná koule na invarové tyči kyvadla, dvě malá otočná jádra podél cívky pro jemné doladění chodu](/img/elektrika/brillie/brillie_hodinarium_bez_ciferniku.jpg)
+![matiční hodiny Brillié (systém bratří Brillié, 1908) v expozici Hodinária — stroj umístěný v neautentické prosklené skříni bez číselníku, mosazná koule na invarové tyči kyvadla, dvě malá otočná jádra podél cívky pro jemné doladění chodu](/img/elektrika/brillie/brillie_hodinarium_bez_ciferniku.jpg)
 
 Hodiny dostávají impulz do [kyvadla](/slovnik/kyvadlo), na kterém je zavěšen zvláštní tvarovaný magnet. Ke [kyvadlu](/slovnik/kyvadlo) je připevněna západka, která při každém kyvu pootočí pohonem rotorku. Ta zároveň sepne kontakt pro impulz do cívky a posune posunovacím strojkem.
 

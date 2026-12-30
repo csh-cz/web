@@ -2,7 +2,7 @@
 title: Pulsynetic - neobvyklá řešení
 slug: pulsynetic
 category: konstrukce
-tldr: 'Konstrukce Gent & Co — mateční stroj C7 s gravitačním impulzem a sériově řazenými podružnými hodinami, See-Saw řízení telegrafem od observatoře, věžní Waiting Train s Hippovým spínáním.'
+tldr: 'Konstrukce Gent & Co — matiční stroj C7 s gravitačním impulzem a sériově řazenými podružnými hodinami, See-Saw řízení telegrafem od observatoře, věžní Waiting Train s Hippovým spínáním.'
 author: Petr Král
 tags:
   - pulsynetic
@@ -27,11 +27,11 @@ John Thomas Gent začal podnikat v roce 1872. Říká se, že firma GTGent & Co.
 
 ## Princip hodin C7
 
-Mateční hodiny na fotografii nahoře jsou vlastně velmi prosté. Obsahují jen [kyvadlo](/slovnik/kyvadlo), elektromagnet, několik pák, spínací kontakt a jedno jediné rohatkové kolo. Mateční hodiny C7 přímo neukazují čas. Ve stejné skříni však obvykle byly i hodiny podružné. Hodiny na prvním obrázku jsou z padesátých let minulého století a příliš se neliší od hodin vyráběných kolem roku 1900.
+Matiční hodiny na fotografii nahoře jsou vlastně velmi prosté. Obsahují jen [kyvadlo](/slovnik/kyvadlo), elektromagnet, několik pák, spínací kontakt a jedno jediné rohatkové kolo. Matiční hodiny C7 přímo neukazují čas. Ve stejné skříni však obvykle byly i hodiny podružné. Hodiny na prvním obrázku jsou z padesátých let minulého století a příliš se neliší od hodin vyráběných kolem roku 1900.
 
-Způsob připojení podružných hodin je v našich končinách velmi neobvyklý. Podružné hodin jsou zapojeny sériově, jak je vidět na dobovém schématu zapojení. Celý obvod včetně matečních hodin pracuje s proudem 0.22 A (s tolerancí 0.17 až 0.27 A). Napájecí napětí se proto volí podle počtu připojených hodin. Pro jemné nastavení proudu se používá reostat (viditelný na prvním snímku vlevo dole). Tento způsob zapojení se používal asi do roku 1960. Později se [podružné hodiny](/slovnik/podruzne-hodiny) připojovaly paralelně. Cívka podružných hodin měla pro sériové připojení od 8,5 do 50 ohmů, pro paralelní připojení pak 3000 ohmů a obvykle byla na 24 V.
+Způsob připojení podružných hodin je v našich končinách velmi neobvyklý. Podružné hodin jsou zapojeny sériově, jak je vidět na dobovém schématu zapojení. Celý obvod včetně matičních hodin pracuje s proudem 0.22 A (s tolerancí 0.17 až 0.27 A). Napájecí napětí se proto volí podle počtu připojených hodin. Pro jemné nastavení proudu se používá reostat (viditelný na prvním snímku vlevo dole). Tento způsob zapojení se používal asi do roku 1960. Později se [podružné hodiny](/slovnik/podruzne-hodiny) připojovaly paralelně. Cívka podružných hodin měla pro sériové připojení od 8,5 do 50 ohmů, pro paralelní připojení pak 3000 ohmů a obvykle byla na 24 V.
 
-Princip funkce těchto matečních hodin s gravitačním impulzem do kyvadla je jednoduchý. Sekundové kyvadlo volně kývá a v intervalu 2 sekundy postrkuje počítací rohatku s patnácti zuby. (2 x 15 je 30 sekund, hodiny tedy produkují půlminutové [impulzy](/slovnik/impulsy).) Postrkovaní kolík je na obrázku označen modrým kroužkem. Žlutá páka volně prochází otvorem spouště. Tento stav je na prvním obrázku v červeném kroužku.
+Princip funkce těchto matičních hodin s gravitačním impulzem do kyvadla je jednoduchý. Sekundové kyvadlo volně kývá a v intervalu 2 sekundy postrkuje počítací rohatku s patnácti zuby. (2 x 15 je 30 sekund, hodiny tedy produkují půlminutové [impulzy](/slovnik/impulsy).) Postrkovaní kolík je na obrázku označen modrým kroužkem. Žlutá páka volně prochází otvorem spouště. Tento stav je na prvním obrázku v červeném kroužku.
 
 V počítacím kole je patnáctý zub hlubší, páka zapadne hlouběji a její pravá část se více zvedne. Tento okamžik je na druhém obrázku. Hlubší zub je v modrém kroužku. Páka při kyvu již neprojde otvorem ve spoušti (viz červený kroužek) a odjistí páku s válečkem označeným jako Roller. Váleček dopadne na paletu kyvadla a udělí [kyvadlu](/slovnik/kyvadlo) konstantní impulz. Jedná se tedy o krok gravitační, s podobným principem jako Denisonův gravitační krok. Energie předaná kyvadlu odpovídá poklesu polohové energie popudné páky. Ta je vždy stejná, proto je i udělený impulz konstantní. Impulz je udělen jednou za 15 kmitů. Ještě je třeba dodat, že váleček nejprve dopadne na "vodorovnou" část palety. Impulz je udělen až v okamžiku, kdy se kyvadlo vrací a váleček se dostane na šikmou plochu palety.
 
@@ -51,19 +51,19 @@ Společnost vyráběla mnoho typů podružných hodin nejen na půlminutové imp
 
 ### Zvonek ohlašující slabou baterii
 
-je z roku cca 1930. Délka impulzu vznikající v matečních hodinách Gents je dána dobou potřebnou pro vrácení popudné páky do základní polohy. Při čerstvé baterii je impulz krátký a palička zvonku nestihne dopadnout na zvonek. Pro zvětšení momentu setrvačnosti paličky a tím pro zpomalení pohybu má palička horní "protizávaží". Když baterie zeslábne, vracení popudné páky v matečních hodinách je pomalejší a doba impulzu se tím prodlouží. Kladívko v půlminutových intervalech dopadá až na zvonek. Zvonek začne cinkat nejprve slabě, potom silněji.
+je z roku cca 1930. Délka impulzu vznikající v matičních hodinách Gents je dána dobou potřebnou pro vrácení popudné páky do základní polohy. Při čerstvé baterii je impulz krátký a palička zvonku nestihne dopadnout na zvonek. Pro zvětšení momentu setrvačnosti paličky a tím pro zpomalení pohybu má palička horní "protizávaží". Když baterie zeslábne, vracení popudné páky v matičních hodinách je pomalejší a doba impulzu se tím prodlouží. Kladívko v půlminutových intervalech dopadá až na zvonek. Zvonek začne cinkat nejprve slabě, potom silněji.
 
 [![detail závažíčka spouštěného na misku kyvadla](/img/elektrika/pulsynetic/zavazicko.jpg)](/img/elektrika/pulsynetic/obs-seesaw2.jpg)
 
-### Mateční hodiny řízené telegrafem
+### Matiční hodiny řízené telegrafem
 
-Hodiny „Observatory Controlled Transmitter“ postavil Gent v roce 1933. V matečních hodinách se porovnává časový signál přicházející telegraficky s chodem vlastních hodin. Kyvadlo je nastaveno tak, aby hodiny šly trochu pomaleji. Na magneticky polarizovaném vahadle vyhodnocovacího systému je zavěšeno závažíčko, které je v jedné poloze spuštěno na misku kyvadla, v druhé poloze visí volně. Při vyhodnocení zpožďování, sepne cívka "zrychlit", vahadlo se překlopí a na misku připevněnou na kyvadle se spustí závažíčko. Těžiště kyvadla se mírně posune vzhůru a hodiny zrychlují do té doby, než bude závažíčko zase zvednuto. Detail a celková sestava (po kliknutí) závažíčka spuštěného na misku je na fotografii. [Schema uspořádání](/img/elektrika/pulsynetic/obs-diagram.jpg) See-Saw Control podle katalogu Gent.
+Hodiny „Observatory Controlled Transmitter“ postavil Gent v roce 1933. V matičních hodinách se porovnává časový signál přicházející telegraficky s chodem vlastních hodin. Kyvadlo je nastaveno tak, aby hodiny šly trochu pomaleji. Na magneticky polarizovaném vahadle vyhodnocovacího systému je zavěšeno závažíčko, které je v jedné poloze spuštěno na misku kyvadla, v druhé poloze visí volně. Při vyhodnocení zpožďování, sepne cívka "zrychlit", vahadlo se překlopí a na misku připevněnou na kyvadle se spustí závažíčko. Těžiště kyvadla se mírně posune vzhůru a hodiny zrychlují do té doby, než bude závažíčko zase zvednuto. Detail a celková sestava (po kliknutí) závažíčka spuštěného na misku je na fotografii. [Schema uspořádání](/img/elektrika/pulsynetic/obs-diagram.jpg) See-Saw Control podle katalogu Gent.
 
 ## Speciální konstrukce [věžního stroje WT](http://pulsynetic.eu/turret/waiting-train/)
 
 ![Pulsynetic](/img/pulsynetic/wt3-221x400.jpg)
 
-Mnohé věžní stroje byly dodatečně upravovány pro řízení elektrickými impulzy. Stroj "Gents Pulsynetic Waiting Train movement", který je často označován jako WT, byl tak přímo navržen. Konstrukce je opět velmi jednoduchá. Systém je poháněn [kyvadlem](/slovnik/kyvadlo) a ovládán půlminutovými polarizovanými impulzy. Kyvadlo zde tedy není časový normál, ale zdroj energie pohybu. Časový normál dodávají mateční hodiny. ![spínaví kontakt silového elektromagnetu](/img/pulsynetic/wt-centre-199x180.jpg)
+Mnohé věžní stroje byly dodatečně upravovány pro řízení elektrickými impulzy. Stroj "Gents Pulsynetic Waiting Train movement", který je často označován jako WT, byl tak přímo navržen. Konstrukce je opět velmi jednoduchá. Systém je poháněn [kyvadlem](/slovnik/kyvadlo) a ovládán půlminutovými polarizovanými impulzy. Kyvadlo zde tedy není časový normál, ale zdroj energie pohybu. Časový normál dodávají matiční hodiny. ![spínaví kontakt silového elektromagnetu](/img/pulsynetic/wt-centre-199x180.jpg)
 
 ![waiting train](/img/pulsynetic/wt-lifting1-200x252.jpg)
 

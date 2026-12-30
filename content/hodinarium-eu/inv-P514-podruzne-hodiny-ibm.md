@@ -10,7 +10,7 @@ sourceCharset: "utf-8"
 scrapedAt: "2026-05-21T00:00:00.000Z"
 manualEdit: true
 author: "Český spolek horologický"
-tldr: 'Stroj INTERNACIONAL pro třídrátový rozvod — samočinně reguluje odchylky vůči matečním hodinám. Do Hodinária získán 2017.'
+tldr: 'Stroj INTERNACIONAL pro třídrátový rozvod — samočinně reguluje odchylky vůči matičním hodinám. Do Hodinária získán 2017.'
 relatedKarty:
   - inv-P515-podruzne-hodiny-ibm-strojek
 tags:
@@ -29,6 +29,6 @@ karta:
 
 ![Podružné hodiny INTERNACIONAL pro třídrátový rozvod IBM](/img/decin/IBM/stroj.jpg)
 
-Podružné hodiny INTERNACIONAL určené pro **třídrátový rozvod** nepolarizovaných řídicích [impulzů](/slovnik/impulsy), získané do Hodinária v roce 2017. Hodiny IBM se umí samočinně dorovnat na čas matečních hodin — odstraní tak menší odchylky bez ručního zásahu.
+Podružné hodiny INTERNACIONAL určené pro **třídrátový rozvod** nepolarizovaných řídicích [impulzů](/slovnik/impulsy), získané do Hodinária v roce 2017. Hodiny IBM se umí samočinně dorovnat na čas matičních hodin — odstraní tak menší odchylky bez ručního zásahu.
 
 Princip třídrátového rozvodu, popis [strojku](/sbirka/karta/inv-P515-podruzne-hodiny-ibm-strojek) i hlavních hodin IBM najdete v článku [Třídrátový rozvod IBM](/konstrukce/tridratovy-rozvod-ibm).

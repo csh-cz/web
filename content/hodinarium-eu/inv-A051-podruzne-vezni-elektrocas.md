@@ -26,7 +26,7 @@ thumbnail: '/img/decin/dalsi_stroje/elektricky_spousteny/f/foto_0001.jpg'
 
 ![Vypouštěný věžní stroj neznámé provenience — celkový pohled](/img/decin/dalsi_stroje/elektricky_spousteny/f/foto_0001.jpg)
 
-Menší podružný věžní stroj **neznámého výrobce**, vypouštěný minutovými [impulzy](/slovnik/impulsy). Nemá vlastní krokové ústrojí — sám o sobě nejde; potřebuje řídící (mateční) hodiny, které jednou za minutu uvolní zarážkový mechanismus. Polarizovaný impulz přijme krokový motorek, ten uvolní zarážku a [soukolí](/slovnik/soukoli) se posune o jednu minutu.
+Menší podružný věžní stroj **neznámého výrobce**, vypouštěný minutovými [impulzy](/slovnik/impulsy). Nemá vlastní krokové ústrojí — sám o sobě nejde; potřebuje řídící (matiční) hodiny, které jednou za minutu uvolní zarážkový mechanismus. Polarizovaný impulz přijme krokový motorek, ten uvolní zarážku a [soukolí](/slovnik/soukoli) se posune o jednu minutu.
 
 Pracuje na stejném principu jako hlavní vypouštěný stroj v expozici; jeho podrobný výklad je v článku [Chodový podružný věžní stroj Elektročas vypouštěný impulzy](/konstrukce/decin-vypousteny).
 

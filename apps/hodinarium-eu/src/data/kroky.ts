@@ -224,7 +224,7 @@ export const kroky: Krok[] = [
     vynalezce: 'Matthäus Hipp',
     rok: '1843',
     shrnuti:
-      'Elektromechanický oscilátor využívaný v master-clock systémech. Kyvadlo má vlastní pohon přes elektromagnet, který se sepne pouze když amplituda kyvu klesne pod práh — odtud anglické "toggle". Princip se uplatnil u přesných matečních hodin.',
+      'Elektromechanický oscilátor využívaný v master-clock systémech. Kyvadlo má vlastní pohon přes elektromagnet, který se sepne pouze když amplituda kyvu klesne pod práh — odtud anglické "toggle". Princip se uplatnil u přesných matičních hodin.',
     charakteristika:
       'Energie do oscilátoru jen když je třeba, mezi tím kyvadlo kmitá volně. Doménou systémů Pulsynetic, Bürk a dalších elektrických hodinových sítí.',
     relatedSlugs: ['elektricke2', 'pulsynetic'],

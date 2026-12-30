@@ -30,7 +30,7 @@ export const kategorie: Record<string, KategorieMeta> = {
     podnadpis: 'Exponáty Hodinária — vystavené i depozit',
     intro:
       'Konkrétní hodiny ve sbírce spolku — vystavené v Hodináriu na zámku Děčín nebo v depozitáři. ' +
-      'Věžní stroje, mateční hodiny, restaurované, švarcvaldky, sběratelské kuriozity. Každý článek = jeden exponát.',
+      'Věžní stroje, matiční hodiny, restaurované, švarcvaldky, sběratelské kuriozity. Každý článek = jeden exponát.',
     featuredSlugs: ['bychory_prokes1', 'brillie', 'svarcvaldky'],
     doplnky: [
       { jmeno: 'Mapa expozice', href: '/mapa', ikona: 'mapa' },

@@ -12,13 +12,13 @@ originalUrl: "https://hodinarium.eu/ctwagner.htm"
 lastModified: "2026-12-27"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:45.712Z"
-tldr: 'Mateční hodiny C.T. Wagner s elektromagnetickým natahováním závaží jednou za minutu a samostatným signálovým strojem vysílajícím polarizované impulzy do sítě podružných hodin.'
+tldr: 'Matiční hodiny C.T. Wagner s elektromagnetickým natahováním závaží jednou za minutu a samostatným signálovým strojem vysílajícím polarizované impulzy do sítě podružných hodin.'
 ---
 *Vážení sběratelé, znáte ten pocit, že o nějakých hodinách jen čtete, studujete jejich internetovou podobu, v tomto případě dokonce výbornou **animaci**, a pak najednou přijde krabice a jsou tam. Skoro celé. C.T. Wagner jako živý. Mě tato událost potkala. Je to trochu výjimka z tradice našeho virtuálního muzea. Tyto jsou reálné.*
 
 Pokusím se je pro vás popsat, snad to půjde lépe, protože nebudu odkázaný pouze na pokus o překlad cizojazyčných textů. Nicméně obrázek a částečně i popis pochází z nyní již zrušené anglické stránky.
 
-V principu jde o **mechanické mateční hodiny s elektromagnetickým natahováním** závažového pohonu a s Huygensovým uzavřeným řetězem. Hodiny mají dvě oddělené části.; Jicí stroj a signálový stroj k vysílání polarizovaných [impulzů](/slovnik/impulsy) do podružných hodin. Oba stroje jsou společně natahovány.
+V principu jde o **mechanické matiční hodiny s elektromagnetickým natahováním** závažového pohonu a s Huygensovým uzavřeným řetězem. Hodiny mají dvě oddělené části.; Jicí stroj a signálový stroj k vysílání polarizovaných [impulzů](/slovnik/impulsy) do podružných hodin. Oba stroje jsou společně natahovány.
 
 **Jicí stroj** sestává z hnacího řetězového kola **E** se závažím **W2**, minutového kola **D**, mezilehlého kola **C** a krokového kola **B** s kotvou **A**.
 

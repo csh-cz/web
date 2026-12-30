@@ -37,6 +37,6 @@ editorNotes:
 
 ![dobová inzerce Brillié — vzájemná synchronizace regulátorů po telefonních linkách bez rušení hovorů](/img/elektrika/brillie/Brillie6.jpg)
 
-![dvě mateční kyvadlové hodiny Brillié s elektromagnetickým pohonem (dobové)](/img/elektrika/brillie/Brillie_x2_m.jpg)
+![dvě matiční kyvadlové hodiny Brillié s elektromagnetickým pohonem (dobové)](/img/elektrika/brillie/Brillie_x2_m.jpg)
 
-![mateční hodiny Brillié (systém bratří Brillié, 1908) v expozici Hodinária — stroj umístěný v neautentické prosklené skříni bez číselníku](/img/elektrika/brillie/brillie_hodinarium_bez_ciferniku.jpg)
+![matiční hodiny Brillié (systém bratří Brillié, 1908) v expozici Hodinária — stroj umístěný v neautentické prosklené skříni bez číselníku](/img/elektrika/brillie/brillie_hodinarium_bez_ciferniku.jpg)

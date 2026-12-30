@@ -26,7 +26,7 @@ v Děčíně. Stroj v expozici pochází z roku **1959**.
 
 Stroj **nemá krokové ústrojí** — sám o sobě nejde. Potřebuje jiné řídící hodiny,
 které jednou za minutu dají pokyn k uvolnění zarážkového mechanismu. Jako
-řídící hodiny mohly být použity [kyvadlové](/slovnik/kyvadlo) mateční hodiny z produkce Elektročas.
+řídící hodiny mohly být použity [kyvadlové](/slovnik/kyvadlo) matiční hodiny z produkce Elektročas.
 Toto řešení je v našich končinách velmi vzácné — více se vyskytovalo například
 v Německu. Dnes jsou k naší lítosti klasické věžní hodinové stroje nahrazovány
 elektrickými pohony přímo u číselníků a řídící hodiny jsou čistě elektronické.

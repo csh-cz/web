@@ -29,7 +29,7 @@ Pokusíme se to trochu roztřídit jak lze hodiny synchronizovat:
 
 ## **Elektrické systémy - elektrická revoluce v hodinářství**
 
-V roce 1839 si profesor na mnichovské univerzitě, Carl August Steinheil dal patentovat mechanizmus vysílání "času" z centrálních (matečních) hodin do hodin podružných. O rok později podobný patent získal také pan Alexander Bain. Systém byl postupně vylepšován a stal se na dlouhou dobu ideálním systémem synchronizace času v úřadech, továrnách, na nádražích a v dalších velkých budovách v celém světě. Položil tak základ k elektrické revoluci v hodinách.
+V roce 1839 si profesor na mnichovské univerzitě, Carl August Steinheil dal patentovat mechanizmus vysílání "času" z centrálních (matičních) hodin do hodin podružných. O rok později podobný patent získal také pan Alexander Bain. Systém byl postupně vylepšován a stal se na dlouhou dobu ideálním systémem synchronizace času v úřadech, továrnách, na nádražích a v dalších velkých budovách v celém světě. Položil tak základ k elektrické revoluci v hodinách.
 
 (Možná i při rekonstrukci Pražského orloje v roce 1866 mohlo být jeho spouštění již řešeno elektricky místo tahem drátu od Božkova [chronometru](/slovnik/chronometr). Elektrické spouštění by zjednodušilo nároky na použitý chronometr, protože by mohl být umístěn v prostoru s více stabilními teplotními podmínkami.)
 
@@ -43,4 +43,4 @@ Ve světě se používaly i jiné systémy. Francouzský systém [Brillie](/sbir
 
 Na webu [**www.mobatime.cz** firmy **Elekon**](http://www.mobatime.cz/) najdeme základní popis většiny elektronických systémů včetně DCF, satelitního systému, WDT, ... Najdeme zde i popis způsobů řízení podružných hodin od polarizovaných impulzů po kódové systémy.
 
-Na našem webu najdete další informace o jednotném čase také na stránce o **[DCF77](/projekty/dcf77)**, na stránce **[Pragotroňky](/virtualni-muzeum/pragotron1)**, mateční hodiny **[C.T.Wagner](/projekty/ctwagner)** a na stránce o synchronizaci času **u sítí LAN**.
+Na našem webu najdete další informace o jednotném čase také na stránce o **[DCF77](/projekty/dcf77)**, na stránce **[Pragotroňky](/virtualni-muzeum/pragotron1)**, matiční hodiny **[C.T.Wagner](/projekty/ctwagner)** a na stránce o synchronizaci času **u sítí LAN**.
