@@ -41,7 +41,7 @@ tldr: 'Bibliografický rozcestník k tématu měření času, hodin a hodinářs
     Michal, Stanislav - **Hodiny (od gnómonu k atomovým hodinám)** - SNTL, Praha 1987, 2. přepracované a doplněné vydání
 - Nábělek, František - **Nebeské hodiny** - nákladem vlastním, Kroměříž, nedatováno (odhad cca 1930)
 - Poche, Emanuel, Urešová, Libuše - **Hodiny a hodinky** (ze sbírky UMP v Praze)- Panorama, Praha 1987
-- Brat Wawrzyniec Powapiňski, [Zegarmistrzostwo - czešč 5 - Zegary wiežove](https://srebrnykruk.pl/do-pobrania/05-Zegarmistrzostwo-Wawrzyniec-Podwapin%CC%81ski.pdf)
+- Brat Wawrzyniec Podwapiński, [Zegarmistrzostwo, część 5: Zegary wieżowe](https://srebrnykruk.pl/do-pobrania/05-Zegarmistrzostwo-Wawrzyniec-Podwapin%CC%81ski.pdf)
 - Polák, Bedřich - **Přenosné [sluneční hodiny](/slovnik/slunecni-hodiny)**\- Academia, Praha 1990
 - Rosický, Václav PH. DR. - profesor v.v. - **STAROMĚSTSKÝ ORLOJ V PRAZE** - OTTO, Praha 1923
 - Schneider, Rudolf - **Přesný čas, Hodiny a hodinky** - Orbis, Praha 1949

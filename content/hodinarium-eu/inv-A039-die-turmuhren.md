@@ -17,7 +17,7 @@ karta:
   majitel: "ČSH"
   vztahKeSbirce: "koupě"
   extra:
-    - { label: "Poznámka", value: "Gurt Dietzschold 1894" }
+    - { label: "Poznámka", value: "Curt Dietzschold 1894" }
 editorNotes:
   - level: warn
     title: Auto-import z legacy PHP webu

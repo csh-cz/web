@@ -29,10 +29,9 @@ thumbnail: '/img/sbirka/A88-engelbrecht.jpg'
 ## Stručně
 
 Stolní (přenosné) sluneční hodiny signované **Engelbrecht**, ze sbírky
-[Hodinária Děčín](/o-hodinariu). Karta je zatím v rozpracovaném stavu —
-podrobná identifikace přesné varianty a porovnání s typologií podle
-**Patrika Pařízka 2015** ([medailon dynastie](/hodinari/engelbrechtove-beroun))
-je v práci.
+[Hodinária Děčín](/o-hodinariu). Přesná varianta zatím není určena
+(typologii popisuje **Patrik Pařízek 2015**, viz
+[medailon dynastie](/hodinari/engelbrechtove-beroun)).
 
 ## Kontext atribuce
 
@@ -46,8 +45,8 @@ Dílna **[Engelbrechtů z Berouna](/hodinari/engelbrechtove-beroun)** byla
   a kombinované inklinační–analematické sluneční hodiny, vedle nich
   dva exempláře mechanických skříňkových hodin (NTM Praha, NPÚ Manětín).
 
-Konkrétní exemplář A88 zatím určený není. Je třeba ho porovnat s typologií
-v Pařízkovi 2015 a Polákovi 1990.
+Zařazení exempláře A88 do typologie (Pařízek 2015, Polák 1990) zatím není
+známé.
 
 ## Co lze zjistit při bližší prohlídce
 
@@ -56,6 +55,3 @@ poznají podle typických chyb padělatelů:
 
 - nepohyblivý gnómon analematických hodin,
 - použití čtyř stavěcích šroubů namísto tří.
-
-Při příští inventuře doporučujeme tyto detaily zkontrolovat
-a porovnat se signováním v dochovaném manuálu z roku 1776.

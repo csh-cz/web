@@ -27,10 +27,9 @@ karta:
   ram: "litinový"
   krokJicihoStroje: "Grahamův krok"
   biciStroje: "čtvrťové"
-  rokVyroby: "1839"
 ---
 
-::photo{src="/img/vezni/015a-kohlert.jpg" alt="věžní hodiny Josef Kohlert, Kraslice (1839) v expozici Hodinária — frontální pohled na zelený stroj v litinovém rámu s nasazeným bílým kontrolním číselníkem, dvěma vzpřímenými větrníkovými křídly a třemi závažími na ocelových lanech" author="Stanislav Marušák"}
+::photo{src="/img/vezni/015a-kohlert.jpg" alt="věžní hodiny Josef Kohlert – nástupci, Kraslice, v expozici Hodinária — frontální pohled na zelený stroj v litinovém rámu s nasazeným bílým kontrolním číselníkem, dvěma vzpřímenými větrníkovými křídly a třemi závažími na ocelových lanech" author="Stanislav Marušák"}
 
 ::photo{src="/img/vezni/015b-kohlert.jpg" alt="věžní hodiny Kohlert — detail zelené oválné mosazné plakety na dřevěném podstavci se signaturou „JOS. KOHLERT'S NACHFOLGER GRASLITZ i/B.“ (firma Josef Kohlert, Kraslice / Graslitz)" author="Stanislav Marušák"}
 

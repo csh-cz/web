@@ -13,7 +13,7 @@ sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:36:59.434Z"
 tldr: 'Galerie funkčních strojů sestavených z britské stavebnice Meccano, prodávaných v aukcích a vystavovaných na mezinárodních setkáních. Most ke stavebnicovým konstruktérům a komunitě hobby horologie.'
 ---
-![From the cover of the Decembern 2003 Magazine](/img/ujete/Clock_Cover_Dec_2003.JPG)
+![From the cover of the December 2003 Magazine](/img/ujete/Clock_Cover_Dec_2003.JPG)
 
 **Hodiny z MERKURU? No merkur to není, ale skoro. Hodiny ze stavebnice Meccano.**
 

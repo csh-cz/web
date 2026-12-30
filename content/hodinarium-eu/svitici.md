@@ -16,7 +16,7 @@ tldr: 'Přehled způsobů osvětlení hodin od plynového podsvícení číseln�
 
 Na začátku tohoto povídání je nový přírůstek mé sbírky - **svítící hodiny** či snad osvětlovací těleso s hodinami **Watch the light od firmy Massive** (katalogové číslo 80999/22/47). Svítidlo používá dvě úsporné "žárovky" do maximálního výkonu 2x9W. Ve středu skleněného stínidla je krystalový hodinový bateriový strojek. Osvětlovací těleso je pro malý světelný výkon použitelné spíše jako dekorační či noční osvětlení. Hodiny dával výrobce jako dárek. Dnes se již nevyrábí.
 
-*Hodinymě docela zaujaly a začal jsem pátrat, jak to s osvětlováním hodin, zejména veřejných, vlastně je. Svítících hodin je kolem nás možná víc, než si uvědomujeme. Svítí, nebo jsou osvětleny číselníky věžních hodin. Na ulicích svítí mnoho hodin, většinou reklamních. K vidění jsou tu a tam i svítící "neonové" hodiny. Ani doma nás svítící hodiny neopouštějí. Setkáváme se tu s mnoha typy těchto hodin-od fluoreskujících číselníků starých budíku či hodinek, po svítící digitální hodiny, které nalezneme i na předmětech "zcela nehodinových", jako je mikrovlnka či satelit. I fujtajblové šantánové lucerničky svítí v hodinových hotelech. Čím dál víc k hodinám světlo patří. Vnucují nám myšlenku, že čas **utíká rychlostí světla.***
+*Hodiny mě docela zaujaly a začal jsem pátrat, jak to s osvětlováním hodin, zejména veřejných, vlastně je. Svítících hodin je kolem nás možná víc, než si uvědomujeme. Svítí, nebo jsou osvětleny číselníky věžních hodin. Na ulicích svítí mnoho hodin, většinou reklamních. K vidění jsou tu a tam i svítící "neonové" hodiny. Ani doma nás svítící hodiny neopouštějí. Setkáváme se tu s mnoha typy těchto hodin-od fluoreskujících číselníků starých budíku či hodinek, po svítící digitální hodiny, které nalezneme i na předmětech "zcela nehodinových", jako je mikrovlnka či satelit. I fujtajblové šantánové lucerničky svítí v hodinových hotelech. Čím dál víc k hodinám světlo patří. Vnucují nám myšlenku, že čas **utíká rychlostí světla.***
 
 [![Big Ben](/img/elektrika/svitici/bigben1_m.jpg)](/img/elektrika/svitici/bigben1.jpg)
 
@@ -48,7 +48,7 @@ Situace se trochu změnila. Na stránkách praha.eu jsme se 25.2.2008 dočetli, 
 
 Klasické neprůhledné číselníky věžních hodin se osvětlují třemi způsoby - **osvětluje se celá věž reflektory na zemi** nebo na sloupech, reflektory osazenými na tyčích **pod číselníky** a reflektory na tyčích **nad číselníky**, případně **vedle číselníků**. Nejlepší bývá varianta první, reflektory nehyzdí věž ani číselníky. Nejhorší je zpravidla varianta druhá, protože jednak se světlo odrazí od číselníků (především od zlata, pokud jsou zlaceny) a není na číselník dobře vidět (to může být i problém první varianty), za druhé pak ruší pohled na vlastní číselník. Reflektory nad číselníky jsou mnohem vhodnější, i když někdy vypadají jako nehezká tykadla na věži. Trochu odstrašující ukázka toho, jak se nejprve restaurovaly věžní hodiny na Jezuitské koleji v Kutné Hoře a pak se dodatečně namontovalo obludoosvětlení, je na obrázku vpravo. I zde, jako ostatně u všech vnějších osvětlovacích těles, vzniká problém s výměnou osvětlovací zářivky.
 
-V knize "Brat Wawrzyneeiec Poswapiňski, Zegarmistrzostwo - czešč 5 - Zegary wiežove " jsem se dočetl ještě o dalších dvou možnostech vnějšího osvětlení. Jednak žárovkou svítící **podél ručičkového hřídele** zevnitř stroje na spodní stranu ručiček, od kterých se světlo odráželo zpět na číselník. Tento systém ponechával světelný zdroj uvnitř věže dostupný případným opravám, a přesto osvětloval hodiny zvenčí. Druhý způsob byl ještě kurióznější. Hodiny se osvětlovaly **ze středu číselníku**. Elektrické světlo bylo upevněno na tyči, která procházela středem ručičkového ústrojí. Dost velká komplikace. Obě tyto metody se příliš neosvědčily.
+V knize „Zegarmistrzostwo, część 5: Zegary wieżowe“ (brat Wawrzyniec Podwapiński) jsem se dočetl ještě o dalších dvou možnostech vnějšího osvětlení. Jednak žárovkou svítící **podél ručičkového hřídele** zevnitř stroje na spodní stranu ručiček, od kterých se světlo odráželo zpět na číselník. Tento systém ponechával světelný zdroj uvnitř věže dostupný případným opravám, a přesto osvětloval hodiny zvenčí. Druhý způsob byl ještě kurióznější. Hodiny se osvětlovaly **ze středu číselníku**. Elektrické světlo bylo upevněno na tyči, která procházela středem ručičkového ústrojí. Dost velká komplikace. Obě tyto metody se příliš neosvědčily.
 
 **Vnitřní osvětlení - průsvitný číselník**
 
@@ -105,7 +105,7 @@ O tom, že svítící hodiny nalezneme na každém kroku, svědčí i následuj�
 
 **Noční hodiny**
 
-naleznou často uplatnění v dětských pokojících. Jsou tu proto, aby se děti nebáli tmy. Když si prohlížím některé nové výrobky dětských svítících hodin, trochu se bojím, aby se děti nebáli právě jich. Jedny přijatelnější na obrázku vpravo.
+naleznou často uplatnění v dětských pokojících. Jsou tu proto, aby se děti nebály tmy. Když si prohlížím některé nové výrobky dětských svítících hodin, trochu se bojím, aby se děti nebály právě jich. Jedny přijatelnější na obrázku vpravo.
 
 **Autohodiny**
 

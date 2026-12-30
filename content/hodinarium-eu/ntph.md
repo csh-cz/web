@@ -44,7 +44,7 @@ Hodiny jsou vyrobeny 3D tiskem ve dvou variantách a jsou ovládané elektroniko
 
 1. Sestavíte hodiny s nastavením ručiček na 12:00.
 2. Stiskněte na domácím routeru tlačítko WPS (Wi-Fi Protected Setup). Tlačítko obvykle bývá na zadní části routeru. Stav WPS obvykle trvá v intervalu 3 min a může být signalizován blikajícím symbolem dvou protiběžných šipek. WPS nemusí být z různých důvodů funkční, ať je to nastavením routeru, šifrováním, bezpečnosti, či jenom proto, že tlačítko není dostupné. Přesto postupujte podle dalších bodů s tím, že nenastane bod 5.
-3. Zapněte NTP hodiny (krátce blikne červená LED nebo současně bliká červená a malá modrá) a v uvedeném intervalu stiskněte tlačítko, které je uvnitř hodin na modulu ESP8066. Rozsvítí se červená LED a hodiny se budou snažit připojit prostřednictvím WPS protokolu. Při tom různě bliká malá modrá a červená LED.
+3. Zapněte NTP hodiny (krátce blikne červená LED nebo současně bliká červená a malá modrá) a v uvedeném intervalu stiskněte tlačítko, které je uvnitř hodin na modulu ESP8266. Rozsvítí se červená LED a hodiny se budou snažit připojit prostřednictvím WPS protokolu. Při tom různě bliká malá modrá a červená LED.
 4. Připojování může trvat několik minut. Mějte trpělivost.
 5. Po úspěšném připojení zhasne červená a trvale svítí malá modrá. Hodiny se nastaví na čas a pokračují v chodu. Zároveň se spustí vlastní web hodin.
 6. Pokud se hodiny takto nepřipojí, nastaví se stav STOP. Pak můžeme zadat zvolené jméno a heslo WiFi sítě na interním webu hodin nebo používat hodiny bez NTP synchronizace. Chod hodin spustíme opětovným stiskem tlačítka na modulu. Tento stav je zapamatován i pro příští zapnutí hodin a lze ho zrušit novým připojením k WiFi.
@@ -57,9 +57,9 @@ Hodiny jsou vyrobeny 3D tiskem ve dvou variantách a jsou ovládané elektroniko
 
 Řídící jednotka bohužel nemá zpětnou informaci, jak jsou nastaveny ručičky. Nastavit je můžete trojím způsobem:
 
-- Ručičky vyjmete ze elektroniky a znovu sestavíte. Asi se to nepovede úplně přesně, protože nebudou správně sedět zuby [soukolí](/slovnik/soukoli).
+- Ručičky vyjmete z elektroniky a znovu sestavíte. Asi se to nepovede úplně přesně, protože nebudou správně sedět zuby [soukolí](/slovnik/soukoli).
 - Stisknete na modulu hodin tlačítko. Krátce blikne červená a začnou se vpřed pohybovat ručičky nejvyšší možnou rychlostí. V okamžiku, kdy tlačítko pustíte, považuje řídící jednotka ručičky za seřízené.
-- Nejjednodušší je, na interním webu nastavit čas, který ručičky právě ukazují. Připojíte se na web dle bodů 6. a 7. Pro jistotu hodiny stopnete, zadáte čas na hodinách a hodiny spustíte. Polohu můžete jemně doladit volbou "+", která posouváte ručičky o 1/10 minuty.
+- Nejjednodušší je, na interním webu nastavit čas, který ručičky právě ukazují. Připojíte se na web dle bodů 7. a 8. Pro jistotu hodiny stopnete, zadáte čas na hodinách a hodiny spustíte. Polohu můžete jemně doladit volbou "+", která posouvá ručičky o 1/10 minuty.
 
 Modul ESP8266 prvotně obsluhuje WiFi komunikaci. Zde ještě obtížněji, protože hodiny fungují jako stanice i jako AP a webserver. Ve volném čase může probíhat vlastní program hodin. Ten je dále přerušován časovačem, tlačítkem nebo požadavky z webu.
 
@@ -83,7 +83,7 @@ V době, kde jsou hodiny připojeny k internetu je výhodnější se připojovat
 
 ### Autonomní zadání času "telefonem"
 
-Hodiny umožňují také autonomní provoz do okamžiku vypnutí. Pamatují si poslední nastavení ručiček, nemají však po zapnutí napájení aktuální čas. (Nemají vlastní RTC - hodiny reálného času.) Normálně po připojení k internetu získají čas z NTP serveru. Pokud je však není možné připojit do internetu, můžete aktuální čas zadat. Můžete se připojit mobilním telefonem, tabletem či notebookem k hodinám stejně jako je popsáno výše. Místo výběru WiFi sítě kliknete na volbu "!!! Bez internetu !!!". (Přesnější název volby by byl: Bez času z NTP serveru.) V tomto případě se přenese aktuální čas z vašeho mobilního zařízen do hodin. Nadále nebude svítit malá modrá LED. Zruší se stav STOP. Hodiny nyní automaticky nepřepínají letní čas. Nastavení času mobilem lze kdykoliv opakovat. Autonomní chod používá vnitřní zdroj frekvence, který není tak přesný jako čas z NTP serveru. Příliš to však pro běžné užití nevadí.
+Hodiny umožňují také autonomní provoz do okamžiku vypnutí. Pamatují si poslední nastavení ručiček, nemají však po zapnutí napájení aktuální čas. (Nemají vlastní RTC - hodiny reálného času.) Normálně po připojení k internetu získají čas z NTP serveru. Pokud je však není možné připojit do internetu, můžete aktuální čas zadat. Můžete se připojit mobilním telefonem, tabletem či notebookem k hodinám stejně jako je popsáno výše. Místo výběru WiFi sítě kliknete na volbu "!!! Bez internetu !!!". (Přesnější název volby by byl: Bez času z NTP serveru.) V tomto případě se přenese aktuální čas z vašeho mobilního zařízení do hodin. Nadále nebude svítit malá modrá LED. Zruší se stav STOP. Hodiny nyní automaticky nepřepínají letní čas. Nastavení času mobilem lze kdykoliv opakovat. Autonomní chod používá vnitřní zdroj frekvence, který není tak přesný jako čas z NTP serveru. Příliš to však pro běžné užití nevadí.
 
 ### Hlavní stránka komunikačního webu
 
@@ -93,7 +93,7 @@ O další volbě "Scan + WiFi" jsme již psali. Následuje různobarevné okno a
 
 ### Okno aktuálního stavu
 
-Okno zobrazuje datum a čas získaný z NTP serveru a informaci o tom, jaký je stav na hodinách a co případně hodiny dělají. Získaný čas je SE(L)Č, tedy respektuje případný letní čas. Je-li pole olivové barvy, jde o normální chod hodin. Červená barva značí, že hodiny byly zastaveny povelem "STOP" nebo na něco čekají. Žlutá barva značí, že se hodiny právě seřizují. Čas na hodinách je v tomto případě komentován textem "FAST" na rozdíl od stavu "CHOD". Aktuální okno se obnovuje jednou za minutu kromě stavu "FAST", kdy je refresch za 2 sec. Při změně stavu je vhodné obnovit celou stránku volbou "Refresch".
+Okno zobrazuje datum a čas získaný z NTP serveru a informaci o tom, jaký je stav na hodinách a co případně hodiny dělají. Získaný čas je SE(L)Č, tedy respektuje případný letní čas. Je-li pole olivové barvy, jde o normální chod hodin. Červená barva značí, že hodiny byly zastaveny povelem "STOP" nebo na něco čekají. Žlutá barva značí, že se hodiny právě seřizují. Čas na hodinách je v tomto případě komentován textem "FAST" na rozdíl od stavu "CHOD". Aktuální okno se obnovuje jednou za minutu kromě stavu "FAST", kdy je refresch za 2 sec. Při změně stavu je vhodné obnovit celou stránku volbou "Refresh".
 
 ### Nastavení hodin
 
@@ -105,7 +105,7 @@ Při vypnutí si hodiny pamatují čas ve kterém k vypnutí došlo. Po zapnutí
 
 ### STOP / CHOD
 
-Volba umožňuje zastavit hodiny například při nějaké manipulaci s ručičkami a pak je zase spustit. Po uvedení do stavu CHOD hodiny zvolí, zda je rychlejší nastavování vpřed či v zad. Aby se zabránilo nejasnému stavu vlivem vůle v převodech, nastavení vzad končí jistým přeběhem a následným nastavením vpřed.
+Volba umožňuje zastavit hodiny například při nějaké manipulaci s ručičkami a pak je zase spustit. Po uvedení do stavu CHOD hodiny zvolí, zda je rychlejší nastavování vpřed či vzad. Aby se zabránilo nejasnému stavu vlivem vůle v převodech, nastavení vzad končí jistým přeběhem a následným nastavením vpřed.
 
 ### Volba " + "
 
@@ -113,7 +113,7 @@ Volba vyprovokuje posun minutové ručičky o 1/10 minuty. Slouží k přesněj�
 
 ### Další informace
 
-Tyto informace jsou závislé na verzi hodin a na způsobu získání času. Jako první se zobrazuje informace o použité verzi převodů. Dále je uvedeno jméno WiFi sítě, které je zadané. Pokud jsou hodiny připojeny k síti, uvádí se kam je modul připojen. Dále může být uvedena externí IP adresa, kterou přiřadil router. Pokud jste například mobilem připojeni na stejnou WiFi síť, můžete s výhodou používat tuto adresu. Tato adresa pravděpodobně nebude dostupná z internetu. Následuje informace o délce provozu a času, kdy byla tato stránky vystavena. Volba "Refresch" způsobí obnovu stránky.
+Tyto informace jsou závislé na verzi hodin a na způsobu získání času. Jako první se zobrazuje informace o použité verzi převodů. Dále je uvedeno jméno WiFi sítě, které je zadané. Pokud jsou hodiny připojeny k síti, uvádí se kam je modul připojen. Dále může být uvedena externí IP adresa, kterou přiřadil router. Pokud jste například mobilem připojeni na stejnou WiFi síť, můžete s výhodou používat tuto adresu. Tato adresa pravděpodobně nebude dostupná z internetu. Následuje informace o délce provozu a času, kdy byla tato stránka vystavena. Volba "Refresh" způsobí obnovu stránky.
 
 ### Poznámky
 
@@ -128,7 +128,7 @@ V původních plánech pro tisk 3D hodin byl předpokládán jednoduchý řídí
 
 Při nastavování se ručičky pohybují kratší cestou po i proti směru. Přestože je v hodinách algoritmus pro omezení vlivu vůlí v převodech, může střídání směru přinést odchylku v postavení ručiček. Rozdíl může nastat, když dojde k vypnutí proudu právě v okamžiku pohybu ručiček. Proto se stav ukládá v polovině pohybu.
 
-Pro určitou možnost kompenzace případných chyb je možné zavést korekční konstantu, která představuje přidání cyklů každou hodinu. Pro představu uvádím, že jedna minuta u hodin a magnetickým převodem má 64 cyklů, u reálných převodů 102,4 cyklů. Korekce se zadává přímo do URL, tedy například 192.168.4.1/korekce?k=2 znamená přidat každou minutu dva cykly. Za normálních okolností by měla být korekce nulová.
+Pro určitou možnost kompenzace případných chyb je možné zavést korekční konstantu, která představuje přidání cyklů každou hodinu. Pro představu uvádím, že jedna minuta u hodin s magnetickým převodem má 64 cyklů, u reálných převodů 102,4 cyklů. Korekce se zadává přímo do URL, tedy například 192.168.4.1/korekce?k=2 znamená přidat každou minutu dva cykly. Za normálních okolností by měla být korekce nulová.
 
 ## Obvyklý význam kontrolních LED
 
@@ -146,9 +146,9 @@ Zelená a modrá LED blikají při aktivitě krokového motoru,
 
 3. **Ručičky jsou mírně posunuty.** Ručičky směrem vpřed posunete krátkým stlačením tlačítka nebo na webu volbou **"+"**.
 
-4. **Na RUČIČKÁCH není správný čas, ale hodiny mají aktuální čas.** Větší posun je nejlépe řešit zadáním času na ve tvaru **hhmm** na vlastním webu hodin. Nouzově jde i znovu nasadit ručičky mechanicky.
+4. **Na RUČIČKÁCH není správný čas, ale hodiny mají aktuální čas.** Větší posun je nejlépe řešit zadáním času ve tvaru **hhmm** na vlastním webu hodin. Nouzově jde i znovu nasadit ručičky mechanicky.
 
-5. **Hodiny lze spustit poprvé i bez použití webového rozhraní.** Připojení zajistíte **tlačítemWPS**. Nastavíte ručičky na přibližně správný čas a po připojení k internetu zmáčknete tlačítko tentokráte ve významu **"rychlý chod"**. Ručičky se začnou pohybovat rychlejším pohybem, dokud držíte tlačítko.
+5. **Hodiny lze spustit poprvé i bez použití webového rozhraní.** Připojení zajistíte **tlačítkem WPS**. Nastavíte ručičky na přibližně správný čas a po připojení k internetu zmáčknete tlačítko tentokrát ve významu **"rychlý chod"**. Ručičky se začnou pohybovat rychlejším pohybem, dokud držíte tlačítko.
 
 6. **Nahrání nové verze programu.** Případná nová verze bude k dispozici v přeložené formě. Pro nahrání musí být na počítači nainstalován ovladač USB CH340, modul s ESP8266 musí být umístěn v dodaném základovém modulu. (USB konektor na desce slouží jen k napájení.)
 

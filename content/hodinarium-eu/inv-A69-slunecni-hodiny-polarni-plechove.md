@@ -18,8 +18,8 @@ karta:
 thumbnail: '/img/sbirka/A69-polarni-plechove.jpg'
 ---
 
-::photo{src="/img/sbirka/A69-polarni-plechove.jpg" alt="Polární sluneční hodiny plechové ve sbírce Hodinária Děčín — bílá plechová polokoule s černým rovníkovým (polárním) prstencem nesoucím hodinové rysky a zlaté číslice (12–17), na černém plechovém stojanu" class="img-standalone" author="Zdeňka Baudischová"}
+::photo{src="/img/sbirka/A69-polarni-plechove.jpg" alt="Rovníkové sluneční hodiny plechové ve sbírce Hodinária Děčín — bílá plechová polokoule s černým rovníkovým prstencem nesoucím hodinové rysky a zlaté číslice (12–17), na černém plechovém stojanu" class="img-standalone" author="Zdeňka Baudischová"}
 
-**Polární (rovníkové) sluneční hodiny** z plechu. Hodinový prstenec je rovnoběžný s rovníkem a gnomon míří k nebeskému pólu, takže stín dopadá na rovnoměrně dělenou hodinovou stupnici po celý rok.
+**Rovníkové sluneční hodiny** (v inventáři vedené jako „polární“) z plechu. Hodinový prstenec je rovnoběžný s rovníkem a gnomon míří k nebeskému pólu, takže stín dopadá na rovnoměrně dělenou hodinovou stupnici po celý rok.
 
 *Foto Zdeňka Baudischová, sbírka Hodinária Děčín (Český spolek horologický).*

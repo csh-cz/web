@@ -26,7 +26,7 @@ karta:
   majitel: "zápůjčka"
   vztahKeSbirce: "zápůjčka"
   stav: "funkční"
-  krokJicihoStroje: "kotvový krok"
+  krokJicihoStroje: "Robertův krok"
 thumbnail: '/img/vezni/031a-francie.jpg'
 ---
 

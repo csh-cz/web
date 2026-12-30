@@ -8,7 +8,7 @@ tags:
   - atomove
   - popularizace
 originalUrl: "https://hodinarium.eu/mereni_casu.htm"
-lastModified: "2026-12-29"
+lastModified: "2026-12-30"
 sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:04.915Z"
 tldr: 'Souhrn astronomických a fyzikálních základů časomíry: tropický a siderický rok, hvězdný čas, UT, atomová sekunda, pásma, datová mez i kalendářní soustavy s ukázkovými výpočty zeměpisné délky.'
@@ -16,7 +16,7 @@ references:
   - title: "Měření času — zemepis.eu"
     url: "http://web.archive.org/web/20090716164838/http://www.zemepis.eu:80/stranka/mereni-casu"
     type: odkaz
-    note: "Primární pramen tohoto článku — doslovně převzato s laskavým svolením autorů."
+    note: "Primární pramen tohoto článku — převzato s laskavým svolením autorů; chybné a zastaralé údaje redakčně opraveny (2026)."
 ---
 Měření času dělá lidstvu problémy, neboť sluneční soustava je nehomogenní a tělesa se v ní pohybují různými směry. Naopak fyzikální procesy se odehrávají tak pomalu, že je můžeme sledovat na vzdálených objektech. Pro měření času je nutno vytvořit soustavy souřadnic.
 
@@ -34,7 +34,7 @@ U efemeridového času je problém, že se Země točí poněkud nepravidelně. 
 
 Precese, nutace a slapové jevy se musí stále měřit, abychom jejich definice mohli přenést do efemeridního času a různých časových oprav.
 
-V současnosti se přechází z cesiových hodin na soustavu vodíkových maserů, kde se užívá atomu vodíku jako nejjednoduššího atomu v přírodě. Předpokládá se, že do roku 2008 budou zavedeny vodíkové masery ve všech centrech atomového času. Díky tomu bude nutno zavádět přestupnou sekundu jednou za sto let. Přechodem na maserové hodiny se získá větší časová přesnost, navíc tyto hodiny jsou stabilnější než atomové. Na tvorbě atomového času se v současnosti podílí polovina vodíkových a polovina maserových hodin.
+Vedle cesiových hodin se používají i vodíkové masery, které pracují s atomem vodíku, nejjednodušším atomem v přírodě. Masery jsou krátkodobě stabilnější, cesiové hodiny naproti tomu uskutečňují samu definici sekundy. Na tvorbě mezinárodního atomového času se podílejí oba druhy hodin.
 
 V současnosti se užívají tyto časy:
 **UT 0** je z astronomických pozorování odvozený světový čas (Universal Time), který je vztažen k 0° poledníku (do jisté míry shodný s dřívějším „greenwichským“ časem).
@@ -43,7 +43,7 @@ V současnosti se užívají tyto časy:
 
 **UT 2** (méně používaný) je UT 1 opravený o roční variace v rotaci Země.
 
-**UT C** je světový čas koordinovaný (coordinated), byl zaveden 1. ledna 1972. Je to čas plynoucí rovnoměrně, avšak v pravidelných intervalech po skocích o 1 sekundu opravovaný tak, aby se nelišil od času UT 1 více než 0,7 s. V praxi se označuje jako GMT (Greenwich Mean Time) čas.
+**UT C** je světový čas koordinovaný (coordinated), byl zaveden 1. ledna 1972. Je to čas plynoucí rovnoměrně, avšak podle potřeby, v nepravidelných intervalech, po skocích o 1 sekundu opravovaný tak, aby se nelišil od času UT 1 více než 0,9 s. V praxi se označuje jako GMT (Greenwich Mean Time) čas.
 
 UT C stupnice je shodná s mezinárodní atomovou stupnicí TAI a zároveň vytváří definici UT 1. Úpravy UT C se dějí úmluvou, většinou 1. ledna, prostřednictvím přestupných sekund.
 
@@ -135,7 +135,7 @@ Každé místo na Zemi má svůj místní čas (pravý a střední). Až do 19. 
 
 Pásmový čas se liší celistvým počtem hodin od základního času, kterým je čas na základním greenwichském poledníku. Každý z poledníků má právo být základním poledníkem. Základní poledníky se střídají po 15° (Země je tedy rozdělena na 24 sférických dvojúhelníků) a základní pásmo se rozkládá 7,5° na východ a 7,5° na západ od Greenwiche.
 
-Středoevropský poledník (15° v. d.) prochází kolem Nymburka, Kolína a Jindřichova Hradce. Oproti středoevropskému času se čas v České republice liší o 8 až 13 min, na východě Slovenska až o 25 min.
+Středoevropský poledník (15° v. d.) prochází kolem Nymburka, Kolína a Jindřichova Hradce. Oproti středoevropskému času se místní střední sluneční čas v České republice liší zhruba o −12 až +15 min, na východě Slovenska až o +30 min.
 
 Místní čas je rozdíl zeměpisné délky od základního (pásmového) poledníku.
 
@@ -162,7 +162,7 @@ Postupujeme-li na glóbu od greenwichského poledníku např. 1. září v 9 hod
 
 chvíli 21 h, ale 31. srpna. Tato nesrovnalost se odstraňuje tak, že byla mezinárodní úmluvou stanovena hranice, kde se mění datum, tzv. **datová mez.** Ta sleduje přibližně 180. poledník. Na východ od čáry pro změnu data je datum o den nižší než na západ od ní. **Při přechodu datové meze ve směru z východní polokoule na západní** (např. od Asie k Americe) je proto třeba k vyrovnání této diference **psát dva dny stejné datum.** Získáme tedy celý jeden den. Při cestě opačným směrem (od Ameriky k Asii) je nutné **při datování jeden den přeskočit.**
 
-Nový rok nejdříve vítají obyvatelé Čukotky a Nového Zélandu. Za 10 hodin vítají Nový rok v Moskvě, za 17 h v New Yorku, za 20 h v San Franciscu a za 23 h na Aljašce.
+Nový rok nejdříve vítají obyvatelé východních ostrovů Kiribati, o hodinu později Nový Zéland. Od novozélandské půlnoci uplyne do Nového roku v Moskvě 10 h, v New Yorku 18 h, v San Franciscu 21 h a na Aljašce 22 h.
 
 ## SMLUVENÝ ČAS
 
@@ -243,21 +243,21 @@ $$
 
 **Určení zeměpisné délky:**
 
-Když je stín klacku nejkratší, podíváme se na hodinky, které v tuto chvíli ukazují 8 h 41 min tokijského času. Tokio je od Londýna - Greenwiche odděleno deseti časovými pásmy. Tj.
+Když je stín klacku nejkratší, podíváme se na hodinky, které v tuto chvíli ukazují 8 h 41 min tokijského času. Tokio je od Londýna - Greenwiche odděleno devíti časovými pásmy. Tj.
 
 - Tokijský čas $T_{ST} = 8\,\mathrm{h}\,41\,\mathrm{min}$
 - Čas našeho místa $T_{Sl} = 12\,\mathrm{h}$
-- Greenwichský čas $T_{SG} = 22\,\mathrm{h}\,41\,\mathrm{min}$ (8 h 41 min – 10 h)
+- Greenwichský čas $T_{SG} = 23\,\mathrm{h}\,41\,\mathrm{min}$ předchozího dne (8 h 41 min – 9 h)
 
-Odhad Tokia: $10 \text{ pásem} \cdot 15° = 150°$ v. d.
+Odhad Tokia: $9 \text{ pásem} \cdot 15° = 135°$ v. d.
 
 Víme, že pravý a střední sluneční čas jsou shodné čtyřikrát za rok, přičemž nejdříve budou shodné 25. prosince. Tento den pak vypočtu naši zeměpisnou délku pomocí $\lambda = T_{Sl} - T_{SG}$. Tedy:
 
 $$
-\lambda = 12\,\mathrm{h} - 22\,\mathrm{h}\,41\,\mathrm{min} = -10\,\mathrm{h}\,41\,\mathrm{min} \cdot 15° = -160°\,15'
+\lambda = 12\,\mathrm{h} - 23\,\mathrm{h}\,41\,\mathrm{min} = -11\,\mathrm{h}\,41\,\mathrm{min} \;\Rightarrow\; -175°\,15'
 $$
 
-tj. 160° 15′ z. d.
+tj. 175° 15′ z. d.
 
 ## KALENDÁŘ
 
@@ -281,7 +281,7 @@ V **Persii** a některých částech **Indie** byl užíván solární kalendá�
 
 ### Římský kalendář
 
-Nejstarší římský kalendář začínal březnem (*Martius*) a měl 10 měsíců o celkem 304 dnech. Později byl rok římského kalendáře prodloužen na měsíců 12 a měl celkem 355 dnů. Čtyři roky tvořili cyklus, v němž byl rozdíl oproti tropickému roku vyrovnáván vložením dvou měsíců.
+Nejstarší římský kalendář začínal březnem (*Martius*) a měl 10 měsíců o celkem 304 dnech. Později byl rok římského kalendáře prodloužen na měsíců 12 a měl celkem 355 dnů. Čtyři roky tvořily cyklus, v němž byl rozdíl oproti tropickému roku vyrovnáván vložením dvou měsíců.
 
 Římský kalendář byl modifikován Gaiem Juliem Caesarem, a to tak, že solární rok má 12 měsíců po 365 dnech, přičemž každý čtvrtý rok se stal přestupný, přičemž muselo jít o letopočet dělitelný čtyřmi. **Juliánský kalendář** však nevyrovnával rozdíly mezi občanským a tropickým rokem (občanský rok byl o 11 min 14 s delší).
 
@@ -302,7 +302,7 @@ Zavedený za francouzské revoluce a číslovaný od vyhlášení republiky roku
 | A. U. C. — od založení Říma (*ab urbe condita*) | 1. ledna 753 př. Kr. |
 | Řeckých olympiád (4-letý cyklus) | 1. července 776 př. Kr. |
 | Mayská | 8. září 3114 př. Kr. |
-| Křesťanská | 1. ledna 1 př. Kr. (počátek určen roku 525; narození Ježíše Krista datoval papež do roku 754 A. U. C.) |
+| Křesťanská | 1. ledna 1 po Kr. (počátek určil roku 525 mnich Dionysius Exiguus; prvnímu roku odpovídá rok 754 A. U. C.) |
 | Hidžra | 16. července 622 (Mohamedův útěk z Mekky do Madíny) |
 | Židovská | 7. října 3761 př. Kr. (stvoření světa) |
 

@@ -33,8 +33,8 @@ karta:
     obec: Skalice u České Lípy
     detail: ''
   rokVyroby: "1882"
-  krokJicihoStroje: "kotvový krok"
-  biciStroje: "hodinové"
+  krokJicihoStroje: "Robertův krok"
+  biciStroje: "čtvrťové + hodinové"
 thumbnail: '/img/vezni/032a-skalice.jpg'
 ---
 

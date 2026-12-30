@@ -24,7 +24,7 @@ karta:
   majitel: "ČSH"
   vztahKeSbirce: "koupě"
   stav: "funkční"
-  biciStroje: "půlové"
+  biciStroje: "čtvrťové + hodinové"
   rokVyroby: "1946"
   krokJicihoStroje: "Grahamův krok"
 thumbnail: '/img/vezni/017a-hainz.jpg'

@@ -21,8 +21,6 @@ karta:
   vztahKeSbirce: "zápůjčka"
   stav: "nefunkční"
   ram: "kovaný"
-  krokJicihoStroje: "lihýřový krok"
-  biciStroje: "půlové"
 ---
 
 Jednoduchý mechanizmus napojený na stroj věžních hodin řídil [odbíjení](/slovnik/odbijeni) na cimbály.

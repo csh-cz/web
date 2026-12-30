@@ -21,4 +21,4 @@ karta:
 
 *Text karty vychází z dokumentu **Popisy strojů 1** (položka 242, 243), Český spolek horologický.*
 
-**Poznámka:** V dokumentu *Popisy strojů* je uvedeno označení rozváděče jako „EHU 360“ — ve štítku exponátu však „EHU 260“. Zachováváme název podle inventárního označení; opravu / sjednocení dořešit s Mirkem Baudischem.
+**Poznámka:** V dokumentu *Popisy strojů* je uvedeno označení rozváděče jako „EHU 360“ — ve štítku exponátu však „EHU 260“. Název karty se řídí štítkem exponátu.

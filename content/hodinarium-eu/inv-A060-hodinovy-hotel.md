@@ -26,6 +26,6 @@ crossRefs:
     - prazsky-orloj-ciferniky-2018
 ---
 
-**Inventář A060** zahrnuje **soubor původních číslic a hodinových rafií ze čtyř bočních ciferníků věže Staroměstské radnice**, demontovaných při Skálově restaurátorském zásahu **13. června 2017**. Tyto díly byly nahrazeny novou rekonstrukcí ciferníků do podoby roku 1787 (autorství Ferdinanda Londensperger) — podrobně viz článek [Pražský orloj — boční ciferníky věže Staroměstské radnice](/zajimavosti/prazsky-orloj-ciferniky-2018).
+**Inventář A060** zahrnuje **soubor původních číslic a hodinových rafií ze čtyř bočních ciferníků věže Staroměstské radnice**, demontovaných při Skálově restaurátorském zásahu **13. června 2017**. Tyto díly byly nahrazeny novou rekonstrukcí ciferníků do podoby roku 1787 (autorství Ferdinanda Londenspergera) — podrobně viz článek [Pražský orloj — boční ciferníky věže Staroměstské radnice](/zajimavosti/prazsky-orloj-ciferniky-2018).
 
 Předmětem evidence A060 byl původně Hodinový hotel (zápůjčka, vrácená 2019). Po jeho návratu bylo inventární číslo přiřazeno tomuto novému souboru.

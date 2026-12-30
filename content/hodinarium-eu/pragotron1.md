@@ -70,8 +70,7 @@ Historie: tyto hodiny byly vyvinuty v sedmdesátých letech výroba byla ukonče
 
 **Materiál:** skříňka hodin je z plechových dílů, kryt čísel je lisované plexisklo, rám kolem čísel je z hliníkové slitiny, čísla jsou z plastových lístků, mechanické části jsou v kombinaci mosaz / ocelový plech, strojek je v kombinaci mosaz / ocelový plech, držení listů je provedeno ozdobnou černou lištou nad čísly - mosaz.
 
-**Barevné řešení:** skříňka hodin je většinou světle šedá, často i bílá, plexisklo je bílé (průhledné), rám okolo čísel je světle šedý někdy tmavě, ozdobné lišty nad čísly jsou černé, čísla - podklad černý, kresba bílá (bílý podklad a černá kresba byla většinou jen malých sérií
-)
+**Barevné řešení:** skříňka hodin je většinou světle šedá, často i bílá, plexisklo je bílé (průhledné), rám okolo čísel je světle šedý někdy tmavě, ozdobné lišty nad čísly jsou černé, čísla - podklad černý, kresba bílá (bílý podklad a černá kresba byla většinou jen u malých sérií)
 
 **Historie:** Tento typ byl vyvinut v sedmdesátých letech, výroba byla ukončena pravděpodobně okolo roku 1983.
 

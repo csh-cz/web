@@ -1095,12 +1095,12 @@
     "category": "sbirka",
     "podsekce": "karta",
     "thumbnail": null,
-    "excerpt": "Timometer byl přístroj sloužící k záznamu přesného času pracovních příchodů a odchodů. Každý zaměstnanec měl v podniku svoji kartu, kterou vložil do zařízení; mechanismus uvnitř na ni z hodinového strojku otiskl…",
-    "year": 1920,
+    "excerpt": "Timometer je časové razítko bostonské firmy The Automatic Time Stamp Company, kterou založil John C. Wilson. Původně sloužil telefonním společnostem k záznamu začátku a konce placeného hovoru; pro evidenci docházky…",
+    "year": 1903,
     "lastModified": null,
     "imageCount": 0,
-    "wordCount": 149,
-    "vyrobce": "Wilson (Boston)",
+    "wordCount": 83,
+    "vyrobce": "The Automatic Time Stamp Company (Boston)",
     "tags": [
       "volne-vedlejsi"
     ]
@@ -2259,7 +2259,7 @@
     "year": null,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 4,
-    "wordCount": 2239,
+    "wordCount": 2238,
     "tags": [
       "nastenne",
       "elektricke",
@@ -2510,7 +2510,7 @@
   },
   {
     "slug": "time-slider",
-    "title": "Hodiny Time Slider od Hanse Andersona",
+    "title": "Hodiny Time Slider od Hanse Anderssona",
     "category": "projekty",
     "thumbnail": "/img/arduino/Wedos_NTP_RTC.jpg",
     "excerpt": "Když se na internetu objevil návod na kuriózní hodiny vytištěné 3D tiskem s osmi krokovými motory, které řídí Arduino MEGA, toužili jsme je mít i v Hodináriu v Děčíně. Podle návodu na stránce…",
@@ -2545,11 +2545,11 @@
     "title": "Hodiny v kostele sv. Josefa v Janovicích",
     "category": "virtualni-muzeum",
     "thumbnail": "/img/vezni/janovice/janovice.jpg",
-    "excerpt": "Kostel sv. Josefa v Janovicích u Frýdku - Místku (od roku 2000 národní kulturní památka) v sobě skrývá mnoho pozoruhodností. Zajímavý je i jeho \"technický\" inventář. S varhanami se můžete velmi podrobně seznámit v…",
+    "excerpt": "Kostel sv. Josefa v Janovicích u Frýdku - Místku (od roku 2001 kulturní památka) v sobě skrývá mnoho pozoruhodností. Zajímavý je i jeho \"technický\" inventář. S varhanami se můžete velmi podrobně seznámit v sekci…",
     "year": 1899,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 15,
-    "wordCount": 1582,
+    "wordCount": 1581,
     "tags": [
       "vezni",
       "cesko",
@@ -2755,7 +2755,7 @@
     "year": null,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 6,
-    "wordCount": 3397,
+    "wordCount": 3396,
     "tags": [
       "synchronni",
       "jednotny-cas",
@@ -3426,11 +3426,11 @@
     "category": "sbirka",
     "podsekce": "karta",
     "thumbnail": "/img/sbirka/A044-lihyrove.jpg",
-    "excerpt": "Vystavený stroj představuje konstrukci raně středověkých hodin z počátku vývoje kolečkových hodin. Nejstarší stroje měly pouze tři kola: hlavní s bubnem, na který se namotávalo lanko se závažím, kolo krokové, spolu s…",
+    "excerpt": "Vystavený stroj představuje konstrukci středověkých hodin z počátku vývoje kolečkových hodin. Nejstarší stroje měly pouze tři kola: hlavní s bubnem, na který se namotávalo lanko se závažím, kolo krokové, spolu s…",
     "year": null,
     "lastModified": null,
     "imageCount": 1,
-    "wordCount": 91,
+    "wordCount": 89,
     "tags": [
       "hlavni-sal",
       "funkcni",
@@ -3447,7 +3447,7 @@
     "year": null,
     "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 0,
-    "wordCount": 64,
+    "wordCount": 58,
     "tags": [
       "volne-vedlejsi",
       "elektricke"
@@ -3751,9 +3751,9 @@
     "thumbnail": null,
     "excerpt": "Měření času dělá lidstvu problémy, neboť sluneční soustava je nehomogenní a tělesa se v ní pohybují různými směry. Naopak fyzikální procesy se odehrávají tak pomalu, že je můžeme sledovat na vzdálených objektech. Pro…",
     "year": 1900,
-    "lastModified": "2026-12-29T00:00:00.000Z",
+    "lastModified": "2026-12-30T00:00:00.000Z",
     "imageCount": 0,
-    "wordCount": 3888,
+    "wordCount": 3860,
     "tags": [
       "slunecni",
       "atomove",
@@ -3836,7 +3836,7 @@
     "year": null,
     "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 0,
-    "wordCount": 155,
+    "wordCount": 161,
     "vyrobce": "Kavalír",
     "tags": [
       "vitrina-1-hlavni"
@@ -4014,7 +4014,7 @@
     "category": "sbirka",
     "podsekce": "karta",
     "thumbnail": "/img/sbirka/A064-mysteriozni.jpg",
-    "excerpt": "Vystavený exponát je prototypem zařízení, které natahuje závaží Pražského orloje. Uvnitř bubnu je ukryto natahování, sestávající z motorku, řídicího systému a čidla, kontrolujícího navíjení lana. Napájení o napětí 36V…",
+    "excerpt": "Vystavený exponát je prototypem zařízení, které natahuje závaží Pražského orloje. Uvnitř bubnu je ukryto natahování, sestávající z motorku, řídicího systému a čidla, kontrolujícího navíjení lana. Napájení o napětí 36 V…",
     "year": 2018,
     "lastModified": null,
     "imageCount": 2,
@@ -5446,7 +5446,7 @@
     "year": null,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 1,
-    "wordCount": 669
+    "wordCount": 667
   },
   {
     "slug": "podebrady2",
@@ -6150,11 +6150,11 @@
     "category": "sbirka",
     "podsekce": "karta",
     "thumbnail": "/img/sbirka/A70-polarni-mosazne.jpg",
-    "excerpt": "Polární (rovníkové) sluneční hodiny v mosazném provedení — protějšek plechové varianty A69. Hodinová stupnice leží v rovině rovnoběžné s rovníkem, gnomon míří k nebeskému pólu.",
+    "excerpt": "Rovníkové sluneční hodiny (v inventáři vedené jako „polární“) v mosazném provedení — protějšek plechové varianty A69. Hodinová stupnice leží v rovině rovnoběžné s rovníkem, gnomon míří k nebeskému pólu.",
     "year": null,
     "lastModified": null,
     "imageCount": 1,
-    "wordCount": 55,
+    "wordCount": 58,
     "tags": [
       "vitrina-1-hlavni",
       "slunecni"
@@ -6166,11 +6166,11 @@
     "category": "sbirka",
     "podsekce": "karta",
     "thumbnail": "/img/sbirka/A69-polarni-plechove.jpg",
-    "excerpt": "Polární (rovníkové) sluneční hodiny z plechu. Hodinový prstenec je rovnoběžný s rovníkem a gnomon míří k nebeskému pólu, takže stín dopadá na rovnoměrně dělenou hodinovou stupnici po celý rok.",
+    "excerpt": "Rovníkové sluneční hodiny (v inventáři vedené jako „polární“) z plechu. Hodinový prstenec je rovnoběžný s rovníkem a gnomon míří k nebeskému pólu, takže stín dopadá na rovnoměrně dělenou hodinovou stupnici po celý rok.",
     "year": null,
     "lastModified": null,
     "imageCount": 1,
-    "wordCount": 70,
+    "wordCount": 73,
     "tags": [
       "vitrina-1-hlavni",
       "slunecni"
@@ -6307,11 +6307,11 @@
     "category": "sbirka",
     "podsekce": "karta",
     "thumbnail": "/img/sbirka/A88-engelbrecht.jpg",
-    "excerpt": "Stolní (přenosné) sluneční hodiny signované Engelbrecht, ze sbírky Hodinária Děčín. Karta je zatím v rozpracovaném stavu — podrobná identifikace přesné varianty a porovnání s typologií podle Patrika Pařízka 2015…",
+    "excerpt": "Stolní (přenosné) sluneční hodiny signované Engelbrecht, ze sbírky Hodinária Děčín. Přesná varianta zatím není určena (typologii popisuje Patrik Pařízek 2015, viz medailon dynastie).",
     "year": 1725,
     "lastModified": null,
     "imageCount": 1,
-    "wordCount": 209,
+    "wordCount": 175,
     "tags": [
       "vitrina-1-hlavni"
     ]
@@ -6888,7 +6888,7 @@
     "year": 1854,
     "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 19,
-    "wordCount": 1515
+    "wordCount": 1513
   },
   {
     "slug": "inv-P510-switch",
@@ -7065,7 +7065,7 @@
     "category": "sbirka",
     "podsekce": "karta",
     "thumbnail": null,
-    "excerpt": "Kuriózní hodiny vytvořené 3D tiskem s osmi krokovými motorky řízenými deskou Arduino Mega vyrobil podle návodu Hanse Andersona pan Jiří Spilka. Oživení a drobné rozšíření programu o rozpoznání letního času provedl pan…",
+    "excerpt": "Kuriózní hodiny vytvořené 3D tiskem s osmi krokovými motorky řízenými deskou Arduino Mega vyrobil podle návodu Hanse Anderssona pan Jiří Spilka. Oživení a drobné rozšíření programu o rozpoznání letního času provedl pan…",
     "year": null,
     "lastModified": null,
     "imageCount": 0,
@@ -7080,11 +7080,11 @@
     "title": "Timometer – historické americké časové razítko po roce 1903",
     "category": "projekty",
     "thumbnail": "/img/Timometer/f/foto_0008.jpg",
-    "excerpt": "V roce 2015 se na Aukru objevil Timometr a byl zakoupen soukromou osobou a umístěn v Hodináriu. Timometr se tak stane jedním ze dvou nejstarších \"píchaček\" v Hodináriu. AI k tomu dohledala následující informace:",
-    "year": 1899,
-    "lastModified": "2026-12-28T00:00:00.000Z",
+    "excerpt": "Timometer se objevil na Aukru, zakoupila ho soukromá osoba a byl umístěn v Hodináriu. Patří tu k nejstarším přístrojům, které tisknou čas.",
+    "year": 1851,
+    "lastModified": "2026-12-30T00:00:00.000Z",
     "imageCount": 11,
-    "wordCount": 380,
+    "wordCount": 212,
     "tags": [
       "pichacky",
       "mechanicke",
@@ -7633,7 +7633,7 @@
     "year": 1859,
     "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 3,
-    "wordCount": 245,
+    "wordCount": 244,
     "tags": [
       "hlavni-sal",
       "vezni",
@@ -7670,7 +7670,7 @@
     "year": null,
     "lastModified": null,
     "imageCount": 3,
-    "wordCount": 184,
+    "wordCount": 185,
     "tags": [
       "hlavni-sal",
       "vezni",
@@ -7688,7 +7688,7 @@
     "year": 1839,
     "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 2,
-    "wordCount": 214,
+    "wordCount": 215,
     "vyrobce": "Kohlert",
     "tags": [
       "hlavni-sal",
@@ -7951,11 +7951,11 @@
     "category": "sbirka",
     "podsekce": "karta",
     "thumbnail": "/img/decin/dalsi_stroje/thondel_restaurovany_stav.jpg",
-    "excerpt": "Torzo věžních hodin z dílny Rudolfa Thöndela v Uničově (Mährisch Neustadt), datovaných podle signatury do druhé poloviny prvního desetiletí 20. století („Thöndel Rud. 191? Mähr. Neustat.“). Hodiny zřejmě přežily požár…",
+    "excerpt": "Torzo věžních hodin z dílny Rudolfa Thöndela v Uničově (Mährisch Neustadt), datovaných podle signatury do druhého desetiletí 20. století („Thöndel Rud. 191? Mähr. Neustat.“). Hodiny zřejmě přežily požár místa, kde byly…",
     "year": null,
     "lastModified": "2026-12-26T00:00:00.000Z",
     "imageCount": 2,
-    "wordCount": 105,
+    "wordCount": 103,
     "vyrobce": "Rudolf Thöndel (firma Thöndel, Uničov)",
     "tags": [
       "hlavni-sal",

@@ -10,7 +10,7 @@ sourceCharset: "utf-8"
 scrapedAt: "2026-05-01T15:16:06.917Z"
 manualEdit: true
 author: "Český spolek horologický"
-tldr: 'Vřetenový čtvrťový stroj nejspíše z dob třicetileté války s pozdější dostavbou čtvrťového rámu — signatura na přídavku není autorská, ale opravářská; restaurován bez doplňování chybějících částí.'
+tldr: 'Vřetenový čtvrťový stroj nejspíše z dob třicetileté války s pozdější dostavbou čtvrťového rámu — signatura na přídavku není autorská, ale opravářská; při restaurování byly chybějící části doplněny.'
 tags:
   - hlavni-sal
   - vezni

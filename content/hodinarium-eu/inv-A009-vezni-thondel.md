@@ -39,7 +39,7 @@ thumbnail: '/img/decin/dalsi_stroje/thondel_restaurovany_stav.jpg'
 
 ![Věžní hodiny Thöndel — nálezový stav, silně zkorodovaný litinový rám na ponku v dílně, chybějící mosazné součásti (krokové kolo, ložiska), úlomky rezavého plechu vedle stroje](/img/decin/dalsi_stroje/thondel_nalezovy_stav.jpg)
 
-Torzo věžních hodin z dílny [Rudolfa Thöndela](/hodinari/thondel) v Uničově (Mährisch Neustadt), datovaných podle signatury do druhé poloviny prvního desetiletí 20. století („Thöndel Rud. 191? Mähr. Neustat.“). Hodiny zřejmě přežily **požár** místa, kde byly instalovány — svědčí pro to chybějící mosazné součásti (krokové kolo, ložiska), které se v žáru roztavily. Zachovala se část s chodovým [soukolím](/slovnik/soukoli) a jedním bitím. Druhé bití chybí, po pádu ve věži se urazil litinový rám.
+Torzo věžních hodin z dílny [Rudolfa Thöndela](/hodinari/thondel) v Uničově (Mährisch Neustadt), datovaných podle signatury do druhého desetiletí 20. století („Thöndel Rud. 191? Mähr. Neustat.“). Hodiny zřejmě přežily **požár** místa, kde byly instalovány — svědčí pro to chybějící mosazné součásti (krokové kolo, ložiska), které se v žáru roztavily. Zachovala se část s chodovým [soukolím](/slovnik/soukoli) a jedním bitím. Druhé bití chybí, po pádu ve věži se urazil litinový rám.
 
 Stroj byl restaurován jako **muzejní památka** — chybějící mosazné součásti se vědomě nedoplňovaly, aby zůstal čitelný osud exponátu. Litinové prvky jsou natřeny **zelenou barvou se zlatým zvýrazněním** nápisů a hran — charakteristickou estetikou Thöndelovy uničovské produkce.
 

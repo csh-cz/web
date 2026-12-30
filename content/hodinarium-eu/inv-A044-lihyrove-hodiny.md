@@ -23,6 +23,6 @@ karta:
 thumbnail: '/img/sbirka/A044-lihyrove.jpg'
 ---
 
-::photo{src="/img/sbirka/A044-lihyrove.jpg" alt="Lihýřové hodiny v Hodináriu Děčín — replika raně středověkého kolečkového stroje na dřevěném rámu s vodorovným lihýřem (foliotem) nahoře, mosaznými koly a závažím na lanku" class="img-standalone" author="Mirek Baudisch"}
+::photo{src="/img/sbirka/A044-lihyrove.jpg" alt="Lihýřové hodiny v Hodináriu Děčín — replika středověkého kolečkového stroje na dřevěném rámu s vodorovným lihýřem (foliotem) nahoře, mosaznými koly a závažím na lanku" class="img-standalone" author="Mirek Baudisch"}
 
-Vystavený stroj představuje konstrukci raně středověkých hodin z počátku vývoje kolečkových hodin. Nejstarší stroje měly pouze tři kola: hlavní s bubnem, na který se namotávalo lanko se závažím, kolo krokové, spolu s [lihýřem](/slovnik/lihyr) určující dobu kyvu, a kolo hodinové, nesoucí ručku ukazující hodiny. Později se vkládalo další kolo mezilehlé, což prodloužilo dobu chodu hodin. Vystavené hodiny jsou již z této fáze vývoje.
+Vystavený stroj představuje konstrukci středověkých hodin z počátku vývoje kolečkových hodin. Nejstarší stroje měly pouze tři kola: hlavní s bubnem, na který se namotávalo lanko se závažím, kolo krokové, spolu s [lihýřem](/slovnik/lihyr) určující dobu kyvu, a kolo hodinové, nesoucí ručku ukazující hodiny. Později se vkládalo další kolo mezilehlé, což prodloužilo dobu chodu hodin. Vystavené hodiny jsou již z této fáze vývoje.

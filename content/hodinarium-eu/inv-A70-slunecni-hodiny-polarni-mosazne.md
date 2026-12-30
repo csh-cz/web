@@ -18,8 +18,8 @@ karta:
 thumbnail: '/img/sbirka/A70-polarni-mosazne.jpg'
 ---
 
-::photo{src="/img/sbirka/A70-polarni-mosazne.jpg" alt="Polární sluneční hodiny mosazné ve sbírce Hodinária Děčín — rovníkový (polární) typ slunečních hodin v mosazném provedení" class="img-standalone" author="Zdeňka Baudischová"}
+::photo{src="/img/sbirka/A70-polarni-mosazne.jpg" alt="Rovníkové sluneční hodiny mosazné ve sbírce Hodinária Děčín — rovníkový typ slunečních hodin v mosazném provedení" class="img-standalone" author="Zdeňka Baudischová"}
 
-**Polární (rovníkové) sluneční hodiny** v mosazném provedení — protějšek plechové varianty [A69](/sbirka/karta/inv-A69-slunecni-hodiny-polarni-plechove/). Hodinová stupnice leží v rovině rovnoběžné s rovníkem, gnomon míří k nebeskému pólu.
+**Rovníkové sluneční hodiny** (v inventáři vedené jako „polární“) v mosazném provedení — protějšek plechové varianty [A69](/sbirka/karta/inv-A69-slunecni-hodiny-polarni-plechove/). Hodinová stupnice leží v rovině rovnoběžné s rovníkem, gnomon míří k nebeskému pólu.
 
 *Foto Zdeňka Baudischová, sbírka Hodinária Děčín (Český spolek horologický).*

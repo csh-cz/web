@@ -22,7 +22,7 @@ karta:
   stav: "funkční"
 ---
 
-Kuriózní hodiny vytvořené 3D tiskem s osmi krokovými motorky řízenými deskou **Arduino Mega** vyrobil podle návodu **Hanse Andersona** pan **Jiří Spilka**. Oživení a drobné rozšíření programu o rozpoznání letního času provedl pan Petr Král.
+Kuriózní hodiny vytvořené 3D tiskem s osmi krokovými motorky řízenými deskou **Arduino Mega** vyrobil podle návodu **Hanse Anderssona** pan **Jiří Spilka**. Oživení a drobné rozšíření programu o rozpoznání letního času provedl pan Petr Král.
 
 Původní řešení nemá uživatelskou možnost přesného nastavení času do modulu **RTC DS3231** (udávaná nepřesnost je 1 minuta za rok; nastavit je třeba i po výměně baterie). Autor k tomu sdílí prográmek, který do RTC nastaví čas zadaný při překladu — to však příliš přesně nejde.
 

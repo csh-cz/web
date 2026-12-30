@@ -24,9 +24,8 @@ karta:
   majitel: "zápůjčka"
   vztahKeSbirce: "zápůjčka"
   stav: "funkční"
-  rokVyroby: "1824"
   krokJicihoStroje: "Grahamův krok"
-  biciStroje: "hodinové"
+  biciStroje: "čtvrťové + hodinové"
   adaptaceProVystavu: "Stroj má Grahamův krok, řízený nepůvodním kyvadlem."
 ---
 

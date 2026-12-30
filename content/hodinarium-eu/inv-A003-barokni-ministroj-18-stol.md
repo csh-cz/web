@@ -10,6 +10,7 @@ karta:
   datace: přelom 17. a 18. století
   signatura: ''
   biciStroje:
+    - čtvrťové
     - hodinové
   kyvadlo: ~90 cm
   ciselnik: ''

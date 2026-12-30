@@ -29,7 +29,7 @@ Stará stránka je zde.
 - 27\. 3. 2025 [Polofunkkční model atomových hodin pro Hodinárium](https://hodinarium-eu.pages.dev/projekty/fake-atomove-hodiny)
 - 24\. 12. 2024 [Rubidiový oscilátor PRS10](https://hodinarium-eu.pages.dev/projekty/prs10)
 - 28\. 11. 2024 Aktualizované stránky [Atomové hodiny a hodinky](https://hodinarium-eu.pages.dev/projekty/atomove-kapesni) a [Arduino s přesným časem](https://hodinarium-eu.pages.dev/projekty/arduino-pps)
-- 9\. 6. 2024 [Nový exponát - hodiny Time Slider konstrukce Hans Anderson](https://hodinarium-eu.pages.dev/projekty/time-slider)
+- 9\. 6. 2024 [Nový exponát - hodiny Time Slider konstrukce Hans Andersson](https://hodinarium-eu.pages.dev/projekty/time-slider)
 - 15\. 3. 2024 [Elektrárenské hodiny LAPLACE](https://hodinarium-eu.pages.dev/zajimavosti/laplace) Doplnění informací.
 - 15\. 3. 2024 [Radiotelegrafické časové signály](https://hodinarium-eu.pages.dev/projekty/radiotelegraficke-signaly)
 - 16\. 12. 2023 [NTP mysteriózní hodiny](https://hodinarium-eu.pages.dev/projekty/ntph)

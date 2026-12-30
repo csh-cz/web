@@ -29,11 +29,7 @@ karta:
   rokVyroby: "1931"
   ram: "litinový"
   krokJicihoStroje: "Grahamův krok"
-  signatura: "FRANZ. X. BEITEL B"
-  puvodniUmisteni:
-    objekt: "kostele Sv. Mikuláše v Odrách nebo na Slovensku"
-    typObjektu: "kostel"
-    obec: "kostele Nanebovzatia"
+  signatura: "FRANZ. X. BEITEL BÄRN Mähren"
 ---
 
 ::photo{src="/img/vezni/007a-beitel.jpg" alt="věžní hodiny Franz X. Beitel z Moravského Berouna (1931, výr. č. 68) — masivní litinový rám se dvěma rozpěrnými sloupky, Grahamův krok s kotvou krátkoramennou, jeden hodinový bicí stroj, kontrolní číselníček na hodinovém stroji" author="Miroslav Baudisch"}

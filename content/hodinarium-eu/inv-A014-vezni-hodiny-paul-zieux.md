@@ -30,7 +30,7 @@ karta:
   stav: "funkční"
   rokVyroby: "1770"
   krokJicihoStroje: "Amantův kolíčkový krok"
-  biciStroje: "hodinové"
+  biciStroje: "půlové"
   adaptaceProVystavu: "Stroj byl opraven a nakonzervován, doplněny chybějící části, např. závěs kyvadla s kompletním kyvadlem a natahovací klika k původnímu pastorku."
 thumbnail: '/img/vezni/014a-paul-zieux.jpg'
 ---

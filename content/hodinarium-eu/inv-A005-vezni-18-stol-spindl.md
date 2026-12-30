@@ -47,7 +47,7 @@ karta:
 
 Do expozice Věžního muzejíčka v Soběslavi byl v roce 2012 zapůjčen vřetenový stroj věžních hodin z kostela Nanebevzetí Panny Marie z nedaleké obce Budislav. Stroj byl před mnoha lety demontován a nahrazen mechanickým [strojem Hainz](/sbirka/karta/inv-A017-vezni-hainz). Byl v chodu, vyžadoval však pravidelné ruční [natahování](/slovnik/natah), což je možná zábava pro hodinářského nadšence, méně to vyhovuje jako povinnost. V současné době je odstaven i stroj Hainz a hodiny ovládá elektrický stroj.
 
-Obec Budislav s místními částmi Zálužím u Budislavě a Hlavňov se nachází 11 km severně od Soběslavi směrem ke Kamenici nad Lipou. První zmínka o vsi pochází z roku 1357, kdy na tomto místě byla založena osada vladykou Budislavem. Původní vladycká tvrz byla roku 1754 přestavěna a na jejím místě dnes stojí zámek.
+Obec Budislav s místními částmi Záluží u Budislavě a Hlavňov se nachází 11 km severně od Soběslavi směrem ke Kamenici nad Lipou. První zmínka o vsi pochází z roku 1357, kdy na tomto místě byla založena osada vladykou Budislavem. Původní vladycká tvrz byla roku 1754 přestavěna a na jejím místě dnes stojí zámek.
 
 ![Kostel Nanebevzetí Panny Marie v Budislavi](/img/vez/Budislav/f/kostel.jpg)
 
