@@ -128,7 +128,7 @@ V původních plánech pro tisk 3D hodin byl předpokládán jednoduchý řídí
 
 Při nastavování se ručičky pohybují kratší cestou po i proti směru. Přestože je v hodinách algoritmus pro omezení vlivu vůlí v převodech, může střídání směru přinést odchylku v postavení ručiček. Rozdíl může nastat, když dojde k vypnutí proudu právě v okamžiku pohybu ručiček. Proto se stav ukládá v polovině pohybu.
 
-Pro určitou možnost kompenzace případných chyb je možné zavést korekční konstantu, která představuje přidání cyklů každou hodinu. Pro představu uvádím, že jedna minuta u hodin s magnetickým převodem má 64 cyklů, u reálných převodů 102,4 cyklů. Korekce se zadává přímo do URL, tedy například 192.168.4.1/korekce?k=2 znamená přidat každou minutu dva cykly. Za normálních okolností by měla být korekce nulová.
+Pro určitou možnost kompenzace případných chyb je možné zavést korekční konstantu, která představuje přidání cyklů každou hodinu. Pro představu uvádím, že jedna minuta u hodin s magnetickým převodem má 64 cyklů, u reálných převodů 102,4 cyklů. Korekce se zadává přímo do URL, tedy například 192.168.4.1/korekce?k=2 znamená přidat každou hodinu dva cykly. Za normálních okolností by měla být korekce nulová.
 
 ## Obvyklý význam kontrolních LED
 
