@@ -27,7 +27,7 @@ prekladyFr:
   - term: pignon de centre
     genus: m
   - term: pignon de minuterie
-    genus: f
+    genus: m
 definice: 'Pastorek na centrálním hřídeli stroje, který přijímá pohyb z [hnacího kola](/slovnik/hnaci-kolo) (případně přes mezilehlá přísadní kola) a předává ho [minutovému kolu](/slovnik/minutove-kolo). U strojů s **krátkou dobou chodu** (Martínek–Řehoř 1964: jednodenní) zabírá hnací kolo přímo do minutového pastorku — II. soukolí má pak jednu záběrovou dvojici. U **delších dob chodu** se mezi hnacím kolem a minutovým pastorkem vkládají přísadní kola.'
 pribuzne:
   - pastorek

@@ -5,14 +5,14 @@ kategorie: mechanika
 varianty:
   - term: astronomický číselník
     status: preferred
-    note: 'Souhrnný český odborný termín — ciferník, který kromě hodinového času zobrazuje astronomické údaje (poloha Slunce/Měsíce v zvířetníku, východ/západ Slunce, fáze Měsíce, druhy historického času, kalendárium). Klíčová česká monografie: **Horský 1988** *Pražský orloj* (primární pramen, na ní stojí pozdější autoři).'
+    note: 'Souhrnný český odborný termín — ciferník, který kromě hodinového času zobrazuje astronomické údaje (poloha Slunce/Měsíce ve zvířetníku, východ/západ Slunce, fáze Měsíce, druhy historického času, kalendárium). Klíčová česká monografie: **Horský 1988** *Pražský orloj* (primární pramen, na ní stojí pozdější autoři).'
     doloženo: 'Horský 1988 (klíčový), Pakosta 2007, Hadravová/Hadrava 2009. Šolc 2009 a Křížek 2009 jako sekundární astronomické zjednodušení.'
   - term: orlojní číselník
     status: admitted
     note: 'Synonymum — *číselník orloje* (Táborský 1570 *Sprawa o orlogi prasskem*). Důraz na propojení s orlojní mechanikou.'
   - term: astroláb (na orloji)
     status: admitted
-    note: 'V Šolcově (2009) zjednodušené klasifikaci typ A — *číselníky, jejichž základ tvoří astroláb*. Vychází ze stereografické projekce nebeské sféry do roviny. Pozn.: Šolcova klasifikace je astronomické zjednodušení Horského (1988) podrobnější typologie.'
+    note: 'V Šolcově (2009) zjednodušené klasifikaci typ A — *číselníky, jejichž základ tvoří astroláb*. Vychází ze stereografické projekce nebeské sféry do roviny. Pozn.: Šolcova klasifikace zjednodušuje podrobnější typologii Horského (1988).'
   - term: planisférium
     status: admitted
     note: 'Hadravová/Hadrava 2009 — rovinný *planisférický astroláb* (na rozdíl od sférického). Stupnice zobrazuje celou oblohu (nebo její podstatnou část) jako 2D obraz.'
@@ -37,7 +37,7 @@ prekladyFr:
   - term: astrolabe planisphérique
     genus: m
     zdroj: 'FR technický (Ungerer 1931 *Les horloges astronomiques et monumentales*).'
-definice: 'Číselník, který kromě hodinového času zobrazuje **astronomické údaje** — polohu Slunce a Měsíce ve znameních zvěrokruhu, jejich východy a západy, délku světlého dne a noci, fáze Měsíce, případně horizont, soumrak a kalendárium. Liší se od běžného číselníku tím, že není primárně časovým ukazatelem, ale **kosmografickou konvencí** (zobrazení pozorovatelné oblohy), nikoli kosmologickým modelem (teorií struktury vesmíru) — geocentrické uspořádání orloje je technické řešení pozičního zobrazení, ne tvrzení o povaze kosmu (viz Olivová 2013). V české literatuře je klíčovou monografií **Horský 1988** *Pražský orloj* (NTM); francouzskou tradici reprezentuje Ungerer 1931. **Šolc 2009** zjednodušuje Horského podrobnou klasifikaci na 4 typy: (A) **astroláb / planisférium** — stereografická projekce nebeské sféry do roviny (Praha, Stralsund, Bern, St. Omer); (B) **centrální kruhy s rafijemi** bez planisféria (Padova, Heilbronn); (C) **smíšený typ** (Ulm); (D) **anglický typ** s otočnými kruhy a pevným ukazatelem (Exeter, Ottery). Italský úzus má vlastní variantu se 4 otočnými soustřednými kruhy (Brescia, Mantova, Cremona, Benátky, Clusone). **Pražský orloj** (typ A, projekce ze severního pólu) je vzorovým příkladem — astroláb dokumentovaný k roku 1410, kalendářní deska doplněná v 15. století (dnes Mánesova z 1865). Restauratér **Skála 2013** dokumentuje konstrukční odchylky in situ.'
+definice: 'Číselník, který kromě hodinového času zobrazuje **astronomické údaje** — polohu Slunce a Měsíce ve znameních zvěrokruhu, jejich východy a západy, délku světlého dne a noci, fáze Měsíce, případně horizont, soumrak a kalendárium. Liší se od běžného číselníku tím, že není primárně časovým ukazatelem, ale **kosmografickou konvencí** (zobrazení pozorovatelné oblohy), nikoli kosmologickým modelem (teorií struktury vesmíru) — geocentrické uspořádání orloje je technické řešení pozičního zobrazení, ne tvrzení o povaze kosmu (viz Olivová 2013). V české literatuře je klíčovou monografií **Horský 1988** *Pražský orloj* (Panorama); francouzskou tradici reprezentuje Ungerer 1931. **Šolc 2009** zjednodušuje Horského podrobnou klasifikaci na 4 typy: (A) **astroláb / planisférium** — stereografická projekce nebeské sféry do roviny (Praha, Stralsund, Bern, St. Omer); (B) **centrální kruhy s rafijemi** bez planisféria (Padova, Heilbronn); (C) **smíšený typ** (Ulm); (D) **anglický typ** s otočnými kruhy a pevným ukazatelem (Exeter, Ottery). Italský úzus má vlastní variantu se 4 otočnými soustřednými kruhy (Brescia, Mantova, Cremona, Benátky, Clusone). **Pražský orloj** (typ A, projekce ze severního pólu) je vzorovým příkladem — astroláb dokumentovaný k roku 1410, kalendářní deska doplněná v 15. století (dnes Mánesova z 1865). Restaurátor **Skála 2013** dokumentuje konstrukční odchylky in situ.'
 pribuzne:
   - ciselnik
   - barokni-ciselnik
@@ -50,7 +50,7 @@ references:
   - bibKey: solcEvropskeAstronomickeOrloje2009
     title: 'Šolc M., *Evropské astronomické orloje*. Pokroky matematiky, fyziky a astronomie 54, 2009, č. 4, s. 325–356.'
     citace: '„V analogii s jeho [Horským], v podrobnostech jemněji vypracovanou klasifikací, budeme nadále rozeznávat tyto typy astronomických číselníků: A Číselníky, jejichž základ tvoří astroláb, resp. planisférium, vzniklé stereografickou projekcí nebeské sféry do roviny číselníku. … B Číselníky s centrálními kruhy, na nichž údaje ukazují rafije, tedy bez planisféria (Padova, Heilbronn). C Typ smíšený, který má centrální kruhy i planisférium (Ulm). D Nejčastěji v Anglii se vyskytuje ještě jeden typ číselníku, bez pohyblivých rafijí, ale s otočnými kruhy nesoucími čísla a znamení, na nichž ukazuje pevný ukazatel (Exeter, Ottery)."'
-    note: 'Astronomické zjednodušení Horského (1988) klasifikace na 4 typy A-D. Autor: Martin Šolc, astronom, Astronomický ústav UK. Plný text DML-CZ: http://dml.cz/dmlcz/141925. **Pozn. ke kritičnosti**: užitečné jako přístupný přehled, ale pro vědecké citace preferuj přímý odkaz na Horský 1988 (primární pramen, na němž Šolc staví bez nezávislého ověření v exponátech).'
+    note: 'Astronomické zjednodušení Horského (1988) klasifikace na 4 typy A-D. Autor: Martin Šolc, astronom, Astronomický ústav UK. Plný text DML-CZ: http://dml.cz/dmlcz/141925. Přístupný přehled; Šolc staví na Horském 1988 bez vlastního ohledání exponátů.'
     key: solc-2009
   - bibKey: solcEvropskeAstronomickeOrloje2009
     title: 'Šolc M., *Evropské astronomické orloje*. 2009 — Pražský orloj jako typ A.'
@@ -75,7 +75,7 @@ references:
   - bibKey: krizek600LetPrazskeho2009
     title: 'Křížek M., *600 let Pražského orloje*. 2009.'
     citace: '„Italské hodiny, kterým se u nás říkalo „staročeské“. Den se dělil na 24 hodin, ale 0 či 24 hodin bylo v okamžiku západu Slunce. V tu chvíli orloj skutečně odbíjel 24 úderů. Na orloji je proto umístěn vnější ciferník, zvaný „čtyřiadvacetník“, který se musel během roku natáčet, pokud se chtělo zachovat pravidlo, aby Slunce bylo na orloji vždy v poledne nejvýš."'
-    note: 'Křížek (matematik, Matematický ústav AV ČR) vysvětluje čtyřiadvacetník. **Pozn. ke kritičnosti**: přebírá Horského 1988 bez nezávislého ověření, místy zaměňuje kosmografickou konvenci za kosmologický model. Pro primární pramen viz Horský 1988 přímo.'
+    note: 'Křížek (matematik, Matematický ústav AV ČR) vysvětluje čtyřiadvacetník. Vychází z Horského 1988, místy zaměňuje kosmografickou konvenci za kosmologický model.'
     key: krizek-2009
   - bibKey: pakostaSTOLETLITOMYSLSKEHO
     title: 'Pakosta, *STO LET LITOMYŠLSKÉHO ORLOJE 1907–2007*. 2007.'
@@ -88,7 +88,7 @@ references:
     key: skala-2013-nepresnosti
   - bibKey: krizekAstronomickeOmylyProvazejici2010
     title: 'Křížek M., Šolc M., *Astronomické omyly provázející pražský orloj*. 2010.'
-    note: 'Sekundární analýza z pozice moderní astronomické přesnosti. **Pozn. ke kritičnosti**: titulní frázování „omyly“ je tendenční — středověký řemeslník neměl nástroje pro přesnost požadovanou autory. Pro epistemologické rámování viz Olivová 2013 (orloj je „veliké středověké planetárium“, ne přesný měřič). Pro reálné konstrukční odchylky viz Skála 2013 (restaurátorský pohled in situ).'
+    note: 'Sekundární analýza z pozice moderní astronomické přesnosti. Titulní frázování „omyly“ je tendenční — středověký řemeslník neměl nástroje pro přesnost požadovanou autory. Pro epistemologické rámování viz Olivová 2013 (orloj je „veliké středověké planetárium“, ne přesný měřič). Pro reálné konstrukční odchylky viz Skála 2013 (restaurátorský pohled in situ).'
     key: krizek-solc-2010
   - bibKey: sandlerPlanetniHodinyPrazskeho2013
     title: 'Sandler K., *Planetní hodiny pražského orloje a trisekce úhlu*. Pokroky matematiky, fyziky a astronomie 2013.'
@@ -109,13 +109,13 @@ references:
     key: ungerer-1931
   - bibKey: horskyPrazskyOrloj1988
     title: 'Horský Z., *Pražský orloj*. Praha: Panorama, 1988.'
-    note: '**KLÍČOVÁ PRIMÁRNÍ MONOGRAFIE.** Zdeněk Horský (1929-1988), astronom z Astronomického ústavu ČSAV, věnoval orloji systematickou pozornost od 60. let. Provedl podrobnou klasifikaci evropských astronomických orlojů založenou na detailním srovnání primárních pramenů a fyzických exponátů. **Pro vědecké citace preferuj Horského přímo**, ne pozdější sekundární zjednodušení (Šolc 2009, Křížek 2009/2010).'
+    note: 'Základní česká monografie. Zdeněk Horský (1929-1988), astronom z Astronomického ústavu ČSAV, věnoval orloji systematickou pozornost od 60. let. Provedl podrobnou klasifikaci evropských astronomických orlojů založenou na detailním srovnání primárních pramenů a fyzických exponátů. Pozdější přehledy (Šolc 2009, Křížek 2009/2010) z ní vycházejí.'
     key: horsky-1988
 ---
 
 ## Výklad
 
-**Astronomický číselník** je ciferník, který kromě hodinového času zobrazuje i **astronomické údaje** — polohu Slunce a Měsíce v zvířetníku, jejich východy a západy, délku světlého dne a noci, fáze Měsíce, případně horizont, soumrak a kalendárium. Liší se od běžného číselníku zásadně — místo aby „říkal **kolik je hodin**“, **„říká, jak je člověk zasazen do rytmu nebe“**.
+**Astronomický číselník** je ciferník, který kromě hodinového času zobrazuje i **astronomické údaje** — polohu Slunce a Měsíce ve zvířetníku, jejich východy a západy, délku světlého dne a noci, fáze Měsíce, případně horizont, soumrak a kalendárium. Liší se od běžného číselníku zásadně — místo aby „říkal **kolik je hodin**“, **„říká, jak je člověk zasazen do rytmu nebe“**.
 
 ### Epistemologická poznámka — kosmografie, ne kosmologie
 
@@ -124,7 +124,7 @@ V české literatuře se astronomický číselník (zejména Pražský orloj) ob
 - **Kosmologie** = teorie struktury a vzniku vesmíru (geocentrický vs heliocentrický model, ptolemajovský vs koperníkovský)
 - **Kosmografie** = popis a zobrazení pozorovatelné oblohy (mapa, atlas, astrolábová projekce)
 
-Středověký orloj **NEvyhlašuje kosmologickou tezi** — geocentrické uspořádání ručiček je technické řešení **pozičního zobrazení** (z hlediska pozorovatele na Zemi se ostatní tělesa skutečně pohybují kolem něj). Pražský orloj zůstal funkční i po koperníkovské revoluci (1543) — protože jeho předmětem **není pravda o povaze kosmu, ale praktická demonstrace zdánlivého pohybu**. Olivová 2013 to formuluje výslovně: orloj je „**veliké středověké planetárium**“, jehož cílem je demonstrovat pohyb, ne přesně měřit.
+Středověký orloj **nevyhlašuje kosmologickou tezi** — geocentrické uspořádání ručiček je technické řešení **pozičního zobrazení** (z hlediska pozorovatele na Zemi se ostatní tělesa skutečně pohybují kolem něj). Pražský orloj zůstal funkční i po koperníkovské revoluci (1543) — protože jeho předmětem **není pravda o povaze kosmu, ale praktická demonstrace zdánlivého pohybu**. Olivová 2013 to formuluje výslovně: orloj je „**veliké středověké planetárium**“, jehož cílem je demonstrovat pohyb, ne přesně měřit.
 
 Tento rozdíl je v české literatuře občas rozmlžen (Pakosta 2007: „znázorňuje geocentrický model vesmíru“; podobně Křížek 2009). **Korektnější je popisovat orloj jako kosmografickou konvenci**, ne kosmologický model.
 
@@ -140,13 +140,13 @@ Francouzskou klasickou tradici reprezentuje **Alfred Ungerer** *Les horloges ast
 - Některá tvrzení (např. detaily konstrukce čtyřiadvacetníku, datace, autorství) přebírá bez nezávislého ověření
 - Šolcova klasifikace **zjednodušuje** Horského typologii — pro vědecké citace je primárním pramenem Horský, Šolc 2009 jen jako dostupný plnotextový přehled (DML-CZ)
 
-Podobně **Křížek 2009** *600 let Pražského orloje* a **Křížek/Šolc 2010** *Astronomické omyly provázející pražský orloj* — autoři jsou matematici z Matematického ústavu AV ČR, jejich přístup je z pozice **moderní astronomické přesnosti**, ne středověké horologie. Frázování „omyly“ je tendenční (viz Olivová 2013 — orloj nemá demonstrovat přesnost na sekundy).
+Podobně **Křížek 2009** *600 let Pražského orloje* a **Křížek/Šolc 2010** *Astronomické omyly provázející pražský orloj* — Křížek je matematik z Matematického ústavu AV ČR, Šolc astronom z Astronomického ústavu UK; jejich přístup vychází z pozice **moderní astronomické přesnosti**, ne středověké horologie. Frázování „omyly“ je tendenční (viz Olivová 2013 — orloj nemá demonstrovat přesnost na sekundy).
 
 Pro restaurátorský pohled in situ je nezastupitelný **Petr Skála** (*Nepřesnosti v konstrukci původního astrolábu staroměstského orloje*, 2013) — autor jako restaurátor pracoval přímo na stroji a dokumentuje skutečné konstrukční odchylky.
 
 ## Typologie astronomických číselníků (Horský 1988 / Šolcovo zjednodušení 2009)
 
-> **Pozn. k autoritě:** níže uvedená klasifikace A-D je Šolcovo (2009) zjednodušení podrobnější klasifikace z Horského *Pražského orloje* (1988). Pro vědeckou práci preferuj přímý odkaz na Horského. Šolcova verze je užitečná jako přístupný plnotextový přehled (DML-CZ).
+> **Pozn. k autoritě:** níže uvedená klasifikace A-D je Šolcovo (2009) zjednodušení podrobnější klasifikace z Horského *Pražského orloje* (1988). Šolcova verze je dostupná jako plnotextový přehled (DML-CZ).
 
 ### Typ A — astroláb / planisférium
 
@@ -158,8 +158,8 @@ Pro restaurátorský pohled in situ je nezastupitelný **Petr Skála** (*Nepřes
 
 Existují **dvě varianty projekce**:
 
-- **Ze severního pólu** — vnější okraj číselníku = obratník Raka, střed = obratník Kozoroha. Symbol Slunce vykonává v létě **velký oblouk** mezi východem a západem podél obratníku Raka, v zimě **malý oblouk** podél obratníku Kozoroha. Příklady: **Praha, Stralsund, Bern**.
-- **Z jižního pólu** — opačně: obratník Kozoroha na okraji, obratník Raka u středu. V létě tedy Slunce vykoná **malý oblouček**, v zimě **největší oblouk** po okraji. Toto uspořádání je typické pro **ruční astroláby**; ze orlojů např. **St. Omer**.
+- **Ze severního pólu** — vnější okraj číselníku = obratník Raka, vnitřní kružnice = obratník Kozoroha. Symbol Slunce vykonává v létě **velký oblouk** mezi východem a západem podél obratníku Raka, v zimě **malý oblouk** podél obratníku Kozoroha. Příklady: **Praha, Stralsund, Bern**.
+- **Z jižního pólu** — opačně: obratník Kozoroha na okraji, obratník Raka u středu. V létě tedy Slunce vykoná **malý oblouček**, v zimě **největší oblouk** po okraji. Toto uspořádání je typické pro **ruční astroláby**; z orlojů např. **St. Omer**.
 
 V obou případech je kruhový zvířetník upevněn na středové hřídeli **excentricky** — vnější okraj (ekliptika) se dotýká soustředných kružnic obratníků Raka a Kozoroha. Hřídel se otáčí jednou za **hvězdný den** (cca 23 h 56 m), zatímco sluneční rafije vykoná jednu otáčku za **střední sluneční den** (24 h).
 
@@ -184,9 +184,9 @@ Příklad: **Ulm**.
 
 Příklady: **Exeter, Ottery St. Mary**.
 
-### Italská varianta (typ B s 4 soustřednými kruhy)
+### Italská varianta (4 otočné soustředné kruhy)
 
-Italský úzus má specifickou variantu typu B:
+Italský úzus má specifickou variantu, která se otočnými kruhy a pevným ukazatelem podobá typu D:
 
 > „Italský typ orloje má většinou **4 otočné soustředné kruhy**, které nesou tyto stupnice: Největší má po obvodu **hodiny I–XXIV** anebo dvakrát po sobě **I–XII**, které se odečítají proti **pevně umístěnému ukazateli** (např. na zdi). … Jen jeden jediný orloj má excentrický astroláb – na věži v **Mantově**."
 > — ŠOLC, M. 2009.
@@ -224,9 +224,9 @@ Pozn.: Pakostova formulace „znázorňuje geocentrický model vesmíru“ je **
 
 | Prvek | Význam |
 |---|---|
-| **Pevný střed** | Země; nepohyblivý znak Starého Města pražského do 1648 |
-| **Otáčející se prstenec zvěrokruhu** | Mánesovy postavy 1865; otáčí se za hvězdný den (~23 h 56 m) |
-| **Rafije Slunce + Měsíc + hvězdná ručička** | Hvězdná ručička s **lidskou rukou** na konci (Křížek 2009) |
+| **Pevný střed** | Země |
+| **Otáčející se prstenec zvěrokruhu** | Otáčí se za hvězdný den (~23 h 56 m) |
+| **Rafije Slunce + Měsíc + hvězdná ručička** | Sluneční rafije nese na konci **pozlacenou ruku** (viz [ručka](/slovnik/ruka-orloje)); hvězdná ručička je zakončena hvězdičkou a ukazuje hvězdný čas |
 | **Vnější černý prstenec — čtyřiadvacetník** | Staročeské 24hodinové dělení; **musí se v průběhu roku natáčet** kvůli kolísání západu Slunce (viz [italské hodiny](/slovnik/italske-hodiny)) |
 | **Vnitřní stupnice — římské číslice I–XII** | Středoevropský čas (původně místní pravý sluneční čas; od 1912 SEČ) |
 | **Hodinové oblouky uvnitř kruhu** | Planetní (temporální) hodiny — Sandler 2013 |
@@ -266,7 +266,7 @@ Pražský orloj kombinuje:
 
 - *Chyba planetního číselníku olomouckého orloje*
 - *Anaforické hodiny* (související konstrukce)
-- *Giloš* (typografie)
+- *Giloš*
 - *Pobaltské orloje Wismar Lübeck* (paralelní typ A)
 
 ## Příbuzné termíny

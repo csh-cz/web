@@ -91,13 +91,13 @@ references:
 
 V kontextu odpovídá:
 - Sladkovského „vodítko“ = Berner *impulse pin*
-- Martínkův „vodítko“ = Berner *plateau-double* (= „[kotouček popudný](/slovnik/kotoucek-popudny) dvojitý“)
+- Martínkovo „vodítko“ = Berner *plateau-double* (= „[kotouček popudný](/slovnik/kotoucek-popudny) dvojitý“)
 
 ## Význam I — kámen (Sladkovský 1947, Bureš 1974)
 
 **Vodítko** v tomto významu je drobný kámen usazený svisle na [kotoučku popudném](/slovnik/kotoucek-popudny) hřídele [setrvačky](/slovnik/setrvacka). Materiál podle Sladkovského 1947: **granát, rubín nebo safír**; Berner doplňuje, že u **levných hodinek může být i ocelový**.
 
-### Funkce v kotvovém krou
+### Funkce v kotvovém kroku
 
 1. **Setrvačka kýve** a unáší s sebou kotouček popudný i s vodítkem.
 2. Při průchodu nulou vodítko **zapadne do vidličky kotvy** ([vidlice](/slovnik/vidlice)) — Bureš 1974: *„nastává náraz vodicího kamene na výřez na vidličce“* — je to první akusticky slyšitelný úder.

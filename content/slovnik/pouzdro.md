@@ -9,6 +9,7 @@ prekladyEn:
   - term: case
 prekladyFr:
   - term: boîte
+    genus: f
   - term: boîtier
     genus: m
 varianty:
@@ -23,7 +24,7 @@ pribuzne:
 
 ## Výklad
 
-Pouzdro v 19. století byla **samostatná řemeslná specializace** —
+Výroba pouzder byla v 19. století **samostatná řemeslná specializace** —
 **Gehäusemacher** (pouzdrář) byl odlišný hodinářský obor od
 **Uhrmacher** (hodinář, tvůrce stroje). Špatný 1882 výslovně
 v podtitulu slovníku dokumentuje obě řemesla: „Wörterbuch für **Uhr**-
@@ -35,18 +36,18 @@ pouzdra jsou často umělecká díla:
 > starožitných hodin naleznou v Uměleckoprůmyslovém museu v Praze
 > malou sbírku těchto skvostných uměleckých památek."
 
-Sladkovský 1947 dokumentuje **chronologii materiálů**:
+**Chronologie materiálů:**
 - **Železo** (do cca 1700) — kované, někdy zdobené
-- **Mosaz** (od 1600 zlatící, dominantní v 1700–1900)
-- **Drahé kovy** (zlato, stříbro) — luxury kapesní hodinky 1700–1930
+- **Mosaz** (od 1600 zlacená, dominantní v 1700–1900)
+- **Drahé kovy** (zlato, stříbro) — luxusní kapesní hodinky 1700–1930
 - **Ocel** (od 1920 sportovní, od 1970 mainstream)
 - **Titan** (od 1970 letectví, od 2000 luxury — Ochs und Junior, IWC)
 - **Keramika** (Rado 1986, Hublot 2005)
 
-**Šasi pouzdra:**
+**Části pouzdra:**
 - **Lugs** (rohy / chapadla) — výstupky pro řemínek
-- **Pendant** — kruh, kde se kdysi k pouzdru kapesní hodinky přivěsil
- řetízek; u náramkových obvykle kryt korunky (Špatný 1882: *Bügel*)
+- **Pendant** — krček pouzdra kapesních hodinek, v němž sedí korunka;
+ nese třmínek na řetízek (EN *bow*, DE *Bügel*)
 - **Crown guard** (od 1960, sportovní hodinky) — ochrana korunky před
  nárazem
 

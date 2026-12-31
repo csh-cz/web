@@ -10,6 +10,7 @@ prekladyEn:
   - term: crown
 prekladyFr:
   - term: couronne
+    genus: f
     zdroj: "Špatný 1882: Couronne → korunka"
 definice: "Otočný a vytahovatelný knoflík na pouzdru hodinek (typicky ve 3 hodinách u náramkových), kterým uživatel **natahuje pero** a **nastavuje čas** (případně datum, druhou časovou zónu, atd.). V moderních hodinkách obvykle dvou- nebo třípolohová."
 pribuzne:
@@ -29,19 +30,19 @@ natahovaly **klíčkem** přes otvor v pouzdře. Sladkovský 1947 popisuje
 > pochází z roku 1840 od firmy Bréguet v Paříži. V tomtéž roce
 > počala vyráběti továrna na hodinky [korunkové natahování]."
 
-Kompletní mechanism (korunka + závitek + ratchet) se ustálil kolem
+Kompletní mechanismus (korunka + závitek + ratchet) se ustálil kolem
 1845–1860, do běžné výroby přešel po 1870. **Klíčkové hodinky** se po
 1880 přestaly vyrábět v základní řadě (zůstaly jen u některých
 chronometrů a kapesních repeticí, kvůli tradici).
 
-Špatný 1882 dokumentuje terminologickou **trojici** v českých ekvivalentech:
+Špatný 1882 dokumentuje terminologickou **čtveřici** v českých ekvivalentech:
 - **Krone** → „koruna“ (obecně)
 - **Bügelkrone** → „korunka natahovací“ (s diminutivním tvarem pro
  kapesní hodinky)
 - **Couronne** (fr půjčené přes Švýcarsko) → „korunka“
 - **Remontoirkrone** → „korunka natahovací“ (=remontorky)
 
-**Funkce v moderní hodinkce:**
+**Funkce v moderních hodinkách:**
 1. **Pozice 0** (zatlačená) — natahování pera
 2. **Pozice 1** (vytažená částečně) — rychlé nastavení data / dne
 3. **Pozice 2** (vytažená plně) — nastavení času (často **stop-second**
@@ -51,7 +52,7 @@ U **GMT hodinek** (s druhou časovou zónou) je často **prostřední
 pozice** pro nezávislé nastavení 24-h ručky.
 
 U **diving watches** je korunka **šroubovací** (screw-down) pro
-vodotěsnost — uživatel ji musí odšroubovat než vytáhne.
+vodotěsnost — uživatel ji musí odšroubovat, než ji vytáhne.
 
 ## Příbuzné termíny
 

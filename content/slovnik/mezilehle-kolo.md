@@ -81,7 +81,7 @@ Typické počty zubů:
 
 Berner rozlišuje **dva významy „intermediate wheel“**:
 1. **going train (jicí soukolí)** — naše **mezilehlé kolo / třetí kolo** (synonymum *third wheel*).
-2. **strike train (bicí stroj)** — *„the wheel between the barrel and the pin wheel“* — to je ale jiné kolo, mezilehlé v BICÍM stroji, nikoli v jicím. V češtině v bicím kontextu spíše „[náběžné kolo](/slovnik/nabezne-kolo)“ nebo „mezilehlé bicí kolo“.
+2. **strike train (bicí stroj)** — *„the wheel between the barrel and the pin wheel“* — to je ale jiné kolo, mezilehlé v BICÍM stroji, nikoli v jicím. V češtině v bicím kontextu „přísadní kolo“ (viz [zdvižné kolo](/slovnik/zdvizne-kolo)).
 
 ## Příbuzné termíny
 

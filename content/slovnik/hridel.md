@@ -31,7 +31,7 @@ prekladyEn:
   - term: shaft
     zdroj: 'Obecnější EN termín pro velký hřídel'
   - term: axis
-    note: 'Pro tenkou osu (např. axis of the balance = hřídel setrvačky)'
+    note: 'Osa otáčení v obecném smyslu; hřídel setrvačky se anglicky nazývá balance staff.'
 prekladyFr:
   - term: arbre
     genus: m
@@ -39,7 +39,7 @@ prekladyFr:
   - term: axe
     genus: m
     zdroj: 'Pro tenkou osu'
-definice: 'Otáčející se válcová součást, na které sedí ozubená kola, pastorky, vacky, závaží nebo indikátory. Tvoří **kostru každého kola** hodinového stroje. Konce hřídele (čepy) jsou uložena v ložiscích (lůžkách) v plotnách rámu stroje.'
+definice: 'Otáčející se válcová součást, na které sedí ozubená kola, pastorky, vačky, bubny nebo indikátory. Tvoří **kostru každého kola** hodinového stroje. Konce hřídele (čepy) jsou uložena v ložiscích (lůžkách) v plotnách rámu stroje.'
 pribuzne:
   - hridelik-orloje
   - vos
@@ -61,15 +61,15 @@ references:
 
 ## Výklad
 
-**Hřídel** je otáčející se válcová součást — typicky **ocelová**, soustružená z jednoho kusu — na kterou se osazují ozubená kola, pastorky, vacky, hodinová závaží a indikátory (ručky, číselníky). Funkčně tvoří **kostru každého rotujícího prvku** hodinového stroje; konce hřídele (čepy) se otáčejí v ložiscích (lůžkách) v plotnách rámu.
+**Hřídel** je otáčející se válcová součást — typicky **ocelová**, soustružená z jednoho kusu — na kterou se osazují ozubená kola, pastorky, vačky, bubny a indikátory (ručky, číselníky). Funkčně tvoří **kostru každého rotujícího prvku** hodinového stroje; konce hřídele (čepy) se otáčejí v ložiscích (lůžkách) v plotnách rámu.
 
 ### Hlavní typy hřídelí v hodinovém stroji
 
-- **Hlavní hřídel ([královská hřídel](/slovnik/kralovska-hridel))** — největší, nese hnací kolo a lanový buben se závažím. U věžních strojů často kovaná, průměr 30–80 mm.
+- **Hlavní hřídel (hřídel hnacího kola)** — největší, nese hnací kolo a lanový buben se závažím. U věžních strojů často kovaná, průměr 30–80 mm.
+- **[Královská hřídel](/slovnik/kralovska-hridel)** — rozvádí pohyb od stroje věžních hodin k číselníkům.
 - **Mezilehlé hřídele soukolí** — nesou převodová kola a pastorky.
 - **Hřídel krokového kola** — nese [krokové kolo](/slovnik/krokove-kolo), které regulátor brzdí přes [krok](/slovnik/krok).
 - **Hřídel kotvy** (= osa kotvy) — krátká, otočná v jemných ložiscích.
-- **Hřídel kyvadla** (= závěs kyvadla) — u věžních hodin obvykle pásek perového závěsu.
 - **Hřídel ručky** — u dvou-/tříručkových číselníků **dutá** s vnitřním hřídelem (hodinová + minutová ručka koncentricky).
 
 ### Materiál a konstrukce
@@ -80,7 +80,7 @@ references:
 
 **Čepy** (zúžené konce hřídele) sedí v **lůžkách** (= ložiscích, [luožkách](/slovnik/luozko)): u hodinek z **rubínu / safíru**, u věžních hodin z **mosazi** nebo **litiny**, u středověkých strojů z **dřevěného lůžka** vyloženého olovem.
 
-### Staročeské synonymy
+### Staročeská synonyma
 
 - **[hřídelík](/slovnik/hridelik-orloje)** — zdrobnělina, Táborský 1570 pro tenké čepové osy malých indikátorů orloje.
 - **[vos](/slovnik/vos)** — staročeský pravopis slova „osa“ s protetickým *v-* (Táborský 1570).

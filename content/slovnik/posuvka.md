@@ -4,12 +4,15 @@ slug: posuvka
 kategorie: bici
 prekladyDe:
   - term: Schaltfinger
+    genus: m
   - term: Schaltklinke
+    genus: f
 prekladyEn:
   - term: gathering pallet
   - term: lifting piece
 prekladyFr:
   - term: palette d'élévation
+    genus: f
 definice: "Páková nebo prstová součást bicího stroje typu II (s početníkem), která při každém oběhu posune **početník** o jeden zub a tím umožní pravidelné odpočítávání úderů."
 pribuzne:
   - bici-stroj
@@ -28,14 +31,14 @@ Posůvka tedy v moderním bicím stroji **funkčně nahradila srdcovku** ze star
 
 Tvar posůvky závisí na typu stroje:
 - **Hodinová posůvka** — jednokřídlá, jeden zub
-- **Půlová posůvka** (u hodin bijících i půle) — dvojitá, se dvěma křídly i zuby
+- **Posůvka hodinového stroje čtvrťových opakovacích hodin** — dvojitá, se dvěma křídly i zuby
 - **Čtvrťová posůvka** — jednokřídlá, jeden zub (viz čtvrťový stroj)
 
 Funkce posůvky **při bití**: kolo s posůvkou se otáčí synchronně s úderem kladívka. Křídlo posůvky během každého oběhu zvedne početník o jeden zub. Když poslední zub početníku padá za posůvku, **kolíček zastavovací** zaklesne, a stroj se zastaví.
 
 ## Příbuzné termíny
 
-[bicí stroj](/slovnik/bici-stroj), [početník](/slovnik/pocetnik), [srdcovka](/slovnik/srdcovka), [stupnice](/slovnik/stupnice), [kolíček zastavovací]
+[bicí stroj](/slovnik/bici-stroj), [početník](/slovnik/pocetnik), [srdcovka](/slovnik/srdcovka), [stupnice](/slovnik/stupnice), kolíček zastavovací
 
 ## Reference
 

@@ -63,7 +63,7 @@ references:
   - key: berner-zeigerwerk
     title: 'Berner — heslo „Zeigerwerk“'
     citace: 'Zeigerwerk n. minuterie n. f. motion work n. In der Uhr das Räderwerk, das unter dem Zifferblatt angeordnet ist und die Drehung des Minutenzeigers auf den Stundenzeiger überträgt.'
-    note: 'dictionary.fhs.swiss (ID 2218) — explicitní mapování DE Zeigerwerk ↔ FR minuterie ↔ EN motion work. POZOR: Berner Zeigerwerk je užší termín než české „ukazovací stroj“ (= věžní distribuční ústrojí).'
+    note: 'dictionary.fhs.swiss (ID 2218) — explicitní mapování DE Zeigerwerk ↔ FR minuterie ↔ EN motion work. Berner Zeigerwerk je užší termín než české „ukazovací stroj“ (= věžní distribuční ústrojí).'
 ---
 
 ## Výklad
@@ -73,7 +73,7 @@ references:
 ### Konstrukce (Martínek–Řehoř 1964)
 
 ```
-[minutové kolo / minutová trubka]  =hnaný=>  [střídné kolo + střídný pastorek]  =hnaný=>  [hodinové kolo]
+[minutové kolo / minutová trubka]  =pohání=>  [střídné kolo + střídný pastorek]  =pohání=>  [hodinové kolo]
         1 ot/h                                      12:1 redukce                                1 ot/12 h
 ```
 
@@ -102,9 +102,9 @@ Detail viz [minutová trubka](/slovnik/minutova-trubka).
 - **[Astronomické soukolí](/slovnik/astronomicke-soukoli)** — u orlojů a astronomických hodin — pohon astrolábu, ekliptiky, kalendária, planet, fází Měsíce. „Ručka“ je v tomto kontextu nepřesné označení.
 - **Kadratura** (FR *cadrature*) — celý mechanismus „za číselníkem“ včetně **komplikací** (chronograf, kalendář, fáze měsíce, repetice). Ručkové soukolí je jen jeho základní vrstvou.
 
-### Staročeské synonyma
+### Starší česká synonyma
 
-Špatný 1882 překládá DE *Zeigerwerk* jako **„ručičkový stroj“** nebo **„rafičkový stroj“** — odvozeno od *rafička* (= ručička). Tento termín v moderní hodinařině ustoupil za **„ručkové soukolí“** (Martínek–Řehoř 1964). „Rafička“ zůstává v astronomickém kontextu Pražského orloje (viz [rafije](/slovnik/rafije)).
+Špatný 1882 překládá DE *Zeigerwerk* jako **„ručičkový stroj“** nebo **„rafičkový stroj“** — odvozeno od *rafička* (= ručička). Tento termín v moderní hodinařině ustoupil termínu **„ručkové soukolí“** (Martínek–Řehoř 1964). „Rafička“ zůstává v astronomickém kontextu Pražského orloje (viz [rafije](/slovnik/rafije)).
 
 ## Příbuzné termíny
 
@@ -123,4 +123,4 @@ Detail viz [minutová trubka](/slovnik/minutova-trubka).
 > — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „mobile / Drehteil“ ID 2228) — totožná trojice komponent jako Martínek-Řehoř 1964 kap. 6.
 
 > „**Zeigerwerk** n. **minuterie** n. f. **motion work** n. In der Uhr das **Räderwerk, das unter dem Zifferblatt angeordnet ist und die Drehung des Minutenzeigers auf den Stundenzeiger überträgt**.“
-> — BERNER, G.-A. *Illustriertes Fachlexikon der Uhrmacherei.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „Zeigerwerk“ ID 2218) — explicitní mapování DE Zeigerwerk ↔ FR minuterie ↔ EN motion work. **POZOR**: Berner *Zeigerwerk* je užší termín než české „[ukazovací stroj](/slovnik/ukazovaci-stroj)“ (= věžní distribuční ústrojí).
+> — BERNER, G.-A. *Illustriertes Fachlexikon der Uhrmacherei.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „Zeigerwerk“ ID 2218) — explicitní mapování DE Zeigerwerk ↔ FR minuterie ↔ EN motion work. Berner *Zeigerwerk* je užší termín než české „[ukazovací stroj](/slovnik/ukazovaci-stroj)“ (= věžní distribuční ústrojí).

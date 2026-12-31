@@ -70,7 +70,7 @@ references:
 ### Funkce
 
 1. Otáčí se rychlostí 1 ot/h (60 min, 3600 s).
-2. Na jeho hřídeli sedí **centrální hřídel** stroje, který nese (přímo nebo přes [minutovou trubku / cannon pinion](/slovnik/minutova-trubka)) **minutovou ručku**.
+2. Sedí na **centrálním hřídeli** stroje, který nese (přímo nebo přes [minutovou trubku / cannon pinion](/slovnik/minutova-trubka)) **minutovou ručku**.
 3. Z minutového kola se přes [pastorek](/slovnik/pastorek) převádí pohyb na další stupeň ([mezilehlé kolo](/slovnik/mezilehle-kolo) → [vteřinové kolo](/slovnik/vterinove-kolo) → [krokové kolo](/slovnik/krokove-kolo)).
 4. Z centrálního hřídele se odbočuje **[ručkové soukolí](/slovnik/ruckove-soukoli)** (motion work) přes [střídné kolo](/slovnik/stridne-kolo) na [hodinové kolo](/slovnik/hodinove-kolo).
 

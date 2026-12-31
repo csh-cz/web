@@ -18,7 +18,7 @@ prekladyFr:
 varianty:
   - automatic
   - "samonatahovací (preferovaný český ekvivalent)"
-definice: "Hodinky, které **získávají energii z pohybu zápěstí** nositele — výkyvný **rotor** uvnitř pouzdra reaguje na zrychlení a přes rotor reverser napíná **tažné péro** v perovníku. Typicky drží „rezervu chodu“ 38–80 hodin (luxury kalibry až 8 dní)."
+definice: "Hodinky, které **získávají energii z pohybu zápěstí** nositele — výkyvný **rotor** uvnitř pouzdra reaguje na zrychlení a přes měnič směru (reverser) natahuje **hlavní pero** v perovníku. Typicky drží „rezervu chodu“ 38–80 hodin (luxusní kalibry až 8 dní)."
 pribuzne:
   - korunka
   - perovnik
@@ -40,7 +40,7 @@ Předchůdci (18.–19. století):
 - **Eterna „Eternamatic“** (1948) — **ložisko s pěti kuličkami** pro
  rotor (snížení tření, delší životnost). Symbol firmy je dodnes.
 
-Sladkovský 1947 zachycuje **stav předchozí Harwoodovy revoluce** —
+Sladkovský 1947 se věnuje **jinému směru vývoje** —
 zmiňuje Windbauerův experimentální systém natahování přes elektřinu,
 ne mechanický rotor:
 
@@ -51,7 +51,7 @@ ne mechanický rotor:
 
 **Moderní typy rotoru:**
 
-1. **Plný oboustranný rotor** (full-rotor) — 360°, oboustranný natahování
+1. **Plný oboustranný rotor** (full-rotor) — 360°, oboustranné natahování
  (typicky ETA 2824, Sellita SW200, Rolex 4130). **Standard.**
 2. **Mikro-rotor** (micro-rotor) — malý rotor zapuštěný do desky stroje
  (Patek Philippe 240, Piaget 1200P). **Tenčí stroje.**

@@ -12,6 +12,7 @@ varianty:
     note: 'Synonymum — méně technický registr.'
 prekladyDe:
   - term: Verglasen
+    genus: n
     zdroj: 'Špatný 1882: „Verglasen zasklili; Verglast zasklený.“'
   - term: Verglasung
     genus: f
@@ -39,7 +40,7 @@ references:
 
 ## Výklad
 
-**Zasklení** je nasazení **skleněné výplně** do skříně hodin. V hodinářství jde o operaci kombinující řemeslo **hodinářské** (sestava skla v rámu) a **sklenářské** (řezání skla na míru). Špatný 1882 specificky pokrývá tuto operaci jako **„Verglasung des Uhrkastens — zasklení skříně na hodiny“** — jednoslovná fráze označující kompletní zasklení skříně.
+**Zasklení** je nasazení **skleněné výplně** do skříně hodin. V hodinářství jde o operaci kombinující řemeslo **hodinářské** (sestava skla v rámu) a **sklenářské** (řezání skla na míru). Špatný 1882 specificky pokrývá tuto operaci jako **„Verglasung des Uhrkastens — zasklení skříně na hodiny“** — ustálené spojení označující kompletní zasklení skříně.
 
 ### Typy zasklení v hodinářství
 
@@ -47,7 +48,7 @@ references:
 |---|---|---|
 | **[Sklíčko](/slovnik/sklicko)** kapesního/náramkového pouzdra | Přední víko, kryt číselníku | Minerální / safírové / akrylové |
 | **Kryt číselníku** věžních hodin | Před ručkami, chrání číselník | Plátové sklo (3–5 mm) |
-| **Dvířka pouzdra** stojacích hodin | Přední, zadní, boční (Vienna regulator) | Plátové, často broušené hrany |
+| **Dvířka pouzdra** stojacích hodin | Přední, zadní, boční (např. vídeňský regulátor) | Plátové, často broušené hrany |
 | **Sklíčko astrolábu** orlojů | Před astrolábem | Plátové, někdy gravírované |
 | **Okénka apoštolských oken** | Pražský orloj — apoštolská procesí | Plátové, jednoduchá výplň |
 

@@ -57,7 +57,7 @@ Velké věžní hodiny se obvykle umísťují **ve věži v patře pod číseln�
 U **víceciferníkových věží** (radniční, zámecké, kostelní typicky 3–4 číselníky) královská hřídel **distribuuje moment** přes:
 
 - **Kuželové převody** (90°) v každém uzlu kde se hřídel větví k bočnímu číselníku
-- **Axiální ložiska** — speciálně tam, kde se hřídel mění o směru (vertikální → horizontální)
+- **Axiální ložiska** — speciálně tam, kde hřídel mění směr (vertikální → horizontální)
 
 Janatovo specifické řešení v zámku Poděbrady (1870, [Skála 1996](/soupis-veznich-hodin/skala-realizace-podebrady-zamek)):
 
@@ -67,10 +67,10 @@ Detail je **významný pro restaurátory** — když je stroj demontován pro re
 
 ## Rozvod tahové síly
 
-Vedle královské hřídele rozvádějící moment k číselníkům existuje i **rozvod tahové síly** od **bicích strojů** k **paličkovým strojům** (mechanismů odhazujících kladívka na zvony / cymbály). Tato hřídel není kontinuální — typicky používá **lana, řetězy, drátěné táhla** vedoucí ke kladívkovým mechanismům v patrech nad strojem.
+Vedle královské hřídele rozvádějící moment k číselníkům existuje i **rozvod tahové síly** od **bicích strojů** k **paličkovým strojům** (mechanismům zvedajícím kladívka na zvony / cymbály). Tato hřídel není kontinuální — typicky používá **lana, řetězy, drátěná táhla** vedoucí ke kladívkovým mechanismům v patrech nad strojem.
 
 [Skála (1996)](/soupis-veznich-hodin/skala-realizace-podebrady-zamek) dokumentuje na zámku Poděbrady **kompletní zrestaurování systému převodu tahové síly** od bicích strojů k paličkovým strojům včetně paličkových strojů samotných.
 
 ## Příbuzné termíny
 
-[hřídelík](/slovnik/hridelik-orloje) (jeden z dílčích hřídelí soukolí — ne synonym!), [centrální převodovka](/slovnik/centralni-prevodovka), [ukazovací stroj](/slovnik/ukazovaci-stroj), [číselník](/slovnik/ciselnik)
+[hřídelík](/slovnik/hridelik-orloje) (jeden z dílčích hřídelí soukolí — není to synonymum), [centrální převodovka](/slovnik/centralni-prevodovka), [ukazovací stroj](/slovnik/ukazovaci-stroj), [číselník](/slovnik/ciselnik)

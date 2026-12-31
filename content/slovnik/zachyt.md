@@ -34,7 +34,7 @@ prekladyFr:
   - term: repos
     genus: m
     zdroj: 'Berner, *Dictionnaire professionnel illustré de l''horlogerie* (heslo „repos“) — primární; doloženo už Berthoud 1802'
-definice: "První fáze cyklu krokového ústrojí: zub krokového kola spočívá na klidové (záchytné) ploše palety a soukolí je v klidu. Trvá od konce předchozího popudu do okamžiku, kdy paleta zubu uvolní popudnou plochu."
+definice: "První fáze cyklu krokového ústrojí: zub krokového kola spočívá na klidové (záchytné) ploše palety a soukolí je v klidu. Trvá od dopadu zubu na klidovou plochu do okamžiku, kdy zub přejde na popudnou plochu palety."
 pribuzne:
   - popud
   - odpad
@@ -77,9 +77,9 @@ Berner kvantifikuje hodnoty pro **švýcarský páčkový krok**:
 
 [Bureš 1965](/slovnik/krok) dělí kroky podle chování krokového kola při překyvu kyvadla na **vratné** (kolo se během záchytu pohybuje zpět), **klidové** (kolo v záchytu skutečně stojí — Grahamův, Brocotův) a **volné** (kolo i kotva jsou rozpojeny, regulátor je „svobodný“).
 
-### Terminologická pasti
+### Terminologické pasti
 
-- **„Zdvih“** je strojírenský termín (stroke / lift, např. zdvih pístu) — pro fázi krokového ústrojí se v hodinářské literatuře používá **[popud](/slovnik/popud)**, ne „zdvih“. Slovník Sladkovský 1947, Hajn 1953 i Martínek–Řehoř 1964 znají jen „popud“ / „popudná plocha“.
+- **„Zdvih“** je strojírenský termín (stroke / lift, např. zdvih pístu) — pro fázi krokového ústrojí se v hodinářské literatuře používá **[popud](/slovnik/popud)**, ne „zdvih“. Slovník Sladkovský 1947, Hajn 1953 i Martínek–Řehoř 1964 dávají přednost termínům „popud“ a „popudná plocha“; „zdvih“ se objevuje hlavně ve spojení [úhel zdvihu](/slovnik/uhel-zdvihu).
 - **„Únik“** je chybný strojový překlad EN *escape* (= krok); s fází záchytu nesouvisí.
 
 ## Příbuzné termíny
@@ -92,7 +92,7 @@ Berner kvantifikuje hodnoty pro **švýcarský páčkový krok**:
 > — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 40.
 
 > „… kotva je opatřena dvojicí stavitelných palet, ty zastavují pohyb kola (**záchytné plochy**) a následně přenášejí silový impuls z kola na kotvu a oscilátor (**popudné plochy**).“
-> — HAVRNEK, Vít. *Design kyvadlových hodin.* Diplomová práce, ČVUT FS, Praha 2009.
+> — HAVRÁNEK, Jakub. *Design kyvadlových hodin.* Bakalářská práce, VUT v Brně, Fakulta strojního inženýrství, 2009.
 
 > „This escapement is called a **deadbeat** because when the wheel tooth drops on the **locking pallet face**, however far the pallet moves, the wheel remains unmoved, as distinct from a recoil which moves a bit backward (recoil).“
 > — FRANK, Mark. *The Evolution of Tower Clock Movements and Their Design Over the Past 1000 Years.* 2013.

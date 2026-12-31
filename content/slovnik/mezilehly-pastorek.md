@@ -28,7 +28,7 @@ prekladyFr:
     genus: m
   - term: pignon intermédiaire
     genus: m
-definice: 'Pastorek na hřídeli [mezilehlého kola](/slovnik/mezilehle-kolo) (= 3. kola jicího soukolí). Sedí na stejném hřídeli jako mezilehlé kolo a zabírá do **dalšího kola** v kaskádě — buď [vteřinového kola](/slovnik/vterinove-kolo), nebo přímo do [krokového kola](/slovnik/krokove-kolo) (u strojů bez sekundové ručky). Bureš 1965 jej řadí do I. skupiny jako č. 2.'
+definice: 'Pastorek na hřídeli [mezilehlého kola](/slovnik/mezilehle-kolo) (= 3. kola jicího soukolí). Sedí na stejném hřídeli jako mezilehlé kolo a **pohání jej [minutové kolo](/slovnik/minutove-kolo)**; mezilehlé kolo pak zabírá do pastorku [vteřinového kola](/slovnik/vterinove-kolo), nebo přímo do pastorku [krokového kola](/slovnik/krokove-kolo) (u strojů bez vteřinového kola). Bureš 1965 jej řadí do I. skupiny jako č. 2.'
 pribuzne:
   - pastorek
   - mezilehle-kolo
@@ -49,7 +49,7 @@ references:
 
 ## Výklad
 
-**Mezilehlý pastorek** (Bureš 1965 „pastorek mezilehlého kola“; Sladkovský 1947 „mezitimní pastorek“ označení *b*) je pastorek na hřídeli [mezilehlého kola](/slovnik/mezilehle-kolo). Sedí na stejné ose jako kolo, do něhož zabírá [minutové kolo](/slovnik/minutove-kolo) shora; pastorek pak pohání další stupeň v kaskádě (vteřinové nebo krokové).
+**Mezilehlý pastorek** (Bureš 1965 „pastorek mezilehlého kola“; Sladkovský 1947 „mezitimní pastorek“ označení *b*) je pastorek na hřídeli [mezilehlého kola](/slovnik/mezilehle-kolo). Zabírá do něj [minutové kolo](/slovnik/minutove-kolo) a pohání ho; další stupeň v kaskádě (pastorek vteřinového nebo krokového kola) pak pohání mezilehlé kolo na témže hřídeli.
 
 ### Geometrie (Sladkovský 1947)
 

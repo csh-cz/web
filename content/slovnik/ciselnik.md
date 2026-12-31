@@ -248,7 +248,7 @@ Benson dále upozorňuje, že **hodinová ručka má srdcový tvar konce** (= š
 
 ## Francouzský venkovský úzus — Janvier 1811
 
-Pro venkovské obce vznikl ve Francii samostatný oborový spisek. **A.-L. Janvier** *Essai sur les horloges publiques pour les communes de la campagne* (1811) formuluje technické pravidla **pro malé kostelní hodiny** s důrazem na **finanční omezení** venkovských zadavatelů a **nezbytnou minimální čitelnost** z náměstí.
+Pro venkovské obce vznikl ve Francii samostatný oborový spisek. **Antide Janvier** *Essai sur les horloges publiques pour les communes de la campagne* (1811) formuluje technické pravidla **pro malé kostelní hodiny** s důrazem na **finanční omezení** venkovských zadavatelů a **nezbytnou minimální čitelnost** z náměstí.
 
 Souběžně Wagner *Description d'une horloge publique en fer fondu* (1822, Paris) popisuje technologii **litinových rámů** pro veřejné hodiny — nahrazuje tradiční kovaný železný rám a snižuje výrobní cenu.
 
@@ -435,7 +435,7 @@ Na číselnících věžních hodin se **římská čtyřka tradičně píše II
 
 ## Čitelnost číselníku — krátké shrnutí
 
-> **Plné heslo:** [čitelnost číselníku](/slovnik/citelnost-ciselniku) — Božek 1859/1893/1894 šest zásad, Benson 1863 britská tradice, Janvier 1811 FR venkov, Skála 2005 pravidla rozpoznání ručiček, Havrnek 2009 (ČVUT FS) moderní designérský pohled
+> **Plné heslo:** [čitelnost číselníku](/slovnik/citelnost-ciselniku) — Božek 1859/1893/1894 čtyři zásady, Benson 1863 britská tradice, Janvier 1811 FR venkov, Skála 2005 pravidla rozpoznání ručiček, Havránek 2009 (VUT v Brně) moderní designérský pohled
 
 **Romuald Božek** (1814–1899) v *Nové městské hodiny* (1859) a samostatném spise *Jak psát číslice na hodinových cifernících, aby byly snadno čitelné* (1893) formuloval **šest zásad** funkcionalistického designu:
 
@@ -451,7 +451,7 @@ Na číselnících věžních hodin se **římská čtyřka tradičně píše II
 > polohy jasně viditelných ruček."
 > — BOŽEK, Romuald. *Die neue Stadtuhr / Nové městské hodiny.* 1859 (ed. Knespl 2024).
 
-Paralelní pravidla formuluje **J. W. Benson** v *A Few Notes on Church & Turret Clocks* (London 1863) — hodinová ručka má *„heart shape“*, minutová končí *„blunt point“*. **Petr Skála** 2005 přidává 5 technických pravidel pro rozpoznání ručiček (viz [barokní číselník](/slovnik/barokni-ciselnik)). **Jakub Havrnek** 2009 (diplomová práce ČVUT FS) přináší moderní designérský pohled — kruhový talíř ciferníku jako ergonomické řešení širokého pozorovacího úhlu.
+Paralelní pravidla formuluje **J. W. Benson** v *A Few Notes on Church & Turret Clocks* (London 1863) — hodinová ručka má *„heart shape“*, minutová končí *„blunt point“*. **Petr Skála** 2005 přidává 5 technických pravidel pro rozpoznání ručiček (viz [barokní číselník](/slovnik/barokni-ciselnik)). **Jakub Havránek** 2009 (diplomová práce ČVUT FS) přináší moderní designérský pohled — kruhový talíř ciferníku jako ergonomické řešení širokého pozorovacího úhlu.
 
 Plné rozpracování všech zdrojů viz **[čitelnost číselníku](/slovnik/citelnost-ciselniku)**.
 

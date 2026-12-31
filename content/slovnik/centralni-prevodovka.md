@@ -20,7 +20,7 @@ prekladyFr:
     genus: f
   - term: roue centrale
     genus: f
-definice: "**Středové (centrální) kolo** v hodinovém soukolí, jehož osa prochází středem číselníku a na níž je nasazena minutová ručka. V klasickém hodinovém převodu obvykle **otáčí jednou za hodinu** (60 minut = 1 otáčka minutové ručky). Centrální převodovka je referenční bod, od kterého se odvozují všechny ostatní převody — k hodinové ručce (převod 1/12), k sekundové ručce (převod 60/1, pokud má hodiny střední sekundovku), k bicímu stroji, kalendáriu, atd."
+definice: "**Středové (centrální) kolo** v hodinovém soukolí, jehož osa prochází středem číselníku a na níž je nasazena minutová ručka. V klasickém hodinovém převodu obvykle **otáčí jednou za hodinu** (60 minut = 1 otáčka minutové ručky). Centrální převodovka je referenční bod, od kterého se odvozují všechny ostatní převody — k hodinové ručce (převod 1/12), k sekundové ručce (převod 60/1, pokud mají hodiny středovou sekundovku), k bicímu stroji, kalendáriu, atd."
 pribuzne:
   - kralovska-hridel
   - krok
@@ -48,7 +48,7 @@ references:
 
 ## Stručně
 
-**Centrální převodovka** (něm. *Minutenrad* nebo *Zentralrad*, en. *centre wheel*, fr. *roue de centre*) je v běžné hodinové architektuře **třetí kolo od pohonu** (po hlavním pohonném válci a hnacím kole) a slouží jako **mechanický referenční bod**:
+**Centrální převodovka** (něm. *Minutenrad* nebo *Zentralrad*, en. *centre wheel*, fr. *roue de centre*) je v běžné hodinové architektuře **druhé kolo od pohonu** (po hnacím kole) a slouží jako **mechanický referenční bod**:
 
 - Otáčí se **přesně jednou za hodinu** (60 minut)
 - Na její osu je nasazena **minutová ručka**, která stejnou rychlostí obíhá číselník
@@ -72,6 +72,6 @@ V kontextu **věžních hodin** a **orlojů** se mluví o **„hlavním kole min
 
 ## Související
 
-- [krok](/slovnik/krok), [krokové kolo](/slovnik/krokove-kolo) — kroky před centrálním kolem v převodovém řetězci
-- [setrvačka](/slovnik/setrvacka), [vlásek](/slovnik/vlasek) — oscilátor na konci převodu (před krokem)
-- [ručka orloje](/slovnik/ruka-orloje) — pevně spojená s centrálním kolem
+- [krok](/slovnik/krok), [krokové kolo](/slovnik/krokove-kolo) — na konci převodového řetězce, který z centrálního kola vychází
+- [setrvačka](/slovnik/setrvacka), [vlásek](/slovnik/vlasek) — oscilátor, který přes krok řídí chod soukolí
+- [ručka orloje](/slovnik/ruka-orloje) — obdoba ručky nesené osou centrálního kola

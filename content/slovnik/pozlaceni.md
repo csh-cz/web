@@ -15,11 +15,13 @@ varianty:
     note: 'Špatný 1882: „galvanische Vergoldung galvanické pozlacení“ — moderní metoda od 19. století (Elkington 1840), elektrochemické nanášení zlata.'
 prekladyDe:
   - term: Vergolden
+    genus: n
     zdroj: 'Špatný 1882: „Vergolden zlatili, pozlatití.“'
   - term: Vergoldung
     genus: f
     zdroj: 'Špatný 1882: „Vergoldung f. pozlacení, zlacení.“'
   - term: galvanische Vergoldung
+    genus: f
     note: 'Galvanické pozlacení — elektrochemická metoda.'
 prekladyEn:
   - term: gilding
@@ -30,7 +32,7 @@ prekladyFr:
   - term: dorure
     genus: f
     zdroj: 'Mezinárodní restaurátorský termín.'
-definice: 'Nanesení tenké vrstvy zlata na povrch jiného kovu (mosaz, měď, stříbro, ocel) — pro estetické nebo ochranné účely. V hodinářství se pozlacuje **astroláb a indikátory** orlojů (Pražský orloj, Olomoucký orloj), **sluneční a měsíční ručka** (Táborský 1570: „vsazená jest ruka pozlacená“), **číselníky** kvalitních hodinek a **dekorativní prvky pouzder**. Historicky se používala technologie **ohnivého pozlacení** (amalgam zlata se rtutí, vypaří se zahřátím — toxické, zakázané od 20. století); moderní standard je **galvanické pozlacení** (Špatný 1882: „galvanische Vergoldung“), které využívá elektrochemické nanášení v lázni se zlatým elektrolytem.'
+definice: 'Nanesení tenké vrstvy zlata na povrch jiného kovu (mosaz, měď, stříbro, ocel) — pro estetické nebo ochranné účely. V hodinářství se pozlacuje **astroláb a indikátory** orlojů (Pražský orloj, Olomoucký orloj), **sluneční a měsíční ručka** (Táborský 1570: „vsazená jest ruka pozlacená“), **číselníky** kvalitních hodinek a **dekorativní prvky pouzder**. Historicky se používala technologie **ohnivého pozlacení** (amalgam zlata se rtutí, vypaří se zahřátím — toxické, dnes se kvůli jedovatým parám prakticky nepoužívá); moderní standard je **galvanické pozlacení** (Špatný 1882: „galvanische Vergoldung“), které využívá elektrochemické nanášení v lázni se zlatým elektrolytem.'
 pribuzne:
   - ruka-orloje
   - cisteni
@@ -66,7 +68,7 @@ references:
 
 | Metoda | Období | Postup | Tloušťka vrstvy |
 |---|---|---|---|
-| **Ohnivé pozlacení** | středověk až ~1900 | Amalgam zlata se rtutí naneseny na povrch, rtuť odpařena zahřátím | 5–10 μm |
+| **Ohnivé pozlacení** | středověk až ~1900 | Amalgam zlata se rtutí nanesen na povrch, rtuť odpařena zahřátím | 5–10 μm |
 | **Plátkové pozlacení** | středověk až dnes | Zlatý plátek (≤0,1 μm) přilepen šelakovým podkladem | 0,1 μm |
 | **Galvanické pozlacení** | od 1840 (Elkington) | Elektrochemické nanášení v lázni s rozpuštěným zlatem | 0,5–20 μm |
 | **Doublé** (gold-filled) | 19.–20. století | Mechanické nanesení zlatého plechu, pájení | 100–200 μm |
@@ -79,7 +81,7 @@ references:
 2. Předmět zahřátý ohněm na 350 °C
 3. Rtuť odpaří (toxický výpar), zlato zůstává na povrchu
 
-**Problém**: rtuťové výpary jsou silně toxické (Minamata, otrava centrálního nervového systému). Pozlatičství 18.–19. století (např. v Pražském hradě) mělo velmi krátkou životnost — *„zlatníci si nedožili padesát“*. Od poloviny 20. století **zakázáno** ve vyspělých zemích.
+**Problém**: rtuťové výpary jsou silně toxické (otrava centrálního nervového systému), proto metodu nahradilo galvanické pozlacení.
 
 ### Galvanické pozlacení (moderní standard)
 
@@ -92,7 +94,6 @@ references:
 Výhody:
 - **Bezpečnější** (žádné rtuťové výpary)
 - **Přesnější tloušťka**
-- **Lepší přilnavost**
 
 Nevýhody:
 - **Tenká vrstva** rychleji se opotřebí (proto se v restaurátorství upřednostňuje silnější vrstva 15–20 μm)
@@ -103,7 +104,7 @@ V restaurování historických orlojů (Pražský orloj, Olomoucký orloj) je **
 - **Zachovat originální pozlacení** (i když je opotřebené, je svědectvím doby)
 - **Doplnit chybějící části** novým pozlacením (typicky 24K galvanickým, tloušťka 15–20 μm pro dlouhodobou trvanlivost)
 
-Pravidlo: **originál se nedoplňuje** (jen konzervuje); **chybějící části** se nově pozlacují s diskrétním vyznačením nového zásahu.
+Pravidlo: **dochované původní pozlacení se nepřezlacuje** (jen konzervuje); **chybějící části** se nově pozlacují s diskrétním vyznačením nového zásahu.
 
 ## Příbuzné termíny
 

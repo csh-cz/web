@@ -12,26 +12,13 @@ varianty:
     status: preferred
     note: 'Inverzní slovosled.'
 prekladyDe:
-  - term: Auflaufrad
+  - term: Anlaufrad
     genus: n
-    note: 'Odpovídá funkci „rozběhu“ bicího stroje.'
-  - term: Stiftenrad
-    genus: n
-    note: 'V kontextu pin-and-cam systému (alternativa).'
+    note: 'Odpovídá funkci „náběhu“ bicího stroje.'
 prekladyEn:
-  - term: pin wheel
-    note: 'Berner — heslo „week“ II.: „in a strike train, the wheel between the barrel and the pin wheel“ — implicitně pin wheel = klíčové kolo bicího soukolí'
-    zdroj: 'Berner; běžný EN termín'
-  - term: lift wheel
-    note: 'Alternativní EN termín; ne vždy přesné.'
-prekladyFr:
-  - term: roue de levée
-    genus: f
-    note: 'FR popisná forma'
-  - term: roue à chevilles
-    genus: f
-    note: 'Pro pin wheel doslova'
-definice: 'Klíčové kolo [bicího stroje](/slovnik/bici-stroj), na kterém je upevněn **náběžný kolík** zajišťující **zastavení soukolí v základní poloze** po dokončení odbíjení. Spolu s [vačkou](/slovnik/vacka) a [zapadací pákou](/slovnik/ramenko) tvoří klíčové **uzamykací ústrojí** bicího stroje. Otáčí se relativně rychle — pohání jej [pastorek větrníku](/slovnik/vetrnik).'
+  - term: warning wheel
+    note: 'Nezaměňovat s pin wheel, což je zdvižné kolo.'
+definice: 'Klíčové kolo [bicího stroje](/slovnik/bici-stroj), na kterém je upevněn **náběžný kolík**, který **zadrží soukolí při náběhu**, než začne odbíjení. Spolu s [vačkou](/slovnik/vacka) a [zapadací pákou](/slovnik/ramenko) tvoří klíčové **uzamykací ústrojí** bicího stroje. Otáčí se relativně rychle — pohání [pastorek větrníku](/slovnik/vetrnik).'
 pribuzne:
   - bici-stroj
   - vacka
@@ -56,15 +43,15 @@ references:
 
 ## Výklad
 
-**Náběžné kolo** je klíčové kolo [bicího stroje](/slovnik/bici-stroj), jehož funkce je **zajistit přesnou základní polohu** soukolí po dokončení odbíjení. Na jeho obvodu je upevněn **náběžný kolík**, který v základní poloze narazí na zdvižené rameno **spouštěcí páky** a tím soukolí zastaví. Spolu s [vačkou](/slovnik/vacka) (na společné ose) a [zapadací pákou](/slovnik/ramenko) tvoří **uzamykací ústrojí** typu II (Sladkovský 1947: bicí stroj s [početníkem](/slovnik/pocetnik) a stupnicí).
+**Náběžné kolo** je klíčové kolo [bicího stroje](/slovnik/bici-stroj), jehož funkcí je **zadržet soukolí při náběhu**, tedy mezi uvolněním a vlastním odbíjením. Na jeho obvodu je upevněn **náběžný kolík**, který při náběhu narazí na zdvižené rameno **spouštěcí páky** a tím soukolí zadrží. Spolu s [vačkou](/slovnik/vacka) (na ose podávacího kola) a [zapadací pákou](/slovnik/ramenko) tvoří **uzamykací ústrojí** typu II (Sladkovský 1947: bicí stroj s [početníkem](/slovnik/pocetnik) a stupnicí).
 
 ### Funkce v cyklu odbíjení (Martínek–Řehoř 1964, obr. 86)
 
-1. **Klidový stav** — náběžný kolík opírá o spouštěcí páku; kolík zapadací páky leží v zářezu [vačky](/slovnik/vacka). Soukolí stojí.
+1. **Klidový stav** — kolík zapadací páky leží v zářezu [vačky](/slovnik/vacka). Soukolí stojí.
 2. **Spuštění** — [spouštěcí palec](/slovnik/palec) ručkového pastorku zdvihne spouštěcí páku → uvolní kolík zapadací páky ze zářezu vačky → soukolí se rozjede.
-3. **Náběh** — soukolí se pootočí **o 1/3 otáčky náběžného kola**, dokud náběžný kolík nenarazí na zdvižené druhé rameno spouštěcí páky → soukolí čeká na uvolnění zapadací páky.
-4. **Odbíjení** — když pak spouštěcí páka spadne dolů, kolík zapadací páky se opře o vačku a začne odbíjet, dokud nezapadne do dalšího zářezu vačky.
-5. **Zastavení** — kolík zapadací páky zapadne do zářezu, soukolí se zastaví. Náběžný kolík se znovu dostane do styku s spouštěcí pákou v základní poloze.
+3. **Náběh** — soukolí se pootočí **o 1/3 otáčky náběžného kola**, dokud náběžný kolík nenarazí na zdvižené druhé rameno spouštěcí páky → soukolí čeká, až spouštěcí páka spadne.
+4. **Odbíjení** — když pak spouštěcí páka spadne dolů, uvolní náběžný kolík a stroj odbíjí; kolík zapadací páky se opírá o obvod vačky, dokud nezapadne do zářezu.
+5. **Zastavení** — kolík zapadací páky zapadne do zářezu vačky, soukolí se zastaví. Náběžný kolík se přitom vrátí do své základní polohy.
 
 ### Převody (Martínek–Řehoř 1964)
 
@@ -80,7 +67,7 @@ Celkový převod 60–100 (podle konstrukce [větrníku](/slovnik/vetrnik)) se r
 
 ## Příbuzné termíny
 
-[bicí stroj](/slovnik/bici-stroj) · [vačka](/slovnik/vacka) (na společné ose s náběžným kolem) · [zdvižné kolo](/slovnik/zdvizne-kolo) (pohání kladívka) · [větrník](/slovnik/vetrnik) (reguluje rychlost) · [raménko / zapadací páka](/slovnik/ramenko) · [kolo závěrkové](/slovnik/kolo-zaverkove) (alternativní typ I) · [početník](/slovnik/pocetnik) (typ II)
+[bicí stroj](/slovnik/bici-stroj) · [vačka](/slovnik/vacka) (na ose podávacího kola) · [zdvižné kolo](/slovnik/zdvizne-kolo) (pohání kladívka) · [větrník](/slovnik/vetrnik) (reguluje rychlost) · [raménko / zapadací páka](/slovnik/ramenko) · [kolo závěrkové](/slovnik/kolo-zaverkove) (alternativní typ I) · [početník](/slovnik/pocetnik) (typ II)
 
 ## Reference
 

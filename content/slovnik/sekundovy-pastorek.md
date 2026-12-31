@@ -26,7 +26,7 @@ prekladyEn:
 prekladyFr:
   - term: pignon de seconde
     genus: m
-definice: 'Pastorek na hřídeli [vteřinového (sekundového) kola](/slovnik/vterinove-kolo). Sedí na stejném hřídeli jako vteřinové kolo a zabírá do **krokového kola** (poslední v kaskádě). Sladkovský 1947 typický **c = 8 nebo 10 zubů**.'
+definice: 'Pastorek na hřídeli [vteřinového (sekundového) kola](/slovnik/vterinove-kolo). Sedí na stejném hřídeli jako vteřinové kolo a **pohání jej [mezilehlé kolo](/slovnik/mezilehle-kolo)**; vteřinové kolo pak pohání pastorek krokového kola. Sladkovský 1947 typický **c = 8 nebo 10 zubů**.'
 pribuzne:
   - pastorek
   - vterinove-kolo
@@ -46,27 +46,25 @@ references:
 
 ## Výklad
 
-**Sekundový pastorek** (Bureš 1965 *pastorek sekundového kola*; Sladkovský 1947 *vteřinový pastorek*, *c*) je pastorek na hřídeli [vteřinového kola](/slovnik/vterinove-kolo). Předává pohyb z vteřinového kola dál na **krokové kolo** — poslední stupeň jicí kaskády.
+**Sekundový pastorek** (Bureš 1965 *pastorek sekundového kola*; Sladkovský 1947 *vteřinový pastorek*, *c*) je pastorek na hřídeli [vteřinového kola](/slovnik/vterinove-kolo). Přijímá pohyb od [mezilehlého kola](/slovnik/mezilehle-kolo) a přenáší jej na vteřinové kolo, které pohání pastorek **krokového kola** — poslední stupeň jicí kaskády.
 
 ### Pozice v kaskádě
 
 ```
-mezilehlý pastorek  →  vteřinové kolo (sedí na společném hřídeli)
-                       =  =  =  =  =
-                       sekundový pastorek  →  krokové kolo
+mezilehlé kolo  →  sekundový pastorek  =na společném hřídeli=  vteřinové kolo  →  pastorek krokového kola
 ```
 
 ### Geometrie (Sladkovský 1947)
 
 Typické počty zubů:
 - Hodinky kapesní/náramkové: **c = 8 nebo 10**
-- Kolo, do kterého zabírá: krokové kolo (= „kolo stupni“) s **D = 15 zuby** (převod 1,5:1 nebo 1,875:1)
+- Kolo, které jej pohání: [mezilehlé kolo](/slovnik/mezilehle-kolo)
 
 Bureš 1965 řadí sekundový pastorek do **I. skupiny (sekundové soukolí)** jako č. 4 — mezi mezilehlým kolem (č. 3) a sekundovým kolem (č. 5).
 
 ## Příbuzné termíny
 
-[pastorek](/slovnik/pastorek) (obecně) · [vteřinové kolo](/slovnik/vterinove-kolo) (na společném hřídeli) · [mezilehlé kolo](/slovnik/mezilehle-kolo) (zabírá do něj shora) · [krokové kolo](/slovnik/krokove-kolo) (předává mu)
+[pastorek](/slovnik/pastorek) (obecně) · [vteřinové kolo](/slovnik/vterinove-kolo) (na společném hřídeli) · [mezilehlé kolo](/slovnik/mezilehle-kolo) (pohání jej) · [krokové kolo](/slovnik/krokove-kolo) (poslední kolo kaskády)
 
 ## Reference
 

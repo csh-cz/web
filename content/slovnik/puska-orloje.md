@@ -5,14 +5,14 @@ kategorie: mechanika
 varianty:
   - term: puška
     status: archaic
-    note: 'Staročes. orlojový termín (Táborský 1570) pro dutý hřídel / souosé pouzdro indikátorů. Mimo orlojový kontext v moderní češtině nevyskytuje (slovo „puška“ má dnes jen význam střelné zbraně).'
+    note: 'Staročes. orlojový termín (Táborský 1570) pro dutý hřídel / souosé pouzdro indikátorů. Mimo orlojový kontext se v moderní češtině nevyskytuje (slovo „puška“ má dnes jen význam střelné zbraně).'
     doloženo: 'Táborský 1570'
   - term: pouzdro hřídele
     status: preferred
     note: 'Moderní český ekvivalent — pouzdro souosých hřídelí.'
   - term: dutá trubka
     status: admitted
-    note: 'Synonymum užívané pro úzkou soustředenou konstrukci (např. minutová trubka).'
+    note: 'Synonymum užívané pro úzkou soustřednou konstrukci (např. minutová trubka).'
 prekladyDe:
   - term: Hülse
     genus: f

@@ -12,7 +12,7 @@ prekladyEn:
 prekladyFr:
   - term: chronographe
     genus: m
-definice: "Hodinky s **přídavnou funkcí měření krátkých časových intervalů** — uživatel může spustit / zastavit / nulovat sekundovou ručku nezávisle na hlavním chodu hodin. Jedna **základní hodinka** zobrazuje aktuální čas, druhá **subskupina** (totalizers) měří uplynulou dobu od stisknutí start."
+definice: "Hodinky s **přídavnou funkcí měření krátkých časových intervalů** — uživatel může spustit / zastavit / nulovat sekundovou ručku nezávisle na hlavním chodu hodin. **Základní ručky** zobrazují aktuální čas, samostatná **počítadla** (totalizéry) měří dobu uplynulou od spuštění."
 pribuzne:
   - chronometr
   - opakovaci-hodinky
@@ -31,14 +31,14 @@ Sladkovský 1947 dokumentuje historii vynálezu:
 
 **Klasická konstrukce:**
 
-1. **Sloupkové kolo** (column wheel) — řídí lifecycle stisknutím
- tlačítek. Drahá, velká dílna; vrcholné hodinky.
+1. **Sloupkové kolo** (column wheel) — řídí spuštění, zastavení a nulování
+ tlačítky. Výrobně náročné; vrcholné hodinky.
 2. **Cam (vačkový) systém** — levnější varianta od 1940
  (např. ETA / Valjoux 7750). Funguje, ale není tak hladké.
 3. **Vertical clutch** (vertikální spojka) — Patek Philippe CH 29-535,
  Rolex 4130. Eliminuje „skok“ sekundové ručky při startu.
 
-**Layout subskupin** (typický 3-počítadlový chronograf):
+**Rozložení počítadel** (typický 3-počítadlový chronograf):
 - **Subdial 9 h** — stálá (running) sekunda hlavních hodinek
 - **Subdial 3 h** — minutový čítač chronografu (0–30 nebo 0–60 min)
 - **Subdial 6 h** — hodinový čítač chronografu (0–12 h)
@@ -47,8 +47,8 @@ Sladkovský 1947 dokumentuje historii vynálezu:
 **Speciální typy:**
 
 - **Fly-back chronograf** — jediný stisk **resetuje a okamžitě restartuje**
- čítač (původně letecká funkce — pilot měří navigační legy
- v souvislosti). Patentováno Longines/Breitling 1930s.
+ čítač (původně letecká funkce — pilot měří navazující
+ úseky trati). Patentováno Longines/Breitling 1930s.
 - **Rattrapante** (split-seconds, dvojitá vteřinovka) — dvě překryté
  vteřinové ručky; tlačítko zastaví jednu pro mezičas, zatímco druhá
  běží dál. Pro měření **kol** v závodech.
@@ -70,7 +70,7 @@ Sladkovský 1947 dokumentuje historii vynálezu:
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
 > „jednotlačítkový chronograf se sloupkovým kolem | hodiny, minuty, mimostředná vteřinovka, centrální vteřinová ručka chronografu a minutového čítače | 22 rubínů, 1 diamant“
-> — KNESPL, David. *Marco Lang. Saský patriot.* HodinyKlenoty 2014, popis kalibru Lange IV.
+> — KNESPL, David. *Marco Lang. Saský patriot.* HodinyKlenoty 2014, popis kalibru IV značky Lang & Heyne.
 
 > „Eterna pro Porsche Design Indicator vytvořila naprosto unikátní kalibr 6036, který zobrazuje čas měřený chronografem digitálním způsobem pomocí několika nezávislých kotoučků a je schopen měřit časové intervaly až do rozmezí deseti hodin.“
 > — BÖHM, Ondřej a KNESPL, David. *Eterna. Návrat manufaktury.* HodinyKlenoty 2015.

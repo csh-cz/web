@@ -6,10 +6,10 @@ varianty:
   - term: čitelnost číselníku
     status: preferred
     note: 'Souhrnný český odborný termín pro **návrhovou kvalitu** ciferníku, která určuje, jak rychle a spolehlivě pozorovatel odečte čas. Klíčové parametry: rozeznatelnost ručiček (tvar, plocha, kontrast), čitelnost číslic (typografie, mezery, materiál povrchu), kontrast pozadí.'
-    doloženo: 'Božek 1859, 1893, 1894; Benson 1863; Skála 2005; Havrnek 2009'
+    doloženo: 'Božek 1859, 1893, 1894; Benson 1863; Skála 2005; Havránek 2009'
   - term: design ciferníku
     status: admitted
-    note: 'Moderní designérský termín — Havrnek 2009 (diplomová práce ČVUT FS) má samostatnou kapitolu *Sdělovače* o ergonomii ciferníku.'
+    note: 'Moderní designérský termín — Havránek 2009 (bakalářská práce VUT v Brně) má samostatnou kapitolu *Sdělovače* o ergonomii ciferníku.'
 prekladyDe:
   - term: Lesbarkeit des Zifferblatts
     genus: f
@@ -26,7 +26,7 @@ prekladyFr:
   - term: lisibilité du cadran
     genus: f
     zdroj: 'FR — Janvier 1811.'
-definice: 'Návrhová kvalita číselníku, která určuje **jak rychle a spolehlivě pozorovatel odečte čas**. Klíčové parametry: (1) **rozeznatelnost ručiček** — tvar, plocha, kontrast; (2) **čitelnost číslic** — typografie, mezery, materiál povrchu; (3) **kontrast pozadí** — barva ciferníku vůči číslicím a ručkám; (4) **pozorovací vzdálenost** — věžní 20–100 m vs interiérové 0,5–3 m. Téma je v české literatuře pokryté zejména **Romualdem Božkem** (1859, 1893, 1894 — průkopnické formulace), **Petr Skálou** (2005 — pravidla rozpoznání ručiček na věžních ciferníkách) a **Jakubem Havrnkem** (2009, diplomová práce ČVUT FS — moderní designérský pohled). V mezinárodní literatuře: **J. W. Benson** (1863, britská tradice), **A.-L. Janvier** (1811, FR venkov), **Romuald Božek** v paralelě s Benson 1863 formuluje stejné zásady.'
+definice: 'Návrhová kvalita číselníku, která určuje **jak rychle a spolehlivě pozorovatel odečte čas**. Klíčové parametry: (1) **rozeznatelnost ručiček** — tvar, plocha, kontrast; (2) **čitelnost číslic** — typografie, mezery, materiál povrchu; (3) **kontrast pozadí** — barva ciferníku vůči číslicím a ručkám; (4) **pozorovací vzdálenost** — věžní 20–100 m vs interiérové 0,5–3 m. Téma je v české literatuře pokryté zejména **Romualdem Božkem** (1859, 1893, 1894 — průkopnické formulace), **Petrem Skálou** (2005 — pravidla rozpoznání ručiček na věžních ciferníkách) a **Jakubem Havránkem** (2009, bakalářská práce VUT v Brně — moderní designérský pohled). V mezinárodní literatuře: **J. W. Benson** (1863, britská tradice), **Antide Janvier** (1811, FR venkov), **Romuald Božek** v paralelě s Benson 1863 formuluje stejné zásady.'
 pribuzne:
   - ciselnik
   - barokni-ciselnik
@@ -58,25 +58,25 @@ references:
     note: 'Klíčový český pramen — 5 pravidel pro rozpoznání ručiček na starých věžních ciferníkách (technické pravidlo, plocha ručky, vnitřní minutový kruh, atd.). Viz heslo [barokní číselník](/slovnik/barokni-ciselnik).'
     key: skala-2005
   - bibKey: havrnekDesignKyvadlovychHodin2009
-    title: 'Havrnek J., *Design kyvadlových hodin*. Diplomová práce ČVUT FS, Praha 2009.'
+    title: 'Havránek J., *Design kyvadlových hodin*. Bakalářská práce, VUT v Brně, Fakulta strojního inženýrství, 2009.'
     citace: '„Snad jediným, avšak o to důležitějším ergonomickým hlediskem je v případě hodin (obecně, nejen kyvadlových) přirozená čitelnost a přehlednost sdělovačů a jasnost informace – časového údaje, kterou zprostředkovávají pozorovateli. V případě hodin opatřených rafičkami je sdělovač realizován pomocí dvou vzájemně provázaných funkčních součástí: 1) ručky a 2) ciferník (číselník)."'
     note: 'Moderní designérský pohled — kap. 3.1 *Sdělovače*. Definuje sdělovač jako dvojici ručka + ciferník; klíčové ergonomické hledisko hodin.'
     key: havrnek-2009
     zoteroKey: H5WNHDZ7
   - bibKey: havrnekDesignKyvadlovychHodin2009
-    title: 'Havrnek J., *Design kyvadlových hodin*. Diplomová práce ČVUT FS, Praha 2009.'
+    title: 'Havránek J., *Design kyvadlových hodin*. Bakalářská práce, VUT v Brně, Fakulta strojního inženýrství, 2009.'
     citace: '„Druhá část sdělovače hodin – ciferník je navržen jako plochý kruhový talíř. Tento tvar umožňuje pohodlné odečítání údaje o aktuálním čase z velmi širokého pozorovacího úhlu, aniž by přitom docházelo k vizuálnímu zkreslení údajů.“'
     note: 'Plochý kruhový talíř ciferníku — funkcionální zdůvodnění tradiční formy.'
     key: havrnek-2009-tvar
     zoteroKey: H5WNHDZ7
   - bibKey: havrnekDesignKyvadlovychHodin2009
-    title: 'Havrnek J., *Design kyvadlových hodin*. Diplomová práce ČVUT FS, Praha 2009.'
+    title: 'Havránek J., *Design kyvadlových hodin*. Bakalářská práce, VUT v Brně, Fakulta strojního inženýrství, 2009.'
     citace: '„S dobrou funkcí číselníku hodin souvisí také jeho barevnost. Značky i rafičky musí být snadno a rychle odlišitelné od pozadí tvořeného číselníkem.“'
     note: 'Barevnost ciferníku jako součást funkce. Kontrast značek a ručiček vůči pozadí.'
     key: havrnek-2009-barevnost
     zoteroKey: H5WNHDZ7
   - bibKey: janvierEssaiHorlogesPubliques1811
-    title: 'Janvier A.-L., *Essai sur les horloges publiques pour les communes de la campagne*. 1811.'
+    title: 'Janvier A., *Essai sur les horloges publiques pour les communes de la campagne*. 1811.'
     note: 'FR oborový spisek pro malé venkovské obce — finanční omezení + nezbytná minimální čitelnost z náměstí.'
     key: janvier-1811
     zoteroKey: MXKNWN3U
@@ -91,12 +91,12 @@ references:
 
 **Čitelnost číselníku** je návrhová kvalita ciferníku, která určuje, **jak rychle a spolehlivě pozorovatel odečte čas**. V tradiční hodinařině není dekorativní záležitostí, ale **funkční nutností** — věžní ciferník je čten ze vzdálenosti 20–100 m a špatný design znamená, že údaj nelze odečíst.
 
-Téma je v české literatuře pokryté ze čtyř hlavních zdrojů, které se vzájemně doplňují:
+Téma pokrývají čtyři hlavní zdroje, které se vzájemně doplňují:
 
 1. **Romuald Božek** (1859, 1893, 1894) — průkopnický funkcionalismus 19. století
 2. **J. W. Benson** (1863) — paralelní britská tradice
 3. **Petr Skála** (2005) — typologie ručiček na starých věžních ciferníkách (viz [barokní číselník](/slovnik/barokni-ciselnik))
-4. **Jakub Havrnek** (2009) — moderní designérský pohled (diplomová práce ČVUT FS)
+4. **Jakub Havránek** (2009) — moderní designérský pohled (bakalářská práce VUT v Brně)
 
 ## Klíčové parametry čitelnosti
 
@@ -107,12 +107,12 @@ Téma je v české literatuře pokryté ze čtyř hlavních zdrojů, které se v
 | **Typografie číslic** | Tenké krátké číslice s velkými mezerami (Božek 1859) |
 | **Povrch (lesk / mat)** | Matný povrch je lépe čitelný než pozlacený (Božek 1859) |
 | **Kontrast pozadí** | Bílý ciferník + černé číslice (Božek 1894) |
-| **Pozorovací úhel** | Plochý kruhový talíř umožňuje široký úhel bez zkreslení (Havrnek 2009) |
+| **Pozorovací úhel** | Plochý kruhový talíř umožňuje široký úhel bez zkreslení (Havránek 2009) |
 | **Pozorovací vzdálenost** | Věžní 20–100 m vs interiérové 0,5–3 m — různé požadavky |
 
 ## Romuald Božek (1814–1899) — průkopnický funkcionalismus
 
-**Romuald Božek**, pražský mechanik a hodinář, věnoval problému čitelnosti číselníků mimořádnou pozornost — napsal o tom dokonce **samostatný spis** *Jak psát číslice na hodinových cifernících, aby byly snadno čitelné* (1893, rukopis v Archivu NTM, viz Dolenský 1935). Polemická pasáž v jeho ranější práci *Die neue Stadtuhr / Nové městské hodiny* (1859, ed. Knespl 2024) formuluje **šest zásad**, které lze označit jako *průkopnický funkcionalismus 19. století*:
+**Romuald Božek**, pražský mechanik a hodinář, věnoval problému čitelnosti číselníků mimořádnou pozornost — napsal o tom dokonce **samostatný spis** *Jak psát číslice na hodinových cifernících, aby byly snadno čitelné* (1893, rukopis v Archivu NTM, viz Dolenský 1935). Polemická pasáž v jeho ranější práci *Die neue Stadtuhr / Nové městské hodiny* (1859, ed. Knespl 2024) formuluje **čtyři zásady** (doplněné dvěma pražskými příklady), které lze označit jako *průkopnický funkcionalismus 19. století*:
 
 ### 1. Primát ručiček nad číslicemi
 
@@ -195,7 +195,7 @@ V Anglii vznikl v polovině 19. století celý žánr **průvodců pro architekt
 > distance which the dial and hands can be clearly seen**, and great
 > care should be used."
 
-Benson dále upozorňuje, že **hodinová ručka má srdcový tvar konce** (= šíp / lopatka), kdežto **minutová končí ostrým hrotem** — paralelní pravidlo k Božkovi 1859 (diferenciace tvarů ručiček). Britský úzus je tedy v 60. letech 19. století **konsenzuální s pražskou tradicí** — oba autoři nezávisle docházejí k identickým principům, což svědčí o **univerzalitě** zásad.
+Benson dále upozorňuje, že **hodinová ručka má srdcový tvar konce** (= šíp / lopatka), kdežto **minutová končí tupým hrotem** (*blunt point*) — paralelní pravidlo k Božkovi 1859 (diferenciace tvarů ručiček). Britský úzus je tedy v 60. letech 19. století **konsenzuální s pražskou tradicí** — oba autoři nezávisle docházejí k identickým principům, což svědčí o **univerzalitě** zásad.
 
 ## Antide Janvier (1811) — francouzská venkovská minimalistická tradice
 
@@ -241,7 +241,7 @@ Janvier doporučuje **malý zvonek se stříbřitým tónem** místo nákladnéh
 
 To není jen návrh úspory; je to **celostná koncepce** — malé hodiny + malý ciferník + jedna ručka + malý zvon = řešení **přiměřené ekonomickým možnostem venkovské fary**.
 
-### Janvier vs Božek/Benson — dva odlišné paradigma
+### Janvier vs Božek/Benson — dvě odlišná paradigmata
 
 | Aspekt | Janvier 1811 | Božek 1859 / Benson 1863 |
 |---|---|---|
@@ -252,21 +252,21 @@ To není jen návrh úspory; je to **celostná koncepce** — malé hodiny + mal
 | **Indikace** | Hodiny + půlhodiny | Hodiny + minuty |
 | **Zvon** | Malý stříbřitý tón | Velký dálkový dosah |
 
-Janvier reprezentuje **starší jednoručkovou tradici** (přežívající z 17.–18. století), kterou aplikuje na ekonomické řešení pro malé obce. Božek a Benson naopak reprezentují **moderní industriální očekávání** — město 19. století už požaduje minuty, ne jen hodiny, a velké hodiny dvouručkové se staly normou. Obě paradigmata jsou platná **pro svůj kontext** — Janvierovský minimalismus pro vesnickou fasádu, Božkovský maximalismus pro radniční věž průmyslového města.
+Janvier reprezentuje **starší jednoručkovou tradici** (přežívající z 17.–18. století), kterou aplikuje na ekonomické řešení pro malé obce. Božek a Benson naopak reprezentují **moderní industriální očekávání** — město 19. století už požaduje minuty, ne jen hodiny, a velké hodiny dvouručkové se staly normou. Obě paradigmata jsou platná **pro svůj kontext** — janvierovský minimalismus pro vesnickou fasádu, božkovský maximalismus pro radniční věž průmyslového města.
 
 > **Pozn. k souvislosti s italskými hodinami:** Janvierova teze o jediné ručce a 2 obězích za den se podobá ranější francouzské *horloge à une aiguille*. Ta sama o sobě vznikla z dělení **2 × 12 hodin** (rovnodenné hodiny po půlnoci a poledni). To je opak italského systému, kde byl jediný 24hodinový obrat ručky počítaný od západu Slunce (viz [italské hodiny](/slovnik/italske-hodiny)).
 
 ## Petr Skála (2005) — typologie ručiček na starých věžních ciferníkách
 
-Skála 2005 (*Ciferníky věžních hodin na památkově chráněné architektuře*) formuluje **5 pravidel pro rozpoznání ručiček** na starých věžních ciferníkách, kde dochází k častým záměnám hodinové × minutové (důsledek barokních úprav 19. století). Plný výklad včetně typologie 5 typů pozdějších úprav viz heslo [barokní číselník](/slovnik/barokni-ciselnik).
+Skála 2005 (*Ciferníky věžních hodin na památkově chráněné architektuře*) formuluje **5 pravidel pro rozpoznání ručiček** na starých věžních ciferníkách, kde dochází k častým záměnám hodinové × minutové (důsledek úprav barokních číselníků v 19. století). Plný výklad včetně typologie 5 typů pozdějších úprav viz heslo [barokní číselník](/slovnik/barokni-ciselnik).
 
 Klíčový **univerzální princip**:
 
 > **Hodinová ručka je vždy blíže k ploše číselníku** než minutová — vyplývá to z konstrukce souosých hřídelů (hodinová hřídel je dutá, prochází jí vnitřní hřídel minutová, která vyčnívá výš).
 
-## Jakub Havrnek (2009) — moderní designérský pohled
+## Jakub Havránek (2009) — moderní designérský pohled
 
-Diplomová práce **Jakuba Havrnka** *Design kyvadlových hodin* (ČVUT FS, 2009) přináší moderní designérský pohled na ciferník hodin. Kapitola **3.1 Sdělovače** definuje ciferník jako součást sdělovacího ústrojí:
+Bakalářská práce **Jakuba Havránka** *Design kyvadlových hodin* (VUT v Brně, 2009) přináší moderní designérský pohled na ciferník hodin. Kapitola **3.1 Sdělovače** definuje ciferník jako součást sdělovacího ústrojí:
 
 > „Snad jediným, avšak o to **důležitějším ergonomickým hlediskem** je
 > v případě hodin (obecně, nejen kyvadlových) **přirozená čitelnost
@@ -277,7 +277,7 @@ Diplomová práce **Jakuba Havrnka** *Design kyvadlových hodin* (ČVUT FS, 2009
 
 ### Funkcionální zdůvodnění tvarů a barvy
 
-Havrnek vysvětluje **tradiční formu kruhového ciferníku** ergonomicky:
+Havránek vysvětluje **tradiční formu kruhového ciferníku** ergonomicky:
 
 > „Druhá část sdělovače hodin – **ciferník je navržen jako plochý
 > kruhový talíř**. Tento tvar umožňuje **pohodlné odečítání údaje
@@ -290,7 +290,7 @@ A formuluje moderní pravidlo o **barevnosti**:
 > Značky i rafičky musí být snadno a rychle odlišitelné od pozadí
 > tvořeného číselníkem**."
 
-Havrnek navíc doporučuje **zvýraznit hlavní polohy** ciferníku:
+Havránek navíc doporučuje **zvýraznit hlavní polohy** ciferníku:
 
 > „Kvůli snadné orientaci jsou navíc **hlavní body číselníku (značky
 > pro 3, 6, 9 a 12 hod.) zvýrazněny doplněním samotné značky
@@ -299,9 +299,9 @@ Havrnek navíc doporučuje **zvýraznit hlavní polohy** ciferníku:
 
 ## Souhrn univerzálních zásad čitelnosti
 
-Sjednocením Božka 1859, Bensona 1863, Skály 2005 a Havrnka 2009 vychází **konsenzuální soubor zásad**, který přesahuje konkrétní období a tradici:
+Sjednocením Božka 1859, Bensona 1863, Skály 2005 a Havránka 2009 vychází **konsenzuální soubor zásad**, který přesahuje konkrétní období a tradici:
 
-| Zásada | Box | Benson | Skála | Havrnek |
+| Zásada | Božek | Benson | Skála | Havránek |
 |---|---|---|---|---|
 | **Ručky tvarem odlišitelné** | ✓ | ✓ | ✓ | ✓ |
 | **Hodinová ručka masivnější** | ✓ | ✓ | ✓ | – |
@@ -313,7 +313,7 @@ Sjednocením Božka 1859, Bensona 1863, Skály 2005 a Havrnka 2009 vychází **k
 | **Plochý kruhový tvar** | (impl.) | ✓ | – | ✓ |
 | **Zvýraznění hlavních bodů** | – | – | – | ✓ |
 
-Tj. **Božek je nejkomplexnější** ze všech čtyř autorů (pokryl všechny zásady kromě „hodinová blíže k ploše“, což je technická observace o souosých hřídelích). **Skála** přidává klíčový **technický** kritérium pro restaurátora, **Havrnek** rozšiřuje o **moderní designérský** úhel pohledu.
+Tj. **Božek je nejkomplexnější** ze všech čtyř autorů (chybí u něj jen „hodinová blíže k ploše“, což je technické pozorování o souosých hřídelích, a zvýraznění hlavních bodů). **Skála** přidává klíčové **technické** kritérium pro restaurátora, **Havránek** rozšiřuje o **moderní designérský** úhel pohledu.
 
 ## Příbuzné termíny
 

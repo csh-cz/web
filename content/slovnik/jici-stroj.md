@@ -68,7 +68,7 @@ references:
 ### Funkce v hodinovém stroji
 
 1. **Pohon** — [lanový buben](/slovnik/lanovy-buben) se závažím nebo [perovník](/slovnik/perovnik) s pérem.
-2. **Soukolí** — kaskáda ozubených kol a [pastorků](/slovnik/pastorek), která mění velký moment a pomalou rychlost pohonu na malý moment a rychlou rychlost krokového kola.
+2. **Soukolí** — kaskáda ozubených kol a [pastorků](/slovnik/pastorek), která mění velký moment a nízkou rychlost pohonu na malý moment a vysokou rychlost krokového kola.
 3. **[Krokové kolo](/slovnik/krokove-kolo)** — poslední kolo soukolí, regulované [krokem](/slovnik/krok) (kotvou s paletami) a oscilátorem (kyvadlo nebo setrvačka).
 4. **Indikace** — z hřídele některého z kol se odbočují převody na ručky (minutová, hodinová), případně dalším převodem na sekundovou.
 
@@ -76,16 +76,14 @@ references:
 
 U **věžních hodin** je soukolí jicí oddělené od [bicího stroje](/slovnik/bici-stroj) a [zvonicího stroje](/slovnik/zvonici-stroj) — každý dílčí celek má vlastní pohon (vlastní [lanový buben](/slovnik/lanovy-buben) a závaží) a vlastní řadu převodů. Soukolí jicí přitom **„obsluhuje“** bicí stroj přes [kolíček vypouštěcí](/slovnik/kolicek-vypustny) na svém hlavním kole — kolíček v určeném okamžiku zvedne výpustnou páku bicího stroje a tím ho spustí.
 
-U **stojacích hodin a hodinek** je naopak soukolí jicí + bicí často kombinováno v jednom rámu, kdy bicí stroj sdílí část převodů (rohatkový mechanismus).
+U **stojacích hodin a hodinek** bývá soukolí jicí a bicí umístěno v jednom rámu, bicí stroj má ale obvykle vlastní závaží nebo pero.
 
-### Typické převody (Bureš 1965)
+### Členění kol (Bureš 1965)
 
-Bureš 1965 člení kola jicího soukolí podle pozice:
-- **Soukolí I** — pohonné kolo na hřídeli [lanového bubnu](/slovnik/lanovy-buben) (nebo perovníku).
-- **Soukolí II** — minutové, nese minutovou ručku.
-- **Soukolí III** — krokové, předává energii do [krokového kola](/slovnik/krokove-kolo).
-
-U přesných hodin přibývá **soukolí IV** (sekundové).
+Bureš 1965 (s. 85, obr. 42) dělí kola osmidenního stroje do tří skupin (úplná tabulka je v hesle [minutový pastorek](/slovnik/minutovy-pastorek)):
+- **I. skupina, sekundové soukolí** — od [minutového kola](/slovnik/minutove-kolo) přes mezilehlé a sekundové kolo po pastorek [krokového kola](/slovnik/krokove-kolo).
+- **II. skupina, [ručkové soukolí](/slovnik/ruckove-soukoli)** — převod z minutové na hodinovou ručku.
+- **III. skupina, hnací soukolí** — od [hnacího kola](/slovnik/hnaci-kolo) po pastorek minutového kola.
 
 ## Příbuzné termíny
 

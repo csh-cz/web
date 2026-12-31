@@ -28,18 +28,18 @@ Sladkovský 1947 dokumentuje **počátky v Ženevě**:
 > kapesní hodiny s budíkem, jakož i malé kapesní hodiny."
 
 Tj. švýcarská tradice začala **přílivem francouzských mistrů** (Cusin
-původně z Autunu) — paradoxně exodus způsobil reformaci a
-hugenotská perzekuce ve Francii.
+původně z Autunu) — jejich odchod způsobily reformace a
+perzekuce hugenotů ve Francii.
 
 **Geografická struktura:**
 
-| Region | Specializace | Klíčová města |
+| Region | Specializace | Firmy |
 |---|---|---|
 | **Ženeva (Geneva)** | Luxury, complications, smaltování | Patek Philippe, Vacheron Constantin, Rolex (HQ) |
-| **La Chaux-de-Fonds** | Sériová střední úroveň, pouzdra | TAG Heuer, Tissot, Longines, Eberhard |
+| **La Chaux-de-Fonds** | Sériová střední úroveň, pouzdra | TAG Heuer, Eberhard |
 | **Le Locle** | Sériová s důrazem na chronometrii | Tissot, Mido, Zenith, Ulysse Nardin |
 | **Vallée de Joux** | Vrcholná komplikace, ručně dělané | Audemars Piguet, Jaeger-LeCoultre, Patek (komplikace) |
-| **Solothurn / Schaffhausen** | Specifika | IWC (Schaffhausen), Roamer (Solothurn) |
+| **Solothurn / Schaffhausen / Saint-Imier** | Specifika | IWC (Schaffhausen), Roamer (Solothurn), Longines (Saint-Imier) |
 | **Biel/Bienne** | Sériová masová | Rolex (montáž), Swatch group |
 | **Grenchen** | Mid-range | Eterna |
 

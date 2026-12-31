@@ -14,6 +14,7 @@ prekladyEn:
   - term: bagnolet
 prekladyFr:
   - term: calibre
+    genus: m
   - term: bagnolet
     genus: m
 definice: "Označení **typu hodinového stroje** — jeho tvaru, rozměrů, uspořádání desek a součástek. V hodinkách kapesních a náramkových identifikuje konkrétní konstrukci (např. „kalibr ETA 2824“ nebo „kalibr Lange L901.0“); manufaktury každý kalibr vyvíjí jako samostatnou platformu."
@@ -29,7 +30,7 @@ Termín **kalibr** Špatný 1882 ekvivaluje se zbrojířským pojmem **„ráž�
 specifikuje:
 
 - **Tvar a velikost** desek (kulaté, oválné, tonneau, baguette)
-- **Průměr** v lignech (1 ligne = 2,255 mm, francouzský míra) nebo mm
+- **Průměr** v lignech (1 ligne = 2,256 mm, francouzská míra) nebo mm
 - **Výšku** (síla stroje od desky k desce)
 - **Uspořádání** základních os (centrální × decentralizovaná
  vteřinovka, korunkové natahování × klíčkové)

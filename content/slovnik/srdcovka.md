@@ -10,7 +10,7 @@ prekladyEn:
 prekladyFr:
   - term: palette élévatrice
   - term: came en cœur
-definice: "V bicím stroji typu II („s početníkem a stupnicí“) **kotoučová součást ve tvaru srdce nebo s obdobným profilem**, do níž zapadá raménko zapadací; jedno otočení srdcovky odpovídá jednomu úderu kladívka."
+definice: "V bicím stroji typu I (se závěrkovým kolem) **kotoučová součást ve tvaru srdce nebo s obdobným profilem**, do níž zapadá raménko zapadací; jedno otočení srdcovky odpovídá jednomu úderu kladívka."
 pribuzne:
   - bici-stroj
   - pocetnik
@@ -35,7 +35,7 @@ Pro **bicí stroj typu I (závěrkový)** Sladkovský pro stejnou funkci použí
 
 ## Příbuzné termíny
 
-[bicí stroj](/slovnik/bici-stroj), [posůvka], [raménko zapadací], [kolíček zástavný], [početník](/slovnik/pocetnik)
+[bicí stroj](/slovnik/bici-stroj), [posůvka](/slovnik/posuvka), [raménko zapadací](/slovnik/ramenko), kolíček zástavný, [početník](/slovnik/pocetnik)
 
 ## Reference
 

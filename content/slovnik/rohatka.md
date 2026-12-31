@@ -59,11 +59,11 @@ Označení „rohatka“ pochází z **„rohu“** — narážecí klín připo
 
 - **Nátahový mechanismus** — rohatka na hřídeli [lanového bubnu](/slovnik/lanovy-buben) brání zpětnému otáčení při natahování závaží (závaží táhne lano dolů → bez rohatky by se buben rozjel zpět; rohatka přidržuje natažený stav).
 - **Bicí stroj — aretace závěrkového kola** — Skála 2013 popisuje 15zubovou rohatku Pražského orloje, která je „v každé poloze aretována klínem vtlačovaným mezi její zuby zpruhou“. V okamžiku zapadání [zapadacího raménka](/slovnik/ramenko) je závěrkové kolo v klidu, drženo právě klínem rohatky ve správné poloze.
-- **Hodinky — natahovací rohatka** — u kapesních a náramkových hodinek je rohatka součástí zapadacího sloupce; brání zpětnému otočení nataženého hlavního pera.
+- **Hodinky — natahovací rohatka** — u kapesních a náramkových hodinek je rohatka součástí natahovacího ústrojí; brání zpětnému otočení nataženého hlavního pera.
 
 ### Geometrie
 
-Klíčový parametr rohatky je **počet zubů** (Skála: „patnáctizubová rohatka“). Volba počtu zubů určuje **úhel mezi jednotlivými polohami aretace** — čím víc zubů, tím jemnější polohování, ale tím slabší jednotlivý zub a tím větší vůle při aretaci.
+Klíčový parametr rohatky je **počet zubů** (Skála: „patnáctizubová rohatka“). Volba počtu zubů určuje **úhel mezi jednotlivými polohami aretace** — čím víc zubů, tím jemnější polohování, ale tím slabší jednotlivý zub.
 
 Sklon **šikmé strany zubu** ovlivňuje sílu nutnou k jeho překonání: strmější sklon → větší síla, ale spolehlivější aretace; mírnější sklon → menší síla, ale větší riziko proklouznutí.
 

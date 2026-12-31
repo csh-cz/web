@@ -56,7 +56,7 @@ tradice + středoevropské obchodní pozice.
 - **Silná astronomická tradice** (orloj jako symbol)
 - **Trojjazyčná tradice** (česky / německy / latinsky) — Špatný 1882
  je výslovně česko-německý, vyhovuje obyvatelstvu Prahy té doby
-- **Spolková organizace** — společenstvo hodinářské (předchůdce
+- **Spolková organizace** — společenstvo hodinářské (nástupce
  cechu), pak Jednota společenstev po 1918
 
 ## Příbuzné termíny

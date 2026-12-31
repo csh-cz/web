@@ -29,7 +29,7 @@ references:
 
 **„Nátahový buben“** (alt. *nátahový válec*) je přípustné synonymum k termínu [**lanový buben**](/slovnik/lanovy-buben). Užívá je například Himmler 2006 v popisu věžních strojů sbírky VMO Olomouc. V současné české restaurátorské praxi (Skála 2018+) se však ustaluje **„lanový buben“** jako primární termín.
 
-Plný výklad — historie, materiály, terminologie napříč jazyky (Berner *drum* / *tambour* / *Trommel*), staročeské synonyma a polysémie s „bubínkem“ pera (Berner *barrel* / *Federhaus*) — viz **[lanový buben](/slovnik/lanovy-buben)**.
+Plný výklad — historie, materiály, terminologie napříč jazyky (Berner *drum* / *tambour* / *Trommel*), staročeská synonyma a polysémie s „bubínkem“ pera (Berner *barrel* / *Federhaus*) — viz **[lanový buben](/slovnik/lanovy-buben)**.
 
 ## Příbuzné termíny
 

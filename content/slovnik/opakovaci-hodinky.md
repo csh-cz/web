@@ -4,16 +4,18 @@ slug: opakovaci-hodinky
 kategorie: hodinky
 prekladyDe:
   - term: Repetiruhr
+    genus: f
     zdroj: "Špatný 1882: Repetiruhr → opakovací hodiny"
 prekladyEn:
   - term: repeating watch
   - term: repeater
 prekladyFr:
   - term: montre à répétition
+    genus: f
 varianty:
   - opakovací hodinky
   - "opakovačky (Špatný 1882)"
-definice: "Hodinky s **bicí mechanismem ovládaným tlačítkem** nebo přitahovací **šňůrkou**: stisknutí spustí sekvenci úderů, která zazvoní **aktuální čas** (počet hodin + případně počet čtvrtí + počet minut). Vyvinuto pro **noční četbu času** (před elektrickým osvětlením) a jako prestižní komplikace luxury kapesních hodinek."
+definice: "Hodinky s **bicím mechanismem ovládaným tlačítkem** nebo přitahovací **šňůrkou**: stisknutí spustí sekvenci úderů, která zazvoní **aktuální čas** (počet hodin + případně počet čtvrtí + počet minut). Vyvinuto pro **noční četbu času** (před elektrickým osvětlením) a jako prestižní komplikace luxusních kapesních hodinek."
 pribuzne:
   - bici-stroj
   - kladivko
@@ -32,7 +34,7 @@ nejvyšší typ — **Grande sonnerie**:
 
 Trojí typ podle granularity:
 
-1. **Quarter repeater** (čtvrťová repetice) — nejstarší (1690s,
+1. **Quarter repeater** (čtvrťová repetice) — nejstarší (80. léta 17. století,
  Daniel Quare). Bije: počet hodin nízkým tónem, pak počet čtvrtí
  dvojitým úderem (vysoký + nízký). Příklad pro 7:45 → 7 nízkých +
  3 dvojité = 13 úderů.

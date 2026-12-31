@@ -10,6 +10,7 @@ prekladyEn:
   - term: rack
 prekladyFr:
   - term: râteau
+    genus: m
 varianty:
   - početník (moderní)
   - "počítadlo (méně častá varianta)"
@@ -28,7 +29,7 @@ Početník je **klíčová součást novějšího typu bicího stroje** (Sladkov
 
 Funkce: V okamžiku spuštění bití početník **vypadne** (Špatný „der Rechen fällt aus“) a opře se jedním ramenem o **stupnici** (12-stupňový kotouč spojený s hodinovou ručkou). Hloubka, do níž početník vypadne, závisí na výšce příslušného schůdku stupnice — a tím **přímo určuje počet úderů**.
 
-Při každém úderu kladívka **západka** (kterou pohybuje srdcovka nebo posůvka) zvedne početník o jeden zub. Když poslední zub mine, **zubový kruh skončí** → bicí stroj se zastaví.
+Při každém úderu kladívka posune **posůvka** početník o jeden zub a **západka** ho v nové poloze zadrží. Když poslední zub mine, **zubový kruh skončí** → bicí stroj se zastaví.
 
 Špatný 1882 dokumentuje příbuzné odvozeniny:
 - **Rechenarm** = rameno početníku
@@ -37,11 +38,11 @@ Při každém úderu kladívka **západka** (kterou pohybuje srdcovka nebo posů
 - **Rechenmeissel** = značník početníku
 - **Rechenzahn** = zub početníku
 
-Sladkovský přidává: **početník čtvrťový** má jen 6–7 zubů (bije nejvýš 4×3 = 12 úderů, ne 4×4); **početník hodinový** má 12 zubů.
+Sladkovský přidává: **početník čtvrťový** má jen 6–7 zubů (odbíjí nejvýš 4 čtvrti); **početník hodinový** má 12 zubů.
 
 ## Příbuzné termíny
 
-[bicí stroj](/slovnik/bici-stroj), [stupnice], [srdcovka](/slovnik/srdcovka), [posůvka], [západka početníková], [kolo závěrkové](/slovnik/kolo-zaverkove)
+[bicí stroj](/slovnik/bici-stroj), [stupnice](/slovnik/stupnice), [srdcovka](/slovnik/srdcovka), [posůvka](/slovnik/posuvka), západka početníková, [kolo závěrkové](/slovnik/kolo-zaverkove)
 
 ## Reference
 

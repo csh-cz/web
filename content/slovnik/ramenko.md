@@ -4,11 +4,13 @@ slug: ramenko
 kategorie: bici
 prekladyDe:
   - term: Hebearm
+    genus: m
 prekladyEn:
   - term: detent arm
   - term: lifting arm
 prekladyFr:
   - term: bras de levée
+    genus: m
   - term: détente
     genus: f
 definice: "Pákové nebo háčkovité součásti bicího stroje, které **zachytávají či pouštějí** klíčová kola. Rozeznávají se 3 hlavní typy: **zapadací** (drží stroj v klidu), **výpustné** (uvolňuje při spouštění), **bicí** (nese kladívko)."
@@ -21,13 +23,13 @@ pribuzne:
 
 ## Výklad
 
-Sladkovský 1947 popisuje uspořádání tří ramének klasického bicího stroje typu II:
+Sladkovský 1947 popisuje uspořádání tří ramének klasického bicího stroje typu I (se závěrkovým kolem):
 
 > „Ze 3 ramének, a to raménka výpustného, které je zvedáno kolíčkem, vyčnívajícím buďto z kola střídného nebo čtvrťového, a které opět zvedá raménko zapadací a zároveň zadržuje kolo náběžné při náběhu.“
 
 Tedy:
-1. **Raménko výpustné** — zvedáno kolíčkem zdvihacím (Hebnagel) na kole střídném nebo čtvrťovém. Aktivuje výsek bicího cyklu.
-2. **Raménko zapadací** — zapadá do mezer **kola závěrkového** (typ I) nebo do **srdcovky** (typ II) a zastavuje stroj po správném počtu úderů.
+1. **Raménko výpustné** — zvedáno [kolíčkem výpustným](/slovnik/kolicek-vypustny) na kole střídném nebo čtvrťovém. Spouští odbíjení.
+2. **Raménko zapadací** — zapadá do mezer **kola závěrkového** a do **srdcovky** (typ I) a zastavuje stroj po správném počtu úderů.
 3. **Raménko bicí (kladívko)** — nese vlastní kladívko, zvedáno kolíčky zdvihacími na spodním kole.
 
 Špatný 1882: „**Hammerstange** = raménko kladívka“, což odpovídá raménku bicímu.
@@ -36,11 +38,11 @@ U **dvojitého raménka zapadacího** popisuje Sladkovský:
 
 > „Dále jest to dvojité raménko zapadací, které jednou částí zapadá do srdcovky a zastavuje oběh stroje tím, že nepropustí kolíček kola náběžného. Druhou částí, která u šotských hodin je ze železného drátu ohnutý háček, zapadá do úzkých mezer kola závěrkového.“
 
-Tedy u dvourežimového bicího stroje (kombinace závěrkového kola + srdcovky) může jediné raménko zastávat **obě funkce**.
+Tedy u bicího stroje se závěrkovým kolem a srdcovkou může jediné raménko zastávat **obě funkce**.
 
 ## Příbuzné termíny
 
-[bicí stroj](/slovnik/bici-stroj), [kolo závěrkové](/slovnik/kolo-zaverkove), [srdcovka](/slovnik/srdcovka), [kolíček zdvihací], [kolo náběžné], [kladívko](/slovnik/kladivko)
+[bicí stroj](/slovnik/bici-stroj), [kolo závěrkové](/slovnik/kolo-zaverkove), [srdcovka](/slovnik/srdcovka), kolíček zdvihací, [kolo náběžné](/slovnik/nabezne-kolo), [kladívko](/slovnik/kladivko)
 
 ## Reference
 

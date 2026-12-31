@@ -4,12 +4,15 @@ slug: kvadrant
 kategorie: astronomicke
 prekladyDe:
   - term: Quadrant
+    genus: m
     zdroj: "Špatný 1882: Quadrant → kvadrant"
 prekladyEn:
   - term: quadrant
 prekladyFr:
   - term: quart de cercle
+    genus: m
   - term: quadrant
+    genus: m
 varianty:
   - kvadrant
   - "kruho-čtvrť (Špatný 1882)"
@@ -28,19 +31,19 @@ pribuzne:
 - **Quadrant** (obecný) → kvadrant, kruho-čtvrť, čtvrtikruh, čtverník
 - **Sonnenquadrant** (sluneční) → sluneční kvadrant, sluneční kruho-čtvrť
 
-Termín **sluneční kvadrant** označuje speciální slunoměrný / dengeometrický přístroj — typicky kapesní přenosný kvadrant s přivěšeným olůvkem, kterým se při zaměření na slunce odečte polední výška a tím i datum nebo zeměpisná šířka.
+Termín **sluneční kvadrant** označuje speciální přístroj k měření výšky Slunce — typicky kapesní přenosný kvadrant s přivěšeným olůvkem, kterým se při zaměření na slunce odečte polední výška a tím i datum nebo zeměpisná šířka.
 
 V astronomické historii hraje kvadrant důležitou roli — Sladkovský 1947 zmiňuje pražské renesanční hodináře, kteří byli zároveň výrobci „složitých kvadrantů a sextantů“:
 
 > „Hodináři té doby robili též mechanické nástroje, složité kvadranty a sextanty k pracím astronomickým.“
 
-Tj. **hodinář v 16. století** = vícepředmětový přesný mechanik, schopný zhotovit i precizní astronomické přístroje (Tycho Brahe, Jost Bürgi). Velký nástěnný **mural quadrant** Tychona Brahe v Hvenu (1582) měl poloměr 1,9 m a sloužil k pozorování meridiánu hvězd s přesností pod 1 minutu úhlovou.
+Tj. **hodinář v 16. století** = vícepředmětový přesný mechanik, schopný zhotovit i precizní astronomické přístroje (Jost Bürgi). Velký nástěnný **mural quadrant** astronoma Tychona Brahe na Hvenu (1582) měl poloměr 1,9 m a sloužil k pozorování průchodů hvězd meridiánem s přesností pod 1 minutu úhlovou.
 
-V moderní hodinářské praxi je „kvadrant“ často součástí **astrolabií** (deskové projekce — kvadrant zachycuje 90° výseč astrolabu) nebo **astronomických orlojů** (např. obloukové stupnice).
+V moderní hodinářské praxi je „kvadrant“ často součástí **astrolábů** (deskové projekce — kvadrant zachycuje 90° výseč astrolábu) nebo **astronomických orlojů** (např. obloukové stupnice).
 
 ## Příbuzné termíny
 
-[sluneční hodiny](/slovnik/slunecni-hodiny), [astroláb], polární výška, [setrvačka], [chronometr](/slovnik/chronometr) (k zeměpisné délce na moři)
+[sluneční hodiny](/slovnik/slunecni-hodiny), [astroláb](/slovnik/astrolab), polární výška, [chronometr](/slovnik/chronometr) (k zeměpisné délce na moři)
 
 ## Reference
 

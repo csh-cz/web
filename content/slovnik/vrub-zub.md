@@ -63,7 +63,7 @@ V moderní hodinářské češtině (od Špatného 1882) se ustaluje termín **�
 
 ### Typy zubů v hodinovém stroji
 
-- **Trojúhelníkové zuby** — pro evolventní převody (standard moderních strojů).
+- **Zaoblené (cykloidní) zuby** — tradiční tvar pro převody hodinového soukolí; u části moderních strojů se používá i evolventní profil.
 - **Klínové (špičaté) zuby** — pro [krokové kolo](/slovnik/krokove-kolo) Grahamova kroku.
 - **Cévové zuby** — kulaté kolíky v cévové kleci, u starých strojů (Pražský orloj, středověké stroje).
 - **Pilovité (asymetrické) zuby** — pro [rohatku](/slovnik/rohatka), jednosměrný mechanismus.

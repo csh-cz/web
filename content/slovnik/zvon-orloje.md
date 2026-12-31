@@ -65,6 +65,6 @@ Princip *signální zvonek před bitím* (něm. *Vorschlag*) byl ve středověku
 
 ## Příbuzné termíny
 
-[kladivko-orloje](/slovnik/kladivko-orloje), [tepati](/slovnik/tepati), [cymbal](/slovnik/cymbal)
+[kladívko (orloje)](/slovnik/kladivko-orloje), [tepati](/slovnik/tepati), [cymbál](/slovnik/cymbal)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

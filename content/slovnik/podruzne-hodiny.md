@@ -46,7 +46,7 @@ references:
 - doba trvání: cca **1 sekunda**
 - polarita se s každým impulsem **mění** (kladný/záporný střídavě) — zabraňuje magnetizaci kotvy krokového motoru
 - napětí: typicky **24 V**, někdy 12 V nebo 60 V (větší rozvody, dlouhá vedení)
-- kabeláž: dva vodiče (živý + neutrál), čtyřvodičové systémy pro půlminutový posun
+- kabeláž: dva vodiče, čtyřvodičové systémy pro půlminutový posun
 
 Krokový motor podružných hodin se otočí o **6° na impuls** (1/60 plné otáčky minutové ručky), nebo o jiný úhel podle převodu.
 
@@ -54,8 +54,9 @@ Krokový motor podružných hodin se otočí o **6° na impuls** (1/60 plné ot�
 
 | Rok | Vynálezce | Princip |
 |---|---|---|
-| **1839** | Alexander Bain (Skot) | první elektromagnetické hodiny — kyvadlo udržováno elektromagnetem |
-| **1840–50** | Charles Wheatstone | první **podružné hodiny** — master hodiny posílají proud elektromagnetu, který posunuje ručku |
+| **1839** | Carl August von Steinheil (Mnichov) | patent na vysílání časových značek z hlavních (matičních) hodin do **podružných hodin** |
+| **1840** | Alexander Bain (Skot) | podobný patent na elektrické hodiny |
+| **1840–50** | Charles Wheatstone | podružné hodiny — hlavní hodiny posílají proud elektromagnetu, který posunuje ručku |
 | **~1843** | Matthäus Hipp (Švýcar) | **Hippův přerušovač** — spínač, který dá kyvadlu elektrický popud jen tehdy, když jeho výkyv poklesne; používal se v hlavních hodinách |
 | **1918–** | Synchronní motor | alternativa: hodiny řízené **frekvencí síťového napětí** (50 Hz EU, 60 Hz USA), netřeba master clock — viz [synchronní motor](/slovnik/synchronni-motor) |
 | **1960+** | Křemenné hodiny | postupné nahrazení synchronních motorů; podružné systémy přežívají v institucionálním nasazení |
@@ -65,12 +66,12 @@ Krokový motor podružných hodin se otočí o **6° na impuls** (1/60 plné ot�
 V Československu byl distribuovaný čas standardem v institucích od 50. let:
 
 - **Pragotron** (Praha, 1953+) — domácí výrobce; vyráběl i master + podružné stroje pro školy, nádraží, továrny
-- **Elektročas** (1959+) — pokračovatel firmy [L. Hainz](/hodinari/l-hainz); věžní stroje s automatickým nátahem + podružné odečty číselníků
-- **MOBATIME** (Mobatime AG, Švýcarsko) — od 90. let dominantní dodavatel pro česká nádraží (ČD), Pražské metro a další distribuované systémy
+- **Elektročas** (1949+) — pokračovatel firmy [L. Hainz](/hodinari/l-hainz); věžní stroje s automatickým nátahem + podružné odečty číselníků
+- **MOBATIME** (Moser-Baer AG, Švýcarsko) — od 90. let dominantní dodavatel pro česká nádraží (ČD), Pražské metro a další distribuované systémy
 
 ## Rozvod více číselníků
 
-Věžní stroje s mechanickým rozvodem od **královské hřídele** (vertikálního táhla od stroje k číselníkům) nejsou technicky „podružné hodiny“ — všechny číselníky sdílí **stejný stroj přes mechanický převod**, ne přes elektrický impuls.
+Věžní stroje s mechanickým rozvodem od **královské hřídele** (svislého hřídele od stroje k číselníkům) nejsou technicky „podružné hodiny“ — všechny číselníky sdílí **stejný stroj přes mechanický převod**, ne přes elektrický impuls.
 
 **Rozdíl mezi:**
 

@@ -4,12 +4,15 @@ slug: paleta
 kategorie: mechanika
 prekladyDe:
   - term: Palette
+    genus: f
   - term: Ankerlappen
+    genus: m
 prekladyEn:
   - term: pallet
     zdroj: Saunier 1887
 prekladyFr:
   - term: palette
+    genus: f
     zdroj: Gros 1913
 definice: "Drobná pracovní plocha na konci ramene kotvy, která zachycuje zub krokového kola — má klidovou a popudnou (zdvihovou) plochu."
 pribuzne:
@@ -19,12 +22,12 @@ pribuzne:
 
 ## Výklad
 
-Paleta je **kontaktní bod mezi krokem a krokovým kolem**. Tradičně se na kotvě nacházejí dvě palety: **vstupní** (entry, levá) a **výstupní** (exit, pravá). Sladkovský 1947 popisuje funkci přesně:
+Paleta je **místo dotyku mezi kotvou a krokovým kolem**. Tradičně se na kotvě nacházejí dvě palety: **vstupní** (entry, levá) a **výstupní** (exit, pravá). Sladkovský 1947 popisuje funkci přesně:
 
 - **Vstupní paleta** — zachycuje zub krokového kola na začátku impulzu; má **vydutou plochu zdvihu**
 - **Výstupní paleta** — propouští zub; má **rovnou plochu zdvihu**
 
-Tím vzniká rytmický cyklus: kolo se pohne o jeden zub, paleta zachytí, kolo stojí; pak při průchodu oscilátoru nulou paleta klouže po popudné ploše a předá energii; pak druhá paleta zachytí další zub. Cyklus se opakuje.
+Tím vzniká rytmický cyklus: kolo se pohne o jeden zub, paleta zachytí, kolo stojí; pak při průchodu oscilátoru nulou zub klouže po popudné ploše palety a předá energii; pak druhá paleta zachytí další zub. Cyklus se opakuje.
 
 Materiál palety:
 - **Tradiční**: ocelová paleta v mosazné kotvě (klasické věžní stroje)
@@ -33,12 +36,12 @@ Materiál palety:
 Šumavský 1851 nemá samostatné heslo „paleta“ — používá obecné slovo „ozub“ nebo opisuje funkčně. Špatný 1882 zavedl **„ozub kotvičný“** (`Ankerlappen`) jako specializovaný termín. Moderní čeština převzala francouzské **„paleta“** (z fr. *palette*).
 
 **Úhly palety:**
-- **Úhel zdvihu** (popudu) — úhel, o nějž se kolo otočí během impulzu (zub klouže po popudné ploše)
+- **Úhel zdvihu** (popudu) — úhel, o nějž se kotva otočí během impulzu (zub klouže po popudné ploše)
 - **Úhel klidu** — úhel, který zaujímá zub na klidové ploše (u Brocotova kroku 1°–2°, Sladkovský)
 
 ## Příbuzné termíny
 
-[kotva], [krokové kolo], [úhel zdvihu], [úhel klidu], [vidlička kotvy], [kámen / rubínový kámen], [paleta vstupní], [paleta výstupní]
+[kotva](/slovnik/kotva), [krokové kolo](/slovnik/krokove-kolo), [úhel zdvihu](/slovnik/uhel-zdvihu), [úhel klidu](/slovnik/uhel-klidu), [vidlička kotvy](/slovnik/vidlice), [kámen / rubínový kámen](/slovnik/rubinovy-kamen), [paleta vstupní](/slovnik/paleta-vstupni), [paleta výstupní](/slovnik/paleta-vystupni)
 
 ## Reference
 

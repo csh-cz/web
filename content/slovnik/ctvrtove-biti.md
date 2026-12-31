@@ -11,7 +11,9 @@ prekladyEn:
   - term: quarter chime
 prekladyFr:
   - term: sonnerie au quart
+    genus: f
   - term: sonnerie des quarts
+    genus: f
 definice: "Bicí mechanismus, který kromě **celých hodin** odbíjí i **čtvrti**. Standardní nastavení moderních věžních a bohatších nástěnných hodin (po 1700). Existuje ve více variantách: **prosté čtvrťové** (1 úder na čtvrt), **dvoutónové** (čtvrť + půl + tříčtvrtě různým počtem úderů), **Westminster chime** (4-tónová melodie)."
 pribuzne:
   - odbijeni
@@ -35,12 +37,11 @@ pro čtvrťové stroje:
 |---|---|---|
 | **Viertelhammer** | kladívko čtvrťové | úderná páka pro čtvrti |
 | **Viertelhammerauflage** | opírka kladívka čtvrťového | klidová poloha |
-| **Viertelpočetník** | početník čtvrťový | viz [početník](/slovnik/pocetnik) |
 | **Viertelrohr** | čtvrťová trubička | převodní hřídel |
 | **Viertelschelle** | cimbál čtvrťový | menší zvonek |
 | **Viertelschnabel** | zobáček čtvrťový | aktivační zobáček |
 
-Pro běžnou hodinu typicky 4 zobrazení během hodiny:
+Během hodiny typicky zazní čtyři odbití:
 - **15 min** (čtvrt) — 1 úder čtvrťovým kladívkem
 - **30 min** (půl) — 2 údery
 - **45 min** (tříčtvrtě) — 3 údery
@@ -48,7 +49,7 @@ Pro běžnou hodinu typicky 4 zobrazení během hodiny:
 
 **Dvoutónové uspořádání** (od 1750):
 
-Kladívka udírají na **dva cimbály různé výšky** (tradičně menší vyšší
+Kladívka udeří na **dva cimbály různé výšky** (tradičně menší vyšší
 + větší nižší). Sekvence „ding-dong“ je intuitivní pro ucho:
 
 - 15 min: ding (1)
@@ -56,7 +57,7 @@ Kladívka udírají na **dva cimbály různé výšky** (tradičně menší vyš
 - 45 min: ding-dong-ding (3)
 - 60 min: ding-dong-ding-dong (4) + hodinové údery
 
-Sladkovský 1947 popisuje **čtvrťový bicí stroj** v tělese sekce
+Sladkovský 1947 popisuje **čtvrťový bicí stroj** v části
 „Zařízení strojů bicích“:
 
 > „Posůvka je dvojitá se dvěma křídly i zuby. Kolíčků zdvižných

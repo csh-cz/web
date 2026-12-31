@@ -73,8 +73,8 @@ references:
 
 **Hnací kolo** (synonymně *kolo hlavní*; Berner *drive wheel* / *great wheel*) je **první kolo** [jicího soukolí](/slovnik/jici-stroj) pevně spojené s **hřídelem pohonu**:
 
-- U **věžních hodin** sedí na **hřídeli [lanového bubnu](/slovnik/lanovy-buben)** se závažím (= „kolo veliké“ u Táborského 1570). Hřídel = [královská hřídel](/slovnik/kralovska-hridel) u staročes. orlojů.
-- U **hodinek a stojanových hodin** je hnacím kolem zub na **[perovníku](/slovnik/perovnik)** (bubínek s perem).
+- U **věžních hodin** sedí na **hřídeli [lanového bubnu](/slovnik/lanovy-buben)** se závažím (= „kolo veliké“ u Táborského 1570).
+- U **hodinek a stolních hodin** je hnacím kolem ozubení na **[perovníku](/slovnik/perovnik)** (bubínek s perem).
 
 ### Funkce
 
@@ -92,7 +92,7 @@ Hnací kolo přijímá moment pohonu (závaží přes lano, nebo pero) a předá
 
 ## Příbuzné termíny
 
-[jicí stroj](/slovnik/jici-stroj) · [soukolí](/slovnik/soukoli) · [lanový buben](/slovnik/lanovy-buben) · [perovník](/slovnik/perovnik) · [minutové kolo](/slovnik/minutove-kolo) · [královská hřídel](/slovnik/kralovska-hridel) · [vál](/slovnik/val) (staročes. termín pro buben hnacího hřídele) · [pastorek](/slovnik/pastorek)
+[jicí stroj](/slovnik/jici-stroj) · [soukolí](/slovnik/soukoli) · [lanový buben](/slovnik/lanovy-buben) · [perovník](/slovnik/perovnik) · [minutové kolo](/slovnik/minutove-kolo) · [vál](/slovnik/val) (staročes. termín pro buben hnacího hřídele) · [pastorek](/slovnik/pastorek)
 
 ## Reference
 

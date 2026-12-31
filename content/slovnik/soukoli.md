@@ -30,12 +30,12 @@ Soukolí je **základní mechanický skelet** hodinového stroje. Tradičně se 
 - **[Soukolí bicí](/slovnik/bici-stroj)** (striking train, Schlagwerk) — pohání bití úderů (čtvrťové, hodinové).
 - **[Soukolí zvonicí](/slovnik/zvonici-stroj)** (chiming train, Spielwerk) — pohání zvonkohru (víctónové melodie).
 
-U **věžních hodin** jsou všechna tři soukolí oddělená (vlastní [lanový buben](/slovnik/lanovy-buben), vlastní závaží, vlastní řada převodů); u stojanových hodin a kapesních hodinek bývají integrovaná v jednom rámu se společným pohonem.
+U **věžních hodin** jsou všechna tři soukolí oddělená (vlastní [lanový buben](/slovnik/lanovy-buben), vlastní závaží, vlastní řada převodů); u stojanových a stolních hodin bývají v jednom rámu, bicí stroj má ale obvykle vlastní závaží nebo pero.
 
-Bureš 1965 dělí kola podle pozice:
-- **Soukolí I** — pohonné (na hřídeli pohonu — perovník nebo lanový válec)
-- **Soukolí II** — ručkové (převod na minutovou a hodinovou ručku)
-- **Soukolí III** — krokové (předání energie kroku)
+Bureš 1965 (s. 85, obr. 42) dělí kola do tří skupin (úplná tabulka je v hesle [minutový pastorek](/slovnik/minutovy-pastorek)):
+- **I. skupina** — sekundové soukolí (od minutového kola po pastorek krokového kola)
+- **II. skupina** — ručkové soukolí (převod na hodinovou ručku)
+- **III. skupina** — hnací soukolí (od hnacího kola po pastorek minutového kola)
 
 Šumavský 1851 razil pre-Špatný kalk **„kolostroj“** (= Räderwerk doslova „stroj z kol“) nebo polysémní **„ceví“** (kolektivum k cev = zub). Špatný 1882 zavedl moderní **„soukolí“** jako kratší český termín; ten se v moderní češtině zachoval.
 

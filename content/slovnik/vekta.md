@@ -46,4 +46,4 @@ references:
 
 ## Příbuzné termíny
 
-[lermo](/slovnik/lermo), [pravidlo-orloje](/slovnik/pravidlo-orloje), [ryklík](/slovnik/rykl)
+[lermo](/slovnik/lermo), [pravidlo (orloje)](/slovnik/pravidlo-orloje), [ryklík](/slovnik/rykl)

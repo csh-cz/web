@@ -9,6 +9,7 @@ prekladyEn:
   - term: invar
 prekladyFr:
   - term: Invar
+    genus: m
 definice: "Slitina niklu (~36 %) a železa (~64 %) s mimořádně **nízkým koeficientem teplotní roztažitelnosti** (~0,9·10⁻⁶ /K, asi 13× méně než ocel), patentovaná Charlesem Édouardem Guillaumem v roce 1896 (Nobelova cena za fyziku 1920). V hodinářství zásadně zjednodušila konstrukci kompenzačních kyvadel a lodních chronometrů."
 pribuzne:
   - kyvadlo
@@ -37,9 +38,9 @@ Pro samotného Sladkovského **klíčový kvantitativní údaj**:
 
 > „Vlásek z ní zhotovený neuspokojil. Chod hodin s vláskem z „Invaru“ vykazuje odchylky nepravidelné, skákavé, a to vlivem změny pružnosti v různých teplotách."
 
-Pro vlásky se proto vyvinuly speciální slitiny (Elinvar, později Nivarox, modernější Glucydur) — všechny postavené na principu **konstantního modulu pružnosti** v provozním rozsahu teplot.
+Pro vlásky se proto vyvinuly speciální slitiny (Elinvar, později Nivarox) — všechny postavené na principu **konstantního modulu pružnosti** v provozním rozsahu teplot.
 
-**Hodinky moderní (po 1947)**: invar prakticky vytěsnil rtuťové i roštové kyvadlo — jeho ekvivalentní stálost dráhy + jednoduchost výroby = standardní materiál přesných regulátorů 20. století.
+**Přesné kyvadlové hodiny**: invar prakticky vytěsnil rtuťové i roštové kyvadlo — díky stálosti délky a jednoduché výrobě se stal standardním materiálem přesných regulátorů 20. století.
 
 ## Příbuzné termíny
 

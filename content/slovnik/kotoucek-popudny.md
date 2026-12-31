@@ -30,7 +30,7 @@ prekladyFr:
   - term: plateau d'impulsion
     genus: m
     zdroj: "Sladkovský 1947; podrobnější FR varianta"
-definice: "Kotouč na hřídeli [setrvačky](/slovnik/setrvacka) s elipsoidním kamenem [vodítka](/slovnik/voditko); spolu s vidličkou kotvy hlavní součást [kotvového kroku](/slovnik/krok) kapesních a náramkových hodinek."
+definice: "Kotouč na hřídeli [setrvačky](/slovnik/setrvacka) s eliptickým kamenem [vodítka](/slovnik/voditko); spolu s vidličkou kotvy hlavní součást [kotvového kroku](/slovnik/krok) kapesních a náramkových hodinek."
 pribuzne:
   - voditko
   - setrvacka
@@ -61,12 +61,12 @@ Sladkovský 1947 výslovně dodává, že **„výhodnější jest kotouček dvo
 
 ### Terminologie u Martínka–Řehoře 1964
 
-V Martínkově a Řehořově novější terminologii (převzaté z DE Martínek–Řehoř 1968 *Mechanische Uhren*) se rozlišuje:
+V Martínkově a Řehořově novější terminologii se rozlišuje:
 - **Popudný kotouč** = velký kotouček s **popudným kamenem** (= Sladkovského „vodítko“, Berner *impulse pin*).
 - **Pojistný kotouč** = menší kotouček s vybráním pro jazyk vidlice.
 - Dvojice obou kotoučů jako celek = **„[vodítko](/slovnik/voditko)“** v Martínkově významu (= Berner *plateau-double*).
 
-Pozor na **polysemii pojmu „vodítko“** — viz [vodítko](/slovnik/voditko).
+Pozor na **polysémii pojmu „vodítko“** — viz [vodítko](/slovnik/voditko).
 
 ### Souvislost s [vidlicí kotvy](/slovnik/vidlice)
 
@@ -74,7 +74,7 @@ Kotouček popudný + vodítko + vidlička kotvy tvoří **trojici klíčových s
 
 ### Archaismus „kotouč vahadla“
 
-Sušický 1900 používá ještě **„kotouč vahadla“** — „vahadlo“ bylo starší české jméno pro setrvačku (z DE *Unruhe*; Špatný 1882 překládá „Unruhe f. = vahadlo, balancier, setrvačník“). Po roce 1947 (Sladkovský) ustupuje termínu „setrvačka“ / „kotouček“.
+Sušický 1900 používá ještě **„kotouč vahadla“** — „vahadlo“ bylo starší české jméno pro setrvačku (DE *Unruhe*; Špatný 1882 překládá „Unruhe f. = vahadlo, balancier, setrvačník“). Po roce 1947 (Sladkovský) ustupuje termínu „setrvačka“ / „kotouček“.
 
 ## Příbuzné termíny
 

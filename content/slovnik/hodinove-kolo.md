@@ -60,7 +60,7 @@ Berner rozlišuje **dva fyzické komponenty** v jedné součásti:
 Trubka hodinová sedí volně na minutové trubce (která je sama dutá a sedí na centrálním hřídeli) — celá konstrukce je tedy **trojvrstevná koaxiální**:
 
 ```
-[centrální hřídel = minutové kolo + vteřinová ručka]
+[centrální hřídel = minutové kolo]
   │
   └─[minutová trubka = cannon pinion + minutová ručka]
        │

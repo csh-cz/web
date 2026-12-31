@@ -25,7 +25,7 @@ prekladyEn:
   - term: fourth wheel
     zdroj: 'Berner, *Illustrated Professional Dictionary of Horology* (heslo „mobile“ — going train)'
   - term: seconds wheel
-    zdroj: 'Saunier 1887; běžný EN termín u sekundovou ručku'
+    zdroj: 'Saunier 1887; běžný EN termín pro kolo nesoucí sekundovou ručku'
 prekladyFr:
   - term: roue de seconde
     genus: f
@@ -33,7 +33,7 @@ prekladyFr:
   - term: roue des secondes
     genus: f
     note: 'Alternativní FR forma'
-definice: 'Čtvrté kolo [jicího soukolí](/slovnik/jici-stroj) (po [hnacím](/slovnik/hnaci-kolo) → [minutovém](/slovnik/minutove-kolo) → [mezilehlém](/slovnik/mezilehle-kolo)). Otáčí se **jednou za minutu** (60 s) a u přesných hodin a hodinek nese **sekundovou ručku** — buď centrálně na hřídeli s minutovou ručkou, nebo na samostatném subdialu. Předchází [krokovému kolu](/slovnik/krokove-kolo) (5., poslední kolo soukolí).'
+definice: 'Čtvrté kolo [jicího soukolí](/slovnik/jici-stroj) (po [hnacím](/slovnik/hnaci-kolo) → [minutovém](/slovnik/minutove-kolo) → [mezilehlém](/slovnik/mezilehle-kolo)). Otáčí se **jednou za minutu** (60 s) a u přesných hodin a hodinek nese **sekundovou ručku** — buď centrálně, souose s minutovou ručkou, nebo na samostatném subdialu. Předchází [krokovému kolu](/slovnik/krokove-kolo) (5., poslední kolo soukolí).'
 pribuzne:
   - jici-stroj
   - soukoli
@@ -71,9 +71,9 @@ hnací (Z₁) → minutové (Z₂) → mezilehlé (Z₃) → vteřinové (Z₄) 
 
 ### Konstrukční varianty
 
-1. **Sekundová ručka na samostatném subdialu** — klasická poloha sekundovky u kapesních hodinek (small seconds, „subsecond“). Vteřinový hřídel je mimo střed, sekundovka kýve v malém kruhu pod středem.
+1. **Sekundová ručka na samostatném subdialu** — klasická poloha sekundovky u kapesních hodinek (small seconds, „subsecond“). Vteřinový hřídel je mimo střed, sekundovka obíhá v malém kruhu pod středem.
 2. **Centrální sekundová ručka** — vteřinový hřídel prochází středem stroje koaxiálně s minutovou trubkou. Vyžaduje **přídavné soukolí** (Martínek-Řehoř 1964, obr. 48–49: hlavní soukolí s nepřímým nebo přímým pohonem centrální vteřinové ručky).
-3. **Vypuštěné vteřinové kolo** — u levných kyvadlových hodin (Martínek-Řehoř, obr. 47): hlavní soukolí se zkrátí na 3 záběrové dvojice (hnací → minutové → krokové), ale ztrácí sekundovou indikaci.
+3. **Vypuštěné vteřinové kolo** — u levných kyvadlových hodin (Martínek-Řehoř, obr. 47): hlavní soukolí se zkrátí na 3 záběrové dvojice (hnací → minutové → mezilehlé → krokové), ale ztrácí sekundovou indikaci.
 
 ### Geometrie (Sladkovský 1947)
 

@@ -18,11 +18,14 @@ varianty:
     note: 'Špatný 1882: „Verlöthen spájiti, zapájiti“.'
 prekladyDe:
   - term: Löthen
+    genus: n
     zdroj: 'Špatný 1882: „Löthen spájeti.“'
   - term: Hartlöthen
-    note: 'DE — tvrdé pájení (stříbrná nebo mosazná pajka, T ≈ 600–900 °C). Špatný: „Hartlöthen spájeti na tvrdo“.'
+    genus: n
+    note: 'DE — tvrdé pájení (stříbrná nebo mosazná pájka, T ≈ 600–900 °C). Špatný: „Hartlöthen spájeti na tvrdo“.'
   - term: Weichlöthen
-    note: 'DE — měkké pájení (cínová pajka, T ≈ 180–250 °C). Špatný: „Weichlöthen spájeti na měkko“.'
+    genus: n
+    note: 'DE — měkké pájení (cínová pájka, T ≈ 180–250 °C). Špatný: „Weichlöthen spájeti na měkko“.'
   - term: Loth
     genus: n
     zdroj: 'Špatný: „Loth n. pajka“ — substantivum pro pájecí slitinu.'
@@ -38,7 +41,7 @@ prekladyFr:
   - term: brasage
     genus: m
     zdroj: 'FR — tvrdé pájení (T > 450 °C).'
-definice: 'Spojování kovových dílů pomocí roztaveného **přídavného kovu (pajka, pájka)** s **nižší teplotou tání** než spojované materiály. Spoj vzniká **smáčením** pajky o spojované plochy bez roztavení základního kovu. V hodinářství se rozlišuje **tvrdé pájení** (stříbrná nebo mosazná pajka, T ≈ 600–900 °C — pevný spoj odolný teplu) od **měkkého pájení** (cínová pajka, T ≈ 180–250 °C — slabší, ale snadno opravitelný spoj). Špatný 1882 systematicky pokrývá DE rodinu Löth-: Löthen (spájeti), Hartlöthen (na tvrdo), Weichlöthen (na měkko), Loth (pajka), Löthkolben (spájedlo), Löthlampe (lampa k spájení), Löthwasser (vodička k spájení).'
+definice: 'Spojování kovových dílů pomocí roztaveného **přídavného kovu (pájka)** s **nižší teplotou tání** než spojované materiály. Spoj vzniká **smáčením** spojovaných ploch pájkou bez roztavení základního kovu. V hodinářství se rozlišuje **tvrdé pájení** (stříbrná nebo mosazná pájka, T ≈ 600–900 °C — pevný spoj odolný teplu) od **měkkého pájení** (cínová pájka, T ≈ 180–250 °C — slabší, ale snadno opravitelný spoj). Špatný 1882 systematicky pokrývá DE rodinu Löth-: Löthen (spájeti), Hartlöthen (na tvrdo), Weichlöthen (na měkko), Loth (pajka), Löthkolben (spájedlo), Löthlampe (lampa k spájení), Löthwasser (vodička k spájení).'
 pribuzne:
   - nytovani
   - cisteni
@@ -59,29 +62,24 @@ references:
 
 ## Výklad
 
-**Pájení** je spojování kovových dílů pomocí roztaveného **přídavného kovu (pajky)** s nižší teplotou tání než spojované materiály. Spoj vzniká **smáčením** pajky o spojované plochy — základní kov se neroztaví, jen se ohřeje na teplotu, při které je pajka schopná po něm roztéct a vytvořit kovovou vazbu.
+**Pájení** je spojování kovových dílů pomocí roztaveného **přídavného kovu (pájky)** s nižší teplotou tání než spojované materiály. Spoj vzniká **smáčením** spojovaných ploch pájkou — základní kov se neroztaví, jen se ohřeje na teplotu, při které je pájka schopná po něm roztéct a vytvořit kovovou vazbu.
 
 ### Tvrdé × měkké pájení
 
-V hodinářství se rozlišují **dva základní typy** podle teploty pajky:
+V hodinářství se rozlišují **dva základní typy** podle teploty tání pájky:
 
-| Typ | Teplota | Pajka | Pevnost | Použití v hodinářství |
+| Typ | Teplota | Pájka | Pevnost | Použití v hodinářství |
 |---|---|---|---|---|
 | **Měkké pájení** (Weichlöthen) | 180–250 °C | cínová (Sn/Pb nebo Sn) | nízká | drobné cínové spoje, drátové kontakty, levné hodinky |
-| **Tvrdé pájení** (Hartlöthen) | 600–900 °C | stříbrná (Ag/Cu/Zn) nebo mosazná | vysoká | spojování kol s pastorky, mostky, pouzdra hodinek, kvalitní stroje |
+| **Tvrdé pájení** (Hartlöthen) | 600–900 °C | stříbrná (Ag/Cu/Zn) nebo mosazná | vysoká | pouzdra hodinek, pevné trvalé spoje |
 
 ### Tvrdé pájení v hodinářství
 
-**Tvrdé pájení** (DE Hartlöthen, FR brasage, EN brazing) je v hodinářství **dominantní** pro **trvalé** mechanické spoje:
-
-- **Pastorek k hřídeli** — kovaný pastorek se pájí na ocelovou hřídel stříbrnou pajkou
-- **Zuby k mosaznému kolu** — historicky se kola dělala z mosazného plechu, do kterého se vsazovaly a pájely ocelové zuby
-- **Mostky k plotně** — u kvalitních hodinek se mostky pájí stříbrem na plotnu
-- **Pouzdra hodinek** — zlatá a stříbrná pouzdra mají švy pájené stříbrnou pajkou
+**Tvrdé pájení** (DE Hartlöthen, FR brasage, EN brazing) se v hodinářství používá pro **trvalé** pevné spoje, typicky u **pouzder hodinek**: zlatá a stříbrná pouzdra mají švy pájené tvrdou pájkou.
 
 ### Měkké pájení
 
-**Měkké pájení** (cínovou pajkou) se v hodinářství **používá omezeně** — pájka je měkká a spoj se časem deformuje. Vhodné jen pro:
+**Měkké pájení** (cínovou pájkou) se v hodinářství **používá omezeně** — pájka je měkká a spoj se časem deformuje. Vhodné jen pro:
 
 - Drobné elektrické kontakty (Hippův přerušovač, podružné hodiny)
 - Provizorní opravy
@@ -89,15 +87,15 @@ V hodinářství se rozlišují **dva základní typy** podle teploty pajky:
 
 ### Pájka × pajka
 
-Špatný 1882 i moderní česká literatura používá tvar **„pajka“** (substantivum) — nejde o pravopisnou chybu, ale **odbornou variantu** (analogická k „dráha → trať“). Tvar „pájka“ se v moderní hovorové češtině objevuje, ale **odborně se preferuje „pajka“** (Špatný 1882, Hajn 1953).
+Dnešní spisovný tvar je **„pájka“** (SSJČ, SSČ). Tvar **„pajka“** užívá starší odborná literatura (Špatný 1882, Hajn 1953); nejde tedy o chybu, ale o starší variantu.
 
 ### Pomůcky pro pájení (Špatný 1882)
 
 - **Spájedlo / pájedlo** (Löthkolben) — pájecí kolba (kovová špička na rukojeti, ohřátá v ohni nebo elektricky)
 - **Lampa k spájení** (Löthlampe) — pájecí lampa (acetylenová, benzínová)
-- **Dmuchavka** (Löthrohr) — foukání ústí pro lokální zvýšení teploty plamene
+- **Dmuchavka** (Löthrohr) — foukací trubička pro místní zvýšení teploty plamene
 - **Vodička k spájení** (Löthwasser) — tavidlo (typicky chlorid zinečnatý) odstraňující oxid z povrchu
-- **Cín k spájení** (Löthzinn) — měkká pajka
+- **Cín k spájení** (Löthzinn) — měkká pájka
 
 ## Příbuzné termíny
 

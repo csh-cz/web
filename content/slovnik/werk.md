@@ -11,9 +11,9 @@ prekladyFr:
   - term: mouvement
     genus: m
 varianty:
-  - werk (germanism v žargonu)
+  - werk (germanismus v žargonu)
   - "stroj (Špatný 1882)"
-definice: "Vlastní **mechanický stroj** hodin — soukolí, krok, oscilátor, perovník, krokové kolo a ručky — bez pouzdra a číselníku. V kapesních / náramkových hodinkách obvykle synonymum s **kalibrem** v konkrétní instanci (kalibr je typ, werk je kus)."
+definice: "Vlastní **mechanický stroj** hodin — soukolí, krok, oscilátor, perovník a krokové kolo — bez pouzdra a číselníku. V kapesních / náramkových hodinkách obvykle synonymum s **kalibrem** v konkrétní instanci (kalibr je typ, werk je kus)."
 pribuzne:
   - kalibr
   - soukoli
@@ -22,7 +22,7 @@ pribuzne:
 ## Výklad
 
 Špatný 1882 dokumentuje **bohatý český ekvivalent**: 21 výskytů hesla
-**Werk** v jeho slovníku se vždy překládá jako **„stroj“**:
+**Werk** v jeho slovníku se zpravidla překládá jako **„stroj“**:
 
 - *Werk ablaufen lassen* → „stroj nechati dojiti“
 - *die Zugfeder im Werk* → „pero ve stroji“
@@ -31,7 +31,7 @@ pribuzne:
 - *Federzugwerk* → „stroj s perem“
 
 Tedy v autentické české hodinářské terminologii 19. století **„werk“
-neexistuje** — je to germanism z prodejní terminologie 20. století
+neexistuje** — je to germanismus z prodejní terminologie 20. století
 („hodinky s ručním werkem“ / „samonatahovací werk“). V odborné
 literatuře (Sušický, Sladkovský, Bureš) výhradně **„stroj“**.
 

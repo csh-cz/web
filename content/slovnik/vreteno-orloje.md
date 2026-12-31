@@ -38,7 +38,7 @@ Tj. Táborský používá **vřeteno** a **[hřídelík](/slovnik/hridelik-orloj
 V moderní hodinářské terminologii **vřeteno** označuje specifickou součást **[vřetenového kroku](/slovnik/vretenovy-krok)** (Spindelgang, verge escapement, 13.–17. století):
 
 - **Svislá kovová hřídel** se dvěma širokými paletami v pravém úhlu k sobě
-- Spolupracuje s vodorovně uloženým **korunovým krokovým kolem**
+- Spolupracuje s **korunovým krokovým kolem**
 - Na vřetenu sedí původně [lihýř](/slovnik/lihyr) (vahadlový oscilátor / foliot), po Huygensově reformě 1656 kyvadlo
 
 Pro plný výklad viz **[vřetenový krok](/slovnik/vretenovy-krok)**.

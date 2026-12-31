@@ -78,7 +78,7 @@ references:
 
 ## Definice
 
-**Ručka** je kovový ukazatel na [číselníku](/slovnik/ciselnik) hodin, který otáčením kolem středové osy indikuje časový údaj (hodinu, minutu, vteřinu, případně den, datum nebo astronomický cyklus). U mechanických hodin je ručka přímo napojena na soustavu převodů hodinového stroje, u digitálních krokových motorů na hřídel krokového motoru.
+**Ručka** je kovový ukazatel na [číselníku](/slovnik/ciselnik) hodin, který otáčením kolem středové osy indikuje časový údaj (hodinu, minutu, vteřinu, případně den, datum nebo astronomický cyklus). U mechanických hodin je ručka přímo napojena na soustavu převodů hodinového stroje, u elektronicky řízených hodin na hřídel krokového motoru.
 
 ## Druhy ruček
 
@@ -98,8 +98,8 @@ U velkých astronomických orlojů dále:
 
 Skála (2005) popisuje typologickou normu pro barokní věžní hodiny:
 
-1. **Klasické barokní schéma** — hodinová ručka kratší, sahá ke středu cifry I–XII na obvodu hlavního číselníku. Minutová ručka kratší, sahá jen k vnitřnímu minutovému číselníku (typicky ovál menší než hodinový).
-2. **Modernizace 19.–20. stol.** — minutový číselník odstraněn, ručky předělány na "delší minutová, kratší hodinová" pattern moderní hodinky.
+1. **Klasické barokní schéma** — hodinová ručka delší, sahá ke středu cifer I–XII na obvodu hlavního číselníku. Minutová ručka kratší, sahá jen k vnitřnímu minutovému číselníku (kruh menší než hodinový; viz [barokní číselník](/slovnik/barokni-ciselnik)).
+2. **Modernizace 19.–20. stol.** — minutový číselník odstraněn, ručky předělány podle moderního zvyku: delší minutová, kratší hodinová.
 
 Restaurátorské zprávy z 21. století (NPÚ MIS — Markvartice 2017, Vanovice 2018, Bučovice 2008) potvrzují tyto dva základní typy. Při restaurování barokních věžních hodin (např. dílna Petra Skály) se preferuje návrat k originálnímu baroknímu schématu.
 
@@ -107,10 +107,10 @@ Restaurátorské zprávy z 21. století (NPÚ MIS — Markvartice 2017, Vanovice
 
 Tvar ručky odpovídá slohu a období hodin:
 
-- **Gotika / pozdní středověk** — ruka s napřaženým ukazovákem (Pražský orloj, londýnské hodiny Jakuba Čecha 1535).
-- **Baroko** — listovitá nebo lyrovitá ručka, často „trojlístek“ tvar (NPÚ MIS popisy: Markvartice 2017, Bučovice 2008).
+- **Gotika / pozdní středověk** — ruka s napřaženým ukazovákem (Pražský orloj, hodiny Jakuba Čecha z roku 1525, dnes v Londýně).
+- **Baroko** — listovitá nebo lyrovitá ručka, často ve tvaru trojlístku (NPÚ MIS popisy: Markvartice 2017, Bučovice 2008).
 - **Empír / klasicismus** — průmyslové standardní listy.
-- **Art deco / secese** — geometrické, leptané, někdy se světelným bodem (Lumibrite).
+- **Art deco / secese** — geometrické, leptané, někdy se světélkující hmotou.
 
 ## Etymologie a vývoj termínu
 
@@ -121,6 +121,6 @@ V moderní hodinářské literatuře 20. stol. je termín stabilizován jako **r
 ## Příbuzné termíny
 
 - [rafije](/slovnik/rafije) — staročeská varianta (etymologicky ze řec. *grafion*)
-- [pravidlo-orloje](/slovnik/pravidlo-orloje) — železný plochý prut, na jehož konci sedí ruka u Pražského orloje
-- [sphera](/slovnik/sphera) — armilární sféra astronomického orloje
+- [pravidlo (orloje)](/slovnik/pravidlo-orloje) — železný plochý prut, na jehož konci sedí ruka u Pražského orloje
+- [sphera](/slovnik/sphera) — astronomický číselník, nebeský kotouč orloje
 - [ciferník](/slovnik/cifernik) / [číselník](/slovnik/ciselnik) — plocha s číslicemi, kterou ručka ukazuje

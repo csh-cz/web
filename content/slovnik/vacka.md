@@ -26,7 +26,7 @@ prekladyFr:
   - term: came
     genus: f
     zdroj: 'Berner, *Dictionnaire professionnel illustré de l''horlogerie*'
-definice: 'Součást s **profilovanou křivkou** (typicky kovový kotouč s definovaným profilem), která při otáčení transformuje **rotační pohyb na lineární** (nebo jiný řízený) pohyb spolupracující součásti. V hodinářském stroji slouží především jako: (a) **uzamykací prvek** [bicího stroje](/slovnik/bici-stroj) (vačka s podávacím kolíkem, srdcovka, [početník](/slovnik/pocetnik)), (b) **regulátor indikace** (kalendářní vačky, vačka chronografu), (c) **mechanismus opakování** (snail vačka u opakovacích hodinek).'
+definice: 'Součást s **profilovanou křivkou** (typicky kovový kotouč s definovaným profilem), která při otáčení transformuje **rotační pohyb na lineární** (nebo jiný řízený) pohyb spolupracující součásti. V hodinářském stroji slouží především jako: (a) **uzamykací prvek** [bicího stroje](/slovnik/bici-stroj) (vačka s podávacím kolíkem, srdcovka), (b) **regulátor indikace** (kalendářní vačky, vačka chronografu), (c) **mechanismus opakování** (snail vačka u opakovacích hodinek).'
 pribuzne:
   - bici-stroj
   - nabezne-kolo
@@ -54,11 +54,11 @@ references:
 ### Typy vaček v hodinovém stroji
 
 #### Bicí stroj
-- **Vačka s podávacím kolíkem** (Martínek–Řehoř 1964) — klíčový uzamykací prvek bicího stroje typu II (s [početníkem](/slovnik/pocetnik)): na obvodu vačky je **zářez** (= zub se zápichem), do kterého v základní poloze zapadne kolík zapadací páky. Vačka má současně **podávací kolík** (obvykle jeden), který s každou otáčkou posune [početník](/slovnik/pocetnik) o jeden zub.
+- **Vačka s podávacím kolíkem** (Martínek–Řehoř 1964) — klíčový uzamykací prvek bicího stroje typu II (s [početníkem](/slovnik/pocetnik)): na obvodu vačky je **zářez**, do kterého v základní poloze zapadne kolík zapadací páky. Vačka má současně **podávací kolík** (obvykle jeden), který s každou otáčkou posune [početník](/slovnik/pocetnik) o jeden zub.
 - **[Srdcovka](/slovnik/srdcovka)** — speciální vačka tvaru srdce u bicích strojů typu I (s [kolem závěrkovým](/slovnik/kolo-zaverkove)), aretující polohu kola.
 
 #### Opakovací hodinky
-- **Snail** (závitová vačka) — Berner cituje 6 typů: hodinová, čtvrťová, půlčtvrťová, pětiminutová, minutová, perpetuální kalendářní. Při „dotaze“ hodinek na čas (stisknutí spouště) snail vačka **odpočítá počet úderů** podle své okamžité polohy.
+- **Snail** (závitová vačka) — Berner cituje 6 typů: hodinová, čtvrťová, půlčtvrťová, pětiminutová, minutová, perpetuální kalendářní. Při „dotazu“ hodinek na čas (stisknutí spouště) snail vačka **odpočítá počet úderů** podle své okamžité polohy.
 
 #### Komplikace
 - **Vačka chronografu** (chronograph cam) — tvaru srdce, pro reset chronografových sekund.
@@ -66,7 +66,7 @@ references:
 - **Kalendářní vačka** (kidney-shaped cam) — Berner cituje Fromanteela: rotuje 1× za rok, indikuje **časovou rovnici** mezi pravým a středním slunečním časem.
 
 #### Pohon vaček
-- **Hřídel vaček** (DE *camshaft*, EN *camshaft*) — společný hřídel pro více vaček.
+- **Hřídel vaček** (DE *Nockenwelle*, EN *camshaft*) — společný hřídel pro více vaček.
 - **Válcová vačka** (cylinder cam) — vačka tvaru zvonu nebo dutého válce s axiálním působením.
 
 ### Berner: kompletní geometrický popis
@@ -75,11 +75,11 @@ Berner *(heslo „cam“ ID 535)*:
 
 > *„In general, cams are metal discs with defined profiles, whose function, as they rotate, is to transform a circular motion into a linear or other kind of motion. Cams are used in almost all automated machine tools.“*
 
-V hodinářském stroji jde tedy o jeden z **nejuniverzálnějších mechanických prvků** — najdeme ho v každém bicím stroji, opakovací hodinkách, chronografu, kalendářní komplikaci, i v gravitačním kroku.
+V hodinářském stroji jde tedy o jeden z **nejuniverzálnějších mechanických prvků** — najdeme ho v každém bicím stroji, opakovacích hodinkách, chronografu, kalendářní komplikaci, i v gravitačním kroku.
 
 ## Příbuzné termíny
 
-[bicí stroj](/slovnik/bici-stroj) · [náběžné kolo](/slovnik/nabezne-kolo) (na společné ose s vačkou) · [zdvižné kolo](/slovnik/zdvizne-kolo) · [srdcovka](/slovnik/srdcovka) (speciální tvar vačky) · [početník](/slovnik/pocetnik) (vačka s podávacím kolíkem ho posouvá) · [kolíček vypouštěcí](/slovnik/kolicek-vypustny) · [palec](/slovnik/palec)
+[bicí stroj](/slovnik/bici-stroj) · [náběžné kolo](/slovnik/nabezne-kolo) (poháněné podávacím kolem, na jehož ose vačka sedí) · [zdvižné kolo](/slovnik/zdvizne-kolo) · [srdcovka](/slovnik/srdcovka) (speciální tvar vačky) · [početník](/slovnik/pocetnik) (vačka s podávacím kolíkem ho posouvá) · [kolíček vypouštěcí](/slovnik/kolicek-vypustny) · [palec](/slovnik/palec)
 
 ## Reference
 

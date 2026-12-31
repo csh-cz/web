@@ -4,11 +4,14 @@ slug: stupnice
 kategorie: bici
 prekladyDe:
   - term: Staffelscheibe
+    genus: f
   - term: Schneckenrad
+    genus: n
 prekladyEn:
   - term: snail
 prekladyFr:
   - term: limaçon
+    genus: m
 varianty:
   - stupnice (specificky bicí stroj)
   - "schody (regionálně)"
@@ -21,7 +24,7 @@ pribuzne:
 
 ## Výklad
 
-Stupnice je **tvarová předloha** určující počet úderů na danou hodinu. Odpovídá počtu úderů 1–12 mapovaný na 12 schůdků: nejnižší schůdek = 1 úder (1. hodina), nejvyšší = 12 úderů (12. hodina).
+Stupnice je **tvarová předloha** určující počet úderů na danou hodinu. Odpovídá počtu úderů 1–12 mapovaný na 12 schůdků: nejvyšší schůdek = 1 úder (1. hodina), nejhlubší = 12 úderů (12. hodina), protože čím hlouběji početník vypadne, tím víc úderů stroj odbije.
 
 Sladkovský 1947 popisuje různé typy stupnice podle stroje:
 - **Hodinová stupnice** — 12 schůdků, na ose s hodinovou ručkou (resp. na předkolí ručkového převodu)
@@ -34,7 +37,7 @@ Pozor na terminologickou vícenásobnost: **stupnice obecně** = jakákoliv kali
 
 ## Příbuzné termíny
 
-[bicí stroj](/slovnik/bici-stroj), [početník](/slovnik/pocetnik), [posůvka](/slovnik/posuvka), [kolíček výpustný], [aequační kotouč]
+[bicí stroj](/slovnik/bici-stroj), [početník](/slovnik/pocetnik), [posůvka](/slovnik/posuvka), [kolíček výpustný](/slovnik/kolicek-vypustny), aequační kotouč
 
 ## Reference
 

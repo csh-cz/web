@@ -64,25 +64,25 @@ references:
 
 2. **Vačkové** (s tvarovaným profilem) — místo kolíčků má kolo **vačkový profil** s pozvolným stoupáním a strmým spadem. Plynulejší pohyb, méně rázové opotřebení. Modernější varianta.
 
-3. **S předlohovou pákou** — u velkých věžních strojů, kde je síla úderu kladívka tak velká, že nelze pohánět kladívko přímo. Zdvižné kolo zvedá **mezi-páku**, která teprve přenáší pohyb na samotné kladívko.
+3. **S předlohovou pákou** — u velkých věžních strojů, kde je síla úderu kladívka tak velká, že je nelze pohánět přímo. Zdvižné kolo zvedá **mezipáku**, která teprve přenáší pohyb na samotné kladívko.
 
 ### Pozice v ústrojí bicího stroje (Martínek–Řehoř 1964, obr. 86)
 
 ```
-podávací kolo → náběžný pastorek → náběžné kolo (+ vačka) → pastorek větrníku → větrník
-                                                ↓
-                                          zdvižné kolo + kladívko
+hnací kolo → přísadní kolo → zdvižné kolo → podávací kolo (+ vačka) → náběžné kolo → větrník
+                                  ↓
+                              kladívko
 ```
 
-Zdvižné kolo je obvykle **přísadní** (= sedí na vlastní mezi-hřídeli), zatímco hlavní řetěz převodů jde přes náběžné kolo na větrník. Zdvižné kolíky tedy pracují **paralelně** s úkolem rytmického odbíjení.
+Zdvižné kolo je tedy členem **hlavního řetězce převodů**: přes [pastorek](/slovnik/pastorek) je pohání **přísadní kolo** a samo pohání pastorek podávacího kola. Bureš 1965 (s. 139) uvádí pro stroj odbíjející 12 hodin zdvižné kolo se 70 zuby (viz tabulku v hesle [větrník](/slovnik/vetrnik)).
 
 ### Souvislost s [Westminsterem chime](/slovnik/westminster-chime)
 
-U **zvonkohry s víctónovou melodií** (Westminster chime, vlastní motivy) je principovým rozšířením **válec s kolíčky** — analogie zdvižného kola, ale s **mnoha sadami kolíčků** pro různá kladívka různě naladěných cymbálů. Princip je týž — rotující kolo s vyčnívajícími kolíčky zvedá kladívka.
+U **zvonkohry s víctónovou melodií** (Westminster chime, vlastní motivy) je principiálním rozšířením **válec s kolíčky** — analogie zdvižného kola, ale s **mnoha sadami kolíčků** pro různá kladívka různě naladěných cymbálů. Princip je týž — rotující kolo s vyčnívajícími kolíčky zvedá kladívka.
 
 ## Příbuzné termíny
 
-[bicí stroj](/slovnik/bici-stroj) · [náběžné kolo](/slovnik/nabezne-kolo) (rytmické zastavení) · [kladívko](/slovnik/kladivko) · [cymbál](/slovnik/cymbal) · [vačka](/slovnik/vacka) (analogie tvaru) · [větrník](/slovnik/vetrnik) (reguluje rychlost) · [palec](/slovnik/palec) (analogický element)
+[bicí stroj](/slovnik/bici-stroj) · [náběžné kolo](/slovnik/nabezne-kolo) (zadržení při náběhu) · [kladívko](/slovnik/kladivko) · [cymbál](/slovnik/cymbal) · [vačka](/slovnik/vacka) (analogie tvaru) · [větrník](/slovnik/vetrnik) (reguluje rychlost) · [palec](/slovnik/palec) (analogický element)
 
 ## Reference
 
