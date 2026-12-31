@@ -10,7 +10,7 @@ popis: "Starší novinky webu Českého spolku horologického do přestavby v ro
 ---
 Tato stránka obsahuje pokus o chronologické sestavení hlavních změn na webu.
 
-- V dubnu 2017 probíhá přestavba pro snažší prohlížení z mobilních telefonů. Web je značně rozsáhlý a je udržován jen dobrovolnicky. Přestavba se poněkud protáhne
+- V dubnu 2017 probíhá přestavba pro snazší prohlížení z mobilních telefonů. Web je značně rozsáhlý a je udržován jen dobrovolnicky. Přestavba se poněkud protáhne
 
 - 3.1.2016 [Toulavá kamera navštívila Hodinárium](https://hodinarium-eu.pages.dev/kronika/decin-toulava-kamera2016)
 
@@ -80,7 +80,7 @@ Tato stránka obsahuje pokus o chronologické sestavení hlavních změn na webu
     ze serveru [www.zemepis.eu/stranka/mereni-casu](https://web.archive.org/web/20090716164838/http://www.zemepis.eu/stranka/mereni-casu)
 - 1\. 2. 2009 [Římský kalendář](https://hodinarium-eu.pages.dev/zajimavosti/kalendar-rimsky) Díky laskavosti autora uvádíme celý článek ze serveru
     [ANTIKA.avonet.cz](https://web.archive.org/web/20120614091117/http://antika.avonet.cz/)
-- 18\. 1. 2009 Doplněny části o Virtuálnám muzeu hodin, o.s. — úvod, stanovy,
+- 18\. 1. 2009 Doplněny části o Virtuálním muzeu hodin, o.s. — úvod, stanovy,
     sponzorování včetně banerů. Založena možnost výměny odkazů.
 - 17\. 1. 2009 Obecně o orlojích a zejména o orlojích v Uherském Brodu
     s množstvím podstránek (převzato)
@@ -155,7 +155,7 @@ Tato stránka obsahuje pokus o chronologické sestavení hlavních změn na webu
 - 15\. 1. 2007 Kvalifikovaná časová [razítka](https://hodinarium-eu.pages.dev/zajimavosti/razitka) doplněk elektronického podpisu
 - 29.12. 2006 [Lahváče](https://hodinarium-eu.pages.dev/virtualni-muzeum/lahvace) aneb hodiny v lahvích
 - 29.12. 2006 [Papíráky](https://hodinarium-eu.pages.dev/virtualni-muzeum/papir) - hodiny z produkce Papírového světa
-- 17.12. 2006 [Dowload](https://hodinarium-eu.pages.dev/zajimavosti/download) PC kukaček - Udělejte si z počítače Big Ben
+- 17.12. 2006 [Download](https://hodinarium-eu.pages.dev/zajimavosti/download) PC kukaček - Udělejte si z počítače Big Ben
 - 4.12. 2006 [Kuriózní budíky hnané závažím](https://hodinarium-eu.pages.dev/konstrukce/budiky1)
 - 26.11. 2006 Starožitníci - Starožitnosti - Antiky
 - 23.11. 2006 [Mluvící hodiny](https://hodinarium-eu.pages.dev/konstrukce/mluvici1895) z roku 1895

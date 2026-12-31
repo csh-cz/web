@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import JsonLd from '@csh/ui/components/JsonLd.astro';
 import Fotogalerie from '../../components/Fotogalerie.astro';
 import Lightbox from '../../components/Lightbox.astro';
-import { akce, getAkce } from '../../data/akce';
+import { akce, akceChronologicky, getAkce } from '../../data/akce';
 import { cdnUrl } from '../../utils/cdnImage';
 
 export async function getStaticPaths() {
@@ -23,9 +23,9 @@ const fotkaUrl = (foto: string) => cdnUrl(`/img/akce/${a.slug}/${foto}`);
 const heroFoto = fotky[0];
 
 // Předchozí / další akce v chronologii
-const idx = akce.findIndex((x) => x.slug === a.slug);
-const prev = idx > 0 ? akce[idx - 1] : null;
-const next = idx < akce.length - 1 ? akce[idx + 1] : null;
+const idx = akceChronologicky.findIndex((x) => x.slug === a.slug);
+const prev = idx > 0 ? akceChronologicky[idx - 1] : null;
+const next = idx < akceChronologicky.length - 1 ? akceChronologicky[idx + 1] : null;
 
 // Schema.org Event — try parse rok jako fallback startDate
 const site = Astro.site ?? new URL('https://horologie-cz.pages.dev');

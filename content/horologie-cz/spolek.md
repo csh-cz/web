@@ -96,7 +96,7 @@ Na členské schůzi 5.6.2015 byla mimo jiné schválena změna názvu, stanovy 
 
 ## Adresa spolku: nábřeží Otakara Ostrčila 273/6, Soběslav III, 392 01 Soběslav
 
-## Výbor spolku od 5.6.2016:
+## Výbor spolku od 5.6.2015:
 
 - předseda: Ing. [Petr Král](https://hodinarium-eu.pages.dev/hodinari/petr-kral)
 - pokladník: Ing. [Miroslav Baudisch](https://hodinarium-eu.pages.dev/hodinari/miroslav-baudisch)
@@ -134,7 +134,7 @@ Spolek se schází **jednou měsíčně, mimo letní prázdniny** (červenec a s
 - **2014** **Rozšíření expozice Věžního muzejíčka o hodiny elektrické
     Účast na odhalení pomníku Mikuláše z Kadaně – Kadaň
     Přeměna občanského sdružení na zapsaný spolek později přejmenovaný na „Český spolek horologický**“
-- **2015** **VznikHodinária na děčínském zámku** (přestěhováním expozice ze Soběslavi do Děčína)
+- **2015** **Vznik Hodinária na děčínském zámku** (přestěhováním expozice ze Soběslavi do Děčína)
     Návštěva Klementina - Kleinovy hodiny
     Návštěva Nostického paláce
     Výlet muzeum Aschau, Vídeň

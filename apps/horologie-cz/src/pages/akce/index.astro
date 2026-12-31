@@ -1,10 +1,10 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { akce, akceMinule, akcePlanovane } from '../../data/akce';
+import { akce, akceChronologicky, akceMinule, akcePlanovane } from '../../data/akce';
 import { cdnUrl } from '../../utils/cdnImage';
 
 // Akce na časové ose — všechny seřazené chronologicky vzestupně
-const akceProOsu = [...akce].sort((a, b) => a.rok - b.rok);
+const akceProOsu = akceChronologicky;
 
 // Akce s lokací pro mapu
 const akceProMapu = akce.filter((a) => a.lat && a.lon);
@@ -47,7 +47,7 @@ const dalsiMista = lokality.length > 3 ? `, a&nbsp;další ${lokality.length - 3
     <h2>Časová osa</h2>
     <p class="osa-lede">
       {akceProOsu.length} akcí a událostí od založení spolku v roce 2009 po
-      plánovaný rok 2026. <span class="legend-akce">●</span> Akce —
+      rok {akceProOsu[akceProOsu.length - 1].rok}. <span class="legend-akce">●</span> Akce —
       <span class="legend-udalost">●</span> události spolku.
     </p>
     <ol class="osa">

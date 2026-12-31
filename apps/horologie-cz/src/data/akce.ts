@@ -33,7 +33,7 @@ export interface Akce {
 }
 
 export const akce: Akce[] = [
-  // ─── PLÁNOVANÉ ───
+  // ─── 2026 ───
   {
     slug: 'sezona-2026',
     rok: 2026,
@@ -42,20 +42,19 @@ export const akce: Akce[] = [
     misto: 'Zámek Děčín',
     lat: 50.7807, lon: 14.2155,
     popis:
-      'Pravidelná sezóna expozice Hodinária Děčín. Otevírací doba a aktuální '
-      + 'program budou zveřejněny začátkem dubna 2026.',
-    status: 'planovana',
+      'Pravidelná sezóna expozice Hodinária na zámku Děčín.',
+    status: 'placeholder',
   },
   {
     slug: 'clenska-schuze-2026',
     rok: 2026,
-    datum: 'jaro 2026 (termín bude upřesněn)',
+    datum: '20. března 2026',
     schuze: 'Členská schůze',
-    nazev: 'Členská schůze CSH 2026',
+    nazev: 'Členská schůze ČSH 2026',
     popis:
-      'Pravidelná výroční členská schůze. Pozvánka s programem bude rozeslána '
-      + 'členům spolku e-mailem.',
-    status: 'planovana',
+      'Členská schůze se zprávou o hospodaření za rok 2025. Celý program je '
+      + 'na stránce Členské schůze.',
+    status: 'placeholder',
   },
 
   // ─── MINULÉ ───
@@ -390,7 +389,7 @@ export const akce: Akce[] = [
       + 'Výstava byla otevřena do <strong>21. 4. 2019</strong>.</p>'
       + '<p>Schwarzwaldské hodiny — zejména „švarcvaldky“ v různých '
       + 'kombinacích dřeva, polychromované cínované plechové ciferníky, '
-      + 'malované obrazové ciferníky pod sklem, jednoduché lihýrové '
+      + 'malované obrazové ciferníky pod sklem, jednoduché lihýřové '
       + 'mechanismy s automaty (kukačka, smrt s kosou, panna Maria, '
       + 'mlynář u kola, betlém ve „Surreru“) — vznikly v 18. a 19. '
       + 'století v jihoněmeckém Schwarzwaldu jako masová domácká '
@@ -411,11 +410,11 @@ export const akce: Akce[] = [
       + '<li><strong>Čtvrťové polodřevěné „Surrer“</strong> — s betlémem '
       + 've vrchním prořezávaném okénku, ručně malovaným ciferníkem '
       + 'a otáčejícími se figurkami.</li>'
-      + '<li><strong>Celodřevěné jednoručičkové lihýrové hodiny se '
-      + 'smrtkou</strong>, která se pohybuje synchronně s lihýrem '
+      + '<li><strong>Celodřevěné jednoručičkové lihýřové hodiny se '
+      + 'smrtkou</strong>, která se pohybuje synchronně s lihýřem '
       + '(memento mori). 19. století.</li>'
       + '<li><strong>Plechové reliéfní ciferníky</strong> s motivy '
-      + 'rytířů na koni a romantického boha lovu Diany v polychromii '
+      + 'rytířů na koni a romantické bohyně lovu Diany v polychromii '
       + 's pozlátkem.</li>'
       + '<li><strong>Obrazové hodiny pod sklem</strong> — malby na '
       + 'plátně se zatuženým ciferníkem (postava rytíře, mladá žena '
@@ -425,8 +424,8 @@ export const akce: Akce[] = [
       + 'dobové distribuce schwarzwaldské produkce.</li>'
       + '</ul>'
       + '<p>Výstava krásně ukázala šíři typů od nejjednodušších '
-      + 'jednoručičkových mechanismů po komplexní automaty s múzickou '
-      + 'figurální parádou.</p>'
+      + 'jednoručičkových mechanismů po složité automaty s hudbou '
+      + 'a pohyblivými figurkami.</p>'
       + '<h2>Odkazy</h2>'
       + '<ul>'
       + '<li><a href="https://www.tmbrno.cz" target="_blank" '
@@ -454,7 +453,7 @@ export const akce: Akce[] = [
       'Celodřevěné hodiny s postavou Panny Marie — paže jako caplové kyvadlo',
       'Polodřevěné hodiny s osmi automatickými pohyby (kukačka, mnich, mlýn, přadlena…)',
       'Čtvrťové polodřevěné „Surrer“ s betlémem v prořezávaném okénku',
-      'Celodřevěné jednoručičkové lihýrové hodiny se smrtkou — 19. století',
+      'Celodřevěné jednoručičkové lihýřové hodiny se smrtkou — 19. století',
       'Plechové reliéfní ciferníky s motivy rytířů a antické mytologie',
       'Obrazové hodiny pod sklem — postavy se zatuženým ciferníkem',
       'Plastika podomního hodináře („Uhrenträger“) s hodinkou a brašnou',
@@ -470,7 +469,7 @@ export const akce: Akce[] = [
     misto: 'Vídeň (KHM, Uhrenmuseum) + Aschau im Burgenland (Uhrenstube)',
     lat: 48.2082, lon: 16.3738,
     popis:
-      'Dvoudenní výprava CSH za hodinářským dědictvím střední Evropy. '
+      'Dvoudenní výprava ČSH za hodinářským dědictvím střední Evropy. '
       + 'Den první ve Vídni — Kunsthistorisches Museum a Uhrenmuseum Wien. '
       + 'Den druhý v rakouském Aschau im Burgenland — slavná Uhrenstube '
       + 'Aschau, soukromá depozitní kolekce věžních a domácích hodin.',
@@ -633,7 +632,7 @@ export const akce: Akce[] = [
       + '<h2>Co jsme viděli</h2>'
       + '<ul>'
       + '<li><strong>Stěnová sestava schwarzwaldských hodin</strong> '
-      + '— typické žluté „bauernuhren“ s malovanými ciferníky, '
+      + '— typické žluté „Bauernuhren“ s malovanými ciferníky, '
       + 'kukačka, automaty.</li>'
       + '<li><strong>Barokní a rokokový koutek</strong> — bohatě '
       + 'pozlacené rokoko, černo-zlaté empírové stroje, francouzské '
@@ -649,7 +648,7 @@ export const akce: Akce[] = [
       + 'hodiny mají skutečně osazený funkční mechanismus pohybující '
       + 'rafiemi.</li>'
       + '<li>Charakteristická figurína „Černokněžníka“ v plášti '
-      + 's klobákem stojící mezi cuckoo-clock kazetami — symbol '
+      + 's klobákem stojící mezi skříňkami kukaček — symbol '
       + 'tajemna staré technologie.</li>'
       + '</ul>'
       + '<p>Součástí venkovní expozice je i <strong>Karlštejnská '
@@ -688,8 +687,8 @@ export const akce: Akce[] = [
       'Barokní a rokokový koutek expozice — francouzské a vídeňské pendlovky',
       'Detail barokního koutku — ornament a pozlátko 18. století',
       'Vitrína s drobnějšími barokními stolními hodinami — černo-zlaté schránky, sloupkové konstrukce',
-      'Stěnová sestava schwarzwaldských „bauernuhren“ — malované ciferníky, kukačka, automaty',
-      'Figurína „Černokněžníka“ mezi cuckoo-clock kazetami — symbol tajemna starých mechanismů',
+      'Stěnová sestava schwarzwaldských „Bauernuhren“ — malované ciferníky, kukačka, automaty',
+      'Figurína „Černokněžníka“ mezi skříňkami kukaček — symbol tajemna starých mechanismů',
       'Vitrína s porcelánovými hodinami a míšeňskými figurkami',
       'Sbírka kapesních hodinek v původních krabičkách + sběratelské klíče a řetízky',
       'Mechanická zvonkohra s kovovými miskami řízená válcem s kolíky',
@@ -707,8 +706,8 @@ export const akce: Akce[] = [
     misto: 'Zámek Děčín',
     lat: 50.7807, lon: 14.2155,
     popis:
-      'Druhá desetiletka expozice — bilanční rok. Petr dodá fotodokumentaci '
-      + 'z návštěv, akcí a aktualizací expozice.',
+      'Jubilejní sezóna — v září 2025 uplynulo deset let od otevření '
+      + 'expozice na zámku Děčín.',
     status: 'placeholder',
     fotky: [],
   },
@@ -774,7 +773,7 @@ export const akce: Akce[] = [
     misto: 'Soběslav → Zámek Děčín',
     lat: 50.7807, lon: 14.2155,
     popis:
-      'Po komunálních volbách 2015 přesun celé expozice do podkrovních prostor '
+      'Po komunálních volbách 2014 přesun celé expozice do podkrovních prostor '
       + 'zámku Děčín. Týdny balení, převozů a instalace.',
     detail:
       '<p>Fotografická bilance přípravy expozice — týdny balení v Soběslavi, '
@@ -819,7 +818,7 @@ export const akce: Akce[] = [
     misto: 'Soběslav',
     lat: 49.2599, lon: 14.7195,
     popis:
-      'Zápis Virtuálního muzea hodin o.s. — předchůdce dnešního CSH — '
+      'Zápis Virtuálního muzea hodin o.s. — předchůdce dnešního ČSH — '
       + 'do rejstříku Ministerstva vnitra ČR.',
     status: 'minula',
     typ: 'udalost-spolku',
@@ -842,8 +841,8 @@ export const akce: Akce[] = [
     slug: 'stanovy-2015',
     rok: 2015,
     datum: '5. června 2015',
-    schuze: 'Zakládací schůze CSH',
-    nazev: 'Schválení Stanov a změna názvu na CSH',
+    schuze: 'Zakládací schůze ČSH',
+    nazev: 'Schválení Stanov a změna názvu na ČSH',
     misto: 'Praha',
     lat: 50.0875, lon: 14.4214,
     popis:
@@ -857,7 +856,7 @@ export const akce: Akce[] = [
     slug: 'csh-2016',
     rok: 2016,
     datum: '5. března 2016',
-    nazev: 'Zápis nového názvu CSH do rejstříku',
+    nazev: 'Zápis nového názvu ČSH do rejstříku',
     misto: 'České Budějovice',
     lat: 48.9747, lon: 14.4747,
     popis:
@@ -874,8 +873,29 @@ export function getAkce(slug: string): Akce | undefined {
   return akce.find((a) => a.slug === slug);
 }
 
-export const akceMinule = akce
+const MESICE = [
+  /led(en|na)/, /únor/, /březen|března|jaro/, /dub(en|na)/, /květ(en|na)/, /červ(en|na)(?!c)/,
+  /červen(ec|ce)|léto/, /srp(en|na)/, /září|podzim/, /říj(en|na)/, /listopad/, /prosin(ec|ce)/,
+];
+
+/** Řadicí klíč z textového data: rok, měsíc a den začátku akce. */
+function klicData(a: Akce): number {
+  const text = a.datum ?? '';
+  let mesic = 0;
+  let pozice = Infinity;
+  MESICE.forEach((re, i) => {
+    const p = text.search(re);
+    if (p >= 0 && p < pozice) { pozice = p; mesic = i + 1; }
+  });
+  const den = Number(text.match(/^(\d{1,2})\./)?.[1] ?? 0);
+  return a.rok * 10000 + mesic * 100 + den;
+}
+
+/** Všechny akce od nejstarší po nejnovější. */
+export const akceChronologicky = [...akce].sort((a, b) => klicData(a) - klicData(b));
+
+export const akceMinule = akceChronologicky
   .filter((a) => a.status !== 'planovana')
-  .sort((a, b) => b.rok - a.rok || (b.datum ?? '').localeCompare(a.datum ?? ''));
+  .reverse();
 
 export const akcePlanovane = akce.filter((a) => a.status === 'planovana');

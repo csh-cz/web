@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { schuzeChronologicky, referenti } from '../data/schuze';
+import { sklonuj } from '../utils/sklonuj';
 import { SISTER_HODINARIUM } from '../data/sites';
 
 /**
@@ -71,6 +72,8 @@ for (const s of schuzeProRender) {
   if (!schuzePoRoce.has(rok)) schuzePoRoce.set(rok, []);
   schuzePoRoce.get(rok)!.push(s);
 }
+const pocetPrispevku = (rok: number) => schuzePoRoce.get(rok)!
+  .reduce((s, sch) => s + (prispevkyPoSchuzich.get(sch.slug)?.length ?? 0), 0);
 const rokyDesc = Array.from(schuzePoRoce.keys()).sort((a, b) => b - a);
 
 const formatLabels = {
@@ -114,7 +117,7 @@ const formatLabels = {
       {topReferenti.map(([jmeno, pocet]) => (
         <li class="top-item">
           <span class="top-jmeno">{jmeno}</span>
-          <span class="top-pocet">{pocet}&nbsp;<small>příspěvků</small></span>
+          <span class="top-pocet">{pocet}&nbsp;<small>{sklonuj(pocet, 'příspěvek', 'příspěvky', 'příspěvků')}</small></span>
         </li>
       ))}
     </ol>
@@ -126,8 +129,8 @@ const formatLabels = {
       <h2 class="rok-h">
         <span class="rok-num">{rok}</span>
         <span class="rok-stat">
-          {schuzePoRoce.get(rok)!.length} schůzí ·
-          {schuzePoRoce.get(rok)!.reduce((s, sch) => s + (prispevkyPoSchuzich.get(sch.slug)?.length ?? 0), 0)} příspěvků
+          {schuzePoRoce.get(rok)!.length} {sklonuj(schuzePoRoce.get(rok)!.length, 'schůze', 'schůze', 'schůzí')} ·{' '}
+          {pocetPrispevku(rok)} {sklonuj(pocetPrispevku(rok), 'příspěvek', 'příspěvky', 'příspěvků')}
         </span>
       </h2>
 
@@ -149,7 +152,9 @@ const formatLabels = {
                   <div class="bod-autor">
                     {p.autorZkratka ? (
                       <>
-                        <span class="autor-zkr" title={p.autorPlne}>{p.autorZkratka}</span>
+                        {p.autorZkratka !== p.autorPlne && (
+                          <span class="autor-zkr" title={p.autorPlne}>{p.autorZkratka}</span>
+                        )}
                         <span class="autor-plne">{p.autorPlne}</span>
                       </>
                     ) : (

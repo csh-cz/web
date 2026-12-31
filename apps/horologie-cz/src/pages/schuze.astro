@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { sklonuj } from '../utils/sklonuj';
 import { schuzeChronologicky, schuzePoRoce, schuzeStatistiky, referenti } from '../data/schuze';
 
 const roky = Array.from(schuzePoRoce().entries()).sort((a, b) => b[0] - a[0]);
@@ -13,7 +14,7 @@ const formatLabels = {
 ---
 <Base
   title="Členské schůze ČSH"
-  description="Kompletní seznam členských schůzí Českého spolku horologického od založení v září 2021. Programy, místa konání, počty účastníků."
+  description="Seznam členských schůzí Českého spolku horologického s dochovaným programem od září 2021. Programy, místa konání, počty účastníků."
 >
   <header class="schuze-header">
     <p class="eyebrow mb-4">Spolková agenda</p>
@@ -85,7 +86,7 @@ const formatLabels = {
     <section class="schuze-rok" id={`rok-${rok}`}>
       <h2 class="rok-nadpis">
         <span class="rok-cislo">{rok}</span>
-        <span class="rok-pocet">{schuzeRoku.length} schůzí</span>
+        <span class="rok-pocet">{schuzeRoku.length} {sklonuj(schuzeRoku.length, 'schůze', 'schůze', 'schůzí')}</span>
       </h2>
 
       <div class="schuze-list">
@@ -101,7 +102,7 @@ const formatLabels = {
                 <div class="schuze-meta-block">
                   <span class={`schuze-format ${fmt.class}`}>{fmt.label}</span>
                   <span class="schuze-ucast">
-                    {s.pocetUcastniku}&nbsp;<small>účastníků</small>
+                    {s.pocetUcastniku}&nbsp;<small>{sklonuj(s.pocetUcastniku, 'účastník', 'účastníci', 'účastníků')}</small>
                   </span>
                 </div>
               </header>

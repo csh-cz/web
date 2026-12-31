@@ -26,7 +26,7 @@ Stará stránka je zde.
 - 28\. 5. 2025 [Jak přesný je čas v televizi?](https://hodinarium-eu.pages.dev/projekty/settopbox)
 - 25\. 5. 2025 [Digitálně řízené kyvadlo s automatickou regulací ESP8266-12F](https://hodinarium-eu.pages.dev/konstrukce/rizeni-kyvadla)
 - 15\. 5. 2025 [KAPPA–výrobce námořních hodin master-slave + řízení ESP8266](https://hodinarium-eu.pages.dev/projekty/kappa)
-- 27\. 3. 2025 [Polofunkkční model atomových hodin pro Hodinárium](https://hodinarium-eu.pages.dev/projekty/fake-atomove-hodiny)
+- 27\. 3. 2025 [Polofunkční model atomových hodin pro Hodinárium](https://hodinarium-eu.pages.dev/projekty/fake-atomove-hodiny)
 - 24\. 12. 2024 [Rubidiový oscilátor PRS10](https://hodinarium-eu.pages.dev/projekty/prs10)
 - 28\. 11. 2024 Aktualizované stránky [Atomové hodiny a hodinky](https://hodinarium-eu.pages.dev/projekty/atomove-kapesni) a [Arduino s přesným časem](https://hodinarium-eu.pages.dev/projekty/arduino-pps)
 - 9\. 6. 2024 [Nový exponát - hodiny Time Slider konstrukce Hans Andersson](https://hodinarium-eu.pages.dev/projekty/time-slider)

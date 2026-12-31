@@ -51,7 +51,7 @@ export const spolky: Spolek[] = [
     zeme: 'DE',
     popis:
       'Tradiční německá společnost pro chronometrii (založena 1942). '
-      + 'Vydává odborný časopis a pořádá konference. S CSH navázána spolupráce '
+      + 'Vydává odborný časopis a pořádá konference. S ČSH navázána spolupráce '
       + 'na symposiu v Rostocku 2022.',
     web: 'https://www.dg-chrono.de',
     typ: 'spolek',
