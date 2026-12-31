@@ -451,7 +451,7 @@ Na číselnících věžních hodin se **římská čtyřka tradičně píše II
 > polohy jasně viditelných ruček."
 > — BOŽEK, Romuald. *Die neue Stadtuhr / Nové městské hodiny.* 1859 (ed. Knespl 2024).
 
-Paralelní pravidla formuluje **J. W. Benson** v *A Few Notes on Church & Turret Clocks* (London 1863) — hodinová ručka má *„heart shape“*, minutová končí *„blunt point“*. **Petr Skála** 2005 přidává 5 technických pravidel pro rozpoznání ručiček (viz [barokní číselník](/slovnik/barokni-ciselnik)). **Jakub Havránek** 2009 (diplomová práce ČVUT FS) přináší moderní designérský pohled — kruhový talíř ciferníku jako ergonomické řešení širokého pozorovacího úhlu.
+Paralelní pravidla formuluje **J. W. Benson** v *A Few Notes on Church & Turret Clocks* (London 1863) — hodinová ručka má *„heart shape“*, minutová končí *„blunt point“*. **Petr Skála** 2005 přidává 5 technických pravidel pro rozpoznání ručiček (viz [barokní číselník](/slovnik/barokni-ciselnik)). **Jakub Havránek** 2009 (bakalářská práce VUT v Brně) přináší moderní designérský pohled — kruhový talíř ciferníku jako ergonomické řešení širokého pozorovacího úhlu.
 
 Plné rozpracování všech zdrojů viz **[čitelnost číselníku](/slovnik/citelnost-ciselniku)**.
 
