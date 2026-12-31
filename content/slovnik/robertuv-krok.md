@@ -33,7 +33,7 @@ pribuzne:
   - amantuv-krok
   - kolickovy-krok
   - grahamuv-krok
-definice: "Klidový kotvový krok s kolíčkovým krokovým kolem a středově umístěnou kotvou. Patentován ve Francii roku 1852 Adolphem Robertem ze Sancerre, představen na pařížské Světové výstavě 1855. V Čechách jej výhradně používal Jan Prokeš ze Sobotky od roku 1868 ve svých věžních hodinách. Otázka původu zůstává otevřená — Curt Dietzschold (1894) jej připisuje jinému autorovi."
+definice: "Klidový kotvový krok s kolíčkovým krokovým kolem a středově umístěnou kotvou. Patentován ve Francii roku 1852 Adolphem Robertem ze Sancerre, představen na pařížské Světové výstavě 1855. V Čechách byl jeho hlavním uživatelem Jan Prokeš ze Sobotky, který ho od roku 1868 používal ve svých věžních hodinách. Otázka původu zůstává otevřená — Curt Dietzschold (1894) jej připisuje jinému autorovi."
 crossRefs:
   kroky:
     - robertuv-krok
@@ -57,7 +57,7 @@ references:
 
 Tím vzniká **velmi tichá a robustní** konstrukce vhodná pro **věžní a velké interiérové hodiny**.
 
-V **českém prostředí** je tento krok specialitou — hodinář **Jan Prokeš ze Sobotky** jej **výhradně používal** ve svých věžních hodinách od **roku 1868**. Jeho dílna vyrobila desítky věžních strojů v severovýchodních Čechách (Český ráj, Podkrkonoší). Většina dochovaných Prokešových strojů má dodnes Robertův krok funkční. Otázka původu zůstává otevřená — **Curt Dietzschold** (1894) v *Die englische und französische Uhrmacherei* atribuuje krok jinému autorovi než Adolphu Robertovi.
+V **českém prostředí** je tento krok specialitou — hodinář **Jan Prokeš ze Sobotky** jej ve svých věžních hodinách používal od **roku 1868**. Jeho dílna vyrobila desítky věžních strojů v severovýchodních Čechách (Český ráj, Podkrkonoší). Většina dochovaných Prokešových strojů má dodnes Robertův krok funkční. Otázka původu zůstává otevřená — **Curt Dietzschold** (1894) v *Die englische und französische Uhrmacherei* atribuuje krok jinému autorovi než Adolphu Robertovi.
 
 ## Konstrukce a princip činnosti
 

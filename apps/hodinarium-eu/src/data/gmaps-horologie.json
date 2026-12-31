@@ -701,8 +701,8 @@
   },
   {
     "name": "Hvězdárna Greenwich",
-    "description": "Spousta starých anglických hodin, Tomption, Grahama, Harrisonovy chronometry H1, H2, H3, H4",
-    "descriptionHtml": "Spousta starých anglických hodin, Tomption, Grahama, Harrisonovy chronometry H1, H2, H3, H4",
+    "description": "Spousta starých anglických hodin, Tompion, Grahama, Harrisonovy chronometry H1, H2, H3, H4",
+    "descriptionHtml": "Spousta starých anglických hodin, Tompion, Grahama, Harrisonovy chronometry H1, H2, H3, H4",
     "coords": {
       "lng": -0.000499999999988177,
       "lat": 51.476853
@@ -721,8 +721,8 @@
   },
   {
     "name": "Science Museum",
-    "description": "Od léta 2015 sem budou přesunuty sbírky Clockmakers musea, včetně H5",
-    "descriptionHtml": "Od léta 2015 sem budou přesunuty sbírky Clockmakers musea, včetně H5",
+    "description": "Od léta 2015 sem budou přesunuty sbírky Clockmakers' Museum, včetně H5",
+    "descriptionHtml": "Od léta 2015 sem budou přesunuty sbírky Clockmakers' Museum, včetně H5",
     "coords": {
       "lng": -0.174524000000019,
       "lat": 51.497809

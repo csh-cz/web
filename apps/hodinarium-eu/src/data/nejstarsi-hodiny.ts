@@ -217,7 +217,7 @@ export const nejstarsiHodiny: NejstarsiHodiny[] = [
     region: 'cechy',
     doklad: 'U kostela sv. Vavřince doloženi hodinář Balzar a mistr Kunrát.',
     presnost: 'dolozeno',
-    pramen: 'Braniš — Method 6',
+    pramen: 'Braniš — Historické poznámky o kostele sv. Vavřince na Kaňku',
     zoteroKey: 'MFPL4XBS',
     milnikId: 'kank-1509',
   },

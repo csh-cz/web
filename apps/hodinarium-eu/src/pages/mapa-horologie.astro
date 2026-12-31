@@ -17,7 +17,16 @@ import Breadcrumbs from '@csh/ui/components/Breadcrumbs.astro';
 
 // Merge KML import + ručně doplněné položky (extra). Extra soubor přežije
 // re-import KML přes pnpm gmaps:parse.
-const items = [...(gmapsData as Placemark[]), ...(gmapsExtra as Placemark[])];
+// Dvě vrstvy zdrojové mapy obsahují tatáž místa; stejnojmenný bod do ~200 m
+// ve stejné složce bereme jako duplicitu a necháme první výskyt.
+const items: Placemark[] = [];
+for (const p of [...(gmapsData as Placemark[]), ...(gmapsExtra as Placemark[])]) {
+  const duplicita = items.some((q) =>
+    q.name === p.name && q.folder === p.folder &&
+    Math.abs(q.coords.lat - p.coords.lat) < 0.002 &&
+    Math.abs(q.coords.lng - p.coords.lng) < 0.003);
+  if (!duplicita) items.push(p);
+}
 
 // Group per folder for filter UI + per-folder lists
 const folderOrder = [

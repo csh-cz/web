@@ -89,6 +89,7 @@ const ikonaSvg: Record<string, string> = {
     </section>
   )}
 
+  {(ostatni.length > 0 || featured.length === 0) && (
   <section aria-labelledby="all-heading">
     <header class="mb-6 pb-3 border-b border-[color:color-mix(in_srgb,var(--color-brass)_20%,transparent)]">
       <p class="eyebrow mb-2">Kompletní seznam</p>
@@ -112,6 +113,7 @@ const ikonaSvg: Record<string, string> = {
       ))}
     </div>
   </section>
+  )}
 </Base>
 
 <style>

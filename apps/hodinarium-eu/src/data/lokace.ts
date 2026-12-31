@@ -16,7 +16,7 @@
 export interface Lokace {
   slug: string;
   jmeno: string;
-  zeme: 'CZ' | 'DE' | 'IT' | 'SK' | 'AT' | 'CH' | 'KR' | 'FR' | 'BE' | 'ES';
+  zeme: 'CZ' | 'DE' | 'IT' | 'SK' | 'AT' | 'CH' | 'KR' | 'FR' | 'BE' | 'ES' | 'GB';
   lat: number;
   lon: number;
   rok?: number | string;
@@ -76,7 +76,7 @@ export const lokace: Lokace[] = [
   // ─── Další horologické zajímavosti ───
   { slug: 'glashutte', jmeno: 'Glashütte — Deutsches Uhrenmuseum', zeme: 'DE', lat: 50.8499, lon: 13.7820, popis: 'Saské hodinářské centrum — A. Lange & Söhne, Glashütte Original a německé hodinářské muzeum', typ: 'zajimavost', web: 'https://www.uhrenmuseum-glashuette.com/' },
   { slug: 'la-chaux-de-fonds', jmeno: 'La Chaux-de-Fonds — MIH', zeme: 'CH', lat: 47.0996, lon: 6.8267, popis: 'Musée International d\'Horlogerie — vrcholná světová sbírka v hodinářské kolébce Švýcarska', typ: 'zajimavost', web: 'https://www.mih.ch/' },
-  { slug: 'greenwich', jmeno: 'Greenwich — Royal Observatory', zeme: 'DE', lat: 51.4779, lon: 0.0015, popis: 'Královská observatoř, Harrisonovy mořské chronometry H1—H4, nultý poledník GMT', typ: 'zajimavost', web: 'https://www.rmg.co.uk/royal-observatory' },
+  { slug: 'greenwich', jmeno: 'Greenwich — Royal Observatory', zeme: 'GB', lat: 51.4779, lon: 0.0015, popis: 'Královská observatoř, Harrisonovy mořské chronometry H1—H4, nultý poledník GMT', typ: 'zajimavost', web: 'https://www.rmg.co.uk/royal-observatory' },
   { slug: 'wien-uhrenmuseum', jmeno: 'Wien — Uhrenmuseum', zeme: 'AT', lat: 48.2104, lon: 16.3677, popis: 'Vídeňské muzeum hodin v paláci Obizzi (Wien Museum)', typ: 'zajimavost', web: 'https://www.wienmuseum.at/de/standorte/uhrenmuseum' },
   { slug: 'furtwangen', jmeno: 'Furtwangen — Deutsches Uhrenmuseum', zeme: 'DE', lat: 48.0531, lon: 8.2092, popis: 'Schwarzwaldské muzeum hodin — kolébka kukačkových hodin a komplexní expozice mechanického hodinářství', typ: 'zajimavost', web: 'https://www.deutsches-uhrenmuseum.de/' },
 ];

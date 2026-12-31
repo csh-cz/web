@@ -19,7 +19,7 @@ const pocetRegion = (r: Region) => radky.filter((x) => x.region === r).length;
 
 <Base
   title="Nejstarší hodiny v českých zemích"
-  description="Rejstřík nejstarších doložených městských hodin a orlojů v zemích Koruny české (1368–1791) — z pramenů výzkumné knihovny spolku. Od opavského orloje 1368 po staročeské orloje 18. století."
+  description="Rejstřík nejstarších doložených městských hodin a orlojů v zemích Koruny české (1361–1791) — z pramenů výzkumné knihovny spolku. Od pražského hodináře Martina (1361) a opavského orloje (1368) po staročeské orloje 18. století."
 >
   <Breadcrumbs trail={[
     { href: "/", label: "Hodinárium" },
@@ -32,7 +32,7 @@ const pocetRegion = (r: Region) => radky.filter((x) => x.region === r).length;
     <h1 class="hero-title mb-5 hero-title-sm">Nejstarší hodiny v českých zemích</h1>
     <p class="text-[var(--color-text)] leading-relaxed">
       {pocet} nejstarších doložených městských (a několika hradních) hodin a orlojů v zemích Koruny
-      české — od <strong>{nejstarsi.mesto} {nejstarsi.rokText}</strong>, nejstarší dosud doložené zmínky,
+      české — od nejstarší položky (<strong>{nejstarsi.mesto}, {nejstarsi.rokText}</strong>)
       až po staročeské orloje 18. století. Soupis je vytěžen z pramenů výzkumné knihovny spolku;
       navazuje na <a href="/casova-osa">Časovou osu</a> dějin měření času, kam patří ty nejvýznamnější
       z těchto milníků.

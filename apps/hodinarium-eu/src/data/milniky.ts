@@ -349,7 +349,7 @@ export const milniky: Milnik[] = [
     popis:
       'Pikardský vojenský inženýr Pierre de Maricourt v dopise „Epistola de magnete“ navrhuje ' +
       'řízení hvězdné rotace magnetickou koulí, která by — paralelně s nebeskou osou a bez tření — ' +
-      'opisovala přesně jeden otáčku za den. Z konstrukčního pohledu utopie, ale jeden z prvních ' +
+      'opisovala přesně jednu otáčku za den. Z konstrukčního pohledu utopie, ale jeden z prvních ' +
       'evropských zápasů s problémem rovnoměrného pohonu astronomických simulátorů — předehra ' +
       'mechanickému kroku.',
     bibKey: 'dohrn-vanrossumHistoryHourClocks1996',
@@ -542,7 +542,7 @@ export const milniky: Milnik[] = [
       'Padovský lékař a astronom Jacopo de\' Dondi (1290–1359) sestrojil věžní orloj instalovaný ' +
       'roku 1344 v Torre dei Signori paláce Palazzo del Capitanio v Padově; podle něj získala ' +
       'rodina přídomek „dall\'Orologio“. Jeho syn Giovanni se v roce 1349 stal dvorním lékařem ' +
-      'Karla IV. v Praze a o dvacet let později dokončil slavné padovské astrarium.',
+      'Karla IV. v Praze a roku 1364 dokončil slavné padovské astrarium.',
     slovnik: 'orloj',
     bibKey: 'nosonovskyEarlyRenaissanceConcepts2024',
     zdroj: 'Nosonovsky 2024 — Early Renaissance Concepts of Time and the Invention of Mechanical Clocks',
@@ -699,7 +699,7 @@ export const milniky: Milnik[] = [
       'sv. Markéty, ve dvanácté hodině orloje byla za slavných mší dokončena klenba chóru kostela ' +
       'pražského.) Je to další z řady raných dokladů orloje na Pražském hradě — po mansionářských ' +
       'statutech (1354) a hradním hodináři doloženém ve vizitačních statutech (1358/59). Téhož roku ' +
-      'byl chór na svátek sv. Havla (1. října) vysvěcen arcibiskupem Janem z Jenštejna ke cti Panny ' +
+      'byl chór 1. října vysvěcen arcibiskupem Janem z Jenštejna ke cti Panny ' +
       'Marie a sv. Víta.',
     slovnik: 'orloj',
     bibKey: 'dobnerMonumentaHistoricaBoemiae1779',
@@ -864,7 +864,7 @@ export const milniky: Milnik[] = [
       'Italský humanista Giovanni Tortelli ve svém výčtu novodobých vynálezů uvádí, že úderové ' +
       'hodiny jsou skutečnou „nova invento“: „nejen ukazují a značí hodinu pro náš zrak, ale také ' +
       'jejich zvon oznamuje hodinu uším těch, kteří jsou daleko nebo zůstali doma.“ Slovo „je to ' +
-      'nový vynález“ — sto padesát let po pařížské diskusi z roku 1271 — dobře zachycuje, jak ' +
+      'nový vynález“ — bezmála dvě století po zmínce Roberta Anglica z roku 1271 — dobře zachycuje, jak ' +
       'pozdně mechanické hodiny dospěly k veřejné kulturní samozřejmosti.',
     bibKey: 'dohrn-vanrossumHistoryHourClocks1996',
     zdroj: 'Dohrn-van Rossum 1996 — History of the Hour, kap. 4',
@@ -881,7 +881,8 @@ export const milniky: Milnik[] = [
     titulek: 'Opavský městský orloj — povolán hodinář z Vratislavi',
     popis:
       'K roku 1368 je v Opavě doložen městský orloj a hodinář povolaný k jeho stavbě (respektive ' +
-      'správě) z Vratislavi — nejstarší dosud doložená zmínka o věžním orloji v zemích Koruny české. ' +
+      'správě) z Vratislavi — nejstarší dosud doložená zmínka o městském věžním orloji v zemích Koruny české ' +
+      '(starší jsou jen doklady hodin na Pražském hradě). ' +
       'Záznam je nepřímým, ale silným důkazem, že Vratislav (Wrocław) měla v 60. letech 14. století ' +
       'už ustálenou hodinářskou dílnu schopnou „exportu“ mistrů do okolí. Opava tehdy patřila k ' +
       'Opavskému knížectví v rámci Slezska — politicky součásti Zemí koruny české od roku 1335 ' +
@@ -941,7 +942,7 @@ export const milniky: Milnik[] = [
     titulek: 'Zhořelecký Seigermeister — opravář městských hodin',
     popis:
       'Zhořelecké radní účty z 1. července 1380 zachycují konkrétní výplatu „magistro horologii 1 sch. ' +
-      'et 2 gr. pro reformacione horologii“ — mistru hodinářskému jeden kopu a 2 groše za opravu ' +
+      'et 2 gr. pro reformacione horologii“ — mistru hodinářskému jednu kopu a 2 groše za opravu ' +
       'hodin. Tytéž účty z let 1380–1410 dokumentují další zhořelecké hodináře (Seigermeistere), ' +
       'mj. **Nyclase Winthera** zvaného „aldyn seigermeister“ (= starý hodinář), **Štěpána** a ' +
       '**Petra**. Jedná se o nejstarší souvisle dokumentované jmenovitě hodinářské řemeslo v zemích ' +
@@ -1070,17 +1071,17 @@ export const milniky: Milnik[] = [
   {
     id: 'praha-albert-1400',
     rok: 1400,
-    rokText: '1400–1420',
+    rokText: 'od 1400',
     epocha: 'stredovek',
     oblast: 'ceske-zeme',
     kategorie: 'osobnost',
     titulek: 'Albertus horologista, corrector Staroměstského orloje',
     popis:
-      'Pražský měšťan Albertus horologista („corrector orlogii“, „orlojnik“) doložený mezi roky ' +
-      '1400 a 1420 jako správce hodin (corrector horologii) na věži staroměstské radnice. Patřil ' +
+      'Pražský měšťan Albertus horologista („corrector orlogii“, „orlojnik“) doložený od roku ' +
+      '1400 jako správce hodin (corrector horologii) na věži staroměstské radnice. Patřil ' +
       'k nejmajetnějším pražským měšťanům — vlastnil současně až čtyři domy a držel hypotekární ' +
       'pohledávky na řadě dalších, k jeho domu patřily i lázně. Po smrti hodináře Jana se stal ' +
-      'poručníkem jeho sirotka Barbory. Zemřel před rokem 1415. Albertův úřad spravce staroměstského ' +
+      'poručníkem jeho sirotka Barbory. Zemřel nejpozději roku 1415. Albertův úřad správce staroměstského ' +
       'orloje připravil půdu nástupci Mikuláši z Kadaně (dvorní hodinář Václava IV., konstruktér ' +
       'Staroměstského orloje 1410).',
     slovnik: 'orlojnik',
@@ -1332,7 +1333,7 @@ export const milniky: Milnik[] = [
     oblast: 'ceske-zeme',
     kategorie: 'monument',
     ikona: 'clock',
-    titulek: 'Litoměřický orloj — třígenerační dílo Frejlichů',
+    titulek: 'Litoměřický orloj — dílo otce a synů Frejlichových',
     popis:
       'Ve středu po sv. Lucii 1575 město Litoměřice uzavřelo s Pavlem Frejlichem smlouvu na orloj ' +
       '„jako v Praze na Starým Městě a ještě mnohem nad pražský způsobnější“, za 400 kop míšenských. ' +
@@ -1426,14 +1427,14 @@ export const milniky: Milnik[] = [
   {
     id: 'galileo-kyvadlo',
     rok: 1588,
-    rokText: '1588 (publ. 1602)',
+    rokText: '1588–1602',
     epocha: 'novovek',
     oblast: 'svet',
     kategorie: 'osobnost',
     titulek: 'Galileo a izochronie kyvadla',
     popis:
-      'Galileo Galilei začal roku 1588 zkoumat izochronii malých kmitů kyvadla a výsledky publikoval ' +
-      'roku 1602 — tím připravil cestu k jeho použití jako regulátoru hodin.',
+      'Galileo Galilei začal roku 1588 zkoumat izochronii malých kmitů kyvadla a roku 1602 ji ' +
+      'popsal v dopise Guidobaldovi del Monte — tím připravil cestu k jeho použití jako regulátoru hodin.',
     slovnik: 'kyvadlo',
     zdroj: 'Newton 2004 — Galileo’s Pendulum',
     bibKey: 'newtonGalileosPendulumRhythm2004',
@@ -1891,7 +1892,7 @@ export const milniky: Milnik[] = [
     rokText: '1900',
     epocha: 'prumysl',
     oblast: 'ceske-zeme',
-    kategorie: 'system',
+    kategorie: 'instituce',
     ikona: 'book',
     titulek: 'Sušického učebnice hodinářství',
     popis:
@@ -1940,7 +1941,7 @@ export const milniky: Milnik[] = [
     id: 'greenwich-1884',
     rok: 1884,
     rokText: '1884',
-    epocha: 'moderni',
+    epocha: 'prumysl',
     oblast: 'svet',
     kategorie: 'system',
     ikona: 'globe',

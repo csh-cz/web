@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import { kroky, skupinaLabel, type Krok } from '../../data/kroky';
 import Breadcrumbs from '@csh/ui/components/Breadcrumbs.astro';
 
-const skupinaOrder: Krok['skupina'][] = ['rane', 'klasicke', 'presne', 'volne', 'elektricke'];
+const skupinaOrder: Krok['skupina'][] = ['rane', 'klasicke', 'presne', 'volne', 'elektricke', 'elektronicke'];
 
 function groupBySkupina(list: Krok[]): Map<Krok['skupina'], Krok[]> {
   const m = new Map<Krok['skupina'], Krok[]>();
@@ -31,7 +31,7 @@ const krokyByGroup = groupBySkupina(kroky);
     <p class="eyebrow mb-4">Technický rejstřík</p>
     <h1 class="hero-title mb-5 hero-title-sm">Hodinové kroky</h1>
     <p class="text-[var(--color-text)] leading-relaxed">
-      Mechanizmus, který přerušuje pohyb soukolí a předává energii oscilátoru — kyvadlu nebo balanci.
+      Mechanizmus, který přerušuje pohyb soukolí a předává energii oscilátoru — kyvadlu nebo setrvačce.
       Krok určuje přesnost hodin a celý jejich charakter.
       Tento rejstřík obsahuje <strong class="text-[var(--color-brass-bright)]">{kroky.length}</strong> kroků
       zmíněných v článcích.
