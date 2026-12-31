@@ -81,7 +81,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Kopidlno',
     zeme: 'CZ',
     shrnuti:
-      'Syn [Jana Prokeše](/hodinari/jan-prokes), pokračovatel věžních hodin v rodinné tradici. Po otci přesídlil do Kopidlna, signoval „Jan Prokeš Kopidlno“ (1894 Jablonec nad Jizerou, 1893 Žďár u Tanvaldu, 1891 Chroustov). Podle Hartmana 1987 nedosáhl kvalit otce.',
+      'Syn [Jana Prokeše](/hodinari/jan-prokes), pokračovatel rodinné tradice výroby věžních hodin. Po otci přesídlil do Kopidlna, signoval „Jan Prokeš Kopidlno“ (1894 Jablonec nad Jizerou, 1893 Žďár u Tanvaldu, 1891 Chroustov). Podle Hartmana 1987 nedosáhl kvalit otce.',
     relatedSlugs: ['sobotecka-dilna-prokesova-robertuv-krok'],
     era: '19stol',
   },
@@ -341,7 +341,7 @@ export const hodinari: Hodinar[] = [
     jmeno: 'Paul Zieux',
     aliasy: ['Zieux', 'P. Zieux', 'Paul Zieux'],
     typ: 'osoba',
-    obdobi: 'akt. ~1750–1850',
+    obdobi: 'doložen kolem 1770',
     mesto: null,
     zeme: 'FR',
     shrnuti:
@@ -382,11 +382,11 @@ export const hodinari: Hodinar[] = [
     jmeno: 'L. Hainz (firma)',
     aliasy: ['Hainz', 'L. Hainz', 'L.Hainz', 'Hainz Praha', 'Hainz a syn', 'LOUIS HAINZ', 'Louis Hainz', 'Ludwig Hainz'],
     typ: 'firma',
-    obdobi: '1836–1948',
+    obdobi: '1836–1948, od 1992 dosud',
     mesto: 'Praha',
     zeme: 'CZ',
     shrnuti:
-      'Pražská hodinářská firma založená 1836 Ludvíkem Hainzem na Staroměstském náměstí naproti orloji. Působily v ní postupně **čtyři generace** Hainzů. V poslední třetině 19. století zavedla strojní výrobu věžních hodin, ve 20. století širokou produkci sériových časoměrných mechanismů (matiční a podružné hodiny, ponocenské, telefonní, spínací, registrační). V roce 1948 byla začleněna do národního podniku Chronotechna. Pověření orlojnictvím Pražského orloje, získané v roce 1865, drží firma dodnes.',
+      'Pražská hodinářská firma založená 1836 Ludvíkem Hainzem na Staroměstském náměstí naproti orloji. Působilo v ní postupně **pět generací** Hainzů. V poslední třetině 19. století zavedla strojní výrobu věžních hodin, ve 20. století širokou produkci sériových časoměrných mechanismů (matiční a podružné hodiny, ponocenské, telefonní, spínací, registrační). V roce 1948 byla začleněna do národního podniku Chronotechna. Pověření orlojnictvím Pražského orloje, získané v roce 1865, drží firma dodnes.',
     relatedSlugs: [
       'akvizice-2015-2025',
       'podruzne-hodiny',
@@ -506,11 +506,11 @@ export const hodinari: Hodinar[] = [
     jmeno: 'Kohlert',
     aliasy: ['Kohlert'],
     typ: 'firma',
-    obdobi: 'akt. 1900–1950',
+    obdobi: 'od 1873',
     mesto: 'Kraslice',
     zeme: 'CZ',
     shrnuti:
-      'Hodinářská firma z Kraslic, jejíž věžní hodinový stroj byl 29. 8. 2016 zapůjčen do Hodinária v Děčíně.',
+      'Hodinářská firma z Kraslic, založená roku 1873 Josefem Kohlertem (1839–1890) a vedená pak jeho nástupci. Její věžní hodinový stroj byl 29. 8. 2016 zapůjčen do Hodinária v Děčíně.',
     relatedSlugs: ['akvizice-2015-2025', 'inv-A015-vezni-kohlert-kraslice'],
     era: 'prelom',
   },
@@ -582,7 +582,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Turnov',
     zeme: 'CZ',
     shrnuti:
-      'Restaurátor věžních a starožitných hodin z Turnovska ([hodinarmarek.cz](https://www.hodinarmarek.cz)). Licence MK ČR č. MK 23020/2018 OPP z 26. 4. 2018 (rozsah: restaurování mechanických strojů — hodinových strojů včetně věžních strojů). Doložené restaurace: Jenišovice u Turnova (Prokeš 1882, 2017), Křivoklát (Fürstenbergské železárny 1817, 2018), Bošín — evangelický kostel (Prokeš 1887, 2020). Pokoušel se také o sestavení rozebraného stroje v kapli zámku Karlova Koruna v Chlumci nad Cidlinou (nedokončeno).',
+      'Restaurátor věžních a starožitných hodin z Turnovska ([hodinarmarek.cz](https://www.hodinarmarek.cz)). Licence MK ČR č. MK 23020/2018 OPP z 26. 4. 2018 (rozsah: restaurování mechanických strojů — hodinových strojů včetně věžních strojů). Doložené restaurace: Jenišovice u Turnova (Prokeš 1882, 2017), Křivoklát (Fürstenbergské železárny 1817, 2018), Bošín — evangelický kostel (Prokeš 1887, 2020), Kunratice — kostel Všech svatých (připisováno Janu Marešovi, 2023). Pokoušel se také o sestavení rozebraného stroje v kapli zámku Karlova Koruna v Chlumci nad Cidlinou (nedokončeno).',
     relatedSlugs: [
       'janovice',
       'litinove-vezni-hodiny',
@@ -767,7 +767,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Praha (Karlín)',
     zeme: 'CZ',
     shrnuti:
-      'Český strojírenský průmyslník, zakladatel pražské strojní továrny v Karlíně. Spolu s Janem Holubem provedl 1865–1866 mechanickou opravu Pražského orloje. Stroj pro kostel sv. Cyrila a Metoděje v Karlíně (1866) je dnes (2024) stále v půdě kostela jako rozebraný, ale pravděpodobně kompletní celek.',
+      'Český strojírenský průmyslník, zakladatel pražské strojní továrny v Karlíně. Spolu s Janem Holubem provedl 1865–1866 mechanickou opravu Pražského orloje. Stroj pro kostel sv. Cyrila a Metoděje v Karlíně (1866) je dnes (2024) stále na půdě kostela jako rozebraný, ale pravděpodobně kompletní celek.',
     relatedSlugs: ['big-ben-denisonuv-gravitacni-krok', 'prazsky-orloj-restaurovani-2018'],
     era: '19stol',
   },
@@ -1400,7 +1400,7 @@ export const hodinari: Hodinar[] = [
     jmeno: 'Trefflerovi (rod pražských hodinářů)',
     aliasy: ['Treffler', 'Trefflerovi', 'Josef Treffler', 'Jan Treffler'],
     typ: 'osoba',
-    obdobi: 'akt. 1772–1799',
+    obdobi: 'doloženi od cca 1772',
     mesto: 'Praha',
     zeme: 'CZ',
     shrnuti:
@@ -2021,7 +2021,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Olomouc',
     zeme: 'CZ',
     shrnuti:
-      'Hodinář velkých hodin ze Žeravice na Buchlovsku. Mistr velkých hodin 1745, měšťan 10. 3. 1746. Vlastnil dům na Žerotínově nám. 12. 1773 zhotovil nové věžní hodiny pro olomouckou radnici. Stroj skříňkových hodin signovaný „Pavliz: Olmütz“ ve sbírce VMO.',
+      'Hodinář velkých hodin ze Žeravic na Buchlovsku. Mistr velkých hodin 1745, měšťan 10. 3. 1746. Vlastnil dům na Žerotínově nám. 12. 1773 zhotovil nové věžní hodiny pro olomouckou radnici. Stroj skříňkových hodin signovaný „Pavliz: Olmütz“ ve sbírce VMO.',
     relatedSlugs: [],
     era: 'baroko',
   },
@@ -2188,11 +2188,11 @@ export const hodinari: Hodinar[] = [
     jmeno: 'Ladislav Faigl',
     aliasy: ['Ladislav Faigl', 'L. Faigl', 'Fajgl'],
     typ: 'osoba',
-    obdobi: 'akt. ~2000–dosud',
+    obdobi: 'od 1998 dosud',
     mesto: null,
     zeme: 'CZ',
     shrnuti:
-      'Restaurátor věžních hodin, dlouholetý spolupracovník [Petra Skály](/hodinari/petr-skala). Doložené spoluautorství u restaurací L. Prokeš 1903 Milíčeves a Bernhard Zacharia 1902 Hrob.',
+      'Restaurátor věžních hodin, dlouholetý spolupracovník [Petra Skály](/hodinari/petr-skala). Doložené restaurace: L. Prokeš 1903 Milíčeves (se Skálou) a Bernhard Zacharia 1902 Hrob (1998, samostatně).',
     relatedSlugs: [],
     era: 'soucasnost',
   },
@@ -2205,7 +2205,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Karlovy Vary',
     zeme: 'CZ',
     shrnuti:
-      'Restaurátorka hodinových strojů a historických přístrojů z Karlových Varů s licencí MK ČR od 20. 11. 1990 (rozh. č. 12371/90, viz [rejstřík MK ČR](https://rrkp.mkcr.cz/rejstrik/fxJa0xd)). Doložené realizace: Václav Krečmer 1906 Budětice a Jan Prokeš v pražském Klementinu.',
+      'Restaurátorka hodinových strojů a historických přístrojů z Karlových Varů s licencí MK ČR od 20. 11. 1990 (rozh. č. 12371/90, viz [rejstřík MK ČR](https://rrkp.mkcr.cz/rejstrik/fxJa0xd)). Doložené realizace: Václav Krečmer 1906 Budětice, Jan Prokeš v pražském Klementinu a rozvodový stroj katedrály sv. Víta (2008).',
     relatedSlugs: [],
     era: 'soucasnost',
   },
@@ -2244,7 +2244,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Sudkov',
     zeme: 'CZ',
     shrnuti:
-      'Hodinář ze Sudkova (okres Šumperk), spolupracovník [Vladimíra Jelínka](/hodinari/vladimir-jelinek) při restauraci stroje firmy Thöndel 1902 v Zábřehu na Moravě (2003).',
+      'Hodinář ze Sudkova (okres Šumperk), spolupracovník [Vladimíra Jelínka](/hodinari/vladimir-jelinek) při restauraci stroje firmy Thöndel 1902 v Zábřehu na Moravě (2003). V roce 2015 vedl restaurování stroje téže firmy ze zábřežské radnice (1927).',
     relatedSlugs: [],
     era: 'soucasnost',
   },
@@ -2363,7 +2363,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Kroměříž / Praha (Klementinum)',
     zeme: 'CZ',
     shrnuti:
-      'Jezuita, technik a hodinář, správce matematického kabinetu pražského Klementina 1732–1762. Ve spolupráci s Josephem Steplingem zhotovil čtyři astronomické a geografické hodiny: [tychonské a koperníkovské planetní hodiny 1751–1752](/zajimavosti/klein-astronomicke-geograficke-hodiny), pražské geografické hodiny 1738–1754 (vše NK ČR Klementinum) a drážďanské geografické hodiny 1750–1754 pro Friedricha Augusta III. (Mathematisch-Physikalischer Salon Dresden). Pramen: [Patrik Pařízek 2016](/hodinari/patrik-parizek).',
+      'Jezuita, technik a hodinář, správce matematického kabinetu pražského Klementina 1732–1762. Ve spolupráci s Josephem Steplingem zhotovil čtyři astronomické a geografické hodiny: [tychonské a koperníkovské planetní hodiny 1751–1752](/zajimavosti/klein-astronomicke-geograficke-hodiny), pražské geografické hodiny 1738–1754 (vše NK ČR Klementinum) a drážďanské geografické hodiny 1750–1754 pro Augusta III. (Mathematisch-Physikalischer Salon Dresden). Pramen: [Patrik Pařízek 2016](/hodinari/patrik-parizek).',
     relatedSlugs: ['klein-astronomicke-geograficke-hodiny', 'patrik-parizek'],
     era: 'baroko',
   },
@@ -2606,7 +2606,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Brno',
     zeme: 'CZ',
     shrnuti:
-      'Zakladatel hodinářské firmy Moravus, obchodník s hodinami a výrobce věžních hodin v Brně. Narozen ve Slovensku (Myjava), podnik založil na adrese Křenová 17. Otec [Františka Moravuse](/hodinari/frantisek-moravus).',
+      'Zakladatel hodinářské firmy Moravus, obchodník s hodinami a výrobce věžních hodin v Brně. Narozen na Slovensku (Myjava), podnik založil na adrese Křenová 17. Otec [Františka Moravuse](/hodinari/frantisek-moravus).',
     relatedSlugs: [],
     era: '19stol',
   },

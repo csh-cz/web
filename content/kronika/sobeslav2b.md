@@ -1,5 +1,5 @@
 ---
-title: "Historie věžních hodin v Soběslavi chronologický výpis z archivních dokumentů a hypotézy vzniku"
+title: "Historie věžních hodin v Soběslavi — chronologický výpis z archivních dokumentů a hypotézy vzniku"
 slug: "sobeslav2b"
 date: "2010-06-01"
 rok: 2010
@@ -14,7 +14,7 @@ chronologický výpis z archivních dokumentů a hypotézy vzniku
 
 *Archivní texty jsou uvedeny tak jak se je podařilo přečíst, či jak byly přeloženy bez odborného překladu hodinářského názvosloví. Není je možné brát doslova. Nejasnosti mohly vniknout jak nesprávným zapsáním původním písařem, kdy již při první zapsání nebyl pochopen vlastní smysl, tak při pozdějším překladu některých textů z němčiny. Uvedené shrnutí a hypotézy nemají charakter vědecké práce. Jsou náznakem případného směru výzkumu.*
 
-***(Modře odlišeny doplněné [signatury](/slovnik/signatura) na stroji.)***
+***(Doplněny jsou i [signatury](/slovnik/signatura) na stroji.)***
 
 - **1484 – první historická zmínka o věžních hodinách v Soběslavi.** V purkmistrovských účtech se nachází položky na opravy hodin, jejich [natahování](/slovnik/natah) a mazání. Práce prováděl zámečník Štandl za plat 70 gr. ročně. Zároveň získal zdarma obchůdek (SOka Tábor, I M 2)
 
@@ -73,7 +73,7 @@ chronologický výpis z archivních dokumentů a hypotézy vzniku
 
     Za tuto uvedenou práci mi uvážlivý ctihodný magistrát slíbil 50 fl. rýnských, 30 žejdlíků sádla, 30 liber dobrého sýra a 1 sud piva. A také co budu potřebovat od kováře, by mi mělo být obstaráno. Po sestavení hodin a jejich uvedení do chodu očekávám zaplacení za práci. Tímto slibuji při cti svého jména a pečetě, že hodiny sestavím během 4 týdnů. Objeví-li se po dobu následujících dvou let na hodinách závada, opravím je na své náklady bez nároku na odměnu. K tomu bude vyhotovena ještě hodinová ručička a vše, co bude k této práci nutné, kromě malíře.
 
-> Möltzer smlouvu nedodržel. Dne 20. listopadu 1676 píší mu soběslavští ostré psaní, že by měl na svoji čest a svoje slovo větší pozor dáti, že dále se za nos voditi nedají a že do vánoc musí být hodiny hotovy, jinak že si budou stěžovati u hradeckého magistrátu. Do Vánoc však hodiny zase nebyly. Soběslavští radní byli vystaveni posměchu, že na věži nemají hodiny.
+> Möltzer smlouvu nedodržel. Dne 20. listopadu 1676 píší mu soběslavští ostré psaní, že by měl na svoji čest a svoje slovo větší pozor dáti, že dále se za nos voditi nedají a že do Vánoc musí být hodiny hotovy, jinak že si budou stěžovati u hradeckého magistrátu. Do Vánoc však hodiny zase nebyly. Soběslavští radní byli vystaveni posměchu, že na věži nemají hodiny.
 
 - **1677** – 4. ledna - soběslavští žádají rychtáře z Jindřichova Hradce, aby zadržel tamního hodináře ohledně výroby hodin, jak se před ¼ rokem zavázal (kopiář).
     V únoru byly hodiny do Soběslavi konečně převezeny.
@@ -96,19 +96,19 @@ chronologický výpis z archivních dokumentů a hypotézy vzniku
 
 - 24\. února 1677 Möltzer své dílo obci předal a zaručil se vlastnoručním listem na 2 roky, že všechny případné opravy provede svým nákladem
 
-- 1679 – hodinář z Mirovic prohlédl hodin aby dal doporučení, co jim schází (zaplaceno 30 kr.) (22. 6. 1679)
+- 1679 – hodinář z Mirovic prohlédl hodiny, aby dal doporučení, co jim schází (zaplaceno 30 kr.) (22. 6. 1679)
 
     * * *
 
 - 1703 – opravován místními řemeslníky cimbál, nové železné pruty, kříž, kladivo (celkem za 6zl 45 kr.) (18. 10. 1703)
 
-- **1707 – hodináři mirovskému a panu Jiřímu Delaost (Delawos?), který hodiny městské na věži jsouce velmi zruinýrovaný zase v náležitý způsob uvedl šest nových kol, neméně nový perpentikl** *([kyvadlo](/slovnik/kyvadlo))***, celou novou hranici k čtvrtkem udělal** a cokoliv při hodinách tak i čtvrtkem scházelo vše důkladně zhotovil 75 zl, i sud piva, kterej při témž díle skrze 3 neděle spotřeboval 9 zl, outraty s ním včesle? 1zl 42x, tovaryšovi jeho 1 zl 30x. Za 23 libry železa štýrského v Hradci koupeného, na velký kola po 6x 2 zl. 18x 251/4 libry (následuje výčet dalších prací a materiálu – barvy, pozlacení, krov, dřevěné rámy atd celkem za 119 zl 5x).
+- **1707 – hodináři mirovskému a panu Jiřímu Delaost (Delawos?), který hodiny městské na věži jsouce velmi zruinýrovaný zase v náležitý způsob uvedl šest nových kol, neméně nový perpentikl** *([kyvadlo](/slovnik/kyvadlo))***, celou novou hranici k čtvrtkem udělal** a cokoliv při hodinách tak i čtvrtkem scházelo vše důkladně zhotovil 75 zl, i sud piva, kterej při témž díle skrze 3 neděle spotřeboval 9 zl, outraty s ním včesle? 1zl 42x, tovaryšovi jeho 1 zl 30x. Za 23 libry železa štýrského v Hradci koupeného, na velký kola po 6x 2 zl. 18x 25 1/4 libry (následuje výčet dalších prací a materiálu – barvy, pozlacení, krov, dřevěné rámy atd celkem za 119 zl 5x).
 
 - 1708 – Mirovský hodinář dělal nový větrník, který se zlámal (2zl. 41 kr.) a také dělal zlámaný trieb (pastorek) (3zl. 38 kr.) (17. 1. 1708)
 
 - 1711 – hodinář Mirovský hodiny rozebral, vypaloval, udělal nový vořech při velkém kole, použil dřevěnej olej
 
-- 1714 – škody na hodinách (drátech) při velkém povětří (náhradní díly z Jindřichova Hradce), zlámaný větrník a péro větrní. Na opravu zakoupeny 3 libry drátu za 1 zl. 6x) (27. 6. 1714)
+- 1714 – škody na hodinách (drátech) při velkém povětří (náhradní díly z Jindřichova Hradce), zlámaný větrník a péro větrní. Na opravu zakoupeny 3 libry drátu za 1 zl. 6x (27. 6. 1714)
 
 - 1717 – zdejší malíř maloval hodiny a pozlacoval cifry, používal lněný olej, zaplaceno 12 zl. (Třeboň Ia 5aS 2 crv)
 
@@ -141,7 +141,7 @@ chronologický výpis z archivních dokumentů a hypotézy vzniku
 
 - 1846 – zmínka o hodinářském tovaryši Janu Kreisslovi (Zdrchalovi)
 
-- 1872 – větší opravu provedl **zámečnický mistr Josef Kopecký**. Celý stroj rozebral a řádně vyčistil. Čepy rovnal a vykotlané díry vyplnil, kolečka rovnal, péra nová dával, bicí hodinový stroj rozebral a v ohni vyčistil, pánvičky vysazoval, péra k natahování nově dělal, bicí čtvrteční stroj rozebral a v ohni vyčistil, buben k natahování předělal, rafikové štangle porovnal a rafiku navařoval. Zaplaceno za dílo 96 zl.)
+- 1872 – větší opravu provedl **zámečnický mistr Josef Kopecký**. Celý stroj rozebral a řádně vyčistil. Čepy rovnal a vykotlané díry vyplnil, kolečka rovnal, péra nová dával, bicí hodinový stroj rozebral a v ohni vyčistil, pánvičky vysazoval, péra k natahování nově dělal, bicí čtvrteční stroj rozebral a v ohni vyčistil, buben k natahování předělal, rafikové štangle porovnal a rafiku navařoval. Zaplaceno za dílo 96 zl.
 
 - 1939 – oprava hodin. Soběslavští radní žádají Jana Lintnera o zjištění historie hodin.
 

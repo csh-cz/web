@@ -28,7 +28,7 @@ scrapedAt: "2026-04-27T17:36:32.117Z"
 Ať přicházíme, přijíždíme či připlouváme do Soběslavi odkudkoliv vždy nás zdaleka přivítá významný symbol zdejšího kraje - soběslavská věž. Její vysoké (68 m) štíhlé tělo ční nad okolní terén tak, aby celé údolí bylo z ochozu jako na dlani. Patří mezi nejstarší a nejzajímavější stavby Soběslavi. Již od svého vzniku byla pozorovatelnou, strážním místem, malou pevností, zvonicí a také městskou klenotnicí. Již roku 1484 na ní byly zřízeny hodiny. ...
 (Volně podle knihy Petra Lintnera - Pohledy soběslavské.)
 
-Věž byla tedy místem pro uložení pokladů. Díky členům [Českého spolku horologického](https://horologie-cz.pages.dev/clanky/spolek) také nějakou dobu byla **Věžním muzejíčkem**, které ukrývalo mnohé historické poklady. Muzejíčko začínalo v prvním patře v klenuté místnosti bývalé městské klenotnice nad kaplí sv. Jana Křtitele a pokračovalo směrem vzhůru. Expozice Věžního muzejíčko doprovázela 168 schodů výstupové trasy na ochoz věže. Přístup na věž provozuje **Aeroklub Soběslav**.
+Věž byla tedy místem pro uložení pokladů. Díky členům [Českého spolku horologického](https://horologie-cz.pages.dev/clanky/spolek) také nějakou dobu byla **Věžním muzejíčkem**, které ukrývalo mnohé historické poklady. Muzejíčko začínalo v prvním patře v klenuté místnosti bývalé městské klenotnice nad kaplí sv. Jana Křtitele a pokračovalo směrem vzhůru. Expozice Věžního muzejíčka doprovázela 168 schodů výstupové trasy na ochoz věže. Přístup na věž provozuje **Aeroklub Soběslav**.
 
 [![klenotnice](/img/vez/expozice/expozice2011.jpg)](/img/vez/expozice/expozice2011.jpg)
 
@@ -50,22 +50,22 @@ Nesmíme zapomínat ani na [stroj Elektročas z roku 1959](/virtualni-muzeum/vez
 
 ## Zvony a cimbály
 
-K prostorám věže a ke géniu locci místa patří ještě více zvony. Budovaná zvonařská expozice se zaměřovala jednak na předměty nalezené ve věži, které dokumentují trochu zašlou slávu zvonů soběslavské věže, tak na ukázky zvonařské technologie a další získané exponáty. V současné době je ve věži zavěšen jeden starý věžní zvon [Petr Pavel](/zvony/zvon-petr-pavel) a zvony odlité zvonařem Votrubou v roce 2012. Zejména jde o zvon [Petr Vok](/zvony/zvon-petr-vok). Po válečném rekvírování ze tří zvonů zbyla jen ještě jedna zavěšená hlava zvonu. Ve věži uvidíte dále zbytky různého kování, zvonových ložisek, zařízení umožňující otáčení zvonů nalezených v soběslavské věži. [![Expozice zvonařstvi](/img/vez/expozice/kozipatro.jpg)](/img/vez/expozice/kozipatro.jpg)
+K prostorám věže a ke géniu locci místa patří ještě více zvony. Budovaná zvonařská expozice se zaměřovala jednak na předměty nalezené ve věži, které dokumentují trochu zašlou slávu zvonů soběslavské věže, tak na ukázky zvonařské technologie a další získané exponáty. V současné době je ve věži zavěšen jeden starý věžní zvon [Petr Pavel](/zvony/zvon-petr-pavel) a zvony odlité zvonařem Votrubou v roce 2012. Zejména jde o zvon [Petr Vok](/zvony/zvon-petr-vok). Po válečném rekvírování ze tří zvonů zbyla jen ještě jedna zavěšená hlava zvonu. Ve věži uvidíte dále zbytky různého kování, zvonových ložisek, zařízení umožňujícího otáčení zvonů nalezených v soběslavské věži. [![Expozice zvonařstvi](/img/vez/expozice/kozipatro.jpg)](/img/vez/expozice/kozipatro.jpg)
 
-[**Zvonařem Votrubou**](http://www.zvonarstvi-votruba.cz/) z nedalekých Myslkovic bala postupně vytvářena i expozice zvonařské technologie. Jsou zde vystaveny formy a polotovary potřebné pro výrobu zvonu či cimbálu.
+[**Zvonařem Votrubou**](http://www.zvonarstvi-votruba.cz/) z nedalekých Myslkovic byla postupně vytvářena i expozice zvonařské technologie. Jsou zde vystaveny formy a polotovary potřebné pro výrobu zvonu či cimbálu.
 
 Ve věži najdeme ozubená kola i u rumpálu, který usnadňoval život hlásnému, jehož byt je na úrovni ochozu věže. V roce 2012 posloužil stařičký rumpál k vytažení zvonu Petr Vok. Prostor bytu hlásného zatím čeká na další využití.
 
 Ke klenotnici patří i pancéřové dveře a staré zámky. Bohužel se zámky na původních gotických dveřích pobitých ručně kovaným plechem nedochovaly.
 
-Virtuální audio procházku se Světlanou Lavičkovou v pořadu Odysea si můžete poslechnout na stránkách **archivu ČRo2 - Praha - iRadio**, kde si můžete pořad vyhledat nebo použít **přímý odkaz na mp3 pořadu**.
+Virtuální audio procházku se Světlanou Lavičkovou v pořadu Odysea si můžete poslechnout na stránkách **archivu ČRo2 - Praha - iRadio**, kde si můžete pořad vyhledat.
 
 ## Odkazy
 
 *(Odkazy rychle zastarávají, zkuste případně dohledat.)*
 
-- Muzeum věžních hodin Mindelheim. (Brožura)
-- Městská věž Waldmünchen. Velmi zajímavé muzeum věžních hodin blízko našich hranic přímo v městské ve věži. Historie věže.
+- Muzeum věžních hodin [Mindelheim](/muzea/mindelheim).
+- Městská věž Waldmünchen. Velmi zajímavé muzeum věžních hodin blízko našich hranic přímo v městské věži.
 - Gdaňsk - Muzeum Zegarów Wieżowych. Muzeum je po požáru znovu otevřeno.
 - [Turmuhrenmuseum Bockenem](http://www.bockenem.de/tourismus/museum-der-zeit.html) — bockenem.de. [cit. 2026-04-28]
 - [Museo dell'orologio da torre | Uscio, Genova](http://www.trebino.it/Objects/Pagina.asp?ID=5&T=Museo%20orologi) — Trebino | Orologi da torre e campane. [cit. 2026-04-28]

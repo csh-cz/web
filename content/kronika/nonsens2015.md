@@ -21,7 +21,7 @@ Vystavujeme raději funkční hodinové stroje neobvykle instalované ve stylu s
 
 ![ilustrační obrázek](/img/nonsens2015/f/foto_0001.jpg)
 
-Zajímavé spínací hodiny pro spínání 1 x za 24 hodin. Zde instalované se steampunkové schránce. Rychlost chodu kyvadla se řídí vkládáním závažíček do misky naběračky. Školní poučka, že na hmotě kyvadla nezáleží, platí pouze pro [kyvadlo](/slovnik/kyvadlo) matematické. U naběračky na hmotě záleží.
+Zajímavé spínací hodiny pro spínání 1 x za 24 hodin. Zde instalované ve steampunkové schránce. Rychlost chodu kyvadla se řídí vkládáním závažíček do misky naběračky. Školní poučka, že na hmotě kyvadla nezáleží, platí pouze pro [kyvadlo](/slovnik/kyvadlo) matematické. U naběračky na hmotě záleží.
 
 ![ilustrační obrázek](/img/nonsens2015/f/foto_0003.jpg)
 
@@ -49,7 +49,7 @@ Velmi hlučný budík z období druhé světové války.
 
 ![ilustrační obrázek](/img/nonsens2015/f/foto_0009.jpg)
 
-Sovětské hodiny Slava upravené pro provoz v Karlových Varech. Jedna hodinová ručička ukazuje SEČ, druhá Moskevský čas.
+Sovětské hodiny Slava upravené pro provoz v Karlových Varech. Jedna hodinová ručička ukazuje SEČ, druhá moskevský čas.
 
 ![ilustrační obrázek](/img/nonsens2015/f/foto_0010.jpg)
 
@@ -61,11 +61,11 @@ Nárameníkové hodinky pro nadporučíky z období, kdy běžný pozdrav byl: "
 
 ![ilustrační obrázek](/img/nonsens2015/f/foto_0012.jpg)
 
-Steapunkový nulový orloj. Slunce je ve znamení Raka v 5 hodin. Dolní hrana skla představuje obratník Raka, střední drátěná čára odpovídá rovníku. Nejmenší část kružnice je v místě obratníku Kozoroha. Horní hrana skla představuje obzor. Na nulovém orloji sluníčko oběhne základovou desku astrolábu jednou za 24 hodin. Roční posun po ramenu musí občas udělat orlojník ručně.
+Steampunkový nulový orloj. Slunce je ve znamení Raka v 5 hodin. Dolní hrana skla představuje obratník Raka, střední drátěná čára odpovídá rovníku. Nejmenší část kružnice je v místě obratníku Kozoroha. Horní hrana skla představuje obzor. Na nulovém orloji sluníčko oběhne základovou desku astrolábu jednou za 24 hodin. Roční posun po ramenu musí občas udělat orlojník ručně.
 
 ![ilustrační obrázek](/img/nonsens2015/f/foto_0014.jpg)
 
-Oblíbení hodinářské bonbóny ŤIC ŤAC - objev Járy da Cimrmana.
+Oblíbené hodinářské bonbóny ŤIC ŤAC - objev Járy da Cimrmana.
 
 ![ilustrační obrázek](/img/nonsens2015/f/foto_0013.jpg)
 

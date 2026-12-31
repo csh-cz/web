@@ -17,11 +17,11 @@ S potěšením mohu konstatovat, že **9.7.2009** proběhla "inventura" zachovan
 
 **Rozebraný hodinový stroj**
 
-Hodiny byly v chodu do roku 1959. Pak byly s úctou demontovány a uloženy včetně drobných součástek jako jsou klínky, matice a pod. Smekáme před pečlivostí tehdejších pracovníků. Při cvičném sestavení strojů jsme postrádali pouze jeden příčný nosník rámu, který se za několik dní ve věži také našel.
+Hodiny byly v chodu do roku 1959. Pak byly s úctou demontovány a uloženy včetně drobných součástek jako jsou klínky, matice apod. Smekáme před pečlivostí tehdejších pracovníků. Při cvičném sestavení strojů jsme postrádali pouze jeden příčný nosník rámu, který se za několik dní ve věži také našel.
 
 Nalezené součásti byly nejprve rozneseny po místnosti. Vybrány byly části rámu a kola jicího a [bicího stroje](/slovnik/bici-stroj). Po nalezení klínků mohlo již začít sestavení rámu a navěšení jednotlivých kol. Za necelé 2 hodiny byl stroj připraven na první prohlídku představitelů města.
 
-Prohlídka dopadla příznivě a tak do Rady města schválila návrh na **restaurování strojů pro účely vystavení**.
+Prohlídka dopadla příznivě a tak Rada města schválila návrh na **restaurování strojů pro účely vystavení**.
 
 Návrh byl schválen a díky restaurátorskému ateliéru manželů Skálových můžete i vy vidět sestavený stroj ve Věžním muzejíčku.
 
@@ -44,12 +44,6 @@ začíná skládačka
 ![fenix 10](/img/vezni/sobeslav/fenix/fenix_010.jpg)![fenix 11](/img/vezni/sobeslav/fenix/fenix_011.jpg)
 
 ![fenix 12](/img/vezni/sobeslav/fenix/fenix_012.jpg)
-
-prach jsi a v prach se obrátíš?
-
-tohle už vypadá jako jicí stroj
-
-začíná skládačka
 
 a mohlo by to tikat
 
@@ -76,10 +70,8 @@ Tak a teď to zase pěkně rozebrat a může se začít s restaurováním. Vlast
 
 a poslední foto
 
-Hlavní stoj má základnu přibližně: 90 x 75 cm, výšku 142 cm
+Hlavní stroj má základnu přibližně: 90 x 75 cm, výšku 142 cm
 Čtvrťový bicí: 70 x 37 cm, výška 90 cm
 Kyvadlo: vidlice 112 cm, tyč včetně válcové "čočky" 390 cm
-Velké ručička: s protizávažím 208 cm, vlastní ručička 110 cm.
-
-tak se ukaž
+Velká ručička: s protizávažím 208 cm, vlastní ručička 110 cm.
 

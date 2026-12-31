@@ -19,7 +19,7 @@ scrapedAt: "2026-04-27T17:36:37.648Z"
 
 - **1675 - 1677 Předělávány hodiny z českého na německý čas a značně přestavěny nejprve hodinářem Václavem Partlem a později Němcem Janem Möltzerem, hodinářem z Jindřichova Hradce.** Stroj čtvrťového bití možná doplněn v tomto roce nebo až v roce 1707 (?).
 
-- **1707 - Další zásadní přestavba. Hodiny již měly [kyvadlo](/slovnik/kyvadlo) místo [lihýře](/slovnik/lihyr).** Není známo jaký byl použit krok. Není nalezen záznam o práci hodináře Johana Hönerem z Kraslic. **Hřídel krokového kola je však tímto hodinářem signována v roce 1743.** Je tedy pravděpodobné, že k přestavbě na kotvový krok došlo až v tomto roce.
+- **1707 - Další zásadní přestavba. Hodiny již měly [kyvadlo](/slovnik/kyvadlo) místo [lihýře](/slovnik/lihyr).** Není známo jaký byl použit krok. Není nalezen záznam o práci hodináře Johana Hönera z Kraslic. **Hřídel krokového kola je však tímto hodinářem signována v roce 1743.** Je tedy pravděpodobné, že k přestavbě na kotvový krok došlo až v tomto roce.
 
 - Během své existence byly hodiny mnohokrát opravovány. Naposled roku 1957.
 
@@ -37,7 +37,7 @@ Rám byl několikrát přestavován, takže záseky, které měly usnadňovat je
 
 Ze zachovaných 4 ručkových převodů je jeden výrazně starší. Je kován z ručně vyrobené pásnice. Na ostatní je již použito železo kované hamrem. To potvrzuje domněnku, že hodiny měly původně jen jeden číselník a byly patrně v jiném místě než nyní. Kdy byly hodiny rozšířeny o rozvodovku a další číselníky nevíme. Žádný ze zápisů neuvádí 4 číselníky. Vždy se píše jen o jednom číselníku (sféře). Z vyobrazení věže je zřejmé, že nejpozději na přelomu 19. a 20. století bylo na věži číselníků více.
 
-Další nejasnosti v datování, existenci a umístění se týkají cimbálů. První zmínka o cimbálech je již z roku 1490. Neuvádí, kde se cimbály nalézali. Barokní střecha věže, kde jsou nyní pod druhou bání umístěné, je až z roku 1750. Lze se domnívat, že dříve se cimbály nacházely ve zvonici s ostatními zvony.
+Další nejasnosti v datování, existenci a umístění se týkají cimbálů. První zmínka o cimbálech je již z roku 1490. Neuvádí, kde se cimbály nalézaly. Barokní střecha věže, kde jsou nyní pod druhou bání umístěné, je až z roku 1750. Lze se domnívat, že dříve se cimbály nacházely ve zvonici s ostatními zvony.
 
 Všechny tyto skutečnosti svědčí o tom, že hodiny byly několikrát přestavovány. Nejstarší částí je patrně jejich rám. Rám, který vypadá na přelom 15. a 16. století. Podobného mínění byl pan David v roce 1939. Po obhlídce stroje vyslovil názor, že podle stavby a předělávek byly hodiny prvně sestavené ještě před vynalezením [kyvadla](/slovnik/kyvadlo) a že jsou starší než z roku 1676. Rám by mohl pocházet z nejstarších soběslavských hodin, z hodin z roku 1484.
 

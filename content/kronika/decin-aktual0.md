@@ -12,7 +12,7 @@ scrapedAt: "2026-04-27T17:36:09.529Z"
 ---
 **Hodinárium** vzniklo začátkem roku 2015 přesunem části hodinářské expozice Českého spolku horologického z [Věžního muzejíčka Soběslav](/kronika/vezni-muzejicko) na Zámek Děčín a postupným doplňováním dalších zapůjčených exponátů. Přesun byl vyvolán postojem současné soběslavské radnice. Expozice tak sice přišla o [nejstarší exponát,](/kronika/vez1) získala však mnohem větší prostory a podporu vedení zámku. Doufáme, že se celý záměr v nových prostorech rychle rozšíří.
 
-Při přesunu bylo dost práce, takže nikdo nestačil častěji fotografovat. Drobná série fotografií začíná odjezdem hlavních organizátorů ze Soběslavi. Pomocí několika skupin sympatizantů byly exponáty a materiál postupně sneseny do meziskladu. Podle účastníků lze srovnat snášením rámů strojů po točitém schodišti s vyndaváním ježka z klece. Málokdo věřil tomu, že se vše podaří převézt bez větších ztrát. V Děčíně na zámku za ukázalo, že se to celkem podařilo. Opět zapracovali nadšenci všech věkových kategorií a náklad vynosili až na půdu zámku. Jak vidíte, montáž probíhala i za pomoci zámeckých duchů. Když nám svitlo, byla první část expozice rychle smontována. Přibylo i několik nových exponátů. Do otevření začátkem září 2015 však ještě dost práce zůstává.
+Při přesunu bylo dost práce, takže nikdo nestačil častěji fotografovat. Drobná série fotografií začíná odjezdem hlavních organizátorů ze Soběslavi. Pomocí několika skupin sympatizantů byly exponáty a materiál postupně sneseny do meziskladu. Podle účastníků lze srovnat snášením rámů strojů po točitém schodišti s vyndaváním ježka z klece. Málokdo věřil tomu, že se vše podaří převézt bez větších ztrát. V Děčíně na zámku se ukázalo, že se to celkem podařilo. Opět zapracovali nadšenci všech věkových kategorií a náklad vynosili až na půdu zámku. Jak vidíte, montáž probíhala i za pomoci zámeckých duchů. Když nám svitlo, byla první část expozice rychle smontována. Přibylo i několik nových exponátů. Do otevření začátkem září 2015 však ještě dost práce zůstává.
 
 Po kliknutí na náhled fotografie se fotografie zvětší a objeví se někdy trochu jízlivý komentář. Kliknutím na zvětšenou fotografii se okno zavře.
 
@@ -70,7 +70,7 @@ Fotografické výstavě 600 let Pražského orloje pana Marušáka se v prostře
 
 ![ilustrační obrázek](/img/decin0/18_8_2015/f/foto_0002.jpg)
 
-Novodobý orloj pánů Skály a Kotrby se dívá na nejstarší zobrazení Pražského orloja. V popředí stroj z Horního Prysku.
+Novodobý orloj pánů Skály a Kotrby se dívá na nejstarší zobrazení Pražského orloje. V popředí stroj z Horního Prysku.
 
 ![ilustrační obrázek](/img/decin0/18_8_2015/f/foto_0003.jpg)
 
