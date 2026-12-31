@@ -31,7 +31,6 @@ export const kategorie: Record<string, KategorieMeta> = {
     intro:
       'Konkrétní hodiny ve sbírce spolku — vystavené v Hodináriu na zámku Děčín nebo v depozitáři. ' +
       'Věžní stroje, matiční hodiny, restaurované, švarcvaldky, sběratelské kuriozity. Každý článek = jeden exponát.',
-    featuredSlugs: ['bychory_prokes1', 'brillie', 'svarcvaldky'],
     doplnky: [
       { jmeno: 'Mapa expozice', href: '/mapa', ikona: 'mapa' },
       { jmeno: 'Zámek Děčín', href: 'https://www.zamekdecin.cz/vystavy/vystava-decinske-hodinarium', ikona: 'sluzba' },
@@ -44,7 +43,7 @@ export const kategorie: Record<string, KategorieMeta> = {
     intro:
       'Jak hodiny fungují. Kroky, kyvadla, soukolí, pohony (závaží, péro, elektřina, pneumatika), regulátory, ' +
       'synchronizace, časoměrné systémy. Obecná pojednání napříč více hodinami, ne o konkrétním exempláři.',
-    featuredSlugs: ['synchronizace_hodin', 'pulsynetic', 'flying_pendulum', 'svarcvaldky_stroje'],
+    featuredSlugs: ['synchronizace-hodin', 'pulsynetic', 'flying-pendulum', 'svarcvaldky-stroje'],
   },
   projekty: {
     slug: 'projekty',
@@ -53,7 +52,7 @@ export const kategorie: Record<string, KategorieMeta> = {
     intro:
       'Vlastní konstrukce — NTP servery na ESP8266, atomovky pro Hodinárium, GPS synchronizace, ' +
       'JS simulátory historických hodin. Pro maker komunitu i pro výklad expozice.',
-    featuredSlugs: ['astro2_NTP', 'Arduino', 'GPS_Sakul', 'PRS10'],
+    featuredSlugs: ['astro2-ntp', 'arduino', 'gps-sakul', 'prs10'],
   },
   'virtualni-muzeum': {
     slug: 'virtualni-muzeum',
@@ -62,7 +61,7 @@ export const kategorie: Record<string, KategorieMeta> = {
     intro:
       'Hodiny, které nemáme ve sbírce, ale stojí za ukázku — světově významné, kuriózní, historicky důležité. ' +
       'Janovický kostel, květinové hodiny ve Světě, Tim Hunkin, Marc Betrisey, hodiny zmizelé.',
-    featuredSlugs: ['janovice', 'kvetinove', 'tabor', 'TimHunkin'],
+    featuredSlugs: ['janovice', 'kvetinove', 'tabor', 'tim-hunkin'],
   },
   muzea: {
     slug: 'muzea',
@@ -71,7 +70,7 @@ export const kategorie: Record<string, KategorieMeta> = {
     intro:
       'Hodinářská muzea v Česku i ve světě. Mindelheim, Greenwich Maritime, Království času Protivín, ' +
       'a přehled českých sbírek a webů.',
-    featuredSlugs: ['mindelheim', 'kralovstvi-casu', 'muzea_cr', 'vezni_muzejicko_evropa'],
+    featuredSlugs: ['mindelheim', 'kralovstvi-casu', 'muzea-cr', 'vezni-muzejicko-evropa'],
     doplnky: [
       { jmeno: 'Mapa míst', href: '/mapa', ikona: 'mapa' },
     ],
@@ -83,7 +82,7 @@ export const kategorie: Record<string, KategorieMeta> = {
     intro:
       'Téma času. Římský kalendář, časová pásma, 12 vs 24 hodinové dělení dne, kvalifikované časové razítko, ' +
       'literatura. Co je čas a jak ho měříme.',
-    featuredSlugs: ['mereni_casu', 'kalendar_rimsky', 'casova_pasma', '12_24'],
+    featuredSlugs: ['mereni-casu', 'kalendar-rimsky', 'casova-pasma', 'hodinky-12-24-ciferniku'],
   },
   zvony: {
     slug: 'zvony',

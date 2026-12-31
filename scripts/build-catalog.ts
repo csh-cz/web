@@ -113,6 +113,16 @@ function countImages(body: string): number {
   return md + photoDir;
 }
 
+/** Jednoduchý vzorec (KaTeX) převede na čitelný text: `T = \pi\sqrt{l/g}` → „T = π√(l/g)“. */
+function texNaText(tex: string): string {
+  return tex
+    .replace(/\\sqrt\{([^{}]*)\}/g, '√($1)')
+    .replace(/\\pi\b/g, 'π')
+    .replace(/\\(?:cdot|times)\b/g, '·')
+    .replace(/\\[a-zA-Z]+\s*/g, '')
+    .replace(/[{}]/g, '');
+}
+
 function extractExcerpt(body: string): string {
   // Strip multi-line JSX/component bloky <Photo … />, <ZidovskeHodiny />, …
   // (uppercase první písmeno = MDX component, ne HTML tag).
@@ -151,6 +161,8 @@ function extractExcerpt(body: string): string {
   const stripped = first
     .replace(/!\[[^\]]*\]\([^)]*\)/g, '')   // inline obrázky
     .replace(/\[([^\]]*)\]\([^)]+\)/g, '$1')
+    .replace(/\$([^$\n]+)\$/g, (_, tex: string) => texNaText(tex))
+    .replace(/\\_/g, ' ')                    // escapované podtržítko = mezera v názvu
     .replace(/[*_`]/g, '')
     .replace(/\\([-.!#()[\]+>~])/g, '$1')   // escapované znaky Markdownu („\-" → „-")
     .replace(/\s{2,}/g, ' ')

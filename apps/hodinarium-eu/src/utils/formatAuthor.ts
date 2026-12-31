@@ -18,6 +18,10 @@
 const TITLE_RE =
   /^(Ing\.|Dr\.|Mgr\.|MUDr\.|RNDr\.|JUDr\.|PaedDr\.|MgA\.|prof\.|doc\.|Prof\.|Doc\.)\s+/g;
 
+/** Názvy organizací se nezkracují („Český spolek horologický“ není osoba). */
+const ORGANIZACE_RE =
+  /(^|\s)(spolek|spolku|muzeum|archiv|společnost|firma|atelier|ateliér|ústav|redakce|hodinárium|hodinária)(?=\s|$)/i;
+
 export function formatSingleAuthor(name: string): string {
   const stripped = name.replace(TITLE_RE, '').trim();
   // Markdown link `[Jméno](url)` — formátuj text uvnitř, zachovej link.
@@ -25,6 +29,7 @@ export function formatSingleAuthor(name: string): string {
   if (linkM) {
     return `[${formatSingleAuthor(linkM[1])}](${linkM[2]})`;
   }
+  if (ORGANIZACE_RE.test(stripped)) return stripped;
   const parts = stripped.split(/\s+/);
   if (parts.length < 2) return stripped;
   const first = parts[0];

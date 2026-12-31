@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { hodinari, eraLabel, hasType, type Hodinar } from '../../data/hodinariWeb';
+import { pocetClanku } from '../../data/souvisejici';
 import Breadcrumbs from '@csh/ui/components/Breadcrumbs.astro';
 import { tinyMarkdown } from '../../utils/tinyMarkdown';
 
@@ -108,9 +109,7 @@ const firmyByEra = groupByEra(firmy, true);   // sort podle celého názvu firmy
               </p>
               <p class="hodinar-summary" set:html={tinyMarkdown(h.shrnuti, { stripLinks: true }).replace(/^<p>|<\/p>$/g, '')}></p>
               <p class="hodinar-count">
-                {h.relatedSlugs.length > 0
-                  ? `${h.relatedSlugs.length} ${h.relatedSlugs.length === 1 ? 'článek' : h.relatedSlugs.length < 5 ? 'články' : 'článků'}`
-                  : 'samostatný profil'}
+                {pocetClanku(h.relatedSlugs)}
               </p>
             </a>
           ))}
@@ -138,9 +137,7 @@ const firmyByEra = groupByEra(firmy, true);   // sort podle celého názvu firmy
               </p>
               <p class="hodinar-summary" set:html={tinyMarkdown(h.shrnuti, { stripLinks: true }).replace(/^<p>|<\/p>$/g, '')}></p>
               <p class="hodinar-count">
-                {h.relatedSlugs.length > 0
-                  ? `${h.relatedSlugs.length} ${h.relatedSlugs.length === 1 ? 'článek' : h.relatedSlugs.length < 5 ? 'články' : 'článků'}`
-                  : 'samostatný profil'}
+                {pocetClanku(h.relatedSlugs)}
               </p>
             </a>
           ))}

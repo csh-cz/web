@@ -51,6 +51,8 @@ const PDFJS_VERSION = '4.0.379';
 
 <script type="module" is:inline define:vars={{ PDFJS_VERSION }}>
   // Raw browser ES module — žádné Astro/Vite processing.
+  // Pozor: přebalený modul „/+esm“ z jsDelivr nefunguje (chybí mu Node API),
+  // proto oficiální sestavení build/pdf.min.mjs.
   // Dynamic import z CDN funguje přímo, worker se nastaví přes
   // GlobalWorkerOptions.workerSrc na minified ESM worker buildu.
   (async () => {
@@ -59,7 +61,7 @@ const PDFJS_VERSION = '4.0.379';
 
     let pdfjs;
     try {
-      pdfjs = await import(`https://cdn.jsdelivr.net/npm/pdfjs-dist@${PDFJS_VERSION}/+esm`);
+      pdfjs = await import(`https://cdn.jsdelivr.net/npm/pdfjs-dist@${PDFJS_VERSION}/build/pdf.min.mjs`);
       pdfjs.GlobalWorkerOptions.workerSrc =
         `https://cdn.jsdelivr.net/npm/pdfjs-dist@${PDFJS_VERSION}/build/pdf.worker.min.mjs`;
     } catch (err) {

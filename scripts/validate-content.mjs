@@ -195,13 +195,26 @@ if (fs.existsSync(tsFile)) {
   }
 }
 
+// ── 6) Doporučené a související články v kategorie.ts a kroky.ts ──
+{
+  const valid = new Set([...slugs.articles, ...slugs.kronika]);
+  for (const name of ['kategorie.ts', 'kroky.ts']) {
+    const ts = fs.readFileSync(path.join(ROOT, 'apps/hodinarium-eu/src/data', name), 'utf8');
+    for (const [, body] of ts.matchAll(/(?:featured|related)Slugs:\s*\[(.*?)\]/gs)) {
+      for (const [, ref] of body.matchAll(/'([^']+)'/g)) {
+        if (!valid.has(ref)) issues.orphanRelated.push(`${name}: '${ref}'`);
+      }
+    }
+  }
+}
+
 // ── Report ──
 const sections = [
   ['Duplicate frontmatter keys', issues.duplicateKeys],
   ['Broken hodinar slugs (hodinar: "X" → /hodinari/X.mdx chybí)', issues.brokenHodinari],
   ['Broken markdown links', issues.brokenLinks],
   ['Slug mismatch (frontmatter vs filename)', issues.slugMismatch],
-  ['Orphan relatedSlugs v hodinari.ts', issues.orphanRelated],
+  ['Neplatné slugy v relatedSlugs / featuredSlugs', issues.orphanRelated],
 ];
 
 const allBrokenLinksLegacy = issues.brokenLinks.filter(l => l.includes('/clanky/'));

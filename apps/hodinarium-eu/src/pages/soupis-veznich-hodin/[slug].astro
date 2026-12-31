@@ -172,7 +172,7 @@ const pageTitle = soupisTitles((await getCollection('soupis-veznich-hodin')).map
       {d.signatura && (<><dt>Signatura</dt><dd><code>{d.signatura}</code></dd></>)}
       {d.krok && (<><dt>Krok</dt><dd set:html={inlineMarkdown(d.krok)} /></>)}
       {d.pohon && (<><dt>Pohon</dt><dd>{d.pohon}</dd></>)}
-      {d.pocetCifernik && (<><dt>Počet ciferníků</dt><dd>{d.pocetCifernik}</dd></>)}
+      {d.pocetCifernik && (<><dt>Počet číselníků</dt><dd>{d.pocetCifernik}</dd></>)}
       {d.rozmery && (<><dt>Rozměry</dt><dd>{d.rozmery}</dd></>)}
       {d.cenaDobova && (<><dt>Dobová cena</dt><dd>{d.cenaDobova}</dd></>)}
       <dt>Stav</dt>

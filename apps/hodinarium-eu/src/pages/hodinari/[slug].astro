@@ -5,8 +5,7 @@ import Breadcrumbs from '@csh/ui/components/Breadcrumbs.astro';
 import EditorNotesBlock from '../../components/EditorNotesBlock.astro';
 import JsonLd from '@csh/ui/components/JsonLd.astro';
 import { hodinari, hasType } from '../../data/hodinariWeb';
-import catalog from '../../data/catalog.json';
-import { clanekHref } from '../../data/url-helpers';
+import { souvisejici } from '../../data/souvisejici';
 import { tinyMarkdown, inlineMarkdown, stripMarkdown } from '../../utils/tinyMarkdown';
 import { zivotniRoky } from '../../utils/hodinarUdaje';
 import { cdnUrl, cdnSrcset, cdnThumb } from '../../utils/cdnImage';
@@ -22,7 +21,6 @@ import { isPubliclyBuildable, showsWipBanner } from '../../utils/workflow-visibi
 import CrossRefs from '../../components/CrossRefs.astro';
 import { CSH_CONTENT_COMPONENTS } from '../../utils/content-components';
 
-import type { CatalogEntry } from '../../data/catalog-types';
 
 /**
  * Stránka hodináře kombinuje:
@@ -122,10 +120,7 @@ export async function getStaticPaths() {
 const { hodinar, medailon, hasFull, kartySbirky, soupisRecords } = Astro.props;
 const medailonVisible = medailon && isPubliclyBuildable(medailon.data.workflow);
 const wipStatus = medailonVisible && showsWipBanner(medailon.data.workflow) ? medailon.data.workflow!.status : null;
-const all = catalog as CatalogEntry[];
-const related = hodinar.relatedSlugs
-  .map((s) => all.find((e) => e.slug === s))
-  .filter((e): e is CatalogEntry => Boolean(e));
+const related = souvisejici(hodinar.relatedSlugs);
 
 // Editorial workflow: pokud medailon je non-ready bez publicDuringEdit,
 // detail Content se nezobrazí (page sám zůstane — primární data
@@ -409,12 +404,12 @@ const personJsonLd = hasType(hodinar, 'osoba')
           <ul class="hodinar-related-list">
             {related.map((c) => (
               <li>
-                <a href={clanekHref(c)}>
+                <a href={c.href}>
                   {c.thumbnail && (
                     <img src={cdnThumb(c.thumbnail)} alt="" loading="lazy" decoding="async" />
                   )}
                   <span class="related-text">
-                    <strong>{c.title || c.slug}</strong>
+                    <strong>{c.title}</strong>
                     {c.excerpt && <span class="related-excerpt">{zkratText(c.excerpt, 140)}</span>}
                   </span>
                 </a>

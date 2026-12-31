@@ -6,8 +6,7 @@ import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '@csh/ui/components/Breadcrumbs.astro';
 import CrossRefs from '../../components/CrossRefs.astro';
 import { kroky } from '../../data/kroky';
-import catalog from '../../data/catalog.json';
-import { clanekHref } from '../../data/url-helpers';
+import { souvisejici } from '../../data/souvisejici';
 import { formatCite, getRef } from '../../utils/cite';
 import { extractWikiTitle } from '../../utils/referenceTypes';
 import WipBanner from '../../components/WipBanner.astro';
@@ -15,7 +14,6 @@ import { isPubliclyBuildable, showsWipBanner } from '../../utils/workflow-visibi
 import { cdnUrl, cdnSrcset, cdnThumb } from '../../utils/cdnImage';
 import { CSH_CONTENT_COMPONENTS } from '../../utils/content-components';
 
-import type { CatalogEntry } from '../../data/catalog-types';
 
 export async function getStaticPaths() {
   return kroky.map((k) => ({
@@ -25,10 +23,7 @@ export async function getStaticPaths() {
 }
 
 const { krok } = Astro.props;
-const all = catalog as CatalogEntry[];
-const related = krok.relatedSlugs
-  .map((s) => all.find((e) => e.slug === s))
-  .filter((e): e is CatalogEntry => Boolean(e));
+const related = souvisejici(krok.relatedSlugs);
 
 // Cross-link na slovník — pro každou krok detail stránku zobrazujeme
 // 4 obecná konstrukční hesla ze /slovnik/, která se týkají všech kroků
@@ -233,12 +228,12 @@ const wipStatus = detailVisible && showsWipBanner(detail.data.workflow) ? detail
           <ul class="krok-related-list">
             {related.map((c) => (
               <li>
-                <a href={clanekHref(c)}>
+                <a href={c.href}>
                   {c.thumbnail && (
                     <img src={cdnThumb(c.thumbnail)} alt="" loading="lazy" decoding="async" />
                   )}
                   <span class="related-text">
-                    <strong>{c.title || c.slug}</strong>
+                    <strong>{c.title}</strong>
                     {c.excerpt && <span class="related-excerpt">{zkratText(c.excerpt, 140)}</span>}
                   </span>
                 </a>
