@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T15:22:01.366Z",
+  "generatedAt": "2026-12-31T05:54:41.287Z",
   "description": "Custom slovník pro CSH spell-checker. Kanonické cs formy + jména hodinářů + aliasy (de/en variant). Mergne se s base cs_CZ Hunspell dict v browseru.",
   "sources": {
     "slovnik": 246,
@@ -1399,6 +1399,7 @@
     "rumunsky",
     "rykl",
     "rynk",
+    "Rynok",
     "rytíř",
     "řemeslo",
     "Říčany",
@@ -1915,7 +1916,6 @@
     "Žireč",
     "Žitovlice",
     "Žižkov",
-    "Львів",
-    "Ринок"
+    "Львів"
   ]
 }
