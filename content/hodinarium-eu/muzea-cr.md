@@ -13,7 +13,7 @@ tldr: 'Rozcestník institucionálních sbírek (NTM, UPM, TM Brno, Šternberk, P
 ---
 *Sbírky hodin vede mnoho subjektů. Některé podléhají evidenční povinnosti. Pro představu lze nahlédnout na stránky **centrální evidence sbírek muzejní povahy (CES) Ministerstva kultury České republiky**. **CES je veřejnosti přístupným informačním systémem** - seznamem sbírek, které jsou spravovány podle zákona č. 122/2000 Sb., o ochraně sbírek muzejní povahy a o změně některých dalších zákonů.*
 
-*Při vyhledání dne 12.6.2009 **v podsbírkách** se prohledávalo 2 435 záznamů. Hledaný výraz "**předměty=hodin**" byl obsažen v 101 záznamech. (Záměrně je volen tvar "hodin", který zahrnuje hodiny, hodinky, hodinářství a pod.) Někdy šlo o sbírky z jiného oblasti doplnění hodinkami historické osoby, někdy o tematické sbírky hodin jako například v [Chebu](http://www.muzeumcheb.cz/) nebo Chronometrie v Přerově. Zabádejte si. (Více o systému na [www.ikaros.cz/node/5382](http://www.ikaros.cz/node/5382)) Následující odkazy podléhají vlivu času. Přesvědčtě se, zda jsou stále platné, případně napište o nových aktivitách.*
+*Při vyhledání dne 12.6.2009 **v podsbírkách** se prohledávalo 2 435 záznamů. Hledaný výraz "**předměty=hodin**" byl obsažen v 101 záznamech. (Záměrně je volen tvar "hodin", který zahrnuje hodiny, hodinky, hodinářství apod.) Někdy šlo o sbírky z jiné oblasti doplnění hodinkami historické osoby, někdy o tematické sbírky hodin jako například v [Chebu](http://www.muzeumcheb.cz/) nebo Chronometrie v Přerově. Zabádejte si. (Více o systému na [www.ikaros.cz/node/5382](http://www.ikaros.cz/node/5382)) Následující odkazy podléhají vlivu času. Přesvědčte se, zda jsou stále platné, případně napište o nových aktivitách.*
 
 **Vybrané sbírky:**
 
@@ -35,7 +35,7 @@ tldr: 'Rozcestník institucionálních sbírek (NTM, UPM, TM Brno, Šternberk, P
 
 - tourism.olomouc.eu/tourism/information-centre/exhibitions-at-the-town-hall
     **Expozice Olomouckého orloje**
-- [www.muzeum-teplice.cz](https://web.archive.org/web/20250625041821/https://www.muzeum-teplice.cz/historicke-hodiny/) **Regionálního muzeum v Teplicích**
+- [www.muzeum-teplice.cz](https://web.archive.org/web/20250625041821/https://www.muzeum-teplice.cz/historicke-hodiny/) **Regionální muzeum v Teplicích**
     V předsálí rokokového sálu je umístěna expozice historických hodin ze sbírkového fondu Regionálního muzea v Teplicích. Vystavená kolekce obsahuje barokní skříňkové hodiny z 2. poloviny 18. století, pozdně klasicistní a empírové hodiny z přírodního mořeného nebo lakovaného dřeva se štíhlými alabastrovými sloupky, bohatě zlacené rámové hodiny, jež se objevují ve 40. letech 19. století. Velkou skupinu tvoří hodiny zhotovené ve 2. polovině 19. století, kdy nastupují styly napodobující renesanci, baroko, rokoko, gotiku a klasicismus. Závěr 19. století přinesl do hodinářství secesní prvky. Zvláštní skupinu tvoří lidové hodiny, vyráběné v dílnách venkovských hodinářů již od 80. let 19. stol. podle vzoru tradičních německých "Schwarzwaldek", svérázných celodřevěných hodin s [lihýřem](/slovnik/lihyr) a vřetenovým krokem, vyráběných již od konce 17. století.
 
 - www.muzeumct.cz
@@ -58,7 +58,7 @@ Musíme přiznat, že vedle našeho **[Hodinária Děčín](/kronika/decin-aktua
 
 - Muzeum sdělovací techniky Cheb [video1](https://www.youtube.com/watch?v=1PUnYD6lfUc)[video2](https://www.youtube.com/watch?v=6a5WC2qFFco)
 
-- [www.muzeum-kolovec.cz](http://www.muzeum-kolovec.cz/)**Muzeum techniky a řemesel Koloveč** má i expozici hodin převážně lidových, ale nechybí aní hodiny věžní.
+- [www.muzeum-kolovec.cz](http://www.muzeum-kolovec.cz/)**Muzeum techniky a řemesel Koloveč** má i expozici hodin převážně lidových, ale nechybí ani hodiny věžní.
 
 - Od 1.4.2008 je otevřena v Městském muzeu **Nové Město nad Metují** expozice mapující historii hodinářských závodů v Novém Městě nad Metují a Šternberku. Rovněž na webech **[toulavakamera.ct24.cz](https://web.archive.org/web/20080503224204/http://toulavakamera.ct24.cz/article.asp?article_id=700)** a na stránkách muzea [**www.muzeum-nmnm.cz**](http://www.muzeum-nmnm.cz/index.php/cz/expozice/hodinarska-expozice) se dovíte více.
 
@@ -67,7 +67,7 @@ Musíme přiznat, že vedle našeho **[Hodinária Děčín](/kronika/decin-aktua
 
 - Zajímavý web "**Staré texty o hodinách a hodinkách**" autor předznamenává tímto úvodem. Cituji "*Mým záměrem je zde postupně uveřejňovat staré až prastaré stati, týkající se hodinařiny malé i velké tak, jak to dovolí mé skrovné shromážděné zdroje a v neposlední řadě i čas, který tomuto mohu věnovat. Některé články z i více než sto let starých zdrojů se snad mohou z dnešního pohledu zdát kuriózními; berte je však jako svědectví časů dávno minulých, kdy v podmínkách mnohdy skromných a s jednoduchou technologií vznikala dílka vskutku obdivuhodná.*" Mimo jiné zde naleznete (odkaz datování) i autorem zpracovanou "nultou verzi **seznamu hodinářských značek**. Pokrývá Německo, částečně Švýcarsko a Francii.
 
-- Poměrně podrobný katalog též na německém vebu [www.mikrolisk.de](http://www.mikrolisk.de/show.php/280/letter_F)Ačkoliv nejde o český web, zařazuji ho na tuto stránku.
+- Poměrně podrobný katalog též na německém webu [www.mikrolisk.de](http://www.mikrolisk.de/show.php/280/letter_F). Ačkoliv nejde o český web, zařazuji ho na tuto stránku.
 
 - Osobní stránky městského hodináře... [www.hodinyjbc.eu](https://web.archive.org/web/20180330072229/http://hodinyjbc.eu/)
 

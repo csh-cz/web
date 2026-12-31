@@ -13,17 +13,17 @@ sourceCharset: windows-1250
 scrapedAt: 2026-04-27T17:36:38.565Z
 ---
 
-Zvonařská expozice Věžního muzejíčka je logickým důsledkem existence muzejíčka ve věži. Jednak proto, že [**zvony k naší věži patří**](/zvony/zvon-petr-pavel) **již** **nejméně 800 let** a jednak proto, že zvony zřetelně nesou stopy po minulém vývoji. Ve věži existuje zvonicí stolice pro nejméně 5 zvonů. Po rekvírování zvonů roku 1941 je zavěšen jen zvon jeden, zvon Petr Pavel. Prakticky se však na něj dnes stejně nezvoní. [Více o zvonech a cimbálech ve věži](/zvony/zvon-petr-pavel) v samostatné stránce.
+Zvonařská expozice Věžního muzejíčka je logickým důsledkem existence muzejíčka ve věži. Jednak proto, že [**zvony k naší věži patří**](/zvony/zvon-petr-pavel) **již** **nejméně 800 let** a jednak proto, že zvony zřetelně nesou stopy po minulém vývoji. Ve věži existuje zvonicí stolice pro nejméně 5 zvonů. Po rekvírování zvonů roku 1941 zůstal zavěšen jen zvon jeden, zvon Petr Pavel; v roce 2012 k němu přibyly dva nové. Prakticky se však na něj dnes stejně nezvoní. [Více o zvonech a cimbálech ve věži](/zvony/zvon-petr-pavel) v samostatné stránce.
 
-V[![cimbýly zdola](/img/vez/cimbaly/cimbaly_vez_zdola.jpg)](/img/vez/cimbaly/f/cimbaly_vez_zdola.jpg) činnosti jsou pouze cimbály věžních hodin v prostoru pod druhou bání. Tam však prohlídková trasa nevede a není mnoho lidí, kteří vůbec vědí, kde cimbály jsou. Při vhodném osvětlení nízkým Sluncem je můžeme v lucerně spatřit. Fotografie vlevo je pořízená již z prostoru báně.
+V[![cimbály zdola](/img/vez/cimbaly/cimbaly_vez_zdola.jpg)](/img/vez/cimbaly/f/cimbaly_vez_zdola.jpg) činnosti jsou pouze cimbály věžních hodin v prostoru pod druhou bání. Tam však prohlídková trasa nevede a není mnoho lidí, kteří vůbec vědí, kde cimbály jsou. Při vhodném osvětlení nízkým Sluncem je můžeme v lucerně spatřit. Fotografie vlevo je pořízená již z prostoru báně.
 
-Nalezli a vystavili jsme mnoho zbytků kování, závěsů a starých ložisek ze zvonů původně zavěšených ve zdejší věž. Některá kování jsem vystavili na maketu závěsu zvonů. Nalezli jsme i pozůstatky závěsu zvonu pořízeného pro sousední kostel sv. Víta. Na obrázku vpravo je deska s věnováním. Po kliknutí se zobrazí v restaurovaném stavu.![deska zvon 2](/img/vez/zvony/f/deska_zvon2.jpg)
+Nalezli a vystavili jsme mnoho zbytků kování, závěsů a starých ložisek ze zvonů původně zavěšených ve zdejší věži. Některá kování jsem vystavili na maketu závěsu zvonů. Nalezli jsme i pozůstatky závěsu zvonu pořízeného pro sousední kostel sv. Víta. Na obrázku vpravo je deska s věnováním. Po kliknutí se zobrazí v restaurovaném stavu.![deska zvon 2](/img/vez/zvony/f/deska_zvon2.jpg)
 
-\*(Nápis na závěsu hlásá:
+*(Nápis na závěsu hlásá:
 1650 - 1871 v kapli dvorce Reifsmanky u Prahy.
 1871 - 1912 uchován v dvorci Stanovském ve Slaném.
 1912 věnován kostelu sv. Víta v Soběslavi na paměť Karla a Marie
-svob. pánů Spens z Boodenů. + 1869 a + 1878.)\*
+svob. pánů Spens z Boodenů. + 1869 a + 1878.)*
 
 ![litinový závěs](/img/vez/zvony/f/litinovy_zaves.jpg)
 
@@ -33,8 +33,8 @@ Díky zapůjčování dalších exponátů zvonařské techniky se daří expozi
 
 V další části se představuje zvonařská technologie. Přesto, že v roce 2011 je část práce zvonařské dílny vystavena v Knihkupectví U sv. Víta v Soběslavi (Výstava "I zvony mají duši"), zůstává dost exponátů i ve věži a to i přesto, že Věžní muzejíčko bylo přestěhováno do Hodinária v Děčíně.  Jedná se zejména o licí formy v různém stádiu vzniku. Expozice je doplněna počítačovou prezentací fotografií z vlastního odlévání zvonů.
 
-Soubor fotografií zvonů od pana Stanislava Marušáka je nyní také vystaven v Hodináriu
+Soubor fotografií zvonů od pana Stanislava Marušáka je nyní také vystaven v Hodináriu.
 
 ## Nové zvony ve věži
 
-Unikátem našeho Věžního muzejíčka je, že kurátor zvonařské expozice je současně představitel [**zvonařství Votruba**](http://www.zvonarstvi-votruba.cz/). Můžeme se proto těšit na další nové zvony z jeho dílny. Rožmberský rok (400 let od smrti posledního Rožmberka Petr Voka) přinese nejen nový **zvon Petr Vok** (průměr 53 cm, hmotnost cca 100 kg). Viset bude na horním trámovém roštu v jihovýchodním rohu zvonice, kde původně visel zvon rekvírovaný. Jakmile se tak stane, jistě rozšíříme i tuto stránku.
+Unikátem našeho Věžního muzejíčka je, že kurátor zvonařské expozice je současně představitel [**zvonařství Votruba**](http://www.zvonarstvi-votruba.cz/). Rožmberský rok (400 let od smrti posledního Rožmberka Petra Voka) přinesl nový **[zvon Petr Vok](/zvony/zvon-petr-vok)** (průměr 53 cm, hmotnost cca 100 kg). Vysvěcen a vytažen na věž byl 22. 9. 2012 společně s dalším malým zvonem.

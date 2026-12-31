@@ -34,13 +34,13 @@ Na obrázku je nastavena situace v polovině září. Hodiny spínají přibliž
 
 ## Vačky a sezónní nastavení
 
-Pokusili jsme se zjistit, zda absence části mechanismu denního posunu nemá příčinu v tom, že u zkoumaného exempláře nejsou vačky správně nastaveny. Zvažovali jsme i polohu Basileje 45.6N a 7.6E. Výsledky se nepodařilo k nějaké poloze přiřadit. Předpokládal bych, že nastavení na střed tolerancí by mělo odpovídat SEČ, tedy poloze 15E.
+Pokusili jsme se zjistit, zda absence části mechanismu denního posunu nemá příčinu v tom, že u zkoumaného exempláře nejsou vačky správně nastaveny. Zvažovali jsme i polohu Basileje 47.6N a 7.6E. Výsledky se nepodařilo k nějaké poloze přiřadit. Předpokládal bych, že nastavení na střed tolerancí by mělo odpovídat SEČ, tedy poloze 15E.
 
-Při jarní rovnodennosti spínací hodiny reagují na časy přibližně 5:30 a 18:20. O letním slunovratu jsou spínací časy cca 3:15 a 21:40, o podzimní rovnodennosti cca 5:20 a 18:35. Jakési "rovnodenní spínání" 6:00 - 18:00 nastává při nastavení data 15.10. Na proti tomu 10. 3. je spínání 5:55 a 17:55. To příliš konzistentně nevypadá. Vačky jsou možná špatně nastaveny minimálně proti kalendáři. A to je možná i důvod, proč někdo odstranil denní posun kalendáře. Ano po částečném rozebrání se situaci nepodařilo napravit.
+Při jarní rovnodennosti spínací hodiny reagují na časy přibližně 5:30 a 18:20. O letním slunovratu jsou spínací časy cca 3:15 a 21:40, o podzimní rovnodennosti cca 5:20 a 18:35. Jakési "rovnodenní spínání" 6:00 - 18:00 nastává při nastavení data 15.10. Naproti tomu 10. 3. je spínání 5:55 a 17:55. To příliš konzistentně nevypadá. Vačky jsou možná špatně nastaveny minimálně proti kalendáři. A to je možná i důvod, proč někdo odstranil denní posun kalendáře. Ani po částečném rozebrání se situaci nepodařilo napravit.
 
 Na snímku zdola jsou zleva páky pro vypnutí po východu Slunce, pevně nastavené zapnutí po půlnoci, pevně nastavené večerní vypnutí a zapnutí po západu Slunce. Bohužel jsou vačky a snímací páky na snímku špatně rozeznatelné. Páky nesou zapínací kolík - dále od středu a vypínací kolík - blíže ke středu.
 
-Výklopná páčka na třetím rameni umožňuje vynechat noční vypnutí. V této poloze vypnutí způsobí kolíkem na vnitřní poloze. Pokud se vyklopí, Je vypínací kolík v poloze, kdy by měl způsobit zapnutí, ale k tomu nedojde, protože zapnuto je. Nedojde ani k vypnutí. Spínač vypne až další páka. Polohu páčky lze sledovat v čelním pohledu podle malé červené šipky na rameni se šroubem označeným číslicí 2.
+Výklopná páčka na třetím rameni umožňuje vynechat noční vypnutí. V této poloze vypnutí způsobí kolík na vnitřní poloze. Pokud se vyklopí, je vypínací kolík v poloze, kdy by měl způsobit zapnutí, ale k tomu nedojde, protože zapnuto je. Nedojde ani k vypnutí. Spínač vypne až další páka. Polohu páčky lze sledovat v čelním pohledu podle malé červené šipky na rameni se šroubem označeným číslicí 2.
 
 ## Příklad ve věžních hodinách
 

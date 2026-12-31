@@ -39,7 +39,7 @@ elektrickými pohony přímo u číselníků a řídící hodiny jsou čistě el
 
 Na první fotografii je přední strana stroje v klidu. V pravé horní části je
 vypouštěcí ústrojí, ve středu náhon na číselníky, vlevo dole motor elektrického
-[natahování](/slovnik/natah). Druhá fotografie ukazuje kontrolní číselník a brzdící [větrník](/slovnik/vetrnik).
+[natahování](/slovnik/natah). Třetí fotografie ukazuje kontrolní číselník a brzdící [větrník](/slovnik/vetrnik).
 
 ## Jak vypouštění funguje
 

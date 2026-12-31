@@ -29,7 +29,7 @@ Nejjednodušší elektrické hodiny vznikly doplněním elektrického natahován
 
 Skutečně elektrické hodiny používaly magnetický impulz dodávaný přímo do [kyvadla](/slovnik/kyvadlo), případně [setrvačky](/slovnik/setrvacka). Tady se mění význam převodového [soukolí](/slovnik/soukoli): slouží už jen k počítání kyvů, ne k vydávání elektrických [impulzů](/slovnik/impulsy). Prvním konstruktérem, který se pokusil postavit hodiny s aplikací elektřiny, byl skotský hodinář Alexander Bain. Jeho první konstrukce hodin v polovině 19. století udržovala pohyb kyvadla impulzy z elektromagnetu, spínaného mechanickým kontaktem. Ten byl nespolehlivý a nepříjemně se opaloval.
 
-Nespolehlivý kontakt vyřešil [Matthäus Hipp](/hodinari/matthaus-hipp), který zkonstruoval jednoduchý a spolehlivý spínač: [kyvadlo](/slovnik/kyvadlo) kývá volně; poklesne-li jeho amplituda pod určitou mez, jazýček se vzpříčí v zářezu a kontakt sepne — kyvadlo dostane impulz a kývá dál. Konstrukce z roku ~1850 fungovala v matičních hodinách, které rozváděly přesný čas do podružných hodin v rámci budovy.
+Nespolehlivý kontakt vyřešil [Matthäus Hipp](/hodinari/matthaus-hipp), který zkonstruoval jednoduchý a spolehlivý spínač: [kyvadlo](/slovnik/kyvadlo) kývá volně; poklesne-li jeho amplituda pod určitou mez, jazýček se vzpříčí v zářezu a kontakt sepne — kyvadlo dostane impulz a kývá dál. Konstrukce z doby kolem roku 1842 fungovala v matičních hodinách, které rozváděly přesný čas do podružných hodin v rámci budovy.
 
 [Matiční hodiny](/sbirka/karta/inv-P301-maticni-t-n/) jsou přesné hodiny opatřené kontaktním systémem, který v určitých intervalech vysílá časové impulzy do podružných hodin po elektrickém vedení. Tento koncept ovládl 19. a první polovinu 20. století — najdeme ho ve školách, na nádražích, v továrnách i v poštovních budovách.
 
@@ -41,7 +41,7 @@ Stejný princip jako ATO používají i hodiny **Bulle**, jen s prohozenou pozic
 
 ## Shorttovy hodiny — vrchol mechanické přesnosti
 
-Složitou kombinací elektroniky a jemné mechaniky, jíž bylo v dané době (kolem 1920) dosaženo nebývalé přesnosti, je Shorttova konstrukce s **volným [kyvadlem](/slovnik/kyvadlo) a pomocnými hodinami**. Pomocné hodiny regulují chod elektrického podpůrného systému, jehož kyvadlo se kvůli zachování správné funkce pohybuje pomaleji. Pomocné hodiny zase ve vhodný okamžik dají popud, nutný k zachování pohybu volného kyvadla. Denní variace této soustavy se pohybovala kolem 0,003 s.
+Složitou kombinací elektřiny a jemné mechaniky, jíž bylo v dané době (kolem 1920) dosaženo nebývalé přesnosti, je Shorttova konstrukce s **volným [kyvadlem](/slovnik/kyvadlo) a pomocnými hodinami**. Pomocné hodiny regulují chod elektrického podpůrného systému, jehož kyvadlo se kvůli zachování správné funkce pohybuje pomaleji. Pomocné hodiny zase ve vhodný okamžik dají popud, nutný k zachování pohybu volného kyvadla. Denní variace této soustavy se pohybovala kolem 0,003 s.
 
 ## Síťovky — frekvence elektrické sítě jako časový normál
 
@@ -57,7 +57,7 @@ Tím se dostáváme do oblasti elektroniky, jejíž značná změna ovlivnila ce
 
 ## Synchronizace na dálku
 
-Hodiny se podle autoritativního zdroje synchronizovaly už v dávné minulosti. Zvukem (výstřel z děla, mávání praporem), později vysíláním signálu v rádiu či televizi. Automatizovaně lze synchronizovat speciálními hodinovými signály (systém matičních a podružných hodin, přenos signálu po napájecí síti, samostatné rádiové vysílání).
+Hodiny se podle autoritativního zdroje synchronizovaly už v dávné minulosti. Zvukem (výstřel z děla), světlem (mávání praporem), později vysíláním signálu v rádiu či televizi. Automatizovaně lze synchronizovat speciálními hodinovými signály (systém matičních a podružných hodin, přenos signálu po napájecí síti, samostatné rádiové vysílání).
 
 Stále se hledaly cesty, jak synchronizovaný systém pokrýt co největší území. Jedním z nejlepších řešení je **rádiová synchronizace**. V USA byla zavedena už v roce 1905. V Evropě je nejznámějším vysílač **DCF77**, vysílající kódovaný časový signál z Mainflingenu u Frankfurtu. Pokrývá oblast střední Evropy.
 

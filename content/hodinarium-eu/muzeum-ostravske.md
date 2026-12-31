@@ -17,9 +17,7 @@ references:
   - title: Ostravské muzeum
     url: https://www.ostrmuz.cz/
     type: odkaz
-tldr: V historické radnici se nachází Maškův orloj — astronomický stroj severomoravského mistra Antonína Maška z počátku 20. století. Dokládá regionální tradici jemné mechaniky a věžního hodinářství.
+tldr: V historické radnici se nachází Maškův orloj — pokojové astronomické hodiny, které v letech 1924–1936 sestrojil Jan Mašek, technik z Vítkovic.
 ---
 
-Vlastivědné muzeum v centru Ostravy se sídlem v historické radnici. Pro horologa zajímavý hlavně **Maškův orloj** — astronomické hodiny vyrobené ostravským hodinářem **Antonínem Maškem** (počátek 20. století).
-
-Maškovy hodiny patří k regionálním mistrovským dílům severomoravské hodinářské tradice. V době Mašek působil v Moravské Ostravě jako mistr hodinář, jehož dílny dodávaly věžní i nástěnné hodiny do širokého okolí.
+Vlastivědné muzeum v centru Ostravy sídlí v historické radnici. Pro horologa je zajímavý hlavně **Maškův orloj** — pokojové astronomické hodiny, které v letech 1924–1936 sestrojil **Jan Mašek**, technik vítkovických železáren a amatérský astronom.

@@ -28,7 +28,7 @@ relatedKarty:
   - inv-P206-podruzne-hodiny-male-4x
   - inv-P207-strojek-hainz
   - inv-P208-jednotny-cas
-tldr: 'Soustava jednotného času se selenovým usměrňovačem Kj214, linkovými rozváděči RM7/RM24 a podružnými strojky Hainz, Pragotron a Jednotný čas zobrazujícími pět světových pásem se středovým SEČ.'
+tldr: 'Soustava jednotného času se selenovým usměrňovačem Kj214, linkovými rozváděči RM7/RM24 a podružnými hodinami zobrazujícími pět světových pásem se středovým SEČ, doplněná strojky Hainz a Jednotný čas.'
 ---
 
 ![Panel 2 v Sálu elektro — matiční hodiny Elektročas a okolí](/img/panely/panel-2.jpg)

@@ -47,7 +47,7 @@ Na kola v jícím stroji byl zvolen **modul 3 mm**, průměry kol jsou tedy do 2
 
 Rám jicího stroje má rozměry **50 × 50 × 60 cm** a je sešroubován z jäklových profilů. Všechny hřídele se otáčejí v **kuličkových ložiscích**.
 
-Na hodinovou hřídel vycházejí převody **10/15, 8/60, 8/64**. Střídné soukolí pro převod mezi ručkami je **10/40, 12/36**. Pro pohon orloje jsou přidána dvě soukolí **10/50 a 10/48**, která otáčí pomocnou hřídelí 1× za 24 hodin. Na této hřídeli je řetězové kolo, které otáčí slunečním kolem orloje o **365 zubech**.
+Na hodinovou hřídel vycházejí převody **10/15, 8/60, 8/64**. Střídné soukolí pro převod mezi ručkami je **10/40, 12/36**. Pro pohon orloje jsou přidána dvě soukolí **10/50 a 10/48**, která otáčí pomocnou hřídelí 1× za 24 hodin. Na této hřídeli je řetězové kolo, které otáčí slunečním kolem orloje o **366 zubech**.
 
 ::photo{src="/img/projekty/havlicek-tocna/jici-stroj-dilna.jpg" alt="Jicí stroj Havlíčkova orloje ve výrobní dílně — černý sešroubovaný jäklový rám asi 1,5 m vysoký se třemi etážemi: nahoře řetězové převody natahovacího ústrojí, uprostřed soustava ozubených kol modulu 3 mm vyřezaných vodním paprskem, dole velké kolo pro pohon astronomického číselníku s metrovým kyvadlem; v pozadí stěna dílny s plakátem starého automobilu" class="img-standalone" author="Jiří Havlíček"}
 

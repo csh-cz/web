@@ -14,12 +14,8 @@ tldr: 'Krátký rozcestník na externí webové galerie digitronových a oscilos
 **Reálné hodiny převážně elektronické**
 
 - [hodiny z osciloskopu](http://www.webx.dk/oz2cpu/clock-scope/scope.htm)
-- * * *
 
 - [digitronky](http://www.cathodecorner.com/)
 - [hezké galerie digitronek](https://web.archive.org/web/20231003224950/http://www.nixieclocks.de/english/gallery/index.php)
 - [české stránky o digitronkách](http://www.digitron.cz/)
-- [a ještě](http://www.electricstuff.co.uk/nixclock.html)
-- [Nixie Clock Galery](http://www.electricstuff.co.uk/nixclock.html) (i z telefonních krokových voličů lze udělat hodiny)
-- seznam dalších zde
-- * * *
+- [Nixie Clock Gallery](http://www.electricstuff.co.uk/nixclock.html) (i z telefonních krokových voličů lze udělat hodiny)

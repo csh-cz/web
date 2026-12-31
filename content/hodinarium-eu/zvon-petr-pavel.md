@@ -13,9 +13,9 @@ tags:
   - sobeslav
 tldr: 'Hlavní zvon soběslavské věže o průměru 144 cm a hmotnosti přibližně 1800 kg, přelitý roku 1663 mistry Štěpánem Pricqueyem a jeho bratrem Janem — bohatě zdobený reliéfy světců a latinskými nápisy.'
 ---
-![petrpavel 1](/img/vez/zvony/f/petrpavel1.jpg)
+![Zvon Petr Pavel](/img/vez/zvony/f/petrpavel1.jpg)
 
-![petrpavel 2](/img/vez/zvony/f/petrpavel2.jpg)
+![Zvon Petr Pavel – další pohled](/img/vez/zvony/f/petrpavel2.jpg)
 
 **Hlavní zvon soběslavské věže.
 Vysvěcený v roce 1492, přelit v roce 1663.**
@@ -23,7 +23,7 @@ Vysvěcený v roce 1492, přelit v roce 1663.**
 **HMOTNOST cca 1800 KG** (původní uváděná hmotnost 1440 kg)
 **HMOTNOST SRDCE** **cca 100 KG**
 
-Tento zvon byl znovu ulit na soběslavském hradě zvonařskými mistry Štěpánem Pricqueyem - klatovským občanem a jeho bratrem zvonařem Janem - občanem boleslavským s pomocí soběslavského kováře Jířího Křivana.
+Tento zvon byl znovu ulit na soběslavském hradě zvonařskými mistry Štěpánem Pricqueyem - klatovským občanem a jeho bratrem zvonařem Janem - občanem boleslavským s pomocí soběslavského kováře Jiřího Křivana.
 
 Zvon je velmi bohatě zdoben reliéfy světců, jako jsou apoštolové Petr a Pavel, sv. Bartoloměj a Panna Marie Nanebevzatá a čtyřmi hlavami andělů. Zvon je dělen čtyřmi reliéfními pásy s rostlinnou tematikou. Šestiramenná koruna je zdobena ženskými tvářemi.
 

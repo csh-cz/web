@@ -45,14 +45,14 @@ references:
 
 V první třetině 19. století vzniklo v českých zemích **něco mimořádného i z evropského pohledu** — sériová výroba **kompletně litinových věžních hodin**. Místo konvenční konstrukce z kovaného železa a bronzu se z litiny odlévalo **všechno**: rám, hřídele, ozubená kola, dokonce listové pastorky. Vznikla dvě nezávislá vývojová proudění:
 
-1. **Komárovské železárny** hraběte Rudolfa von Wrbny (od 1809), s konstrukcí návrhem **Františka Josefa Gerstnera** a [**Josefa Božka**](/hodinari/josef-bozek) na Pražské polytechnice. Sériová výroba pokračovala přes 20 let.
+1. **Komárovské železárny** hraběte Rudolfa von Wrbny (od 1809), s konstrukčním návrhem **Františka Josefa Gerstnera** a [**Josefa Božka**](/hodinari/josef-bozek) na Pražské polytechnice. Sériová výroba pokračovala přes 20 let.
 2. **[Heinrich Alexander Luz](/hodinari/heinrich-alexander-luz)** v Brně (od 1834), nezávisle, s vlastním konstrukčním řešením a jasně komerčním cílem — *„každá obec si bude moci takové hodiny brzy pořídit“*.
 
 Z obou linií se zachovaly **dochované exempláře**, které byly v posledních letech identifikovány a zrestaurovány: **Křivoklát 1817** (Komárov) a **Vanovice u Blanska** (Luz). Tento článek shrnuje výsledky výzkumu Davida Knespla publikovaného na konferenci POSTER 2024.
 
 ## Komárovské železárny + Pražská polytechnika (1809)
 
-V Berounsku, v oblasti tradičně spojené s těžbou železné rudy, vlastnila šlechtická rodina **Wrbnů** významné železárny v **Komárově u Hořovic**. Ze začátku 19. století je provoz vysoké pece doložen už v roce 1648, ale teprve za **hraběte Rudolfa von Wrbny (1761–1823)** a jeho syna Eugena (1786–1848) se Komárov stal proslulým svým uměleckým litím — kamna, ozdobné nádobí, sochy a dokonce drobné litinové šperky.
+V Berounsku, v oblasti tradičně spojené s těžbou železné rudy, vlastnila šlechtická rodina **Wrbnů** významné železárny v **Komárově u Hořovic**. Provoz vysoké pece je tu doložen už v roce 1648, ale teprve na začátku 19. století za **hraběte Rudolfa von Wrbny (1761–1823)** a jeho syna Eugena (1786–1848) se Komárov stal proslulým svým uměleckým litím — kamna, ozdobné nádobí, sochy a dokonce drobné litinové šperky.
 
 Wrbna měl smysl pro inovaci. Spolupracoval s **Františkem Josefem Gerstnerem (1756–1832)**, jedním ze zakladatelů a prvním ředitelem **Pražské polytechniky** (předchůdce dnešního ČVUT). Gerstner mu pomohl zavést moderní technologické postupy a sestrojit dmychadlo pro vysoké pece. Z jejich spolupráce vzešel mj. nápad — **vyrábět celolitinové věžní hodiny, sériově**.
 
@@ -71,15 +71,15 @@ Na rozdíl od menších „flatbed“ strojů, které se v té době ujímaly v 
 - Rám a hřídele: litina
 - Ozubená kola: litina, **bez dalšího mechanického opracování**
 - Krok: **[Grahamův](/kroky/grahamuv-krok)** s bronzovými paletkami pro snížení tření
-- Cena: **600 zlatých** (bez číselníku, ručiček a zvonů — ty si mohli zákazníci pořídit dle potřeby)
+- Cena: **600 zlatých** (včetně litinových zvonů, bez číselníku a ručiček — ty si mohli zákazníci pořídit dle potřeby)
 
 Jedny tyto hodiny byly umístěny **na půdě Pražské polytechniky**, ponechány vystaveny počasí, a po několik týdnů srovnávány s přesnými hodinami astronomické observatoře. **Maximální denní odchylka byla 30 sekund**.
 
-Další jeden exemplář byl darován **Imperial-Royal Collection of Artistic Products ve Vídni**, třetí instalován přímo v Komárovských železárnách.
+Další jeden exemplář byl darován **císařsko-královské sbírce uměleckých výrobků ve Vídni**, třetí instalován přímo v Komárovských železárnách.
 
 ### Výroba pokračovala přes 20 let
 
-V Schematismu z roku 1824 vydaným Královskou českou společností nauk jsou věžní hodiny mezi produkty vrbenských železáren spolu s kamny, hrnci a schody.
+V Schematismu z roku 1824 vydaným Královskou českou společností nauk jsou věžní hodiny mezi produkty železáren rodu Wrbnů spolu s kamny, hrnci a schody.
 
 Na **výstavě průmyslových výrobků Čech 1831** byl jeden komárovský litinový orloj vystaven. Z toho plyne, že **výroba běžela více než dvě desetiletí**. Kolik kusů se vyrobilo, není známo.
 
@@ -96,7 +96,7 @@ Z celé komárovské produkce se dochoval **jediný exemplář** — věžní st
 
 Stroj byl **restaurován v roce 2018 Janem Markem**. Bohužel **není v současnosti v provozu** a správa státního hradu Křivoklát si dosud význam tohoto technického dědictví neuvědomuje.
 
-## Luzův linotinový orloj (1834)
+## Luzův litinový orloj (1834)
 
 Druhým výrobcem celolitinových věžních hodin v českých zemích byl **německý podnikatel a mechanik Heinrich Alexander Luz (1787–1852)**. Pocházel z Württemberska a byl původem vyučený hodinář. V roce 1821 se stal ředitelem strojírny ve **Šlapanicích u Brna**, kterou později přemístil do Brna. Tato firma se stala **jednou ze zakládajících společností Erste Brünner Maschinen-Fabriks-Gesellschaft** — pozdější **První brněnské strojírny**.
 
@@ -136,7 +136,7 @@ Z této instalace lze identifikovat technické podrobnosti:
 - Hlavní motivace: **jednoduchost a nízká cena**
 - Kvalita odlitků je přesto **excelentní**
 
-Stroj byl **restaurován Petrem Skálou v roce 2011** a **v provozu**. Vanovická obec se na rozdíl od správy Křivoklátu o své litinové dědictví aktivně stará.
+Stroj byl **restaurován Petrem Skálou v roce 2011** a je **v provozu**. Vanovická obec se na rozdíl od správy Křivoklátu o své litinové dědictví aktivně stará.
 
 ## Co to znamená v kontextu evropské horologie
 

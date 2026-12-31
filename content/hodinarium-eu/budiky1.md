@@ -34,7 +34,7 @@ Nastavení budíku je také trochu neobvyklé. Ovládací kolečko (po jehož ob
 
 Závěrem zobrazení všech součástek budíku stroje Comtoise.
 
-Vlevo dole: dvouramenná palička, krokové kolo; Šikmo středem: vřeteno s trnem brzdy; Vpravo: nastavovací kolo, vačka, spouště
+Vlevo dole: dvouramenná palička, krokové kolo; Šikmo středem: vřeteno s trnem brzdy; Vpravo: nastavovací kolo, vačka spouště
 
 ## Provedení u švarcvaldek
 

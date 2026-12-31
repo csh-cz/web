@@ -13,13 +13,13 @@ tags:
 tldr: 'Dokumentace odlévání nového soběslavského zvonu o hmotnosti 93 kg zvonařem Michalem Votrubou (2011) — od přípravy hliněné formy přes voskovou výzdobu po vysvěcení a instalaci ve věži v roce 2012.'
 photoAuthor: L. Zbytovská, M. Votruba, P. Král
 ---
-Je říjen LP 2011 a odlévá se nový zvon pro soběslavskou věž. Neodlévá se samozřejmě sám. Odlévá ho [zvonař Michal Votruba](http://zvony-votruba.webnode.cz/) s pomocníky za účasti VIP návštěvníků, fotografů a čumilů. To je událost vpravdě historická. Naposledy se v Soběslavi [světil nový zvon v roce 1925](/zvony/prehled-zvonu). V roce 2011 v rámci rožmberského roku bylo rozhodnuto o zavěšení nového zvonu a snad i o zavedení pravidelného zvonění. Nový zvon Petr Vok byl 22. 9. 2012 na slavnosti soběslavských zvonů vysvěcen a vytažen na věž společně s další malým zvonem. Stav zvonů ve věži se tedy zvýšil, stále však nedosahuje původních počtů. Ve věži jsou nyní 3 zvony, 2 cimbály věžních hodin a exponáty našeho muzejíčka. V roce 2012 jsou to 3 cimbály a několik takzvaných falešných zvonů podle kterých byly zvony odlévány, včetně zvonu Petr Vok.
+Je říjen LP 2011 a odlévá se nový zvon pro soběslavskou věž. Neodlévá se samozřejmě sám. Odlévá ho [zvonař Michal Votruba](http://zvony-votruba.webnode.cz/) s pomocníky za účasti VIP návštěvníků, fotografů a čumilů. To je událost vpravdě historická. Naposledy se v Soběslavi [světil nový zvon v roce 1925](/zvony/prehled-zvonu). V roce 2011 v rámci rožmberského roku bylo rozhodnuto o zavěšení nového zvonu a snad i o zavedení pravidelného zvonění. Nový zvon Petr Vok byl 22. 9. 2012 na slavnosti soběslavských zvonů vysvěcen a vytažen na věž společně s dalším malým zvonem. Stav zvonů ve věži se tedy zvýšil, stále však nedosahuje původních počtů. Ve věži jsou nyní 3 zvony, 2 cimbály věžních hodin a exponáty našeho muzejíčka. V roce 2012 jsou to 3 cimbály a několik takzvaných falešných zvonů podle kterých byly zvony odlévány, včetně zvonu Petr Vok.
 
-## Základních informace o novém zvonu
+## Základní informace o novém zvonu
 
 Hmotnost 93 kg, spodní průměr 53 cm, výška 55 cm.
 
-Zvon byl odléván do klasické hliněné formy vytvořené pomocí šablon pro vnitřní a vnější tvar zvonu. Výtvarná výzdoba pro model zvonu byla zhotovena z včelího vosku. Podobiznu pana Petra Voka ztvárnil akademický sochař Václav Hrůza. Zvon je odlit ze zvonařského bronzu při teplotě cca 1100 stupňů Celsia. Po odlití následovalo cizelovaní a výroba zvonového příslušenství obsahující kované srdce i dubový závěs s kováním.
+Zvon byl odléván do klasické hliněné formy vytvořené pomocí šablon pro vnitřní a vnější tvar zvonu. Výtvarná výzdoba pro model zvonu byla zhotovena z včelího vosku. Podobiznu pana Petra Voka ztvárnil akademický sochař Václav Hrůza. Zvon je odlit ze zvonařského bronzu při teplotě cca 1100 stupňů Celsia. Po odlití následovalo cizelování a výroba zvonového příslušenství obsahující kované srdce i dubový závěs s kováním.
 
 ## Několik fotografií z přípravy formy a odlévání
 
@@ -83,9 +83,9 @@ stažení dolní a horní části
 
 stažení dolní a horní části
 
-![Zasypání cele formy hlínou](/img/vez/zvony/petrvok/f/foto_016.jpg)
+![Zasypání celé formy hlínou](/img/vez/zvony/petrvok/f/foto_016.jpg)
 
-zasypání cele formy hlínou
+zasypání celé formy hlínou
 
 ![Tavení zvonoviny](/img/vez/zvony/petrvok/f/foto_017.jpg)
 

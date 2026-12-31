@@ -16,8 +16,8 @@ tldr: 'Aukční selské malované hodiny s vřetenovým krokem, krátkým Kuhsch
 Opět nádherné hodiny z aukce na [www.aukro.cz](http://www.aukro.cz/), údajně z roku 1771. Prodejce sice začínal cenou 1.- Kč, ale očekává pětičíselnou částku. Bohužel jsme hodiny viděli jen na fotografiích, tak vyjdeme z popisu prodejce a připojíme několik poznámek.
 
 Prodejce uvádí:
-*"UNIKÁTNÍ SELSKÉ MALOVANÉ HODINY S DŘEVĚNÝM STROJKEM Z ROKU 1771
-Krásně zachovalé hodiny velikost 27 x 17 x 15 cm, nepoškozený malovaný číselník, unikátní dřevěný stroj! Skoro čtvrt tisíciletí* staré. Vše nepoškozený originál pouze dvě závaží náhradní (1 originál).
+"UNIKÁTNÍ SELSKÉ MALOVANÉ HODINY S DŘEVĚNÝM STROJKEM Z ROKU 1771
+Krásně zachovalé hodiny velikost 27 x 17 x 15 cm, nepoškozený malovaný číselník, unikátní dřevěný stroj! Skoro čtvrt tisíciletí staré. Vše nepoškozený originál pouze dvě závaží náhradní (1 originál)."
 
 ## Posuďte sami
 

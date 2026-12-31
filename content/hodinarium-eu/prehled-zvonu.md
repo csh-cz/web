@@ -18,7 +18,7 @@ Soběslavská věž v první podobě vznikla někdy na přelomu 12. a 13.stolet�
 - **Starý** – pocházející snad ještě z doby předhusitské, 959 kg
 - **Cerazský** (později zvaný **Poledník**, případně Jan Evangelista) – vysvěcený v roce 1490, 486 kg
 - **Marie** - vysvěcený v roce 1492, 252 kg
-    (zvon prask r. 1811 a byl přelit pražským zvonařem Karlem Bellmannem v roce 1852. Nesl ornamentální výzdobu a nápis (volně přeloženo) !PŘELITÝ ZA ČASŮ PRVNÍHO CONSTITUČNÍHO PURKMISTRA JOSEFA PALETY A RADNÍCH AUGUSTINA BUZKA, MUDr. BRAULIKA A ANTONÍNA BÍLKA".)
+    (zvon praskl r. 1811 a byl přelit pražským zvonařem Karlem Bellmannem v roce 1852. Nesl ornamentální výzdobu a nápis (volně přeloženo) !PŘELITÝ ZA ČASŮ PRVNÍHO CONSTITUČNÍHO PURKMISTRA JOSEFA PALETY A RADNÍCH AUGUSTINA BUZKA, MUDr. BRAULIKA A ANTONÍNA BÍLKA".)
 - **Velký (později zvaný [Petr Pavel](/zvony/zvon-petr-pavel)) – vysvěcený v roce 1492, 1440 kg**
     (v roce 1663 po poškození bleskem nově přelit)
 
@@ -26,7 +26,7 @@ V roce 1716 byl nově vyroben zvon Umíráček.
 
 [![rekvírování](/img/vez/zvony/rekvirovani.jpg)](/img/vez/zvony/f/rekvirovani.jpg)Zvony svým hlasem určovaly rytmus života města. Nápisy na nich často nesou poselství nabádající k pokoře. Lidé však pokoru před zvony necítili. Během 1. světové války byly k válečným účelům **zrekvírovány 4 zvony**, uchoval se jen Velký (Petr Pavel).
 
-Citujme z listu, který je uložen u zachovaného úlomku Cerazkého zvonu:
+Citujme z listu, který je uložen u zachovaného úlomku Cerazského zvonu:
 
 "Upomínka na soběslav. Jana evangelistu, zvonu tzv. „cerazském“
 
@@ -45,10 +45,10 @@ Zvon Petr Pavel však dlouho osamocen nezůstal. Po válce byly vyrobeny a **v r
 
 *![sundavani zvonu 1942](/img/vez/zvony/f/sundavani_zvonu1942.jpg)*
 
-Na věži však nepobyly dlouho. Za II. světové války v roce **1941 byly také zrekvírovány** a opět byl ušetřen pouze zvon Petr Pavel, který je na věži dodnes. Válečné doby přečkal snad jen díky tomu, že byl opravdu ze všech zvonů největší, ale i on během doby své existence utrpěl mnohé šrámy Byl poprvé odlit v roce 1492. V 17.stol. byla věž zasažena bleskem a zvon byl poškozen. **V roce 1663 musel být tedy přelit, přičemž do zvonoviny byly přidány 3 mosazné dělové hlavně**. Rovněž po 1. světové válce byl opravován.
+Na věži však nepobyly dlouho. Za II. světové války v roce **1941 byly také zrekvírovány** a opět byl ušetřen pouze zvon Petr Pavel, který je na věži dodnes. Válečné doby přečkal snad jen díky tomu, že byl opravdu ze všech zvonů největší, ale i on během doby své existence utrpěl mnohé šrámy. Byl poprvé odlit v roce 1492. V 17.stol. byla věž zasažena bleskem a zvon byl poškozen. **V roce 1663 musel být tedy přelit, přičemž do zvonoviny byly přidány 3 mosazné dělové hlavně**. Rovněž po 1. světové válce byl opravován.
 
 Vidíme, že na soběslavské věži během staletí bylo vždy zvonů více a bude tomu tak i v 21. století. Letos totiž v rámci oslav Rožmberského roku přibudou 2 zvony, které budou do věže zavěšeny. Není to však všechno. V budované expozici Věžního muzejíčka jsou další cimbály i zvony.*
-(vlevo sundavání zvonů za II. stětové války)*
+(vlevo sundavání zvonů za II. světové války)*
 
 Soběslavská věž tak opět získává svůj hlas.
 
@@ -56,7 +56,7 @@ Soběslavská věž tak opět získává svůj hlas.
 
 ## Nové zvony 2011 ...
 
-Zdá se, že ani ve století dvacátém nekončí historie soběslavských zvonů. Zvonař Michal Votruba na rožmberských slavnostech věnoval městu menší zvon a v říjnu 2011 ulil stokilový [zvon Petr Vok](/zvony/zvon-petr-vok). Zavěšení a svěcení se očekává v roce 2012. Nezbývá než se těšit.
+Zdá se, že ani ve století jednadvacátém nekončí historie soběslavských zvonů. Zvonař Michal Votruba na rožmberských slavnostech věnoval městu menší zvon a v říjnu 2011 ulil stokilový [zvon Petr Vok](/zvony/zvon-petr-vok). Zavěšení a svěcení se očekává v roce 2012. Nezbývá než se těšit.
 
 ## Cimbály věžních hodin
 

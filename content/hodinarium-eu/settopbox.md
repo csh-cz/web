@@ -19,15 +19,15 @@ Kdysi se v analogové televizi vysílal přesný čas přímo z vysílacího stu
 
 ČT ještě v 90. letech vysílala čas s pípáním před zprávami (včetně 5 pípnutí – poslední = přesná sekunda). Tento čas byl synchronizován s „hlavními hodinami“ a považoval se za oficiální etalon. Dnes už tento přesný čas zmizel z obrazu, ale zůstal v datové vrstvě DVB-T2. Na výstupu studia byla přesnost typicky lepší než ±0.1 s. Ale kvůli zpoždění v přenosu (analogové cesty, mikrovlnné spoje, analogové distribuční cesty) se mohla lišit: V analogové TV běžně ±0.2 až ±0.5 s. V rozhlasu bývalo lepší, často ±0.1 s, protože šlo o přímý audio přenos bez konverze.
 
-**Časová informace se nepřenášena standardizovaně jako digitální data**, ale **přesto nějaká forma synchronizace a časových signálů existovala.** Časová a jiná data byla přenášena během tzv. "zpětného řádku", přesněji ve vertikálním zatemnění (VBI – Vertical Blanking Interval). V analogové televizi se po každém snímku musel elektronový paprsek ve starých CRT televizorech vrátit zespodu obrazovky zpět nahoru (tzv. vertikální retrace). Během této doby (cca řádky 6–22 v PAL systému) nebyl obraz vysílán, což se využilo k přenosu různých skrytých dat.
+**Časová informace se nepřenášela standardizovaně jako digitální data**, ale **přesto nějaká forma synchronizace a časových signálů existovala.** Časová a jiná data byla přenášena během tzv. "zpětného řádku", přesněji ve vertikálním zatemnění (VBI – Vertical Blanking Interval). V analogové televizi se po každém snímku musel elektronový paprsek ve starých CRT televizorech vrátit zespodu obrazovky zpět nahoru (tzv. vertikální retrace). Během této doby (cca řádky 6–22 v PAL systému) nebyl obraz vysílán, což se využilo k přenosu různých skrytých dat.
 
-V těchto řádcích se přenášel zejména Teletext. Byl přenášen digitálně v několika řádcích VBI (např. 16–22). Struktura přenosu byla 40 znaků na řádek, přenosová rychlost cca 6.9 kbit/s. Časová informace byla dostupná na stránce 100 nebo ve speciálních záhlavích. Některé přístroje (videorekordéry, dekodéry) si čas z teletextu synchronizovaly. VPS (Video Programming System) používal například řádek 16. Rozšíření VPS, používané zejména v západní Evropě, obsahovalo datum, čas zahájení, typ pořadu, apod. Existovaly i další systémy.
+V těchto řádcích se přenášel zejména Teletext. Byl přenášen digitálně v několika řádcích VBI (např. 16–22). Struktura přenosu byla 40 znaků na řádek, přenosová rychlost cca 6,9 Mbit/s. Časová informace byla dostupná na stránce 100 nebo ve speciálních záhlavích. Některé přístroje (videorekordéry, dekodéry) si čas z teletextu synchronizovaly. VPS (Video Programming System) používal například řádek 16. Rozšíření VPS, používané zejména v západní Evropě, obsahovalo datum, čas zahájení, typ pořadu, apod. Existovaly i další systémy.
 
 Analogové vysílání je v ČR **zcela ukončeno** od roku 2012 (a DVB-T2 od 2020). Možnost získání času z analogového signálu už **prakticky neexistuje**.
 
 ## Doba digitální - digitální televize a set-top box
 
-V digitálním vysílání se vše se zpracovává **v blocích**: komprese, multiplexace, enkódování atd. Často se přidává **buffer**, **zpoždění z vysílačů**, a **síťová latence**. To způsobuje, že studiový **čas na obrazovce může být opožděn o 1–5 sekund i více**. Čas tedy **už není přímo „živý“**, a proto se dnes **na TV obraz nelze spolehnout pro přesné určení času**.
+V digitálním vysílání se vše zpracovává **v blocích**: komprese, multiplexace, enkódování atd. Často se přidává **buffer**, **zpoždění z vysílačů**, a **síťová latence**. To způsobuje, že studiový **čas na obrazovce může být opožděn o 1–5 sekund i více**. Čas tedy **už není přímo „živý“**, a proto se dnes **na TV obraz nelze spolehnout pro přesné určení času**.
 
 | Typ vysílání | Typické zpoždění |
 |---|---|
@@ -40,7 +40,7 @@ V digitálním vysílání se vše se zpracovává **v blocích**: komprese, mul
 
 ### 1\. **DVB-T / DVB-C / DVB-S (pozemní, kabelová, satelitní TV)**
 
-**Čas je získáván z dat v transportním streamu (TS)** – konkrétně z **tabulky TDT (Time and Date Table)** a/nebo **TOT (Time Offset Table)**, které jsou součástí normy **DVB-SI (Service Information)**. Tyto tabulky obsahují: **UTC čas** (nebo místní čas) Informaci o **posunu** oproti UTC (např. letní čas). Přesnost je Obvykle **±1 sekunda**. Vysílací stanice aktualizuje čas obvykle **každou sekundu nebo méně často**, záleží na multiplexu. Podstatné je, že nejde o čas vysílaný ze studia, ale až z vysílače. Přesto může mýt zpoždění, pokud má vysílací řetězec velké zpoždění (např. u satelitu nebo přes IP), může být čas méně přesný nebo zpožděný.
+**Čas je získáván z dat v transportním streamu (TS)** – konkrétně z **tabulky TDT (Time and Date Table)** a/nebo **TOT (Time Offset Table)**, které jsou součástí normy **DVB-SI (Service Information)**. Tyto tabulky obsahují: **UTC čas** (nebo místní čas) Informaci o **posunu** oproti UTC (např. letní čas). Přesnost je obvykle **±1 sekunda**. Vysílací stanice aktualizuje čas obvykle **každou sekundu nebo méně často**, záleží na multiplexu. Podstatné je, že nejde o čas vysílaný ze studia, ale až z vysílače. Přesto může mít zpoždění, pokud má vysílací řetězec velké zpoždění (např. u satelitu nebo přes IP), může být čas méně přesný nebo zpožděný.
 
 ### 2\. **IPTV (např. O2TV a pod.)**
 

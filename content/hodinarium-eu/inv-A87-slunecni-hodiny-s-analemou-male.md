@@ -1,5 +1,5 @@
 ---
-title: "Sluneční hodiny s analémou malé"
+title: "Sluneční hodiny s analemou malé"
 slug: "inv-A87-slunecni-hodiny-s-analemou-male"
 category: "sbirka"
 podsekce: "karta"

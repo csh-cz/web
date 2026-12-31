@@ -24,12 +24,12 @@ V pražské restauraci **U Špirků** (viz [web](http://www.u-spirku.cz/) restau
 
 Elektricky poháněná kinetická plastika sice hodiny jen simuluje, ale ručičky správný čas v klidovém stavu ukazují. To by však bylo málo akční, tak každou minutu je proveden rituál posunu ručiček. Minutová ručička se nejprve několikrát posune dopředu a dozadu, aby se vrátila do původní polohy a pak již hrdě pokročila na následující minutu.
 
-Občas se také za skřípotu roztočí některá kola a převíjí se řetěz se závažími. K tomu se majestátně houpe opět elektricky poháněné [kyvadlo](/slovnik/kyvadlo) a otáčí se stylizované krokové kolo. Vlastní řídící elektronika a motory jsou ukryty v kovových válcích patrných na pravém obrázku.
+Občas se také za skřípotu roztočí některá kola a převíjí se řetěz se závažími. K tomu se majestátně houpe opět elektricky poháněné [kyvadlo](/slovnik/kyvadlo) a otáčí se stylizované krokové kolo. Vlastní řídicí elektronika a motory jsou ukryty v kovových válcích patrných na pravém obrázku.
 
 Obecně se na tomto serveru vyjadřuji kritiky k přestavbám historických strojů pomocí elektroniky. Zde je situace jiná. Zde vzniklo zdařilé samostatné dílo dobře sladěné s celým interiérem.
 
-Po čase jsem restauraci znovu navštívil a ukázalo se, že ve stejném styly byly výzdoba doplněna o lustry a další hodiny. Hodiny vlevo jsou obzvláště vypečené. Pohyblivé rameno nese zdroj světla. Stínem svislé tyčky hodiny ukazují čas podobně jako je tomu u hodin slunečních. Hodiny vpravo je další "mechanická" fantazie. Docela by se hodily do našeho Hodinária. Škoda, že autora se nám stále nepodařilo vypátrat.
+Po čase jsem restauraci znovu navštívil a ukázalo se, že ve stejném stylu byla výzdoba doplněna o lustry a další hodiny. Hodiny vlevo jsou obzvláště vypečené. Pohyblivé rameno nese zdroj světla. Stínem svislé tyčky hodiny ukazují čas podobně jako je tomu u hodin slunečních. Hodiny vpravo jsou další "mechanická" fantazie. Docela by se hodily do našeho Hodinária. Škoda, že autora se nám stále nepodařilo vypátrat.
 
-![mechanické slunecni](/img/vezni/praha/uspirku3.jpg)
+![Hodiny s pohyblivým ramenem nesoucím zdroj světla, čas ukazuje stín svislé tyčky](/img/vezni/praha/uspirku3.jpg)
 
-![U Spirků - nové hodiny](/img/vezni/praha/uspirku4.jpg)
+![U Špirků – nové hodiny](/img/vezni/praha/uspirku4.jpg)

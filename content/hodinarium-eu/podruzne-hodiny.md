@@ -23,7 +23,7 @@ tldr: 'Úvod k podružným hodinám a systémům jednotného času — od pražs
 
 ## Firma Jednotný čas
 
-Předmětem podnikání firmy [Jednotný čas](/hodinari/jednotny-cas), s. r. o., Praha nebyla výroba, ale nákup, prodej, pronájem a instalace elektrických hodin. Společnost byla ustavena v červenci 1923, v roce 1948 byla začleněna do podniku Chronotechna Šternberk a v následujícím roce se společně se závodem [Ludvík Hainz](/hodinari/ludvik-hainz) spojila do závodu Elektročas. (Podle knihy Zdeněk Martínek, *Dějiny československého hodinářského průmyslu*.)
+Předmětem podnikání firmy [Jednotný čas](/hodinari/jednotny-cas), s. r. o., Praha nebyla výroba, ale nákup, prodej, pronájem a instalace elektrických hodin. Společnost byla ustavena v červenci 1923, v roce 1948 byla začleněna do podniku Chronotechna Šternberk a v následujícím roce se společně se závodem [Ludvík Hainz](/hodinari/ludvik-hainz) spojila do závodu Elektročas. (Podle knihy Zdeňka Martínka *Dějiny československého hodinářského průmyslu*.)
 
 ## Exponáty v Hodináriu
 

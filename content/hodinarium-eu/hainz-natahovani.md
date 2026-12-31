@@ -21,17 +21,15 @@ Nevím, jak vy, ale já klíče NIKDY nenacházím tam, kam je položím. Hledá
 
 Řešením u zvlášť divokých klíčů (např. u cestovních budíků) je, připoutat je řetězem ke stroji, aby jim přešla chuť na toulání. Je tedy patrné, že zatímco jinde je klíčová otázka pojem spíše abstraktní, u hodin je vskutku zásadní - klíčová, protože bez klíče to opravdu nejde. Konečné řešení této otázky však mizí v nedohlednu — jako klíče samotné.[![LOUIS HAINZ - přední pohled bez číselníku](/img/hainz/deska_stroj_n.jpg)](/img/hainz/deska_stroj.jpg)
 
-**Proto asi jsou
-hodiny LOUIS HAINZ
-vybaveny pozoruhodným** **natahovací mechanismem**.
+**Proto asi jsou hodiny LOUIS HAINZ vybaveny pozoruhodným natahovacím mechanismem.**
 
 *(popis stroje poskytl laskavý majitel)*
 
-"Natahovátko" Je tvořeno systémem západky a rohatky na vlastním hodinovém strojku, přičemž rohatka je na volně se otáčející kruhové desce opatřené plochou páčkou, která zapadá do dále popsaného natahovacího mechanismu. Pro vlastní natažení hodin slouží navíjecí váleček s dvojicí zubů, mezi které zapadá výše uvedení plochá páčka. Na vnějším povrchu válečku je navinut plochý tkaloun (pásek), končící vně desky hodin. (Zde se domnívám, že v originále byl pásek opatřen nějakou úchopovou koncovkou, která se asi časem ztratila, a některý majitel ji nahradil prostým uzlem.). Uvnitř tohoto válce je zkrutná pružina (pero), která svou silou navíjí zpět natahovací pasek na válec.
+"Natahovátko" je tvořeno systémem západky a rohatky na vlastním hodinovém strojku, přičemž rohatka je na volně se otáčející kruhové desce opatřené plochou páčkou, která zapadá do dále popsaného natahovacího mechanismu. Pro vlastní natažení hodin slouží navíjecí váleček s dvojicí zubů, mezi které zapadá výše uvedená plochá páčka. Na vnějším povrchu válečku je navinut plochý tkaloun (pásek), končící vně desky hodin. (Zde se domnívám, že v originále byl pásek opatřen nějakou úchopovou koncovkou, která se asi časem ztratila, a některý majitel ji nahradil prostým uzlem.) Uvnitř tohoto válce je zkrutná pružina (pero), která svou silou navíjí zpět natahovací pasek na válec.
 
 [![LOUIS HAINZ - zadní pohled](/img/hainz/zadni_n.jpg)](/img/hainz/zadni.jpg)[![LOUIS HAINZ - zadní pohled - částečně demontované ](/img/hainz/natah1_n.jpg)](/img/hainz/natah1.jpg)
 
-Po zatažení za plochý pásek, který prochází drážkou na zadní straně hodin, se předepíná zkrutná pružina uvnitř natahovacího válce, přičemž rohatka zapadá do kruhové západky a tato natahuje jící mechanismus hodin. Po vytažení pásku v celé délce při zpětném pohybu západka volně přeskakuje po rohatce a pasek je navíjen na válec. Jící pružinový mechanismus hodin má jako každý jiný svojí rohatku a západku na horní desce (ta by samozřejmě teoreticky mohla být připevněna na normálním čtyřhranu a celý mechanismus by pomocí klíčku mohl být natahován zepředu)
+Po zatažení za plochý pásek, který prochází drážkou na zadní straně hodin, se předepíná zkrutná pružina uvnitř natahovacího válce, přičemž rohatka zapadá do kruhové západky a tato natahuje jící mechanismus hodin. Po vytažení pásku v celé délce při zpětném pohybu západka volně přeskakuje po rohatce a pásek je navíjen na válec. Jící pružinový mechanismus hodin má jako každý jiný svoji rohatku a západku na horní desce (ta by samozřejmě teoreticky mohla být připevněna na normálním čtyřhranu a celý mechanismus by pomocí klíčku mohl být natahován zepředu).
 
 **Hodinový strojek je označen**
 

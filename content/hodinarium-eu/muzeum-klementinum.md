@@ -24,7 +24,7 @@ tldr: V bývalé jezuitské koleji jsou pro hodinářskou historii zásadní Kle
 
 Komplex barokních budov bývalé jezuitské koleje v centru Prahy, dnes hlavní sídlo Národní knihovny. Pro horologa zajímavé hned ze dvou důvodů:
 
-- **Hodiny pátera Kleina** — barokní astronomický mechanismus z první poloviny 18. století, dílo jezuitského hodináře P. Klauda Kleina. Patří k nejvýznamnějším exemplářům české jezuitské hodinářské produkce.
-- **Trautmannsdorfské hodiny** — historické nástěnné hodiny s rich provenancí pocházející z Trautmannsdorfské sbírky.
+- **Hodiny pátera Kleina** — barokní astronomické a geografické hodiny z let 1738–1754, dílo jezuity [Johanna Kleina](/hodinari/johann-klein) (1684–1762). Patří k nejvýznamnějším exemplářům české jezuitské hodinářské produkce.
+- **Trautmannsdorfské hodiny** — historické nástěnné hodiny s bohatou proveniencí pocházející z Trautmannsdorfské sbírky.
 
 Klementinum je významné i jako sídlo **historické astronomické věže** (Pražská hvězdárna), z níž od 18. století probíhalo měření času pro celé město.

@@ -24,11 +24,11 @@ Společnost Meinberg dnes nabízí širokou škálu rádiových hodin DCF77, př
 
 Do expozice Hodinária jsme v roce 2021 chtěli zakoupit v aukci starší a nejjednodušší model NTP serverů Meinberg - LANTIME M100. Bohužel neúspěšně.
 
-Všechny NTP servery Meinberg jsou založené na miniaturním průmyslovém PC třídy Pentium s operačním systémem Linux a používají upravenou variantou open-source ntpd. Model M100 má jeden ethernetový port a k hlavní časové synchronizaci používá GPS přijímač včetně příjmu PPS pulzů. Bohužel je schopen přijímat jen družice Novastar GPS, má tedy trochu nevýhodu proti modelům přijímající i ostatní družice. Server může využít i údaje z externích NTP serverů nebo nějakou dobu pracovat bez synchronizace díky přesnému vnitřnímu oscilátoru. Více o [oscilátorech](https://www.meinbergglobal.com/english/specs/gpsopt.htm) a jejich přesnostech na stránkách firmy.
+Všechny NTP servery Meinberg jsou založené na miniaturním průmyslovém PC třídy Pentium s operačním systémem Linux a používají upravenou variantu open-source ntpd. Model M100 má jeden ethernetový port a k hlavní časové synchronizaci používá GPS přijímač včetně příjmu PPS pulzů. Bohužel je schopen přijímat jen družice Navstar GPS, má tedy trochu nevýhodu proti modelům přijímajícím i ostatní družice. Server může využít i údaje z externích NTP serverů nebo nějakou dobu pracovat bez synchronizace díky přesnému vnitřnímu oscilátoru. Více o [oscilátorech](https://www.meinbergglobal.com/english/specs/gpsopt.htm) a jejich přesnostech na stránkách firmy.
 
 Jiné modely mají možnost přijímat časovou informaci z DCF77, GPS, GLONASS, Galileo, IRIG-A/B či jako řetězec na RS-232, PPS, … Rovněž výstupy mohou být třeba řetězec na RS-232 (v několika různých formátech a s volitelnou rychlostí UARTu), NTP na Ethernetu, PTP na Ethernetu, pulse per second, pulse per minute, stabilní frekvence na rozhraní TTL (100 kHz, 1 MHz, 10 MHz, volně programovatelný syntezátor), generovaný signál IRIG-A/B, generovaný signál DCF77, normalizovaný signál GPS (vzniklý analogovou konverzí mezifrekvenčního vstupu 35 MHz zpět do základního pásma), "telekomunikační" výstupy pro PDH/SDH, synchronizační signály pro studiovou audio a video techniku. [Podrobněji zde](http://support.fccps.cz/download/Meinberg/prehled/mbg-vystupy.htm).
 
-Model LANTIME M100 PS (ELX) je nejmenším ze NTP serverů firmy a je v možnostech omezen. Přesto by byl nejsilnějším článkem na panelu našich NTP serverů. Šíře nastavovacích možností na ilustračním obrázku webového přístupu ukazuje množství funkcí tohoto modelu. Server dále vytváří různé statistiky chodu a umožňuje chod monitorovat.
+Model LANTIME M100 GPS (ELX) je nejmenším z NTP serverů firmy a je v možnostech omezen. Přesto by byl nejsilnějším článkem na panelu našich NTP serverů. Šíře nastavovacích možností na ilustračním obrázku webového přístupu ukazuje množství funkcí tohoto modelu. Server dále vytváří různé statistiky chodu a umožňuje chod monitorovat.
 [![Ovládací web zařízení](/img/decin/NTP_Meinberg/M100_web_control_m.jpg)](/img/decin/NTP_Meinberg/M100_web_control.jpg)
 
 ## Odkazy
@@ -41,4 +41,4 @@ Model LANTIME M100 PS (ELX) je nejmenším ze NTP serverů firmy a je v možnost
 - [o oscilátorech](https://www.meinbergglobal.com/english/specs/gpsopt.htm) — meinbergglobal.com. [cit. 2026-04-28]
 - [Podrobnosti o DCF](http://support.fccps.cz/download/Meinberg/prehled/DCF77.htm) — support.fccps.cz. [cit. 2026-04-28]
 - [Vybraná témata technické podpory FCC PS](http://support.fccps.cz/) — support.fccps.cz. [cit. 2026-04-28]
-- [Zajímavá úvaha o redundatních zdrojích času](http://support.fccps.cz/download/Meinberg/prehled/mbg-redundance.htm) — support.fccps.cz. [cit. 2026-04-28]
+- [Zajímavá úvaha o redundantních zdrojích času](http://support.fccps.cz/download/Meinberg/prehled/mbg-redundance.htm) — support.fccps.cz. [cit. 2026-04-28]

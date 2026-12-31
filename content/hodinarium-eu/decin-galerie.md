@@ -48,7 +48,7 @@ Zcela dokončen byl orloj v červenci 2015 pro účely děčínské expozice.
 ### Hodiny Josefa Achrera
 
 Hodinář a řezbář **[Josef Achrer](/hodinari/josef-achrer)** (\*1927 — †1988) zhotovil tyto hodiny
-v roce 1985 pro restauraci Českých drah v rámci rekonstrukce nádraží
+v roce 1985 pro restauraci Československých státních drah v rámci rekonstrukce nádraží
 v pražských Holešovicích. V roce 2015 je zakoupil soukromý sběratel
 a zapůjčil je do Hodinária.
 

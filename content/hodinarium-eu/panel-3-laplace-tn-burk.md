@@ -12,7 +12,7 @@ sourceCharset: "utf-8"
 scrapedAt: "2026-05-01T00:00:00.000Z"
 manualEdit: true
 author: "Český spolek horologický"
-perex: "Panel 3 v Sálu elektro představuje hodiny Laplace (synchronní + matiční), matiční hodiny T&N s podružnými píchacími hodinami Bürk, dále hodiny Perconta řízené signálem DCF77, synchronní hodiny Siemens a podružné hodiny řetězové."
+perex: "Panel 3 v Sálu elektro představuje hodiny Laplace (synchronní + matiční), matiční hodiny T&N s podružnými hodinami Bürk, dále hodiny Perconta řízené signálem DCF77, synchronní hodiny Siemens a podružné hodiny řetězové."
 relatedKarty:
   - inv-P301-maticni-t-n
   - inv-P302-podruzne-burk
@@ -22,7 +22,7 @@ relatedKarty:
   - inv-P306-maticni-hodiny-synchronni
   - inv-P307-retezove
   - inv-P308-synchronni-spar
-tldr: 'Souhrn pěti exponátových sestav synchronních a matičních strojů Laplace, T&N s podružnými píchačkami Bürk, DCF77 Perconty a synchronních Siemens a Spar.'
+tldr: 'Souhrn pěti exponátových sestav synchronních a matičních strojů Laplace, T&N s podružnými hodinami Bürk, DCF77 Perconty a synchronních Siemens a Spar.'
 ---
 
 ![Panel 3 v Sálu elektro — Laplace, T&N, Bürk, Perconta DCF77](/img/panely/panel-3.jpg)

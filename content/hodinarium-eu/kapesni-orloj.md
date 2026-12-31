@@ -12,7 +12,7 @@ tags:
   - kapesni
   - mechanicke
   - kuriozita
-tldr: 'Stříbrný hodinkový strojek BREVETE S. G. D. G. o průměru 50 mm s rozsáhlou kalendářní komplikací — pořadovým dnem, dnem v týdnu, názvem měsíce s počtem dnů a indikací fáze Měsíce.'
+tldr: 'Stříbrné kapesní hodinky BREVETE S. G. D. G. o průměru 50 mm s rozsáhlou kalendářní komplikací — pořadovým dnem, dnem v týdnu, názvem měsíce s počtem dnů a indikací fáze Měsíce.'
 ---
 
 ![Kapesní „orloj“ BREVETE — celkový pohled](/img/hodinky/kapesni_orloj/627893335_6.jpg)
@@ -29,9 +29,9 @@ Stačí ovšem zmáčknout korunku, odklopit zadní víčko a objeví se …
 
 … a objeví se „orloj“. Přesněji řečeno velmi zajímavá kalendářní komplikace.
 
-Skládá se ze dvou číselníků pro den v měsíci a den v týdnu, doplněná o průřezy k zobrazení názvu měsíce s počtem dní a lunár neboli o ukazatel oběhu Měsíce. Hodinky tedy ukazují pořadové číslo dne, den v týdnu, dále pak ve výřezu název měsíce s údajem, kolik má daný měsíc dnů, a fázi Měsíce.
+Skládá se ze dvou číselníků pro den v měsíci a den v týdnu, doplněných o výřezy k zobrazení názvu měsíce s počtem dní a lunár neboli o ukazatel oběhu Měsíce. Hodinky tedy ukazují pořadové číslo dne, den v týdnu, dále pak ve výřezu název měsíce s údajem, kolik má daný měsíc dnů, a fázi Měsíce.
 
-Za pozornost stojí, že pohyblivý stříbrný číselník, který uvádí počáteční písmena dní v týdnu, je uvádí celkem pětkrát. Tomu odpovídá 35 dní zlatého číselníku. Část kruhu vyhrazená neexistujícím číslům dne je vhodně využita pro zobrazení názvu měsíce s celkovým počtem dnů. *(Na obrázku: „únor – 28 dní“.)*
+Za pozornost stojí, že pohyblivý stříbrný číselník uvádí počáteční písmena dní v týdnu celkem pětkrát. Tomu odpovídá 35 dní zlatého číselníku. Část kruhu vyhrazená neexistujícím číslům dne je vhodně využita pro zobrazení názvu měsíce s celkovým počtem dnů. *(Na obrázku: „únor – 28 dní“.)*
 
 Na začátku měsíce je potřeba znovu nastavit ručičku na 1. den v měsíci a nastavit mezikruží týdenních písmen.
 

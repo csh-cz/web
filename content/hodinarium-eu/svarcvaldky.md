@@ -70,7 +70,7 @@ crossRefs:
 
 **Švarcvaldky - [Schwarzwald](/slovnik/svarcvaldska-skola) Uhren - Hodiny z Černého lesa - Black Forest Clock - Polodřeváky - Selské hodiny - Selky - Německé hodiny - Šotské hodiny - Škoťáky - Sorg - Jockele - Lidové hodiny - Kukačky. . . . .**
 
-To všechno jsou názvy pro hodiny, které se začaly vyrábět v půli 17. století na jihozápadě Německa v oblasti Černého lesa. Jejich výroba se později dále šířila, třeba i do Čech. Dokonce se i uvádí, že "zdejší průmysl vznikl poté, co sem hodiny s dřevěným krokovým ústrojím přinesli cestovatelé z Čech" (John Hunter, str.70) V 19.století se stal Schwarzwald vedoucím světovým hodinářským centrem. Výroba (zejména tradičních kukaček) pokračuje dodnes.
+To všechno jsou názvy pro hodiny, které se začaly vyrábět v půli 17. století na jihozápadě Německa v oblasti Černého lesa. Jejich výroba se později dále šířila, třeba i do Čech. Dokonce se i uvádí, že "zdejší průmysl vznikl poté, co sem hodiny s dřevěným krokovým ústrojím přinesli cestovatelé z Čech" (John Hunter, str. 70). V 19. století se stal Schwarzwald vedoucím světovým hodinářským centrem. Výroba (zejména tradičních kukaček) pokračuje dodnes.
 
 V Čechách švarcvaldky vyráběla v letech 1887–1940 firma J. Kienzle, továrna na hodiny, Chomutov. V roce 1946 byl název továrny změněn na Chronotechna, výrobní zařízení přestěhováno do Šternberka. Dnes již výroba nepokračuje. Přesto lze říci, že švarcvaldky významnou měrou ovlivnily hodinářskou výrobu v Čechách.
 
@@ -97,7 +97,7 @@ Pro základní orientaci uveďme přehled typů švarcvaldek podle rozměrů str
 **Vysvětlivky k tabulce:**
 
 - `{40}`, `{45}`, `{60}` — hloubka **včetně [bicího stroje](/slovnik/bici-stroj)**, pokud byl vestavěn
-- `*` — *Normalwerk* do roku cca 1800 měl [bicí stroj](/slovnik/bici-stroj) umístěn za jícím strojem
+- `*` — *Normalwerk* do roku cca 1800 měl [bicí stroj](/slovnik/bici-stroj) umístěn za jicím strojem
 
 <!-- "Další stránky" odkazy přesunuty do frontmatter `crossRefs.clanky` a
      `crossRefs.karty` — renderují se jako card grid pod článkem (sekce

@@ -15,7 +15,7 @@ tldr: 'Dva typické švarcvaldky doby polodřevěné — dřevěné náboje s ž
 ---
 (polodřevěný stroj = náboje kol dřevěné s železným středem, ozubení mosaz)
 
-Jicí a [bicí stroj](/slovnik/bici-stroj) uloženy za sebou. Vyráběly se tak od roku 1820. Zobrazené stroje pravděpodobně budou cca o 20 let mladší. Povšimněte si, že oba stroje mají totožný hřídel řetězového a minutového kola. Později bylo obvyklejší ztotožnění hřídele řetězového a střídného kola. Převod na minutové kolo byl 1:1. 2:1 i 3:2. Tím se osa minutového a hodinového kola přemístila do středu stroje. Lze také poukázat na celomosazné závěrkové kolo. To trochu vybočuje z polodřevěné koncepce.
+Jicí a [bicí stroj](/slovnik/bici-stroj) uloženy za sebou. Vyráběly se tak od roku 1820. Zobrazené stroje pravděpodobně budou cca o 20 let mladší. Povšimněte si, že oba stroje mají totožný hřídel řetězového a minutového kola. Později bylo obvyklejší ztotožnění hřídele řetězového a střídného kola. Převod na minutové kolo byl 1:1, 2:1 i 3:2. Tím se osa minutového a hodinového kola přemístila do středu stroje. Lze také poukázat na celomosazné závěrkové kolo. To trochu vybočuje z polodřevěné koncepce.
 
 *Stav strojů je před restaurací. Možná tak chvíli zůstane, protože i restaurátor v tomto počasí zaujímá raději místo v zahrádce před restaurací :-)*
 
@@ -27,4 +27,4 @@ Jiná varianta polodřevěného stroje v nálezovém stavu. Zejména koroze žel
 
 *Vrátí-li se restaurátor z restaurace, doplníme obrázky.*
 
-![starší polodřevěné švarcvaldky v nálezovém stavu — silně zkorodované železné dráty, dřevěné hřídele bicího mechanizmu, klínové kladky místo řetězových kol, chybí krok, závěrkové a minutové kolo, bicí spirála a zadní stěna (pravděpodobně štólové hodiny)](/img/svarcvald/stroj_polodrev3.jpg)![starší polodřevěné švarcvaldky — pohled z druhé strany s vidět dřevěnými hřídeli a chybějícími díly](/img/svarcvald/stroj_polodrev3b.jpg)
+![starší polodřevěné švarcvaldky v nálezovém stavu — silně zkorodované železné dráty, dřevěné hřídele bicího mechanizmu, klínové kladky místo řetězových kol, chybí krok, závěrkové a minutové kolo, bicí spirála a zadní stěna (pravděpodobně štólové hodiny)](/img/svarcvald/stroj_polodrev3.jpg)![starší polodřevěné švarcvaldky — pohled z druhé strany s viditelnými dřevěnými hřídeli a chybějícími díly](/img/svarcvald/stroj_polodrev3b.jpg)

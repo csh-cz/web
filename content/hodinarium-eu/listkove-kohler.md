@@ -32,7 +32,7 @@ Hodiny se natahují otáčením vroubkovaného mezikruží. Celý stroj je do sk
 
 Na dalším obrázku strojek po vytažení ze schrány. Dole je vidět natahovací mezikruží. Hned nad ním je pérovník. Je poměrně masivní, odhaduji na 8-mi denní chod (nezkoušeno – strojek je třeba nejprve vyčistit).![Strojek lístkových hodin po vytažení ze skříně — viditelné natahovací mezikruží dole, masivní pérovník nad ním (odhad 8denní chod), kolíčkový krok s monometalickou setrvačkou](/img/listkove/kohler_003.jpg)
 
-Hodinový mají kolíčkový krok s monometalickou [setrvačkou](/slovnik/setrvacka).
+Hodiny mají kolíčkový krok s monometalickou [setrvačkou](/slovnik/setrvacka).
 
 Lístkový mechanismus… v podstatě klasika, celuloidové lístky uchycené otočně na bubínku. Packa vpravo je zadržuje a otáčení bubínku způsobuje jejich napružení proti oné pacičce. Při dalším pootáčení horní lístek zpod pacičky vyklouzne a díky napružení se přetočí. Pohybu zpátky brání lehounké celuloidové západky (to jsou ty zobáčky pod minutovým a nad hodinovým bubínkem).
 

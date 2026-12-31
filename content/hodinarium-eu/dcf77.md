@@ -29,15 +29,15 @@ references:
   - title: "DCF77 — Zasazení do kontextu (Meinberg)"
     url: "http://support.fccps.cz/download/Meinberg/prehled/DCF77.htm"
     type: odkaz
-  - title: "Martin Pouva: Vše o času"
+  - title: "Martin Poupa: Vše o času"
     url: "http://home.zcu.cz/~poupa/dcf77.html"
     type: odkaz
 ---
 ![Analogový DCF budík — kombinace klasického číselníku a atomové přesnosti](/img/dcf_analog.jpg)
 
-Hodiny se synchronizovaly již v dávné minulosti. Zvukem (výstřel z děla), světlem (mávnutí praporem), později vysíláním časového signálu v rádiu či v televizi. ![Náramkové digitální DCF hodinky](/img/dcf_naramkove.jpg) Automatizovaně se synchronizovaly hodiny pomocí speciálních sítí (systémy matričních a podružných hodin), přenosem signálu po elektrickém vedení, Internetem.
+Hodiny se synchronizovaly již v dávné minulosti. Zvukem (výstřel z děla), světlem (mávnutí praporem), později vysíláním časového signálu v rádiu či v televizi. ![Náramkové digitální DCF hodinky](/img/dcf_naramkove.jpg) Automatizovaně se synchronizovaly hodiny pomocí speciálních sítí (systémy matičních a podružných hodin), přenosem signálu po elektrickém vedení, Internetem.
 
-Stále se hledají cesty jak levně obsáhnout co největší okruh uživatelů. **Radiové vysílání DCF 77 je jedna možnost.** **DCF77** je rádiová stanice vysílající časový signál, podle kterého se (pomocí časových značek) hodiny samy nastaví a jdou stále přesně, včetně nastavení na letní čas zpět.
+Stále se hledají cesty jak levně obsáhnout co největší okruh uživatelů. **Radiové vysílání DCF 77 je jedna možnost.** **DCF77** je rádiová stanice vysílající časový signál, podle kterého se (pomocí časových značek) hodiny samy nastaví a jdou stále přesně, včetně nastavení na letní čas a zpět.
 
 Přijímače signálu DCF jsou stále levnější (nejlevnější prodejní cena nepřesahuje příliš 100.- Kč), a tak se postupně upouští od budování speciálních časových sítí v budovách.
 
@@ -53,7 +53,7 @@ Přijímač DCF lze dnes vestavět i do náramkových hodinek. Kdybych si pořiz
 
 Střední hodnota nosného kmitočtu 77,5 kHz se neodchyluje od jmenovité hodnoty více než o 10⁻¹² týdně. Relativní nepřesnost za více než 100 dní je pouze 2·10⁻¹³. Provádět měření přesnosti za kratší dobu nemá význam, neboť vysílač vysílá za týden pouze 77 500 × 3600 × 24 × 7 = 4,6872 × 10¹⁰ sinusových kmitů. ![Ručičkové hodiny s budíkem a projektorem DCF-77](/img/dcf_kombinace.jpg) Aby bylo kontrolní měření prováděno s přesností 10⁻¹², musí rozeznat 1/20 periody za týden. Dlouhodobá přesnost 2 × 10⁻¹³ odpovídá při 77,5 kHz jednomu kmitu za dva roky.
 
-Kódování časové informace je prováděno pulzně šířkovou modulací, poklesem amplitudy nosné na 25 % na začátku každé sekundy. Klíčování je synchronizováno fázovou synchronizací s nosnou a odpovídá na 10 mikrosekund přesně úřední časové stupnici fyzikálně technického ústavu v Braunschweigu (PTB - Physikalisch-Technischen Bundesanstalt).
+Kódování časové informace je prováděno pulzně šířkovou modulací, poklesem amplitudy nosné na 25 % na začátku každé sekundy. Klíčování je synchronizováno fázovou synchronizací s nosnou a odpovídá na 10 mikrosekund přesně úřední časové stupnici fyzikálně technického ústavu v Braunschweigu (PTB - Physikalisch-Technische Bundesanstalt).
 
 Částečně citováno z Wikipedie.
 
@@ -65,7 +65,7 @@ Nejlevnější nové DCF hodiny lze patrně získat zakoupením vestavného modu
 
 **Signál DCF 77** je možné použít **i k synchronizaci systémových hodin počítače**. Potřebujeme k tomu speciální radiový modul. Abychom vyloučili možnou nedostupnost signálu nebo rušení v bezprostřední vzdálenosti od počítače, vestavuje se přijímač signálu do externího zařízení často připojeného na sériový port počítače (RS 232). Vlastní synchronizaci řídí speciální ovladač.
 
-## Jiné vysílače:USA WWVB, Japonsko JJY, Čína BPC, Velká Británie MSF
+## Jiné vysílače: USA WWVB, Japonsko JJY, Čína BPC, Velká Británie MSF
 
 ![Hodinky EH-23GA](/img/WWVB/EH-23GA.jpg)
 
@@ -73,9 +73,9 @@ Na obrázku vpravo jsou hodinky La Crosse Technology E. Howard EH-23GA Gold Atom
 
 ## Simulátory či emulátory časových vysílačů
 
-Alespoň nouzovým řešením by mohl být simulátor či emulátor vysílače. V nejjednodušším případě mobilní telefon s vhodnou aplikací. Telefon nastaví svůj čas třeba dle GPS signálu a odvysílá potřebnou kódovou informaci prostřednictvím cívky reproduktoru. Přestože chytrý telefon není radiový vysílač, lze uvažovat o tom, že reproduktor telefonu kromě zvuku vysílá i nějaké radiové vlny, které hodiny případně samotná přijímací anténa zachytí. Apky emulující vysílač asi najdeme pro různé druhy chytrých telefonů. Na svém telefonu mám aplikace typu "Clock Wawe" pro WWVB i DCF77.
+Alespoň nouzovým řešením by mohl být simulátor či emulátor vysílače. V nejjednodušším případě mobilní telefon s vhodnou aplikací. Telefon nastaví svůj čas třeba dle GPS signálu a odvysílá potřebnou kódovou informaci prostřednictvím cívky reproduktoru. Přestože chytrý telefon není radiový vysílač, lze uvažovat o tom, že reproduktor telefonu kromě zvuku vysílá i nějaké radiové vlny, které hodiny případně samotná přijímací anténa zachytí. Apky emulující vysílač asi najdeme pro různé druhy chytrých telefonů. Na svém telefonu mám aplikace typu "Clock Wave" pro WWVB i DCF77.
 
-Lze jít i jinou cestou. Na internetu jsou návody, jak si vyrobit vlastní synchronizační vysílač například na [jednočipovém zařízené](https://hackaday.com/2014/03/22/build-your-own-radio-clock-transmitter/). Více o tom třeba na [WWVB transmitter](https://sites.google.com/site/cisc071jc/public/experiments/wwvb-transmitter). Samozřejmě, že výkon musí být natolik omezený, aby se tato časová informace nešířila dál než do nastavovaných hodinek. Za jakých podmínek je to povoleno uvádí závěr článku v předchozím odkazu. Asi nejvíc mě oslovil návod na [μWWVB: Malá stanice WWVB](https://www.anishathalye.com/2016/12/26/micro-wwvb/). μWWVB je stojan na hodinky, který automaticky nastavuje čas na položených náramkových hodinkách. Systém získává správný čas pomocí GPS (případně z internetu) a nastavuje rádiem řízené hodiny emulováním amplitudově modulovaného časového signálu.
+Lze jít i jinou cestou. Na internetu jsou návody, jak si vyrobit vlastní synchronizační vysílač například na [jednočipovém zařízení](https://hackaday.com/2014/03/22/build-your-own-radio-clock-transmitter/). Více o tom třeba na [WWVB transmitter](https://sites.google.com/site/cisc071jc/public/experiments/wwvb-transmitter). Samozřejmě, že výkon musí být natolik omezený, aby se tato časová informace nešířila dál než do nastavovaných hodinek. Za jakých podmínek je to povoleno uvádí závěr článku v předchozím odkazu. Asi nejvíc mě oslovil návod na [μWWVB: Malá stanice WWVB](https://www.anishathalye.com/2016/12/26/micro-wwvb/). μWWVB je stojan na hodinky, který automaticky nastavuje čas na položených náramkových hodinkách. Systém získává správný čas pomocí GPS (případně z internetu) a nastavuje rádiem řízené hodiny emulováním amplitudově modulovaného časového signálu.
 
 Jako pamětník si vzpomínám na klasické rádio schopné mimo jiné přijímat i tyto vysílače na dlouhých vlnách a předat časovou informaci do hodinek vložených do komůrky v rádiu. Citlivost přijímače v hodinkách nemusela být velká. Kdyby někdo tušil, jaká značka to byla, osvěžte prosím mou paměť.
 
@@ -89,6 +89,6 @@ Obě vysílací antény jsou vertikální všesměrové antény s horním zatí�
 
 ![generátor časového signálu DCF77 v Mainflingenu — od konce října 2006 nové zařízení založené na třech atomových hodinách poskytujících standardní frekvenci 77,5 kHz, redundantní logické řízení a nepřerušitelné zdroje napájení](/img/dcf77_steuer.jpg)
 
-Generování signálu DCF77 a jeho monitorovací a řídicí funkce jsou od konce října 2006 založeny na zcela novém zařízení. Tři atomové hodiny poskytují standardní frekvenci, ze které se generuje nosná frekvence, 77,5 KHz, a časový kód. Redundantní logické řízení musí zajistit bezchybné šíření časových informací. Hodiny a jednotky generování signálu jsou připojeny k nepřerušitelným zdrojům napájení, které zaručují spolehlivou nepřetržitou generování signálu.
+Generování signálu DCF77 a jeho monitorovací a řídicí funkce jsou od konce října 2006 založeny na zcela novém zařízení. Tři atomové hodiny poskytují standardní frekvenci, ze které se generuje nosná frekvence, 77,5 kHz, a časový kód. Redundantní logické řízení musí zajistit bezchybné šíření časových informací. Hodiny a jednotky generování signálu jsou připojeny k nepřerušitelným zdrojům napájení, které zaručují spolehlivou nepřetržité generování signálu.
 
 Více informací o vysílači, jeho kontextu a obecných principech viz odkazy v sekci **Reference** pod článkem.

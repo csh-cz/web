@@ -11,7 +11,7 @@ tags:
   - 1800s
   - cesko
   - praha
-tldr: 'Největší česká průmyslová přehlídka 19. století v Praze. 17 vystavovatelů; centrem byla firma L. Hainz s věžními hodinami o 1400 dílcích. Datace pro Jana Mareše a Karla Adamce.'
+tldr: 'Největší česká průmyslová přehlídka 19. století v Praze. 18 vystavovatelů; centrem byla firma L. Hainz s věžními hodinami o 1400 dílcích. Datace pro Jana Mareše a Karla Adamce.'
 manualEdit: true
 originalUrl: "https://hodinarium-eu.pages.dev/zajimavosti/jubilejni-vystava-zemska-1891-hodinari"
 lastModified: "2026-12-28"
@@ -24,7 +24,7 @@ V roce **1891** se v Praze konala **Zemská jubilejní výstava království Če
 > „Výroba hodin zastoupena byla zdařile v pravém křídle paláce průmyslového, kde množství přesných a krásně pracovaných výrobků toho druhu kupilo se kolem velkolepé exposice věžních hodin Hainzových.“
 > — *Jubilejní výstava zemská království Českého v Praze 1891.* Hodinářský oddíl. [Google Books `S9tvQy_8o8EC`]
 
-Tento jediný dochovaný popis hodinářské sekce poskytuje **vzácný snímek české hodinářské scény** koncem 19. století — 17 jmen s konkrétními exponáty, doložené roky aktivity a typologie produkce.
+Tento jediný dochovaný popis hodinářské sekce poskytuje **vzácný snímek české hodinářské scény** koncem 19. století — 18 vystavovatelů s konkrétními exponáty, doložené roky aktivity a typologie produkce.
 
 ## Statistický kontext
 
@@ -55,7 +55,7 @@ To dokumentuje **osminásobný růst počtu hodinářů v Čechách mezi lety 17
 | **[Jan Mareš](/hodinari/jan-mares)** | Poděbrady | „čtvrťovým strojem pro věžní hodiny“ |
 | **[Karel Adamec](/hodinari/karel-adamec)** | Čáslav | „dva čistě provedené vzorné stroje věžní“ |
 
-Pro oba je rok **1891 nejstarší jistá datace zralé dílny** — Mareše dosud v soupisu věžních hodin máme od roku 1886 (Slověč), Adamec až od 1910 (Čáslav).
+Pro Karla Adamce je rok **1891 nejstarší jistá datace zralé dílny** — litomyšlský orloj je z roku 1907 a stroj v Čáslavi z roku 1910. Jana Mareše máme v soupisu věžních hodin už od roku 1886 (Slověč).
 
 ### Astronomické a komplikované hodiny
 
@@ -73,7 +73,7 @@ Pro oba je rok **1891 nejstarší jistá datace zralé dílny** — Mareše dosu
 
 ### Hodiny s technickými kuriozitami
 
-Skupina hodinářů ze středních Čech vystavila **hodiny natahované jednou za rok** — kategorie obdivovaná v 19. století jako vrchol mechanické přesnosti (velké pero/závaží + úsporné soukolí):
+Skupina hodinářů ze středních a východních Čech vystavila **hodiny natahované jednou za rok** — kategorie obdivovaná v 19. století jako vrchol mechanické přesnosti (velké pero/závaží + úsporné soukolí):
 
 - **[Petr Hajný (hodinář) + Jos. Patera (truhlář), Jičín](/hodinari/hajny-patera)** — společný výrobek úhledných kyvadlových hodin
 - **[Lad. Plný, Kolín](/hodinari/ladislav-plny)** — podobný typ

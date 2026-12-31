@@ -15,7 +15,7 @@ sourceCharset: "utf-8"
 scrapedAt: "2026-06-07T15:00:00.000Z"
 manualEdit: true
 year: 2016
-tldr: 'Čtyři pozoruhodné stroje jezuity Johanna Kleina (1684–1762) ze správce matematického kabinetu Klementina — tychonské a koperníkovské planetní hodiny 1751–52, geografické hodiny 1738–54 v Praze a jejich drážďanský pendant pro Friedricha Augusta III. Pařízek 2016 přebírá historiografii od Steplinga 1751 po dnešní stav a doplňuje aktuální fotografie. Porcelánové polokoule vyrobil český jezuita Ignatz Sichelbarth z Pekingu.'
+tldr: 'Čtyři pozoruhodné stroje jezuity Johanna Kleina (1684–1762) ze správce matematického kabinetu Klementina — tychonské a koperníkovské planetní hodiny 1751–52, geografické hodiny 1738–54 v Praze a jejich drážďanský pendant pro krále Augusta III. Pařízek 2016 přebírá historiografii od Steplinga 1751 po dnešní stav a doplňuje aktuální fotografie. Porcelánové polokoule vyrobil český jezuita Ignatz Sichelbarth z Pekingu.'
 references:
   - title: "Astronomické a geografické hodiny Johanna Kleina"
     autor: "Patrik Pařízek"
@@ -101,9 +101,9 @@ references:
 
 ## Stručně
 
-Čtyři pozoruhodné stroje **[Johanna Kleina (1684–1762)](/hodinari/johann-klein)**, jezuity a správce matematického kabinetu pražského Klementina, představují vrchol českého barokního hodinářského umění s astronomicko-edukačním zaměřením. Tři z nich — **tychonské planetní hodiny (1751)**, **koperníkovské planetní hodiny (1752)** a **pražské geografické hodiny (1738–1754)** — jsou dodnes ve sbírce **Národní knihovny ČR** v Klementinu. Čtvrtý exemplář — **drážďanské geografické hodiny (1750–1754)** pro polského krále Friedricha Augusta III. — je v **Mathematisch-Physikalischer Salon v Drážďanech**.
+Čtyři pozoruhodné stroje **[Johanna Kleina (1684–1762)](/hodinari/johann-klein)**, jezuity a správce matematického kabinetu pražského Klementina, představují vrchol českého barokního hodinářského umění s astronomicko-edukačním zaměřením. Tři z nich — **tychonské planetní hodiny (1751)**, **koperníkovské planetní hodiny (1752)** a **pražské geografické hodiny (1738–1754)** — jsou dodnes ve sbírce **Národní knihovny ČR** v Klementinu. Čtvrtý exemplář — **drážďanské geografické hodiny (1750–1754)** pro polského krále Augusta III. — je v **Mathematisch-Physikalischer Salon v Drážďanech**.
 
-Tento článek představuje čtvero mimořádných hodin z hlediska umělecko-řemeslného a technického zpracování a porovnává aktuální stav strojů se stavem v době jejich vzniku.
+Tento článek představuje čtvery mimořádné hodiny z hlediska umělecko-řemeslného a technického zpracování a porovnává aktuální stav strojů se stavem v době jejich vzniku.
 
 ## Dosavadní poznatky
 
@@ -113,7 +113,7 @@ Linie pramenů o Kleinových hodinách začíná u **Josepha Steplinga**, ředit
 
 Fundamentálním manuálem zůstává **Georg Joseph Böhm** — první vydání *Die sogenannten kunst-uhren* (1863) bylo v roce **1908** Artistisch-typographickým institutem Carla Bellmanna rozšířeno o Weinekův životopis a **fotografie samotného Bellmanna z roku 1907**. Tyto fotografie jsou dodnes nejlepším důkazem stavu strojů na začátku 20. století.
 
-Moderní vlna zájmu přichází s **Grötzschem** (drážďanský exemplář, 1964), **Stanislavem Michalem** (1996 a 2002), **Radkem Kynčlem** (fotografický atlas 2008) a popularizačním článkem **Martina Šolce** v *Dějinách a současnosti* (2014). Patrikova studie z roku **2016** přebírá tuto linii a doplňuje současné fotografie z archivu NTM (2015).
+Moderní vlna zájmu přichází s **Grötzschem** (drážďanský exemplář, 1964), **Stanislavem Michalem** (1996 a 2002), **Radkem Kynčlem** (fotografický atlas 2008) a popularizačním článkem **Martina Šolce** v *Dějinách a současnosti* (2014). Pařízkova studie z roku **2016** přebírá tuto linii a doplňuje současné fotografie z archivu NTM (2015).
 
 ## Johann Klein (1684–1762)
 
@@ -194,7 +194,7 @@ Inspirací byla **Homannova rytina** *„Geographische Universal-Zeig und Schlag
 
 ## Drážďanské geografické hodiny (1750–1754)
 
-Čtvrtý Kleinův stroj — geografické hodiny zhotovené pro polského krále a saského kurfiřta **Friedricha Augusta III.** Dochovaný v **Mathematisch-Physikalischer Salon, Staatliche Kunstsammlungen Dresden** (inv. č. D IV d 3).
+Čtvrtý Kleinův stroj — geografické hodiny zhotovené pro polského krále **Augusta III.** (jako saský kurfiřt Friedrich August II.). Dochovaly se v **Mathematisch-Physikalischer Salon, Staatliche Kunstsammlungen Dresden** (inv. č. D IV d 3).
 
 ### Rozdíly oproti pražskému exempláři
 

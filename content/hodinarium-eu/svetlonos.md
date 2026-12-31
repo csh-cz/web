@@ -17,7 +17,7 @@ tldr: 'Čtyřmetrová socha v Sezimově Ústí coby horizontální sluneční ho
 
 Sluneční hodiny symbolizují sepětí člověka s přírodou. Proto jsem rád, že například i v Sezimově Ústí byla postavena nová čtyřmetrová **socha Strážce času - artefakt s funkcí [slunečních hodin](/slovnik/slunecni-hodiny)**. (Web autora [**zde**](http://www.gibbus.cz/)). Podrobnější informace hodinářské najdete i v [**katalogu**](https://astro.mff.cuni.cz/mira/sh/sh.php) slunečních hodin. Jsem rád že hodiny byly postaveny i přes rozporuplné reakce, které to vyvolalo.
 
-Kupodivu polemika o vhodnosti této sochy probírá také otázku, jaký čas vlastně [sluneční hodiny](/slovnik/slunecni-hodiny) mají ukazovat. Fotografie Strážce času byla pořízena 12.3.2007 v 11:03. Stín ukazuje přibliž 10:50 a nachází se před čárou rovníku. Údaj odpovídá místnímu slunečnímu času.
+Kupodivu polemika o vhodnosti této sochy probírá také otázku, jaký čas vlastně [sluneční hodiny](/slovnik/slunecni-hodiny) mají ukazovat. Fotografie Strážce času byla pořízena 12.3.2007 v 11:03. Stín ukazuje přibližně 10:50 a nachází se před čárou rovníku. Údaj odpovídá místnímu slunečnímu času.
 
 Vytrženo z diskuse na www.sezimovousti.cz: *"Hodiny které ukazují špatný čas jsou prostě špatné."* .... *" Pokud Vám přesně jdoucí hodiny připadají jako porušování přírodních zákonů, doporučuji Vám odborné vyšetření Vašeho duševního stavu od MUDr. Cimického."* .....
 
@@ -31,17 +31,17 @@ Podstatnější korekci musíme udělat podle **časové rovnice**, která urču
 
 Korekce na případný letní čas už je jednoduchá. Plus jedna hodina v době platnosti letního času.
 
-Zeměpisný posun a posun letního času jsou konstantní a je možné je korigovat natočením číselníku. Korekce podle časové rovnice je složitější křivka jménem analema. Lze ji nakreslit na číselník, nebo podle ní tvarovat ukazatel. Čas je pak odečítán v části křivky příslušné k určitému datu v roce. Pozorovatel je v dost obtížné situaci, protože musí rozhodující bod určit obvykle podle znamení zvěrokruhu.
+Zeměpisný posun a posun letního času jsou konstantní a je možné je korigovat natočením číselníku. Korekce podle časové rovnice je složitější křivka jménem analema. Lze ji nakreslit na číselník, nebo podle ní tvarovat ukazatel. Čas je pak odečítán v části křivky příslušné k určitému datu v roce. Pozorovatel je v dosti obtížné situaci, protože musí rozhodující bod určit obvykle podle znamení zvěrokruhu.
 
 Z úcty k tradici si myslím, že sluneční hodiny mají ukazovat pravý sluneční čas příslušný k stanovišti. Korekci podle časové rovnice by měla usnadňovat vhodná [**tabulka**](/img/slunecni/tab_rovnice.gif). Kdyby taková byla i u Strážce času, nebylo by možné remcat na to, že socha ukazuje špatně. (Ačkoliv. Remcat je možné vždy.)
 
 **Dodatek srpen 2009.** Nevím, zda remcání pomohlo, ale nyní již u Strážce času dvě vysvětlující tabulky jsou.
 
-[![Vysvětlující tTabulka u Strážce času](/img/slunecni/tabulka_svetlonos1.jpg)](/img/slunecni/f/tabulka_svetlonos1.jpg)
+[![Vysvětlující tabulka u Strážce času](/img/slunecni/tabulka_svetlonos1.jpg)](/img/slunecni/f/tabulka_svetlonos1.jpg)
 
-[![Vysvětlující tTabulka u Strážce času](/img/slunecni/tabulka_svetlonos2.jpg)](/img/slunecni/f/tabulka_svetlonos2.jpg)
+[![Vysvětlující tabulka u Strážce času](/img/slunecni/tabulka_svetlonos2.jpg)](/img/slunecni/f/tabulka_svetlonos2.jpg)
 
-Tabulky jednak uvádějí základní informace o "největších slunečních horizontálních hodinách v České republice s číselníkem 20 x 21 m vybudovaných v Sezimově Ústí v roce 2005. Hodiny se nacházejí ve výšce 412, n.m. a ukazují pravý sluneční čas odpovídající poloze 14° 41' východní zeměpisné délky a 49° 24' severní šířky.
+Tabulky jednak uvádějí základní informace o "největších slunečních horizontálních hodinách v České republice s číselníkem 20 x 21 m vybudovaných v Sezimově Ústí v roce 2005. Hodiny se nacházejí ve výšce 412 m n. m. a ukazují pravý sluneční čas odpovídající poloze 14° 41' východní zeměpisné délky a 49° 24' severní šířky.
 
 Dále jsou na tabulkách vyčísleny časové odchylky po 15 dnech a zároveň je tato závislost zobrazena jako graf.
 

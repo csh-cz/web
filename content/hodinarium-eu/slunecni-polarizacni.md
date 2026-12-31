@@ -26,7 +26,7 @@ Sluneční hodiny zcela nového typu jsou založeny na jevu polarizace světla. 
 
 Polarizační rovinu můžeme zjišťovat natáčením polarizačního filtru. Určení minima nebo maxima procházejícího světla je ovšem u ploché křivky v praxi obtížné. Oko se přizpůsobuje, tak změnu někdy ani nepozorujeme.
 
-Pan Bradley Schaefer navrhl vložit před filtr proužek celofánu. Celofán je optické prostředí anizotropní. Jedním z důsledků je, že celofán stáčí rovinu polarizace. Při otáčení soustavy nastává minimum či maximum v části za proužkem celofánu při jiném natočení než bez něj. Oko dokáže dobře porovnat rozdíl jasu. Určení natočením celé soustavy tak, aby jas byl v obou částech stejný, je poměrně přesné. Za předpokladu orientace hodin k severnímu pólu oblohy lze z natočení přímo odečíst pravý sluneční čas s přesností několika minut.
+Pan Bradley Schaefer navrhl vložit před filtr proužek celofánu. Celofán je optické prostředí anizotropní. Jedním z důsledků je, že celofán stáčí rovinu polarizace. Při otáčení soustavy nastává minimum či maximum v části za proužkem celofánu při jiném natočení než bez něj. Oko dokáže dobře porovnat rozdíl jasu. Určení natočení celé soustavy tak, aby jas byl v obou částech stejný, je poměrně přesné. Za předpokladu orientace hodin k severnímu pólu oblohy lze z natočení přímo odečíst pravý sluneční čas s přesností několika minut.
 
 Je to celé poněkud složitější. Pokud vás alespoň trochu zajímá fyzika a jevy kolem polarizace světla a dvoujlomu vyhledejte si informace na slova polarizace a celofán.
 

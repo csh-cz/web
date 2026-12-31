@@ -18,7 +18,7 @@ references:
   - title: Royal Observatory Greenwich — Royal Museums Greenwich
     url: https://www.rmg.co.uk/royal-observatory
     type: odkaz
-tldr: Klíčové místo historie navigace u Londýna chová Harrisonovy mořské chronometry H1–H4, prochází jím nultý poledník a definuje se zde GMT. Součástí areálu je i Národní námořní muzeum s největší sbírkou slunečních hodin.
+tldr: Klíčové místo historie navigace v Londýně chová Harrisonovy mořské chronometry H1–H4, prochází jím nultý poledník a definuje se zde GMT. Součástí areálu je i Národní námořní muzeum s největší sbírkou slunečních hodin.
 ---
 
-Královská observatoř Greenwich u Londýna — Harrisonovy mořské [chronometry](/slovnik/chronometr) H1—H4, nultý poledník, GMT. Klíčová instituce pro historii navigace a měření času. Součástí komplexu je Národní námořní muzeum (NMM) s největší sbírkou [slunečních hodin](/slovnik/slunecni-hodiny) na světě.
+Královská observatoř Greenwich v Londýně — Harrisonovy mořské [chronometry](/slovnik/chronometr) H1—H4, nultý poledník, GMT. Klíčová instituce pro historii navigace a měření času. Součástí komplexu je Národní námořní muzeum (NMM) s největší sbírkou [slunečních hodin](/slovnik/slunecni-hodiny) na světě.

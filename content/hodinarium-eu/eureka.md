@@ -20,7 +20,7 @@ Tento zajímavý typ hodin sestrojil Timothy Bernard Powers v New Yorku na poč�
 
 Hodiny jsou nápadné velkou [setrvačkou](/slovnik/setrvacka) (průměr až 8 cm), pohybující se v kuličkových ložiscích, což je pohledově značně atraktivní. Na příčce [setrvačky](/slovnik/setrvacka) je navinut elektromagnet, do něhož je přes pružný kontakt přiváděn elektrický impulz. Napájení je 1,5V.
 
-Přenos časové informace se na ručkové [soukolí](/slovnik/soukoli) přenáší lomenou pákou, mající na jednom konci kladku, která kopíruje povrch excentrického válečku, nalisovaného na ose setrvačky. Druhý konec páky má zobáček, který postrkuje ozubené kolo ručkového soukolí.
+Časová informace se na ručkové [soukolí](/slovnik/soukoli) přenáší lomenou pákou, mající na jednom konci kladku, která kopíruje povrch excentrického válečku, nalisovaného na ose setrvačky. Druhý konec páky má zobáček, který postrkuje ozubené kolo ručkového soukolí.
 
 Některá další provedení například na stránce [www.davewestclocks.co.uk/bulle-and-Eureka/bulle.html](https://web.archive.org/web/20150508184207/http://www.davewestclocks.co.uk/bulle-and-Eureka/bulle.html)
 

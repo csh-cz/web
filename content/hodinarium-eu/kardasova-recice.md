@@ -26,9 +26,9 @@ Citace pramenů:
 
 V třídílném Mistopisu Řečice Kardašovy vydaném cca před 80 lety se píše: "*...Velmi zajímavou historii mají věžní hodiny, které obec v roce 1824 koupila za 246 zl. vídeňských z J. Hradce.* *Výzkumem dr. V. Rosického bylo zjištěno, že tyto hodiny jsou unikátní památkou, neboť je zhotovil **bez jakýchkoliv pochybností pražský hodinář mistr Hanuš**. Zprvu šlo bezesporu o vřetenové hodiny, které byly r. 1802 přepracovány na kyvadlové...*".
 
-- PROTI: Zikmundov Winter: " ... o moravských novokřtěnských hodinářích za obchodem cestujících po českém jihu, bývají v pramenech zmínky. Jeden z takových "taufarů" zavinil, že v r. 1604 Jindřichohradečtí rozházeli svůj starodávný orloj (z r. 1493), neboť taufar oznámil, že nestojí za spravení, a že při něm již zprvopočátku dobrý mistr nebyl a žádné proporcí neudělal. Udělal tedy hodinář novokřtěnec orloj nový. Nepříznivý soud Tauferův lze vyložit jen tím, že "moderní" hodinář starodávnému orloji už nerozumněl. ...."
+- PROTI: Zikmund Winter: " ... o moravských novokřtěnských hodinářích za obchodem cestujících po českém jihu, bývají v pramenech zmínky. Jeden z takových "taufarů" zavinil, že v r. 1604 Jindřichohradečtí rozházeli svůj starodávný orloj (z r. 1493), neboť taufar oznámil, že nestojí za spravení, a že při něm již zprvopočátku dobrý mistr nebyl a žádné proporcí neudělal. Udělal tedy hodinář novokřtěnec orloj nový. Nepříznivý soud Tauferův lze vyložit jen tím, že "moderní" hodinář starodávnému orloji už nerozumněl. ...."
 
-    Článek: Karl Fischer Die Uhrmacher in Böhmen und Möhren informaci přejímá: Koncem 16. století již tyto hodiny nešly. Roku 1604 byl požádán taufar (pozn. překl. taufar - novokřtěnec, často cestující hodinář), zda by bylo možné staré hodiny opravit, či zda vyrobit hodiny nové. Hodinář po prohlídce hodin vysvětlil, že "hodiny předchozí mistr vyrobil s tak nedobrými a nesprávnými proporcemi, že by jejich oprava byla příliš nákladná”. Městská rada Nového města tedy nechala hodiny Mistra Hanuše, na základě názoru tohoto novokřtěnce o “nedobrých proporcích”, dáti do starého železa a objednala si hodiny nové. (Městský archiv Nového města pražského, Manuale d. Rathauses f. 1604, fol. 131.)
+    Článek: Karl Fischer Die Uhrmacher in Böhmen und Mähren informaci přejímá: Koncem 16. století již tyto hodiny nešly. Roku 1604 byl požádán taufar (pozn. překl. taufar - novokřtěnec, často cestující hodinář), zda by bylo možné staré hodiny opravit, či zda vyrobit hodiny nové. Hodinář po prohlídce hodin vysvětlil, že "hodiny předchozí mistr vyrobil s tak nedobrými a nesprávnými proporcemi, že by jejich oprava byla příliš nákladná”. Městská rada Nového města tedy nechala hodiny Mistra Hanuše, na základě názoru tohoto novokřtěnce o “nedobrých proporcích”, dáti do starého železa a objednala si hodiny nové. (Městský archiv Nového města pražského, Manuale d. Rathauses f. 1604, fol. 131.)
 
 Zdá se, že Rosický ani Loriš o stavbě nových hodin v roce 1604 nevěděli a na stáří hodin usuzovali jen na základě jim známým písemným pramenů. ![stroj v Kardašově Řečici](/img/vez/KR_stroj.jpg)
 
@@ -44,7 +44,7 @@ V roce 1822 byla v Jindřichově Hradci zbořena městská brána, zvaná Pražs
 
 ## Nová etapa
 
-Když v roce 2012 v Kardašově Řečici začali řešit modernizaci radnice, vzpomněli si i na staré hodiny. Nechali je snést z věže a kompletně restaurovat. Ve věži jejich funkci již dlouho zastává moderní stroj. Jsou nyní ve skleněném výklenku modernizované radnice. Za skleněným číselníkem ním je restaurovaný starý věžní stroj. Stroj je sice po restaurování schopen chodu, ale ručkami neotáčí. (Klikněte si na obrázek a uvidíte vnitřní pohled.)
+Když v roce 2012 v Kardašově Řečici začali řešit modernizaci radnice, vzpomněli si i na staré hodiny. Nechali je snést z věže a kompletně restaurovat. Ve věži jejich funkci již dlouho zastává moderní stroj. Jsou nyní ve skleněném výklenku modernizované radnice. Za skleněným číselníkem je restaurovaný starý věžní stroj. Stroj je sice po restaurování schopen chodu, ale ručkami neotáčí. (Klikněte si na obrázek a uvidíte vnitřní pohled.)
 
 ### Krátký popis
 

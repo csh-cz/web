@@ -18,9 +18,9 @@ tldr: 'Středověký přístroj na určení nočního času z natočení Velkéh
 ---
 ![princip měření](/img/nocturnal/princip_mereni.jpg)
 
-Ve dne k určení času slouží [sluneční hodiny](/slovnik/slunecni-hodiny). V noci bylo možné k určení času využít postavení hvězd. Noční hodiny ovšem neukazují sami. Bylo třeba nějakým přístrojem postavení hvězd změřit. I když byl noční chod hvězd znám již od starověku, zmínky o přístroji pro noční měření času byly nalezeny až ve středověku. Nejstarší obrázek představující použití takového NOCTURNALU je až v rukopise datovaném do 12. století. Uvedený dřevoryt je ze 16. století. Jako kuriozita se nocturnal vyrábí dodnes.
+Ve dne k určení času slouží [sluneční hodiny](/slovnik/slunecni-hodiny). V noci bylo možné k určení času využít postavení hvězd. Noční hodiny ovšem neukazují samy. Bylo třeba nějakým přístrojem postavení hvězd změřit. I když byl noční chod hvězd znám již od starověku, zmínky o přístroji pro noční měření času byly nalezeny až ve středověku. Nejstarší obrázek představující použití takového NOCTURNALU je až v rukopise datovaném do 12. století. Uvedený dřevoryt je ze 16. století. Jako kuriozita se nocturnal vyrábí dodnes.
 
-Nocturnal je přístroj k určení místního času na základě natočení referenční hvězdy vůči Polárce. Nejčastěji používanou referenční hvězdou je beta Velkého vozu. Jako referenční hvězda může být použita také alfa Cassiopei, protože je proti souhvězdí Velkého vozu natočená skoro o 180° a některých obdobích může být lépe vidět.
+Nocturnal je přístroj k určení místního času na základě natočení referenční hvězdy vůči Polárce. Nejčastěji používanou referenční hvězdou je beta Velkého vozu. Jako referenční hvězda může být použita také alfa Cassiopei, protože je proti souhvězdí Velkého vozu natočená skoro o 180° a v některých obdobích může být lépe vidět.
 
 Princip nocturnalu je velmi jednoduchý. Spojnice Polárky a referenční hvězdy v "zadním kole" Velkého vozu je považována za hodinovou ručičku místního hvězdného času ve 24 hodinovém dělení. Je dobré si uvědomit, že zdánlivá rotace oblohy je proti směru hodinových ručiček. Proto i stupnice na nocturnalu je v opačném směru než u běžných hodin.
 
@@ -30,15 +30,15 @@ Správné nastavení číselníku nocturnalu je nutné denně upravit, protože 
 
 ![torzo nocturnalu](/img/nocturnal/aukro_nocturnal.jpg)
 
-Protože získáváme pravý místní čas, je dnes ještě potřeba ho převést na pásmový čas. Naměřená údaj je nutné korigovat o vzdálenost lokality od určujícího poledníku pásmového času. Nocturnal samostatnou stupnici nemá, protože vznikal daleko dříve než byl pásmový čas zaveden. Platí však, že posuv o jeden stupeň od poledníku je přibližně jeden den v kalendáři, takže lze snadno nastavit obě korekce současně. Vliv případného letního času již připočítáme sami, nebo zkusíme posun o 15 dní. Výhodou je, že nedochází k nelineárnímu posunu, jako u přepočtu pravého slunečního času, kdy do korekce musíme zahrnout ještě časovou rovnici ve tvaru analémy.
+Protože získáváme pravý místní čas, je dnes ještě potřeba ho převést na pásmový čas. Naměřený údaj je nutné korigovat o vzdálenost lokality od určujícího poledníku pásmového času. Nocturnal samostatnou stupnici nemá, protože vznikal daleko dříve než byl pásmový čas zaveden. Platí však, že posuv o jeden stupeň od poledníku je přibližně jeden den v kalendáři, takže lze snadno nastavit obě korekce současně. Vliv případného letního času již připočítáme sami, nebo zkusíme posun o 15 dní. Výhodou je, že nedochází k nelineárnímu posunu, jako u přepočtu pravého slunečního času, kdy do korekce musíme zahrnout ještě časovou rovnici ve tvaru analémy.
 
 Nocturnal se vyskytuje v mnoha provedeních. [Pomocí Google je na Internetu můžeme vyhledat.](https://www.google.com/search?q=astronomical%20nocturnal&tbm=isch&tbs=rimg%3ACS4i4LSYrfXiImDpG90hZ6vqZv8KyDc7oravo4W9RekJ3gliD0t375ca9A8ppdB0qegoDINJabW6oFcsZ9wWMuLikYZJ8XyC4Yswc_1rs3l9JVEhYRYg8vKlUYrXG7KSGVjkIyRsExyEhPXoqEgnpG90hZ6vqZhF8uFV5LdF4PioSCf8KyDc7oravEUaZMLgjMfPeKhIJo4W9RekJ3gkR10nMc6fdyaAqEgliD0t375ca9BGsViEaEWO7LCoSCQ8ppdB0qegoERi2yf1voX-dKhIJDINJabW6oFcRqZlv1lQFDlsqEgksZ9wWMuLikRHFhOvUTnShfCoSCYZJ8XyC4YswEZQf5KMgqm5uKhIJc_1rs3l9JVEgRECfi6tfCeskqEglYRYg8vKlUYhHKQCVz6BYTFyoSCbXG7KSGVjkIEW8nr6Ta6rlaKhIJyRsExyEhPXoRLvSDxDQUr5Vhi0gX-FNarLE&rlz=1C1CHWL_csCZ847CZ847&hl=cs&ved=0CAIQrnZqFwoTCMDBxPfD9ugCFQAAAAAdAAAAABAM&biw=1344&bih=571)
 
 ## Náš exemplář
 
-V našich sbírkách je [mosazný fragment nocturnalu](/sbirka/karta/inv-A79-nocturnal-mosazny) nejasné datace. Na první pohled je vidět, že je dole ulomené "držadlo". Tím se znesnadněno použití přístroje. (Princip si lze prohlédnout i na našem [lepenkovém modelu](/sbirka/karta/inv-A83-nocturnal).)
+V našich sbírkách je [mosazný fragment nocturnalu](/sbirka/karta/inv-A79-nocturnal-mosazny) nejasné datace. Na první pohled je vidět, že je dole ulomené "držadlo". Tím je znesnadněno použití přístroje. (Princip si lze prohlédnout i na našem [lepenkovém modelu](/sbirka/karta/inv-A83-nocturnal).)
 
-Na vnější stupnici rozdělené na 12 měsíců je jednopísmenové označení odpovídající latinským názvům měsíců. Nikomu patrně nevadilo, že zkratky měsíců se často opakují. Na obrázku nocturnal nastaven začátek května. Velkým otvorem je zároveň vidět platné znamení, zde znamení Býka ♉. Konstrukce počítá pouze s jednou referenční hvězdou.
+Na vnější stupnici rozdělené na 12 měsíců je jednopísmenové označení odpovídající latinským názvům měsíců. Nikomu patrně nevadilo, že zkratky měsíců se často opakují. Na obrázku je na nocturnalu nastaven začátek května. Velkým otvorem je zároveň vidět platné znamení, zde znamení Býka ♉. Konstrukce počítá pouze s jednou referenční hvězdou.
 
 - Ianuarius — Leden
 - Februarius — Únor
@@ -58,4 +58,4 @@ Od 23. září: Váhy ♎, Štír ♏, Střelec ♐, Kozoroh ♑, Vodnář ♒, 
 
 Vnitřní hodinová stupnice je jen od páté hodiny přes půlnoc k sedmé hodině, tedy uvádí jen noční hodiny. Na jedné straně je 5 až 11, na druhé straně je 1 až 7. Dvanáctka je uprostřed. Jiné nocturnaly mají hodinovou stupnici kompletní i když se ve dne měřit nedá. Střední průhled slouží k zaměření nocturnalu na pól oblohy, respektive na hvězdu Polárku.
 
-Rameno (Alhidáda) po nastavení do směru referenční hvězdy umožní odečíst čas. Srovnal jsem nastavení na fotografii s otáčivou mapou hvězdné oblohy. Rameno je nastaveno tak, jakoby zadní kolo Velkého vozu bylo skoro přesně na severu. To na začátku května nastává přibližně v 8:15. V tomto čase však nocturnal nejde použít, protože Slunce vyšlo již kolem 5:30. Proto je rameno již mimo noční stupnici.
+Rameno (Alhidáda) po nastavení do směru referenční hvězdy umožní odečíst čas. Srovnal jsem nastavení na fotografii s otáčivou mapou hvězdné oblohy. Rameno je nastaveno tak, jako by zadní kolo Velkého vozu bylo skoro přesně na severu. To na začátku května nastává přibližně v 8:15. V tomto čase však nocturnal nejde použít, protože Slunce vyšlo již kolem 5:30. Proto je rameno již mimo noční stupnici.

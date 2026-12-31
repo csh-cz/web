@@ -25,7 +25,7 @@ Objevuje se ale i odlišná technická varianta budicího mechanismu u tohoto ty
 
 Doba buzení se zde nastavuje mosaznou ručkou, kterou se otáčí ve směru šipky na číselníku. Ručka je upevněna na mosazné trubičce, která je volně nasazena na hodinovém kole. Na trubce je v drážce nasazeno rameno a na jejím spodním obvodě je výřez. Celá trubička je potom pružinou přitlačována proti čepu, který je na hodinovém kole.
 
-![švarcvaldský budík bez kroku — vnitřek mechanismu, hnací soukolí přetváří točivý pohyb na kmitavý pomocí vačky, kladívko rozeznívá zvonek věžního tvaru nad skříňkou](/img/budiky1/budik_schw3.jpg)Ke spuštění buzení dochází v okamžiku, kdy čep zapadne do výřezu a tím se trubička přitlačována pružinou posune směrem dozadu. Dojde tak i k pohybu ramene, které odblokuje hnací [soukolí](/slovnik/soukoli).
+![švarcvaldský budík bez kroku — vnitřek mechanismu, hnací soukolí přetváří točivý pohyb na kmitavý pomocí vačky, kladívko rozeznívá zvonek věžního tvaru nad skříňkou](/img/budiky1/budik_schw3.jpg)Ke spuštění buzení dochází v okamžiku, kdy čep zapadne do výřezu a tím se trubička přitlačovaná pružinou posune směrem dozadu. Dojde tak i k pohybu ramene, které odblokuje hnací [soukolí](/slovnik/soukoli).
 
 **Hnací soukolí pomocí vačky přetváří točivý pohyb na pohyb kmitavý a ten pomocí [kladívka](/slovnik/kladivko) rozezní zvonek.** To je dost podstatný rozdíl proti běžným budicím strojům, které používají krokové ústrojí, respektive kotvu a krokové kolo. Systém s krokovým kolem najdeme i u švarcvaldek například [zde.](/konstrukce/budiky1#provedení-u-švarcvaldek)
 
@@ -35,11 +35,11 @@ Doba buzení se zde nastavuje mosaznou ručkou, kterou se otáčí ve směru ši
 
 ## Stroj vyrobený firmou Kienzle
 
-![švarcvaldský budík firmy Kienzle — celkový pohled na číselník se třetí mosaznou ručkou pro nastavení buzení](/img/budiky1/budik_schw8.jpg)![švarcvaldský budík firmy Kienzle — pohled na mechanismus s charakteristickým budicím soukolím](/img/budiky1/budik_schw9.jpg)[![Na zadní straně tohoto stroje je uveden datum prodeje a následných oprav](/img/budiky1/budik_schw10_n.jpg)](/img/budiky1/budik_schw10.jpg)
+![švarcvaldský budík firmy Kienzle — celkový pohled na číselník se třetí mosaznou ručkou pro nastavení buzení](/img/budiky1/budik_schw8.jpg)![švarcvaldský budík firmy Kienzle — pohled na mechanismus s charakteristickým budicím soukolím](/img/budiky1/budik_schw9.jpg)[![Na zadní straně tohoto stroje je uvedeno datum prodeje a následných oprav](/img/budiky1/budik_schw10_n.jpg)](/img/budiky1/budik_schw10.jpg)
 
-Na zadní straně tohoto stroje je uveden datum prodeje a následných oprav.
+Na zadní straně tohoto stroje je uvedeno datum prodeje a následných oprav.
 
-## Stroj doplněn o půlový bicí mechanismus
+## Stroj doplněný o půlový bicí mechanismus
 
 ![švarcvaldský budík doplněný o půlový bicí mechanismus — celkový pohled na rozšířený mechanismus](/img/budiky1/budik_schw11.jpg)
 ![švarcvaldský budík s půlovým bitím — detail kombinace budicího a bicího soukolí](/img/budiky1/budik_schw12.jpg)

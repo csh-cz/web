@@ -43,7 +43,7 @@ Hodinám vytvořeným pro jezdecké závody v roce 1934 z třmenu a kapesních h
 
 ## "Skeletové" švarcvaldky
 
-Cílem jednoduché dostavby hodin vpravo byla snaha prezentovat "skeletový" charakter stroje původních, již kovových, švarcvaldek. Původní stroj včetně skříně je doplněn kovovým číselníkem z jiného, lehce mladšího typu hodin. Průhledná čelní část je krycí cédéčko. Hodiny jsou doplněny novým řetízkem a kopií závaží v podobě trpaslíků. Kyvadlo je vyrobeno z výlisku, který původně zdobil lustr. Přestože do vlastního stroje není nijak zasaženo a hodiny i po létech bez problémů jdou.
+Cílem jednoduché dostavby hodin vpravo byla snaha prezentovat "skeletový" charakter stroje původních, již kovových, švarcvaldek. Původní stroj včetně skříně je doplněn kovovým číselníkem z jiného, lehce mladšího typu hodin. Průhledná čelní část je krycí cédéčko. Hodiny jsou doplněny novým řetízkem a kopií závaží v podobě trpaslíků. Kyvadlo je vyrobeno z výlisku, který původně zdobil lustr. Do vlastního stroje není nijak zasaženo a hodiny i po létech bez problémů jdou.
 
 ## Náramkové sloupkové
 

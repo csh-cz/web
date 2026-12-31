@@ -35,7 +35,7 @@ tldr: 'Bibliografický rozcestník k tématu měření času, hodin a hodinářs
 - Landrock - **Uhren der Sammlung** - 1986
 - Lohlberg, Rolf - **1000 hodinek - Technika - Přesnost - Elegance** - Euromedia, k.s. - Knižní klub v Praze 2008
 - Macháček, Stanislav - [Nález zprávy o vytvoření orloje Starého města roku 1410](/download/MachacekS.pdf) - Zprávy Komise pro dějiny přírodních, lékařských a technických věd Československé akademie věd č. 10 -1962
-- Martínek, Zdeněk - **DĚJINY ČESKOSLOVENSK0HO HODINÁŘSK0HO PRŮMYSLU
+- Martínek, Zdeněk - **DĚJINY ČESKOSLOVENSKÉHO HODINÁŘSKÉHO PRŮMYSLU
     I A II** \- Technické muzeum v Brně a Elton hodinářská a.s. 2009
 - Michal, Stanislav - **Hodiny (od gnómonu k atomovým hodinám)** - SNTL, Praha 1980
     Michal, Stanislav - **Hodiny (od gnómonu k atomovým hodinám)** - SNTL, Praha 1987, 2. přepracované a doplněné vydání
@@ -52,7 +52,7 @@ tldr: 'Bibliografický rozcestník k tématu měření času, hodin a hodinářs
 
 ## Starožitnosti, sběratelství, řemesla
 
-- Halbertsma, Hidde - **Encyklopedie starožitností** - Rebo, Dobřejovice 2OOO
+- Halbertsma, Hidde - **Encyklopedie starožitností** - Rebo, Dobřejovice 2000
 - Janotka, Miroslav, Linhart, Karel - **Zapomenutá řemesla** -vyprávění o lidech a věcech - Svoboda, Praha 1984, prémie Členské knižnice
 - Knápek, Zdeněk, Vláčil, Alois - **Rukověť starožitníka a sběratele** (Hodiny a hodinky...) - Rubico, Olomouc 2002
 - Michal, Stanislav - **Hodinářství a hodináři v českých zemích** - Libri, Praha 2002

@@ -8,7 +8,7 @@
     "year": null,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
-    "wordCount": 298,
+    "wordCount": 296,
     "tags": [
       "digi",
       "gps-rizeno",
@@ -71,11 +71,11 @@
     "title": "Alžběta - 14112 - hlášení přesného času",
     "category": "projekty",
     "thumbnail": "/img/alzbeta/Alzbeta_Ericsson.jpg.jpg",
-    "excerpt": "V dnešní době má skoro každý mobilní telefon možnost automatického nastavené času. Informaci bere buď od operátora nebo ze systému GPS, takže čas zjistíme pohledem na displej. Mnoho lidí proto ani nenosí hodinky. U…",
+    "excerpt": "V dnešní době má skoro každý mobilní telefon možnost automatického nastavení času. Informaci bere buď od operátora nebo ze systému GPS, takže čas zjistíme pohledem na displej. Mnoho lidí proto ani nenosí hodinky. U…",
     "year": 1947,
     "lastModified": "2021-11-10T10:08:00.000Z",
     "imageCount": 7,
-    "wordCount": 671,
+    "wordCount": 672,
     "tags": [
       "1900s",
       "popularizace"
@@ -122,7 +122,7 @@
     "year": 2016,
     "lastModified": null,
     "imageCount": 0,
-    "wordCount": 1181,
+    "wordCount": 1183,
     "tags": [
       "baroko",
       "1700s",
@@ -182,7 +182,7 @@
     "year": null,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 14,
-    "wordCount": 599,
+    "wordCount": 598,
     "tags": [
       "mechanicke",
       "elektricke",
@@ -211,11 +211,11 @@
     "title": "Atomové hodiny a hodinky",
     "category": "projekty",
     "thumbnail": "/img/atomove/schema.gif",
-    "excerpt": "Asi každý slyšel slovní spojení \"atomové hodiny. Málokdo už ví, jak vlastně fungují. Často se tak nesprávně označují hodiny které jsou jen dálkově atomovými hodinami řízené nebo synchronizované (vysílač DCF 77, GPS…",
+    "excerpt": "Asi každý slyšel slovní spojení \"atomové hodiny\". Málokdo už ví, jak vlastně fungují. Často se tak nesprávně označují hodiny, které jsou jen dálkově atomovými hodinami řízené nebo synchronizované (vysílač DCF 77, GPS…",
     "year": null,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 5,
-    "wordCount": 937,
+    "wordCount": 933,
     "tags": [
       "atomove",
       "kapesni",
@@ -880,7 +880,7 @@
     "year": null,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 8,
-    "wordCount": 1113,
+    "wordCount": 1115,
     "tags": [
       "radio-rizeno",
       "atomove",
@@ -1022,7 +1022,7 @@
     "year": 2000,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 2,
-    "wordCount": 948,
+    "wordCount": 947,
     "tags": [
       "kyvadlo",
       "elektricke"
@@ -1215,14 +1215,14 @@
   },
   {
     "slug": "elektricke1",
-    "title": "Elektrické hodiny 1 mechanické hodiny elektricky natahované",
+    "title": "Elektrické hodiny 1 – mechanické hodiny elektricky natahované",
     "category": "konstrukce",
     "thumbnail": "/img/elektrika/brevet.jpg",
     "excerpt": "Klasické mechanické hodiny poháněné závažím nebo pérem mohou být natahovány pomocí elektřiny. Je to nejméně násilné zapojení elektrického proudu do konstrukce hodin. Poprvé se asi objevilo jako natahování věžních…",
     "year": 1930,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 3,
-    "wordCount": 870,
+    "wordCount": 867,
     "tags": [
       "elektricke"
     ]
@@ -1279,7 +1279,7 @@
     "title": "Elektrifikace věžních strojů",
     "category": "konstrukce",
     "thumbnail": "/img/decin/elektrika/foto2.jpg",
-    "excerpt": "Elektrická energie se nejprve používala k vytahování závaží či k osvětlení hodin. Pravá elektrická revoluce v hodinářství začala v první čtvrtině 19. století, kdy se pomocí elektrické energie začal řídit hodinový…",
+    "excerpt": "Elektrická energie se nejprve používala k vytahování závaží či k osvětlení hodin. Pravá elektrická revoluce v hodinářství začala v první polovině 19. století, kdy se pomocí elektrické energie začal řídit hodinový…",
     "year": 1839,
     "lastModified": "2017-05-01T08:49:00.000Z",
     "imageCount": 5,
@@ -1332,11 +1332,11 @@
     "title": "Elektromagnetický sedmi segmentový displej H715 M - BODET",
     "category": "projekty",
     "thumbnail": null,
-    "excerpt": "Sedmi segmentový displej je nejúspornější způsob vyjádření číslic a několika znaků. Většinou se s nimi setkáváme v provedení LED nebo LCD. Mechanické provedení sedmi segmentového displeje ovládané elektromagnety má…",
+    "excerpt": "Sedmisegmentový displej je nejúspornější způsob vyjádření číslic a několika znaků. Většinou se s nimi setkáváme v provedení LED nebo LCD. Mechanické provedení sedmisegmentového displeje ovládané elektromagnety má…",
     "year": 1998,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
-    "wordCount": 833,
+    "wordCount": 831,
     "tags": [
       "elektromagneticke",
       "bodet",
@@ -1369,7 +1369,7 @@
     "year": null,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
-    "wordCount": 904,
+    "wordCount": 907,
     "tags": [
       "elektricke",
       "popularizace"
@@ -1489,11 +1489,11 @@
     "title": "FLYING PENDULUM CLOCK",
     "category": "konstrukce",
     "thumbnail": "/img/flying/Ignatz_clock3.jpg",
-    "excerpt": "Flying Pendulum Clock, také nazývané \"Ignatz clock\" byly poprvé vynalezené v roce 1883. Znovu se vyráběly v 50. letech minulého století. Malá kulička zavěšená na ramenu se při vodorovné půlotáčce ramene se na závěsu…",
+    "excerpt": "Flying Pendulum Clock, také nazývané \"Ignatz clock\" byly poprvé vynalezené v roce 1883. Znovu se vyráběly v 50. letech minulého století. Malá kulička zavěšená na ramenu se při vodorovné půlotáčce ramene na závěsu…",
     "year": 1883,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 1,
-    "wordCount": 216,
+    "wordCount": 215,
     "tags": [
       "kuzelove-kyvadlo",
       "preletave-kyvadlo"
@@ -1523,7 +1523,7 @@
     "year": 1907,
     "lastModified": "2024-08-13T09:20:00.000Z",
     "imageCount": 6,
-    "wordCount": 468,
+    "wordCount": 469,
     "tags": [
       "decin",
       "tematicka-vystava",
@@ -1676,7 +1676,7 @@
     "year": 2015,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 1,
-    "wordCount": 425
+    "wordCount": 427
   },
   {
     "slug": "settopbox",
@@ -1687,7 +1687,7 @@
     "year": 2005,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
-    "wordCount": 963
+    "wordCount": 962
   },
   {
     "slug": "muzea-cr",
@@ -1769,7 +1769,7 @@
     "category": "sbirka",
     "podsekce": "karta",
     "thumbnail": "/img/vezni/041a-j-achrer.jpg",
-    "excerpt": "Autorem hodin je hodinář a řezbář Josef Achrer (1927–1988). Hodiny byly zhotoveny v roce 1985 pro restauraci ČD v rámci rekonstrukce nádraží v pražských Holešovicích. V roce 2015 byly zakoupeny soukromým sběratelem a…",
+    "excerpt": "Autorem hodin je hodinář a řezbář Josef Achrer (1927–1988). Hodiny byly zhotoveny v roce 1985 pro restauraci ČSD v rámci rekonstrukce nádraží v pražských Holešovicích. V roce 2015 byly zakoupeny soukromým sběratelem a…",
     "year": 1985,
     "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 1,
@@ -2370,7 +2370,7 @@
     "year": 1925,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 3,
-    "wordCount": 447,
+    "wordCount": 442,
     "tags": [
       "elektricke"
     ]
@@ -2470,7 +2470,7 @@
     "year": 2015,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 2,
-    "wordCount": 680,
+    "wordCount": 681,
     "tags": [
       "digi",
       "gps-rizeno",
@@ -2533,7 +2533,7 @@
     "year": 2001,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 3,
-    "wordCount": 199,
+    "wordCount": 200,
     "tags": [
       "vodni",
       "cesko",
@@ -2824,7 +2824,7 @@
     "year": 1493,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 7,
-    "wordCount": 970,
+    "wordCount": 969,
     "tags": [
       "vezni",
       "cesko",
@@ -2842,7 +2842,7 @@
     "year": 1400,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
-    "wordCount": 1221,
+    "wordCount": 1233,
     "tags": [
       "vezni",
       "kapesni",
@@ -2926,7 +2926,7 @@
     "year": null,
     "lastModified": "2017-04-26T16:01:00.000Z",
     "imageCount": 3,
-    "wordCount": 334,
+    "wordCount": 331,
     "tags": [
       "kapesni",
       "mechanicke",
@@ -2957,7 +2957,7 @@
     "year": null,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 4,
-    "wordCount": 946,
+    "wordCount": 948,
     "tags": [
       "synchronni",
       "jednotny-cas",
@@ -2970,11 +2970,11 @@
     "title": "Kinetické artefakty",
     "category": "virtualni-muzeum",
     "thumbnail": "/img/plastiky/zastaveny_cas_n.jpg",
-    "excerpt": "Dříve, tak někdy v renezanci, byly každé hodiny osobité umělecké dílo. Průmyslová revoluce umožnila masovou tovární výrobu a umění se trochu vytratilo. Nástupem asijských výrobců to platí dvojnásobně. Je třeba trochu…",
+    "excerpt": "Dříve, tak někdy v renezanci, byly každé hodiny osobité umělecké dílo. Průmyslová revoluce umožnila masovou tovární výrobu a umění se trochu vytratilo. S nástupem asijských výrobců to platí dvojnásobně. Je třeba trochu…",
     "year": null,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 3,
-    "wordCount": 248
+    "wordCount": 251
   },
   {
     "slug": "kinsner-astronomicke-hodiny",
@@ -3003,10 +3003,10 @@
     "category": "muzea",
     "thumbnail": null,
     "excerpt": "Komplex barokních budov bývalé jezuitské koleje v centru Prahy, dnes hlavní sídlo Národní knihovny. Pro horologa zajímavé hned ze dvou důvodů:",
-    "year": null,
+    "year": 1684,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
-    "wordCount": 84,
+    "wordCount": 83,
     "tags": [
       "nastenne",
       "mechanicke",
@@ -3053,11 +3053,11 @@
     "title": "Konstatovací hodiny Skymaster Ghost HIGH SPEED TIMING CLOCK",
     "category": "projekty",
     "thumbnail": null,
-    "excerpt": "Konstatovací hodiny slouží při závodech poštovních holubů k zaznamenání přesného času příletu holuba do domovského holubníku. Při závodě se hodiny holubáři zaplombují aby nemohlo dojít k neoprávněné manipulaci, holuby…",
+    "excerpt": "Konstatovací hodiny slouží při závodech poštovních holubů k zaznamenání přesného času příletu holuba do domovského holubníku. Při závodě se hodiny holubáři zaplombují, aby nemohlo dojít k neoprávněné manipulaci, holubi…",
     "year": null,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
-    "wordCount": 354
+    "wordCount": 356
   },
   {
     "slug": "inv-A202-kontrolni-hodiny-kh-100",
@@ -3237,7 +3237,7 @@
     "year": 2014,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 2,
-    "wordCount": 575
+    "wordCount": 581
   },
   {
     "slug": "podebrady",
@@ -3359,7 +3359,7 @@
     "year": 1869,
     "lastModified": "2024-03-24T22:15:00.000Z",
     "imageCount": 12,
-    "wordCount": 551,
+    "wordCount": 527,
     "tags": [
       "synchronni",
       "elektricke",
@@ -3375,7 +3375,7 @@
     "year": null,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 1,
-    "wordCount": 103,
+    "wordCount": 102,
     "tags": [
       "elektromagneticke",
       "setrvacka",
@@ -3391,7 +3391,7 @@
     "year": 1810,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 5,
-    "wordCount": 451,
+    "wordCount": 545,
     "tags": [
       "stolni",
       "nastenne",
@@ -3494,7 +3494,7 @@
     "year": 1648,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 1,
-    "wordCount": 1343,
+    "wordCount": 1347,
     "tags": [
       "vezni",
       "mechanicke",
@@ -3539,10 +3539,10 @@
   },
   {
     "slug": "maregraf",
-    "title": "Maregrag - mořské hodiny v Rouenu - 1893",
+    "title": "Maregraf - mořské hodiny v Rouenu - 1893",
     "category": "konstrukce",
     "thumbnail": "/img/vezni/maregraf1.jpg",
-    "excerpt": "Astronomické jevy a hodiny patří neoddělitelně k sobě. Zobrazováním polohy Slunce a Měsíce disponují nejedny orloje. V přímořských oblastech je velmi důležitý vztah mezi Měsícem a měnící se denní dobou přílivu či…",
+    "excerpt": "Astronomické jevy a hodiny patří neoddělitelně k sobě. Zobrazováním polohy Slunce a Měsíce disponuje nejeden orloj. V přímořských oblastech je velmi důležitý vztah mezi Měsícem a měnící se denní dobou přílivu či…",
     "year": 1893,
     "lastModified": "2017-04-26T16:26:00.000Z",
     "imageCount": 3,
@@ -3718,10 +3718,10 @@
     "category": "virtualni-muzeum",
     "thumbnail": "/img/hodinky/schaffhausen/digi1.jpg",
     "excerpt": "Digitalizace se u hodinek (tehdy kapesních) projevila již v roce 1885, kdy byly vyrobeny tyto úžasné IWC Schaffhausen. Ponechme teď stranou spory o to, zda otáčené číselníky pozorované průhledem, jsou digitální nebo…",
-    "year": 1885,
+    "year": 1884,
     "lastModified": "2017-04-26T14:11:00.000Z",
     "imageCount": 2,
-    "wordCount": 270,
+    "wordCount": 282,
     "tags": [
       "kapesni",
       "schaffhausen"
@@ -4167,11 +4167,11 @@
     "title": "Nocturnal",
     "category": "konstrukce",
     "thumbnail": "/img/nocturnal/princip_mereni.jpg",
-    "excerpt": "Ve dne k určení času slouží sluneční hodiny. V noci bylo možné k určení času využít postavení hvězd. Noční hodiny ovšem neukazují sami. Bylo třeba nějakým přístrojem postavení hvězd změřit. I když byl noční chod hvězd…",
+    "excerpt": "Ve dne k určení času slouží sluneční hodiny. V noci bylo možné k určení času využít postavení hvězd. Noční hodiny ovšem neukazují samy. Bylo třeba nějakým přístrojem postavení hvězd změřit. I když byl noční chod hvězd…",
     "year": null,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 2,
-    "wordCount": 678,
+    "wordCount": 682,
     "tags": [
       "kuriozita",
       "1700s"
@@ -4299,7 +4299,7 @@
     "year": 1868,
     "lastModified": "2020-11-15T19:20:00.000Z",
     "imageCount": 4,
-    "wordCount": 1061,
+    "wordCount": 1057,
     "tags": [
       "vezni",
       "mechanicke",
@@ -4347,7 +4347,7 @@
     "year": null,
     "lastModified": "2017-04-26T13:41:00.000Z",
     "imageCount": 0,
-    "wordCount": 46,
+    "wordCount": 31,
     "tags": [
       "kuriozita"
     ]
@@ -4426,11 +4426,11 @@
     "title": "Ostravské muzeum",
     "category": "muzea",
     "thumbnail": null,
-    "excerpt": "Vlastivědné muzeum v centru Ostravy se sídlem v historické radnici. Pro horologa zajímavý hlavně Maškův orloj — astronomické hodiny vyrobené ostravským hodinářem Antonínem Maškem (počátek 20. století).",
-    "year": null,
+    "excerpt": "Vlastivědné muzeum v centru Ostravy sídlí v historické radnici. Pro horologa je zajímavý hlavně Maškův orloj — pokojové astronomické hodiny, které v letech 1924–1936 sestrojil Jan Mašek, technik vítkovických železáren…",
+    "year": 1924,
     "lastModified": null,
     "imageCount": 0,
-    "wordCount": 57,
+    "wordCount": 33,
     "tags": [
       "vezni",
       "mechanicke",
@@ -4685,7 +4685,7 @@
     "year": 1888,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 9,
-    "wordCount": 1325,
+    "wordCount": 1323,
     "tags": [
       "mechanicke",
       "pichacky"
@@ -4878,7 +4878,7 @@
     "year": 1877,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 3,
-    "wordCount": 1395,
+    "wordCount": 1383,
     "tags": [
       "pneumaticke",
       "1800s"
@@ -5581,7 +5581,7 @@
     "year": 2000,
     "lastModified": "2017-04-26T14:05:00.000Z",
     "imageCount": 11,
-    "wordCount": 452
+    "wordCount": 451
   },
   {
     "slug": "inv-A208-presypaci-hodiny",
@@ -5718,7 +5718,7 @@
     "title": "Royal Observatory Greenwich",
     "category": "muzea",
     "thumbnail": null,
-    "excerpt": "Královská observatoř Greenwich u Londýna — Harrisonovy mořské chronometry H1—H4, nultý poledník, GMT. Klíčová instituce pro historii navigace a měření času. Součástí komplexu je Národní námořní muzeum (NMM) s největší…",
+    "excerpt": "Královská observatoř Greenwich v Londýně — Harrisonovy mořské chronometry H1—H4, nultý poledník, GMT. Klíčová instituce pro historii navigace a měření času. Součástí komplexu je Národní námořní muzeum (NMM) s největší…",
     "year": null,
     "lastModified": null,
     "imageCount": 0,
@@ -5890,7 +5890,7 @@
     "title": "segmentovky",
     "category": "projekty",
     "thumbnail": null,
-    "excerpt": "Sedmisegmentový display byl navržen z cílem minimalizovat počet prvků nutných pro zobrazení všech číslic. Celkem se to podařilo a z měřicí a výpočetní techniky se rozšířila kultura lidu sedmisegmentových displejů do…",
+    "excerpt": "Sedmisegmentový display byl navržen s cílem minimalizovat počet prvků nutných pro zobrazení všech číslic. Celkem se to podařilo a z měřicí a výpočetní techniky se rozšířila kultura lidu sedmisegmentových displejů do…",
     "year": null,
     "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 0,
@@ -6255,7 +6255,7 @@
   },
   {
     "slug": "inv-A87-slunecni-hodiny-s-analemou-male",
-    "title": "Sluneční hodiny s analémou malé",
+    "title": "Sluneční hodiny s analemou malé",
     "category": "sbirka",
     "podsekce": "karta",
     "thumbnail": "/img/sbirka/A87-analema.jpg",
@@ -6730,7 +6730,7 @@
     "year": 2007,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 3,
-    "wordCount": 648,
+    "wordCount": 650,
     "tags": [
       "cesko",
       "slunecni"
@@ -6869,7 +6869,7 @@
     "title": "Surrerwerk",
     "category": "konstrukce",
     "thumbnail": "/img/svarcvald/surrerwerk1.jpg",
-    "excerpt": "U většiny strojů švarcvaldích je vidět celkem jednotná koncepce. Většinou to jsou dřevěné závažové jednodenní hodiny s černoleským krokem a bicím strojem se závěrkovým kolem. Byly však i výjimky. Stroj s jiným typem…",
+    "excerpt": "U většiny strojů švarcvaldek je vidět celkem jednotná koncepce. Většinou to jsou dřevěné závažové jednodenní hodiny s černoleským krokem a bicím strojem se závěrkovým kolem. Byly však i výjimky. Stroj s jiným typem…",
     "year": 1800,
     "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 8,
@@ -6960,7 +6960,7 @@
     "year": 1790,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 1,
-    "wordCount": 461,
+    "wordCount": 463,
     "tags": [
       "mechanicke"
     ]
@@ -8054,11 +8054,11 @@
     "title": "Víceletý kalendář Orient",
     "category": "projekty",
     "thumbnail": "/img/Orient/orientceu07005wx_dial.jpg",
-    "excerpt": "Orient Watch Co., Ltd., japonský výrobce hodinek, vyrábí víceleté kalendářní hodinky již mnoho let. Dávají vám okamžité odpovědi na otázky například „jaký je datum příštího pátku?“. Kalendář je založen na dávno známém…",
+    "excerpt": "Orient Watch Co., Ltd., japonský výrobce hodinek, vyrábí víceleté kalendářní hodinky již mnoho let. Dávají vám okamžité odpovědi na otázky například „jaké je datum příštího pátku?“. Kalendář je založen na dávno známém…",
     "year": null,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 2,
-    "wordCount": 788,
+    "wordCount": 787,
     "tags": [
       "naramkove",
       "mechanicke",
@@ -8232,7 +8232,7 @@
     "year": null,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 1,
-    "wordCount": 693
+    "wordCount": 691
   },
   {
     "slug": "gobelin",
@@ -8406,7 +8406,7 @@
     "year": 1926,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
-    "wordCount": 397,
+    "wordCount": 396,
     "tags": [
       "vezni",
       "cesko"
@@ -8429,14 +8429,14 @@
   },
   {
     "slug": "cas-internet2",
-    "title": "Zobrazení času na www 2 - č as generuje server",
+    "title": "Zobrazení času na www 2 - čas generuje server",
     "category": "projekty",
     "thumbnail": null,
     "excerpt": "Nejjednodušší je zobrazovat čas vždy správně. Nejlépe touto tautologií: Je právě tolik hodin, kolik právě je. S tím ovšem daleko nedojdeme. Se statickým zobrazením máme potíž. Většinou nám nestačí vyjádření času, které…",
     "year": null,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
-    "wordCount": 393,
+    "wordCount": 387,
     "tags": [
       "digi",
       "ntp-rizeno",
@@ -8481,7 +8481,7 @@
     "year": 1650,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 4,
-    "wordCount": 411,
+    "wordCount": 397,
     "tags": [
       "sobeslav"
     ]
@@ -8495,7 +8495,7 @@
     "year": null,
     "lastModified": "2017-04-26T13:46:00.000Z",
     "imageCount": 2,
-    "wordCount": 147,
+    "wordCount": 146,
     "tags": [
       "nastenne"
     ]
