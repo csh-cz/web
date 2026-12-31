@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T09:08:00.393Z",
+  "generatedAt": "2026-12-31T18:51:58.347Z",
   "description": "Custom slovník pro CSH spell-checker. Kanonické cs formy + jména hodinářů + aliasy (de/en variant). Mergne se s base cs_CZ Hunspell dict v browseru.",
   "sources": {
     "slovnik": 246,
@@ -8,7 +8,7 @@
     "hodinariTs": 177,
     "soupis": 443
   },
-  "count": 1907,
+  "count": 1906,
   "words": [
     "„Radoušov",
     "„Višnice“",
@@ -556,7 +556,6 @@
     "Cholina",
     "Chomutov",
     "Chomutova",
-    "Choťánky",
     "Chotěboř",
     "Chotěboře",
     "Chotětov",
@@ -1271,7 +1270,6 @@
     "Pragotron",
     "Praha",
     "Prahy",
-    "Prachodita",
     "pravděpodobně",
     "pravidlo",
     "pravopis",
@@ -1287,6 +1285,7 @@
     "prevodovka",
     "primum",
     "Priquey",
+    "Prochoditá",
     "Prokes",
     "Prokesch",
     "Prokeš",
