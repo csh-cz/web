@@ -26,6 +26,6 @@ Lat. *linea meridiana* (= polední čára). V moderní češtině: **poledník**
 
 ## Příbuzné termíny
 
-[sphera](/slovnik/sphera), [solsticium](/slovnik/solsticium)
+[sphera](/slovnik/sphera), [solsticium (slunovrat)](/slovnik/solsticium)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

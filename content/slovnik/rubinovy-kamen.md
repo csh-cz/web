@@ -37,7 +37,7 @@ Sušický 1900 připomíná, že **rubín nenahrazuje olej** — i ložisko z dr
 
 > „Je-li mnohými tvrzeno, že některý druh drahokamu činí olej zbytečným, na př. nahradí-li se rubín safirem, není to správné.“
 
-Konstrukčně rozeznávám tři typy:
+Konstrukčně rozeznáváme tři typy:
 - **Vrtaný kámen** (Špatný „gebohrte Rubine“ → vrtané rubíny) — má průchozí otvor pro čep, používá se pro **horizontální** ložiska
 - **Stojatý kámen** — kuželový profil pro vertikální čepy
 - **Plochý / opírací kámen** (capstone) — krytka nad horizontálním ložiskem proti šokům, držený pružinkou

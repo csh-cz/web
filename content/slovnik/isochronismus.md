@@ -30,7 +30,7 @@ Sušický 1900 definuje isochronismus přímo:
 
 > „Tyto kyvy stejně dlouhou dobu trvající nazývají se isochronické. Této vlastnosti kyvadla říká se isochronismus. Proto nerovně dlouhé kyvy stejně dlouho trvající jsou isochronické čili stejnodobé.“
 
-Tento jev objevil Galileo Galilei kolem r. 1583 (legenda: pozorování lustru v pizánské katedrále). **Matematicky platí pro malá kyvadla** s rozkyvem do **~5°**:
+Tento jev objevil Galileo Galilei kolem r. 1583 (legenda: pozorování lustru v pizánské katedrále). **Matematicky platí přibližně pro malé kyvy** do **~5°**:
 
 > „U kyvadla jsou kyvy, nepřesahující 5°, isochronické, rovnodobé. Větší kyvy než 5° trvají pak tím déle, čím větší je výkyv kyvadla.“
 > *(Sladkovský 1947)*

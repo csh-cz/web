@@ -26,6 +26,6 @@ Lat. *declinare* = odklánět se. V moderní češtině: **deklinace** (zachová
 
 ## Příbuzné termíny
 
-[solsticium](/slovnik/solsticium), [supra-orizontem](/slovnik/supra-orizontem)
+[solsticium (slunovrat)](/slovnik/solsticium), [supra orizontem × sub orizonte](/slovnik/supra-orizontem)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

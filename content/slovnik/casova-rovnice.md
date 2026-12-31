@@ -23,7 +23,7 @@ pribuzne:
 
 ## Výklad
 
-Sladkovský 1947 podává **klíčový popis**: pravý sluneční den (od jednoho průchodu Slunce poledníkem k dalšímu) **není po celý rok stejně dlouhý** — jednou rok delší, jednou kratší — kvůli (1) eliptičnosti zemské oběžné dráhy a (2) sklonu zemské osy.
+Sladkovský 1947 podává **klíčový popis**: pravý sluneční den (od jednoho průchodu Slunce poledníkem k dalšímu) **není po celý rok stejně dlouhý** — jednou delší, jednou kratší — kvůli (1) eliptičnosti zemské oběžné dráhy a (2) sklonu zemské osy.
 
 > „Hodinový stroj, který by po celý rok ukazoval aspoň přibližně pravý sluneční čas, byl by velice složitý a pro občanskou potřebu nevýhodný pro svůj kolísavý chod. Z té příčiny je rozdělena celá roční doba, od jarního bodu počínaje, na 365 stejných dílů (v přestupném roce 366). Jeden takový díl nazývá se střední sluneční den a strojové hodiny podle něho jdoucí ukazují střední sluneční čas."
 
@@ -32,11 +32,11 @@ Tabulka časové rovnice se vydává každoročně hvězdárnami (Sladkovský p�
 **4× v roce se pravý a střední čas shodují** (časová rovnice = 0):
 > „Pouze 4krát v roce sejde se pravý sluneční čas se středním slunečním časem. Jest to v té době, kdy křivka AB protíná přímku 00, t. j. kolem 16. dubna, 15. června, 1. září a 25. prosince.“
 
-**Aequační kotouč** (Sladkovský 1947) — mechanická realizace časové rovnice v astronomických hodinách: kotouč s vyfrézovaným profilem analemmatu, po němž klouže rameno se zapisovacím / korekčním hrotem, a tím **automaticky koriguje** ručku zobrazující pravý sluneční čas.
+**Aequační kotouč** (Sladkovský 1947) — mechanická realizace časové rovnice v astronomických hodinách: kotouč s ledvinovitým profilem odvozeným z křivky časové rovnice, po němž klouže rameno se zapisovacím / korekčním hrotem, a tím **automaticky koriguje** ručku zobrazující pravý sluneční čas.
 
 > „Silnou křivku AB, představující pravý sluneční čas, opsal by správně barevný hrot raménka, klouzajícího po aequačním kotouči stroje, který registruje rozdíl mezi pravým a středním slunečním časem.“
 
-**Astronomická terminologie**: ekliptika protíná rovník dvakrát ročně v **rovnodenních (aequinoktiálních) bodech** (Sladkovský: „rovnodenní (aeginoktialní)“). Body 21. března a 23. září jsou **jarní a podzimní rovnodennost**. Hodiny „aeginoktialní, rovnodobé“ jsou hodiny dělící den na 24 stejných dílů (oproti starším italským / českým hodinám počítajícím od západu Slunce a měnícím délku hodiny během roku).
+**Astronomická terminologie**: ekliptika protíná rovník ve dvou **rovnodenních (aequinoktiálních) bodech** (Sladkovský: „rovnodenní (aeginoktialní)“), jimiž Slunce prochází dvakrát ročně. Body 21. března a 23. září jsou **jarní a podzimní rovnodennost**. Hodiny „aeginoktialní, rovnodobé“ jsou hodiny dělící den na 24 stejných dílů (oproti planetním neboli temporálním hodinám, jejichž délka se během roku mění; starší italské / české hodiny jsou také stejně dlouhé, počítají se však od západu Slunce).
 
 ## Příbuzné termíny
 

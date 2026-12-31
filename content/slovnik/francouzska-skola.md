@@ -10,7 +10,7 @@ prekladyEn:
 prekladyFr:
   - term: école française
     genus: f
-definice: "Hodinářská tradice **Francie** (Paříž, Besançon, Beaucourt) — **estetické vrcholy 18. století** (pendules, bronzové, Le Roy, Lépine), **chronometrie** (Pierre Le Roy 1748) a **moderní průmysl Besançonu** od 1830. Tradičně specializovaná na **luxury casework** a **astronomické komplikace**."
+definice: "Hodinářská tradice **Francie** (Paříž, Besançon, Beaucourt) — **estetické vrcholy 18. století** (pendules, bronzové, Le Roy, Lépine), **chronometrie** (Pierre Le Roy 1748) a **moderní průmysl Besançonu** od 1830. Tradičně specializovaná na **luxusní pouzdra** a **astronomické komplikace**."
 pribuzne:
   - hodinar
   - svycarska-skola
@@ -20,7 +20,7 @@ pribuzne:
 
 Sladkovský 1947 dokumentuje **dvě fáze**:
 
-**1. Luxury 16.–18. stol.:**
+**1. Luxusní výroba 16.–18. stol.:**
 
 > „Na francouzském dvoře Karla IX. (1560—1574), jakož i Jindřicha III.
 > (1574—1589) nošeny byly již hodinky různých tvarů, jako mušle,
@@ -28,7 +28,7 @@ Sladkovský 1947 dokumentuje **dvě fáze**:
 > nejvíce jen ve Francii**."
 
 Tj. **Francie byla v 16. století lídr kapesních hodinek** (později
-převzala Švýcarsko po 1587 — Karl Cusin v Ženevě).
+převzalo Švýcarsko po 1587 — Karl Cusin v Ženevě).
 
 **2. Průmyslová výroba 19.–20. stol.:**
 
@@ -41,8 +41,8 @@ Besançon = **francouzský protějšek Glashütte / La Chaux-de-Fonds**:
 - 1793 první hodinářské manufaktury
 - 1860 vrchol — 100 tisíc kusů ročně
 - 1878 založena *Observatoire de Besançon*, certifikace chronometrů
-- 20. století — Lip, Yema, Herma — francouzské brand
-- Po 1970 quartz krize, většina firem zanikla
+- 20. století — Lip, Yema, Herma — francouzské značky
+- Po 1970 křemenná krize, většina firem zanikla
 
 **Klíčoví francouzští hodináři:**
 
@@ -50,13 +50,13 @@ Besançon = **francouzský protějšek Glashütte / La Chaux-de-Fonds**:
  konkurenční s Harrisonem; **cena Akademie věd 1769** za chronometr
 - **Abraham-Louis Bréguet** (1747–1823) — **vrcholný hodinář**
  všech dob: tourbillon (1801), parachute pro setrvačku, Bréguetův
- vlásek, automatická hodinka, Marie-Antoinette komplikace…
+ vlásek, automatické hodinky, Marie-Antoinette komplikace…
  Pozn.: Bréguet narozen v Neuchâtelu (Švýcarsko), ale **dílna
  v Paříži** — tradičně řazen k francouzské škole.
 - **Antide Janvier** (1751–1835) — astronomické hodiny,
  konkurenční s Bréguetem
 - **Jean-Antoine Lépine** (1720–1814) — **Lépine kalibr**,
- revolučně tenké kapesní hodinky bez fusee
+ revolučně tenké kapesní hodinky bez šneku
 
 > „**Abraham Louis Bréguet** (* v Neuchatelu 1747, + v Paříži 1825),
 > věhlasný hodinář, provedl mnoho změn ku zdokonalení strojů hodin.

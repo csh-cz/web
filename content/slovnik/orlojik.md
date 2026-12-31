@@ -2,9 +2,7 @@
 title: orlojík (malý orloj)
 slug: orlojik
 kategorie: profese
-varianty:
-  - orlojík
-definice: "Zdrobnělina od *orloj* — malý nebo stolní astronomický orloj (kontrast k velkému věžnímu). Táborský zmiňuje *orlojík ne veliký o vosmi spherách*, který viděl mimo Prahu — to je raný doklad existence stolních astronomických hodin před érou Tycho Braha."
+definice: "Zdrobnělina od *orloj* — malý nebo stolní astronomický orloj (kontrast k velkému věžnímu). Táborský zmiňuje *orlojík ne veliký o vosmi spherách*, který viděl mimo Prahu — to je raný doklad existence stolních astronomických hodin před érou Tychona Braha."
 pribuzne:
   - orlojnik
 isStub: true
@@ -18,10 +16,10 @@ references:
 
 ## Výklad
 
-V moderním lexiku: **stolní astronomické hodiny** nebo **přenosný astronomický orloj**. Zdrobnělina *orlojík* je archaická; dnes by se spíš řeklo *malý orloj* nebo *orlojík* by zachoval v ironickém / pejorativním tónu (= "orloj, ale takový obyčejnější"). Osm sfér v tomto malém orloji odpovídá Ptolemaiovskému modelu osmé sféry (= stálé hvězdy).
+V moderním lexiku: **stolní astronomické hodiny** nebo **přenosný astronomický orloj**. Zdrobnělina *orlojík* je archaická; dnes by se spíš řeklo *malý orloj*. Osm sfér v tomto malém orloji odpovídá Ptolemaiovskému modelu osmé sféry (= stálé hvězdy).
 
 ## Příbuzné termíny
 
-[orlojnik](/slovnik/orlojnik)
+[orlojník](/slovnik/orlojnik)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

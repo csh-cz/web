@@ -35,8 +35,9 @@ V tomto smyslu zahrnuje:
 - **Kyvadlo** — pro velké hodiny
 - **Setrvačka s vláskem** — pro hodinky
 - **Lihýř / foliot** — historický prekurzor
-- **Hippův přerušovač** — elektromechanický typ (Hipp 1843)
-- **Křemenný oscilátor** — quartz (po 1928, ne v Sushického 1900)
+- **Křemenný oscilátor** — quartz (po 1928, ne u Sušického 1900)
+
+[Hippův přerušovač](/slovnik/hippuv-prerusovac) (kolem 1842) sám oscilátorem není — jen spíná elektrický popud kyvadla.
 
 ### 2. Regulátor jako typ hodin
 
@@ -46,7 +47,7 @@ Sušický 1900: **„regulátory hvězdářské s kompenzačními kyvadly“** �
 - **Krok**: Grahamův (klidový) — minimální tření, žádný zpětný pohyb
 - **Pohon**: závaží (konstantní tah; péro nedostatečně rovnoměrné)
 - **Skříň**: dřevěná, prosklená, často štíhlá vysoká
-- **Číselník**: typicky odděleně sekundový (centrální vteřinová ručka)
+- **Číselník**: vteřinová ručka má obvykle vlastní malý číselník
 
 Sušický 1900 dokládá:
 > „Regulátory onoho jsou dosud postaveny **na hvězdárně pražské** a **na invalidovně v Karlině** a pracují dosud velmi přesně.“

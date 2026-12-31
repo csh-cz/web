@@ -42,7 +42,7 @@ Sladkovský 1947 popisuje **specifické typy a chronologii**:
 
 **Konstrukčně specifické:**
 
-- **„Vídeňský chod“** (Wiener Gang) — variant kotvového kroku se
+- **„Vídeňský chod“** (Wiener Gang) — varianta kotvového kroku se
  zvláštní geometrií zubů krokového kola
 - **Závažový pohon** se dvěma nebo třemi řetízky (nátahy 1× týdně,
  bicí stroj samostatně)
@@ -63,7 +63,7 @@ průmyslovou výrobu. Vídeňské dílny ekonomicky nemohly konkurovat
 - **Schwarzwald 1840** přebírá vídeňský vzor mosazných strojů
 - **Pražská cechovní organizace** modeluje vídeňské zvyklosti
 - **České nástěnné kyvadlovky** 1880–1920 jsou často „vídeňského typu“
- i když vyráběné u nás (Prokeš, Lenzkirch importy, atd.)
+ i když byly vyrobeny u nás (Prokeš) nebo dovezeny odjinud (Lenzkirch)
 
 ## Příbuzné termíny
 

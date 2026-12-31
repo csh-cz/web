@@ -30,8 +30,8 @@ Sladkovský 1947 dokumentuje **konstrukční původ**:
 > velkých číselníků měří v průměru 7,16 metru. Jest nazýván též
 > krokem westminsterovským."
 
-Pozn.: Sladkovský zde pojednává o **kroku** (čtyřnohý gravitační
-krok Edmund Beckett Denison), ne přímo o melodii. Westminster chime
+Pozn.: Sladkovský zde pojednává o **kroku** (dvojitý třínohý gravitační
+krok Edmunda Becketta Denisona), ne přímo o melodii. Westminster chime
 jako melodie je **starší** — pochází z **University Church of St
 Mary the Great, Cambridge** (1793–1794). Pro Big Ben (1859) byla
 **adoptována**.
@@ -40,21 +40,21 @@ Mary the Great, Cambridge** (1793–1794). Pro Big Ben (1859) byla
 
 | Čas | Fráze (G♯-F♯-E-B notace) |
 |---|---|
-| **xx:15** | E G♯ F♯ B |
-| **xx:30** | E F♯ G♯ E + G♯ E F♯ B |
-| **xx:45** | E G♯ F♯ B + E F♯ G♯ E + G♯ E F♯ B |
-| **xx:00** | E F♯ G♯ E + G♯ E F♯ B + E G♯ F♯ B + G♯ E F♯ B + počet hodinových úderů |
+| **xx:15** | G♯ F♯ E B |
+| **xx:30** | E G♯ F♯ B + E F♯ G♯ E |
+| **xx:45** | G♯ E F♯ B + B F♯ G♯ E + G♯ F♯ E B |
+| **xx:00** | E G♯ F♯ B + E F♯ G♯ E + G♯ E F♯ B + B F♯ G♯ E + počet hodinových úderů |
 
 **Konstrukčně** vyžaduje:
 - **4 cymbály** různé velikosti / výšky
 - **Sloupkové kolo** s vyznačenou sekvencí kolíčků (jako hudební
  skříňka)
-- **Otočná pozice** během hodiny — sekvence se rozšiřuje, takže
- **disengagement** (deactivation) menších frází.
+- **Otočná pozice** během hodiny — sekvence se s každou čtvrtí
+ prodlužuje, takže válec pokaždé zahraje jiný počet frází.
 
-V **náramkových hodinkách** (Patek Philippe Grandmaster Chime,
-Audemars Piguet Royal Oak Concept Westminster) jsou cymbály v rámu
-pouzdra, tóny generuje 4 úhlové gongy.
+V **náramkových hodinkách** (např. Jaeger-LeCoultre Master Grande
+Tradition Gyrotourbillon Westminster Perpétuel) nahrazují cymbály čtyři
+tónová péra (gongy) se čtyřmi kladívky.
 
 **Cambridge** (původní) **vs Westminster** (Big Ben):
 
@@ -75,10 +75,11 @@ zvonů.
 ## Reference
 
 > „Sestrojen byl londýnským hodinářem Denisonem v r. 1864 pro věžní hodiny paláce „Westminster“ v Londýně, u kterých každý ze čtyř velkých číselníků měří v průměru 7,16 metru. Jest nazýván též krokem westminsterovským."
-> — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, popis 4-leg gravitational kroku.
+> — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, popis Denisonova gravitačního kroku.
 
-(Pro samotnou melodii ne-Sladkovský primární pramen v české horologii;
-původ Cambridge 1793–1794 a adopce Big Benem 1859 je dokumentována
-v anglosaské literatuře — viz Hawkins R. *Big Ben. The Great Clock and the Bells of Westminster*, 2009.)
+Sladkovský píše jen o kroku, ne o melodii. Její původ v Cambridgi (1793–1794)
+a převzetí pro Big Ben (1859) popisuje anglická literatura — viz McKAY, Chris.
+*Big Ben: the Great Clock and the Bells at the Palace of Westminster.* Oxford:
+Oxford University Press, 2010.
 
-<!-- Obrázky: zatím chybí — návrh: foto 4 cymbálů Big Benu; notová zápis Westminster chime; pendule Patek Grandmaster Chime -->
+<!-- Obrázky: zatím chybí — návrh: foto 4 cymbálů Big Benu; notová zápis Westminster chime; náramkové hodinky s Westminster chime -->

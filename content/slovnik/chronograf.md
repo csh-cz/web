@@ -39,20 +39,20 @@ Sladkovský 1947 dokumentuje historii vynálezu:
  Rolex 4130. Eliminuje „skok“ sekundové ručky při startu.
 
 **Rozložení počítadel** (typický 3-počítadlový chronograf):
-- **Subdial 9 h** — stálá (running) sekunda hlavních hodinek
-- **Subdial 3 h** — minutový čítač chronografu (0–30 nebo 0–60 min)
-- **Subdial 6 h** — hodinový čítač chronografu (0–12 h)
+- **Pomocný číselník na 9 h** — stálá (running) sekunda hlavních hodinek
+- **Pomocný číselník na 3 h** — minutový čítač chronografu (0–30 nebo 0–60 min)
+- **Pomocný číselník na 6 h** — hodinový čítač chronografu (0–12 h)
 - **Centrální velká vteřinovka** — sekundový čítač chronografu
 
 **Speciální typy:**
 
 - **Fly-back chronograf** — jediný stisk **resetuje a okamžitě restartuje**
  čítač (původně letecká funkce — pilot měří navazující
- úseky trati). Patentováno Longines/Breitling 1930s.
+ úseky trati). Patentováno Longines/Breitling, 30. léta 20. století.
 - **Rattrapante** (split-seconds, dvojitá vteřinovka) — dvě překryté
  vteřinové ručky; tlačítko zastaví jednu pro mezičas, zatímco druhá
  běží dál. Pro měření **kol** v závodech.
-- **Tachymetr** — stupnice na bezelu pro výpočet rychlosti (km/h)
+- **Tachymetr** — stupnice na lunetě pro výpočet rychlosti (km/h)
  z času na 1 km.
 
 **Pozor na rozdíl chronograf × chronometr:**

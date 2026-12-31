@@ -41,7 +41,7 @@ Klíčové vynálezy:
 - **John Arnold 1780** — kompensační (bimetalová) setrvačka pro chronometry
 - **Charles Édouard Guillaume 1896** — slitina **invar** (nikl-ocel), eliminuje potřebu mechanické kompenzace pro běžné chody
 
-**Setrvačka kompensační** (Sušický 1900, Sladkovský 1947): obroučky setrvačky jsou **bimetalové** (mosaz zevně + ocel uvnitř). Při zahřátí se obroučky více zaoblí dovnitř → setrvačný moment klesne → doba kyvu se zkrátí, čímž se vyrovná zpomalení vlivem prodloužení vlásku.
+**Setrvačka kompensační** (Sušický 1900, Sladkovský 1947): obroučky setrvačky jsou **bimetalové** (mosaz zevně + ocel uvnitř). Při zahřátí se obroučky více zaoblí dovnitř → setrvačný moment klesne → doba kyvu se zkrátí, čímž se vyrovná zpomalení, které způsobuje hlavně pokles pružnosti vlásku s rostoucí teplotou.
 
 **Praktická úprava kompenzace** (Sladkovský 1947):
 > „Jdou-li hodiny ve vyšší teplotě pozdě, je to důkazem, že kompensace je nedostatečnou a že třeba zinkovou trubku prodloužiti.“

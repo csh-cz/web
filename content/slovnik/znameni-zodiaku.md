@@ -9,9 +9,9 @@ varianty:
   - Rak
   - Lev
   - Panna
-  - Váha
+  - Váhy
   - Kozorožec
-definice: "Staročeské tvary jmen zvířetníkových znamení používané v textu Táborského 1570: *Skopec* (Beran), *Bajk* (Býk). Ostatní znamení (Blíženci, Rak, Lev, Panna, Váha, Kozorožec) Táborský používá v moderním tvaru."
+definice: "Staročeské tvary jmen zvířetníkových znamení používané v textu Táborského 1570: *Skopec* (Beran), *Bajk* (Býk). Ostatní znamení (Blíženci, Rak, Lev, Panna, Váhy, Kozorožec) Táborský používá v moderním tvaru."
 pribuzne:
   - zodiak
   - grad-zodiakalni
@@ -30,6 +30,6 @@ references:
 
 ## Příbuzné termíny
 
-[zodiak](/slovnik/zodiak), [grad-zodiakalni](/slovnik/grad-zodiakalni)
+[zodiak](/slovnik/zodiak), [grad (stupeň)](/slovnik/grad-zodiakalni)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

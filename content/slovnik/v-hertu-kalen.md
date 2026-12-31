@@ -24,6 +24,6 @@ references:
 
 ## Příbuzné termíny
 
-[vocel](/slovnik/vocel), [vyhloditi](/slovnik/vyhloditi)
+[vocel (ocel)](/slovnik/vocel), [vyhloditi, vyjedli, vychodili](/slovnik/vyhloditi)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

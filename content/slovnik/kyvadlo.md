@@ -37,7 +37,7 @@ Bureš 1965 v učebnici „Hodinové stroje I“ (s. 50–53, kap. 2 *Regulátor
 
 ### Činná délka kyvadla (Bureš 1965)
 
-> *„Činnou délku fyzického kyvadla tvoří vzdálenost od bodu otáčení (tj. závěsu) do **středního bodu kyvu**. Střední bod kyvu se nachází u kyvadla fyzického uprostřed mezi středem (těžištěm) čočky a těžištěm kyvadla.“* (s. 52)
+> *„Činnou délku fyzického kyvadla tvoří vzdálenost od bodu otáčení (tj. závěsu) do **středního bodu kyvu**. Střední bod kyvu se nachází u kyvadla fyzického uprostřed mezi středem (těžištěm) čočky a těžištěm kyvadla.“* (s. 53)
 
 Pro praktický výpočet se proto **činná délka** ≠ skutečná délka tyče; pro vteřinové kyvadlo (kyv 1 s, celý kmit T = 2 s) je činná délka ~994 mm při g = 9,81 m/s².
 

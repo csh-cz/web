@@ -4,7 +4,7 @@ slug: rynk
 kategorie: jine
 varianty:
   - rynk
-definice: "Náměstí — typicky před věží orloje. Z něm. *Ring* (= kruh, kruhové prostranství). Táborský používá v topologickém smyslu: \"když vítr silný kalendářem z rynku pohnul do vnitřku\" = vítr ze Staroměstského náměstí pohnul kalendářní deskou orloje směrem dovnitř radnice."
+definice: "Náměstí — typicky před věží orloje. Z něm. *Ring* (= kruh, kruhové prostranství). Táborský používá v topografickém smyslu: \"když vítr silný kalendářem z rynku pohnul do vnitřku\" = vítr ze Staroměstského náměstí pohnul kalendářní deskou orloje směrem dovnitř radnice."
 pribuzne:
   - ponebi
 isStub: true
@@ -22,6 +22,6 @@ Germanismus zachovaný ve východočeských a moravských dialektech (*rynek*). 
 
 ## Příbuzné termíny
 
-[ponebi](/slovnik/ponebi)
+[ponebí (patro věže)](/slovnik/ponebi)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

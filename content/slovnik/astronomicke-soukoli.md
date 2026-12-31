@@ -54,12 +54,12 @@ references:
 
 Termín **[ručkové soukolí](/slovnik/ruckove-soukoli)** (Martínek–Řehoř 1964) je v učebnicích vyhrazen pro **dvouručkovou indikaci minut–hodin** s redukcí 12 : 1. U orloje ale jde o víc:
 
-- **Sluneční ručka** — otáčí se 1× za 24 h, ukazuje pravý sluneční čas po obvodu astrolábu.
+- **Sluneční ručka** — otáčí se 1× za 24 h, ukazuje střední sluneční čas po obvodu astrolábu.
 - **Měsíční ručka** — otáčí se 1× za **24 h 50 min 28 s** (synodický měsíční den), ukazuje polohu Měsíce na obloze.
 - **Ekliptika** — kruhový pás se znameními zvěrokruhu, otáčí se stejným směrem jako sluneční ručka, jen o něco rychleji: 1× za **23 h 56 min 4 s** (siderický den).
 - **Kalendář** — denní disk (Mánesovo kalendárium na Pražském orloji), otáčí se 1× za rok (365,25 dne).
 - **Fáze Měsíce** — koule, plovoucí indikátor nebo otáčející se disk.
-- **Planety** *(historicky)* — Strasbourg, Lyon, Praha mají různé řešení; planetní indikátory s vlastními převody pro Merkur (88 dní), Venuši (224 dní), Mars (687 dní), Jupiter (12 let), Saturn (29 let).
+- **Planety** *(historicky)* — Strasbourg a Lyon mají různá řešení; planetní indikátory s vlastními převody pro Merkur (88 dní), Venuši (224 dní), Mars (687 dní), Jupiter (12 let), Saturn (29 let).
 
 Žádný z těchto pohybů není „ručkový“ v běžném smyslu — proto je **„astronomické soukolí“** přesnější obecný termín. Restaurátorské zprávy Petra Skály (2018 Pražský orloj, 2013 *Nepřesnosti v konstrukci původního astrolábu*) používají variantně **„ukazovací stroj“** v širokém významu, zahrnujícím i astronomické indikátory.
 

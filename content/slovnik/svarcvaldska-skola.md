@@ -11,7 +11,7 @@ prekladyFr:
 varianty:
   - švarcvaldská škola
   - "černoleské hodiny (Špatný)"
-definice: "Hodinářská tradice **Schwarzwaldu** (Černolesí, jihozápadní Německo, kraj Bádensko-Württembersko) — od 17. století zaměřená na **lidové domácí hodiny**: dřevěné ozubená kola, švarcvaldky, **lakované číselníky** (Lackschilduhren), **kukačkové hodiny** (Kuckucksuhren). Od 1840 přechod na mosazné stroje, masová průmyslová výroba."
+definice: "Hodinářská tradice **Schwarzwaldu** (Černolesí, jihozápadní Německo, kraj Bádensko-Württembersko) — od 17. století zaměřená na **lidové domácí hodiny**: dřevěná ozubená kola, švarcvaldky, **lakované číselníky** (Lackschilduhren), **kukačkové hodiny** (Kuckucksuhren). Od 1840 přechod na mosazné stroje, masová průmyslová výroba."
 pribuzne:
   - hodinar
   - videnska-skola
@@ -28,7 +28,7 @@ Sladkovský 1947 dokumentuje **rozvoj** od počátku 19. století:
 
 **Klíčové milníky:**
 
-- **1740–1850** — **dřevěné stroje**, **lacquer šild** číselníky;
+- **1740–1850** — **dřevěné stroje**, **lakované číselníky** (šíldy);
  **švarcvaldské obchodní karavany** rozvážely hodiny po Evropě
  (Holzuhrenträger), v ČR nazývané **„švarcvaldky“**
 - **1805** — Michael Dorer v Furtwangenu zavádí mosazné kolo
@@ -44,13 +44,13 @@ Sladkovský 1947 dokumentuje **rozvoj** od počátku 19. století:
 1. **Lackschilduhr** — domácí kyvadlové hodiny s lakovaným číselníkem
  z dřevěné desky, ručně malovaným (květiny, žánrové scény, ptáci).
  Typický 1750–1880, 30hodinový chod nebo týdenní.
-2. **Kuckucksuhr** — figurální budík s kukačkou, 1730 Anton Ketterer
+2. **Kuckucksuhr** — bicí hodiny s figurkou kukačky, 1730 Anton Ketterer
  z Schönwaldu. **Symbol Schwarzwaldu** dodnes.
 3. **Sorgenuhr** (nárokuje Černolesí) — drobná domácí hodinka,
  tažné péro, miniaturní
 
 V Čechách jsou švarcvaldky **významný importovaný produkt** —
-hodinarium-eu sbírka má samostatnou kategorii **„svarcvaldky“** s
+sbírka Hodinária má samostatnou kategorii **švarcvaldek** s
 desítkami exemplářů (různá období, různé typy).
 
 ## Příbuzné termíny

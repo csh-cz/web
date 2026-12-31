@@ -80,4 +80,4 @@ V mnoha konstrukcích jde fyzicky o **jednu a tutéž součást**, jen popsanou 
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 85, obr. 42.
 
 > „**Ručkové soukolí** se skládá z **ručkového pastorku**, střídného kola s pastorkem a hodinového kola, tedy ze dvou záběrových dvojic.“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 74, kap. 6.
+> — MARTÍNEK, Zdeněk – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 74, kap. 6.

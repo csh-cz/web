@@ -10,7 +10,7 @@ prekladyEn:
   - term: maker's mark
 prekladyFr:
   - term: signature
-definice: "Označení **autora hodin** na číselníku, můstku, spodním desce nebo dnu pouzdra. U historických věžních a stojacích hodin obvykle na čele rámu (např. „THEODOR JANKOWSKY in OLMÜTZ 1902“); u kapesních a náramkových hodinek na číselníku, můstku (rotorová strana) nebo na můstku setrvačky."
+definice: "Označení **autora hodin** na číselníku, můstku, spodní desce nebo dnu pouzdra. U historických věžních a stojacích hodin obvykle na čele rámu (např. „R. THONDEL 1919 M. NEUSTADT“); u kapesních a náramkových hodinek na číselníku, můstku (rotorová strana) nebo na můstku setrvačky."
 pribuzne:
   - pouzdro
   - kalibr

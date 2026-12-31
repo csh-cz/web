@@ -39,7 +39,7 @@ Astronomický číselník Pražského orloje funguje jako mechanický astroláb:
 - **Pevná deska** odpovídá tympanonu (souřadnice pražské 50° s. š.)
 - **Otáčivá hvězdná sféra** (rete) = vnitřní stupnice zodiaku
 - **Ručky Slunce a Měsíce** = ekvivalent alidády (ukazují polohu na sféře)
-- **Indikace** v 5 časových systémech současně (středoevropský, staročeský, italský, planetární, babylonský)
+- **Indikace** ve 4 časových systémech současně (středoevropský, staročeský neboli italský, planetní, babylonský)
 
 Pro detailní výklad mechaniky viz Skála 2013 — *Nepřesnosti v konstrukci původního astrolábu staroměstského orloje*.
 
@@ -47,7 +47,7 @@ Pro detailní výklad mechaniky viz Skála 2013 — *Nepřesnosti v konstrukci p
 
 - **Padova** (1364, Giovanni de Dondi — *astrarium*)
 - **Praha** (1410, Mikuláš z Kadaně)
-- **Olomouc** (15. století)
+- **Olomouc** (první zmínka 1519)
 - **Strasburg** (1352, přestavován 1574 a 1843)
 
 ## Související
@@ -55,5 +55,5 @@ Pro detailní výklad mechaniky viz Skála 2013 — *Nepřesnosti v konstrukci p
 - [orloj](/slovnik/orloj) — komplexní hodinová stavba s astrolabem jako základem
 - [astronomický číselník](/slovnik/astronomicky-ciselnik) — typologie A–D (Šolc 2009); astroláb tvoří princip typu A
 - [sphera](/slovnik/sphera) — astronomický číselník (česká varianta termínu)
-- [zodiak](/slovnik/zodiak), [znameni-zodiaku](/slovnik/znameni-zodiaku) — stupnice na číselníku
+- [zodiak](/slovnik/zodiak), [Skopec, Bajk a další (znamení)](/slovnik/znameni-zodiaku) — stupnice na číselníku
 - [kalendárium](/slovnik/kalendarium) — kalendářní disk pod astronomickým číselníkem

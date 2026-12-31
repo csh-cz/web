@@ -21,10 +21,10 @@ references:
 
 ## Výklad
 
-V 16.–18. století specializovaná cechovní profese. Vyžadovala znalost astronomie (pro nastavení indikátorů slunce/měsíce), mechaniky, kalifikace ve slévání (cymbál) a tesařství (rám stroje, kajz). Sám Táborský byl tímto orlojníkem; obdobně Pavel Frejlich, Hanuš z Růže.
+V 16.–18. století specializovaná cechovní profese. Vyžadovala znalost astronomie (pro nastavení indikátorů slunce/měsíce), mechaniky a kvalifikaci ve slévání (cymbál) a tesařství (rám stroje, kajz). Sám Táborský byl tímto orlojníkem; obdobně Pavel Frejlich, Hanuš z Růže.
 
 ## Příbuzné termíny
 
-[zpravce-orloje](/slovnik/zpravce-orloje), [mistr-malych-hodinek](/slovnik/mistr-malych-hodinek)
+[zprávce orloje](/slovnik/zpravce-orloje), [mistr malých hodinek](/slovnik/mistr-malych-hodinek)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

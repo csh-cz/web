@@ -64,6 +64,6 @@ Germanismus z hodinářského lexika 16. století. V moderní češtině: **drob
 
 ## Příbuzné termíny
 
-[herstuk](/slovnik/herstuk), [puska-orloje](/slovnik/puska-orloje)
+[herštuk](/slovnik/herstuk), [puška (orlojní)](/slovnik/puska-orloje)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

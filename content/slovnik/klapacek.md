@@ -23,6 +23,6 @@ Specifický prvek pražského orloje, nedoložený u jiných věžních hodin. F
 
 ## Příbuzné termíny
 
-[palice-orloje](/slovnik/palice-orloje), [sphera](/slovnik/sphera)
+[palice (orlojní)](/slovnik/palice-orloje), [sphera](/slovnik/sphera)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

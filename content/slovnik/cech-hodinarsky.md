@@ -26,6 +26,6 @@ Cechovní organizace hodinářského řemesla v Čechách začíná v Praze ve 1
 
 ## Příbuzné termíny
 
-[orlojnik](/slovnik/orlojnik), [zpravce-orloje](/slovnik/zpravce-orloje), [mistr-malych-hodinek](/slovnik/mistr-malych-hodinek)
+[orlojník](/slovnik/orlojnik), [zprávce orloje](/slovnik/zpravce-orloje), [mistr malých hodinek](/slovnik/mistr-malych-hodinek)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

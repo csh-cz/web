@@ -62,6 +62,6 @@ Princip — mechanická zástrčka místo pevné pasované spojky — byl běžn
 
 ## Příbuzné termíny
 
-[klustice](/slovnik/klustice), [hridelik-orloje](/slovnik/hridelik-orloje)
+[kluštice](/slovnik/klustice), [hřídelík](/slovnik/hridelik-orloje)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

@@ -13,7 +13,7 @@ prekladyEn:
 prekladyFr:
   - term: petite sonnerie
   - term: grande sonnerie
-definice: "Dva základní **provozní režimy** bicího stroje: - **Petite sonnerie** — bije **jen čtvrtě** (1×, 2×, 3× v 15/30/45 min) + **celé hodiny** ve 00 min (počet hodin). Energy efficient. - **Grande sonnerie** — bije **plný počet** v každé čtvrti: každých 15 min zazní **počet hodin + počet čtvrtí**. Energeticky náročné, ale informativně kompletní."
+definice: "Dva základní **provozní režimy** bicího stroje: - **Petite sonnerie** — bije **jen čtvrtě** (1×, 2×, 3× v 15/30/45 min) + **celé hodiny** ve 00 min (počet hodin). Úsporné. - **Grande sonnerie** — bije **plný počet** v každé čtvrti: každých 15 min zazní **počet hodin + počet čtvrtí**. Energeticky náročné, ale informativně kompletní."
 pribuzne:
   - bici-stroj
   - opakovaci-hodinky
@@ -21,7 +21,7 @@ pribuzne:
 
 ## Výklad
 
-Vynálezem grande sonnerie v náramkové formě:
+O vynálezu grande sonnerie píše Sladkovský:
 
 > „Grande sonnerie vynalezl v roce 1859 Henri Golay v Bruselu. Jest
 > to bicí stroj, který samočinně bije hodiny a čtvrtě, stisknutím
@@ -38,19 +38,15 @@ Vynálezem grande sonnerie v náramkové formě:
 | 15:00 | 4 čtvrti + 3 hodiny | 4 čtvrti + 3 hodiny |
 
 Tj. v 14:15 grande zazní **3 údery** (2 hodiny + 1 čtvrť), zatímco
-petite **1×** (jen čtvrť). Energy/akustická náročnost grande je 4×–8×
-větší.
+petite **1×** (jen čtvrť). Za 12 hodin vydá grande 432 úderů, petite 198 —
+náročnost grande je tedy asi 2,2× větší.
 
 **Energetická náročnost:**
 
-Grande sonnerie spotřebuje **celý perovník** (rezerva chodu) za
-~36 hodin (vs petite sonnerie ~120 hodin pro stejný stroj). Proto
-většina vrcholných grande sonnerie hodinek (Patek Philippe 5074,
-Vacheron Constantin Symphonia) má **3 perovníky**:
-
-1. Hlavní pohon (rezerva 60–80 h)
-2. Bicí pero (24 h)
-3. Repetice pero (manuální natažení)
+Grande sonnerie vybije bicí péro úměrně počtu úderů, tedy zhruba dvakrát
+rychleji než petite sonnerie. Hodinky s grande sonnerie (např. Patek Philippe
+6301P) proto mívají pro bicí stroj **samostatnou zásobu energie**,
+oddělenou od pohonu chodu.
 
 Nositel může **přepínat režim** přes selektor:
 - **G** = grande
@@ -63,10 +59,10 @@ Nositel může **přepínat režim** přes selektor:
 - **Grande sonnerie** = automaticky bije čtvrtě + hodiny **při každé
  čtvrti** (není třeba aktivace)
 - **Repetiční hodinky** = bijí **jen na požádání** (stisknutím
- tlačítka / vytažením šňůrky). Rozdíl: **active vs passive**.
+ tlačítka / vytažením šňůrky). Rozdíl: **samočinné × na vyžádání**.
 
 Mnoho prestižních hodinek **kombinuje** obě (grande sonnerie +
-minute repeater) — Patek Philippe 5074, AP Royal Oak Concept
+minute repeater) — Patek Philippe 6301P, AP Royal Oak Concept
 Grande Sonnerie.
 
 ## Příbuzné termíny
@@ -80,4 +76,4 @@ Grande Sonnerie.
 > „Grande sonnerie vynalezl v roce 1859 Henri Golay v Bruselu. Jest to bicí stroj, který samočinně bije hodiny a čtvrtě, stisknutím spouště opakovací bije pak hodiny, čtvrtě a minuty.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-<!-- Obrázky: zatím chybí — návrh: schéma G/P/N/R selektor pozic; rozkreslené 3-perovník Grande Sonnerie kalibr -->
+<!-- Obrázky: zatím chybí — návrh: schéma G/P/N/R selektor pozic; rozkreslený kalibr Grande Sonnerie -->

@@ -41,14 +41,14 @@ pribuzne:
   - regulace
 references:
   - bibKey: martinekZakladyHodinarstvi1964
-    title: 'Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964, s. 12.'
+    title: 'Martínek Z., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964, s. 12.'
     pages: "12"
     citace: '„Mechanický oscilátor je těleso, na které působí síla (tzv. vratná síla) vracející hmotu oscilátoru stále do jedné polohy (tzv. střední polohy či nulové polohy). Výchylka oscilátoru ze střední polohy do úvrati (tj. krajní polohy) se nazývá amplituda. Je to např. úhel α na obr. 4, 5, 6.“'
     note: 'Klíčová definice — explicitně definuje amplitudu jako úhlovou výchylku oscilátoru.'
     key: mr-1964
     zoteroKey: LXZWE6KE
   - bibKey: martinekZakladyHodinarstvi1964
-    title: 'Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964, s. 18.'
+    title: 'Martínek Z., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964, s. 18.'
     pages: "18"
     citace: '„Ve skutečnosti se doba kyvu prodlužuje (hodiny se zpožďují), a to tím více, čím více se zvětšuje amplituda. Tuto tzv. cirkulární chybu můžeme pro určitou základní amplitudu kyvadla odstranit, a to změnou polohy čočky (pomocí regulační matice).“'
     note: 'Cirkulární chyba — souvislost mezi amplitudou a denním zpožděním kyvadlových hodin. Tabulka 1 (s. 19): základní amplituda × úchylka chodu v sekundách za den.'

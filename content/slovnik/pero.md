@@ -30,7 +30,7 @@ Vlastnosti:
  - Moderně: **stavítko** (`stopwork`) — omezuje použitelný rozsah na rovnoměrnější část křivky
  - Pro nejpřesnější regulátory a věžní hodiny: **remontoir** — pomocné péro mezi hlavním pohonem a krokem se napíná v krátkých intervalech (Leibniz)
 
-Sušický 1900 popisuje **remontoirní princip** doslovně: „tak že nestejná síla hlavního péra nemá na soukolí žádný škodlivý vliv“ — pomocné péro se napíná „po oběhnutí“ hlavního péra a teprve to bezprostředně pohání krok. Tím je síla na krok konstantní.
+Sušický 1900 popisuje **remontoirní princip** doslovně: „tak že nestejná síla hlavního péra nemá na soukolí žádný škodlivý vliv“ — hlavní péro vždy „po oběhnutí“ znovu napne pomocné péro a teprve to bezprostředně pohání krok. Tím je síla na krok konstantní.
 
 Synonyma:
 - **„hlavní péro“** (Sušický 1900) — primární pohonné péro (na rozdíl od pomocného v remontoiru)
@@ -59,4 +59,4 @@ Synonyma:
 > „p. hodinní → Uhrfeder; bicí p. → Schlagfeder; p. vlasové → Haarfeder.“
 > — ŠUMAVSKÝ, Josef Franta. *Česko-německý slovník.* 1851, heslo Pero.
 
-<!-- Obrázky: zatím chybí — návrh: schéma perovníku s pérem v rozloženém stavu, ilustrace remontoiru ze Sushického 1900 nebo Sladkovského 1947 -->
+<!-- Obrázky: zatím chybí — návrh: schéma perovníku s pérem v rozloženém stavu, ilustrace remontoiru ze Sušického 1900 nebo Sladkovského 1947 -->

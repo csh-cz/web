@@ -20,16 +20,16 @@ pribuzne:
 
 ## Výklad
 
-Špatný 1882 dokumentuje **dva základní typy** podle tvaru:
+Podle tvaru se rozlišují hlavně:
 
-- **Cylinderglas** = sklíčko navalcovky (mírně zaoblené, plochý
- povrch, periodu klasický)
-- **Lupe** / **konvexní sklo** — vypouklé pro lupový efekt nad datem
+- **Cylinderglas** (Špatný 1882: „sklíčko navalcovky“) — mírně zaoblené
+- **Konvexní sklo** — vypouklé; lupa nad datem je až novinka 50. let
+ 20. století
 
 Pro montáž do pouzdra:
-- **Falz auf Glas** → „úžlabí, žlábek na sklíčko“ — drážka v obroučku
+- **Falz auf Glas** → „úžlabí, žlábek na sklíčko“ — drážka v obroučce
  pouzdra, do které sklíčko zaskočí
-- **Glasreifen** → obroučku okolo skla
+- **Glasreifen** → obroučka okolo skla
 - *Einspringen des Glasreifens* → „zaskočení obroučku na sklíčko“ —
  kompresivní montáž
 
@@ -41,7 +41,7 @@ Pro montáž do pouzdra:
 3. **Safírové sklo** (od 1970 luxury, od 2000 mainstream) — **prakticky
  nepoškrábatelné** (jen diamantem); vyrábí se Verneuilovou metodou,
  řeže ultrazvukem
-4. **Minerální sklo** — průmyslový kompromis: levnější safír náhrada
+4. **Minerální sklo** — průmyslový kompromis: levnější náhrada safíru
  v low-end / mid-range hodinkách
 
 ## Příbuzné termíny

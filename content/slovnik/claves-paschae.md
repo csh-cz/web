@@ -21,10 +21,10 @@ references:
 
 ## Výklad
 
-Výpočet *clavis paschae* (= klíč) byl ve středověku komplikovaný — Velikonoce jsou pohyblivý svátek závisející na lunárním cyklu (první neděle po prvním jarním úplňku po jarní rovnodennosti). *Claves paschae* je tabulkové číslo (1–35 nebo 1–32 v různých systémech) určující datum bezpočtu výpočtů. Moderně se používá jen v církevně-liturgické literatuře.
+Výpočet *clavis paschae* (= klíč) byl ve středověku komplikovaný — Velikonoce jsou pohyblivý svátek závisející na lunárním cyklu (první neděle po prvním jarním úplňku po jarní rovnodennosti). *Claves paschae* je tabulkové číslo (1–35 nebo 1–32 v různých systémech) z něhož se určovalo datum Velikonoc. Moderně se používá jen v církevně-liturgické literatuře.
 
 ## Příbuzné termíny
 
-[hruden](/slovnik/hruden), [hodiny-celeorloje](/slovnik/hodiny-celeorloje)
+[hruden (rok)](/slovnik/hruden), [hodiny celé (česká hodina)](/slovnik/hodiny-celeorloje)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

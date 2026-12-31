@@ -12,7 +12,7 @@ varianty:
     doloženo: "Božek 1894/1897, Nekut 1898, Rosický 1917 (deminutivum, 19. stol.)"
   - term: ruka
     status: historical
-    doloženo: "Táborský 1570 (středověký termín pro pražský orloj, bez deminutivu)"
+    doloženo: "Táborský 1570 (termín 16. století pro pražský orloj, bez deminutivu)"
   - term: rafije
     status: archaic
     note: "Astronomický kontext velkých orlojů; etymologicky z řec. grafion. Viz heslo rafije."
@@ -64,7 +64,7 @@ pribuzne:
 references:
   - key: taborsky-1570
     bibKey: taborskyzklokotskehoryZpravaStaromestskemOrloji1570
-    note: 'Originální zápis o Staroměstském orloji (rukopis AHMP, sbírka úředních knih a rukopisů, sign. 1867): „Vsazená jest ruka pozlacená, kteráž ukazuje na počet hodin.“ Termín *ruka* (bez deminutivu) — středověký standard pro pražský orloj.'
+    note: 'Originální zápis o Staroměstském orloji (rukopis AHMP, sbírka úředních knih a rukopisů, sign. 1867): „Vsazená jest ruka pozlacená, kteráž ukazuje na počet hodin.“ Termín *ruka* (bez deminutivu) — úzus 16. století pro pražský orloj.'
   - key: sladkovsky-1947
     bibKey: sladkovskyUcebniceOdborneNauky1947
     note: 'Učebnice odborné nauky hodinářské (Sladkovský, 1947). Termín **ručka** standardní napříč hodinářskou praxí 20. stol.'
@@ -114,7 +114,7 @@ Tvar ručky odpovídá slohu a období hodin:
 
 ## Etymologie a vývoj termínu
 
-*Ruka* (středověký termín, Táborský 1570) → *ručka* (deminutivum, dnešní standard) → *ručička* (silnější deminutivum, 19. stol. — Božek, Rosický, Nekut). Paralelně přežívá *rafije / rafika* (ze řec. *grafion* — rydlo, písátko) v astronomickém úzu pro velké orloje — viz [rafije](/slovnik/rafije).
+*Ruka* (termín 16. století, Táborský 1570) → *ručka* (deminutivum, dnešní standard) → *ručička* (silnější deminutivum, 19. stol. — Božek, Rosický, Nekut). Paralelně přežívá *rafije / rafika* (ze řec. *grafion* — rydlo, písátko) v astronomickém úzu pro velké orloje — viz [rafije](/slovnik/rafije).
 
 V moderní hodinářské literatuře 20. stol. je termín stabilizován jako **ručka**: Sladkovský 1947 (učebnice odborné nauky), Boukal 1958 (Opravy hodinek — celá kapitola XII „Centrální ručka“), Skála 2005 (restaurátorský standard).
 

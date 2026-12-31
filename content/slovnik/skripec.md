@@ -61,6 +61,6 @@ V moderním lexiku: **třmen**, **spona**, **objímka**, **úchyt**. Slovo *skř
 
 ## Příbuzné termíny
 
-[okolek](/slovnik/okolek), [kstudle](/slovnik/kstudle)
+[okolek](/slovnik/okolek), [kštudle](/slovnik/kstudle)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

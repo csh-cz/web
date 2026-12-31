@@ -45,9 +45,9 @@ references:
 
 **Nejstarší druh ze skupiny rohatkových kroků** s **plochým krokovým kolem s čelním ozubením** a **dvěma pákami**. Připisován **Chevalierovi de Béthune** (Francie, 18. století).
 
-Tento krok stojí mimo hlavní vývojovou linii kroků pro kapesní hodinky (vřetenový → válcový → páčkový) a kyvadlové hodiny (kotvový vratný → Grahamův klidový). Jde o **experimentální typ** zkoumající alternativní geometrie přenosu popudu — s **rohatkovým kolem** (plochá deska se zuby na čele, ne na obvodu) a **dvěma páčkami** přenášejícími pohyb.
+Tento krok stojí mimo hlavní vývojovou linii kroků pro kapesní hodinky (vřetenový → válcový → švýcarský) a kyvadlové hodiny (kotvový vratný → Grahamův klidový). Jde o **experimentální typ** zkoumající alternativní geometrie přenosu popudu — s **plochým rohatkovým kolem** a **dvěma páčkami** přenášejícími pohyb.
 
-Krok historicky **málo rozšířen**, ale představuje **rané zkoumání alternativních geometrií**, které později vedlo k modernějším řešením (švýcarský páčkový, co-axial).
+Krok historicky **málo rozšířen**, ale představuje **rané zkoumání alternativních geometrií**, které později vedlo k modernějším řešením (švýcarský krok, co-axial).
 
 ## Konstrukce a princip činnosti
 

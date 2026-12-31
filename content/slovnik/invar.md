@@ -31,7 +31,7 @@ Pro samotného Sladkovského **klíčový kvantitativní údaj**:
 
 **Praktické použití**:
 1. **Tyče kyvadel** — stačí krátké tělo z invaru bez složité gridironové kompenzace
-2. **Tyče setrvačky** v lodních chronometrech (po roce 1920)
+2. **Součásti setrvačky** v lodních chronometrech (po roce 1920)
 3. **Geodetické metr-tyče** — vlivem stálé délky se používaly i mimo hodinářství
 
 **Omezení**: vlásek z invaru se neosvědčil — Sladkovský přímo:

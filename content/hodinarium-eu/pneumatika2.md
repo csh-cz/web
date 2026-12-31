@@ -13,7 +13,7 @@ sourceCharset: "windows-1250"
 scrapedAt: "2026-04-27T17:37:23.538Z"
 tldr: 'Pařížská distribuovaná síť 7800 hodin podle vídeňského patentu Poppa, Resche a Mayrhofera (1877) — minutové tlakové impulsy v podzemním potrubí, provozována 1878–1927.'
 ---
-Podle článku Orologi\_pubblici\_pneumatici\_a\_Parigi, který napsala **MARISA ADDOMINE, zkrácenou verzi zpracoval [Petr Král](/hodinari/petr-kral).**
+Podle článku *Orologi pubblici pneumatici a Parigi*, který napsala **Marisa Addomine**, zkrácenou verzi zpracoval [Petr Král](/hodinari/petr-kral).
 
 [Původní nezkrácená verze zde.](https://web.archive.org/web/20250402055629/https://www.academia.edu/35888544/Orologi_pubblici_pneumatici_a_Parigi)
 

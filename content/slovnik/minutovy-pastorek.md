@@ -88,4 +88,4 @@ Minutový pastorek je tedy v III. skupině jako **rozhraní mezi hnacím soukol�
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 85, obr. 42.
 
 > „Je-li doba chodu krátká (např. u jednodenních), zabírá hnací kolo přímo do **minutového pastorku** (obr. 46) a II. soukolí se skládá z jedné záběrové dvojice. U strojů s delší dobou chodu bývá vloženo mezi hnací kolo a minutový pastorek jedno až dvě **přísadní kola s pastorkem**.“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 59.
+> — MARTÍNEK, Zdeněk – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 59.

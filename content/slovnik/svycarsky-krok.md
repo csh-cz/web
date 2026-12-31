@@ -72,7 +72,7 @@ references:
     url: "https://dictionary.fhs.swiss/?l=en"
     key: berner-fhs
   - bibKey: martinekMechanischeUhren1968
-    title: "Martínek B., Řehoř J., *Mechanische Uhren*. SNTL/DE překlad, Praha 1968."
+    title: "Martínek Z., Řehoř J., *Mechanische Uhren*. SNTL/DE překlad, Praha 1968."
     pages: 's. 42 n.'
     note: 'V německém vydání Palettenankerhemmung, zařazena mezi volné kroky (freie Hemmungen).'
     key: mr-1968

@@ -26,7 +26,7 @@ prekladyEn:
 prekladyFr:
   - term: pignon d''échappement
     genus: m
-definice: 'Pastorek na hřídeli [krokového kola](/slovnik/krokove-kolo) — **poslední element** [jicí](/slovnik/jici-stroj) kaskády. Sedí na společném hřídeli s krokovým kolem; do něj shora zabírá [sekundový pastorek](/slovnik/sekundovy-pastorek). Sladkovský 1947 typický **d = 6 nebo 7 zubů** (nejmenší pastorek v hodinkovém stroji).'
+definice: 'Pastorek na hřídeli [krokového kola](/slovnik/krokove-kolo) — **poslední element** [jicí](/slovnik/jici-stroj) kaskády. Sedí na společném hřídeli s krokovým kolem; zabírá do něj [vteřinové (sekundové) kolo](/slovnik/vterinove-kolo). Sladkovský 1947 typický **d = 6 nebo 7 zubů** (nejmenší pastorek v hodinkovém stroji).'
 pribuzne:
   - pastorek
   - krokove-kolo
@@ -53,7 +53,7 @@ references:
 
 Krokový pastorek je obvykle **nejmenší** pastorek v hodinkovém stroji:
 - Hodinky kapesní/náramkové: **d = 6 nebo 7 zubů**
-- Kolo, do kterého zabírá: krokové kolo s **D = 15 zuby** (převod 2,1:1 až 2,5:1)
+- Na společném hřídeli s ním sedí krokové kolo s **D = 15 zuby**
 
 Bureš 1965 zdůrazňuje, že **„nejmenší počet zubů u pastorku může být 6, ale i tak se již značně odchylujeme od pravidel správného ozubení“** — krokový pastorek je proto kritický bod přesnosti soukolí.
 
@@ -73,7 +73,7 @@ Sladkovský 1947 používal **„pastorek stupní“** od „stupníku“ (= kro
 
 ## Příbuzné termíny
 
-[pastorek](/slovnik/pastorek) (obecně) · [krokové kolo](/slovnik/krokove-kolo) (na společném hřídeli) · [sekundový pastorek](/slovnik/sekundovy-pastorek) (zabírá do něj shora) · [vteřinové kolo](/slovnik/vterinove-kolo) · [krok](/slovnik/krok)
+[pastorek](/slovnik/pastorek) (obecně) · [krokové kolo](/slovnik/krokove-kolo) (na společném hřídeli) · [sekundový pastorek](/slovnik/sekundovy-pastorek) (na hřídeli vteřinového kola) · [vteřinové kolo](/slovnik/vterinove-kolo) (zabírá do krokového pastorku) · [krok](/slovnik/krok)
 
 ## Reference
 

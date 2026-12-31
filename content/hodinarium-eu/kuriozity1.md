@@ -13,7 +13,7 @@ tldr: 'Krátký rozcestník na externí webové galerie digitronových a oscilos
 ---
 **Reálné hodiny převážně elektronické**
 
-- [hodiny z osciloskopu](http://www.webx.dk/oz2cpu/clock-scope/scope.htm)
+- [hodiny z osciloskopu](https://web.archive.org/web/20260727104538/https://www.webx.dk/oz2cpu/clock-scope/scope.htm)
 
 - [digitronky](http://www.cathodecorner.com/)
 - [hezké galerie digitronek](https://web.archive.org/web/20231003224950/http://www.nixieclocks.de/english/gallery/index.php)

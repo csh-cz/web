@@ -51,7 +51,7 @@ references:
 
 ## Výklad
 
-**Minutová trubka** (Berner *cannon pinion* / *chaussée* / *Minutenrohr*) je **dutý pastorek**, který přenáší pohyb z **centrálního hřídele** [minutového kola](/slovnik/minutove-kolo) na minutovou ručku. Tvarem jde o **trubku s pastorkem na vrchním konci** — odsud český i německý název.
+**Minutová trubka** (Berner *cannon pinion* / *chaussée* / *Minutenrohr*) je **dutý pastorek**, který přenáší pohyb z **centrálního hřídele** [minutového kola](/slovnik/minutove-kolo) na minutovou ručku. Tvarem jde o **trubku s pastorkem na spodním konci** (u desky stroje), na jejímž horním konci sedí ručka — odsud český i německý název.
 
 ### Funkce
 
@@ -72,7 +72,7 @@ Berner rozlišuje dvě konstrukční varianty:
 ### Vztah k ostatním součástem (Martínek–Řehoř 1964)
 
 - Třecí spojka **mezi minutovou trubkou a centrálním hřídelem** = ručkový pastorek hnaný jicím soukolím (běžný provoz).
-- Při **přestavování ruček** se obrátí role: hnacím orgánem je [střídné kolo](/slovnik/stridne-kolo), ručkový pastorek je hnaný (= ručky táhnou střídné kolo, které pak pohne ostatní soukolí).
+- Při **přestavování ruček** se obrátí role: hnacím orgánem je [střídné kolo](/slovnik/stridne-kolo), ručkový pastorek je hnaný (= korunka otáčí střídným kolem a to pohání ručkový pastorek i hodinové kolo).
 
 ## Příbuzné termíny
 
@@ -81,7 +81,7 @@ Berner rozlišuje dvě konstrukční varianty:
 ## Reference
 
 > „Spojka umístěna na minutovém pastorku (při běžném uspořádání hlavního soukolí), ručkový pastorek je hnacím orgánem. **Jakmile začneme přestavovat ručky, stane se hnacím orgánem střídné kolo a ručkový pastorek je hnaný.**“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 76.
+> — MARTÍNEK, Zdeněk – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 76.
 
 > „**cannon pinion**: pinion that drives the motion work. It is made to complete 1 revolution per hour and is driven by the centre arbor.“
 > — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „cannon pinion“ ID 642).

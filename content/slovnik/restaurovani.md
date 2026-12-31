@@ -69,7 +69,7 @@ references:
 2. **Očištění** od pozdějších nátěrů, koroze, mastnoty, prachového depozitu (Skála 2019: „Důkladné očištění od nátěrů a poté nitroředidlem“)
 3. **Oprava mechanických závad** nutných pro spolehlivou funkci stroje
 4. **Doplnění chybějících či poškozených dílů** — přičemž **originální díly se zachovávají** (Klimszová & Chalupová 2021)
-5. **Zpětná montáž** a zkušební chod (typicky 14 dnů na verandě)
+5. **Zpětná montáž** a zkušební chod (typicky 14 dnů v dílně)
 6. **Finální seřízení** chodu hodin (regulace)
 7. **Závěrečná zpráva** s fotodokumentací stavu před / po a popisem provedených zásahů
 
@@ -81,7 +81,7 @@ references:
 | **Restaurování** | návrat k originální podobě se zachováním autenticity | předmět funguje + originální díly zachovány |
 | **Rekonstrukce** | vytvoření kopie ztracené části | nový díl podle dokumentace |
 
-V praxi restaurátorský zásah na hodinách obvykle zahrnuje **kombinaci** všech tří přístupů — některé části jsou konzervovány (originál bez zásahu), jiné restaurovány (doplnění mechaniky), jiné rekonstruovány (chybějící paliček, ručka).
+V praxi restaurátorský zásah na hodinách obvykle zahrnuje **kombinaci** všech tří přístupů — některé části jsou konzervovány (originál bez zásahu), jiné restaurovány (doplnění mechaniky), jiné rekonstruovány (chybějící palička, ručka).
 
 ### Právní rámec v ČR
 

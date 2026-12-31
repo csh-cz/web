@@ -58,6 +58,6 @@ V moderním orlojnictví: **zástavka bicího chodu**, **závora**. Princip — 
 
 ## Příbuzné termíny
 
-[palice-orloje](/slovnik/palice-orloje), [rykl](/slovnik/rykl), [stroj](/slovnik/stroj)
+[palice (orlojní)](/slovnik/palice-orloje), [rykl](/slovnik/rykl), [stroj](/slovnik/stroj)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

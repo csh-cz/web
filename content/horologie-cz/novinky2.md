@@ -1,5 +1,5 @@
 ---
-title: "NOVINKY"
+title: "NOVINKY – starší (do roku 2017)"
 slug: "novinky2"
 category: "spolek"
 originalUrl: "https://hodinarium.eu/novinky2.htm"

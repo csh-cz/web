@@ -24,6 +24,6 @@ Z něm. *Strich* (čárka, dílek). V moderní astronomii nahrazeno přímo děl
 
 ## Příbuzné termíny
 
-[grad-zodiakalni](/slovnik/grad-zodiakalni), [zodiak](/slovnik/zodiak)
+[grad (stupeň)](/slovnik/grad-zodiakalni), [zodiak](/slovnik/zodiak)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

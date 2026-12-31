@@ -58,6 +58,6 @@ V moderní češtině: **vyběhnout** (čep vyběhl z lůžka), **opotřebovat s
 
 ## Příbuzné termíny
 
-[v-hertu-kalen](/slovnik/v-hertu-kalen)
+[v hertu kalený](/slovnik/v-hertu-kalen)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

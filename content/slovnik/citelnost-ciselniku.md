@@ -26,7 +26,7 @@ prekladyFr:
   - term: lisibilité du cadran
     genus: f
     zdroj: 'FR — Janvier 1811.'
-definice: 'Návrhová kvalita číselníku, která určuje **jak rychle a spolehlivě pozorovatel odečte čas**. Klíčové parametry: (1) **rozeznatelnost ručiček** — tvar, plocha, kontrast; (2) **čitelnost číslic** — typografie, mezery, materiál povrchu; (3) **kontrast pozadí** — barva ciferníku vůči číslicím a ručkám; (4) **pozorovací vzdálenost** — věžní 20–100 m vs interiérové 0,5–3 m. Téma je v české literatuře pokryté zejména **Romualdem Božkem** (1859, 1893, 1894 — průkopnické formulace), **Petrem Skálou** (2005 — pravidla rozpoznání ručiček na věžních ciferníkách) a **Jakubem Havránkem** (2009, bakalářská práce VUT v Brně — moderní designérský pohled). V mezinárodní literatuře: **J. W. Benson** (1863, britská tradice), **Antide Janvier** (1811, FR venkov), **Romuald Božek** v paralelě s Benson 1863 formuluje stejné zásady.'
+definice: 'Návrhová kvalita číselníku, která určuje **jak rychle a spolehlivě pozorovatel odečte čas**. Klíčové parametry: (1) **rozeznatelnost ručiček** — tvar, plocha, kontrast; (2) **čitelnost číslic** — typografie, mezery, materiál povrchu; (3) **kontrast pozadí** — barva ciferníku vůči číslicím a ručkám; (4) **pozorovací vzdálenost** — věžní 20–100 m vs interiérové 0,5–3 m. Téma je v české literatuře pokryté zejména **Romualdem Božkem** (1859, 1893, 1894 — průkopnické formulace), **Petrem Skálou** (2005 — pravidla rozpoznání ručiček na věžních ciferníkách) a **Jakubem Havránkem** (2009, bakalářská práce VUT v Brně — moderní designérský pohled). V mezinárodní literatuře: **J. W. Benson** (1863, britská tradice), **Antide Janvier** (1811, francouzský venkov). Romuald Božek formuluje podobné zásady jako Benson.'
 pribuzne:
   - ciselnik
   - barokni-ciselnik
@@ -245,7 +245,7 @@ To není jen návrh úspory; je to **celostná koncepce** — malé hodiny + mal
 
 | Aspekt | Janvier 1811 | Božek 1859 / Benson 1863 |
 |---|---|---|
-| **Cílový zadavatel** | Malá venkovská obec, fara | Velké město, parlament, parish |
+| **Cílový zadavatel** | Malá venkovská obec, fara | Velké město, parlament, farnost |
 | **Ručky** | **Jedna** (jen hodinová) | **Dvě** (hodinová + minutová, tvarem odlišené) |
 | **Velikost ciferníku** | 3–4 pieds (≈ 100–130 cm) | 200–300 cm (městské věže) |
 | **Filozofie** | **Minimalismus + úspornost** | **Maximalizace informace** |

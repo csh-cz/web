@@ -26,10 +26,10 @@ používá:
 - **„hák anglický“** = englischer Haken (= moderní kotvový krok)
 - **„spravovací stroj v hodinkách“** = die Hemmung (= moderní krok obecně)
 
-Také **NEROZLIŠ kyvadlo od setrvačky** — obojí pod heslem „kyvadlo“
+Také **nerozlišuje kyvadlo od setrvačky** — obojí pod heslem „kyvadlo“
 (Pendel, Unruhe, Perpendikel, Metronom všechno smícháno).
 
-### Tabulka klíčových archaismů (\~30 z 36)
+### Tabulka 36 hodinářských hesel
 
 | Šumavský 1851 (český archaismus) | Moderní český ekvivalent | de |
 | --- | --- | --- |
@@ -61,7 +61,7 @@ Také **NEROZLIŠ kyvadlo od setrvačky** — obojí pod heslem „kyvadlo“
 | **kotejsadlo** | (nářadí pro řezání šneku) | Schneckenschneidezeug |
 | **kuželíček** | (= levotočivý šroub) | Linksschraube |
 | **vláločit** | (sloveso — vsadit, lapovat) | einlappen |
-| **postupné kolo** | krokové kolo bicího stroje | Steigerad |
+| **postupné kolo** | krokové kolo | Steigerad |
 | **zdvihací kolo** | (zvonící kolo, zvedá kladívko) | Heberad |
 | **postupováček** | stavítko | Stellung im Uhrwerke |
 | **pero vlasové** *(adjektivní)* | vlásek | Haarfeder |
@@ -98,12 +98,14 @@ neobjeví se v Špatném 1882 ani v moderní češtině.
 
 ### Stav termínů 175 let po Šumavském
 
-Z 36 Šumavského hesel se v moderní češtině **plně udrželo** jen **2**:
+Z 36 Šumavského hesel se v moderní češtině **udržela** jen menšina:
 
+- **hodiny bicí**, **cymbál**, **kyvadlo** — běžné dodnes (kyvadlo už
+ ale nezahrnuje setrvačku)
 - **rafika** / **rafije** — zachováno jako alternativní synonymum
- „ručičky“ (zejména v poezii a archaicky stylizovaných textech;
- „rafije“ je v RomanReichl typografii)
-- **hodinařit** (sloveso) — zachováno (ač řidčeji)
+ „ručičky“ (zejména v poezii a archaicky stylizovaných textech);
+ Šumavský má vedle nich i tvar „ručička“. K původu slova viz
+ [rafije](/slovnik/rafije)
 
 **Většina** (časoměr, čísliště, číslovník, čepima, kolostroj,
 pršící, komítací, závěšadlo, krokvička, kyvák, kolisadlo, větrober,
@@ -122,26 +124,11 @@ Důvody:
 
 ## Příbuzné termíny
 
-Většina hesel slovníku má cross-link na
-Šumavského ekvivalent v sekci „Reference“.
+Šumavského tvary uvádějí jednotlivá hesla slovníku v sekci „Reference“.
 
 ## Reference
 
-> Slovníky pre-Špatný hodinářské terminologie pro 1. polovinu 19.
-> století. Šumavského _Česko-německý slovník_ (1851) je primárním
-> zdrojem pro 36 archaismů v našem glosáři.
-> — ŠUMAVSKÝ, Josef Franta. _Česko-německý slovník._ Praha: V komisí
-> J. G. Calve, 1851.
-
-> „Šumavský 1851 NEMÁ slovo „krok“ v hodinářském smyslu ani „setrvačka“
-> — Špatný 1882 byl primárním tvůrcem moderní české hodinářské
-> terminologie."
-> — Redakční poznámka ke slovníku.
-
-> „Šumavský 1851 má TŘI synonyma pro hodinovou ručičku: rafika,
-> rafije (dvouhláska), ručička. Etymologie „rafije“ pravděpodobně
-> z arabského _rāfi'ah_ (zvedat) přes evropský arabský vliv 13.–14.
-> století."
-> — Redakční poznámka ke slovníku.
+ŠUMAVSKÝ, Josef Franta. _Česko-německý slovník._ Praha: V komisí
+J. G. Calve, 1851.
 
 <!-- Obrázky: zatím chybí — návrh: skenovaná stránka Šumavského 1851 s heslem „Pendel“ nebo „Hemmung“; comparative table cz/de archaismy -->

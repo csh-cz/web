@@ -20,10 +20,10 @@ references:
 
 ## Výklad
 
-Lat. *spatium* = prostor, pásmo. Na pražském orloji je toto členění dodnes viditelné: středová oblast (den) je jasně lazurová, vnější obvod (noc) je temně modrý. Mezilehlé pásmo *crepusculum* (= soumrak/úsvit) je zlatavé.
+Lat. *spatium* = prostor, pásmo. Na pražském orloji je toto členění dodnes viditelné: horní modrá oblast představuje den, černý kruh v dolní části číselníku noc. Mezi nimi leží načervenalé pásmo svítání (*aurora*) a soumraku (*crepusculum*).
 
 ## Příbuzné termíny
 
-[sphera](/slovnik/sphera), [supra-orizontem](/slovnik/supra-orizontem)
+[sphera](/slovnik/sphera), [supra orizontem × sub orizonte](/slovnik/supra-orizontem)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

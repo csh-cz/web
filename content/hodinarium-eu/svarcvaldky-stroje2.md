@@ -15,7 +15,7 @@ tldr: 'Vzácný typ černoleských hodin s kyvadlem za zadní deskou stroje, ods
 ---
 Tento typ stroje švarcvaldek je dnes poměrně vzácný. Kyvadlo je umístěno za zadní deskou stroje — mezi deskou a stěnou. Stroj tedy nemůže přiléhat přímo na stěnu a musí být odsazen pomocí tří sloupků (německy sloupek = e Stolle, r Stollen), umístěných na zadní desce, proto jsou hodiny označovány jako "štolové".
 
-Toto uspořádání se používalo u hodin starších - s dřevěnými a polodřevěnými koly. Uvádí se, že polodřevěné provedení štolových hodin se objevuje od roku 1800. (Fotografie se připravuje.) Použití u stroje s celokovovými koly je spíše výjimkou. Možná to však taková výjimka není, když se na aukru v březnu 2007 objevily hned dva tyto stroje s drobnými výrobními odlišnostmi. :-)
+Toto uspořádání se používalo u hodin starších - s dřevěnými a polodřevěnými koly. Uvádí se, že polodřevěné provedení štolových hodin se objevuje od roku 1800. Použití u stroje s celokovovými koly je spíše výjimkou. Možná to však taková výjimka není, když se na aukru v březnu 2007 objevily hned dva tyto stroje s drobnými výrobními odlišnostmi. :-)
 
 Druhou zvláštností zobrazených hodin je umístění strojů za sebou, což by mohlo svědčit o větším stáří, ovšem použitá kola odpovídají době, kdy se stroje již převážně montovaly vedle sebe (počátky nového uspořádání se kladou do doby kolem roku 1820 a od roku 1840 tento typ převládl). Jde tedy pouze o místní odchylku?
 

@@ -4,7 +4,7 @@ slug: strana-orloje
 kategorie: mechanika
 varianty:
   - strana
-definice: "U Táborského *strana* = **chod / soustrojí** = funkčně samostatný celek mechanismu. Staroměstský orloj má *čtyři strany*: minutní (hodiny), čtvrťové (čtvrťové bití), bicí (hodinové bití), kalendářní (kalendář)."
+definice: "U Táborského *strana* = **chod / soustrojí** = funkčně samostatný celek mechanismu. Staroměstský orloj má *čtyři strany*, každou s vlastní vahou, strojem a koly."
 pribuzne:
   - stroj
   - vaha-orloje
@@ -19,10 +19,10 @@ references:
 
 ## Výklad
 
-Moderní hodinářská terminologie používá **chod** nebo **stroj-(pod)celek** (něm. *Werk*, fr. *train*, en. *train*). Táborského *strana* je doslovný překlad — "strana" mechanismu, jeho oddělená sekce.
+Moderní hodinářská terminologie používá **chod** nebo **stroj-(pod)celek** (něm. *Werk*, fr. *train*, en. *train*). Táborského *strana* je doslovný překlad — „strana“ mechanismu, jeho oddělená sekce.
 
 ## Příbuzné termíny
 
-[stroj](/slovnik/stroj), [vaha-orloje](/slovnik/vaha-orloje)
+[stroj](/slovnik/stroj), [váha (orlojní)](/slovnik/vaha-orloje)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

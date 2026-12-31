@@ -65,6 +65,6 @@ V moderním orlojnictví: **třmen** nebo **oblouk konstrukce**. Pravopis *voblo
 
 ## Příbuzné termíny
 
-[prut-orloje](/slovnik/prut-orloje), [kstudle](/slovnik/kstudle), [rykl](/slovnik/rykl)
+[prut (rameno kola)](/slovnik/prut-orloje), [kštudle](/slovnik/kstudle), [rykl](/slovnik/rykl)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

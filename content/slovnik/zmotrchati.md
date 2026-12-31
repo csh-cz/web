@@ -44,10 +44,10 @@ references:
 
 ## Výklad
 
-Etymologicky souvisí s *motati* (motat) a *trchati* (zachvátit, zmrvit). V moderní češtině: **zamotat**, **popřehazovat**, **dát do chaosu**. Sloveso *zmotrchati* je dnes vzácné, ale srozumitelné — má dialektický prizvuk z východní češtiny.
+Etymologicky souvisí s *motati* (motat) a *trchati* (zachvátit, zmrvit). V moderní češtině: **zamotat**, **popřehazovat**, **dát do chaosu**. Sloveso *zmotrchati* je dnes vzácné, ale srozumitelné — má nářeční přízvuk z východní češtiny.
 
 ## Příbuzné termíny
 
-[struna-orloje](/slovnik/struna-orloje), [zfalsovati](/slovnik/zfalsovati)
+[strúna (struna), drát, lano, provázek](/slovnik/struna-orloje), [zfalšovati](/slovnik/zfalsovati)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

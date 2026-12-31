@@ -81,7 +81,7 @@ Materiál: kovaná ocel, u kapesních hodinek jemně leštěná. **Smáčení** 
 ## Reference
 
 > „Hlavní orgán [natahovacího ústrojí] je **rohatka se západkou** (obr. 69). Umožňují dodávání energie a zároveň zabraňují jejímu zpětnému uvolnění.“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 77.
+> — MARTÍNEK, Zdeněk – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 77.
 
 > „Patnáctizubová rohatka je pak v každé poloze aretována **klínem vtlačovaným mezi její zuby zpruhou**. V okamžiku zapadání zapadacího raménka je tedy závěrkové kolo v klidu, **drženo klínem rohatky ve správné poloze**.“
 > — SKÁLA, Petr. *Malé závěrkové kolečko na bicím stroji pražského orloje.* Pokroky matematiky, fyziky a astronomie 58 (2013), č. 3, s. 228.

@@ -29,7 +29,7 @@ prekladyFr:
   - term: remontage
     genus: m
     zdroj: 'FR — specificky pro zpětnou montáž; pozor na homonymii s remontoirem (natahování).'
-definice: 'Zpětné složení hodinového stroje po [demontáži](/slovnik/demontaz) a opravě jednotlivých dílů. Standardní závěrečný krok restaurátorského zásahu — předchází mu opravená a očištěná sada dílů, následuje **zkušební chod** (typicky 14 dnů na verandě) a **finální regulace** chodu hodin. U historických strojů vyžaduje znalost originálního uspořádání (klínové spoje, polohy paliček, smysl otáčení kol).'
+definice: 'Zpětné složení hodinového stroje po [demontáži](/slovnik/demontaz) a opravě jednotlivých dílů. Standardní závěrečný krok restaurátorského zásahu — předchází mu opravená a očištěná sada dílů, následuje **zkušební chod** (typicky 14 dnů v dílně) a **finální regulace** chodu hodin. U historických strojů vyžaduje znalost originálního uspořádání (klínové spoje, polohy paliček, smysl otáčení kol).'
 pribuzne:
   - demontaz
   - restaurovani
@@ -58,19 +58,19 @@ references:
 3. **Korekce vad** — případné odstranění otřepu, srovnání kol, doladění palet
 4. **Olejování** — minimální množství kvalitního hodinářského oleje (Möbius 9010 pro hodinky, vyšší viskozita pro věžní stroje) na třecí plochy
 5. **Konečná montáž** — nasazení závaží nebo pera, spuštění stroje
-6. **Zkušební chod** — typicky 14 dnů na stabilním podstavci (verandě, dílně)
+6. **Zkušební chod** — typicky 14 dnů na stabilním podstavci v dílně
 7. **Regulace** — doladění tempa chodu
 
 ### Pravidla montáže historických strojů
 
 - **Originální díly do originálních pozic** — každý díl musel být při demontáži označen číslem; smysl otáčení kol, polohy paliček, orientace palet musí odpovídat originálu
 - **Klínové spoje** zachovat — u klecových rámů 14.–18. století (Pražský orloj, Olomoucký orloj, Markvartice) se rám nespojuje šrouby, ale klíny zatlučenými do drážek (Skála 2018)
-- **Žádný silový zásah** — pokud něco „nejde dohromady“, **nikdy nesilou**; vždy najít chybu (špatné označení, opomenutý díl, deformace)
+- **Žádný silový zásah** — pokud něco „nejde dohromady“, **nikdy ne silou**; vždy najít chybu (špatné označení, opomenutý díl, deformace)
 - **Závaží/pera nasadit až po kontrole** — bez nich kontrolujeme volnost chodu „rukou“; až po ověření přidat hnací sílu
 
 ### Specifika věžních strojů
 
-U **věžních hodin** montáž často probíhá **v dvou fázích**:
+U **věžních hodin** montáž často probíhá **ve dvou fázích**:
 1. **Předmontáž v dílně** restaurátora — celý stroj smontován a vyzkoušen v ateliéru (Skála Sadská: pražský orloj zde 2017–2018 fungoval s testovacím lanovým bubnem)
 2. **Konečná montáž ve věži** — stroj rozebrán, vyzvednut do věže, smontován v cílové lokaci a uveden do provozu
 

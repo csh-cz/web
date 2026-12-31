@@ -57,7 +57,7 @@ Krokový motor podružných hodin se otočí o **6° na impuls** (1/60 plné ot�
 | **1839** | Carl August von Steinheil (Mnichov) | patent na vysílání časových značek z hlavních (matičních) hodin do **podružných hodin** |
 | **1840** | Alexander Bain (Skot) | podobný patent na elektrické hodiny |
 | **1840–50** | Charles Wheatstone | podružné hodiny — hlavní hodiny posílají proud elektromagnetu, který posunuje ručku |
-| **~1843** | Matthäus Hipp (Švýcar) | **Hippův přerušovač** — spínač, který dá kyvadlu elektrický popud jen tehdy, když jeho výkyv poklesne; používal se v hlavních hodinách |
+| **~1842** | Matthäus Hipp (Švýcar) | **Hippův přerušovač** — spínač, který dá kyvadlu elektrický popud jen tehdy, když jeho výkyv poklesne; používal se v hlavních hodinách |
 | **1918–** | Synchronní motor | alternativa: hodiny řízené **frekvencí síťového napětí** (50 Hz EU, 60 Hz USA), netřeba master clock — viz [synchronní motor](/slovnik/synchronni-motor) |
 | **1960+** | Křemenné hodiny | postupné nahrazení synchronních motorů; podružné systémy přežívají v institucionálním nasazení |
 

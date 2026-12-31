@@ -29,7 +29,7 @@ pribuzne:
 
 Cymbál (od německého **Cymbel** přes pozdně­latinský *cymbalum*; v praxi 19. století se ustálilo dvojí psaní **cymbál / cimbál**) označuje v hodinářském smyslu specificky **zvonek bicího stroje**, nikoli hudební nástroj. Špatný 1882 ekvivaluje **Glöcklein → cimbál**, čili užívá český výraz pro malý zvon, **Glockenfuss → noha cimbálu**, **Glockenträger → podpora cimbálu**.
 
-Sušického 1900 zmiňuje slévání cymbálů jako součást středověkého řemesla: pražský hodinář Steffenbauer obdržel od císaře Rudolfa II. **privilegium na slévání cymbálů** (Sladkovský 1947 cituje archivní záznam), což dokumentuje, že cymbály věžních hodin byly tehdy slévány samotnými hodináři, nikoliv jen zvonaři.
+Sušický 1900 zmiňuje slévání cymbálů jako součást středověkého řemesla: pražský hodinář Steffenbauer obdržel od císaře Rudolfa II. **privilegium na slévání cymbálů** (Sladkovský 1947 cituje archivní záznam), což dokumentuje, že cymbály věžních hodin byly tehdy slévány samotnými hodináři, nikoliv jen zvonaři.
 
 Sušický cituje vzácně doložené **cymbálové orloje** (například původní pražský orloj, kde „při stroji hodinovém byl též hrací stroj cymbálový“), což jsou vícezvonové sestavy umožňující melodické bití.
 

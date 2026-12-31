@@ -24,7 +24,7 @@ pribuzne:
   - krok
   - grahamuv-krok
   - kotvovy-krok
-definice: "Volný kotvový krok ve formě modifikace [Grahamova klidového kroku](/kroky/grahamuv-krok) se segmentovými zakřivenými paletami. Vyvinul německý hodinář F. Leonhard ve 2. polovině 19. století. Alternativní řešení pro přesné stojací regulátory."
+definice: "Kotvový krok, modifikace [Grahamova klidového kroku](/kroky/grahamuv-krok) se segmentovými zakřivenými paletami. Vyvinul německý hodinář F. Leonhard ve 2. polovině 19. století. Alternativní řešení pro přesné stojací regulátory."
 crossRefs:
   kroky:
     - leonharduv-krok
@@ -38,7 +38,7 @@ references:
 
 ## Výklad
 
-**Volný kotvový krok** ve formě modifikace [Grahamova klidového kroku](/kroky/grahamuv-krok). Vyvinul jej **F. Leonhard**, německý hodinář 2. poloviny 19. století. Klíčový rys: **segmentové zakřivené palety** místo Grahamových soustředných.
+**Kotvový krok**, modifikace [Grahamova klidového kroku](/kroky/grahamuv-krok). Vyvinul jej **F. Leonhard**, německý hodinář 2. poloviny 19. století. Klíčový rys: **segmentové zakřivené palety** místo Grahamových soustředných.
 
 Krok se neujal jako standard, ale objevuje se v některých kvalitních německých stojacích regulátorech 19. století. V Berner FHS samostatně nefiguruje.
 

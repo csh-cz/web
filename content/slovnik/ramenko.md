@@ -56,6 +56,6 @@ Tedy u bicího stroje se závěrkovým kolem a srdcovkou může jediné raménko
 > — ŠPATNÝ, František. *Deutsch-böhmisches Wörterbuch.* 1882, heslo Arm a Hammer.
 
 > „**Spouštěcí palec ručkového pastorku pomalu zdvihá spouštěcí páku, která svým druhým ramenem nadzdvihuje zapadací páku, až její kolík vystoupí ze zářezu vačky. Tím jsou vačka a náběžné kolo uvolněny.** Takto uvolněné soukolí se však pootočí pouze o dráhu, která odpovídá 1/3 otáčky náběžného kola, neboť **náběžný kolík narazí na zdvižené druhé rameno spouštěcí páky**."
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 93–94, obr. 86 *„Bicí stroj půlový“* (funkce spouštěcí + zapadací páky).
+> — MARTÍNEK, Zdeněk – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 93–94, obr. 86 *„Bicí stroj půlový“* (funkce spouštěcí + zapadací páky).
 
 <!-- Obrázky: zatím chybí — návrh: schéma 3 ramének z popisu Sladkovského 1947 -->

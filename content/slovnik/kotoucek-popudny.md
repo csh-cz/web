@@ -50,7 +50,7 @@ references:
 
 ### Jednoduchý vs. dvojitý kotouček
 
-Sladkovský 1947 a v souladu i Berner 1988 rozlišují dvě varianty u švýcarského páčkového kroku:
+Sladkovský 1947 a v souladu i Berner 1988 rozlišují dvě varianty u švýcarského kroku:
 
 - **Jednoduchý kotouček** (Sladkovský: „kotouček jednoduchý“, Berner: *plateau simple / single roller*) — jediný kotouček nese [vodítko](/slovnik/voditko) (kámen) a jeho **zvětšený okraj slouží jako ochrana před zaskočením vidličky**. Přijímá popud z [vidlice](/slovnik/vidlice) kotvy a brání jejímu nezávislému pohybu, zatímco setrvačka opisuje doplňkový oblouk.
 - **Dvojitý kotouček** (Sladkovský: „kotouček dvojitý“, Berner: *plateau-double / double roller*) — sestává **ze dvou samostatných kotoučků**:

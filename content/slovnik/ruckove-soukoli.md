@@ -116,7 +116,7 @@ Detail viz [minutová trubka](/slovnik/minutova-trubka).
 > — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882.
 
 > „**Ručkové soukolí** se skládá z ručkového pastorku, střídného kola s pastorkem a hodinového kola, tedy ze dvou záběrových dvojic. Minutová ručka se upevňuje buď na ručkový pastorek, nebo přímo na prodloužený minutový hřídel. Hodinová ručka je nasazena na trubku hodinového kola.“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 74–75, kap. 6, obr. 66–68.
+> — MARTÍNEK, Zdeněk – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 74–75, kap. 6, obr. 66–68.
 
 > „**motion work**: cannon pinion, minute wheel and pinion, and hour wheel.“
 > *DE: „**Zeigerwerkorgane**: Minutenrohr, Wechselrad und -trieb, Stundenrad.“*

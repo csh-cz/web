@@ -120,15 +120,13 @@ export const hodinari: Hodinar[] = [
     mesto: 'Sobotka',
     zeme: 'CZ',
     shrnuti:
-      'Sobotský hodinářský mistr 19. století. Tvůrce velkého věžního strojového kompletu z roku 1868 ze zámku Býchory s unikátním zvonícím strojem. V roce 1865 dodal modelové návrhy pro Pražský orloj. Z asi 400+ atribuovaných věžních hodin se dochovaly desítky exemplářů. V rodinné tradici pokračovali synové [Jan Prokeš ml.](/hodinari/jan-prokes-jr) (Kopidlno), [Leopold Prokeš](/hodinari/leopold-prokes) (Jičín) a [Josef Prokeš](/hodinari/josef-prokes) (Sobotka).',
+      'Sobotský hodinářský mistr 19. století. Tvůrce velkého věžního strojového kompletu z roku 1868 ze zámku Býchory s unikátním zvonícím strojem. V roce 1865 dodal modelové návrhy pro Pražský orloj. Z asi 400+ atribuovaných věžních hodin se dochovaly desítky exemplářů. V rodinné tradici pokračovali syn [Jan Prokeš ml.](/hodinari/jan-prokes-jr) (Kopidlno) a příbuzní [Leopold Prokeš](/hodinari/leopold-prokes) (Jičín) a [Josef Prokeš](/hodinari/josef-prokes) (Sobotka).',
     relatedSlugs: [
       'inv-A002-vezni-prokes-1868-soubor',
       'inv-A037-bici-stroj-brillie',
-      'inv-A002-vezni-prokes-1868-soubor',
       'inv-A032-vezni-skalice',
       'jubilejni-vystava-zemska-1891-hodinari',
       'kinsner-astronomicke-hodiny',
-      'mapa',
       'o-hodinariu',
       'ohlednuti2011',
       'prazsky-orloj-restaurovani-2018',
@@ -193,7 +191,6 @@ export const hodinari: Hodinar[] = [
       'hainz-natahovani',
       'hainz-seznam-1904',
       'jubilejni-vystava-zemska-1891-hodinari',
-      'mapa',
       'prazsky-orloj-restaurovani-2018',
       'sobotecka-dilna-prokesova-robertuv-krok',
       'tabor',
@@ -277,8 +274,6 @@ export const hodinari: Hodinar[] = [
     relatedSlugs: [
       'inv-A013-vezni-wenzel-mellner',
       'decin-fotobrezen2017',
-      'inv-A013-vezni-wenzel-mellner',
-      'mapa',
     ],
     era: 'baroko',
   },
@@ -411,7 +406,7 @@ export const hodinari: Hodinar[] = [
     zeme: 'CZ',
     shrnuti:
       'Pražská firma zabývající se prodejem, pronájmem a instalací elektrických hodinových sítí. Po roce 1949 byla rozšířena o zestátněnou výrobu L. Hainz a stala se předchůdcem podniku Elektročas.',
-    relatedSlugs: ['podruzne-hodiny', 'jednotnycas', 'mapa', 'panel-2-maticni-elektrocas'],
+    relatedSlugs: ['podruzne-hodiny', 'jednotnycas', 'panel-2-maticni-elektrocas'],
     era: '20stol',
   },
   {
@@ -446,7 +441,6 @@ export const hodinari: Hodinar[] = [
       'inv-P201-maticni-elektrocas',
       'jednotnycas',
       'kvetinovehodiny-nove-mesto-nad-metuji',
-      'mapa',
       'panel-2-maticni-elektrocas',
       'panel-4-pragotron',
       'panel-5-dcf-gps-ntp',
@@ -479,7 +473,6 @@ export const hodinari: Hodinar[] = [
       'inv-A198-podruzny-stroj-pragotron-maly',
       'inv-A247-pragotron-c301',
       'jednotnycas',
-      'mapa',
       'panel-2-maticni-elektrocas',
       'panel-4-pragotron',
       'pichacky',
@@ -544,7 +537,7 @@ export const hodinari: Hodinar[] = [
     zeme: 'IT',
     shrnuti:
       'Italský výrobce věžních a nástěnných hodin, později proslulý klapacími „split-flap“ displeji na nádražích a letištích. Sbírka Hodinária obsahuje několik příkladů jejich starších věžních strojů.',
-    relatedSlugs: ['arduino-solari', 'mapa'],
+    relatedSlugs: ['arduino-solari'],
     era: '20stol',
   },
   {
@@ -557,7 +550,7 @@ export const hodinari: Hodinar[] = [
     zeme: 'CZ',
     shrnuti:
       'Pražská firma zakladatelů Ing. Jiskry a Františka Kocmánka, vyráběla kalendářní hodiny s automatickým postupem data — řešení nadčasové i v dnešním kontextu.',
-    relatedSlugs: ['datumatik', 'mapa'],
+    relatedSlugs: ['datumatik'],
     era: '20stol',
   },
   {
@@ -599,7 +592,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Praha',
     zeme: 'CZ',
     shrnuti:
-      'Pražský dvorský hodinář (Hofuhrmacher) v letech 1688–†1720, klíčový restaurátor a přestavovatel hodinového stroje katedrály sv. Víta na Pražském hradě. Brzy po nástupu provedl velkou přestavbu jicího stroje — nahradil původní lihýř kyvadlem a osadil korunové krokové kolo (1688/89), čímž zvýšil přesnost stroje řádově ze stovek minut/den na desítky sekund/den. Pro stroj sv. Víta zhotovil rovněž kontrolní číselník s habsburským dvouhlavým orlem. Mezi další jeho dílo patří hodinový stroj zámku Brandýs nad Labem (1702/1705), pražské Lorety a kláštera premonstrátek v Doksanech. Pro jeho stroje jsou charakteristické kované akantové voluty na rámu (barokní zdobení).',
+      'Pražský dvorský hodinář (Hofuhrmacher) v letech 1688–†1720, klíčový restaurátor a přestavovatel hodinového stroje katedrály sv. Víta na Pražském hradě. Brzy po nástupu provedl velkou přestavbu jicího stroje — nahradil původní lihýř kyvadlem a osadil korunové krokové kolo (1688/89), čímž zvýšil přesnost stroje řádově z desítek minut/den na desítky sekund/den. Pro stroj sv. Víta zhotovil rovněž kontrolní číselník s habsburským dvouhlavým orlem. Mezi další jeho dílo patří hodinový stroj zámku Brandýs nad Labem (1702/1705), pražské Lorety a kláštera premonstrátek v Doksanech. Pro jeho stroje jsou charakteristické kované akantové voluty na rámu (barokní zdobení).',
     relatedSlugs: [],
     era: 'baroko',
   },
@@ -621,7 +614,7 @@ export const hodinari: Hodinar[] = [
     jmeno: 'Jan Hejnal',
     aliasy: ['Jan Hejnal', 'J. Hejnal', 'Hejnal mělnický hodinář'],
     typ: 'osoba',
-    obdobi: 'akt. počátek 20. století',
+    obdobi: 'doloženo 1930',
     mesto: 'Mělník',
     zeme: 'CZ',
     shrnuti:
@@ -638,7 +631,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Padova / Pavia',
     zeme: 'IT',
     shrnuti:
-      'Italský fyzik, astronom a hodinář padovsko-paviánský. V letech 1348–1364 sestrojil **Astrarium** — sofistikovaný astronomický stroj s 7 číselníky znázorňujícími pohyb Slunce, Měsíce a 5 tehdy známých planet po Ptolemaiově modelu, plus kalendář s pohyblivými svátky. Astrarium je doloženo Dondiho vlastním rukopisem *Tractatus astrarii* (cca 1364), nejstarším podrobným popisem mechanického astronomického stroje vůbec. Originál se nedochoval; několik historických rekonstrukcí (Smithsonian, IBM, Beverwijk).',
+      'Italský fyzik, astronom a hodinář padovsko-paviánský. V letech 1348–1364 sestrojil **Astrarium** — sofistikovaný astronomický stroj s 7 číselníky znázorňujícími pohyb Slunce, Měsíce a 5 tehdy známých planet po Ptolemaiově modelu, plus kalendář s pohyblivými svátky. Astrarium je doloženo Dondiho vlastním rukopisem *Tractatus astrarii* (cca 1364), jedním z nejstarších podrobných popisů mechanického astronomického stroje vůbec. Originál se nedochoval; několik historických rekonstrukcí (Smithsonian, IBM, Beverwijk).',
     relatedSlugs: ['kinsner-astronomicke-hodiny', 'muzeum-beyer-zurich'],
     era: 'baroko',
   },
@@ -728,7 +721,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Praha',
     zeme: 'CZ',
     shrnuti:
-      'Český vynálezce a konstruktér, mladší syn Josefa Božka. Studoval pražskou polytechniku. Vodárenský odborník a divadelní mechanik. V hodinářství se věnoval spíše teorii než praxi — je mu připisován návrh externího chronometru Pražského orloje s Denisonovým gravitačním krokem (oprava 1865–1866). Autor rukopisných spisů „Über Uhren und Uhrmeister“ a „Die neue Stadtuhr“ (NTM Praha).',
+      'Český vynálezce a konstruktér, mladší syn Josefa Božka. Studoval pražskou polytechniku. Vodárenský odborník a divadelní mechanik. V hodinářství se věnoval spíše teorii než praxi — je mu připisován návrh externího chronometru Pražského orloje s Denisonovým gravitačním krokem (oprava 1865–1866). Autor rukopisných spisů „Über Uhren und Uhrmacher“ a „Die neue Stadtuhr“ (NTM Praha).',
     relatedSlugs: ['big-ben-denisonuv-gravitacni-krok', 'frantisek-bozek', 'josef-bozek'],
     era: '19stol',
   },
@@ -928,7 +921,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Itálie',
     zeme: 'IT',
     shrnuti:
-      'Italská firma specializovaná na výrobu **přesných hodinových systémů jednotného času**, zejména pro **námořní a průmyslové použití**. Vyráběla master-slave hodiny — hlavní hodiny synchronizovaly desítky až stovky podružných hodin po celé lodi nebo továrně. Výrobky byly robustní, odolné vůči vlhkosti, vibracím a teplotním změnám. V Hodináriu Děčín jsou exempláře námořních hodin firmy Kappa.',
+      'Italská firma specializovaná na výrobu **přesných hodinových systémů jednotného času**, zejména pro **námořní a průmyslové použití**. Vyráběla soustavy hlavních a podružných hodin — hlavní hodiny synchronizovaly desítky až stovky podružných hodin po celé lodi nebo továrně. Výrobky byly robustní, odolné vůči vlhkosti, vibracím a teplotním změnám. V Hodináriu Děčín jsou exempláře námořních hodin firmy Kappa.',
     relatedSlugs: [
       'kappa',
       'inv-P517-lodni-hodiny-kappa',
@@ -1041,7 +1034,6 @@ export const hodinari: Hodinar[] = [
       'o-hodinariu',
       'inv-A245-podruzne-brillie',
       'inv-A037-bici-stroj-brillie',
-      'inv-P104-brillie',
       'jednotnycas',
       'panel-1-hipp-wagner-brillie',
       'panel-2-maticni-elektrocas',
@@ -1057,7 +1049,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Paříž',
     zeme: 'FR',
     shrnuti:
-      'Francouzská firma elektrických hodin založená v roce 1920 elektroinženýrem **Marcelem Moulinem** a obchodníkem **Maurice Favre-Bullem** (od jeho jména název firmy). Princip stroje: **cívka zavěšená na kyvadle prochází polem zahnutého tyčového magnetu** s neobvyklým sledem pólů. Hodiny Bulle byly vyráběny do 50. let 20. století. V Hodináriu je [Hodiny Bulle (inv. A110)](/sbirka/karta/inv-A110-hodiny-bulle-cinske/).',
+      'Francouzská firma elektrických hodin založená v roce 1920 elektroinženýrem **Marcelem Moulinem** a obchodníkem **Mauricem Favre-Bullem** (od jeho jména název firmy). Princip stroje: **cívka zavěšená na kyvadle prochází polem zahnutého tyčového magnetu** s neobvyklým sledem pólů. Hodiny Bulle byly vyráběny do 50. let 20. století. V Hodináriu je [Hodiny Bulle (inv. A110)](/sbirka/karta/inv-A110-hodiny-bulle-cinske/).',
     relatedSlugs: [
       'ato',
       'bulle',
@@ -1120,7 +1112,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Würtembersko/Sasko',
     zeme: 'DE',
     shrnuti:
-      'Německá výrobní dílna matičních hodin 19. století. Stroje firmy Wagner se vyznačovaly **mechanickými matičními hodinami s Grahamovým krokem a elektromagnetickým natahováním závaživého pohonu** s uzavřeným Huyghensovým řetězcem — kombinace přesnosti kyvadlového stroje s automatickým elektrickým dotahováním. V Hodináriu je [matiční Wagner (inv. P103)](/sbirka/karta/inv-P103-maticni-wagner/).',
+      'Německá výrobní dílna matičních hodin 19. století. Firma vyráběla **mechanické matiční hodiny s Grahamovým krokem a elektromagnetickým natahováním závaživého pohonu** s uzavřeným Huygensovým řetězcem — kombinace přesnosti kyvadlového stroje s automatickým elektrickým dotahováním. V Hodináriu je [matiční Wagner (inv. P103)](/sbirka/karta/inv-P103-maticni-wagner/).',
     relatedSlugs: [
       'ctwagner',
       'elektricke1',
@@ -1172,7 +1164,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Trémentines',
     zeme: 'FR',
     shrnuti:
-      'Francouzský výrobce **synchronizovaných časoměrných systémů**, founded 1868. Specializuje se na věžní hodiny, podružné hodiny a moderní GPS/NTP synchronizační systémy pro veřejné budovy. V Hodináriu jsou [Podružné hodiny Bodet (inv. P503)](/sbirka/karta/inv-P503-podruzne-hodiny-bodet/) — moderní GPS-řízené hodiny.',
+      'Francouzský výrobce **synchronizovaných časoměrných systémů**, založený 1868. Specializuje se na věžní hodiny, podružné hodiny a moderní GPS/NTP synchronizační systémy pro veřejné budovy. V Hodináriu jsou [Podružné hodiny Bodet (inv. P503)](/sbirka/karta/inv-P503-podruzne-hodiny-bodet/) — moderní GPS-řízené hodiny.',
     relatedSlugs: [
       'kappa',
       'decin-ntp',
@@ -1219,7 +1211,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Anglie',
     zeme: 'GB',
     shrnuti:
-      'Anglická firma specializovaná na **bankovní časové zámky** (mechanical time over lock). Po **Jamesi Sargentovi** (1874) byli britsko-anglické firmy mezi prvními výrobci, kteří začali masově vyrábět časové zámky pro trezory. V Hodináriu Děčín je vystaven funkční **Thomas Fox Mechanical Time Over Lock** (cca 144 hodin maximální blokace) — viz [karta inv. A92](/sbirka/karta/inv-A92-casovy-strojek-trezorovy/).',
+      'Anglická firma specializovaná na **bankovní časové zámky** (mechanical time over lock). Po **Jamesi Sargentovi** (1874) byly britské firmy mezi prvními výrobci, kteří začali masově vyrábět časové zámky pro trezory. V Hodináriu Děčín je vystaven funkční **Thomas Fox Mechanical Time Over Lock** (cca 144 hodin maximální blokace) — viz [karta inv. A92](/sbirka/karta/inv-A92-casovy-strojek-trezorovy/).',
     relatedSlugs: ['casovy-zamek', 'inv-A92-casovy-strojek-trezorovy'],
     era: 'prelom',
   },
@@ -1251,7 +1243,7 @@ export const hodinari: Hodinar[] = [
     jmeno: 'Elekon (firma)',
     aliasy: ['Elekon'],
     typ: 'firma',
-    obdobi: 'akt. 2000–dosud',
+    obdobi: 'akt. 1991–dosud',
     mesto: 'Česko',
     zeme: 'CZ',
     shrnuti:
@@ -1362,7 +1354,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Londýn',
     zeme: 'GB',
     shrnuti:
-      'Britská firma **Eureka Clock Company Ltd.** založená v Londýně 1908 inženýrem **T. B. Powersem** a financována firmou Sir John Bennett Ltd. Vyráběla **elektromechanické hodiny s velkým kompenzačním kyvadlem** (ladičkový princip) napájeným suchou baterií. Výroba ukončena v roce 1914 vstupem Británie do první světové války.',
+      'Britská firma **Eureka Clock Company Ltd.** založená v Londýně 1908 inženýrem **T. B. Powersem** a financována firmou Sir John Bennett Ltd. Vyráběla **elektromechanické hodiny s velkou kompenzační setrvačkou** napájené suchou baterií. Výroba ukončena v roce 1914 vstupem Británie do první světové války.',
     relatedSlugs: ['ato', 'bulle', 'elektricke1', 'elektrina-ve-sluzbach-casu', 'eureka'],
     era: 'prelom',
   },
@@ -1387,11 +1379,11 @@ export const hodinari: Hodinar[] = [
     jmeno: 'Bisswangerové (rod pražských hodinářů)',
     aliasy: ['Bisswanger', 'Bisswangerové', 'Leopold Bisswanger', 'Gervasius Bisswanger', 'Jan Bisswanger', 'Adam Bisswanger', 'Bernard Bisswanger'],
     typ: 'osoba',
-    obdobi: 'akt. 1740 — konec 18. století',
+    obdobi: 'akt. 2. polovina 18. — počátek 19. století',
     mesto: 'Praha (Malá Strana)',
     zeme: 'CZ',
     shrnuti:
-      'Pražská hodinářská rodina působící v 18. století na Malé Straně (mj. pod zámeckými schody). Sladkovský 1947 uvádí 5 členů: **Leopold** (* 1740), **Gervasius** (* 1781), **Jan** (* 1787), **Adam** (* 1790) a **Bernard** (žil v posledním desítiletí 18. století na Malé Straně, pod zámeckými schody). Detaily produkce nejsou v Sladkovském uvedeny — jde o cechovní seznam.',
+      'Pražská hodinářská rodina působící v 18. a na počátku 19. století na Malé Straně (mj. pod zámeckými schody). Sladkovský 1947 uvádí 5 členů: **Leopold** (* 1740), **Gervasius** (* 1781), **Jan** (* 1787), **Adam** (* 1790) a **Bernard** (žil v posledním desítiletí 18. století na Malé Straně, pod zámeckými schody). Detaily produkce nejsou v Sladkovském uvedeny — jde o cechovní seznam.',
     relatedSlugs: [],
     era: 'baroko',
   },
@@ -1404,7 +1396,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Praha',
     zeme: 'CZ',
     shrnuti:
-      'Pražská hodinářská rodina působící v 18. století. Sladkovský 1947 uvádí dva členy: **Josef Treffler** (kolem 1772) a **Jan Treffler** (* 1799). Detailní rodopis a produkce nejsou v Sladkovském uvedeny.',
+      'Pražská hodinářská rodina působící v 18. a 19. století. Sladkovský 1947 uvádí dva členy: **Josef Treffler** (kolem 1772) a **Jan Treffler** (* 1799). Detailní rodopis a produkce nejsou v Sladkovském uvedeny.',
     relatedSlugs: [],
     era: 'baroko',
   },
@@ -1413,11 +1405,11 @@ export const hodinari: Hodinar[] = [
     jmeno: 'Engelschalckovi (rod pražských hodinářů)',
     aliasy: ['Engelschalck', 'Engelschalckovi', 'Ferdinand Engelschalck', 'Ondřej Engelschalck'],
     typ: 'osoba',
-    obdobi: 'akt. počátek 18. — konec 18. století',
+    obdobi: 'akt. polovina 17. — konec 18. století',
     mesto: 'Praha',
     zeme: 'CZ',
     shrnuti:
-      'Pražská hodinářská rodina působící v 18. století. Sladkovský 1947 uvádí dva členy: **Ferdinand Engelschalck** (počátek 18. století) a **Ondřej Engelschalck** (* 1772). Detaily nejsou v Sladkovském uvedeny.',
+      'Pražská hodinářská rodina působící v 17. a 18. století. Sladkovský 1947 uvádí dva členy: **Ferdinand Engelschalck** (počátek 18. století) a **Ondřej Engelschalck** (* 1772). Detaily nejsou v Sladkovském uvedeny.',
     relatedSlugs: [],
     era: 'baroko',
   },
@@ -1496,7 +1488,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Londýn',
     zeme: 'GB',
     shrnuti:
-      'Anglický hodinář (1639–1713 Londýn), nazývaný „otec anglického hodinářství“. Sladkovský 1947 mu připisuje **cylindrický krok** (~1695). Učitel a partner [George Grahama](/hodinari/george-graham). V londýnské hodinářské tradici mezi nejvýznamnější autory přesných chronometrů a kvalitních zegárků.',
+      'Anglický hodinář (1639–1713 Londýn), nazývaný „otec anglického hodinářství“. Sladkovský 1947 mu připisuje **cylindrický krok** (~1695). Učitel a partner [George Grahama](/hodinari/george-graham). V londýnské hodinářské tradici mezi nejvýznamnější autory přesných chronometrů a kvalitních hodinek.',
     relatedSlugs: [],
     era: 'baroko',
   },
@@ -1509,7 +1501,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Anglie',
     zeme: 'GB',
     shrnuti:
-      'Anglický hodinář, autor čtyř lodních chronometrů (H1–H4). **H4 z roku 1761** s upraveným vřetenovým krokem se při zkušební plavbě na Jamajku (1761–1762) po započtení denního chodu odchýlil za 81 dní jen asi o 5 sekund. Za vyřešení **problému určování zeměpisné délky na moři** vypsal britský parlament v roce 1714 odměnu až 20 000 liber šterlinků. Harrison ji dostával po částech a po dlouhých sporech, naposledy v roce 1773.',
+      'Anglický hodinář, autor pěti lodních chronometrů (H1–H5). **H4** (dokončen 1759) s upraveným vřetenovým krokem se při zkušební plavbě na Jamajku (1761–1762) po započtení denního chodu odchýlil za 81 dní jen asi o 5 sekund. Za vyřešení **problému určování zeměpisné délky na moři** vypsal britský parlament v roce 1714 odměnu až 20 000 liber šterlinků. Harrison ji dostával po částech a po dlouhých sporech, naposledy v roce 1773.',
     relatedSlugs: ['elektrina-ve-sluzbach-casu'],
     era: 'baroko',
   },
@@ -1522,7 +1514,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Neuchâtel → Paříž',
     zeme: 'CH/FR',
     shrnuti:
-      'Švýcarsko-francouzský hodinář, jeden z největších inovátorů ve výrobě kapesních hodinek 18./19. století. Vynálezce **válečkového kroku s ocelovým stupníkem**, zdokonalitel **tourbillonu** a opakovaček se zvučným perem. **„Bréguetův“ vlásek** se zakončením křivkou se používá dodnes. Firma Bréguet zavedla **první praktické natahování hodin korunkou v roce 1840**.',
+      'Švýcarsko-francouzský hodinář, jeden z největších inovátorů ve výrobě kapesních hodinek 18./19. století. Vynálezce **válečkového kroku s ocelovým stupníkem**, vynálezce **tourbillonu** (patent 1801) a zdokonalitel opakovaček se zvučným perem. **„Bréguetův“ vlásek** se zakončením křivkou se používá dodnes. Firma Bréguet zavedla **první praktické natahování hodin korunkou v roce 1840**.',
     relatedSlugs: [],
     era: 'baroko',
   },
@@ -1535,7 +1527,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Drážďany → Glashütte',
     zeme: 'DE',
     shrnuti:
-      'Saský hodinář (\\* 18. 2. 1815 Drážďany), zakladatel hodinářské tradice v **Glashütte** (Sasko). Vyučil se v Drážďanech, 3 roky pracoval v Paříži. **V roce 1845 s 30 000 marek subvence saské vlády** založil v Glashütte výuku hodinářství — z toho vznikla pozdější německá Glashütter Uhrenindustrie (Lange & Söhne, Strasser & Rohde, A. Helwig, atd.).',
+      'Saský hodinář (\\* 18. 2. 1815 Drážďany), zakladatel hodinářské tradice v **Glashütte** (Sasko). Vyučil se v Drážďanech, 3 roky pracoval v Paříži. **V roce 1845 s podporou saské vlády** (půjčka 5 580 tolarů a 1 120 tolarů na nářadí) založil v Glashütte výuku hodinářství — z toho vznikla pozdější německá Glashütter Uhrenindustrie (Lange & Söhne, Strasser & Rohde, A. Helwig, atd.).',
     relatedSlugs: [],
     era: '19stol',
   },
@@ -1548,7 +1540,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Oels (Slezsko) → Świebodzice/Freiburg',
     zeme: 'PL/DE',
     shrnuti:
-      'Slezský hodinář (\\* 2. 5. 1819 Oels), zakladatel velké hodinářské fabriky ve **Świebodzicích/Freiburgu** (Pruské Slezsko). Vyučil se v rodišti, pracoval v Německu, Vídni a Švýcarsku. **V roce 1849 s podporou německé vlády založil dílnu** (jicí kyvadlovky); 1885 už 700 dělníků. **V roce 1899 fúze všech freiburských továren do „Spojené freiburské továrny na hodiny“**. **Pobočka v Broumově v Čechách** byla zřízena **1887**.',
+      'Slezský hodinář (\\* 2. 5. 1819 Oels), zakladatel velké hodinářské fabriky ve **Świebodzicích/Freiburgu** (Pruské Slezsko). Vyučil se v rodišti, pracoval v Německu, Vídni a Švýcarsku. **V roce 1849 s podporou pruské vlády založil dílnu** (jicí kyvadlovky); 1885 už 700 dělníků. **V roce 1899 fúze všech freiburských továren do „Spojené freiburské továrny na hodiny“**. **Pobočka v Broumově v Čechách** byla zřízena **1887**.',
     relatedSlugs: ['jubilejni-vystava-zemska-1891-hodinari'],
     era: '19stol',
   },
@@ -1717,7 +1709,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Vyškov',
     zeme: 'CZ',
     shrnuti:
-      'Socialistický Okresní průmyslový podnik ve Vyškově — výrobce věžních hodin s elektrickým pohonem v 70.–80. letech 20. století. Jediný systematický český poválečný výrobce velkých mechanických hodin. Typové řady 230 C a 280 B s logem věže vyškovské radnice na kontrolním číselníku. Dodávky pro radnice, kostely, instituce po celé ČSSR. Zanikl kolem 1992 v rámci ekonomické transformace.',
+      'Socialistický Okresní průmyslový podnik ve Vyškově — výrobce věžních hodin s elektrickým pohonem v 70.–80. letech 20. století. Vedle Elektročasu další český poválečný výrobce velkých mechanických hodin. Typové řady 230 C a 280 B s logem věže vyškovské radnice na kontrolním číselníku. Dodávky pro radnice, kostely, instituce po celé ČSSR. Zanikl kolem 1992 v rámci ekonomické transformace.',
     relatedSlugs: ['tabor'],
     era: '20stol',
   },
@@ -1730,7 +1722,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'České Budějovice',
     zeme: 'CZ',
     shrnuti:
-      'Třetí generace pražské hodinářské dílny Landesbergerů. Syn [Sebastiana Landesbergera](/hodinari/sebastian-landesberger), mladší bratr [Ferdinanda Eliase](/hodinari/ferdinand-landesberger). Od 1780 v Českých Budějovicích jako výrobce věžních hodin (dům v Biskupské ul. 1780, v Plachého ul. 1787), později Strakonice a Vodňany. Žádné stroje se nedochovaly. Rod pokračoval v Č. Budějovicích ještě po 1865.',
+      'Druhá generace pražské hodinářské dílny Landesbergerů. Syn [Sebastiana Landesbergera](/hodinari/sebastian-landesberger), mladší bratr [Ferdinanda Eliase](/hodinari/ferdinand-landesberger). Od 1780 v Českých Budějovicích jako výrobce věžních hodin (dům v Biskupské ul. 1780, v Plachého ul. 1787), později Strakonice a Vodňany. Žádné stroje se nedochovaly. Rod pokračoval v Č. Budějovicích ještě po 1865.',
     relatedSlugs: [],
     era: 'baroko',
   },
@@ -1743,7 +1735,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'České Budějovice',
     zeme: 'CZ',
     shrnuti:
-      'Českobudějovická hodinářská rodina první poloviny 18. století, tři generace v dílně v ulici U Černé věže. Antonín Burckhard (1710 nástupcem otce, †1753) provozoval dílnu 43 let. Synové Ignác (†1781, hlavní nástupce) a Jan (†1772, paralelní živnost). Po Ignácovi krátce Šebestián Brandl, pak Landesberger a Donner.',
+      'Českobudějovická hodinářská rodina 18. století, tři generace v dílně v ulici U Černé věže. Antonín Burckhard (1710 nástupcem otce, †1753) provozoval dílnu 43 let. Synové Ignác (†1781, hlavní nástupce) a Jan (†1772, paralelní živnost). Po Ignácovi krátce Šebestián Brandl, pak Landesberger a Donner.',
     relatedSlugs: [],
     era: 'baroko',
   },
@@ -1782,7 +1774,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'České Budějovice',
     zeme: 'CZ',
     shrnuti:
-      'Jeden ze tří nejvýznamnějších českobudějovických hodinářů přelomu století (s [Wenzelem Erbenem](/hodinari/wenzel-erben) a [Franzem Josefem Zinkem](/hodinari/franz-josef-zink)). Jediný z trojice s českým rodným jménem — reprezentant české části městského cechu v dobovém národnostně rozděleném prostředí.',
+      'Jeden ze tří nejvýznamnějších českobudějovických hodinářů přelomu století (s [Wenzelem Erbenem](/hodinari/wenzel-erben) a [Franzem Josefem Zinkem](/hodinari/franz-josef-zink)). Jediný z trojice s českým rodným jménem — reprezentant české části městského společenstva hodinářů v dobovém národnostně rozděleném prostředí.',
     relatedSlugs: [],
     era: 'prelom',
   },
@@ -1887,7 +1879,7 @@ export const hodinari: Hodinar[] = [
     jmeno: 'Martin Vogt',
     aliasy: ['Martin Vogt', 'M. Vogt', 'Martinvs Vogt', 'Marttinus Vogt'],
     typ: 'osoba',
-    obdobi: 'kolem 1700–28. 4. 1745',
+    obdobi: 'kolem 1705–28. 4. 1745',
     mesto: 'Olomouc',
     zeme: 'CZ',
     shrnuti:
@@ -1926,11 +1918,11 @@ export const hodinari: Hodinar[] = [
     jmeno: 'Theodor Jankowsky',
     aliasy: ['Theodor Jankowsky', 'T. Jankowsky', 'Th. Jankowsky'],
     typ: 'osoba',
-    obdobi: 'činný 1887–1903',
+    obdobi: 'doložen 1887–1904',
     mesto: 'Olomouc',
     zeme: 'CZ',
     shrnuti:
-      'Olomoucký hodinář, měšťan od 14. 2. 1887. Hodinářství a obchod se zlatnickým zbožím v Ostružnické ulici č. 13. Správce městských věžních hodin v Olomouci. Činný do roku 1903. Dodavatel hodinových strojů vyráběných jinde — známý je stroj věžních hodin z roku 1902 zřejmě pražského výrobce L. Hainze nesoucí Jankowského dodavatelský štítek.',
+      'Olomoucký hodinář, měšťan od 14. 2. 1887. Hodinářství a obchod se zlatnickým zbožím v Ostružnické ulici č. 13. Správce městských věžních hodin v Olomouci. Činnost se uvádí do roku 1903, štítek na opraveném orlojíku nese ještě rok 1904. Dodavatel hodinových strojů vyráběných jinde — známý je stroj věžních hodin z roku 1902 zřejmě pražského výrobce L. Hainze nesoucí Jankowského dodavatelský štítek.',
     relatedSlugs: ['l-hainz'],
     era: 'prelom',
   },
@@ -2389,7 +2381,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Nymburk',
     zeme: 'CZ',
     shrnuti:
-      'Nymburský hodinář konce 19. století (polabská skupina). Doložen [Zemskou jubilejní výstavou 1891](/zajimavosti/jubilejni-vystava-zemska-1891-hodinari): velké hodiny ve slohu renesančním a barokním (period-revival design).',
+      'Nymburský hodinář konce 19. století (polabská skupina). Doložen [Zemskou jubilejní výstavou 1891](/zajimavosti/jubilejni-vystava-zemska-1891-hodinari): velké hodiny ve slohu renesančním a barokním (historizující styl).',
     relatedSlugs: ['jubilejni-vystava-zemska-1891-hodinari'],
     era: '19stol',
   },
@@ -2415,7 +2407,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Praha',
     zeme: 'CZ',
     shrnuti:
-      'Pražský hodinář konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/zajimavosti/jubilejni-vystava-zemska-1891-hodinari): posunovací (jumping-hour) hodiny, hodiny s globem, dekorační hodiny.',
+      'Pražský hodinář konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/zajimavosti/jubilejni-vystava-zemska-1891-hodinari): posunovací hodiny (s číslicovým ukazováním), hodiny s globem, dekorační hodiny.',
     relatedSlugs: ['jubilejni-vystava-zemska-1891-hodinari'],
     era: '19stol',
   },
@@ -2441,7 +2433,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Kolín',
     zeme: 'CZ',
     shrnuti:
-      'Kolínský hodinář konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/zajimavosti/jubilejni-vystava-zemska-1891-hodinari): roční hodiny (long-duration regulátor).',
+      'Kolínský hodinář konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/zajimavosti/jubilejni-vystava-zemska-1891-hodinari): roční hodiny (regulátor s dlouhým nátahem).',
     relatedSlugs: ['jubilejni-vystava-zemska-1891-hodinari'],
     era: '19stol',
   },
@@ -2454,7 +2446,7 @@ export const hodinari: Hodinar[] = [
     mesto: 'Broumov',
     zeme: 'CZ',
     shrnuti:
-      'Broumovský továrník budíků konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/zajimavosti/jubilejni-vystava-zemska-1891-hodinari). Atribuce nejistá — možná pobočka německé firmy Gustav Becker (Świebodzice), možná samostatný česko-německý hodinář.',
+      'Broumovský továrník budíků konce 19. století. Doložen [Zemskou jubilejní výstavou 1891](/zajimavosti/jubilejni-vystava-zemska-1891-hodinari). Nejspíš jde o pobočku firmy [Gustav Becker](/hodinari/gustav-becker) (Świebodzice) zřízenou v Broumově 1887; samostatného česko-německého hodináře však nelze vyloučit.',
     relatedSlugs: ['jubilejni-vystava-zemska-1891-hodinari'],
     era: '19stol',
   },

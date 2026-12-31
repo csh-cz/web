@@ -1369,7 +1369,7 @@
     "year": null,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 0,
-    "wordCount": 907,
+    "wordCount": 908,
     "tags": [
       "elektricke",
       "popularizace"
@@ -1458,7 +1458,7 @@
     "title": "EVERETT EDGECOMBE ELECTRIC SYNCLOCK",
     "category": "konstrukce",
     "thumbnail": "/img/elektrika/edgecombe/celek.jpg",
-    "excerpt": "V expozici Hodinária jsou vystaveny funkční krbové hodiny, označené na číselníku Everest Edgecombe elektric synchroclock London. Jádrem hodinového stroje je válcové pouzdro, v němž je ukryt motorek 220V/50 Hz, mající 3…",
+    "excerpt": "V expozici Hodinária jsou vystaveny funkční krbové hodiny, označené na číselníku Everett Edgecombe elektric synchroclock London. Jádrem hodinového stroje je válcové pouzdro, v němž je ukryt motorek 220V/50 Hz, mající 3…",
     "year": 1931,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 4,
@@ -1504,7 +1504,7 @@
     "title": "Fyzikální \"líné\" kyvadlo",
     "category": "konstrukce",
     "thumbnail": "/img/line_kyvadlo/kyvadlo_vahy.jpg",
-    "excerpt": "Všechno, co kývá, je kyvadlo. Prakticky každý, kdo se zajímá o hodiny, zná vzoreček na výpočet doby kyvu $t = \\pi\\sqrt{l/g}$. Mnozí se na základě toho domnívají, že u kyvadla na hmotě nezáleží. Vzorec však platí pouze…",
+    "excerpt": "Všechno, co kývá, je kyvadlo. Prakticky každý, kdo se zajímá o hodiny, zná vzoreček na výpočet doby kyvu t = π√(l/g). Mnozí se na základě toho domnívají, že u kyvadla na hmotě nezáleží. Vzorec však platí pouze…",
     "year": null,
     "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 3,
@@ -3957,7 +3957,7 @@
     "year": 2026,
     "lastModified": "2017-04-26T13:40:00.000Z",
     "imageCount": 2,
-    "wordCount": 139,
+    "wordCount": 130,
     "tags": [
       "stolni",
       "kuriozita"
@@ -4874,11 +4874,11 @@
     "title": "PNEUMATICKÉ VEŘEJNÉ HODINY V PAŘÍŽI",
     "category": "konstrukce",
     "thumbnail": "/img/Paris_pneumatika/poulicni.jpg",
-    "excerpt": "Podle článku Orologi\\pubblici\\pneumatici\\a\\Parigi, který napsala MARISA ADDOMINE, zkrácenou verzi zpracoval Petr Král.",
+    "excerpt": "Podle článku Orologi pubblici pneumatici a Parigi, který napsala Marisa Addomine, zkrácenou verzi zpracoval Petr Král.",
     "year": 1877,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 3,
-    "wordCount": 1383,
+    "wordCount": 1387,
     "tags": [
       "pneumaticke",
       "1800s"
@@ -6782,7 +6782,7 @@
     "year": 1800,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 5,
-    "wordCount": 261,
+    "wordCount": 258,
     "tags": [
       "mechanicke",
       "1800s"
@@ -6873,7 +6873,7 @@
     "year": 1800,
     "lastModified": "2026-12-27T00:00:00.000Z",
     "imageCount": 8,
-    "wordCount": 585,
+    "wordCount": 584,
     "tags": [
       "mechanicke",
       "1800s"
@@ -7054,7 +7054,7 @@
     "year": 1979,
     "lastModified": "2026-12-28T00:00:00.000Z",
     "imageCount": 2,
-    "wordCount": 331,
+    "wordCount": 298,
     "tags": [
       "vodni"
     ]
@@ -7419,7 +7419,7 @@
     "year": null,
     "lastModified": null,
     "imageCount": 0,
-    "wordCount": 86,
+    "wordCount": 85,
     "tags": [
       "hlavni-sal",
       "vezni",

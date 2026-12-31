@@ -37,11 +37,11 @@ references:
     note: 'Bureš popisuje centrální (minutové) kolo jako referenční bod hodinového soukolí — otáčí se 1× za hodinu, kolem něho se uspořádává celé jicí soukolí. Plný výklad u hesla [minutové kolo](/slovnik/minutove-kolo).'
     key: bures-1965
   - bibKey: martinekZakladyHodinarstvi1964
-    title: "Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964."
+    title: "Martínek Z., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964."
     note: 'Centrální / minutové kolo jako Z₂ v běžném uspořádání hlavního soukolí (obr. 46, s. 58): hnací — minutové — mezilehlé — vteřinové — krokové kolo.'
     key: mr-1964
   - bibKey: martinekMechanischeUhren1968
-    title: "Martínek B., Řehoř J., *Mechanische Uhren*. SNTL/DE překlad, Praha 1968."
+    title: "Martínek Z., Řehoř J., *Mechanische Uhren*. SNTL/DE překlad, Praha 1968."
     note: 'Minutenrad — most k DE/EN/FR terminologii (centre wheel, roue de centre). Pozn.: české „centrální převodovka“ je popisný úzus; primární odborný termín je [minutové kolo](/slovnik/minutove-kolo).'
     key: mr-1968
 ---

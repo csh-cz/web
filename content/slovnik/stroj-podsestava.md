@@ -23,6 +23,6 @@ Moderní termín *hodinový stroj* (celý mechanismus) je významově širší n
 
 ## Příbuzné termíny
 
-[strana-orloje](/slovnik/strana-orloje), [zamek-orloje](/slovnik/zamek-orloje)
+[strana (orlojní)](/slovnik/strana-orloje), [zámek (bicího stroje)](/slovnik/zamek-orloje)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

@@ -32,7 +32,7 @@ references:
 
 > *„Orloje tohoto jsou strany čtyry a každá svú váhu, svůj zvláštní stroj a svá kola má.“*
 
-(Čtyři „strany“ = čtyři dílčí stroje — jicí, bicí, planetní, kalendářní —, každý s vlastním pohonem.)
+(Čtyři „strany“ = čtyři dílčí stroje, každý s vlastním pohonem.)
 
 Šumavský 1851 v Česko-německém slovníku ještě překládá *„Závaž → das Gewicht“*, tedy stále zachovává staročeskou polysemii *váha / závaž / závaží*. Po roce 1882 (Špatný) se v hodinářské terminologii ustaluje jednoznačné **„závaží“**, zatímco slovo „váha“ se vyhrazuje pro **měřicí přístroj** (vahadlo, kuchyňská váha) nebo **abstraktní míru hmotnosti**.
 

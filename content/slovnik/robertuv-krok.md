@@ -66,6 +66,6 @@ Detailní popis → **[Robertův krok v sekci Kroky](/kroky/robertuv-krok)**.
 ## Související
 
 - [krok](/slovnik/krok) — obecný termín
-- [Amantův krok](/kroky/amantuv-krok) — předchůdce s kolíčkovým kolem (1741, vratný)
+- [Amantův krok](/kroky/amantuv-krok) — předchůdce s kolíčkovým kolem (1741, klidový)
 - [Grahamův krok](/kroky/grahamuv-krok) — předchůdce s klidovým principem (1715, ozubené kolo)
 - [kolíčkový krok](/slovnik/kolickovy-krok) — generická kategorie

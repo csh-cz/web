@@ -44,7 +44,7 @@ export const lokace: Lokace[] = [
 
   // ─── Původ věžních strojů v Hodináriu ───
   { slug: 'sobeslav3', jmeno: 'Soběslav — věžní stroj', zeme: 'CZ', lat: 49.2599, lon: 14.7195, rok: '~1484', popis: 'Možná nejstarší dochovaný věžní stroj v Čechách', typ: 'puvod' },
-  { slug: 'bychory_zvonici_stroj', jmeno: 'Bychory', zeme: 'CZ', lat: 50.0436, lon: 15.2628, popis: 'Věžní stroj z Bychor (Jan Prokeš, 1868)', typ: 'puvod' },
+  { slug: 'bychory_zvonici_stroj', jmeno: 'Býchory', zeme: 'CZ', lat: 50.0436, lon: 15.2628, popis: 'Věžní stroj z Býchor (Jan Prokeš, 1868)', typ: 'puvod' },
   { slug: 'janovice', jmeno: 'Janovice', zeme: 'CZ', lat: 49.4214, lon: 13.2453, rok: 1899, popis: 'Věžní hodinový stroj kostela sv. Josefa (Liebing)', typ: 'puvod' },
   { slug: 'rozmberk1', jmeno: 'Rožmberk nad Vltavou', zeme: 'CZ', lat: 48.6553, lon: 14.4119, popis: 'Věžní hodiny', typ: 'puvod' },
   { slug: 'vez_Budislav', jmeno: 'Budislav', zeme: 'CZ', lat: 49.7569, lon: 16.2400, popis: 'Věžní hodiny', typ: 'puvod' },

@@ -55,6 +55,6 @@ Germanismus typický pro hodinářské lexikum. Související: **zmajlit** (zkaz
 
 ## Příbuzné termíny
 
-[bludit](/slovnik/bludit)
+[bluditi](/slovnik/bludit)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

@@ -46,12 +46,12 @@ references:
     note: 'Rieflerův krok jako vrcholná konstrukce přesných kyvadlových hodin přelomu 19./20. století; popud přes závěsné pružinky kyvadla minimalizuje tření.'
     key: bures-1965
   - bibKey: martinekZakladyHodinarstvi1964
-    title: "Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964."
+    title: "Martínek Z., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964."
     pages: 's. 38'
     note: 'Rieflerův krok jen zmíněn jako příklad volného kroku kyvadlových hodin, užívaného u nejpřesnějších (hvězdárenských) hodin.'
     key: mr-1964
   - bibKey: martinekMechanischeUhren1968
-    title: "Martínek B., Řehoř J., *Mechanische Uhren*. SNTL/DE překlad, Praha 1968."
+    title: "Martínek Z., Řehoř J., *Mechanische Uhren*. SNTL/DE překlad, Praha 1968."
     pages: 's. 34–35'
     note: 'Německý termín Riefler-Hemmung; jen zmíněna mezi volnými kroky kyvadlových hodin.'
     key: mr-1968

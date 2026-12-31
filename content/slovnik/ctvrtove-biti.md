@@ -37,7 +37,7 @@ pro čtvrťové stroje:
 |---|---|---|
 | **Viertelhammer** | kladívko čtvrťové | úderná páka pro čtvrti |
 | **Viertelhammerauflage** | opírka kladívka čtvrťového | klidová poloha |
-| **Viertelrohr** | čtvrťová trubička | převodní hřídel |
+| **Viertelrohr** | čtvrťová trubička | minutová trubka, která nese minutovou ručku |
 | **Viertelschelle** | cimbál čtvrťový | menší zvonek |
 | **Viertelschnabel** | zobáček čtvrťový | aktivační zobáček |
 

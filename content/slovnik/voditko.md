@@ -140,7 +140,7 @@ Berner výslovně poznamenává, že v hodinářské mluvě je vodítko **nespr�
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
 > „**Popudný kámen** je zašelakován v popudném kotouči, který spolu s pojistným kotoučem tvoří tzv. **vodítko**, nalisované na hřídeli setrvačky.“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 46.
+> — MARTÍNEK, Zdeněk – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 46.
 
 > „V okamžiku, kdy setrvačka prochází střední polohou, nastává náraz **vodicího kamene** na výřez na vidličce. Tento úder je první, co slyšíme.“
 > — BUREŠ, Josef. *Hodinové stroje III.* SPN, Praha 1974, s. 25.

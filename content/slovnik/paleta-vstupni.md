@@ -43,7 +43,7 @@ references:
 **Paleta vstupní** (levá paleta kotvy, v Berneru *entry pallet* / *palette d'entrée*) je jedna ze dvou kontaktních ploch kotvy. U klasického kotvového a [Grahamova kroku](/kroky/grahamuv-krok) má:
 
 - **Vydutou plochu zdvihu** (popudnou plochu) — zub krokového kola po ní klouže během [popudu](/slovnik/popud); Sladkovský 1947 ji popisuje jako „vcházející s vydutou plochou“.
-- **Záchytnou plochu** — kruhový oblouk soustředný s osou kotvy, kde zub spočívá během [záchytu](/slovnik/zachyt).
+- **Záchytnou plochu** — u klidového Grahamova kroku kruhový oblouk soustředný s osou kotvy (vratný kotvový krok ho nemá), kde zub spočívá během [záchytu](/slovnik/zachyt).
 
 Paleta vstupní zachycuje zub krokového kola na **počátku popudu** — jako první ze dvou palet při daném kyvu kyvadla. Po dokončení popudu se zub uvolní a v okamžiku [odpadu](/slovnik/odpad) dopadne další zub na záchytnou plochu **[palety výstupní](/slovnik/paleta-vystupni)**.
 

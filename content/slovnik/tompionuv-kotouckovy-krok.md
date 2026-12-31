@@ -52,7 +52,7 @@ references:
 
 Sušický 1900 (s. 5) popisuje řešení takto: *„Angličan Thompson zařídil r. 1695 zvláštní upravení kroku klidného. Položil kolo chodové se zuby šikmo sestrojenými rovnoběžně s plochou hodinového stroje. Na ose vahadla nalézal se malý váleček se zářezem, do něhož zasahovaly zuby kola stupního.“* (OCR „Thompson“ = „Tompion“.)
 
-**Slabinou** kotoučkového kroku byla **velká třecí síla** mezi kotoučkem a hranami zubů, což limitovalo přesnost a životnost. Tompion řešení nepublikoval ani nepatentoval. Jeho **žák a nástupce George Graham** ho přepracoval do podoby **[válcového kroku](/kroky/valcovy-krok)** (1726) — kotouček nahradil ocelová trubička s podélným výřezem, čímž dosáhl popudu z obou stran a snížil tření.
+**Slabinou** kotoučkového kroku byla **velká třecí síla** mezi kotoučkem a hranami zubů, což limitovalo přesnost a životnost. Patent na krok získal Tompion kolem roku 1695 společně s Edwardem Barlowem (Boothem) a Williamem Houghtonem. Jeho **žák a nástupce George Graham** ho přepracoval do podoby **[válcového kroku](/kroky/valcovy-krok)** (1726) — kotouček nahradil ocelová trubička s podélným výřezem, čímž dosáhl popudu z obou stran a snížil tření.
 
 Tompionův kotoučkový krok je tedy **přímý předchůdce válcového kroku** a historicky důležitý jako mezistupeň ve vývoji klidových kroků pro hodinky.
 

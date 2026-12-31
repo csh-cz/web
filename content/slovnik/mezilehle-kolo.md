@@ -36,7 +36,7 @@ prekladyFr:
   - term: roue intermédiaire
     genus: f
     zdroj: 'Berner — pro bicí stroj a alternativně'
-definice: '**Třetí kolo** [jicího soukolí](/slovnik/jici-stroj) — převodový mezičlán mezi [minutovým kolem](/slovnik/minutove-kolo) a [vteřinovým kolem](/slovnik/vterinove-kolo). U přesných hodin přenáší pohyb v poměru 1 : 60 (otáčí se 1× za 8–10 minut). V Sladkovského typologii (1947) má 60–75 zubů u hodinek a 60–72 u kyvadlových strojů.'
+definice: '**Třetí kolo** [jicího soukolí](/slovnik/jici-stroj) — převodový mezičlán mezi [minutovým kolem](/slovnik/minutove-kolo) a [vteřinovým kolem](/slovnik/vterinove-kolo). U hodinek se otočí 1× zhruba za 8–10 minut, tj. asi 6–7,5× rychleji než minutové kolo. V Sladkovského typologii (1947) má 60–75 zubů u hodinek a 60–72 u kyvadlových strojů.'
 pribuzne:
   - jici-stroj
   - soukoli
@@ -93,7 +93,7 @@ Berner rozlišuje **dva významy „intermediate wheel“**:
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947 (typové soustavy hlavního soukolí).
 
 > „Běžné uspořádání hlavního soukolí: hnací — minutové kolo Z₂ — **mezilehlé kolo Z₃** — vteřinové kolo Z₄ — krokové kolo Z₅.“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 58, obr. 46.
+> — MARTÍNEK, Zdeněk – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 58, obr. 46.
 
 > „**going train**: centre pinion, centre wheel, **third wheel and pinion**, fourth wheel and pinion, and escape pinion.“
 > — BERNER, G.-A. *Illustrated Professional Dictionary of Horology.* Federation of the Swiss Watch Industry (FH). Online: dictionary.fhs.swiss (heslo „mobile“ ID 2228).

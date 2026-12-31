@@ -24,7 +24,7 @@ prekladyFr:
     genus: f
   - term: fourche
     genus: f
-definice: "**Středový převodový článek** v páčkovém (švýcarském) kroku náramkových a kapesních hodinek. Vidlice spojuje **[krokové kolo](/slovnik/krokove-kolo)** s **[setrvačkou](/slovnik/setrvacka)** — palety na jednom konci vidlice zachycují zuby krokového kola, zatímco druhý konec (= vlastní vidlice) zabírá s popudným kamenem ([vodítkem](/slovnik/voditko)) na kotoučku na ose setrvačky. Tím přenáší **diskrétní impulsy** (jeden za půlperiodu kyvu) na oscilátor. Anatomicky se na vidlici rozlišuje **vroubek** (notch / lever notch) — výřez, do kterého zapadá popudný kámen; **růžky** (horns) — chrání před přerušením kontaktu; a **strážní kolík** (dart / guard pin) — zabraňuje předčasnému uvolnění. Všechny tyto části nese **blok** (block) na konci ramene."
+definice: "**Středový převodový článek** ve švýcarském kroku náramkových a kapesních hodinek. Vidlice spojuje **[krokové kolo](/slovnik/krokove-kolo)** s **[setrvačkou](/slovnik/setrvacka)** — palety na jednom konci vidlice zachycují zuby krokového kola, zatímco druhý konec (= vlastní vidlice) zabírá s popudným kamenem ([vodítkem](/slovnik/voditko)) na kotoučku na ose setrvačky. Tím přenáší **diskrétní impulsy** (jeden na každý kyv, tj. polovinu kmitu) na oscilátor. Anatomicky se na vidlici rozlišuje **vroubek** (notch / lever notch) — výřez, do kterého zapadá popudný kámen; **růžky** (horns) — chrání před přerušením kontaktu; a **strážní kolík** (dart / guard pin) — zabraňuje předčasnému uvolnění. Všechny tyto části nese **blok** (block) na konci ramene."
 pribuzne:
   - krok
   - setrvacka
@@ -34,7 +34,7 @@ pribuzne:
 
 ## Stručně
 
-Vidlice (něm. *Anker*, fr. *ancre à fourchette*, en. *pallet fork* nebo *lever*) je **klíčový komponent páčkového (švýcarského kotvového) kroku** používaného v drtivé většině moderních mechanických náramkových hodinek.
+Vidlice (něm. *Anker*, fr. *ancre à fourchette*, en. *pallet fork* nebo *lever*) je **klíčový komponent švýcarského kroku** používaného v drtivé většině moderních mechanických náramkových hodinek.
 
 Funkce ve dvou krocích:
 

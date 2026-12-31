@@ -22,17 +22,17 @@ pribuzne:
 ## Výklad
 
 **Historie:**
-1. **Abraham-Louis Breguet 1795** — empirickou cestou objevil, že zdvižení vnějšího závitu vlásku „tridimenzionálně“ (overcoil) výrazně zlepšuje izochronnost. Patentoval — odtud **Breguetův vlásek**.
+1. **Abraham-Louis Breguet 1795** — empirickou cestou objevil, že zdvižení vnějšího závitu vlásku „tridimenzionálně“ (overcoil) výrazně zlepšuje izochronnost. Odtud **Breguetův vlásek**.
 2. **Eduard Phillips 1860** — francouzský inženýr **matematicky odvodil**, jaké podmínky musí terminální křivka splňovat, aby setrvačka byla isochronní. Sladkovský 1947 popisuje:
 
 > „V roce 1860 uveřejnil francouzský inženýr Eduard Phillips svoje znamenitá studia o vláskové křivce, kterou možno docíliti isochronismu malých i velkých kyvů setrvačky.“
 
 **Phillipsovy podmínky** pro isochronní vlásek (Sladkovský 1947):
 1. **Činná délka křivky** musí se rovnati polovině zevního obvodu vlásku
-2. **Těžiště křivky** musí ležeti na přímce, která stojí v určité geometrii
-3. (Třetí podmínka — podle teorie)
+2. **Těžiště křivky** musí ležeti na přímce BD, která stojí kolmo k přímce AC (průměru vlásku procházejícímu počátkem křivky)
+3. **Vzdálenost těžiště** od středu vlásku musí se rovnati dvojmoci poloměru vlásku, dělené činnou délkou křivky (ζ = r²/d)
 
-> „Podle teorie francouz. inženýra Eduarda Phillipse jest pravidlo pro vlásek isochronický vyjádřeno následujícím vzorcem, v němž ζ značí těžiště křivky, r poloměr vlásku a d činnou délku křivky. Vzorec tento doplňuje věta: Těžiště křivky musí ležeti na přímce, která stojí v [...].“
+> „Podle teorie francouz. inženýra Eduarda Phillipse jest pravidlo pro vlásek isochronický vyjádřeno následujícím vzorcem, v němž ζ značí těžiště křivky, r poloměr vlásku a d činnou délku křivky. Vzorec tento doplňuje věta: Těžiště křivky musí ležeti na přímce, která stojí v pravém úhlu k poloměru vlásku na počátku křivky […].“
 
 **Praktické důsledky:**
 - **Plochý vlásek** (běžný spirálový) bez korekce: amplituda kolísá s polohou (vodorovná × svislá) → isochronní pouze v jedné poloze

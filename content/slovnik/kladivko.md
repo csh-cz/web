@@ -39,7 +39,7 @@ prekladyFr:
   - term: marteau de sonnerie
     genus: m
     zdroj: 'FR — bicí kladivo'
-definice: 'Páková součást bicího stroje, která je periodicky zvedána kolíčky zdvihacího kola a po uvolnění udeří na cymbál (zvon, gong nebo cinkavý drát). Staročes. ekvivalent (Táborský 1570): „kladivo“ pro vnější úderník na velký kostelní zvon — viz dříve samostatné heslo [kladivko-orloje](/slovnik/kladivko-orloje) (redirect).'
+definice: 'Páková součást bicího stroje, která je periodicky zvedána kolíčky zdvihacího kola a po uvolnění udeří na cymbál (zvon, gong nebo cinkavý drát). Staročes. ekvivalent (Táborský 1570): „kladivo“ pro vnější úderník na velký kostelní zvon — viz [kladivo (orlojní)](/slovnik/kladivko-orloje).'
 pribuzne:
   - bici-stroj
   - cymbal

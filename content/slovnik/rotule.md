@@ -49,4 +49,4 @@ Latinské **rotula** (zdrobnělina od *rota*, kolo) označuje ve Šlajerově pop
 
 ## Příbuzné termíny
 
-[tryb (pastorek)](/slovnik/tryb), [šnek](/slovnik/snek), [pinacidium](/slovnik/pinacidium)
+[tryb (pastorek)](/slovnik/tryb), [šnek](/slovnik/snek), [pinacidium (záměrná destička, dioptr)](/slovnik/pinacidium)

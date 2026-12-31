@@ -31,6 +31,6 @@ Etymologicky *tatrman* = malý popleta, hloupý kašpárek; *aparát* = mechanis
 
 ## Příbuzné termíny
 
-[orloj](/slovnik/orloj), [umeni](/slovnik/umeni)
+[orloj](/slovnik/orloj), [umění (= řemeslo)](/slovnik/umeni)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

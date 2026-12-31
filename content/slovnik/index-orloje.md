@@ -30,6 +30,6 @@ V moderní češtině nahrazeno termíny **ukazatel** / **rafije** / **ručička
 
 ## Příbuzné termíny
 
-[pravidlo-orloje](/slovnik/pravidlo-orloje), [declinatio-solis](/slovnik/declinatio-solis)
+[pravidlo (orlojní)](/slovnik/pravidlo-orloje), [declinatio (deklinace)](/slovnik/declinatio-solis)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

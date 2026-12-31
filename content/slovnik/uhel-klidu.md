@@ -41,7 +41,7 @@ references:
 
 **Úhel klidu** (synonymem **záchytný úhel**) je úhlová míra hloubky [záchytu](/slovnik/zachyt) — o kolik zub krokového kola „zajede“ za hranu záchytné plochy palety, než se tam usadí.
 
-### Hodnoty u švýcarského páčkového kroku (Berner)
+### Hodnoty u švýcarského kroku (Berner)
 
 - **Úhel klidu** (locking-angle α) — **1°30' až 3°**
 - **Lineární hodnota** — **0,05 až 0,12 mm** na okraji palety

@@ -23,6 +23,6 @@ Hapax legomenon (jediný doklad v textu). V moderní češtině: **vidlice** (pr
 
 ## Příbuzné termíny
 
-[vrub-zub](/slovnik/vrub-zub), [tryb](/slovnik/tryb)
+[vrub (vroubek, zub)](/slovnik/vrub-zub), [trýb](/slovnik/tryb)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

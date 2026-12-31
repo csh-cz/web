@@ -85,7 +85,7 @@ Sladkovský 1947 rozeznává **dva hlavní typy** bicího stroje:
 
 ### Opakovací bicí stroj
 
-Pro **opakovací hodiny** s plným bitím hodin a čtvrtí vznikla v 19. století **Grande sonnerie** (Henri Golay, Brusel, 1859) — bicí stroj, který samočinně bije hodiny a čtvrtě, stisknutím spouště pak hodiny, čtvrtě a minuty.
+Pro **opakovací hodiny** s plným bitím hodin a čtvrtí se používá **Grande sonnerie** (Sladkovský 1947 její vynález připisuje Henrimu Golayovi, Brusel 1859) — bicí stroj, který samočinně bije hodiny a čtvrtě, stisknutím spouště pak hodiny, čtvrtě a minuty.
 
 ### Spouštění
 
@@ -107,7 +107,7 @@ Spouštění bicího stroje provádí [spoušť](/slovnik/spoust) (Auslösung) n
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, kapitola *Zařízení strojů bicích*.
 
 > „**Bicí stroj** je přídavným zařízením hodinového stroje, které slouží k udávání času zvukovými znameními.“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964.
+> — MARTÍNEK, Zdeněk – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964.
 
 > „Grande sonnerie vynalezl v roce 1859 Henri Golay v Bruselu. Jest to **bicí stroj**, který samočinně bije hodiny a čtvrtě, stisknutím spouště opakovací bije pak hodiny, čtvrtě a minuty.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.

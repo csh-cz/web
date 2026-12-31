@@ -5,7 +5,7 @@ kategorie: mechanika
 varianty:
   - term: doba kyvu
     status: preferred
-    note: 'Moderní český odborný termín pro **periodu jednoho kyvu** oscilátoru ([kyvadla](/slovnik/kyvadlo) nebo [setrvačky](/slovnik/setrvacka)) — čas mezi dvěma průchody nulovou polohou stejným směrem. Martínek-Řehoř 1964 systematicky používá; Hajn 1953 odvozuje matematicky.'
+    note: 'Moderní český odborný termín pro **periodu** oscilátoru ([kyvadla](/slovnik/kyvadlo) nebo [setrvačky](/slovnik/setrvacka)) — čas mezi dvěma průchody nulovou polohou stejným směrem, tedy dobu celého kmitu (dvou kyvů). Martínek-Řehoř 1964 systematicky používá; Hajn 1953 odvozuje matematicky.'
     doloženo: 'MR 1964; Hajn 1953'
   - term: perioda
     status: admitted
@@ -35,7 +35,7 @@ prekladyFr:
   - term: durée d''oscillation
     genus: f
     zdroj: 'FR popisný.'
-definice: 'Perioda jednoho úplného kmitu (kyvu) oscilátoru — čas mezi dvěma průchody nulovou polohou **stejným směrem**, případně mezi dvěma stejnými fázemi pohybu. **Klíčový parametr** oscilátoru. Pro **kyvadlo** se počítá podle rovnice T = 2π·√(L/g) (kde L je [aktivní délka kyvadla](/slovnik/kyvadlo), g tíhové zrychlení). Pro **setrvačku** T = 2π·√(J/D) (kde J je moment setrvačnosti, D direkční moment vlásku). Typické hodnoty: vteřinové kyvadlo má T = 2 s (1 s tam, 1 s zpět); hodinková setrvačka 21 600 bph má T ≈ 0,333 s. **Doba kyvu se prodlužuje s rostoucí [amplitudou](/slovnik/amplituda)** ([cirkulární chyba](/slovnik/cirkularni-chyba)). Pojem **„půldoba kyvu“** (T/2) označuje čas jedné polovinou pohybu — od úvrati do úvrati.'
+definice: 'Perioda jednoho úplného kmitu (dvou kyvů) oscilátoru — čas mezi dvěma průchody nulovou polohou **stejným směrem**, případně mezi dvěma stejnými fázemi pohybu. **Klíčový parametr** oscilátoru. Pro **kyvadlo** se počítá podle rovnice T = 2π·√(L/g) (kde L je [aktivní délka kyvadla](/slovnik/kyvadlo), g tíhové zrychlení). Pro **setrvačku** T = 2π·√(J/D) (kde J je moment setrvačnosti, D direkční moment vlásku). Typické hodnoty: vteřinové kyvadlo má T = 2 s (1 s tam, 1 s zpět); hodinková setrvačka 21 600 bph má T ≈ 0,333 s. **Doba kyvu se prodlužuje s rostoucí [amplitudou](/slovnik/amplituda)** ([cirkulární chyba](/slovnik/cirkularni-chyba)). Samotný **kyv** je polovina kmitu — pohyb od úvrati do úvrati — a trvá T/2.'
 pribuzne:
   - kyvadlo
   - setrvacka
@@ -44,7 +44,7 @@ pribuzne:
   - isochronismus
 references:
   - bibKey: martinekZakladyHodinarstvi1964
-    title: 'Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964, s. 18.'
+    title: 'Martínek Z., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964, s. 18.'
     pages: "18"
     citace: '„Doba kyvu se prodlužuje (hodiny se zpožďují), a to tím více, čím více se zvětšuje amplituda.“'
     note: 'MR explicitně mluví o „době kyvu“ jako standardním termínu. Souvislost s cirkulární chybou.'
@@ -66,16 +66,16 @@ references:
 
 ## Výklad
 
-**Doba kyvu** je **perioda jednoho úplného kmitu (kyvu)** oscilátoru — čas mezi dvěma průchody nulovou polohou **stejným směrem**, případně mezi dvěma stejnými fázemi pohybu. **Klíčový parametr** každého hodinového oscilátoru.
+**Doba kyvu** je **perioda jednoho úplného kmitu (dvou kyvů)** oscilátoru — čas mezi dvěma průchody nulovou polohou **stejným směrem**, případně mezi dvěma stejnými fázemi pohybu. **Klíčový parametr** každého hodinového oscilátoru.
 
 ### Matematický popis
 
-**Pro kyvadlo** (Galilei + Huygens):
+**Pro kyvadlo** (Huygens):
 
 > **T = 2π · √(L/g)**
 
 kde:
-- **T** = doba kyvu (s)
+- **T** = perioda, doba celého kmitu (s)
 - **L** = [aktivní délka kyvadla](/slovnik/kyvadlo) (m) — Bureš 1965 s. 53
 - **g** = tíhové zrychlení (asi 9,780 m/s² na rovníku, 9,832 m/s² na pólu; normální hodnota je 9,80665 m/s²)
 
@@ -87,11 +87,11 @@ kde:
 - **J** = moment setrvačnosti setrvačky (kg·m²)
 - **D** = direkční moment vlásku (N·m/rad)
 
-**Pozor na terminologii:** Bureš nazývá kyvem jen **polovinu kmitu** (1965, s. 52), a proto pro dobu kyvu setrvačky uvádí poloviční hodnotu, T = π · √(J/D) (1974, s. 5). V tomto pojetí má vteřinové kyvadlo dobu kyvu 1 s. Zde uvedené vzorce platí pro celý kmit tam i zpět.
+**Pozor na terminologii:** kyv je jen **polovina kmitu** (Bureš 1965, s. 52). Bureš proto pro dobu kyvu setrvačky uvádí poloviční hodnotu, T = π · √(J/D) (1974, s. 5). V tomto pojetí má vteřinové kyvadlo dobu kyvu 1 s. Zde uvedené vzorce a hodnoty T platí pro celý kmit tam i zpět.
 
-### Typické hodnoty doby kyvu
+### Typické hodnoty periody T
 
-| Stroj | Doba kyvu T | Frekvence f = 1/T |
+| Stroj | Perioda T | Frekvence f = 1/T |
 |---|---|---|
 | **Dvouvteřinové kyvadlo** (Big Ben) | **4,000 s** | 0,25 Hz |
 | **Vteřinové kyvadlo** (Riefler) | **2,000 s** | 0,5 Hz |
@@ -102,14 +102,14 @@ kde:
 | **Setrvačka 28 800 bph** (Hi-Beat) | 0,250 s | 4 Hz |
 | **Setrvačka 36 000 bph** (Zenith El Primero) | 0,200 s | 5 Hz |
 
-**bph** = beats per hour = počet polovičních kyvů za hodinu (každý kyv = tik + tak = 2 polovičky)
+**bph** = beats per hour = počet kyvů za hodinu (každý kmit = tik + tak = 2 kyvy)
 
 ### Vteřinové kyvadlo — klasika přesných hodin
 
 **Vteřinové kyvadlo** (T = 2 s) je standardní pro **velké přesné stojací hodiny** (regulator) a **velké věžní hodiny**:
 
 - **Aktivní délka L ≈ 994 mm** (pro g = 9,81 m/s²)
-- Jeden půldobový kyv = **1 sekunda** (přímo ukazuje sekundu)
+- Jeden kyv (T/2) = **1 sekunda** (přímo ukazuje sekundu)
 - Riefler, observatorní hodiny: T = 2 s, kompenzační kyvadlo (rtuťové, patent 1891, později invarové)
 - Klementinum (Praha 1900): T = 2 s
 
@@ -149,8 +149,7 @@ Doba kyvu závisí na **délce L kyvadla**, která se mění s teplotou (teplotn
 **Tíhové zrychlení g** se mění s **zeměpisnou šířkou** (na pólu o 0,5 % větší než na rovníku) a **nadmořskou výškou** (na 1000 m o 0,03 % menší). Proto:
 
 - **Přesné astronomické hodiny** se musí **kalibrovat in situ** pro konkrétní lokaci
-- **Lodní chronometry** se kompenzují pomocí korekčních tabulek pro různé zeměpisné šířky
-- Pražský orloj kalibrován pro **Klementinum** (50°5' s. š., g ≈ 9,8105 m/s²)
+- Například v pražském **Klementinu** (50°5' s. š.) je g ≈ 9,8105 m/s²
 
 ## Příbuzné termíny
 

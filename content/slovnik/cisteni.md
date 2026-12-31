@@ -26,7 +26,7 @@ prekladyFr:
   - term: nettoyage
     genus: m
     zdroj: 'Mezinárodní termín (Berner FHS).'
-definice: 'Restaurátorský a údržbový úkon — odstranění **nečistot, prachového depozitu, koroze, pozdějších nátěrů, ztuhlého oleje a mastnoty** z povrchů hodinového stroje. **Typicky první krok** restaurátorského zásahu po [demontáži](/slovnik/demontaz) (Skála 2019). Špatný 1882 zavádí specifickou frázi „**Reinigung der Uhr — čistění hodin**“ jako vžitý hodinářský úkon. V moderním restaurátorství zahrnuje mechanické (kartáčování, oklepávání), chemické (rozpouštědla, ultrazvuková lázeň) i jemnější metody (paprsek demineralizované vody, mikrokuličkování křemičitým pískem).'
+definice: 'Restaurátorský a údržbový úkon — odstranění **nečistot, prachového depozitu, koroze, pozdějších nátěrů, ztuhlého oleje a mastnoty** z povrchů hodinového stroje. **Typicky první krok** restaurátorského zásahu po [demontáži](/slovnik/demontaz) (Skála 2019). Špatný 1882 zavádí specifickou frázi „**Reinigung der Uhr — čistění hodin**“ jako vžitý hodinářský úkon. V moderním restaurátorství zahrnuje mechanické (kartáčování, oklepávání), chemické (rozpouštědla, ultrazvuková lázeň) i jemnější metody (paprsek demineralizované vody, mikrokuličkování skleněnými nebo plastovými kuličkami).'
 pribuzne:
   - demontaz
   - restaurovani
@@ -46,7 +46,7 @@ references:
   - bibKey: skalaZaverecnaZpravaRestaurovani2019
     title: 'Skála P., *Závěrečná zpráva o restaurování věžních hodin kostela sv. Jiljí v Markvarticích*. 2019.'
     citace: '„Důkladné očištění od nátěrů a poté nitroředidlem. Po vyschnutí byla napuštěna čistou napouštěcí fermeží.“'
-    note: 'Restaurátorský postup pro dřevěné komponenty (sochy apoštolů) — chemické čištění + finální napuštění fermeží.'
+    note: 'Restaurátorský postup pro dřevěné komponenty — chemické čištění + finální napuštění fermeží.'
     key: skala-2019
     zoteroKey: 2JSQST94
 ---
@@ -69,7 +69,7 @@ references:
 | **Mechanické** (kartáč, štětec, vlhká utěrka) | Hrubé prachové depozity, sole |
 | **Chemické rozpouštědlo** (benzin technický, nitroředidlo) | Ztuhlý olej, mastnota |
 | **Ultrazvuková lázeň** | Drobné součásti hodinek (kola, pastorky, palety) |
-| **Čisticí pasta** (Polywatch, Dialux) | Leštění kovových povrchů |
+| **Čisticí pasta** (např. Dialux) | Leštění kovových povrchů |
 | **Demineralizovaná voda + paprsek** | Měkké čištění dřeva, malby (Klimszová & Chalupová 2021) |
 | **Mikrokuličkování** (skleněné nebo plastové kuličky) | Měkké čištění oxidů z mosazi |
 
@@ -86,10 +86,10 @@ references:
 Skála 2019 pro Markvartice popisuje: *„Důkladné očištění od nátěrů a poté nitroředidlem. Po vyschnutí byla napuštěna čistou napouštěcí fermeží.“*
 
 Tj. **dvojfázové** čištění:
-1. Mechanické a chemické odstranění starých nátěrů (silně rozpouštědlo)
+1. Mechanické a chemické odstranění starých nátěrů (silné rozpouštědlo)
 2. Chemická finalizace nitroředidlem (odmašťování)
 
-Po vyschnutí se dřevěné komponenty (sochy apoštolů u Pražského orloje) **napouští fermeží** — jemnou pryskyřičnou impregnací pro ochranu povrchu.
+Po vyschnutí se dřevěné komponenty **napouštějí fermeží** — upraveným lněným olejem, který chrání povrch.
 
 ### Riziko nadměrného čištění
 

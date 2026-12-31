@@ -44,7 +44,7 @@ references:
     note: 'Bicí mechanika podrobně (kap. *Bicí stroj*, obr. 86 *„Bicí stroj půlový“*); časování úderů, intervaly, vztah ke kroku.'
     key: mr-1964
   - bibKey: martinekMechanischeUhren1968
-    title: "Martínek B., Řehoř J., *Mechanische Uhren*. SNTL/DE překlad, Praha 1968."
+    title: "Martínek Z., Řehoř J., *Mechanische Uhren*. SNTL/DE překlad, Praha 1968."
     note: 'Schlagen / Stundenschlag / striking — most k DE/EN/FR terminologii.'
     key: mr-1968
 ---

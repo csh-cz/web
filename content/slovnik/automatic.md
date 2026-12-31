@@ -31,7 +31,7 @@ Předchůdci (18.–19. století):
 - **Abraham-Louis Perrelet** (cca 1770) — první rotor s návratným
  závažím, kapesní hodinky. Kapesní automat ale nepraktický (omezený
  pohyb v kapse, problém s gravitací).
-- **Abraham-Louis Breguet** (1780s) — *montre perpétuelle*, vylepšená
+- **Abraham-Louis Breguet** (80. léta 18. století) — *montre perpétuelle*, vylepšená
  konstrukce.
 - **John Harwood** (1923) — **první komerční náramkový automat**,
  průlomový. Rotor se kývá v omezeném výseku 270°, bumper system.
@@ -57,7 +57,7 @@ ne mechanický rotor:
  (Patek Philippe 240, Piaget 1200P). **Tenčí stroje.**
 3. **Periferní rotor** (peripheral rotor) — kruhový rotor po obvodu
  stroje, neblokuje pohled na soukolí přes safírový průhled (Carl F.
- Bucherer, Vacheron Constantin). **Visual showcase.**
+ Bucherer, Vacheron Constantin). **Efektní vzhled.**
 
 **Reverzér** (reverser) — kritická součást: rotor se otáčí oběma
 směry, ale tažné péro se napíná jen jedním. Reverzér (Pellaton kola

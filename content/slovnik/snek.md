@@ -24,16 +24,16 @@ pribuzne:
 2. Postupně se rozvíjející pružina má **klesající tah** → působí na **větší poloměr** (delší páka, kompenzace)
 3. Výsledkem je **přibližně konstantní moment** předávaný soukolí
 
-Sušický 1900 popisuje detailně: **„závitek čili šnek“** se navíjí strunou nebo řetízkem **„kolem něho ovíjela se nejprve struna střevová, jež se jedním koncem upevnila na bubnu a druhým na závitku“**. Vstup pera plně natažené je „**úplně stočená zpruha, v závitek upravená, má největší napjetí čili tah**“.
+Sušický 1900 popisuje detailně: **„závitek čili šnek“** se navíjí strunou nebo řetízkem **„kolem něho ovíjela se nejprve struna střevová, jež se jedním koncem upevnila na bubnu a druhým na závitku“**. O plně nataženém peru píše: „**úplně stočená zpruha, v závitek upravená, má největší napjetí čili tah**“.
 
 Historický vývoj:
-- **15.–18. století**: šnek + **střevová struna** — kolíčky/lana z ovčích střev. Brzy praskaly.
-- **19. století**: šnek + **řetízek** — z jemných nýtovaných článků s háčky na koncích. Trvanlivější.
+- **15.–17. století**: šnek + **střevová struna** — kolíčky/lana z ovčích střev. Brzy praskaly.
+- **Od 17. století**: šnek + **řetízek** — z jemných nýtovaných článků s háčky na koncích. Trvanlivější.
 - **2. polovina 18. století (Antoine Lépine)**: zaveden **otáčivý ozubený perovník** se **stavítkem maltézským** — odpadla potřeba šneku, hodinky se zploštily a zlevnily (Lépine architecture). Sladkovský: „Tím odpadl šnek se řetízkem a výroba válcovek i kotvovek vyvíjela se ve velkém množství v úhledném plochém zevnějšku.“
 
 Sušický 1900 dále zaznamenává nevýhodu šneku: **„závitek hodně vysoký a tím i celé hodiny byly vysoké a nepěkného tvaru“** — kuželový tvar šneku vyžaduje vysokou skříň, což pro kapesní hodinky bylo nepraktické. Lépineho ozubený perovník dovolil ploché kapesky.
 
-Šnek se v 19. století udržel jen u **lodních chronometrů** — tam přesnost vyžadovala konstantní tah, lepší než stavítko (přesto i tam byl nakonec nahrazen remontoirem).
+Šnek se v 19. století udržel jen u **lodních chronometrů** — tam přesnost vyžadovala konstantní tah, lepší než stavítko.
 
 ## Příbuzné termíny
 
@@ -50,4 +50,4 @@ Sušický 1900 dále zaznamenává nevýhodu šneku: **„závitek hodně vysok�
 > „Antonín Lepin (* 1750, + 1814 v Paříži) počal vyráběti ozubený perovník otáčivý. Tím odpadl šnek se řetízkem a výroba válcovek i kotvovek vyvíjela se ve velkém množství v úhledném plochém zevnějšku.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
-<!-- Obrázky: zatím chybí — návrh: schéma šneku s řetízkem ze Sushického 1900, srovnání kapesní hodinky se šnekem vs. Lépine ploché provedení -->
+<!-- Obrázky: zatím chybí — návrh: schéma šneku s řetízkem ze Sušického 1900, srovnání kapesní hodinky se šnekem vs. Lépine ploché provedení -->

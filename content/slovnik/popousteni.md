@@ -62,7 +62,7 @@ references:
 | Po popouštění 300 °C | HRC 50-55 | velmi nízká | pera, vlásek, pružiny |
 | Po popouštění 450 °C | HRC 40-45 | žádná | běžná kovová součást |
 
-### Popouštěcí barvy — restaurátorský vodítko
+### Popouštěcí barvy — restaurátorské vodítko
 
 Při popouštění **vzniká na povrchu oceli barevný oxid** (tenká vrstva FeO/Fe₂O₃), jehož barva odpovídá dosažené teplotě:
 
@@ -91,4 +91,4 @@ To je důležité pravidlo: **kotva nesmí být pouze kalená** — popouštěn�
 
 ## Příbuzné termíny
 
-[kalení](/slovnik/kaleni) · [paleta](/slovnik/paleta) · [vlásek](/slovnik/vlasek) · [vocel](/slovnik/vocel) (staročes.)
+[kalení](/slovnik/kaleni) · [paleta](/slovnik/paleta) · [vlásek](/slovnik/vlasek) · [vocel (ocel)](/slovnik/vocel) (staročes.)

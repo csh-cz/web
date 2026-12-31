@@ -26,6 +26,6 @@ Lat. *supra* (nad) / *sub* (pod) + *horizon* (obzor). V moderní češtině: **n
 
 ## Příbuzné termíny
 
-[declinatio-solis](/slovnik/declinatio-solis), [spacium-orloje](/slovnik/spacium-orloje)
+[declinatio (deklinace)](/slovnik/declinatio-solis), [spacium denní × noční](/slovnik/spacium-orloje)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

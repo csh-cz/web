@@ -61,12 +61,12 @@ references:
     url: "https://dictionary.fhs.swiss/?l=en"
     key: berner-fhs
   - bibKey: martinekZakladyHodinarstvi1964
-    title: "Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964."
+    title: "Martínek Z., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964."
     pages: 's. 54–55 (obr. 44)'
     note: 'Chronometrový krok obecně: patří mezi kroky volné, skládá se z krokového kola, zarážky se záchytným kamenem, popudného a výpustného kotouče.'
     key: mr-1964
   - bibKey: martinekMechanischeUhren1968
-    title: "Martínek B., Řehoř J., *Mechanische Uhren*. SNTL/DE překlad, Praha 1968."
+    title: "Martínek Z., Řehoř J., *Mechanische Uhren*. SNTL/DE překlad, Praha 1968."
     pages: 's. 52–53 (obr. 44)'
     note: 'Německý termín Chronometerhemmung; krok zařazen mezi volné kroky (freie Hemmungen).'
     key: mr-1968

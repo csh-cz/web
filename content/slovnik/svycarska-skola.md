@@ -40,7 +40,7 @@ perzekuce hugenotů ve Francii.
 | **Le Locle** | Sériová s důrazem na chronometrii | Tissot, Mido, Zenith, Ulysse Nardin |
 | **Vallée de Joux** | Vrcholná komplikace, ručně dělané | Audemars Piguet, Jaeger-LeCoultre, Patek (komplikace) |
 | **Solothurn / Schaffhausen / Saint-Imier** | Specifika | IWC (Schaffhausen), Roamer (Solothurn), Longines (Saint-Imier) |
-| **Biel/Bienne** | Sériová masová | Rolex (montáž), Swatch group |
+| **Biel/Bienne** | Sériová masová | Rolex (výroba strojků), Swatch group |
 | **Grenchen** | Mid-range | Eterna |
 
 > „Střediskem výroby lepších druhů hodin, zvláště složitých,
@@ -50,11 +50,11 @@ perzekuce hugenotů ve Francii.
 **Specifické vynálezy a typy:**
 
 - **Établissage** — distribuovaná výroba, mistr montuje stroj z dílů
- od desítek subdodavatelů. **Důsledek:** rychle scaluje výroba,
- ale kvalita variabilní. Vrcholné firmy (Patek, AP) postupně
+ od desítek subdodavatelů. **Důsledek:** výroba rychle roste,
+ ale kvalita kolísá. Vrcholné firmy (Patek, AP) postupně
  přecházejí na **manufakturu** (vše in-house).
-- **Roskopf 1867** — **levné lidové hodinky** (Pin-pallet kotva,
- ETA later). Dle Sladkovského: „velmi levné, ale s velmi nízkou
+- **Roskopf 1867** — **levné lidové hodinky** (kolíčková
+ kotva). Dle Sladkovského: „velmi levné, ale s velmi nízkou
  přesností."
 - **Geneva Seal** (1886) — certifikace luxusních hodinek vyrobených
  v ženevském kantonu, 12 kvalitativních kritérií.

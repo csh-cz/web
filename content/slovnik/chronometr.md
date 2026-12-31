@@ -35,10 +35,10 @@ Klíčové milníky:
 
 **Princip chronometrového kroku** (Sušický 1900):
 - **Detent** (= zarážka, „rameno klidu, přezmen“) drží krokové kolo v klidu mezi impulzy
-- Setrvačka kýve volně (oddělená od kroku); jen v jednom směru kyvu zatlačí na detent, který krátce uvolní krokové kolo
-- Krokové kolo dá impulz setrvačce **jen jednou za kyv** (na rozdíl od kotvového kroku, kde je impulz každý kyv)
+- Setrvačka kýve volně (oddělená od kroku); jen při kyvu jedním směrem zatlačí na detent, který krátce uvolní krokové kolo
+- Krokové kolo dá impulz setrvačce **jen při každém druhém kyvu** (na rozdíl od kotvového kroku, kde je impulz každý kyv)
 - Výhoda: minimální tření, vysoká přesnost
-- Nevýhoda: citlivý na otřesy, neumí znovu sám rozjet (po zastavení vyžaduje rozkývání)
+- Nevýhoda: citlivý na otřesy, neumí se znovu sám rozjet (po zastavení vyžaduje rozkývání)
 
 Sušický 1900 rozlišuje **dva typy** chronometrového kroku:
 - **„s ramenem klidu na ose“** (pivot detent — Le Roy)
@@ -67,4 +67,4 @@ V češtině 19. století Šumavský 1851 razil ražený purismus **„časoměr
 > „Časoměr → Chronometer, Zeitmaß“
 > — ŠUMAVSKÝ, Josef Franta. *Česko-německý slovník.* 1851.
 
-<!-- Obrázky: zatím chybí — návrh: schéma chronometrového kroku s pérovým detentem ze Sushického 1900, foto Harrisonova H4 z muzea Greenwich -->
+<!-- Obrázky: zatím chybí — návrh: schéma chronometrového kroku s pérovým detentem ze Sušického 1900, foto Harrisonova H4 z muzea Greenwich -->

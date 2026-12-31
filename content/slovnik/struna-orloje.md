@@ -67,6 +67,6 @@ V moderní češtině: **struna** (zachováno), **drát**, **lano**, **provaz**.
 
 ## Příbuzné termíny
 
-[zamek-orloje](/slovnik/zamek-orloje), [rumpal](/slovnik/rumpal)
+[zámek (bicího stroje)](/slovnik/zamek-orloje), [rumpál](/slovnik/rumpal)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

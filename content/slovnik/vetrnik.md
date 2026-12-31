@@ -111,20 +111,20 @@ V hodinařině se tedy odstředivý regulátor neujal.
 
 ### Použití v remontoiru (Bureš 1974)
 
-Bureš 1974 popisuje **specifické využití větrníku v remontoirním ústrojí** — kde větrník nevolá rychlost odbíjení, ale **brzdí periodické dotahování pružiny** krokového kola:
+Bureš 1974 popisuje **specifické využití větrníku v remontoirním ústrojí** — kde větrník neřídí rychlost odbíjení, ale **brzdí periodické dotahování pružiny** krokového kola:
 
 > *„Krokové kolo, poháněné pružinou, se otáčí s válečkem Z, až **zub větrníku 9 proklouzne zářezem válečku**. Větrník se otočí o **půl otáčky** a kolo 7 v záběru s pastorkem 4 zvětší napětí pružiny. Při každé otáčce je tedy větrník dvakrát vypuštěn a pružina dvakrát dotažena.“*
 
 Tj. v remontoiru má větrník stejný **aerodynamický princip**, ale jiný cíl — **plynulé dotahování konstantní síly** pro krokové kolo, bez ohledu na proměnnou hnací sílu vstupního závaží.
 
-### Špatné varianty (Špatný 1882)
+### Odvozené termíny podle Špatného (1882)
 
 Špatný 1882 dokumentuje:
 - **Windfangsanker** (u kapesních repetičních hodinek) = vrtítko
 - **Windfangsfeder** = zpruha větrníku
 - **Windfangsflügel** = křídlo větrníku (= křídlo větroberu v staročes.)
 
-**Pozor:** větrník v hodinářství **není totéž** co aerodynamický větrník hracích strojů (např. flašinetů, hudebních automatů, kde slouží zase jen k regulaci tempa).
+Na stejném principu pracuje i větrník hracích strojů (např. flašinetů a hudebních automatů), kde reguluje tempo skladby.
 
 ## Příbuzné termíny
 
@@ -142,7 +142,7 @@ Tj. v remontoiru má větrník stejný **aerodynamický princip**, ale jiný cí
 > — SUŠICKÝ, V. R. *Hodinářství.* 1900.
 
 > „**Regulátor rychlosti udržuje rychlost odbíjení. Obvykle jej tvoří větrník.** Otáčky větrníku závisí na jeho rozměrech (zejména na vnějším průměru) a na hnací síle.“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 93–94.
+> — MARTÍNEK, Zdeněk – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 93–94.
 
 > „**Větrník, který řídí rychlost úderů kladívka** při odbíjení hodin. Je pastorkem, který je opatřen ztuha otáčivým křídlem.“
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 135.

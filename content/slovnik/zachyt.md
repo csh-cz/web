@@ -68,7 +68,7 @@ V starším úzu se vedle výrazu „záchyt“ užívá také **„klid“** �
 
 ### Geometrie záchytu (Berner)
 
-Berner kvantifikuje hodnoty pro **švýcarský páčkový krok**:
+Berner kvantifikuje hodnoty pro **švýcarský krok**:
 - **Záchytný úhel** (locking-angle α) — **1°30' až 3°**, lineární hodnota cca **0,05–0,12 mm** na okraji palety.
 - **Záchytná plocha** (locking face / face c) — plocha palety, na níž zub krokového kola spočívá, **zatímco setrvačka opisuje doplňkový oblouk** (mezi popudem a dalším záchytem).
 - **Detentový krok** (chronometr) má samostatný **záchytný kámen** (locking stone) typicky z **rubínu**.
@@ -89,7 +89,7 @@ Berner kvantifikuje hodnoty pro **švýcarský páčkový krok**:
 ## Reference
 
 > „Úhel, který při tom kotva probíhá z bodu 2 do bodu 3, nazýváme **záchytným úhlem**. Krokové kolo je v klidu až do bodu 3, kdy se začne pootáčet zub a krokového kola klouže po šikmé ploše palety (tzv. **popudné** ploše) a uděluje kyvadlu **popud**, který trvá až do bodu 4. Po ukončení popudu je krokové kolo uvolněno a proběhne **odpadem**, až narazí zub b na **záchytnou plochu** druhé palety."
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 40.
+> — MARTÍNEK, Zdeněk – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 40.
 
 > „… kotva je opatřena dvojicí stavitelných palet, ty zastavují pohyb kola (**záchytné plochy**) a následně přenášejí silový impuls z kola na kotvu a oscilátor (**popudné plochy**).“
 > — HAVRÁNEK, Jakub. *Design kyvadlových hodin.* Bakalářská práce, VUT v Brně, Fakulta strojního inženýrství, 2009.

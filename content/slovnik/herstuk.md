@@ -57,7 +57,7 @@ references:
 
 ## Výklad
 
-Germanismus typický pro hodinářské lexikum 16. století. V moderní češtině nahrazeno termíny **ložisko**, **pouzdro čepu**. Související: výraz **v hertu kalený** = kalený v ohni výhně (něm. *Härte*); viz heslo [kalení](/slovnik/kaleni).
+Germanismus typický pro hodinářské lexikum 16. století. V moderní češtině nahrazeno termíny **ložisko**, **pouzdro čepu**. Související: výraz **v hertu kalený** = kalený v ohni výhně; viz heslo [kalení](/slovnik/kaleni).
 
 ### Herštuk = puška (Táborského synonymie)
 
@@ -72,6 +72,6 @@ Tj. Táborský zavádí svůj nový technický termín **„herštuk“** (z DE 
 
 ## Příbuzné termíny
 
-[puška (orlojní)](/slovnik/puska-orloje) (Táborského tradiční synonymum) · [kstudle](/slovnik/kstudle) (drobné ložisko) · [kalení](/slovnik/kaleni) (technologie kalení v hertu)
+[puška (orlojní)](/slovnik/puska-orloje) (Táborského tradiční synonymum) · [kštudle](/slovnik/kstudle) (drobné ložisko) · [kalení](/slovnik/kaleni) (technologie kalení v hertu)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

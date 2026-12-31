@@ -28,7 +28,7 @@ prekladyFr:
   - term: tournage
     genus: m
     zdroj: 'Mezinárodní strojírenský termín.'
-definice: 'Třískové obrábění rotačních součástí na **soustruhu** (Drehbank) — díl rotuje, nůž („želízko soustružní“ — Špatný 1882) odebírá materiál a vytváří **válcové, kuželové a tvarové plochy**. Klíčová technologie pro výrobu hodinářských hřídelí, čepů, pouzder a všech rotačně symetrických komponent. V hodinářské praxi se používá specifický **hodinářský soustruh** (Uhrmacher-Drehbank) s vysokou přesností a malými otáčkami. Špatný 1882 systematicky pokrývá DE rodinu Dreh-: Drehbank (soustruh), Drehen (točení), Dreheisen (želízko), Drehspäne (soustružky), Drehspitze (špička soustružní), Drehbankspindel (vřeteno soustruhu).'
+definice: 'Třískové obrábění rotačních součástí na **soustruhu** (Drehbank) — díl rotuje, nůž („želízko soustružní“ — Špatný 1882) odebírá materiál a vytváří **válcové, kuželové a tvarové plochy**. Klíčová technologie pro výrobu hodinářských hřídelí, čepů, pouzder a všech rotačně symetrických komponent. V hodinářské praxi se používá specifický **hodinářský soustruh** (Uhrmacher-Drehbank) s vysokou přesností. Špatný 1882 systematicky pokrývá DE rodinu Dreh-: Drehbank (soustruh), Drehen (točení), Dreheisen (želízko), Drehspäne (soustružky), Drehspitze (špička soustružní), Drehbankspindel (vřeteno soustruhu).'
 pribuzne:
   - hridel
   - hridelik-orloje
@@ -68,9 +68,9 @@ V hodinářské praxi se používá specifický **hodinářský soustruh** (Uhrm
 - **Vřeteno** s otvorem pro upnutí drobných obrobků (typicky 6–8 mm)
 - **Sklíčidlo** (Špatný: „Futter der Drehbank“) — universální upínací zařízení
 - **Konický koník** (Drehbankspitze) — opěrný hrot na druhém konci dlouhého obrobku
-- **Suportní deska** (Drehbankwange) — pohyblivý stůl pro nástroj
+- **Lože** (Drehbankwange, Špatný: „stranice soustruhu“) — pevné vedení, na němž sedí koník a opěra nože
 - **Šlapadlo** (Drehbanktritt) — historicky nožní pohon (od 20. století elektromotor)
-- **Kalibrované otáčky** typicky 100–3000 ot/min (mnohem méně než průmyslový soustruh)
+- **Nastavitelné otáčky** podle materiálu a průměru obrobku (malé průměry vyžadují vyšší)
 
 ### Co se na hodinářském soustruhu vyrábí
 
@@ -78,7 +78,7 @@ V hodinářské praxi se používá specifický **hodinářský soustruh** (Uhrm
 - **Čepy** (Pivot) — koncové čepy hřídelí pro uložení v ložiscích
 - **Pouzdra** (Hülse) — minutová trubka, hodinová trubka
 - **Vřetena** (Spindel) — staré vřetenové kroky
-- **Drobné šrouby a kolíky** (Drehstift)
+- **Drobné šrouby a kolíky**
 - **Závitky** (závity na čepech a pouzdrech) — pomocí specifických závitníků
 
 ### Soustružky (odpadní špony)
@@ -93,7 +93,7 @@ V Pražské Rudolfínské kunstkomoře 17. století (Bukovinská) byly **soustru
 
 V sériové výrobě Prim Nové Město nad Metují se používaly **automatické soustruhy** (CNC od 70. let) pro:
 - Výrobu hřídelek (řádově statisíce ks)
-- Pouzder a koliků
+- Pouzder a kolíků
 - Drobných součástí s tolerancí ±0,005 mm
 
 ### Související technologie

@@ -67,6 +67,6 @@ U Staroměstského orloje měl každý chod (strana) původně samostatný rám,
 
 ## Příbuzné termíny
 
-[strana-orloje](/slovnik/strana-orloje), [stroj-podsestava](/slovnik/stroj-podsestava)
+[strana (orlojní)](/slovnik/strana-orloje), [stroj (podsestava orloje)](/slovnik/stroj-podsestava)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

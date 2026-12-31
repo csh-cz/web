@@ -29,6 +29,6 @@ Toto české heslo cílí na **český / orlojový** úzus (Táborský 1570 — 
 
 ## Příbuzné termíny
 
-[italské hodiny](/slovnik/italske-hodiny) (it. perspektiva — Arnaldi, Ungerer; 6h varianta) · [hodiny-polouorlojni](/slovnik/hodiny-polouorlojni) · [hodiny-planetni](/slovnik/hodiny-planetni)
+[italské hodiny](/slovnik/italske-hodiny) (it. perspektiva — Arnaldi, Ungerer; 6h varianta) · [hodiny polouorlojní](/slovnik/hodiny-polouorlojni) · [hodiny planetní](/slovnik/hodiny-planetni)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

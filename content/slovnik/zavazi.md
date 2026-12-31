@@ -34,14 +34,14 @@ pribuzne:
 
 ## Výklad
 
-Závaží je **nejstarší pohon mechanických hodin** — od jejich vzniku ve 13. století byly všechny věžní stroje poháněny závažím. Sušický 1900 popisuje: závaží „byla zavěšena vevnitř věže na dlouhých lanech navíjených na dřevěné nátahové válce“ (Himmler 2006 doplňuje detail středověkých konstrukcí). Tíha závaží působila na soukolí přes lanový buben — natažením hodin se závaží zvedlo do výšky, pak postupně klesalo a předávalo energii.
+Závaží je **nejstarší pohon mechanických hodin** — od jejich vzniku ve 13. století byly všechny věžní stroje poháněny závažím. Himmler 2006 popisuje: závaží „byla zavěšena vevnitř věže na dlouhých lanech navíjených na dřevěné nátahové válce“. Tíha závaží působila na soukolí přes lanový buben — natažením hodin se závaží zvedlo do výšky, pak postupně klesalo a předávalo energii.
 
 Materiály závaží:
 - **Středověk**: kámen, olovo (Himmler 2006: „kamennými či kovovými /olovo/ závažími, která měla značnou hmotnost“)
 - **18.–19. století**: litina, ocel — moderní standard
 - **Pískovcové sloupce** — kuriozita, např. inv. č. 23 v Hodináriu (Jílové, kostel Nejsvětější Trojice 1859, závaží z upravených pískovcových sloupců)
 
-Hmotnost závaží byla **značná** — pro velké věžní stroje 50–500 kg podle síly soukolí a doby chodu. To kladlo nároky na konstrukci věže (pevný strop, dlouhá šachta pro pokles závaží).
+Hmotnost závaží byla **značná** — desítky kilogramů, u velkých věžních strojů až stovky, podle síly soukolí a doby chodu. To kladlo nároky na konstrukci věže (pevný strop, dlouhá šachta pro pokles závaží).
 
 Sušický 1900 popisuje historický přechod: „**závažím způsobovaná, pružným pérem**“ — perové stroje (kapesní, stolní) jsou modernější vývoj; závaží zůstalo standardem pro velké stroje, kde mají závaží výhodu **konstantního tahu** (oproti péru, jehož tah klesá s rozvíjením).
 

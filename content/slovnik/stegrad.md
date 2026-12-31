@@ -52,6 +52,6 @@ Slovo je germanismus přejatý z hodinářské terminologie německých dílen 1
 
 ## Příbuzné termíny
 
-[tryb](/slovnik/tryb), [krok](/slovnik/krok)
+[trýb](/slovnik/tryb), [krok](/slovnik/krok)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

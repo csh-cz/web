@@ -29,7 +29,7 @@ pribuzne:
   - regulace
 references:
   - bibKey: martinekZakladyHodinarstvi1964
-    title: 'Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964, s. 18.'
+    title: 'Martínek Z., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964, s. 18.'
     pages: "18"
     citace: '„Proměnlivá velikost vratné síly vzniká tím, že kyvadlo je nuceno kývat po kruhové dráze, zatímco zemská přitažlivost působí stále ve svislém směru. V důsledku toho nevzrůstá vratná síla úměrně s výchylkou kyvadla, jak předpokládají rovnice (1) a (2). Obě tyto rovnice platí proto jen přibližně. Ve skutečnosti se doba kyvu prodlužuje (hodiny se zpožďují), a to tím více, čím více se zvětšuje amplituda. Tuto tzv. cirkulární chybu můžeme pro určitou základní amplitudu kyvadla odstranit, a to změnou polohy čočky (pomocí regulační matice). Vlivem nestálosti základní amplitudy dochází však ke kolísání chodu hodin, které je tím větší, čím větší má kyvadlo základní amplitudu."'
     note: 'Klíčová česká definice cirkulární chyby + důsledky pro regulaci hodin.'
@@ -45,7 +45,7 @@ references:
 
 ## Výklad
 
-**Cirkulární chyba** je **systematická odchylka doby kyvu kyvadla** od ideální matematické hodnoty (Galileiho rovnice T = 2π√(L/g)) způsobená tím, že:
+**Cirkulární chyba** je **systematická odchylka doby kyvu kyvadla** od ideální matematické hodnoty (Huygensova rovnice T = 2π√(L/g)) způsobená tím, že:
 
 - **Kyvadlo kýve po kruhové dráze** (na kovovém závěsu)
 - **Zemská přitažlivost** působí ve svislém směru (ne kolmo k dráze)
@@ -70,7 +70,7 @@ Tab. 1 (Martínek-Řehoř 1964, s. 19) — úchylka chodu způsobená nestálost
 | ±10° | 3,3 | 6,6 | 16,5 |
 | ±20° | 13,2 | 26,4 | 66 |
 
-**Důležitý insight**: čím **větší základní amplituda**, tím **více se zhoršuje chod hodin** při sebemenším kolísání amplitudy. Proto se **přesné hodiny stavějí s velmi malou amplitudou** (1°–1,5°), kde kolísání amplitudy o několik procent způsobí jen drobné kolísání chodu.
+**Důležitý poznatek**: čím **větší základní amplituda**, tím **více se zhoršuje chod hodin** při sebemenším kolísání amplitudy. Proto se **přesné hodiny stavějí s velmi malou amplitudou** (1°–1,5°), kde kolísání amplitudy o několik procent způsobí jen drobné kolísání chodu.
 
 ### Praktické řešení
 

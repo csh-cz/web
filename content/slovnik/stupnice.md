@@ -24,7 +24,7 @@ pribuzne:
 
 ## Výklad
 
-Stupnice je **tvarová předloha** určující počet úderů na danou hodinu. Odpovídá počtu úderů 1–12 mapovaný na 12 schůdků: nejvyšší schůdek = 1 úder (1. hodina), nejhlubší = 12 úderů (12. hodina), protože čím hlouběji početník vypadne, tím víc úderů stroj odbije.
+Stupnice je **tvarová předloha** určující počet úderů na danou hodinu. Odpovídá počtu úderů 1–12 mapovanému na 12 schůdků: nejvyšší schůdek = 1 úder (1. hodina), nejhlubší = 12 úderů (12. hodina), protože čím hlouběji početník vypadne, tím víc úderů stroj odbije.
 
 Sladkovský 1947 popisuje různé typy stupnice podle stroje:
 - **Hodinová stupnice** — 12 schůdků, na ose s hodinovou ručkou (resp. na předkolí ručkového převodu)

@@ -26,6 +26,6 @@ Středověký astronomický pojem odvozený od geocentrické (Ptolemaiovské) ko
 
 ## Příbuzné termíny
 
-[motus-naturalis](/slovnik/motus-naturalis), [linea-poledni](/slovnik/linea-poledni)
+[motus naturalis (běh přirozený)](/slovnik/motus-naturalis), [linea polední (meridián)](/slovnik/linea-poledni)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

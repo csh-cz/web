@@ -25,6 +25,6 @@ V moderní češtině: **stupeň**. Slovo *grad* zachováno v geodézii ("gradov
 
 ## Příbuzné termíny
 
-[strych-zodiakalni](/slovnik/strych-zodiakalni), [zodiak](/slovnik/zodiak)
+[štrych](/slovnik/strych-zodiakalni), [zodiak](/slovnik/zodiak)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

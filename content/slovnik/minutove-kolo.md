@@ -36,7 +36,7 @@ prekladyFr:
   - term: roue moyenne
     genus: f
     note: 'Synonymum, doložené starší FR literaturou.'
-definice: 'Centrální kolo [jicího soukolí](/slovnik/jici-stroj) hodinového stroje, umístěné obvykle v jeho geometrickém středu. Otáčí se **jednou za hodinu** a nese **centrální hřídel** s minutovou ručkou (případně přes [minutovou trubku](/slovnik/minutova-trubka)). V Sladkovského a Martínkově soustavě převodů označováno **A** (první kolo za pohonem v jicí kaskádě). U přesných hodin následuje [mezilehlé kolo](/slovnik/mezilehle-kolo).'
+definice: 'Centrální kolo [jicího soukolí](/slovnik/jici-stroj) hodinového stroje, umístěné obvykle v jeho geometrickém středu. Otáčí se **jednou za hodinu** a nese **centrální hřídel** s minutovou ručkou (případně přes [minutovou trubku](/slovnik/minutova-trubka)). V Sladkovského soustavě převodů označováno **A** (první kolo za pohonem v jicí kaskádě). U přesných hodin následuje [mezilehlé kolo](/slovnik/mezilehle-kolo).'
 pribuzne:
   - jici-stroj
   - soukoli

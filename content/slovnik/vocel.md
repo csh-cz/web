@@ -28,10 +28,10 @@ prekladyFr:
 
 ## Výklad
 
-Změna *v-/u- → o-* je součástí postupné fonologické změny češtiny 17.–18. století (paralelně i u slov *vobruč → obruč*, *volovo → olovo*, *vos → os*). V moderní češtině: **ocel** (= železo s ~0.5–2 % uhlíku, tvrdší a tepelně zpracovatelnější než tepané železo).
+Zánik protetického *v-* před *o-* je součástí postupné fonologické změny češtiny 17.–18. století (paralelně i u slov *vobruč → obruč*, *volovo → olovo*, *vos → os*). V moderní češtině: **ocel** (= železo s ~0.5–2 % uhlíku, tvrdší a tepelně zpracovatelnější než tepané železo).
 
 ## Příbuzné termíny
 
-[v-hertu-kalen](/slovnik/v-hertu-kalen), [herstuk](/slovnik/herstuk)
+[v hertu kalený](/slovnik/v-hertu-kalen), [herštuk](/slovnik/herstuk)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

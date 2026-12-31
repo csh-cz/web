@@ -20,10 +20,10 @@ references:
 
 ## Výklad
 
-Také *hodiny německé* — protože systém zavedli ze Svaté říše římské. Dnes standardní 12hodinový (resp. 24hodinový) formát. Termín *polouorlojní* odráží to, že na číselníku se prstenec točí dvakrát rychleji než *celoorlojní* (24h) prstenec.
+Také *hodiny německé* — protože systém zavedli ze Svaté říše římské. Dnes standardní 12hodinový (resp. 24hodinový) formát. Termín *polouorlojní* odráží to, že se hodiny počítají jen do dvanácti, tedy po polovinách *celého orloje* (24 hodin).
 
 ## Příbuzné termíny
 
-[hodiny-celeorloje](/slovnik/hodiny-celeorloje), [hodiny-planetni](/slovnik/hodiny-planetni)
+[hodiny celé (česká hodina)](/slovnik/hodiny-celeorloje), [hodiny planetní](/slovnik/hodiny-planetni)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

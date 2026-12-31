@@ -92,7 +92,7 @@ Skála 2013 zachycuje **tři fáze evoluce vypouštění** Pražského orloje:
 > — BUREŠ, Josef. *Hodinové stroje III.* SPN, Praha 1974, s. 98 (popis sériového signálového stroje).
 
 > „**Spouštěcí palec** ručkového pastorku pomalu zdvihá spouštěcí páku, která svým druhým ramenem nadzdvihuje zapadací páku.“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 93–94 (kapesní hodiny, funkční analogie).
+> — MARTÍNEK, Zdeněk – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 93–94 (kapesní hodiny, funkční analogie).
 
-> „Když byl bicí stroj přemístěn z věže k orloji (pravděpodobně v roce 1629), bylo vypouštění na palici změněno na **vypouštění s náběhem, prováděné kolíčkem na hlavním kole zvonicího stroje**. V roce 1865 pak bylo (v důsledku změny způsobu vypouštění — nově **kolíky na slunečním kole**) změněno uchycení zapadacího raménka a raménko je nyní upevněno na dlouhém vodorovném rameni otočně uloženém na střední svislé plotně rámu."
+> „Když byl bicí stroj přemístěn z věže k orloji (pravděpodobně v roce 1629), bylo vypouštění na palici změněno na **vypouštění s náběhem, prováděné kolíčkem na hlavním kole zvonicího stroje**. V roce 1865 pak bylo (v důsledku změny způsobu vypouštění — nově **kolíky na slunečním kole**) změněno uchycení zapadacího raménka a raménko je nyní upevněno na dlouhém vodorovném rameni otočně uloženém na střední svislé plotně rámu.“
 > — SKÁLA, Petr. *Malé závěrkové kolečko na bicím stroji pražského orloje.* Pokroky matematiky, fyziky a astronomie 58 (2013), č. 3, s. 228.

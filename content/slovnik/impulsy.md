@@ -8,7 +8,7 @@ varianty:
   - minutový impuls
   - elektrický impuls
 redirectTo: podruzne-hodiny
-definice: "Krátké elektrické impulsy (typicky 1 s, 24 V) vysílané z hlavních (master) hodin do **[podružných hodin](/slovnik/podruzne-hodiny)**; každý impuls posune krokový motor podružných hodin o pevný úhel (typicky 6° = 1/60 minutové ručky)."
+definice: "Krátké elektrické impulsy (typicky 1 s, 24 V) vysílané z hlavních (master) hodin do **[podružných hodin](/slovnik/podruzne-hodiny)**; každý impuls posune krokový motor podružných hodin o pevný úhel (typicky 6° = 1/60 otáčky minutové ručky)."
 pribuzne:
   - podruzne-hodiny
   - synchronni-motor

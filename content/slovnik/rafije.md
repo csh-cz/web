@@ -19,7 +19,7 @@ references:
     title: ''
     citace: ''
     pages: ''
-    note: 'Středověká alternativa *rafije* — Táborský používá **ruka**: „Vsazená jest ruka pozlacená, kteráž ukazuje na počet hodin.“ Termín *rafije* ani *rafika* zde nezná.'
+    note: 'Raně novověká alternativa k *rafije* — Táborský používá **ruka**: „Vsazená jest ruka pozlacená, kteráž ukazuje na počet hodin.“ Termín *rafije* ani *rafika* zde nezná.'
     key: taborsky-1570
 poslednRevize: ''
 ---
@@ -38,7 +38,7 @@ Termín _rafije_ / _rafika_ je v současné odborné hodinářské literatuře *
 
 | Autor + rok | Pramen | Preferovaný termín |
 | --- | --- | --- |
-| Táborský z Hořovic, 1570 | Zpráva o Staroměstském orloji | **ruka** |
+| Táborský z Klokotské Hory, 1570 | Zpráva o Staroměstském orloji | **ruka** |
 | Rosenauer & Kop, 1866 | Hvězdářské hodiny | ručička + ruka |
 | Nekut, 1898 | Hvězdářský orloj | ručička |
 | Rosický, 1917 / 1922 | O hodinářství staropražském / O londýnských hodinách | ručička |
@@ -59,7 +59,7 @@ Termín _rafije_ / _rafika_ je v současné odborné hodinářské literatuře *
 - **2. polovina 20. století** (učebnice): přechod na _ručka_ (Sladkovský 1947, Boukal 1958, Bureš 1974).
 - **Astronomická tradice 21. stol.**: _rafije_ přežívá pro velké astronomické orloje (Šolc, Křížek et al., Skála).
 - **Restaurátorská a technická tradice 21. stol.**: _ručka_ dominuje (NPÚ MIS, konzervátorské zprávy).
-- **Středověká alternativa pro Pražský orloj**: _ruka_ bez deminutivu (Táborský 1570).
+- **Raně novověká alternativa pro Pražský orloj**: _ruka_ bez deminutivu (Táborský 1570).
 
 V Hodináriu volíme jednotně [**ručka**](/slovnik/ruka-orloje) napříč všemi typy hodin (hodinky, nástěnné, věžní, orloje) — viz hlavní heslo s plnou definicí.
 

@@ -21,7 +21,7 @@ pribuzne:
 
 ## Výklad
 
-Lihýř (české synonymum pro foliot) je **nejstarší hodinářský oscilátor** — používal se ve věžních strojích od 13. století do Huygensova zavedení kyvadla v roce 1657. Lihýř je v podstatě **vodorovná páka** s nastavitelnými závažíčky, která se kýve kolem svislé osy přes vřetenový krok.
+Lihýř (české synonymum pro foliot) je **nejstarší hodinářský oscilátor** — používal se ve věžních strojích od 13. století do Huygensova zavedení kyvadla v roce 1656 (patent 1657). Lihýř je v podstatě **vodorovná páka** s nastavitelnými závažíčky, která se kýve kolem svislé osy přes vřetenový krok.
 
 Sušický 1900 popisuje konstrukci přesně:
 > „...vahadlo, ale upevněno na něm vahadlo vodorovné, nazvané **lihýř**. Na jeho obou koncích byly vypilovány **vruby** a sice několik za sebou. Do nich byla zavěšována závaží k vůli jeho zatížení. Chod stroje řídil se dle toho, jak daleko byla závaží od středu vřetena vzdálena.“
@@ -33,7 +33,7 @@ Slabiny:
 - **Nezávislý na gravitaci jen omezeně** — vahadlo musí být přesně horizontálně, jinak gravitační moment vychyluje
 - **Žádná restorativní síla** — lihýř nemá pružinku, závaží jen rozhoduje moment setrvačnosti
 
-Po Huygensovi (1657) byl postupně **vytlačen kyvadlem**, které využívá gravitaci jako restorativní sílu a má konstantní dobu kyvu nezávislou na hnací síle. Sušický 1900: „**Teprve vynalezením** [kyvadla]...“ (kontext naznačuje přechod).
+Po Huygensovi (1656) byl postupně **vytlačen kyvadlem**, které využívá gravitaci jako restorativní sílu a má konstantní dobu kyvu nezávislou na hnací síle. Sušický 1900: „**Teprve vynalezením** [kyvadla]...“ (kontext naznačuje přechod).
 
 V češtině:
 - **lihýř** — preferovaný český termín (zachovaný v restaurátorské literatuře a CSH/Hodinárium kontextu)
@@ -41,7 +41,7 @@ V češtině:
 - **foliot** — akceptovaný anglo-francouzský převzatý termín
 - **„lihýř, velkých rozměrů a několik set liber“** (Sladkovský 1947) — popisuje kuriozity historických věžních lihýřů s extrémním zatížením
 
-V Hodináriu jsou dochované exempláře barokních strojů s lihýřem (sluneční hodiny + první věžní), některé po přestavbě na kyvadlový krok ponechaly lihýř jako muzejní kuriozitu.
+V Hodináriu jsou dochované exempláře barokních strojů s lihýřem, některé po přestavbě na kyvadlový krok ponechaly lihýř jako muzejní kuriozitu.
 
 ## Příbuzné termíny
 
@@ -67,4 +67,4 @@ V Hodináriu jsou dochované exempláře barokních strojů s lihýřem (sluneč
 > „**Tehdejší vynálezce neodděloval krok od regulátoru, jak se to děje dnes, a lihýř byl přímou součástí kroku**, jak tomu nasvědčuje pevné spojení s vřeténkem.“
 > — BUREŠ, Josef. *Hodinové stroje I.* SPN, Praha 1965, s. 49 (klíčový historický vhled — krok a regulátor byly před Huygensem jednou součástí).
 
-<!-- Obrázky: zatím chybí — návrh: schéma lihýře z Sushického 1900 nebo Sladkovského 1947, foto barokního stroje s lihýřem z Hodinária -->
+<!-- Obrázky: zatím chybí — návrh: schéma lihýře z Sušického 1900 nebo Sladkovského 1947, foto barokního stroje s lihýřem z Hodinária -->

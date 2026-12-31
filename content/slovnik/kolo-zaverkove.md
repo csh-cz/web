@@ -25,9 +25,9 @@ pribuzne:
 
 ## Výklad
 
-Kolo závěrkové je **klíčový mechanismus staršího typu bicího stroje** (Sladkovský 1947 typ I „s kolem závěrkovým a raménkem zapadacím“). Funguje jako **paměť počtu úderů**: hluboké zářezy odpovídají vyšším počtům úderů (12), mělké jednomu úderu (1).
+Kolo závěrkové je **klíčový mechanismus staršího typu bicího stroje** (Sladkovský 1947 typ I „s kolem závěrkovým a raménkem zapadacím“). Funguje jako **paměť počtu úderů**: počet úderů určuje vzdálenost mezi sousedními zářezy — nejdelší oblouk věnce odpovídá dvanácti úderům, nejkratší jednomu.
 
-Sladkovský popisuje uspořádání: kolo má 12 nestejně širokých zářezů (mezer). **Raménko zapadací** zapadá do mezery, čímž zastaví bicí stroj po správném počtu úderů. Mělčí mezera = kratší dráha raménka = méně úderů.
+Sladkovský popisuje uspořádání: kolo má 12 úzkých zářezů (mezer) v nestejných rozestupech. **Raménko zapadací** zapadá do mezery, čímž zastaví bicí stroj po správném počtu úderů. Kratší oblouk mezi zářezy = raménko dříve zapadne = méně úderů.
 
 Špatný 1882 používá pro tutéž součást starší termín **početnice** (od „počítati“), zatímco moderní český termín **závěrkové kolo** se ustálil až v 1. polovině 20. století (Sladkovský). Pozor: u Špatného **početnice ≠ početník** — početník (Rechen) je jiný díl, viz heslo [početník](/slovnik/pocetnik).
 

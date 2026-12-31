@@ -22,7 +22,7 @@ pribuzne:
 
 ## Výklad
 
-Kotva je pojmenována podle podobnosti tvarem s lodní kotvou (dvouramenné nebo vícebodové ukotvení). V hodinářském smyslu je to **kuse mosazi nebo oceli** s dvěma rameny zakončenými paletami (drobnými ploškami), které střídavě zachycují zuby krokového kola.
+Kotva je pojmenována podle podobnosti tvarem s lodní kotvou (dvouramenné nebo vícebodové ukotvení). V hodinářském smyslu je to **kus mosazi nebo oceli** s dvěma rameny zakončenými paletami (drobnými ploškami), které střídavě zachycují zuby krokového kola.
 
 ### Obecná definice kroku (Bureš 1965)
 
@@ -30,7 +30,7 @@ Bureš 1965 zavádí kotvu jako specifický případ obecnějšího principu kro
 
 > *„V principu se každý **krok** skládá z **krokového kola** a **dílce, jenž působí zehrazování krokového kola a přenáší impuls na regulátor**. U některých kroků má tento dílec speciální název. **U kroků dnes nejvíce rozšířených se nazývá kotva**.“*
 
-Bureš tedy chápe „kotvu“ jako jeden z více možných tvarů „dílce kroku“ (existují i jiné — vidlička u švýcarského kroku, válec u válečkového kroku, apod.).
+Bureš tedy chápe „kotvu“ jako jeden z více možných tvarů „dílce kroku“ (existují i jiné, např. válec u válečkového kroku).
 
 ### Dlouhoramenná vs krátkoramenná kotva (Bureš 1965)
 
@@ -60,7 +60,7 @@ Souhrn: **Druhá paleta se chová vždy obráceně.** Toto pravidlo je klíčov�
 
 Bureš 1965 specifikuje typické hodnoty:
 - **Úhel záchytu**: 2°–3° (u běžných kroků); **20'** u velmi přesných strojů
-- **Úhel popudu**: 5° (běžné); **5°** i u nejpřesnějších
+- **Úhel popudu**: 5° (u běžných kroků), u přesnějších strojů menší
 - **Hodiny s dlouhým kyvadlem**: úhly menší, 1°–1°30'
 
 > *„Všeobecně lze říci, že **čím je provedení stroje přesnější, tím menší lze vytvářet úhel záchytu i popudu**.“*

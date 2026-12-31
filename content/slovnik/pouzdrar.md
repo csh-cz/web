@@ -11,7 +11,7 @@ prekladyFr:
   - term: boîtier
     genus: m
   - term: fabricant de boîtes
-definice: "Řemeslník vyrábějící **pouzdra hodinek** — zlatnické, stříbřilo-tepecké specializace. V 16.–19. století **separátní obor** od samotného hodinářství (Uhrmacher × Gehäusemacher), často s vazbou na zlatnictví / klenotnictví. Dnes v luxury manufakturách **interní specializace** (case workshop), v běžné výrobě externalizováno na průmyslové dodavatele."
+definice: "Řemeslník vyrábějící **pouzdra hodinek** — zlatnická a stříbrotepecká specializace. V 16.–19. století **separátní obor** od samotného hodinářství (Uhrmacher × Gehäusemacher), často s vazbou na zlatnictví / klenotnictví. Dnes v luxury manufakturách **interní specializace** (case workshop), v běžné výrobě externalizováno na průmyslové dodavatele."
 pribuzne:
   - hodinar
   - pouzdro
@@ -35,12 +35,12 @@ profese** s vlastní finanční sílou.
 
 **Specializace pouzdráře:**
 
-- **Klepání** zlatých / stříbrných tepaných pouzder (ručně, hammer
- + tvarovací kovadliny — **Amboss**)
-- **Vrtání a frézování** otvorů pro korunku, push-pieces, lugs
+- **Klepání** zlatých / stříbrných tepaných pouzder (ručně, kladivem
+ na tvarovacích kovadlinách — **Amboss**)
+- **Vrtání a frézování** otvorů pro korunku, tlačítka a osičky řemínku
 - **Soustružení** ozdobných linek (Geneva stripes na carrure)
-- **Smaltovaná malba** (od 1600s, vrcholí 1750–1850) — Pražské UPM
- v Karlově ulici má významnou sbírku
+- **Smaltovaná malba** (od 17. století, vrcholí 1750–1850) — pražské
+ Uměleckoprůmyslové museum má významnou sbírku
 - **Gravírování** signatury, monogramu, ornamentu
 
 Sladkovský 1947 dokumentuje **švýcarský přechod ke specializaci**:

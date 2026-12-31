@@ -30,7 +30,7 @@ natahovaly **klíčkem** přes otvor v pouzdře. Sladkovský 1947 popisuje
 > pochází z roku 1840 od firmy Bréguet v Paříži. V tomtéž roce
 > počala vyráběti továrna na hodinky [korunkové natahování]."
 
-Kompletní mechanismus (korunka + závitek + ratchet) se ustálil kolem
+Kompletní mechanismus (korunka + závitek + rohatka) se ustálil kolem
 1845–1860, do běžné výroby přešel po 1870. **Klíčkové hodinky** se po
 1880 přestaly vyrábět v základní řadě (zůstaly jen u některých
 chronometrů a kapesních repeticí, kvůli tradici).
@@ -45,13 +45,13 @@ chronometrů a kapesních repeticí, kvůli tradici).
 **Funkce v moderních hodinkách:**
 1. **Pozice 0** (zatlačená) — natahování pera
 2. **Pozice 1** (vytažená částečně) — rychlé nastavení data / dne
-3. **Pozice 2** (vytažená plně) — nastavení času (často **stop-second**
- pauzuje setrvačku pro přesnou synchronizaci)
+3. **Pozice 2** (vytažená plně) — nastavení času (často se **zastavením vteřiny**,
+ které zablokuje setrvačku pro přesnou synchronizaci)
 
 U **GMT hodinek** (s druhou časovou zónou) je často **prostřední
 pozice** pro nezávislé nastavení 24-h ručky.
 
-U **diving watches** je korunka **šroubovací** (screw-down) pro
+U **potápěčských hodinek** je korunka **šroubovací** (screw-down) pro
 vodotěsnost — uživatel ji musí odšroubovat, než ji vytáhne.
 
 ## Příbuzné termíny

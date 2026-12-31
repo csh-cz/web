@@ -5,8 +5,8 @@ kategorie: astronomicke
 varianty:
   - hruden
   - rok hrudní
-  - embolický rok
-definice: "Embolický rok: lunární rok, do něhož se vkládá 13. (přestupný) měsíc, aby se zarovnal s rokem solárním. V kalendáři Staroměstského orloje má speciální označení."
+  - embolismický rok
+definice: "Embolismický rok: lunární rok, do něhož se vkládá 13. (přestupný) měsíc, aby se zarovnal s rokem solárním. V kalendáři Staroměstského orloje má speciální označení."
 pribuzne:
   - hodiny-celeorloje
 isStub: true
@@ -20,10 +20,10 @@ references:
 
 ## Výklad
 
-Teigeho ed. pozn. [2]: „Takový rok, v němž se 13 nových měsíců nahodí.“ V moderní češtině zachováno *hroudný měsíc* (= prosinec) ale ne ve smyslu embolického roku — Táborského užití je specifické pro astronomický kalendář.
+Teigeho ed. pozn. [2]: „Takový rok, v němž se 13 nových měsíců nahodí.“ Táborského užití je specifické pro astronomický kalendář.
 
 ## Příbuzné termíny
 
-[hodiny-celeorloje](/slovnik/hodiny-celeorloje)
+[hodiny celé (česká hodina)](/slovnik/hodiny-celeorloje)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

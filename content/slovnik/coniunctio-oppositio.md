@@ -28,6 +28,6 @@ Lat. *coniunctio* = spojení, *oppositio* = postavení proti. V moderní češti
 
 ## Příbuzné termíny
 
-[linea-aspectus](/slovnik/linea-aspectus), [zodiak](/slovnik/zodiak)
+[linea coniunctionis × oppositionis](/slovnik/linea-aspectus), [zodiak](/slovnik/zodiak)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

@@ -16,7 +16,7 @@ varianty:
     doloženo: 'Táborský 1570'
   - term: vos
     status: archaic
-    note: 'Staročes. pravopis slova „osa“ s protetickým *v-*. Viz [vos](/slovnik/vos).'
+    note: 'Staročes. pravopis slova „osa“ s protetickým *v-*. Viz [vos (osa)](/slovnik/vos).'
     doloženo: 'Táborský 1570'
 prekladyDe:
   - term: Welle
@@ -83,7 +83,7 @@ references:
 ### Staročeská synonyma
 
 - **[hřídelík](/slovnik/hridelik-orloje)** — zdrobnělina, Táborský 1570 pro tenké čepové osy malých indikátorů orloje.
-- **[vos](/slovnik/vos)** — staročeský pravopis slova „osa“ s protetickým *v-* (Táborský 1570).
+- **[vos (osa)](/slovnik/vos)** — staročeský pravopis slova „osa“ s protetickým *v-* (Táborský 1570).
 - **[vřeteno](/slovnik/vreteno-orloje)** — u Táborského synonymum k hřídelíku pro tenké osy.
 
 ## Příbuzné termíny

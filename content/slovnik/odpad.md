@@ -77,7 +77,7 @@ Během odpadu je kolo **mechanicky volné** — krátce zrychlí pod tlakem souk
 
 ### Kvantifikace (Berner)
 
-Pro švýcarský páčkový krok Berner uvádí:
+Pro švýcarský krok Berner uvádí:
 - **Lineární hodnota** odpadu: **0,05 až 0,10 mm**
 - **Úhlová hodnota**: **0°30' až 1°**
 - **Energetická charakteristika**: *„A drop is a loss of power“* — odpad je vždy ztrátou energie (zub padá volně, energie soukolí se mění v rázový hluk a opotřebení). Cílem konstruktéra je odpad **minimalizovat** při zachování bezpečnostní rezervy.
@@ -93,7 +93,7 @@ Energie odpadu se mění **v hluk a opotřebení palety**: čím větší odpad,
 ## Reference
 
 > „Po ukončení popudu je krokové kolo uvolněno a proběhne **odpadem**, až narazí zub b na záchytnou plochu druhé palety.“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 41.
+> — MARTÍNEK, Zdeněk – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 41.
 
 > „Současně provádíme kontrolu **vnějšího i vnitřního pádu** a polohy zubů v okamžiku odpadu. Zjistíme tak, jsou-li obě palety pevně zasazeny a nejsou-li poškozeny.“
 > — BUREŠ, Josef. *Hodinové stroje III.* SPN, Praha 1974, s. 11.

@@ -40,7 +40,7 @@ pribuzne:
   - krok
   - kyvadlo
   - elektronicky-mikroprocesorovy-krok
-definice: 'Elektromagnetický „toggle“ mechanismus pro elektrické kyvadlové hodiny. Vyvinul jej švýcarský hodinář Matthäus Hipp kolem 1843. Aktivuje se až když amplituda kyvadla klesne pod kritickou hranici; pak elektromagnet vyšle pulz, který kyvadlo „dotlačí“ zpět na plnou amplitudu. Mezitím kyvadlo kýve volně, bez kontaktu s elektrickou částí. Stojí na hranici mezi mechanikou a elektrotechnikou; podle Berner FHS jde o speciální typ kroku („electric escapement“).'
+definice: 'Elektromagnetický „toggle“ mechanismus pro elektrické kyvadlové hodiny. Vyvinul jej švýcarský hodinář Matthäus Hipp kolem 1842. Aktivuje se až když amplituda kyvadla klesne pod kritickou hranici; pak elektromagnet vyšle pulz, který kyvadlo „dotlačí“ zpět na plnou amplitudu. Mezitím kyvadlo kýve volně, bez kontaktu s elektrickou částí. Stojí na hranici mezi mechanikou a elektrotechnikou; podle Berner FHS jde o speciální typ kroku („electric escapement“).'
 crossRefs:
   kroky:
     - hippuv-prerusovac
@@ -64,13 +64,13 @@ references:
 
 ## Výklad
 
-**Elektromagnetický „toggle“ mechanismus** vynalezený švýcarským hodinářem **Matthäusem Hippem** (1813–1893) kolem **1843**. Hippův přerušovač je speciální typ kroku pro **elektrické kyvadlové hodiny**, který kombinuje mechanickou a elektrickou složku:
+**Elektromagnetický „toggle“ mechanismus** vynalezený švýcarským hodinářem **Matthäusem Hippem** (1813–1893) kolem **1842**. Hippův přerušovač je speciální typ kroku pro **elektrické kyvadlové hodiny**, který kombinuje mechanickou a elektrickou složku:
 
 1. **Kyvadlo kýve volně** — bez mechanického kontaktu s krokovým strojem, dokud má dostatečnou amplitudu
 2. **Při poklesu amplitudy** (vlivem tření) — paleta na kyvadle se zachytí o malou pohyblivou paletu na kontaktní pružině
 3. **Kontaktní pružina** zavře okruh elektromagnetu
 4. **Elektromagnet** vyšle pulz, který kyvadlo „dotlačí“ zpět na plnou amplitudu
-5. Po obnoveném kýhu se kontakt rozpojí
+5. Po obnoveném kyvu se kontakt rozpojí
 
 Tento mechanismus minimalizuje **tření** (kyvadlo není trvale zatíženo krokem) a **spotřebu energie** (pulz se posílá jen občas). Hippovy hodiny se vyráběly po více než **století** (do 1960. let) — primárně v Neuchâtelu a švýcarských manufakturách (Favarger, MOSER, MFC), v Čechách u dílen **V. Červený, Plzeň** (sokolské hodiny) a dalších. Hipp také navrhl podobný kontaktní mechanismus pro **setrvačku** (Hipp's balance wheel), ale ten se neujal.
 

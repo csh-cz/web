@@ -74,7 +74,7 @@ V Berner FHS dictionary spadá pod sekci **electric escapement** v rámci katego
 - **Předává energii** (elektromagnetický pulz místo paletky)
 - **Rytmuje pohyb** (krokový motor místo soukolí s krokem)
 
-V Čechách elektronický krok masivně rozšířen od **70. let 20. století** v interiérových hodinách (Prim, Chronotechna) a v elektrických věžních hodinách dodávaných firmami **Elektročas, Pragotron** aj. Většinou se používá ve **podružných** strojích (slave clocks), kdy je hlavní hodiny mechanické a referenční signál se přenáší elektricky.
+V Čechách elektronický krok masivně rozšířen od **70. let 20. století** v interiérových hodinách (Prim, Chronotechna) a v elektrických věžních hodinách dodávaných firmami **Elektročas, Pragotron** aj. Většinou se používá v **podružných** strojích (slave clocks), kdy jsou hlavní hodiny mechanické a referenční signál se přenáší elektricky.
 
 ## Konstrukce a princip činnosti
 

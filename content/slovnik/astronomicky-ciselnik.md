@@ -87,7 +87,7 @@ references:
     note: 'Klíčová česká studie o **nepřesnostech** v původní konstrukci pražského astrolábu (před opravami 19. a 20. století). Skála jako restaurátor dokumentuje konkrétní odchylky od ideální stereografické projekce.'
     key: skala-2013-nepresnosti
   - bibKey: krizekAstronomickeOmylyProvazejici2010
-    title: 'Křížek M., Šolc M., *Astronomické omyly provázející pražský orloj*. 2010.'
+    title: 'Křížek M., Křížek P., Šolc J., *Astronomické omyly provázející pražský orloj*. 2010.'
     note: 'Sekundární analýza z pozice moderní astronomické přesnosti. Titulní frázování „omyly“ je tendenční — středověký řemeslník neměl nástroje pro přesnost požadovanou autory. Pro epistemologické rámování viz Olivová 2013 (orloj je „veliké středověké planetárium“, ne přesný měřič). Pro reálné konstrukční odchylky viz Skála 2013 (restaurátorský pohled in situ).'
     key: krizek-solc-2010
   - bibKey: sandlerPlanetniHodinyPrazskeho2013
@@ -140,7 +140,7 @@ Francouzskou klasickou tradici reprezentuje **Alfred Ungerer** *Les horloges ast
 - Některá tvrzení (např. detaily konstrukce čtyřiadvacetníku, datace, autorství) přebírá bez nezávislého ověření
 - Šolcova klasifikace **zjednodušuje** Horského typologii — pro vědecké citace je primárním pramenem Horský, Šolc 2009 jen jako dostupný plnotextový přehled (DML-CZ)
 
-Podobně **Křížek 2009** *600 let Pražského orloje* a **Křížek/Šolc 2010** *Astronomické omyly provázející pražský orloj* — Křížek je matematik z Matematického ústavu AV ČR, Šolc astronom z Astronomického ústavu UK; jejich přístup vychází z pozice **moderní astronomické přesnosti**, ne středověké horologie. Frázování „omyly“ je tendenční (viz Olivová 2013 — orloj nemá demonstrovat přesnost na sekundy).
+Podobně **Křížek 2009** *600 let Pražského orloje* a **Křížek/Šolc 2010** *Astronomické omyly provázející pražský orloj* — Michal Křížek je matematik z Matematického ústavu AV ČR; přístup obou prací vychází z pozice **moderní astronomické přesnosti**, ne středověké horologie. Frázování „omyly“ je tendenční (viz Olivová 2013 — orloj nemá demonstrovat přesnost na sekundy).
 
 Pro restaurátorský pohled in situ je nezastupitelný **Petr Skála** (*Nepřesnosti v konstrukci původního astrolábu staroměstského orloje*, 2013) — autor jako restaurátor pracoval přímo na stroji a dokumentuje skutečné konstrukční odchylky.
 
@@ -237,7 +237,7 @@ Pozn.: Pakostova formulace „znázorňuje geocentrický model vesmíru“ je **
 Recentní česká literatura dokumentuje **konstrukční odchylky** Pražského orloje. Tři klíčové práce mají velmi odlišnou metodologickou váhu:
 
 - **Skála 2013** *Nepřesnosti v konstrukci původního astrolábu staroměstského orloje* — **primární restaurátorský pohled in situ**. Autor jako restaurátor pracoval přímo na stroji, dokumentuje měřitelné řemeslné odchylky od ideální stereografické projekce. Toto je nejvíc důvěryhodný pramen.
-- **Křížek/Šolc 2010** *Astronomické omyly provázející pražský orloj* — sekundární analýza z pozice **moderní astronomické přesnosti**. Frázování „omyly“ je tendenční a chyba metodologická: středověký řemeslník neměl k dispozici nástroje na měření, které by autoři očekávali. Některá tvrzení přebírají z Horského 1988 nekriticky.
+- **Křížek/Šolc 2010** *Astronomické omyly provázející pražský orloj* — sekundární analýza z pozice **moderní astronomické přesnosti**. Frázování „omyly“ je tendenční a metodologicky chybné: středověký řemeslník neměl k dispozici nástroje na měření, které by autoři očekávali. Některá tvrzení přebírají z Horského 1988 nekriticky.
 - **Olivová 2013** *Oprava chyby na astronomickém ciferníku pražského orloje* — popis konkrétní opravy při restauraci. **Klíčové epistemologické rámování**:
 
 > „Pražský orloj je vlastně **veliké středověké planetárium** a jeho

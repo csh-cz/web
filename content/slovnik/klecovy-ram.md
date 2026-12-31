@@ -69,7 +69,7 @@ V 2. polovině 19. století byl klecový rám postupně **vytlačen plochým/rov
 > kovářská práce. Mohutný rám stroje na osmi prohnutých nohách
 > je složen z pásového železa spojeného maticemi a zakončeného
 > v horní části stáčenými volutovými ozdobami."
-> — HIMMLER, T. *Věžní hodinové stroje ve sbírce Vlastivědného muzea v Olomouci.* 2006.
+> — HIMMLER, R. *Věžní hodinové stroje ve sbírce Vlastivědného muzea v Olomouci.* 2006.
 
 > „Datace: pravděpodobně před rokem 1850. Rám stroje: kovaný klečový
 > rám, spoje klínové. Krok jícího stroje: kolíčkový krok Roberta de

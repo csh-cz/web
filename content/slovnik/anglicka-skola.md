@@ -10,7 +10,7 @@ prekladyEn:
 prekladyFr:
   - term: école anglaise
     genus: f
-definice: "Hodinářská tradice **Anglie** (zejména Londýn) — **vrchol přesné mechaniky 17.–18. století** (Tompion, Graham, Mudge, Arnold, Earnshaw, Harrison). Kolébka **klidového kroku, chronometru, duplex kroku, kompenzační setrvačky**. Specifická pro **konzervatismus** (držela šnek do 19. století, odmítala válečkový krok) a **vědecký přesah** (Royal Society, Greenwich)."
+definice: "Hodinářská tradice **Anglie** (zejména Londýn) — **vrchol přesné mechaniky 17.–18. století** (Tompion, Graham, Mudge, Arnold, Earnshaw, Harrison). Kolébka **klidového kroku, chronometru, kompenzační setrvačky**. Specifická pro **konzervatismus** (držela šnek do 19. století, odmítala válečkový krok) a **vědecký přesah** (Royal Society, Greenwich)."
 pribuzne:
   - hodinar
   - chronometr
@@ -24,7 +24,7 @@ Sladkovský 1947 dokumentuje **vznik a paradox**:
 > 18. století. Následkem toho, že **angličtí vyrabitelé hodin lpěli
 > houževnatě na starém zvyku** a zhotovovali napořád stroje **se
 > šnekem**, **zavrhujíce úplně krok válečkový**, nalezly v Anglii
-> [švýcarské hodinky odbyt po 1800]."
+> […]."
 
 Přesné stroje se šnekem tedy Anglii nějaký čas držely na špici, lpění na
 nich ji však v 19. století připravilo o **vedoucí postavení** ve prospěch
@@ -41,7 +41,7 @@ nich ji však v 19. století připravilo o **vedoucí postavení** ve prospěch
 | 1726 | John Harrison | **roštové kompenzační kyvadlo** (gridiron) |
 | 1735 | John Harrison | **H1 mořský chronometr** |
 | 1748 | Pierre Le Roy (FR) — pozn. konkurence | chronometrový krok |
-| 1761 | John Harrison | **H4** — splnil Longitude Act, BoL cena |
+| 1761 | John Harrison | **H4** — splnil podmínky zákona o zeměpisné délce (*Longitude Act*), odměna Komise pro zeměpisnou délku |
 | 1775 | John Arnold | **závitkový vlásek** (terminal curve) |
 | 1780 | John Arnold | **kompenzační setrvačka** |
 | 1782–1798 | Thomas Earnshaw | **chronometr s pružinovým detentem** |
@@ -75,7 +75,7 @@ Po 1800 anglické hodinářství **upadá**:
 
 ## Reference
 
-> „V Anglii počala výroba hodin v 16. století a zkvétala až do 18. století. Následkem toho, že angličtí vyrabitelé hodin lpěli houževnatě na starém zvyku a zhotovovali napořád stroje se šnekem, zavrhujíce úplně krok válečkový, nalezly v Anglii [úpadek].“
+> „V Anglii počala výroba hodin v 16. století a zkvétala až do 18. století. Následkem toho, že angličtí vyrabitelé hodin lpěli houževnatě na starém zvyku a zhotovovali napořád stroje se šnekem, zavrhujíce úplně krok válečkový, nalezly v Anglii […].“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, kapitola Anglie.
 
 > „Edward Barlov, anglický hodinář (* 1636, + 1716), sestrojil v roce 1676 první čtvrťové opakovačky. V roce 1691 zařídil tento jím vynalezený čtvrťový stroj též pro kapesní hodiny, který anglický hodinář Daniel Quare pozměnil tak, že pouze jedním stisknutím opakovaly.“

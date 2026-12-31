@@ -21,10 +21,10 @@ references:
 
 ## Výklad
 
-Princip — protiváha pro vyvážení excentrického indikátoru — je dodnes standardní u všech indikátorových mechanismů (např. ve velkých kalendářních číselníkách). V moderní češtině: **olověná protiváha**, **vyvažovací závaží**. Změna *v-/u- → o-* (paralelně s *vocel → ocel*, *vobruč → obruč*) je rys 17.–18. století.
+Princip — protiváha pro vyvážení excentrického indikátoru — je dodnes standardní u všech indikátorových mechanismů (např. ve velkých kalendářních číselníkách). V moderní češtině: **olověná protiváha**, **vyvažovací závaží**. Zánik protetického *v-* před *o-* (paralelně s *vocel → ocel*, *vobruč → obruč*) je rys 17.–18. století.
 
 ## Příbuzné termíny
 
-[vocel](/slovnik/vocel), [okolek](/slovnik/okolek)
+[vocel (ocel)](/slovnik/vocel), [okolek](/slovnik/okolek)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

@@ -72,7 +72,7 @@ Celkový převod 60–100 (podle konstrukce [větrníku](/slovnik/vetrnik)) se r
 ## Reference
 
 > „Rozložení tohoto převodu na dva dílčí převody (**podávací kolo — náběžný pastorek**, **náběžné kolo — pastorek větrníku**) může být libovolné. Přitom však dílčí převodový poměr mezi podávacím kolem a náběžným pastorkem musí být **vždy celé číslo**, aby byla **poloha náběžného kolíku** dodržena.“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 93, obr. 86.
+> — MARTÍNEK, Zdeněk – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 93, obr. 86.
 
 > „Spouštěcí palec ručkového pastorku pomalu zdvihá spouštěcí páku, která svým druhým ramenem nadzdvihuje zapadací páku, až její kolík vystoupí ze zářezu vačky. Tím jsou **vačka a náběžné kolo uvolněny**. Takto uvolněné soukolí se však pootočí pouze o dráhu, která odpovídá **1/3 otáčky náběžného kola**, neboť **náběžný kolík** narazí na zdvižené druhé rameno spouštěcí páky."
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 93–94.
+> — MARTÍNEK, Zdeněk – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 93–94.

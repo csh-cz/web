@@ -60,5 +60,5 @@ Pro detail viz Horský 1988 — *Pražský orloj*.
 - [orloj](/slovnik/orloj) — hlavní heslo
 - [astronomický číselník](/slovnik/astronomicky-ciselnik) — nadřazené heslo (kalendárium je jeho dolní část)
 - [astroláb](/slovnik/astrolab) — astronomický přístroj, jehož princip tvoří základ typu A
-- [zodiak](/slovnik/zodiak), [znameni-zodiaku](/slovnik/znameni-zodiaku) — stupnice
+- [zodiak](/slovnik/zodiak), [Skopec, Bajk a další (znamení)](/slovnik/znameni-zodiaku) — stupnice
 - [sphera](/slovnik/sphera)

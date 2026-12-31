@@ -38,7 +38,7 @@ Princip:
 
 1. Dvě malá závažíčka jsou připevněna na **dvou ramenech** osazených v ose blízké závěsu kyvadla
 2. Při kmitu kyvadla se kyvadlo dotkne jednoho ramene a **odchýlí ho**
-3. Odchýlení rameno uvolní krokové kolo, které se pootočí a **zvedne druhé rameno** do výchozí polohy
+3. Odchýlené rameno uvolní krokové kolo, které se pootočí a **zvedne druhé rameno** do výchozí polohy
 4. Při zpětném kmitu dostává kyvadlo impuls od **padajícího druhého ramene** — vždy konstantní gravitační silou
 5. Síla převodovky kyvadlu nikdy nedává impuls přímo
 
@@ -46,7 +46,7 @@ Princip:
 
 - **Nezávislost přesnosti na kolísání pohonné síly** (vítr na ručkách, teplotní expanze, nečistoty)
 - **Použití**: prémiové astronomické a věžní hodiny 19. století — zejména rakouských a francouzských dílen
-- **Konstrukční vztah k Denisonovu kroku** (1852): Denison princip ramen převzal, ale **zjednodušil geometrii** na třícípé krokové kolo a precizní gravitační páky (proti Winnerlovým závažíčkům)
+- **Konstrukční vztah k Denisonovu kroku** (1852): Denison princip ramen převzal, ale **zjednodušil geometrii** na dvojité trojcípé krokové kolo a precizní gravitační páky (proti Winnerlovým závažíčkům)
 
 ## V Čechách
 

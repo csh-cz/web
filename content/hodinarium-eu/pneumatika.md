@@ -13,13 +13,13 @@ sourceCharset: windows-1250
 scrapedAt: 2026-04-27T17:37:26.041Z
 ---
 
-Princip řízení podružných hodin stlačeným vzduchem je poměrně jednoduchý. Žárovkový kompresor je zapnut kontaktem aktivovaným hlavními hodinami v minutových intervalech. Žhavicí vlákno ohřívá vzduch ve skleněné žárovce. Výsledný tlak prochází pryžovou hadicí na malý píst na hodinách. Píst se rozpíná, čímž se jednak napíná tahovou pružinu pohybu a jednak se tlakový impulz rozvádí k podružným hodinám, které udělají krok. Po ochlazení žárovky lze proces opakovat. V případě výpadku proudu mají master hodiny více než 12 hodin rezervu chodu. Generovaný přetlak je tak velký, že se může rozvádět až do šesti podružných hodin.
+Princip řízení podružných hodin stlačeným vzduchem je poměrně jednoduchý. Žárovkový kompresor je zapnut kontaktem aktivovaným hlavními hodinami v minutových intervalech. Žhavicí vlákno ohřívá vzduch ve skleněné žárovce. Výsledný tlak prochází pryžovou hadicí na malý píst na hodinách. Píst se rozpíná, čímž se jednak napíná tahovou pružinu pohybu a jednak se tlakový impulz rozvádí k podružným hodinám, které udělají krok. Po ochlazení žárovky lze proces opakovat. V případě výpadku proudu mají matiční hodiny více než 12 hodin rezervu chodu. Generovaný přetlak je tak velký, že se může rozvádět až do šesti podružných hodin.
 
 <!-- *Typické uspořádání hodin s žárovkovým kompresorem — schéma z dobového katalogu (obrázek zatím nedostupný).* -->
 ![Schéma zapojení elektro-pneumatického řízení podružných hodin Junghans](/img/elektrika/junhhans/schema1.jpg "Schéma zapojení elektro-pneumatického řízení podružných hodin Junghans")
 
 1 - síťový přívod 220 V,
-2 - minutový kontakt spínán hodinovým strojem,
+2 - minutový kontakt spínaný hodinovým strojem,
 3 - žárovkový kompresor,
 4 - gumová hadice,
 5 - vzduchová pumpa,

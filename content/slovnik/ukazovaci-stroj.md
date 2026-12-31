@@ -4,7 +4,7 @@ slug: ukazovaci-stroj
 kategorie: mechanika
 prekladyDe:
   - term: Räderwerk unter dem Zifferblatt
-    note: 'Popisná forma. DE nemá kanonický termín pro „ukazovací stroj“ jako celek u věžních hodin.'
+    note: 'Popisná forma; Berner jí definuje úzké Zeigerwerk (ručkové soukolí). DE nemá kanonický termín pro „ukazovací stroj“ jako celek u věžních hodin.'
   - term: Zeigerwerk
     genus: n
     note: 'POZOR — terminologická past: etymologicky (*zeigen* = ukazovat, *Werk* = soukolí) odpovídá Zeigerwerk plně českému „ukazovací stroj/soukolí“ v širokém smyslu. ALE moderní DE odborná konvence (Berner ID 2218, Martínek–Řehoř 1968 *Mechanische Uhren* kap. 6) ho zúžila výhradně na motion work = naše [ručkové soukolí](/slovnik/ruckove-soukoli) (trojice Minutenrohr + Wechselrad + Stundenrad). Pro celý ukazovací stroj věžních hodin se Zeigerwerk v moderní DE odborné literatuře nepoužívá; Dietzschold 1894 *Die Turmuhren* termín vůbec nemá.'
@@ -40,7 +40,7 @@ pribuzne:
 
 ## Výklad
 
-Ukazovací stroj je **terminologicky odlišný od** [jicího stroje](/slovnik/stroj-podsestava) (= jdoucího, časoměrného, který nese krok a regulátor) a od [bicího stroje](/slovnik/bici-stroj) (který spouští kladívko na cimbál). Tři stroje sdílejí společný **klecový rám**, ale tvoří samostatná soukolí s vlastními pohonnými závažími.
+Ukazovací stroj je **terminologicky odlišný od** [jicího stroje](/slovnik/stroj-podsestava) (= jdoucího, časoměrného, který nese krok a regulátor) a od [bicího stroje](/slovnik/bici-stroj) (který spouští kladívko na cimbál). Tři stroje sdílejí společný **klecový rám**, ale tvoří samostatná soukolí. Vlastní závaží má jicí a bicí stroj, ukazovací stroj odebírá pohyb z jicího.
 
 U **složitějších věžních strojů** (orloje, astronomické hodiny) ukazovací stroj zahrnuje **mnohonásobné výstupy** — kromě běžných ručiček i indikátor astronomického data, fází měsíce, znamení zvěrokruhu, kalendárů, planetních pohybů. Petr Skála ve své závěrečné zprávě o restaurování Pražského orloje (2018) popisuje technický detail seřízení záběru ozubení:
 
@@ -49,14 +49,14 @@ U **složitějších věžních strojů** (orloje, astronomické hodiny) ukazova
 > stroje. Ovlivňuje také ve svislém směru polohu rafijí a kolmost
 > jejich hřídelí vzhledem k rovině astrolábu."
 
-Skála na téže Pražské zakázce dále popisuje **strukturu propojení** ukazovacího a jicího stroje:
+Skála na téže Pražské zakázce dále popisuje **opravu převodu v jicím stroji**, z něhož ukazovací stroj odebírá pohyb:
 
 > „Na mezilehlém kole jicího stroje byla odstraněna přebytečná mosaz
 > ze spojů mezi paprsky kola a ozubeným věncem připájených mosazí.
 > Bylo uvolněno otáčení **cev pastorku mezilehlého kola jicího stroje**
 > v otvorech čel pastorku."
 
-(*Mezilehlé kolo* = kolo na rozhraní jicího a ukazovacího stroje; přes něj se z časoměrné větve odbírá rotace pro ručkové výstupy.)
+([Mezilehlé kolo](/slovnik/mezilehle-kolo) je součást jicího soukolí, ne ukazovacího stroje.)
 
 U **jednoduchých věžních strojů** (typicky 18.–19. století s jedním číselníkem) je ukazovací stroj velmi prostý — typicky **dvojice kol s redukcí 1:12** mezi minutovou a hodinovou hřídelí. U strojů s více číselníky (kostel/radnice s číselníky na 3–4 stranách věže) ukazovací stroj distribuje pohyb přes **horizontální a vertikální převody** (kuželová kola, hřídele) ke každému číselníku zvlášť.
 
@@ -82,7 +82,7 @@ Mezi českým **„ukazovací stroj/soukolí“** a DE **Zeigerwerk** je termino
 V české hodinářské literatuře (Sladkovský 1947, Bureš 1965, Skála 2018+) je naopak **„ukazovací stroj“ zachován jako širší termín** zahrnující jak prosté ručkové soukolí, tak vícečíselníkovou distribuci u věžních hodin (Skála: regulace záběru ozubení kol ukazovacího stroje vůči jicímu).
 
 **Praktický důsledek:**
-- Při překladu z češtiny do němčiny: pro **úzký koncept** (motion work) použijte Zeigerwerk; pro **široký** (věžní ukazovací stroj) popisné *„Räderwerk unter dem Zifferblatt“* nebo opisem.
+- Při překladu z češtiny do němčiny: pro **úzký koncept** (motion work) použijte Zeigerwerk; **široký** (věžní ukazovací stroj) vyjádřete opisem. *„Räderwerk unter dem Zifferblatt“* se k tomu samo nehodí, protože jím Berner definuje právě úzký pojem.
 - Při čtení DE pramene: Zeigerwerk vždy znamená motion work, **nikoli** věžní ukazovací stroj v plném smyslu.
 
 ## Reference
@@ -99,4 +99,4 @@ V české hodinářské literatuře (Sladkovský 1947, Bureš 1965, Skála 2018+
 > spolehlivou funkci. Na mezilehlém kole jicího stroje byla
 > odstraněna přebytečná mosaz ze spojů mezi paprsky kola
 > a ozubeným věncem připájených mosazí."
-> — SKÁLA, Petr. *Závěrečná zpráva o restaurování věžních hodin kostela sv. Jiljí v Markvarticích.* 2019.
+> — SKÁLA, Petr. *Závěrečná zpráva o restaurování stroje a příslušenství Pražského orloje a věžních hodin na věži Staroměstské radnice.* 2018.

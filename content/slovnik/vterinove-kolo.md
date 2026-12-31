@@ -91,4 +91,4 @@ Typické počty zubů u hodinek kapesních:
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947.
 
 > „Běžné uspořádání hlavního soukolí: hnací — minutové kolo Z₂ — mezilehlé kolo Z₃ — **vteřinové kolo Z₄** — krokové kolo Z₅. U některých kyvadlových strojů je **vteřinové kolo a vteřinový pastorek vypuštěn** (obr. 47).“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 58.
+> — MARTÍNEK, Zdeněk – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 58.

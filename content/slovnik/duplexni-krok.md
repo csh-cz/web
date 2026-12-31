@@ -59,9 +59,9 @@ references:
 
 ## Výklad
 
-**Klidový krok s dvojí řadou zubů**. Krokové kolo má **dvě řady zubů**: první v rovině obvodu (pro klidovou fázi — opírá se o kotoučkový jazýček na ose setrvačky), druhá kolmo k první jako **kolíčky vystupující ze stěny kola** (pro popud setrvačce). Setrvačka dostává **popud pouze v jednom směru kyvu** (každý druhý kyv); v druhém směru kyv probíhá volně bez kontaktu s krokem.
+**Klidový krok s dvojí řadou zubů**. Krokové kolo má **dvě řady zubů**: první v rovině obvodu (pro klidovou fázi — opírá se o kotoučkový jazýček na ose setrvačky), druhá kolmo k první jako **kolíčky vystupující ze stěny kola** (pro popud setrvačce). Setrvačka dostává **popud pouze při kyvu jedním směrem** (každý druhý kyv); zpětný kyv probíhá volně bez kontaktu s krokem.
 
-První verze (**dvoukolá**) měla dvě samostatná kroková kola na společné ose; vynalezl ji francouzský hodinář **Jean Baptiste Dutertre** kolem **1724** (Sušický 1900 uvádí 1724, Království hodin „kolem 1725“). Krátce poté **Pierre Le Roy** zjednodušil konstrukci na **jednokolý** typ — jedno kolo se dvěma řadami zubů.
+První verze (**dvoukolá**) měla dvě samostatná kroková kola na společné ose; vynalezl ji francouzský hodinář **Jean Baptiste Dutertre** kolem **1724** (Sušický 1900 uvádí 1724, Království hodin „kolem 1725“). Později **Pierre Le Roy** zjednodušil konstrukci na **jednokolý** typ — jedno kolo se dvěma řadami zubů.
 
 Sušický 1900 (s. 6) oceňuje: *„Tento krok jest lepší kroku válcového, poněvadž je pravidelnější, a aby byl možný, třeba celé zařízení velmi dokonale provésti.“* — duplexní krok je tedy přesnější, ale **náročnější na výrobu**. Proto se uplatnil hlavně ve **vyšších cenových kategoriích** kapesních hodinek 18.–19. století.
 

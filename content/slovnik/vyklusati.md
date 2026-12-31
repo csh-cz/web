@@ -53,6 +53,6 @@ Dnes velmi vzácné. V moderní češtině: **vykloubit se**, **uvolnit se**, **
 
 ## Příbuzné termíny
 
-[volovo](/slovnik/volovo), [vyhloditi](/slovnik/vyhloditi)
+[volovo (olovo)](/slovnik/volovo), [vyhloditi, vyjedli, vychodili](/slovnik/vyhloditi)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

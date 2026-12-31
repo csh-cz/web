@@ -64,7 +64,7 @@ references:
     note: 'Krečmer ve své přednášce 1883 popsal vlastní vodárenský plynový automat (rok instalace 1883), který ovládal pouliční plynové osvětlení podle astronomických efemeridních tabulek — 10 230 operací ročně. Svůj dřívější orlojní automat 1866 zde označil za „pouhý experiment“.'
     key: krecmer-1883
   - bibKey: poswapinski
-    title: 'Poswapinski, *Zegarmistrzostwo, część 5: Zegary wieżove*.'
+    title: 'Poswapinski, *Zegarmistrzostwo, część 5: Zegary wieżowe*.'
     note: 'Polská hodinářská učebnice — typologie způsobů vnějšího osvětlení neprůhledných ciferníků (reflektory na zemi, pod, nad, vedle, ve středu).'
     key: poswapinski
 ---
@@ -107,7 +107,7 @@ Plný technický přehled způsobů osvětlení viz článek [Svítící hodiny]
 > aby se k nim také přidělati dal ciferník času středního, jenž by
 > v noci byl osvětlován**."
 
-Hainz tedy průsvitné podsvícení **navrhoval od roku 1856** a realizoval **v rámci velké opravy orloje 1865/66**. Dobovou ódu na novou orloj zaznamenal *Chvalozpěv* F. X. J. M. (1866), strofa 11:
+Hainz tedy průsvitné podsvícení **navrhoval od roku 1856** a realizoval **v rámci velké opravy orloje 1865/66**. Dobovou ódu na nový orloj zaznamenal *Chvalozpěv* F. X. J. M. (1866), strofa 11:
 
 > „Přidány dva ciferniky nově
 > Z obou radnice výklenku stran
@@ -127,7 +127,7 @@ Instalovaný k vlastnímu Krečmerovu stroji ve **Staroměstské vodárenské v�
 
 - Ovládal pouliční plynové osvětlení **podle astronomických efemeridních tabulek** (jiný čas zhasnutí každý den dle skutečného slunce)
 - **Roční nastavení** přes „hvězdové kolo“ (Jahresrad)
-- Otevíral půlnoční plynový kohout, natahoval kladívka, zapaloval plyn pro 4 ciferníky perkusním hříšníkem
+- Otevíral půlnoční plynový kohout, natahoval kladívka, zapaloval plyn pro 4 ciferníky perkusním zapalovačem
 - **10 230 operací ročně**; ušetřil 1 095 nebezpečných výstupů na věž
 - Krečmer ve stejné přednášce diskutoval i o paralelní technologii pneumatických pařížských hodin (jeden zdroj — 4 500 ciferníků)
 
@@ -135,11 +135,11 @@ Krečmerův 1883 automat byl **unikátní v Evropě** — distribuovaným, auton
 
 ### Vývoj po krátkém období plynu
 
-Po krátkém období plynového osvětlení Pražského orloje (a postupně se vzdalujícím dobovým úzu) ciferníky **přestaly svítit** — Z. Horský v *Pražském orloji* uvádí: „Dnes ciferníky večer a v noci nesvítí a je to tak lépe.“ Obnoveno až **2008** (LED + soumrakový spínač).
+Po krátkém období plynového osvětlení Pražského orloje ciferníky **přestaly svítit** — Z. Horský v *Pražském orloji* uvádí: „Dnes ciferníky večer a v noci nesvítí a je to tak lépe.“ Obnoveno až **2008**, a to denně od 16 do 8 hodin.
 
 ## Typologie způsobů osvětlení
 
-Plný přehled v článku [Svítící hodiny](/zajimavosti/svitici); zde základní rozdělení dle Poswapinského *Zegarmistrzostwo, część 5: Zegary wieżove*:
+Plný přehled v článku [Svítící hodiny](/zajimavosti/svitici); zde základní rozdělení dle Poswapinského *Zegarmistrzostwo, część 5: Zegary wieżowe*:
 
 ### Vnější osvětlení klasických neprůhledných číselníků
 

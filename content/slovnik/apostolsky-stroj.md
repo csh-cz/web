@@ -37,15 +37,11 @@ references:
     title: 'Závěrečná zpráva o restaurování stroje a příslušenství Pražského orloje a věžních hodin na věži Staroměstské radnice'
     citace: 'U lanových bubnů apoštolského a bicího stroje tyto problémy nejsou. … Raménko blokující zastavení apoštolského stroje po jedné otáčce a umožňující zastavení až po dvou otáčkách bylo vyrovnáno a jeho kluzná horní část upravena do správného tvaru umožňujícího spolehlivou funkci.'
     zoteroKey: NKIEQQ6E
-  - key: skala-2019
-    title: 'Závěrečná zpráva O restaurování věžních hodin kostela sv. jiljí v markvarticích'
-    citace: 'U lanových bubnů apoštolského a bicího stroje tyto problémy nejsou.'
-    zoteroKey: 2JSQST94
 ---
 
 ## Výklad
 
-**Apoštolský stroj** je **třetí samostatný stroj Pražského orloje** vedle [jicího (= hodinového) stroje](/slovnik/jici-stroj) a [bicího stroje](/slovnik/bici-stroj). Jeho jediný úkol je **pohánět 12 dřevěných figurek apoštolů** v reliéfu nad astrolábem — figurky se otáčejí na svislém kruhovém pásu a postupně **procházejí dvěma okny** (otevřenými okenicemi) při bití celých hodin.
+**Apoštolský stroj** je **třetí samostatný stroj Pražského orloje** vedle [jicího (= hodinového) stroje](/slovnik/jici-stroj) a [bicího stroje](/slovnik/bici-stroj). Jeho jediný úkol je **pohánět 12 dřevěných figurek apoštolů** v reliéfu nad astrolábem — figurky obíhají ve dvou šesticích a postupně **procházejí dvěma okny** (otevřenými okenicemi) při bití celých hodin.
 
 ### Funkce
 
@@ -81,7 +77,7 @@ Apoštolský stroj patří do širší kategorie **[figurkového aparátu](/slov
 > — SKÁLA, Petr. *Závěrečná zpráva o restaurování stroje a příslušenství Pražského orloje a věžních hodin na věži Staroměstské radnice.* 2018.
 
 > „U **lanových bubnů apoštolského a bicího stroje** tyto problémy nejsou.“
-> — SKÁLA, Petr. *Závěrečná zpráva o restaurování věžních hodin kostela sv. Jiljí v Markvarticích.* 2019.
+> — SKÁLA, Petr. *Závěrečná zpráva o restaurování stroje a příslušenství Pražského orloje a věžních hodin na věži Staroměstské radnice.* 2018.
 
 > „Spielwerk n. hrací stroj.“
 > — ŠPATNÝ, František. *Německo-český slovník pro hodináře a pouzdráře hodinářské.* 1882, heslo Spielwerk.

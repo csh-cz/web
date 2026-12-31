@@ -66,7 +66,7 @@ references:
 
 ### Příklady použití (Skála 2013, Pražský orloj)
 
-- **Otáčecí palec rohatky** — „při každém úderu na cimbál přetočí palec patnáctizubovou rohatku o jeden zub“. Palec je v této roli nasazen na hřídeli vacky vyhazující kladivo a každým úderem postoupí závěrkové soukolí o jeden krok.
+- **Otáčecí palec rohatky** — „při každém úderu na cimbál přetočí palec patnáctizubovou rohatku o jeden zub“. Palec je v této roli nasazen na hřídeli vačky vyhazující kladivo a každým úderem postoupí závěrkové soukolí o jeden krok.
 - **Klouzání palce po zubu** — „po stranách jeho [rohatky] zubů klouže otáčecí palec a klín západky“ → konstantní mechanické namáhání palce vyžaduje **mazání sádlem nebo kolomazí** (historicky); dnes minerálním olejem.
 
 ### Vztah k dalším součástem
@@ -80,7 +80,7 @@ V bicím stroji tvoří palec dvojici s [rohatkou](/slovnik/rohatka) (palec ji o
 ## Reference
 
 > „**Spouštěcí palec** ručkového pastorku pomalu zdvihá spouštěcí páku, která svým druhým ramenem nadzdvihuje zapadací páku, až její kolík vystoupí ze zářezu vačky. Tím jsou vačka a náběžné kolo uvolněny.“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 93–94 (obr. 86 „Bicí stroj půlový“).
+> — MARTÍNEK, Zdeněk – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 93–94 (obr. 86 „Bicí stroj půlový“).
 
 > „Při každém úderu na cimbál přetočí **palec** patnáctizubovou rohatku o jeden zub … Kolečko musí být totiž stále mazáno, protože po stranách jeho zubů klouže **otáčecí palec** a klín západky.“
 > — SKÁLA, Petr. *Malé závěrkové kolečko na bicím stroji pražského orloje.* Pokroky matematiky, fyziky a astronomie 58 (2013), č. 3, s. 228, 230.

@@ -38,7 +38,7 @@ prekladyFr:
   - term: pignon
     genus: m
     zdroj: 'Berner, *Dictionnaire professionnel illustré de l''horlogerie*; Gros 1913'
-definice: 'Staročeský termín z hodinářské latinizované terminologie 16. století pro **malé hnací kolo s ozubením**, které zabírá do většího kola soukolí a přenáší rotační pohyb. Etymologicky z DE *Trieb*. **V moderní češtině se nepoužívá** — viz [pastorek](/slovnik/pastorek) (Špatný 1882, Sušický 1900, Sladkovský 1947).'
+definice: 'Staročeský termín z hodinářské latinizované terminologie 16. století pro **malé ozubené kolo**, které zabírá do většího kola soukolí a přenáší rotační pohyb. Etymologicky z DE *Trieb*. **V moderní češtině se nepoužívá** — viz [pastorek](/slovnik/pastorek) (Špatný 1882, Sušický 1900, Sladkovský 1947).'
 pribuzne:
   - pastorek
   - vrub-zub
@@ -58,7 +58,7 @@ references:
 
 ## Kontext
 
-**„Trýb“** (varianty *tryblík*, *tribus*) je staročeský termín z hodinářské terminologie 16. století, doložený především **Janem Táborským** v *Zprávě o Staroměstském orloji* (1570). Označuje **malé hnací kolo s ozubením** = pastorek. Slovo je přejato z německého **Trieb** (= pohon, hnací kolo); latinizovaná varianta *tribus* odráží humanistický úzus 16. století.
+**„Trýb“** (varianty *tryblík*, *tribus*) je staročeský termín z hodinářské terminologie 16. století, doložený především **Janem Táborským** v *Zprávě o Staroměstském orloji* (1570). Označuje **malé ozubené kolo** = pastorek. Slovo je přejato z německého **Trieb** (= pohon, hnací kolo); latinizovaná varianta *tribus* odráží humanistický úzus 16. století.
 
 Táborský popisuje pastorky pohánějící minutní chod orloje:
 

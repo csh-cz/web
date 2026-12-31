@@ -13,7 +13,7 @@ pribuzne:
   - rafije
 references:
   - bibKey: knesplJanProkesHodinar2018
-    note: "Sušický 1900 střídá *číselník* (4×) a *ciferník* (6×). U Sladkovského 1933 (16×/0×), Hajna 1953 (38×/0×) a Boukala (80×/0×) převažuje *číselník* — to je pivotní moment v české hodinářské lexikografii kolem r. 1947."
+    note: "Sušický 1900 střídá *číselník* (4×) a *ciferník* (6×). U Sladkovského 1947 (16×/0×), Hajna 1953 (38×/0×) a Boukala 1958 (80×/0×) převažuje *číselník* — to je pivotní moment v české hodinářské lexikografii kolem r. 1947."
 ---
 
 ## Proč *ciferník* je archaismus
@@ -25,9 +25,9 @@ Korpusová analýza v české hodinářské literatuře 20. století ukazuje **p
 | Pramen | *číselník* | *ciferník* |
 |---|---|---|
 | Sušický 1900 | 4× | 6× |
-| Sladkovský 1933 | 16× | 0× |
+| Sladkovský 1947 | 16× | 0× |
 | Hajn 1953 | 38× | 0× |
-| Boukal (pozdější vydání) | 80× | 0× |
+| Boukal 1958 | 80× | 0× |
 
 (Detail v hlavním heslu [číselník](/slovnik/ciselnik), sekce *Terminologická poznámka*.)
 

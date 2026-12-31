@@ -2,8 +2,6 @@
 title: pukla
 slug: pukla
 kategorie: astronomicke
-varianty:
-  - pukla
 definice: "Terč / disk uprostřed astronomického číselníku orloje, na němž jsou namalovaná zvířetníková znamení. Slouží k odečtu fáze měsíce vůči slunci."
 pribuzne:
   - sphera
@@ -19,7 +17,7 @@ references:
 
 ## Výklad
 
-V moderním orlojnictví: **střední terč** nebo **měsíční kotouček**. Slovo *pukla* (zdrobnělina od *puk* = kotouček, něco oblého) v této specifické funkci je archaické a vzácné.
+V moderním orlojnictví: **střední terč** nebo **měsíční kotouček**. Slovo *pukla* v této specifické funkci je archaické a vzácné.
 
 ## Příbuzné termíny
 

@@ -49,4 +49,4 @@ V astronomických a geodetických přístrojích (astroláb, kvadrant, alhidáda
 
 ## Příbuzné termíny
 
-[pravidlo-orloje](/slovnik/pravidlo-orloje), [lůžko (luožko měsícovo)](/slovnik/luozko), [rotule](/slovnik/rotule)
+[pravidlo (orlojní)](/slovnik/pravidlo-orloje), [lůžko (luožko měsícovo)](/slovnik/luozko), [rotule (rotula, kolečko)](/slovnik/rotule)

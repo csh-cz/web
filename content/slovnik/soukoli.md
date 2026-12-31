@@ -28,7 +28,7 @@ Soukolí je **základní mechanický skelet** hodinového stroje. Tradičně se 
 
 - **[Soukolí jicí](/slovnik/jici-stroj)** (going train, Gehwerk) — pohání ručky a krok, měří plynutí času.
 - **[Soukolí bicí](/slovnik/bici-stroj)** (striking train, Schlagwerk) — pohání bití úderů (čtvrťové, hodinové).
-- **[Soukolí zvonicí](/slovnik/zvonici-stroj)** (chiming train, Spielwerk) — pohání zvonkohru (víctónové melodie).
+- **[Soukolí zvonicí](/slovnik/zvonici-stroj)** (chiming train, Spielwerk) — pohání zvonkohru (vícetónové melodie).
 
 U **věžních hodin** jsou všechna tři soukolí oddělená (vlastní [lanový buben](/slovnik/lanovy-buben), vlastní závaží, vlastní řada převodů); u stojanových a stolních hodin bývají v jednom rámu, bicí stroj má ale obvykle vlastní závaží nebo pero.
 

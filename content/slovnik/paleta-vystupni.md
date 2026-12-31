@@ -26,7 +26,7 @@ prekladyFr:
   - term: palette de sortie
     genus: f
     zdroj: "Sladkovský 1947"
-definice: "Pravá [paleta](/slovnik/paleta) kotvy (u kotvového a Grahamova kroku); propouští zub krokového kola na konci popudu. Vchází s rovnou plochou zdvihu (Sladkovský)."
+definice: "Pravá [paleta](/slovnik/paleta) kotvy (u kotvového a Grahamova kroku); propouští zub krokového kola na konci popudu. Vychází s rovnou plochou zdvihu (Sladkovský)."
 pribuzne:
   - paleta
   - paleta-vstupni
@@ -47,12 +47,12 @@ references:
 
 ## Výklad
 
-**Paleta výstupní** (pravá paleta kotvy, v Berneru *exit pallet* / *discharging pallet* / *palette de sortie*) je druhá ze dvou kontaktních ploch kotvy. U klasického kotvového a [Grahamova kroku](/kroky/grahamuv-krok) má oproti palete vstupní:
+**Paleta výstupní** (pravá paleta kotvy, v Berneru *exit pallet* / *discharging pallet* / *palette de sortie*) je druhá ze dvou kontaktních ploch kotvy. U klasického kotvového a [Grahamova kroku](/kroky/grahamuv-krok) má oproti paletě vstupní:
 
 - **Rovnou plochu zdvihu** (Sladkovský 1947: „vycházejíci plochou rovnou“) — popudná plocha je rovinná, nikoli vydutá.
-- **Záchytnou plochu** — symetrický kruhový oblouk soustředný s osou kotvy.
+- **Záchytnou plochu** — u klidového Grahamova kroku kruhový oblouk soustředný s osou kotvy; vratný kotvový krok ho nemá.
 
-Paleta výstupní převezme zachycení zubu **po skončení popudu na palete vstupní** — po fázi [odpadu](/slovnik/odpad) na ni dopadne další zub krokového kola a začíná nový [záchyt](/slovnik/zachyt). Cyklus se tak střídá: vstupní paleta zachycuje → popud → odpad → výstupní paleta zachycuje → popud → odpad → vstupní paleta zachycuje...
+Paleta výstupní převezme zachycení zubu **po skončení popudu na paletě vstupní** — po fázi [odpadu](/slovnik/odpad) na ni dopadne další zub krokového kola a začíná nový [záchyt](/slovnik/zachyt). Cyklus se tak střídá: vstupní paleta zachycuje → popud → odpad → výstupní paleta zachycuje → popud → odpad → vstupní paleta zachycuje...
 
 Anglosaská tradice používá vedle *exit pallet* i archaický **„discharging pallet“** (= vypouštěcí paleta), který Berner uvádí jako synonymum.
 

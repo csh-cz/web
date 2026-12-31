@@ -30,7 +30,7 @@ Sušický 1900 popisuje **základní typy**:
 
 > „Aby pro určitou polární výšku byly sluneční hodiny správně zařízeny, třeba by ukazovák hodin měl rovnoběžný směr s osou světovou.“
 
-Konstrukce číselníku: hodinové **přímky** (čáry) se rýsují podle **konstrukce** nebo **výpočtu** — při horizontální projekci jsou nestejně rozložené (podle goniometrické závislosti). Sluneční hodiny jsou v praxi **nejstarší dochovanou kalibrovanou pomůckou pro měření času** — používaly se již v Egyptě a Asýrii před 600 lety př. Kr.
+Konstrukce číselníku: hodinové **přímky** (čáry) se rýsují podle **konstrukce** nebo **výpočtu** — při horizontální projekci jsou nestejně rozložené (podle goniometrické závislosti). Sluneční hodiny jsou v praxi **nejstarší dochovanou kalibrovanou pomůckou pro měření času** — v Egyptě a Asýrii se používaly už dávno před rokem 600 př. Kr.
 
 Sladkovský 1947 řadí mezi předchůdce slunečních hodin **gnomony** — vysoké jehlany, zaměřené i jako kompasové orientační prvky.
 

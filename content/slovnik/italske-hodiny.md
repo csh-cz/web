@@ -21,8 +21,8 @@ varianty:
     note: 'Italský termín pro **variantu** ze 17. století — 24. hodina **půl hodiny po západu Slunce** (konec soumraku, signál Ave Maria). Doloženo Vimercato 1565, Scanavacca 1688, Figatelli 1675; jako pevné pravidlo od cca 1670 (Arnaldi 2007).'
   - term: hora bohemica
     status: admitted
-    note: 'Latinský termín ze 14.–16. století; označuje totéž ab-occasu počítání ve východní části Říše (Boemia, Slezsko, Rakousy). Bilfinger 1892 cituje pramen rozlišující *italský* (počítání od východu Slunce) a *český* (počítání od západu Slunce). Viz [hodiny celé / česká hodina](/slovnik/hodiny-celeorloje).'
-  - term: italsko-boemská hodina
+    note: 'Latinský termín ze 14.–16. století; označuje totéž ab-occasu počítání ve východní části Říše (Čechy, Slezsko, Rakousy). Bilfinger 1892 cituje pramen rozlišující *italský* (počítání od východu Slunce) a *český* (počítání od západu Slunce). Viz [hodiny celé / česká hodina](/slovnik/hodiny-celeorloje).'
+  - term: italsko-česká hodina
     status: admitted
     note: 'Souborný moderní badatelský termín pro 24hodinový ab-occasu systém — používáno Ungererem 1926 („heures italiennes ou bohémiennes“), v české literatuře Šolc 2009 jako „staročeský či italský čas“.'
   - term: sistema orario a 6 ore
@@ -68,7 +68,7 @@ references:
   - bibKey: arnaldiOreItalianeOrigine2006
     title: 'Arnaldi M., *Le ore italiane. Origine e declino di uno dei più importanti sistemi orari del passato (prima parte)*. Gnomonica Italiana IV/11, 2006, s. 10–18.'
     citace: '„Verso la metà del secolo XIV, mentre nella maggior parte dei Paesi europei fu adottato il sistema delle ore uguali con inizio del computo dalla mezzanotte e dal mezzogiorno, nella nostra penisola le ore ''uguali'' cosiddette ''italiche'' o ''all''italiana'' ovvero ''dal tramonto'' (ab occasu Solis) iniziarono a sostituire quelle temporali e canoniche quando a Milano fu istallato sulla torre del S. Gottardo il primo orologio da torre con la mostra delle 24 ore e con la campana."'
-    note: 'Klíčové akademické zpracování italských hodin. Arnaldi je editor časopisu *Gnomonica Italiana* (Coordinamento Gnomonico Italiano). V prima parte dokumentuje původ systému ve 14. století a vazbu na Boemii (Lucemburkové).'
+    note: 'Klíčové akademické zpracování italských hodin. Arnaldi je editor časopisu *Gnomonica Italiana* (Coordinamento Gnomonico Italiano). V prima parte dokumentuje původ systému ve 14. století a vazbu na Čechy (Lucemburkové).'
     key: arnaldi-2006-prima
     zoteroKey: E74B4P5A
   - bibKey: arnaldiOreItalianeOrigine2007
@@ -136,16 +136,16 @@ references:
 Systém má dvě hlavní varianty:
 
 1. **24hodinový systém** (*ore italiche*, *all'italiana*, *dal tramonto*) — kontinuální počítání 1–24, **paralelní s českou hodinou** v Čechách, Slezsku a Rakousech (souborný termín *heures italiennes ou bohémiennes*, Ungerer 1926).
-2. **6hodinový systém** (*sistema orario a 6 ore*, *ore da campanile*) — odbíjení 1–6 **čtyřikrát denně**, zavedené papežem Klimentem VII. (doloženo 1537 v Bologni); rozšířené v Papežském státě a Neapolském království.
+2. **6hodinový systém** (*sistema orario a 6 ore*) — odbíjení 1–6 **čtyřikrát denně**, zavedené papežem Klimentem VII. (doloženo 1537 v Bologni); rozšířené v Papežském státě a Neapolském království.
 
 ## 24hodinový systém — *ore italiche*
 
-### Vznik 14. století — Milán a Boemia
+### Vznik 14. století — Milán a Čechy
 
 Klíčová akademická studie **Maria Arnaldiho** (*Le ore italiane. Origine e declino*, 2006/2007, Gnomonica Italiana) datuje vznik italských hodin do **poloviny 14. století**, na základě dokumentace:
 
 - **1335 Milán** — instalace prvního věžního orloje s 24hodinovým číselníkem a zvonem na věži S. Gottardo
-- **1331–1355** — vazba na **Lucemburky** (Jan Lucemburský, jeho syn **Karel IV.**), kteří přinesli do Itálie zvyk z Boemie (*hora bohemica*)
+- **1331–1355** — vazba na **Lucemburky** (Jan Lucemburský, jeho syn **Karel IV.**), kteří přinesli do Itálie zvyk z Čech (*hora bohemica*)
 - **1353** — Francesco Petrarca v dopise potvrzuje novost systému *od západu Slunce*
 - **1410 Praha** — instalace astronomického orloje s italskou (= staročeskou) ab-occasu metodou pod vládou Václava IV.
 
@@ -156,7 +156,7 @@ Klíčová akademická studie **Maria Arnaldiho** (*Le ore italiane. Origine e d
 > orologio da torre con la mostra delle 24 ore e con la campana."
 > — ARNALDI, M. *Le ore italiane (prima parte)*. 2006.
 
-### Vazba na Boemii — *italienne ou bohémienne*
+### Vazba na Čechy — *italienne ou bohémienne*
 
 Alfred Ungerer v *Les horloges d'édifice* (1926) explicitně používá souborný termín:
 
@@ -198,10 +198,10 @@ Na Pražském orloji tuto sezónní úpravu řeší **otáčející se vnější
 Od **17. století** se v Itálii prosadila varianta, v níž 24. hodina **nastává půl hodiny po západu Slunce** (= konec soumraku, signál *Ave Maria*). Arnaldi 2007 dokumentuje vznik této úpravy:
 
 - **1565 Vimercato** — zaznamenává, že věže odbíjejí 24. hodinu **„tanto più tardi“** po západu
-- **1670 Itálie** — variant *da campanile* se stává pevným pravidlem; sluneční hodiny začínají být kresleny s touto úpravou (první doložený zachovaný: **Cavona, Verbania 1695**)
+- **1670 Itálie** — varianta *da campanile* se stává pevným pravidlem; sluneční hodiny začínají být kresleny s touto úpravou (první doložený zachovaný: **Cavona, Verbania 1695**)
 - **1750 ASB** — papežský přenosný sluneční ciferník *ore italiche della campana* (foto Arnaldi 2007)
 
-Důvod: spojení **civilního signálu** (24. hodina městské věže) s **náboženským** (zvon Ave Maria) — nejstarší doklad v Parmě 1318 (Giovanni XXII., 10 dní odpustků za modlitbu Ave Maria při zvonu).
+Důvod: spojení **civilního signálu** (24. hodina městské věže) s **náboženským** (zvon Ave Maria) — nejstarší doklad v Parmě 1318 (papež Jan XXII., 10 dní odpustků za modlitbu Ave Maria při zvonu).
 
 ### Konec italských hodin (1749–1846)
 
@@ -258,14 +258,14 @@ Dochované veřejné 6hodinové ciferníky dnes na fasádách kostelů, kampanil
 
 | Aspekt | 24hodinový | 6hodinový |
 |---|---|---|
-| **Plný název** | *Ore italiche* / *all'italiana* / *dal tramonto* | *Sistema orario a 6 ore* / *ore da campanile* |
+| **Plný název** | *Ore italiche* / *all'italiana* / *dal tramonto* | *Sistema orario a 6 ore* |
 | **Začátek dne** | Západ Slunce (resp. + 30 min) | Vázáno na *Ave Maria* |
 | **Cyklus** | 1–24 (24h) | 1–6 (4× za den) |
 | **Úderů zvonu / den** | 1+2+…+24 = **300** | 4 × (1+…+6) = **84** |
 | **Zavedení** | Pol. 14. století (Milán 1335) | Kliment VII. († 1534), v Bologni doloženo 1537 |
-| **Geografie** | Celá Itálie + Boemia + Rakousy + Slezsko | Papežský stát + jih + lokálně Toskánsko |
+| **Geografie** | Celá Itálie + Čechy + Rakousy + Slezsko | Papežský stát + jih + lokálně Toskánsko |
 | **Zrušení** | 1749–1846, postupně | Souběžně, přežívá v některých lokalitách dodnes |
-| **Vazba na Boemii** | *Heures italiennes ou bohémiennes* (Ungerer 1926) | NEEXISTUJE — čistě italský úzus |
+| **Vazba na Čechy** | *Heures italiennes ou bohémiennes* (Ungerer 1926) | NEEXISTUJE — čistě italský úzus |
 
 ## Italské hodiny v české kultuře
 
@@ -278,7 +278,7 @@ Na **Pražském orloji** je italský/staročeský 24h systém zobrazen na vněj�
 > — KŘIŠŤAN Z PRACHATIC. *Užití astrolábu*, prav. 12 a 49.
 > Cit. HADRAVOVÁ, HADRAVA. *Zázemí staroměstského orloje*. 2009.
 
-V české literatuře dnes preferovaná synonyma: **česká hodina**, **staročeský čas**, **počet celého orloje** (Táborský 1570; viz [hodiny celé / česká hodina](/slovnik/hodiny-celeorloje)). Souborné označení *italsko-boemská hodina* (Bilfinger 1892, Šolc 2009) je akademicky korektní pro **paralelní jev** obou geografií.
+V české literatuře dnes preferovaná synonyma: **česká hodina**, **staročeský čas**, **počet celého orloje** (Táborský 1570; viz [hodiny celé / česká hodina](/slovnik/hodiny-celeorloje)). Souborné označení *italsko-česká hodina* (Bilfinger 1892, Šolc 2009) je akademicky korektní pro **paralelní jev** obou geografií.
 
 ### Pozn. terminologická — italský vs babylonský
 

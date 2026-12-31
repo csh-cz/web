@@ -50,10 +50,10 @@ references:
 
 ## Výklad
 
-V moderní češtině *tepati* zachováno jen v obecných významech (puls tepe, krev tepe, kovotepectví); v hodinářském specifickém významu (= odbíjet, bíti) je archaické. Dnes se říká **hodiny bijí** nebo **odbíjí**. Etymologicky shodné: *tepati* a *bíti* mají stejný kořen v praslovanštině.
+V moderní češtině *tepati* zachováno jen v obecných významech (puls tepe, krev tepe, kovotepectví); v hodinářském specifickém významu (= odbíjet, bíti) je archaické. Dnes se říká **hodiny bijí** nebo **odbíjí**.
 
 ## Příbuzné termíny
 
-[zvon-orloje](/slovnik/zvon-orloje), [kladivko-orloje](/slovnik/kladivko-orloje)
+[zvon × zvonec (orlojní)](/slovnik/zvon-orloje), [kladivo (orlojní)](/slovnik/kladivko-orloje)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

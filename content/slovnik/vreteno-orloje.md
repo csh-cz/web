@@ -7,7 +7,7 @@ varianty:
     status: archaic
     note: 'Staročes. termín (Táborský 1570) — **explicitně synonymní s [hřídelíkem](/slovnik/hridelik-orloje)**: „čípek vřetena aneb hřídeliku“. Označuje drobnou osu malých indikátorů orloje. Pozor: nezaměňovat s moderním **vřetenovým krokem** (typ kroku 13.–17. století — viz [vřetenový krok](/slovnik/vretenovy-krok)).'
     doloženo: 'Táborský 1570'
-definice: 'Disambiguation: termín „vřeteno“ má v hodinářském úzu **dva nesouvisející významy**: (1) **U Táborského 1570** označuje *vřeteno aneb hřídelík* — drobnou osu malých indikátorů orloje (synonymum [hřídelík](/slovnik/hridelik-orloje)). (2) **V moderním hodinářském lexiku** označuje *vřeteno vřetenového kroku* — vrtulovitě uspořádaný hřídel s dvěma širokými paletami, který tvoří krok středověkých a barokních hodin 13.–17. století (viz [vřetenový krok](/slovnik/vretenovy-krok)). Oba významy jsou nesouvisející — pouze sdílejí staré české slovo *vřeteno* (= drobná otáčející se osa).'
+definice: 'Termín „vřeteno“ má v hodinářském úzu **dva nesouvisející významy**: (1) **U Táborského 1570** označuje *vřeteno aneb hřídelík* — drobnou osu malých indikátorů orloje (synonymum [hřídelík](/slovnik/hridelik-orloje)). (2) **V moderním hodinářském lexiku** označuje *vřeteno vřetenového kroku* — vrtulovitě uspořádaný hřídel s dvěma širokými paletami, který tvoří krok středověkých a barokních hodin 13.–17. století (viz [vřetenový krok](/slovnik/vretenovy-krok)). Oba významy jsou nesouvisející — pouze sdílejí staré české slovo *vřeteno* (= drobná otáčející se osa).'
 pribuzne:
   - hridelik-orloje
   - hridel
@@ -21,7 +21,7 @@ references:
     note: "Tištěná edice s úvodem (J. Teige, Praha 1901)."
 ---
 
-## Disambiguation
+## Rozlišení významů
 
 Termín **„vřeteno“** má v hodinářském úzu **dva nesouvisející významy** — slovo se historicky používá pro různé typy „drobné otáčející se osy“.
 
@@ -50,7 +50,7 @@ Pro plný výklad viz **[vřetenový krok](/slovnik/vretenovy-krok)**.
 | **Co** | Drobná osa indikátoru | Hřídel s paletami pro krok |
 | **Synonymum** | hřídelík | (žádné) |
 | **Pramen** | Táborský 1570 | Bureš 1965, Sušický 1900 |
-| **Status** | archaic | preferred (technický termín) |
+| **Status** | archaický | preferovaný (technický termín) |
 | **Hlavní heslo** | [hřídel](/slovnik/hridel) | [vřetenový krok](/slovnik/vretenovy-krok) |
 
 ## Příbuzné termíny

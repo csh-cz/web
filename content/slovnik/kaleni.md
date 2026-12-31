@@ -70,7 +70,7 @@ references:
 - **Palety kotvy** — kontaktní plochy s krokovým kolem (vysoké tribologické nároky)
 - **Čepy hřídelí** — minimalizace opotřebení v lůžkách
 - **Zuby krokového kola** — pro životnost převodu
-- **Vlásek setrvačky** — speciální pružinová ocel (Nivarox kalená)
+- **Vlásek setrvačky** — jen ocelový; moderní vlásky ze speciálních slitin (Nivarox) se jako ocel nekalí
 - **Pera** (Zugfeder) — patentovaná pružinová ocel
 
 ### Staročes. kalení „v hertu“
@@ -82,7 +82,7 @@ Táborský 1570 popisuje, že **čepy Staroměstského orloje nejsou z plné oce
 **Pouze zakalená ocel je nepoužitelná** pro hodinářské součásti — je tak křehká, že se při sebemenším namáhání rozštípne. Proto se po kalení **vždy provádí [popouštění](/slovnik/popousteni)** (Špatný 1882: „Anlassen napustiti, napouštění“), které:
 
 1. Sníží vnitřní napětí oceli
-2. Snižuje tvrdost o ~10 % (z HRC 60-65 na HRC 50-55)
+2. Snižuje tvrdost o zhruba 10 HRC (z HRC 60-65 na HRC 50-55)
 3. **Výrazně sníží křehkost** — ocel zachovává tvrdost, ale je houževnatá
 4. Mění **barevný oxid na povrchu** — restaurátor podle barvy odhadne teplotu popouštění (slámová žlutá = 220 °C, hnědá = 250, fialová = 280, modrá = 300)
 

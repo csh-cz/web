@@ -66,22 +66,22 @@ references:
 
 ## Výklad
 
-**Popud** je druhá ze tří fází cyklu krokového ústrojí ([záchyt](/slovnik/zachyt) → popud → [odpad](/slovnik/odpad)). Je to **jediný okamžik, ve kterém soukolí předává energii oscilátoru** — během záchytu i odpadu je kolo a kotva mechanicky odděleny, popud je tedy „srdcem“ každého kroku.
+**Popud** je druhá ze tří fází cyklu krokového ústrojí ([záchyt](/slovnik/zachyt) → popud → [odpad](/slovnik/odpad)). Je to **jediný okamžik, ve kterém soukolí předává energii oscilátoru** — při záchytu zub jen leží na klidové ploše palety a při odpadu se kolo kotvy nedotýká, popud je tedy „srdcem“ každého kroku.
 
 Zub [krokového kola](/slovnik/krokove-kolo) klouže po šikmé **popudné ploše** [palety](/slovnik/paleta) a tlačí ji do strany. Sklon popudné plochy (úhel zdvihu) určuje **velikost předané energie** vs. **délku trvání popudu**: strmější plocha → kratší silnější popud, mírnější → delší slabší. U Grahamova kroku je úhel popudu typicky **2°–3°** na paletě (Headrick 1997).
 
 ### Geometrie popudu (Berner)
 
-Berner kvantifikuje hodnoty pro **švýcarský páčkový krok** (Swiss lever):
+Berner kvantifikuje hodnoty pro **švýcarský krok** (Swiss lever):
 - **Úhel popudu** (impulse angle α) — úhel páky mezi prvním a posledním kontaktem zubu s popudnou plochou — **8° až 10°**.
 - **Úhel zdvihu setrvačky** (angle of lift of the balance) — celý úhel, který setrvačka ujede během popudu (přes vidličku a vodítko) — **30° až 40°**.
-- **Dvojí popudná plocha** — popud nastává dotykem dvou ploch: *impulse face a* na zubu krokového kola a *impulse face b* na palatě. U švýcarského páčkového kroku probíhá popud na obou plochách současně.
+- **Dvojí popudná plocha** — popud nastává dotykem dvou ploch: *impulse face a* na zubu krokového kola a *impulse face b* na paletě. U švýcarského kroku probíhá popud na obou plochách současně.
 
 ### Airyho teorém (1826)
 
 Britský astronom George Biddell Airy v roce 1826 dokázal, že **chyba kyvadla je minimální, je-li popud udělen symetricky kolem nulového bodu** (okamžiku, kdy kyvadlo prochází svislou polohou). Tento princip — *Airy's condition* — je kritérium pro hodnocení kvality kroku: čím blíže je popud okamžiku průchodu nulou, tím přesnější je hodinový stroj. Grahamův klidový krok Airyho podmínku splňuje téměř ideálně, proto byl 200+ let standardem přesných astronomických hodin.
 
-### Terminologická pasti
+### Terminologické pasti
 
 - **„Zdvih“** je strojírenský termín — v hodinářské literatuře se používá **„popud“**. „Zdvih“ je přípustný jen v sousloví **„úhel zdvihu“** (synonymum k „úhlu popudu“, Sladkovský 1947).
 - **„Impuls“** je mezinárodní synonymum, v moderním českém textu (zejména po roce 1968) zcela rovnocenné s „popudem“.
@@ -94,10 +94,10 @@ Britský astronom George Biddell Airy v roce 1826 dokázal, že **chyba kyvadla 
 ## Reference
 
 > „Krokové kolo je v klidu až do bodu 3, kdy se začne pootáčet zub a krokového kola klouže po šikmé ploše palety (tzv. **popudné ploše**) a uděluje kyvadlu **popud**, který trvá až do bodu 4.“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 40.
+> — MARTÍNEK, Zdeněk – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 40.
 
 > „Les échappemens à repos sont ceux dans lesquels la dent de la roue, s'échappant de dessus la palette ou **lévier d'impulsion**, tombe sur un plan circulaire ou sur une portion cylindrique portée par le régulateur.“
 > — BERTHOUD, Ferdinand. *Histoire de la mesure du temps par les horloges.* Paris 1802.
 
 > „Das Pendel muß über die Hemmung kleine **Impulse** erhalten, damit es die Widerstände der Reibung während des Schwingens und auch an der Hemmung überwinden kann.“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Mechanische Uhren.* Praha 1968 (DE překlad „Základů hodinářství“), s. 19.
+> — MARTÍNEK, Zdeněk – ŘEHOŘ, Jaroslav. *Mechanische Uhren.* Praha 1968 (DE překlad „Základů hodinářství“), s. 19.

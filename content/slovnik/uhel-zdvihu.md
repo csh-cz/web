@@ -28,7 +28,7 @@ prekladyFr:
   - term: angle de levée
     genus: m
     zdroj: 'Berner, *Dictionnaire professionnel illustré de l''horlogerie* (heslo „levée“); Gros 1913'
-definice: "Úhel, o který se kotva (resp. páčka u páčkového kroku) otočí během [popudu](/slovnik/popud) — od prvního dotyku zubu krokového kola s popudnou plochou palety do okamžiku jejího uvolnění. Souvisí s úhlem zdvihu setrvačky (přes vidličku a vodítko)."
+definice: "Úhel, o který se kotva (u švýcarského kroku i s vidlicí) otočí během [popudu](/slovnik/popud) — od prvního dotyku zubu krokového kola s popudnou plochou palety do okamžiku jejího uvolnění. Souvisí s úhlem zdvihu setrvačky (přes vidličku a vodítko)."
 pribuzne:
   - popud
   - uhel-klidu
@@ -50,7 +50,7 @@ references:
 
 **Úhel zdvihu** (synonymem **úhel popudu**) je úhlová míra fáze [popudu](/slovnik/popud): o kolik se kotva otočí, zatímco zub krokového kola klouže po její popudné ploše. Je to klíčový **konstrukční parametr kroku** — přímo určuje, kolik energie se předá oscilátoru.
 
-### Hodnoty u švýcarského páčkového kroku (Berner)
+### Hodnoty u švýcarského kroku (Berner)
 
 Berner rozlišuje **dva související úhly**:
 - **Úhel zdvihu páčky / palet** (lift of the pallets, impulse angle α) — **8° až 10°**.

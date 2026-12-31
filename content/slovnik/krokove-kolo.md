@@ -27,13 +27,13 @@ Krokové kolo je **funkčním rozhraním mezi soukolím a krokem** — jeho zuby
 
 Konstrukční varianty podle typu kroku:
 - **Klasické zubaté kolo** — pro kotvový a Grahamův krok; zuby šikmé klínové
-- **Kolíčkové kolo** (`Stiftenrad`) — pro Amantův, Robertův, Brocotův krok; v obvodu kolíčky místo zubů
+- **Kolíčkové kolo** (`Stiftenrad`) — pro Amantův a Robertův krok; v obvodu kolíčky místo zubů
 - **Korunové kolo** (`Kronrad`) — pro vřetenový krok; vertikální zuby ve tvaru koruny
 - **Duplexní kolo** — pro duplexní krok; dvě řady zubů (klidové + popudné)
 
 V starších českých pramenech (Sušický 1900, Sladkovský 1947) se používá **„kolo stupní“** nebo **„stupník“** — od „stupeň“ (zub kola). Sladkovský 1947 je polysémní: „stupník“ označuje jak samotné krokové kolo, tak i celý krok (kotva + kolo). Bureš 1965 zavedl moderní **„krokové kolo“**, dnes standard.
 
-Specifický anglický termín **„escape wheel“** (= „uniká kolo“) je strojový překladač chybně překládá jako „uniká rovinné kolo“ — vyhnout se. Správný český překlad je vždy **krokové kolo**.
+Anglickému termínu **„escape wheel“** odpovídá v češtině **krokové kolo**.
 
 Plochy zubů krokového kola:
 - **Klidová plocha** — drží paletu v klidu mezi impulzy

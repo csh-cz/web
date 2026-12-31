@@ -91,7 +91,7 @@ Berner mezi nimi striktně rozlišuje:
 
 Špatný 1882 ještě tuto polysemii nepotřebuje rozlišovat ostře — překlad *Trommel = bubínek* pokrývá obě varianty kontextově.
 
-### Staročeské synonymy
+### Staročeská synonyma
 
 V 16. století Táborský 1570 lanový buben nazývá **[válem](/slovnik/val)** nebo **[rumpálem](/slovnik/rumpal)** — oba termíny užívá střídavě (*„vál neb rumpál“*). Tato staročeská dvojice z hodinářského úzu vymizela, v 19. století byla nahrazena formami „nátahový buben/válec“, v moderní restaurátorské praxi (Skála 2018+) převažuje **„lanový buben“**.
 
@@ -148,7 +148,7 @@ NPÚ MIS Jičín 2016 detailněji popisuje historické bubny:
 
 > „U **lanových bubnů** apoštolského a bicího stroje tyto problémy
 > nejsou."
-> — SKÁLA, Petr. *Závěrečná zpráva o restaurování věžních hodin kostela sv. Jiljí v Markvarticích.* 2019.
+> — SKÁLA, Petr. *Závěrečná zpráva o restaurování stroje a příslušenství Pražského orloje a věžních hodin na věži Staroměstské radnice.* 2018.
 
 > „Tři nátahové bubny pro jicí stroj a bicí stroje čtvrtí a celých
 > hodin jsou umístěny podélně. … Tři nátahové válce pro bití čtvrtí

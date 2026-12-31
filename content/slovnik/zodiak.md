@@ -31,6 +31,6 @@ Z řec. *zōdiakòs (kýklos)* = zvířecí (kruh). Latinizovaný tvar v češti
 
 ## Příbuzné termíny
 
-[sphera](/slovnik/sphera), [grad-zodiakalni](/slovnik/grad-zodiakalni), [strych-zodiakalni](/slovnik/strych-zodiakalni)
+[sphera](/slovnik/sphera), [grad (stupeň)](/slovnik/grad-zodiakalni), [štrych](/slovnik/strych-zodiakalni)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

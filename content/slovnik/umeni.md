@@ -23,6 +23,6 @@ Etymologicky *umění* = od *uměti* (= dovedně provádět). Středověký rozd
 
 ## Příbuzné termíny
 
-[cech-hodinarsky](/slovnik/cech-hodinarsky), [orlojnik](/slovnik/orlojnik)
+[mistr × učedlník × tovaryš](/slovnik/cech-hodinarsky), [orlojník](/slovnik/orlojnik)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

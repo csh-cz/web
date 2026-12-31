@@ -76,9 +76,9 @@ hnací kolo → přísadní kolo → zdvižné kolo → podávací kolo (+ vačk
 
 Zdvižné kolo je tedy členem **hlavního řetězce převodů**: přes [pastorek](/slovnik/pastorek) je pohání **přísadní kolo** a samo pohání pastorek podávacího kola. Bureš 1965 (s. 139) uvádí pro stroj odbíjející 12 hodin zdvižné kolo se 70 zuby (viz tabulku v hesle [větrník](/slovnik/vetrnik)).
 
-### Souvislost s [Westminsterem chime](/slovnik/westminster-chime)
+### Souvislost s [Westminster chime](/slovnik/westminster-chime)
 
-U **zvonkohry s víctónovou melodií** (Westminster chime, vlastní motivy) je principiálním rozšířením **válec s kolíčky** — analogie zdvižného kola, ale s **mnoha sadami kolíčků** pro různá kladívka různě naladěných cymbálů. Princip je týž — rotující kolo s vyčnívajícími kolíčky zvedá kladívka.
+U **zvonkohry s vícetónovou melodií** (Westminster chime, vlastní motivy) je principiálním rozšířením **válec s kolíčky** — analogie zdvižného kola, ale s **mnoha sadami kolíčků** pro různá kladívka různě naladěných cymbálů. Princip je týž — rotující kolo s vyčnívajícími kolíčky zvedá kladívka.
 
 ## Příbuzné termíny
 
@@ -87,7 +87,7 @@ U **zvonkohry s víctónovou melodií** (Westminster chime, vlastní motivy) je 
 ## Reference
 
 > „pastorek větrníku | náběžné kolo | náběžný kolík | zapadací páka | spouštěcí páka | **vačka s podávacím kolíkem** | **zdvižné kolo** | páka kladívka | dorazový kolík | **zdvižný kolík** | přísadní kolo.“
-> — MARTÍNEK, Bohumil – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 93, obr. 86 *„Bicí stroj půlový (základní poloha)“*.
+> — MARTÍNEK, Zdeněk – ŘEHOŘ, Jaroslav. *Základy hodinářství.* SNTL, Praha 1964, s. 93, obr. 86 *„Bicí stroj půlový (základní poloha)“*.
 
 > „Třetí raménko zasahuje do **kolíčků zdvižných kola spodního** a na jeho druhém konci je upevněno kladívko.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947 (popis bicího stroje typu I).

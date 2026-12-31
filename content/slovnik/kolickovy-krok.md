@@ -100,7 +100,7 @@ Hajn 1953 v kapitole „Kroky kolíčkové“ (s. 276) přidává:
 
 Varianta A zahrnuje:
 
-- **[Amantův krok](/kroky/amantuv-krok)** (1741) — kotva-nůžky se zuby, jedna řada kolíčků; vratný (recoil) typ
+- **[Amantův krok](/kroky/amantuv-krok)** (1741) — kotva-nůžky se zuby, jedna řada kolíčků; klidový (dead-beat) typ
 - **Lepautův krok** — dvě řady kolíčků, symetrická konstrukce; oblíbený u českých věžních hodinářů 19. století (Hainz, Prokeš, Krečmer)
 - **[Robertův krok](/kroky/robertuv-krok)** (Adolphe Robert, 1852) — klidový (dead-beat) typ se středově umístěnou kotvou; použit Janem Prokešem ze Sobotky a doložen i v Markvarticích
 - **Mannhardtův věžní krok** (Joh. Mannhardt) — kanonicky zpracovaný v Dietzschold 1905 jako „Turmuhrstiftengang“; varianta s částí impulsní plochy přímo na krokovém kole
@@ -147,18 +147,18 @@ Dualita nebyla v české odborné literatuře **explicitně řešena žádným a
 5. **Dietzschold 1905** (kanonická německá encyklopedie *Die Hemmungen der Uhren*) zavedl nejjasnější taxonomii: **Stiftengang** je generická nadřazená kategorie kotvových kroků; podtypy: *ruhender Stiftengang* (Brocotgang), *rückführender Stiftengang*, *Turmuhrstiftengang* (Mannhardt).
 6. **Saunier 1887** (anglo-francouzská tradice) řeší dualitu **explicitním přídomkem účelu**: „pin escapement for watches“ (var. B) vs „pin escapement for regulators and turret clocks“ (var. A).
 
-V soupisu věžních hodin Hodinária se „kolíčkový krok“ vyskytuje **téměř výhradně ve významu varianty A** (kolíčky na kole) — to vyplývá z restaurátorských zpráv NPÚ, kde se popisuje vzhled konkrétních strojů (Markvartice, Thondel 1919, Bechyně). Varianta B do soupisu věžních hodin systematicky nepatří.
+V soupisu věžních hodin Hodinária se „kolíčkový krok“ vyskytuje **téměř výhradně ve významu varianty A** (kolíčky na kole) — to vyplývá z restaurátorských zpráv NPÚ, kde se popisuje vzhled konkrétních strojů (Markvartice, Thondel 1919, Bechyně).
 
-## Doporučená redakční praxe
+## Poznámka k názvosloví
 
-Pokud se termín **„kolíčkový krok“** užívá v textu **bez kontextu**, který by jednoznačně určil variantu, používejte:
+Samotný termín **„kolíčkový krok“** variantu neurčuje. Pokud ji nevymezuje kontext, jsou jednoznačné tyto termíny:
 
 - **„kotvový krok s kolíčkovým krokovým kolem“** pro variantu A
 - **„kotvový krok s kolíčkovou kotvou“** pro variantu B
 
 Pokud jde o konkrétní historický typ s atribucí vynálezce, lze beze ztráty jednoznačnosti psát **„Lepautův kolíčkový krok“** (var. A), **„Brocotův krok“** (var. B), **„Robertův krok“** (var. A) atd. — kombinace přídomku s pojmem rozlišení doplňuje.
 
-V citacích z primárních pramenů ponecháváme původní znění (i nejednoznačné formulace typu „kolíčkový kotvový krok“) a v komentáři uvádíme, do které varianty stroj v daném kontextu spadá.
+Citace z primárních pramenů zachovávají původní znění, i když je nejednoznačné (např. „kolíčkový kotvový krok“).
 
 ## Reference
 

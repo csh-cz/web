@@ -6,7 +6,7 @@ varianty:
   - zprávce orloje
   - správce orloje
   - opatrovník orloje
-definice: "Cechovní funkce: hodinář pověřený městskou radou udržováním orloje. Měl k orloji výhradní přístup; smluvně byl odpovědný za jeho chod a opravy. Táborský sám byl zprávcí Staroměstského orloje."
+definice: "Cechovní funkce: hodinář pověřený městskou radou udržováním orloje. Měl k orloji výhradní přístup; smluvně byl odpovědný za jeho chod a opravy. Táborský sám byl zprávcem Staroměstského orloje."
 pribuzne:
   - orlojnik
   - mistr-malych-hodinek
@@ -25,6 +25,6 @@ Funkce *zprávce orloje* (= jmenovaný opatrovník) je doložena u všech velký
 
 ## Příbuzné termíny
 
-[orlojnik](/slovnik/orlojnik), [mistr-malych-hodinek](/slovnik/mistr-malych-hodinek)
+[orlojník](/slovnik/orlojnik), [mistr malých hodinek](/slovnik/mistr-malych-hodinek)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

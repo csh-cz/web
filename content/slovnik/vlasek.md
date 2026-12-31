@@ -49,9 +49,9 @@ Konstrukční typy:
 - **Plochý vlásek** (klasický) — spirála ve dvojrozměrné rovině
 - **Vlásek Breguetův** (Abraham-Louis Breguet, konec 18. stol.) — má **zvednuté zakončení** (terminální křivka), které zaručuje **izochronismus** kmitů (tj. doba kmitu nezávisí na amplitudě)
 - **Vlásek časoměru** (chronometrický) — pro chronometry, zlepšená konstrukce
-- **Invarový vlásek** (po 1900) — z invarové slitiny, prakticky nezávislý na teplotě
+- **Elinvarový vlásek** (20. století) — ze slitiny elinvar, jejíž pružnost se s teplotou téměř nemění
 
-Materiál: tradičně **kalená ocel** (Lutz 1847 razil kalený vlásek), pro nejjemnější hodinky **invar** nebo **Nivarox** (moderní slitina).
+Materiál: tradičně **kalená ocel** (Lutz 1847 razil kalený vlásek), pro nejjemnější hodinky **elinvar** nebo **Nivarox** (moderní slitiny).
 
 **Moderní český úzus je „vlásek“** (NE „vlasová pružinka“ jako primární!). Špatný 1882 překládá německé *Spirale* i *Spiralfeder* jediným slovem „vlásek“. „Vlasová pružinka“ je popisná moderní varianta, akceptovatelná, ale ne primární. Šumavský 1851 má ještě adjektivní formu **„pero vlasové“** (Haarfeder); Sušický 1900 už píše „vlásek čili spirála“.
 
@@ -147,8 +147,8 @@ vzdálenosti.
 Sladkovský 1947 popisuje praktický kompromis hodináře **Mořice
 Immicha** (Londýn):
 
-> „[Immichovu vláskovou křivku] může býti libovolný, jen když odpovídá
-> 3 hlavním podmínkám… Činná délka křivky rovná se zde rovněž polovině
+> „[…] tvar její neodpovídá přesně pravidlům Phillipsovým, má tu výhodu,
+> že křivka je velmi jednoduchá […]. Činná délka křivky rovná se zde rovněž polovině
 > zevního obvodu vlásku a vzdálenost kolíčků ručky korekční i upevnění
 > zevního konce od středu rovná se ²⁄₃ poloměru vlásku. Špalíček a
 > kolíčky rovné ručky korekční svírají úhel 90°."

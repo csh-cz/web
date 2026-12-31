@@ -18,7 +18,7 @@ prekladyEn:
 prekladyFr:
   - term: moteur synchrone
     genus: m
-definice: "**Elektromotor jehož otáčky jsou pevně vázány na frekvenci napájecí sítě** (50 Hz v EU, 60 Hz v Severní Americe). V hodinařině se používá jako pohon **síťových elektrických hodin** od 20. let 20. století — typicky **Warren-Telechron** princip (1918, Henry Warren, USA). Přesnost takových hodin je dána přesností frekvence sítě (provozovatel sítě garantuje dlouhodobě průměrnou 50,000 Hz s denní integrací nuly chyby), což je v Evropě udržováno na úrovni **±10 sekund/měsíc** pro běžné účely."
+definice: "**Elektromotor, jehož otáčky jsou pevně vázány na frekvenci napájecí sítě** (50 Hz v EU, 60 Hz v Severní Americe). V hodinařině se používá jako pohon **síťových elektrických hodin** od 20. let 20. století — typicky **Warren-Telechron** princip (1918, Henry Warren, USA). Přesnost takových hodin je dána přesností frekvence sítě (provozovatel sítě garantuje dlouhodobě průměrnou 50,000 Hz s nulovou kumulovanou chybou), což je v Evropě udržováno na úrovni **±10 sekund/měsíc** pro běžné účely."
 pribuzne:
   - podruzne-hodiny
   - kyvadlo
@@ -44,7 +44,7 @@ references:
 
 ### Warren-Telechron (1918)
 
-V roce 1918 vyvinul **Henry E. Warren** v USA první komerčně úspěšný **synchronous motor clock**. Vyžadoval ovšem **dostatečně přesnou frekvenci sítě** — což v té době nebyl standard. Warren se proto v roce 1920 spojil s **General Electric** a přesvědčil je, aby provoz sítě ostře sledoval frekvenci. Od **1920** GE udržuje na své americké elektrické síti **dlouhodobě průměrnou frekvenci 60 Hz s nulovou denní chybou** — výhradně kvůli Warrenovým hodinám.
+V roce 1918 vyvinul **Henry E. Warren** v USA první komerčně úspěšný **hodiny se synchronním motorem**. Vyžadovaly ovšem **dostatečně přesnou frekvenci sítě** — což v té době nebyl standard. Warren se proto v roce 1920 spojil s **General Electric** a přesvědčil je, aby provoz sítě ostře sledoval frekvenci. Od **1920** GE udržuje na své americké elektrické síti **dlouhodobě průměrnou frekvenci 60 Hz s nulovou denní chybou** — výhradně kvůli Warrenovým hodinám.
 
 Tato dohoda položila základ pro **éru síťových (elektrických) hodin**, která dominovala 30.–70. letům 20. století (Telechron, GE, Westclox v USA; Junghans, Kienzle v Německu; v Československu mj. **Pragotron**).
 
@@ -54,9 +54,9 @@ V evropské synchronní síti (ENTSO-E) platí:
 
 - **Krátkodobá stabilita**: odchylka nejvýš ±0,2 Hz (kdyby trvala celý den, hodiny by se rozešly asi o 6 minut)
 - **Dlouhodobá integrace**: jakmile kumulovaná chyba synchronního času sítě **překročí ±20 sekund**, frekvence se upraví
-- **Reset**: dispatcher provádí kompenzaci frekvenčním biásem (±0,01 Hz) tak, aby kumulovaná chyba „synchronního času“ sítě byla průměrně nulová
+- **Reset**: dispatcher provádí kompenzaci posunem frekvence (±0,01 Hz) tak, aby kumulovaná chyba „synchronního času“ sítě byla průměrně nulová
 
-To znamená, že **každé hodiny napájené přímo ze sítě s synchronním motorem mají měsíční chybu řádově ±10–20 sekund** — což pro běžnou domácí ani institucionální aplikaci stačí. Pro vyšší přesnost (telekomunikace, observatoře) se vyvinuly **krystaly** (od 30. let) a [atomové hodiny](https://en.wikipedia.org/wiki/Atomic_clock) (od 50. let).
+To znamená, že **každé hodiny napájené přímo ze sítě se synchronním motorem mají měsíční chybu řádově ±10–20 sekund** — což pro běžnou domácí ani institucionální aplikaci stačí. Pro vyšší přesnost (telekomunikace, observatoře) se vyvinuly **krystaly** (od 30. let) a [atomové hodiny](https://en.wikipedia.org/wiki/Atomic_clock) (od 50. let).
 
 ## V Čechách
 

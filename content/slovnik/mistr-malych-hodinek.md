@@ -20,10 +20,10 @@ references:
 
 ## Výklad
 
-Cech *malých hodinek* zahrnoval výrobce stolních hodin, kapesních hodin (od konce 16. století), budíků, a po 18. století i kapesních automatik. V Táborského kontextu Václav Tobiáš (zmíněný v citátu) byl pražský mistr malých hodinek pověřený krátkodobě dohledem nad orlojem, což Táborský považuje za nevhodné ("pohrdlivě" v textu).
+Cech *malých hodinek* zahrnoval výrobce stolních hodin, kapesních hodin (od konce 16. století), budíků, a po 18. století i kapesních automatik. V Táborského kontextu Václav Tobiáš (zmíněný v citátu) byl pražský mistr malých hodinek pověřený krátkodobě dohledem nad orlojem, což Táborský považuje za nevhodné („pohrdlivě“ v textu).
 
 ## Příbuzné termíny
 
-[orlojnik](/slovnik/orlojnik), [zpravce-orloje](/slovnik/zpravce-orloje)
+[orlojník](/slovnik/orlojnik), [zprávce orloje](/slovnik/zpravce-orloje)
 
 <!-- Obrázky: zatím chybí — k doplnění z fotodokumentace Staroměstského orloje nebo z edice Teige 1901 -->

@@ -80,7 +80,7 @@ V mezinárodní terminologii ICOM-CC (International Council of Museums, Committe
 | **[Restaurování](/slovnik/restaurovani)** | návrat k originální podobě | **doplňuje se** (s vyznačením, co je originál a co doplněk) |
 | **Rekonstrukce** | vytvoření kopie ztracené části | **nový díl podle dokumentace** |
 
-V praxi je hodinový stroj často **konzervován** (např. originální klecový rám, kola, palety) a zároveň **restaurován** (chybějící paliček, ručka, závaží) — kombinace metod v jediném zásahu.
+V praxi je hodinový stroj často **konzervován** (např. originální klecový rám, kola, palety) a zároveň **restaurován** (chybějící palička, ručka, závaží) — kombinace metod v jediném zásahu.
 
 ### Specifika hodin
 

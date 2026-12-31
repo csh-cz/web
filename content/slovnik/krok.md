@@ -55,9 +55,9 @@ Hodinářská učebnice **Bureš J., *Hodinové stroje I*** (SPN, Praha 1965, s.
 
 | Skupina | Charakteristika | Příklady |
 |---|---|---|
-| **Vratné kroky** | Po dopadu zubu na paletu kotva při překyvu kyvadla **vrací krokové kolo poněkud zpět**. | vřetenový, sloupkový, černoleský, kolíčkový (Brocot), kotoučkový |
-| **Klidové kroky** | Kotva při překyvu **nevrací zub zpět**, krokové kolo zůstává v klidu. | Grahamův, Brocotův kolíčkový, Amantův kolíčkový |
-| **Volné kroky** | Regulátor přichází do styku s krokovým kolem **jen v okamžiku impulsu**, dále kýve volně. | chronometrový (Le Roy, Earnshaw), volný kotvový (Mudge), válečkový |
+| **Vratné kroky** | Po dopadu zubu na paletu kotva při překyvu kyvadla **vrací krokové kolo poněkud zpět**. | vřetenový, sloupkový, černoleský, kolíčkový, kotoučkový |
+| **Klidové kroky** | Kotva při překyvu **nevrací zub zpět**, krokové kolo zůstává v klidu. | Grahamův, Brocotův kolíčkový, Amantův kolíčkový, válečkový |
+| **Volné kroky** | Regulátor přichází do styku s krokovým kolem **jen v okamžiku impulsu**, dále kýve volně. | chronometrový (Le Roy, Earnshaw), volný kotvový (Mudge) |
 
 V opravářské praxi se podle Bureše ve vratných krocích setkáme s pěti typy (v.k., sloupkový, černoleský, kolíčkový, kotoučkový — *„částečně vratný“*). U klidových přidává **dvojí druh kotvy** (Grahamova × Amantova). Kuriozity řadí do skupin **diferenciálních** a **zarážkových** (přímé i nepřímé).
 
@@ -89,7 +89,7 @@ V opravářské praxi se podle Bureše ve vratných krocích setkáme s pěti ty
 > „spravovací stroj v hodinkách“ → die Hemmung
 > — ŠUMAVSKÝ, Josef Franta. *Česko-německý slovník.* 1851, heslo Spravov-ací.
 
-> „Hemmung, f. zadrženi, zastaweni.“ (= ne hodinářský termín v 1846, jen obecné „zastavení“)
+> „Hemmung, f. zadrženi, zastaweni.“ (= ne hodinářský termín v roce 1844, jen obecné „zastavení“)
 > — ŠUMAVSKÝ, Josef Franta. *Deutsch-böhmisches Wörterbuch.* 1844, A–J. [archive.org `bub_gb_3ehJAAAAcAAJ`]
 
 <!-- Obrázky: zatím chybí — k doplnění z Dietzschold 1894 Tafel 4 -->

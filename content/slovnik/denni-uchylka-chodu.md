@@ -32,7 +32,7 @@ prekladyFr:
   - term: écart de marche
     genus: m
     zdroj: 'FR — odchylka chodu.'
-definice: 'Denní zpoždění nebo předbíhání hodin **v sekundách za den (s/d)** vzhledem ke skutečnému (referenčnímu) času. **Klíčový parametr přesnosti** hodinového stroje. Hajn 1953: *„V hodinářství je zvykem chod hodin udávat počtem sekund, oč se hodiny denně zpožďují nebo předbíhají.“* Měření denní úchylky chodu je standardní součást **regulace** stroje a **chronometrové certifikace** (norma ISO 3159, COSC certifikace: -4 až +6 s/d). Typické hodnoty: přesný observatorní regulátor (Riefler) ±0,01 s/d, mechanický náramkový chronometr ±2 s/d, běžné mechanické hodinky ±20–30 s/d, věžní hodiny ±5–60 s/d podle kvality.'
+definice: 'Denní zpoždění nebo předbíhání hodin **v sekundách za den (s/d)** vzhledem ke skutečnému (referenčnímu) času. **Klíčový parametr přesnosti** hodinového stroje. Hajn 1953: *„V hodinářství je zvykem chod hodin udávat počtem sekund, oč se hodiny denně zpožďují nebo předbíhají.“* Měření denní úchylky chodu je standardní součást **regulace** stroje a **chronometrové certifikace** (norma ISO 3159, COSC certifikace: -4 až +6 s/d, kde + znamená předbíhání). Typické hodnoty: přesný observatorní regulátor (Riefler) ±0,01 s/d, mechanický náramkový chronometr ±2 s/d, běžné mechanické hodinky ±20–30 s/d, věžní hodiny ±5–60 s/d podle kvality.'
 pribuzne:
   - amplituda
   - cirkularni-chyba
@@ -47,7 +47,7 @@ references:
     key: hajn-1953
     zoteroKey: 9MK4QIHS
   - bibKey: martinekZakladyHodinarstvi1964
-    title: 'Martínek B., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964, s. 19.'
+    title: 'Martínek Z., Řehoř J., *Základy hodinářství*. SNTL, Praha 1964, s. 19.'
     pages: "19"
     citace: 'Tab. 1: „Úchylky chodu způsobené proměnlivou velikostí vratné síly. Úchylka chodu v s/den vyvolaná nestálostí amplitudy v rozsahu ±1 % / ±2 % / ±5 %.“'
     note: 'Tabulka denní úchylky chodu v sekundách za den (s/d) pro různé amplitudy a jejich kolísání.'
@@ -66,14 +66,14 @@ references:
 
 ### Konvence znaménka
 
-- **R = +5 s/d** → hodiny **zpožďují** o 5 sekund za den
+- **R = +5 s/d** → hodiny se **zpožďují** o 5 sekund za den
 - **R = -5 s/d** → hodiny **předbíhají** o 5 sekund za den (jdou rychleji)
 
 V některé literatuře (anglické, švýcarské) se používá opačná konvence:
 - **+5 s/d** = předbíhání (fast)
 - **-5 s/d** = zpoždění (slow)
 
-Při čtení odborné literatury proto **kontrolujte konvenci** podle kontextu.
+Při čtení odborné literatury proto **kontrolujte konvenci** podle kontextu. Meze chronometrových certifikací (COSC, ISO 3159, METAS, Patek Philippe) v tabulkách níže používají tuto druhou konvenci: + znamená předbíhání. Hajnovy vzorce naopak uvádějí zpoždění jako kladné.
 
 ### Typické hodnoty denní úchylky chodu
 

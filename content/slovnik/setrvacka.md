@@ -47,7 +47,7 @@ pribuzne:
 
 Setrvačka funguje na principu **torzního oscilátoru** (na rozdíl od kyvadla, které využívá gravitaci). Je tvořena drobným kolem (typicky 7–15 mm v průměru) na hřídelce, jejíž torzní pohyb je regulován **vláskem** (vlasovou pružinkou) — pravidelné rotační kmity setrvačky dávají časový etalon pro krok.
 
-Vynalezl ji v 17. století **Christiaan Huygens** (1675) společně s vláskem — předtím se v kapesních hodinkách používal lihýř (foliot) bez pružinky, hodinky tedy závisely na orientaci vůči gravitaci.
+S vláskem ji spojil **Christiaan Huygens** (1675) — předtím se v kapesních hodinkách používala setrvačka nebo vahadlo bez vlásku, takže chod závisel hlavně na síle pohonu.
 
 Konstrukční typy:
 - **Jednoduchá setrvačka** — z mosazi, bez kompenzace
@@ -84,7 +84,7 @@ Klíčové: **moderní český úzus je výhradně „setrvačka“**. Anglické
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, s. 204–205.
 
 > „Kývadl-iště, kývadl-o → ... die Unruhe bei der Uhr, Perpendikel, Metronom, Pendel.“
-> — ŠUMAVSKÝ, Josef Franta. *Česko-německý slovník.* 1851. *(historický kontext: Šumavský NEROZLIŠ kyvadlo od setrvačky)*
+> — ŠUMAVSKÝ, Josef Franta. *Česko-německý slovník.* 1851. *(historický kontext: Šumavský nerozlišuje kyvadlo od setrvačky)*
 
 ### Moderní materiály (po Sladkovském 1947)
 
@@ -116,7 +116,7 @@ proti mírným magnetickým polím a teplotním změnám. Vyvinula švýcarská
 vlásků** (~90 % světových mechanických hodinek používá Nivarox vlásky).
 
 **Nivachoc** (1948) je **shock absorber** — ložisko s pružinkou na
-čepu setrvačky, **chrání rubínový kámen před nárazem**.
+čepu setrvačky, **při nárazu chrání čep před zlomením**.
 
 **4. Křemíkové vlásky a setrvačky** (od 2001):
 
@@ -129,7 +129,7 @@ krokovým kolem**. Po něm:
  „GyromaxSi“ (2011)
 
 **Vlastnosti křemíku (Si):**
-- **Antimagnetický** (důležité pro NSM, MRI)
+- **Antimagnetický** (důležité např. v blízkosti přístrojů MRI)
 - **Tepelně stabilní** (křemík má nízkou teplotní roztažitelnost)
 - **Odolný proti opotřebení** (DRIE — Deep Reactive Ion Etching umožňuje
  přesné mikrostruktury)
@@ -142,18 +142,12 @@ Nevýhody: **křehkost** (křemík je tvrdý, ale láme se), **drahá** výroba
 **5. Carbon nanotubes / grafén** (experimentální, 2020+):
 
 Některé luxury manufaktury experimentují s **uhlíkovými setrvačkami**
-(ULYSSE NARDIN „InnoVision“ konceptové projekty). Zatím nedostala se
+(ULYSSE NARDIN „InnoVision“ konceptové projekty). Zatím se nedostaly
 do běžné výroby — překážkou je **proces výroby** (ne samotný materiál).
 
 **Reference (moderní materiály):**
 
 > „Tyto setrvačky jsou buď ocelové nebo z invaru, na jejichž zevním obvodu jest přitaven proužek mosazný.“
 > — SLADKOVSKÝ, Josef. *Učebnice odborné nauky hodinářské.* 1947, s. 204–205. *(stav 1947 — bimetalická vrcholná forma; Glucydur a Nivarox v české literatuře toho roku ještě neuvedeny)*
-
-(Pro modernější materiály — Glucydur, Nivarox, křemík — primární
-prameny v české hodinářské literatuře po 1947 nedostupné v této knihovně.
-Doporučená sekundární literatura: Tardy *La Pendule Française*,
-Daniels *Watchmaking*, FH (Fédération de l'industrie horlogère
-suisse) technical bulletins.)
 
 <!-- Obrázky: zatím chybí — návrh: kompenzační bimetalová setrvačka, ilustrace z Sauniera 1887; foto Glucydur setrvačka Lange 31 vs křemíková Patek GyromaxSi -->

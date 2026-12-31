@@ -15,14 +15,14 @@ varianty:
     status: admitted
   - term: soukolí zvonkohry
     status: admitted
-    note: 'Specifické pro hodinky/věžní hodiny s víctónovou melodickou zvonkohrou.'
+    note: 'Specifické pro hodinky/věžní hodiny s vícetónovou melodickou zvonkohrou.'
 prekladyDe:
   - term: Spielwerk
     genus: n
     zdroj: 'Berner, *Illustriertes Fachlexikon der Uhrmacherei*; Špatný 1882'
   - term: Glockenspielwerk
     genus: n
-    note: 'Pro skutečnou zvonkohru s víctónovou melodií.'
+    note: 'Pro skutečnou zvonkohru s vícetónovou melodií.'
 prekladyEn:
   - term: chiming train
     zdroj: 'Berner, *Illustrated Professional Dictionary of Horology*'
@@ -77,7 +77,7 @@ U **velkých věžních hodin** (Pražský orloj, katedrály se zvonkohrou) je z
 
 Zde tedy „zvonicí stroj“ odbíjel doprovod ke Slunci/Měsíci v starší konfiguraci; dnešní orloj má zvonicí stroj nahrazen apoštolským strojem (figurkový pohyb).
 
-U **stojanových hodin se zvonkohrou** (např. tatovské „Hořkohorské hodiny“ s Westminsterem) je zvonicí soukolí v jednom rámu s jicím a bicím, ale fyzicky samostatné s vlastním pérem nebo závažím.
+U **stojanových hodin se zvonkohrou** je zvonicí soukolí v jednom rámu s jicím a bicím, ale fyzicky samostatné s vlastním pérem nebo závažím.
 
 ## Příbuzné termíny
 
